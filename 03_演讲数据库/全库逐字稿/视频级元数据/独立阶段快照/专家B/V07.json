@@ -1,0 +1,60 @@
+{
+  "id": "V07",
+  "expert": "B",
+  "status": "done",
+  "fields": {
+    "purpose": {
+      "value": "推介免费职业培训并寻求场地和伙伴支持",
+      "status": "supported",
+      "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+      "source": "逐字稿全文；https://www.youtube.com/watch?v=VB5F8iiaY3g",
+      "alternatives": []
+    },
+    "audience_type": {
+      "value": null,
+      "status": "uncertain",
+      "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+      "source": "既有数据库材料形式/核验备注；https://innovate.ucdavis.edu/2025-big-bang-finalists",
+      "alternatives": [
+        "普通听众",
+        "有一定专业知识的非专家",
+        "同领域同行",
+        "同细分领域同行"
+      ]
+    },
+    "audience_size": {
+      "value": null,
+      "status": "uncertain",
+      "evidence": "没有本轮现场画面或可靠人数资料，无法确定原交流规模；上传平台不作人数证据。",
+      "source": "既有数据库材料形式/核验备注；https://innovate.ucdavis.edu/2025-big-bang-finalists",
+      "alternatives": [
+        "单人",
+        "小规模",
+        "大规模"
+      ]
+    },
+    "context": {
+      "value": "竞赛",
+      "status": "supported",
+      "evidence": "既有来源将此条标为真实参赛作品；本轮未重新访问来源。",
+      "source": "既有数据库材料形式/核验备注；https://innovate.ucdavis.edu/2025-big-bang-finalists",
+      "alternatives": []
+    },
+    "duration": {
+      "value": 115.0,
+      "status": "supported",
+      "evidence": "既有整片时长及依据：115秒 · 原视频平台播放器元数据；可能含片头片尾，尚未人工划定净演讲。",
+      "source": "record.整片时长秒；record.时长及依据；https://www.youtube.com/watch?v=VB5F8iiaY3g",
+      "alternatives": [],
+      "scope": "video_runtime"
+    },
+    "format": {
+      "value": "预录视频",
+      "status": "supported",
+      "evidence": "既有主办方目录将此条标为决赛预录项目介绍，仍保留原片未观看限制。",
+      "source": "record.材料形式/核验备注；https://innovate.ucdavis.edu/2025-big-bang-finalists",
+      "alternatives": []
+    }
+  },
+  "notes": "依据已存来源和逐字稿判断，未冒充本轮视频观看或来源重访。"
+}

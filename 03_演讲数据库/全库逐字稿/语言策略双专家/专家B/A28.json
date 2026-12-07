@@ -1,0 +1,56 @@
+{
+  "id": "A28",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "did you know that in 2025 over 300,000 new cases of breast cancer have been diagnosed in the US",
+      "occurrence": 0,
+      "reason": "以知识检查引出疾病规模。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "did you know that in 2025 over 300,000 new cases of breast cancer have been diagnosed in the US",
+      "occurrence": 0,
+      "reason": "you直接问听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "triple negative breast cancer or tnbc for short",
+      "occurrence": 0,
+      "reason": "全称与缩写互释。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "so how do we test if a drug work that against cancer",
+      "occurrence": 0,
+      "reason": "自问自答引出实验流程。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "growing breast cancer cells in the lab a process called cell culture",
+      "occurrence": 0,
+      "reason": "先描述再命名细胞培养。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "the darkest the color the more cells survive the treatment",
+      "occurrence": 0,
+      "reason": "将颜色深浅解释为细胞存活程度。",
+      "uncertain": false
+    }
+  ],
+  "notes": "药名与FDA proofed等ASR待核；实验we非听众共同执行。"
+}

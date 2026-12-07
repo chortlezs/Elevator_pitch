@@ -1,0 +1,2245 @@
+{
+  "video_id": "A30",
+  "audio_sha256": "0109ee984b70d97c2bf24e291d17be2d747788d17ae3057ed66e6e6b09ef7bfb",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.08,
+      "end": 0.7,
+      "word": " Mental",
+      "probability": 0.71848
+    },
+    {
+      "start": 0.7,
+      "end": 1.02,
+      "word": " health",
+      "probability": 0.90605
+    },
+    {
+      "start": 1.02,
+      "end": 1.36,
+      "word": " isn't",
+      "probability": 0.98623
+    },
+    {
+      "start": 1.36,
+      "end": 1.48,
+      "word": " a",
+      "probability": 0.99288
+    },
+    {
+      "start": 1.48,
+      "end": 1.64,
+      "word": " thing",
+      "probability": 0.99587
+    },
+    {
+      "start": 1.64,
+      "end": 1.88,
+      "word": " for",
+      "probability": 0.99589
+    },
+    {
+      "start": 1.88,
+      "end": 2.08,
+      "word": " us.",
+      "probability": 0.998
+    },
+    {
+      "start": 3.0,
+      "end": 3.2,
+      "word": " One",
+      "probability": 0.89122
+    },
+    {
+      "start": 3.2,
+      "end": 3.36,
+      "word": " time",
+      "probability": 0.99818
+    },
+    {
+      "start": 3.36,
+      "end": 3.48,
+      "word": " I",
+      "probability": 0.90098
+    },
+    {
+      "start": 3.48,
+      "end": 3.6,
+      "word": " told",
+      "probability": 0.99812
+    },
+    {
+      "start": 3.6,
+      "end": 3.78,
+      "word": " my",
+      "probability": 0.99622
+    },
+    {
+      "start": 3.78,
+      "end": 4.1,
+      "word": " dad",
+      "probability": 0.94977
+    },
+    {
+      "start": 4.1,
+      "end": 4.6,
+      "word": " I",
+      "probability": 0.81453
+    },
+    {
+      "start": 4.6,
+      "end": 4.72,
+      "word": " was",
+      "probability": 0.99863
+    },
+    {
+      "start": 4.72,
+      "end": 5.04,
+      "word": " feeling",
+      "probability": 0.99804
+    },
+    {
+      "start": 5.04,
+      "end": 5.48,
+      "word": " sad",
+      "probability": 0.99365
+    },
+    {
+      "start": 6.32,
+      "end": 6.6,
+      "word": " and",
+      "probability": 0.50025
+    },
+    {
+      "start": 6.6,
+      "end": 6.78,
+      "word": " he",
+      "probability": 0.99628
+    },
+    {
+      "start": 6.78,
+      "end": 6.96,
+      "word": " was",
+      "probability": 0.99787
+    },
+    {
+      "start": 6.96,
+      "end": 7.2,
+      "word": " like",
+      "probability": 0.92566
+    },
+    {
+      "start": 7.2,
+      "end": 7.56,
+      "word": " drink",
+      "probability": 0.80861
+    },
+    {
+      "start": 7.56,
+      "end": 7.92,
+      "word": " water",
+      "probability": 0.97038
+    },
+    {
+      "start": 7.92,
+      "end": 8.18,
+      "word": " and",
+      "probability": 0.9849
+    },
+    {
+      "start": 8.18,
+      "end": 8.38,
+      "word": " pray.",
+      "probability": 0.95562
+    },
+    {
+      "start": 10.62,
+      "end": 10.86,
+      "word": " But",
+      "probability": 0.73698
+    },
+    {
+      "start": 10.86,
+      "end": 11.1,
+      "word": " how",
+      "probability": 0.98605
+    },
+    {
+      "start": 11.1,
+      "end": 11.42,
+      "word": " far",
+      "probability": 0.9897
+    },
+    {
+      "start": 11.42,
+      "end": 11.64,
+      "word": " can",
+      "probability": 0.99559
+    },
+    {
+      "start": 11.64,
+      "end": 11.88,
+      "word": " water",
+      "probability": 0.9975
+    },
+    {
+      "start": 11.88,
+      "end": 12.22,
+      "word": " really",
+      "probability": 0.99918
+    },
+    {
+      "start": 12.22,
+      "end": 12.5,
+      "word": " take",
+      "probability": 0.99796
+    },
+    {
+      "start": 12.5,
+      "end": 12.78,
+      "word": " you?",
+      "probability": 0.9981
+    },
+    {
+      "start": 13.54,
+      "end": 13.76,
+      "word": " We",
+      "probability": 0.9625
+    },
+    {
+      "start": 13.76,
+      "end": 13.84,
+      "word": " are",
+      "probability": 0.88807
+    },
+    {
+      "start": 13.84,
+      "end": 14.14,
+      "word": " currently",
+      "probability": 0.99853
+    },
+    {
+      "start": 14.14,
+      "end": 14.54,
+      "word": " living",
+      "probability": 0.9996
+    },
+    {
+      "start": 14.54,
+      "end": 14.74,
+      "word": " in",
+      "probability": 0.99765
+    },
+    {
+      "start": 14.74,
+      "end": 14.82,
+      "word": " a",
+      "probability": 0.99748
+    },
+    {
+      "start": 14.82,
+      "end": 15.0,
+      "word": " mental",
+      "probability": 0.99924
+    },
+    {
+      "start": 15.0,
+      "end": 15.3,
+      "word": " health",
+      "probability": 0.98651
+    },
+    {
+      "start": 15.3,
+      "end": 15.74,
+      "word": " crisis.",
+      "probability": 0.99899
+    },
+    {
+      "start": 16.48,
+      "end": 16.52,
+      "word": " A",
+      "probability": 0.99467
+    },
+    {
+      "start": 16.52,
+      "end": 16.8,
+      "word": " staggering",
+      "probability": 0.99372
+    },
+    {
+      "start": 16.8,
+      "end": 17.22,
+      "word": " number",
+      "probability": 0.99941
+    },
+    {
+      "start": 17.22,
+      "end": 17.38,
+      "word": " of",
+      "probability": 0.9981
+    },
+    {
+      "start": 17.38,
+      "end": 17.52,
+      "word": " college",
+      "probability": 0.99705
+    },
+    {
+      "start": 17.52,
+      "end": 18.0,
+      "word": " students",
+      "probability": 0.99024
+    },
+    {
+      "start": 18.0,
+      "end": 18.2,
+      "word": " report",
+      "probability": 0.99328
+    },
+    {
+      "start": 18.2,
+      "end": 18.64,
+      "word": " feelings",
+      "probability": 0.97799
+    },
+    {
+      "start": 18.64,
+      "end": 18.88,
+      "word": " of",
+      "probability": 0.99857
+    },
+    {
+      "start": 18.88,
+      "end": 19.22,
+      "word": " depression,",
+      "probability": 0.99957
+    },
+    {
+      "start": 19.74,
+      "end": 19.96,
+      "word": " eating",
+      "probability": 0.99891
+    },
+    {
+      "start": 19.96,
+      "end": 20.42,
+      "word": " disorders,",
+      "probability": 0.9984
+    },
+    {
+      "start": 20.74,
+      "end": 21.16,
+      "word": " suicidal",
+      "probability": 0.99803
+    },
+    {
+      "start": 21.16,
+      "end": 21.8,
+      "word": " ideation,",
+      "probability": 0.99697
+    },
+    {
+      "start": 22.06,
+      "end": 22.1,
+      "word": " and",
+      "probability": 0.99442
+    },
+    {
+      "start": 22.1,
+      "end": 22.46,
+      "word": " substance",
+      "probability": 0.99871
+    },
+    {
+      "start": 22.46,
+      "end": 22.82,
+      "word": " abuse",
+      "probability": 0.99534
+    },
+    {
+      "start": 22.82,
+      "end": 23.18,
+      "word": " disorders,",
+      "probability": 0.98188
+    },
+    {
+      "start": 23.64,
+      "end": 24.0,
+      "word": " highlighting",
+      "probability": 0.99659
+    },
+    {
+      "start": 24.0,
+      "end": 24.28,
+      "word": " its",
+      "probability": 0.97696
+    },
+    {
+      "start": 24.28,
+      "end": 24.56,
+      "word": " prevalence.",
+      "probability": 0.99819
+    },
+    {
+      "start": 25.4,
+      "end": 25.5,
+      "word": " Within",
+      "probability": 0.99171
+    },
+    {
+      "start": 25.5,
+      "end": 25.7,
+      "word": " the",
+      "probability": 0.99908
+    },
+    {
+      "start": 25.7,
+      "end": 25.88,
+      "word": " Asian",
+      "probability": 0.9912
+    },
+    {
+      "start": 25.88,
+      "end": 26.18,
+      "word": " community,",
+      "probability": 0.98896
+    },
+    {
+      "start": 26.68,
+      "end": 26.8,
+      "word": " the",
+      "probability": 0.99796
+    },
+    {
+      "start": 26.8,
+      "end": 26.96,
+      "word": " use",
+      "probability": 0.99899
+    },
+    {
+      "start": 26.96,
+      "end": 27.14,
+      "word": " of",
+      "probability": 0.99885
+    },
+    {
+      "start": 27.14,
+      "end": 27.3,
+      "word": " existing",
+      "probability": 0.99783
+    },
+    {
+      "start": 27.3,
+      "end": 27.76,
+      "word": " mental",
+      "probability": 0.99872
+    },
+    {
+      "start": 27.76,
+      "end": 28.04,
+      "word": " health",
+      "probability": 0.99679
+    },
+    {
+      "start": 28.04,
+      "end": 28.34,
+      "word": " resources",
+      "probability": 0.99731
+    },
+    {
+      "start": 28.34,
+      "end": 28.84,
+      "word": " is",
+      "probability": 0.99654
+    },
+    {
+      "start": 28.84,
+      "end": 29.02,
+      "word": " much",
+      "probability": 0.99781
+    },
+    {
+      "start": 29.02,
+      "end": 29.34,
+      "word": " lower",
+      "probability": 0.99325
+    },
+    {
+      "start": 29.34,
+      "end": 29.58,
+      "word": " than",
+      "probability": 0.99729
+    },
+    {
+      "start": 29.58,
+      "end": 29.8,
+      "word": " other",
+      "probability": 0.99777
+    },
+    {
+      "start": 29.8,
+      "end": 30.22,
+      "word": " populations.",
+      "probability": 0.98855
+    },
+    {
+      "start": 30.94,
+      "end": 31.5,
+      "word": " While",
+      "probability": 0.3793
+    },
+    {
+      "start": 31.5,
+      "end": 31.7,
+      "word": " there",
+      "probability": 0.98931
+    },
+    {
+      "start": 31.7,
+      "end": 31.82,
+      "word": " is",
+      "probability": 0.84199
+    },
+    {
+      "start": 31.82,
+      "end": 32.0,
+      "word": " very",
+      "probability": 0.98153
+    },
+    {
+      "start": 32.0,
+      "end": 32.36,
+      "word": " little",
+      "probability": 0.99077
+    },
+    {
+      "start": 32.36,
+      "end": 32.68,
+      "word": " existing",
+      "probability": 0.98309
+    },
+    {
+      "start": 32.68,
+      "end": 33.12,
+      "word": " research",
+      "probability": 0.99498
+    },
+    {
+      "start": 33.12,
+      "end": 33.42,
+      "word": " on",
+      "probability": 0.99375
+    },
+    {
+      "start": 33.42,
+      "end": 33.62,
+      "word": " South",
+      "probability": 0.93752
+    },
+    {
+      "start": 33.62,
+      "end": 33.94,
+      "word": " Asian",
+      "probability": 0.98973
+    },
+    {
+      "start": 33.94,
+      "end": 34.22,
+      "word": " mental",
+      "probability": 0.92187
+    },
+    {
+      "start": 34.22,
+      "end": 34.54,
+      "word": " health,",
+      "probability": 0.99654
+    },
+    {
+      "start": 34.9,
+      "end": 35.38,
+      "word": " studies",
+      "probability": 0.9793
+    },
+    {
+      "start": 35.38,
+      "end": 35.64,
+      "word": " show",
+      "probability": 0.92453
+    },
+    {
+      "start": 35.64,
+      "end": 35.8,
+      "word": " that",
+      "probability": 0.97538
+    },
+    {
+      "start": 35.8,
+      "end": 36.08,
+      "word": " 30",
+      "probability": 0.97753
+    },
+    {
+      "start": 36.08,
+      "end": 36.52,
+      "word": "%",
+      "probability": 0.81962
+    },
+    {
+      "start": 36.52,
+      "end": 36.7,
+      "word": " of",
+      "probability": 0.99606
+    },
+    {
+      "start": 36.7,
+      "end": 36.86,
+      "word": " South",
+      "probability": 0.96359
+    },
+    {
+      "start": 36.86,
+      "end": 37.24,
+      "word": " Asian",
+      "probability": 0.99053
+    },
+    {
+      "start": 37.24,
+      "end": 37.52,
+      "word": " teens",
+      "probability": 0.97376
+    },
+    {
+      "start": 37.52,
+      "end": 37.9,
+      "word": " need",
+      "probability": 0.99491
+    },
+    {
+      "start": 37.9,
+      "end": 38.14,
+      "word": " mental",
+      "probability": 0.99551
+    },
+    {
+      "start": 38.14,
+      "end": 38.44,
+      "word": " health",
+      "probability": 0.99511
+    },
+    {
+      "start": 38.44,
+      "end": 38.78,
+      "word": " support,",
+      "probability": 0.99804
+    },
+    {
+      "start": 39.16,
+      "end": 39.36,
+      "word": " but",
+      "probability": 0.90934
+    },
+    {
+      "start": 39.36,
+      "end": 39.56,
+      "word": " only",
+      "probability": 0.98002
+    },
+    {
+      "start": 39.56,
+      "end": 39.84,
+      "word": " 8",
+      "probability": 0.94217
+    },
+    {
+      "start": 39.84,
+      "end": 40.24,
+      "word": "%",
+      "probability": 0.9953
+    },
+    {
+      "start": 40.24,
+      "end": 40.54,
+      "word": " seek",
+      "probability": 0.99937
+    },
+    {
+      "start": 40.54,
+      "end": 40.68,
+      "word": " out",
+      "probability": 0.95237
+    },
+    {
+      "start": 40.68,
+      "end": 41.02,
+      "word": " counseling.",
+      "probability": 0.98245
+    },
+    {
+      "start": 41.92,
+      "end": 42.06,
+      "word": " We",
+      "probability": 0.65889
+    },
+    {
+      "start": 42.06,
+      "end": 42.28,
+      "word": " began",
+      "probability": 0.85495
+    },
+    {
+      "start": 42.28,
+      "end": 42.46,
+      "word": " our",
+      "probability": 0.9775
+    },
+    {
+      "start": 42.46,
+      "end": 42.64,
+      "word": " work",
+      "probability": 0.99834
+    },
+    {
+      "start": 42.64,
+      "end": 42.78,
+      "word": " at",
+      "probability": 0.98745
+    },
+    {
+      "start": 42.78,
+      "end": 42.84,
+      "word": " the",
+      "probability": 0.97999
+    },
+    {
+      "start": 42.84,
+      "end": 43.28,
+      "word": " Counseling",
+      "probability": 0.96685
+    },
+    {
+      "start": 43.28,
+      "end": 43.34,
+      "word": " and",
+      "probability": 0.95365
+    },
+    {
+      "start": 43.34,
+      "end": 43.48,
+      "word": " Mental",
+      "probability": 0.9939
+    },
+    {
+      "start": 43.48,
+      "end": 43.72,
+      "word": " Health",
+      "probability": 0.99256
+    },
+    {
+      "start": 43.72,
+      "end": 44.02,
+      "word": " Center,",
+      "probability": 0.79004
+    },
+    {
+      "start": 44.34,
+      "end": 44.38,
+      "word": " or",
+      "probability": 0.95619
+    },
+    {
+      "start": 44.38,
+      "end": 44.82,
+      "word": " CMHC,",
+      "probability": 0.98188
+    },
+    {
+      "start": 45.22,
+      "end": 45.24,
+      "word": " here",
+      "probability": 0.95769
+    },
+    {
+      "start": 45.24,
+      "end": 45.52,
+      "word": " at",
+      "probability": 0.99455
+    },
+    {
+      "start": 46.18,
+      "end": 46.54,
+      "word": " CMHC",
+      "probability": 0.99698
+    },
+    {
+      "start": 46.54,
+      "end": 46.92,
+      "word": " provides",
+      "probability": 0.99498
+    },
+    {
+      "start": 46.92,
+      "end": 47.22,
+      "word": " individual",
+      "probability": 0.98856
+    },
+    {
+      "start": 47.22,
+      "end": 47.66,
+      "word": " counseling,",
+      "probability": 0.99457
+    },
+    {
+      "start": 48.02,
+      "end": 48.18,
+      "word": " support",
+      "probability": 0.99851
+    },
+    {
+      "start": 48.18,
+      "end": 48.4,
+      "word": " groups,",
+      "probability": 0.99809
+    },
+    {
+      "start": 48.7,
+      "end": 48.72,
+      "word": " and",
+      "probability": 0.99855
+    },
+    {
+      "start": 48.72,
+      "end": 48.96,
+      "word": " workshops",
+      "probability": 0.92644
+    },
+    {
+      "start": 48.96,
+      "end": 49.3,
+      "word": " to",
+      "probability": 0.95607
+    },
+    {
+      "start": 49.3,
+      "end": 49.56,
+      "word": " students.",
+      "probability": 0.99648
+    },
+    {
+      "start": 50.18,
+      "end": 50.5,
+      "word": " The",
+      "probability": 0.99555
+    },
+    {
+      "start": 50.5,
+      "end": 50.7,
+      "word": " workshops",
+      "probability": 0.96904
+    },
+    {
+      "start": 50.7,
+      "end": 51.04,
+      "word": " include",
+      "probability": 0.90263
+    },
+    {
+      "start": 51.04,
+      "end": 51.7,
+      "word": " suicide",
+      "probability": 0.8302
+    },
+    {
+      "start": 51.7,
+      "end": 52.08,
+      "word": " prevention",
+      "probability": 0.99902
+    },
+    {
+      "start": 52.08,
+      "end": 52.62,
+      "word": " trainings,",
+      "probability": 0.92681
+    },
+    {
+      "start": 52.98,
+      "end": 53.06,
+      "word": " which",
+      "probability": 0.96923
+    },
+    {
+      "start": 53.06,
+      "end": 53.2,
+      "word": " teach",
+      "probability": 0.55479
+    },
+    {
+      "start": 53.2,
+      "end": 53.5,
+      "word": " students",
+      "probability": 0.99654
+    },
+    {
+      "start": 53.5,
+      "end": 53.7,
+      "word": " how",
+      "probability": 0.99175
+    },
+    {
+      "start": 53.7,
+      "end": 53.78,
+      "word": " to",
+      "probability": 0.99638
+    },
+    {
+      "start": 53.78,
+      "end": 54.14,
+      "word": " identify",
+      "probability": 0.99812
+    },
+    {
+      "start": 54.14,
+      "end": 54.52,
+      "word": " signs,",
+      "probability": 0.99165
+    },
+    {
+      "start": 54.92,
+      "end": 55.1,
+      "word": " suicidal",
+      "probability": 0.97071
+    },
+    {
+      "start": 55.1,
+      "end": 55.72,
+      "word": " ideations",
+      "probability": 0.63232
+    },
+    {
+      "start": 55.72,
+      "end": 55.86,
+      "word": " and",
+      "probability": 0.67299
+    },
+    {
+      "start": 55.86,
+      "end": 56.02,
+      "word": " peers,",
+      "probability": 0.9963
+    },
+    {
+      "start": 56.34,
+      "end": 56.52,
+      "word": " and",
+      "probability": 0.99907
+    },
+    {
+      "start": 56.52,
+      "end": 56.64,
+      "word": " where",
+      "probability": 0.98504
+    },
+    {
+      "start": 56.64,
+      "end": 56.74,
+      "word": " to",
+      "probability": 0.99823
+    },
+    {
+      "start": 56.74,
+      "end": 56.84,
+      "word": " go",
+      "probability": 0.99819
+    },
+    {
+      "start": 56.84,
+      "end": 56.98,
+      "word": " for",
+      "probability": 0.9881
+    },
+    {
+      "start": 56.98,
+      "end": 57.14,
+      "word": " help.",
+      "probability": 0.99165
+    },
+    {
+      "start": 57.14,
+      "end": 58.0,
+      "word": " The",
+      "probability": 0.65912
+    },
+    {
+      "start": 58.0,
+      "end": 58.18,
+      "word": " mental",
+      "probability": 0.52253
+    },
+    {
+      "start": 58.18,
+      "end": 58.38,
+      "word": " health",
+      "probability": 0.98859
+    },
+    {
+      "start": 58.38,
+      "end": 58.72,
+      "word": " initiative",
+      "probability": 0.99119
+    },
+    {
+      "start": 58.72,
+      "end": 58.96,
+      "word": " for",
+      "probability": 0.9782
+    },
+    {
+      "start": 58.96,
+      "end": 59.1,
+      "word": " South",
+      "probability": 0.90884
+    },
+    {
+      "start": 59.1,
+      "end": 59.38,
+      "word": " Asians",
+      "probability": 0.94749
+    },
+    {
+      "start": 59.38,
+      "end": 59.72,
+      "word": " works",
+      "probability": 0.92491
+    },
+    {
+      "start": 59.72,
+      "end": 59.9,
+      "word": " to",
+      "probability": 0.99768
+    },
+    {
+      "start": 59.9,
+      "end": 60.16,
+      "word": " address",
+      "probability": 0.99669
+    },
+    {
+      "start": 60.16,
+      "end": 60.32,
+      "word": " the",
+      "probability": 0.97717
+    },
+    {
+      "start": 60.32,
+      "end": 60.54,
+      "word": " current",
+      "probability": 0.99657
+    },
+    {
+      "start": 60.54,
+      "end": 60.74,
+      "word": " gaps",
+      "probability": 0.99344
+    },
+    {
+      "start": 60.74,
+      "end": 60.9,
+      "word": " in",
+      "probability": 0.99533
+    },
+    {
+      "start": 60.9,
+      "end": 61.14,
+      "word": " research",
+      "probability": 0.99463
+    },
+    {
+      "start": 61.14,
+      "end": 61.38,
+      "word": " for",
+      "probability": 0.99221
+    },
+    {
+      "start": 61.38,
+      "end": 61.54,
+      "word": " South",
+      "probability": 0.956
+    },
+    {
+      "start": 61.54,
+      "end": 61.8,
+      "word": " Asian",
+      "probability": 0.99259
+    },
+    {
+      "start": 61.8,
+      "end": 61.98,
+      "word": " mental",
+      "probability": 0.89393
+    },
+    {
+      "start": 61.98,
+      "end": 62.22,
+      "word": " health",
+      "probability": 0.99636
+    },
+    {
+      "start": 62.22,
+      "end": 62.48,
+      "word": " by",
+      "probability": 0.93995
+    },
+    {
+      "start": 62.48,
+      "end": 62.82,
+      "word": " tailoring",
+      "probability": 0.98186
+    },
+    {
+      "start": 62.82,
+      "end": 62.92,
+      "word": " the",
+      "probability": 0.97929
+    },
+    {
+      "start": 62.92,
+      "end": 63.42,
+      "word": " CMHC",
+      "probability": 0.98157
+    },
+    {
+      "start": 63.42,
+      "end": 63.72,
+      "word": " suicide",
+      "probability": 0.70793
+    },
+    {
+      "start": 63.72,
+      "end": 64.06,
+      "word": " prevention",
+      "probability": 0.99606
+    },
+    {
+      "start": 64.06,
+      "end": 64.42,
+      "word": " training",
+      "probability": 0.99305
+    },
+    {
+      "start": 64.42,
+      "end": 64.64,
+      "word": " to",
+      "probability": 0.96591
+    },
+    {
+      "start": 64.64,
+      "end": 64.76,
+      "word": " something",
+      "probability": 0.83563
+    },
+    {
+      "start": 64.76,
+      "end": 65.02,
+      "word": " more",
+      "probability": 0.99374
+    },
+    {
+      "start": 65.02,
+      "end": 65.52,
+      "word": " digestible",
+      "probability": 0.63102
+    },
+    {
+      "start": 65.52,
+      "end": 65.66,
+      "word": " for",
+      "probability": 0.99118
+    },
+    {
+      "start": 65.66,
+      "end": 65.82,
+      "word": " South",
+      "probability": 0.97556
+    },
+    {
+      "start": 65.82,
+      "end": 66.08,
+      "word": " Asians.",
+      "probability": 0.99279
+    },
+    {
+      "start": 66.36,
+      "end": 66.46,
+      "word": " We",
+      "probability": 0.92728
+    },
+    {
+      "start": 66.46,
+      "end": 66.7,
+      "word": " conducted",
+      "probability": 0.99776
+    },
+    {
+      "start": 66.7,
+      "end": 67.1,
+      "word": " three",
+      "probability": 0.95853
+    },
+    {
+      "start": 67.1,
+      "end": 67.38,
+      "word": " group",
+      "probability": 0.97141
+    },
+    {
+      "start": 67.38,
+      "end": 67.78,
+      "word": " discussions",
+      "probability": 0.99701
+    },
+    {
+      "start": 67.78,
+      "end": 68.14,
+      "word": " to",
+      "probability": 0.99785
+    },
+    {
+      "start": 68.14,
+      "end": 68.24,
+      "word": " get",
+      "probability": 0.99736
+    },
+    {
+      "start": 68.24,
+      "end": 68.36,
+      "word": " the",
+      "probability": 0.66651
+    },
+    {
+      "start": 68.36,
+      "end": 68.66,
+      "word": " perspective",
+      "probability": 0.99584
+    },
+    {
+      "start": 68.66,
+      "end": 69.0,
+      "word": " of",
+      "probability": 0.98443
+    },
+    {
+      "start": 69.0,
+      "end": 69.08,
+      "word": " our",
+      "probability": 0.97247
+    },
+    {
+      "start": 69.08,
+      "end": 69.28,
+      "word": " South",
+      "probability": 0.92837
+    },
+    {
+      "start": 69.28,
+      "end": 69.6,
+      "word": " Asian",
+      "probability": 0.99384
+    },
+    {
+      "start": 69.6,
+      "end": 69.8,
+      "word": " peers",
+      "probability": 0.99762
+    },
+    {
+      "start": 69.8,
+      "end": 70.18,
+      "word": " on",
+      "probability": 0.99362
+    },
+    {
+      "start": 70.18,
+      "end": 70.3,
+      "word": " their",
+      "probability": 0.97142
+    },
+    {
+      "start": 70.3,
+      "end": 70.56,
+      "word": " ability",
+      "probability": 0.99311
+    },
+    {
+      "start": 70.56,
+      "end": 70.82,
+      "word": " to",
+      "probability": 0.99684
+    },
+    {
+      "start": 70.82,
+      "end": 71.08,
+      "word": " tackle",
+      "probability": 0.99899
+    },
+    {
+      "start": 71.08,
+      "end": 71.28,
+      "word": " mental",
+      "probability": 0.99915
+    },
+    {
+      "start": 71.28,
+      "end": 71.6,
+      "word": " health",
+      "probability": 0.9985
+    },
+    {
+      "start": 71.6,
+      "end": 71.92,
+      "word": " issues.",
+      "probability": 0.99866
+    },
+    {
+      "start": 72.38,
+      "end": 72.5,
+      "word": " We",
+      "probability": 0.99437
+    },
+    {
+      "start": 72.5,
+      "end": 72.66,
+      "word": " found",
+      "probability": 0.9949
+    },
+    {
+      "start": 72.66,
+      "end": 72.82,
+      "word": " that",
+      "probability": 0.97645
+    },
+    {
+      "start": 72.82,
+      "end": 72.92,
+      "word": " our",
+      "probability": 0.99557
+    },
+    {
+      "start": 72.92,
+      "end": 73.08,
+      "word": " peers",
+      "probability": 0.99849
+    },
+    {
+      "start": 73.08,
+      "end": 73.44,
+      "word": " didn't",
+      "probability": 0.9962
+    },
+    {
+      "start": 73.44,
+      "end": 73.6,
+      "word": " know",
+      "probability": 0.99749
+    },
+    {
+      "start": 73.6,
+      "end": 73.76,
+      "word": " where",
+      "probability": 0.99738
+    },
+    {
+      "start": 73.76,
+      "end": 73.9,
+      "word": " to",
+      "probability": 0.99924
+    },
+    {
+      "start": 73.9,
+      "end": 74.08,
+      "word": " find",
+      "probability": 0.9928
+    },
+    {
+      "start": 74.08,
+      "end": 74.2,
+      "word": " the",
+      "probability": 0.99521
+    },
+    {
+      "start": 74.2,
+      "end": 74.32,
+      "word": " help",
+      "probability": 0.71932
+    },
+    {
+      "start": 74.32,
+      "end": 74.46,
+      "word": " they",
+      "probability": 0.99561
+    },
+    {
+      "start": 74.46,
+      "end": 74.72,
+      "word": " needed.",
+      "probability": 0.99251
+    },
+    {
+      "start": 75.16,
+      "end": 75.26,
+      "word": " They",
+      "probability": 0.99157
+    },
+    {
+      "start": 75.26,
+      "end": 75.42,
+      "word": " also",
+      "probability": 0.99913
+    },
+    {
+      "start": 75.42,
+      "end": 75.74,
+      "word": " encountered",
+      "probability": 0.9948
+    },
+    {
+      "start": 75.74,
+      "end": 76.24,
+      "word": " unique",
+      "probability": 0.99745
+    },
+    {
+      "start": 76.24,
+      "end": 76.62,
+      "word": " issues",
+      "probability": 0.99808
+    },
+    {
+      "start": 76.62,
+      "end": 76.8,
+      "word": " with",
+      "probability": 0.99843
+    },
+    {
+      "start": 76.8,
+      "end": 76.98,
+      "word": " family",
+      "probability": 0.84391
+    },
+    {
+      "start": 76.98,
+      "end": 77.3,
+      "word": " dynamics,",
+      "probability": 0.99679
+    },
+    {
+      "start": 77.72,
+      "end": 77.82,
+      "word": " public",
+      "probability": 0.99785
+    },
+    {
+      "start": 77.82,
+      "end": 78.12,
+      "word": " perceptions",
+      "probability": 0.99731
+    },
+    {
+      "start": 78.12,
+      "end": 78.84,
+      "word": " and",
+      "probability": 0.51753
+    },
+    {
+      "start": 78.84,
+      "end": 79.1,
+      "word": " stigma",
+      "probability": 0.97256
+    },
+    {
+      "start": 79.1,
+      "end": 79.38,
+      "word": " within",
+      "probability": 0.99803
+    },
+    {
+      "start": 79.38,
+      "end": 79.58,
+      "word": " their",
+      "probability": 0.9903
+    },
+    {
+      "start": 79.58,
+      "end": 79.76,
+      "word": " community.",
+      "probability": 0.98497
+    },
+    {
+      "start": 80.58,
+      "end": 80.72,
+      "word": " We",
+      "probability": 0.99095
+    },
+    {
+      "start": 80.72,
+      "end": 80.9,
+      "word": " then",
+      "probability": 0.99848
+    },
+    {
+      "start": 80.9,
+      "end": 81.26,
+      "word": " interviewed",
+      "probability": 0.99361
+    },
+    {
+      "start": 81.26,
+      "end": 81.68,
+      "word": " eight",
+      "probability": 0.96088
+    },
+    {
+      "start": 81.68,
+      "end": 82.02,
+      "word": " South",
+      "probability": 0.94378
+    },
+    {
+      "start": 82.02,
+      "end": 82.26,
+      "word": " Asian",
+      "probability": 0.99271
+    },
+    {
+      "start": 82.26,
+      "end": 82.56,
+      "word": " mental",
+      "probability": 0.9811
+    },
+    {
+      "start": 82.56,
+      "end": 82.78,
+      "word": " health",
+      "probability": 0.7906
+    },
+    {
+      "start": 82.78,
+      "end": 82.94,
+      "word": " care",
+      "probability": 0.89494
+    },
+    {
+      "start": 82.94,
+      "end": 83.38,
+      "word": " providers",
+      "probability": 0.99922
+    },
+    {
+      "start": 83.38,
+      "end": 83.98,
+      "word": " to",
+      "probability": 0.98757
+    },
+    {
+      "start": 83.98,
+      "end": 84.08,
+      "word": " get",
+      "probability": 0.99874
+    },
+    {
+      "start": 84.08,
+      "end": 84.24,
+      "word": " their",
+      "probability": 0.99736
+    },
+    {
+      "start": 84.24,
+      "end": 84.6,
+      "word": " professional",
+      "probability": 0.99515
+    },
+    {
+      "start": 84.6,
+      "end": 85.02,
+      "word": " insight.",
+      "probability": 0.98821
+    },
+    {
+      "start": 85.02,
+      "end": 85.22,
+      "word": " night.",
+      "probability": 0.03621
+    },
+    {
+      "start": 85.56,
+      "end": 85.74,
+      "word": " These",
+      "probability": 0.9596
+    },
+    {
+      "start": 85.74,
+      "end": 86.06,
+      "word": " providers",
+      "probability": 0.97059
+    },
+    {
+      "start": 86.06,
+      "end": 86.54,
+      "word": " notice",
+      "probability": 0.67222
+    },
+    {
+      "start": 86.54,
+      "end": 86.86,
+      "word": " that",
+      "probability": 0.89459
+    },
+    {
+      "start": 86.86,
+      "end": 87.02,
+      "word": " South",
+      "probability": 0.80237
+    },
+    {
+      "start": 87.02,
+      "end": 87.4,
+      "word": " Asians",
+      "probability": 0.99223
+    },
+    {
+      "start": 87.4,
+      "end": 87.9,
+      "word": " hesitate",
+      "probability": 0.95915
+    },
+    {
+      "start": 87.9,
+      "end": 88.24,
+      "word": " to",
+      "probability": 0.9966
+    },
+    {
+      "start": 88.24,
+      "end": 88.46,
+      "word": " share",
+      "probability": 0.99643
+    },
+    {
+      "start": 88.46,
+      "end": 88.64,
+      "word": " mental",
+      "probability": 0.99166
+    },
+    {
+      "start": 88.64,
+      "end": 88.86,
+      "word": " health",
+      "probability": 0.99785
+    },
+    {
+      "start": 88.86,
+      "end": 89.52,
+      "word": " experiences,",
+      "probability": 0.98128
+    },
+    {
+      "start": 89.96,
+      "end": 90.32,
+      "word": " discouraging",
+      "probability": 0.9894
+    },
+    {
+      "start": 90.32,
+      "end": 90.68,
+      "word": " mental",
+      "probability": 0.99881
+    },
+    {
+      "start": 90.68,
+      "end": 90.92,
+      "word": " health",
+      "probability": 0.99535
+    },
+    {
+      "start": 90.92,
+      "end": 91.32,
+      "word": " conversations,",
+      "probability": 0.99266
+    },
+    {
+      "start": 91.32,
+      "end": 91.68,
+      "word": " and",
+      "probability": 0.86864
+    },
+    {
+      "start": 91.68,
+      "end": 92.24,
+      "word": " solidifying",
+      "probability": 0.93416
+    },
+    {
+      "start": 92.24,
+      "end": 92.4,
+      "word": " our",
+      "probability": 0.48412
+    },
+    {
+      "start": 92.4,
+      "end": 92.7,
+      "word": " previous",
+      "probability": 0.99498
+    },
+    {
+      "start": 92.7,
+      "end": 93.0,
+      "word": " understanding.",
+      "probability": 0.98349
+    },
+    {
+      "start": 93.88,
+      "end": 94.4,
+      "word": " Standard",
+      "probability": 0.17977
+    },
+    {
+      "start": 94.4,
+      "end": 94.92,
+      "word": " trainings",
+      "probability": 0.92329
+    },
+    {
+      "start": 94.92,
+      "end": 95.08,
+      "word": " often",
+      "probability": 0.99239
+    },
+    {
+      "start": 95.08,
+      "end": 95.5,
+      "word": " overlook",
+      "probability": 0.96818
+    },
+    {
+      "start": 95.5,
+      "end": 96.08,
+      "word": " cultural",
+      "probability": 0.98654
+    },
+    {
+      "start": 96.08,
+      "end": 96.52,
+      "word": " barriers,",
+      "probability": 0.99946
+    },
+    {
+      "start": 96.64,
+      "end": 97.1,
+      "word": " which",
+      "probability": 0.99754
+    },
+    {
+      "start": 97.1,
+      "end": 97.26,
+      "word": " can",
+      "probability": 0.902
+    },
+    {
+      "start": 97.26,
+      "end": 97.56,
+      "word": " hinder",
+      "probability": 0.99942
+    },
+    {
+      "start": 97.56,
+      "end": 97.8,
+      "word": " South",
+      "probability": 0.9634
+    },
+    {
+      "start": 97.8,
+      "end": 98.18,
+      "word": " Asian",
+      "probability": 0.99204
+    },
+    {
+      "start": 98.18,
+      "end": 98.38,
+      "word": " mental",
+      "probability": 0.98884
+    },
+    {
+      "start": 98.38,
+      "end": 98.74,
+      "word": " health",
+      "probability": 0.99459
+    },
+    {
+      "start": 98.74,
+      "end": 98.98,
+      "word": " improvement",
+      "probability": 0.61522
+    },
+    {
+      "start": 98.98,
+      "end": 99.78,
+      "word": " significantly.",
+      "probability": 0.99501
+    },
+    {
+      "start": 100.36,
+      "end": 100.42,
+      "word": " Our",
+      "probability": 0.99017
+    },
+    {
+      "start": 100.42,
+      "end": 100.72,
+      "word": " research",
+      "probability": 0.95255
+    },
+    {
+      "start": 100.72,
+      "end": 101.12,
+      "word": " highlights",
+      "probability": 0.99929
+    },
+    {
+      "start": 101.12,
+      "end": 101.38,
+      "word": " the",
+      "probability": 0.99325
+    },
+    {
+      "start": 101.38,
+      "end": 101.86,
+      "word": " effectiveness",
+      "probability": 0.99947
+    },
+    {
+      "start": 101.86,
+      "end": 102.12,
+      "word": " of",
+      "probability": 0.99774
+    },
+    {
+      "start": 102.12,
+      "end": 102.32,
+      "word": " tailored",
+      "probability": 0.99159
+    },
+    {
+      "start": 102.32,
+      "end": 102.68,
+      "word": " models",
+      "probability": 0.98041
+    },
+    {
+      "start": 102.68,
+      "end": 103.04,
+      "word": " so",
+      "probability": 0.43772
+    },
+    {
+      "start": 103.04,
+      "end": 103.14,
+      "word": " we",
+      "probability": 0.99088
+    },
+    {
+      "start": 103.14,
+      "end": 103.34,
+      "word": " plan",
+      "probability": 0.997
+    },
+    {
+      "start": 103.34,
+      "end": 103.54,
+      "word": " to",
+      "probability": 0.9978
+    },
+    {
+      "start": 103.54,
+      "end": 103.86,
+      "word": " integrate",
+      "probability": 0.99573
+    },
+    {
+      "start": 103.86,
+      "end": 104.02,
+      "word": " our",
+      "probability": 0.99807
+    },
+    {
+      "start": 104.02,
+      "end": 104.38,
+      "word": " findings",
+      "probability": 0.99861
+    },
+    {
+      "start": 104.38,
+      "end": 104.8,
+      "word": " into",
+      "probability": 0.92432
+    },
+    {
+      "start": 104.8,
+      "end": 104.92,
+      "word": " the",
+      "probability": 0.98777
+    },
+    {
+      "start": 104.92,
+      "end": 105.48,
+      "word": " CMHC",
+      "probability": 0.98657
+    },
+    {
+      "start": 105.48,
+      "end": 105.86,
+      "word": " suicide",
+      "probability": 0.69632
+    },
+    {
+      "start": 105.86,
+      "end": 106.24,
+      "word": " prevention",
+      "probability": 0.99949
+    },
+    {
+      "start": 106.24,
+      "end": 106.8,
+      "word": " training.",
+      "probability": 0.98569
+    },
+    {
+      "start": 107.16,
+      "end": 107.5,
+      "word": " Ultimately,",
+      "probability": 0.98502
+    },
+    {
+      "start": 107.66,
+      "end": 107.88,
+      "word": " we",
+      "probability": 0.99805
+    },
+    {
+      "start": 107.88,
+      "end": 108.04,
+      "word": " aim",
+      "probability": 0.99802
+    },
+    {
+      "start": 108.04,
+      "end": 108.16,
+      "word": " to",
+      "probability": 0.99953
+    },
+    {
+      "start": 108.16,
+      "end": 108.42,
+      "word": " promote",
+      "probability": 0.99964
+    },
+    {
+      "start": 108.42,
+      "end": 108.58,
+      "word": " the",
+      "probability": 0.99817
+    },
+    {
+      "start": 108.58,
+      "end": 108.88,
+      "word": " creation",
+      "probability": 0.99627
+    },
+    {
+      "start": 108.88,
+      "end": 109.12,
+      "word": " of",
+      "probability": 0.99535
+    },
+    {
+      "start": 109.12,
+      "end": 109.28,
+      "word": " more",
+      "probability": 0.99701
+    },
+    {
+      "start": 109.28,
+      "end": 109.52,
+      "word": " South",
+      "probability": 0.96248
+    },
+    {
+      "start": 109.52,
+      "end": 109.84,
+      "word": " Asian",
+      "probability": 0.94615
+    },
+    {
+      "start": 109.84,
+      "end": 110.1,
+      "word": "-specific",
+      "probability": 0.74648
+    },
+    {
+      "start": 110.1,
+      "end": 110.64,
+      "word": " mental",
+      "probability": 0.99786
+    },
+    {
+      "start": 110.64,
+      "end": 115.0,
+      "word": " health",
+      "probability": 0.99625
+    },
+    {
+      "start": 115.0,
+      "end": 115.66,
+      "word": " competency,",
+      "probability": 0.62271
+    },
+    {
+      "start": 115.9,
+      "end": 116.12,
+      "word": " being",
+      "probability": 0.9955
+    },
+    {
+      "start": 116.12,
+      "end": 116.42,
+      "word": " able",
+      "probability": 0.99906
+    },
+    {
+      "start": 116.42,
+      "end": 116.56,
+      "word": " to",
+      "probability": 0.99909
+    },
+    {
+      "start": 116.56,
+      "end": 116.76,
+      "word": " feel",
+      "probability": 0.99758
+    },
+    {
+      "start": 116.76,
+      "end": 117.08,
+      "word": " understood,",
+      "probability": 0.98318
+    },
+    {
+      "start": 117.58,
+      "end": 117.76,
+      "word": " being",
+      "probability": 0.98718
+    },
+    {
+      "start": 117.76,
+      "end": 118.08,
+      "word": " able",
+      "probability": 0.99898
+    },
+    {
+      "start": 118.08,
+      "end": 118.22,
+      "word": " to",
+      "probability": 0.99847
+    },
+    {
+      "start": 118.22,
+      "end": 118.46,
+      "word": " feel",
+      "probability": 0.99903
+    },
+    {
+      "start": 118.46,
+      "end": 118.8,
+      "word": " heard.",
+      "probability": 0.99494
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 2.08,
+      "text": " Mental health isn't a thing for us."
+    },
+    {
+      "start": 3.0,
+      "end": 5.48,
+      "text": " One time I told my dad I was feeling sad"
+    },
+    {
+      "start": 6.32,
+      "end": 8.38,
+      "text": " and he was like drink water and pray."
+    },
+    {
+      "start": 10.62,
+      "end": 12.78,
+      "text": " But how far can water really take you?"
+    },
+    {
+      "start": 13.54,
+      "end": 15.74,
+      "text": " We are currently living in a mental health crisis."
+    },
+    {
+      "start": 16.48,
+      "end": 18.0,
+      "text": " A staggering number of college students"
+    },
+    {
+      "start": 18.0,
+      "end": 20.42,
+      "text": " report feelings of depression, eating disorders,"
+    },
+    {
+      "start": 20.74,
+      "end": 23.18,
+      "text": " suicidal ideation, and substance abuse disorders,"
+    },
+    {
+      "start": 23.64,
+      "end": 24.56,
+      "text": " highlighting its prevalence."
+    },
+    {
+      "start": 25.4,
+      "end": 26.18,
+      "text": " Within the Asian community,"
+    },
+    {
+      "start": 26.68,
+      "end": 28.34,
+      "text": " the use of existing mental health resources"
+    },
+    {
+      "start": 28.34,
+      "end": 30.22,
+      "text": " is much lower than other populations."
+    },
+    {
+      "start": 30.94,
+      "end": 35.64,
+      "text": " While there is very little existing research on South Asian mental health, studies show"
+    },
+    {
+      "start": 35.64,
+      "end": 41.02,
+      "text": " that 30% of South Asian teens need mental health support, but only 8% seek out counseling."
+    },
+    {
+      "start": 41.92,
+      "end": 45.52,
+      "text": " We began our work at the Counseling and Mental Health Center, or CMHC, here at UT."
+    },
+    {
+      "start": 46.18,
+      "end": 49.56,
+      "text": " CMHC provides individual counseling, support groups, and workshops to students."
+    },
+    {
+      "start": 50.18,
+      "end": 54.52,
+      "text": " The workshops include suicide prevention trainings, which teach students how to identify signs,"
+    },
+    {
+      "start": 54.92,
+      "end": 57.14,
+      "text": " suicidal ideations and peers, and where to go for help."
+    },
+    {
+      "start": 57.14,
+      "end": 61.14,
+      "text": " The mental health initiative for South Asians works to address the current gaps in research"
+    },
+    {
+      "start": 61.14,
+      "end": 64.76,
+      "text": " for South Asian mental health by tailoring the CMHC suicide prevention training to something"
+    },
+    {
+      "start": 64.76,
+      "end": 66.08,
+      "text": " more digestible for South Asians."
+    },
+    {
+      "start": 66.36,
+      "end": 70.18,
+      "text": " We conducted three group discussions to get the perspective of our South Asian peers on"
+    },
+    {
+      "start": 70.18,
+      "end": 71.92,
+      "text": " their ability to tackle mental health issues."
+    },
+    {
+      "start": 72.38,
+      "end": 74.72,
+      "text": " We found that our peers didn't know where to find the help they needed."
+    },
+    {
+      "start": 75.16,
+      "end": 79.38,
+      "text": " They also encountered unique issues with family dynamics, public perceptions and stigma within"
+    },
+    {
+      "start": 79.38,
+      "end": 79.76,
+      "text": " their community."
+    },
+    {
+      "start": 80.58,
+      "end": 84.6,
+      "text": " We then interviewed eight South Asian mental health care providers to get their professional"
+    },
+    {
+      "start": 84.6,
+      "end": 85.02,
+      "text": " insight."
+    },
+    {
+      "start": 85.02,
+      "end": 89.52,
+      "text": " night. These providers notice that South Asians hesitate to share mental health experiences,"
+    },
+    {
+      "start": 89.96,
+      "end": 93.0,
+      "text": " discouraging mental health conversations, and solidifying our previous understanding."
+    },
+    {
+      "start": 93.88,
+      "end": 98.38,
+      "text": " Standard trainings often overlook cultural barriers, which can hinder South Asian mental"
+    },
+    {
+      "start": 98.38,
+      "end": 102.68,
+      "text": " health improvement significantly. Our research highlights the effectiveness of tailored models"
+    },
+    {
+      "start": 102.68,
+      "end": 107.5,
+      "text": " so we plan to integrate our findings into the CMHC suicide prevention training. Ultimately,"
+    },
+    {
+      "start": 107.66,
+      "end": 115.0,
+      "text": " we aim to promote the creation of more South Asian-specific mental health resources."
+    },
+    {
+      "start": 115.0,
+      "end": 118.8,
+      "text": " competency, being able to feel understood, being able to feel heard."
+    }
+  ],
+  "created_at": "2026-12-07T13:24:52.652198+08:00"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "V60",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "诉诸共享知识",
+      "quote": "A restaurant is only as good as its bathroom. The adage is alive and well in today's ever more customer focused world.",
+      "occurrence": 0,
+      "reason": "明言谚语以诉诸共同接受的餐厅评价认识。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we find dirty sinks, empty towel racks, and trash in the restaurants across the U.S.",
+      "occurrence": 0,
+      "reason": "we邀请听众共认常见卫生经历。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "My solution?",
+      "occurrence": 0,
+      "reason": "用省略式设问引出方案。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "placing your hands inside and letting water and soap just clean your hands",
+      "occurrence": 0,
+      "reason": "your将听众代入使用过程。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "drying with an air jet similar to Dyson's Airblade technology.",
+      "occurrence": 0,
+      "reason": "借熟悉的戴森气流技术解释烘干。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "附带评论",
+      "quote": "It's not every day someone innovates the bathroom.",
+      "occurrence": 0,
+      "reason": "临近结尾的评价可能仍推进创新卖点而非暂离内容经营关系，保留旁语候选。",
+      "uncertain": true
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "保留候选并标不确定：临近结尾的评价可能仍推进创新卖点而非暂离内容经营关系，保留旁语候选。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

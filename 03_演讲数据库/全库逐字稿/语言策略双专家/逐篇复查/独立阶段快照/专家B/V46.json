@@ -1,0 +1,21 @@
+{
+  "id": "V46",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "So instead of helping students read more, case master will help them remember more.",
+      "occurrence": 0,
+      "reason": "将主动回忆的价值重述为记住更多而非多读。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "重读全文；read more/remember more明确重述前段主动回忆目标，保留；MVP不释义不自动定义。"
+  }
+}

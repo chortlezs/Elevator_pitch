@@ -1,0 +1,40 @@
+{
+  "id": "V48",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "commonly consumed foods such as maize and wheat flour",
+      "occurrence": 0,
+      "reason": "以玉米小麦粉例证常用食物。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "These inequalities include expectation by middlemen and lack of a constant market for their produce.",
+      "occurrence": 0,
+      "reason": "以中间商及市场不稳说明不平等，expectation疑exploitation。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "Cassava is a cloud resistant crop and can grow in any weather condition and can and it's very easy to farm.",
+      "occurrence": 0,
+      "reason": "解释木薯作物特点，cloud疑drought。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "向听众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

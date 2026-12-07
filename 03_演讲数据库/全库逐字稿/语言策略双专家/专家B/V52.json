@@ -1,0 +1,32 @@
+{
+  "id": "V52",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "You may wonder what Parkas is.",
+      "occurrence": 0,
+      "reason": "模拟听众询问项目所指。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "You may wonder what Parkas is.",
+      "occurrence": 0,
+      "reason": "you直接面向观众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "This is a movable clinic that is designed to deliver health care services",
+      "occurrence": 0,
+      "reason": "回答项目所指为流动诊所。",
+      "uncertain": false
+    }
+  ],
+  "notes": "医疗术语与受益群体ASR失真，未补写。"
+}

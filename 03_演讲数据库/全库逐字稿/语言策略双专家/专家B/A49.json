@@ -1,0 +1,16 @@
+{
+  "id": "A49",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "thank you",
+      "occurrence": 0,
+      "reason": "you向听众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": "诗歌转舞蹈是研究对象，不因跨艺术转化就自动编码类比；结果主题列表不是额外举例。"
+}

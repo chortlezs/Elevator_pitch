@@ -1,0 +1,148 @@
+WEBVTT
+
+00:00:04.640 --> 00:00:09.120
+magnets they are complicated but vital
+
+00:00:06.960 --> 00:00:11.280
+part of physics and the modern world
+
+00:00:09.120 --> 00:00:13.599
+we use magnets for nearly all stable
+
+00:00:11.280 --> 00:00:15.679
+computer storage so understanding how
+
+00:00:13.599 --> 00:00:17.199
+they work is critical
+
+00:00:15.679 --> 00:00:19.199
+not all materials behave the same
+
+00:00:17.199 --> 00:00:21.359
+magnetically and this is because of
+
+00:00:19.199 --> 00:00:22.960
+certain values intrinsic to them
+
+00:00:21.359 --> 00:00:25.039
+materials have all sorts of values that
+
+00:00:22.960 --> 00:00:27.279
+determine how they behave physically for
+
+00:00:25.039 --> 00:00:29.039
+example density if the density of a
+
+00:00:27.279 --> 00:00:31.760
+material is greater than that of water
+
+00:00:29.039 --> 00:00:33.040
+it will sink in the same way materials
+
+00:00:31.760 --> 00:00:35.120
+have values that determine how they
+
+00:00:33.040 --> 00:00:37.120
+behave magnetically
+
+00:00:35.120 --> 00:00:38.960
+as you might guess scientists really
+
+00:00:37.120 --> 00:00:40.559
+want to know those magnetic values for
+
+00:00:38.960 --> 00:00:42.480
+all kinds of materials
+
+00:00:40.559 --> 00:00:45.120
+but right now it's very hard to
+
+00:00:42.480 --> 00:00:47.840
+accurately determine them however it is
+
+00:00:45.120 --> 00:00:50.879
+relatively easy to simulate a material
+
+00:00:47.840 --> 00:00:52.719
+if we randomly generate magnetic values
+
+00:00:50.879 --> 00:00:54.320
+for it
+
+00:00:52.719 --> 00:00:55.920
+because no two materials with different
+
+00:00:54.320 --> 00:00:58.320
+magnetic values should behave
+
+00:00:55.920 --> 00:01:00.800
+identically in theory the behavior of a
+
+00:00:58.320 --> 00:01:02.800
+material is uniquely dependent on and
+
+00:01:00.800 --> 00:01:04.320
+contains information about its magnetic
+
+00:01:02.800 --> 00:01:06.799
+values
+
+00:01:04.320 --> 00:01:09.280
+the way we can observe a material's
+
+00:01:06.799 --> 00:01:12.000
+behavior reproducibly is by putting it
+
+00:01:09.280 --> 00:01:13.920
+in the field of a giant magnet
+
+00:01:12.000 --> 00:01:16.479
+as we change the strength of that
+
+00:01:13.920 --> 00:01:18.799
+magnetic field it's in we can track how
+
+00:01:16.479 --> 00:01:22.240
+the material behaves
+
+00:01:18.799 --> 00:01:23.920
+and get a fingerprint of the material
+
+00:01:22.240 --> 00:01:26.320
+we're hopeful that if we simulate
+
+00:01:23.920 --> 00:01:28.799
+thousands of materials we can feed the
+
+00:01:26.320 --> 00:01:30.880
+randomly generated values
+
+00:01:28.799 --> 00:01:33.119
+and the fingerprint image
+
+00:01:30.880 --> 00:01:35.040
+of each material into a computer and use
+
+00:01:33.119 --> 00:01:37.280
+artificial intelligence to train it to
+
+00:01:35.040 --> 00:01:39.119
+predict the values of the material just
+
+00:01:37.280 --> 00:01:41.119
+from the fingerprint image even if it's
+
+00:01:39.119 --> 00:01:43.439
+never seen it before
+
+00:01:41.119 --> 00:01:44.960
+if training the ai goes well more
+
+00:01:43.439 --> 00:01:47.439
+research can be done to improve the
+
+00:01:44.960 --> 00:01:50.079
+accuracy of the computer's prediction
+
+00:01:47.439 --> 00:01:50.079
+thank you

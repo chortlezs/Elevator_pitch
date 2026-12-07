@@ -1,0 +1,56 @@
+{
+  "id": "A30",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "but how far can water really take you",
+      "occurrence": 0,
+      "reason": "借反问质疑喝水建议能否处理心理困扰。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "but how far can water really take you",
+      "occurrence": 0,
+      "reason": "you把问题指向听众可能经历。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we are currently living in a mental health crisis",
+      "occurrence": 0,
+      "reason": "we将听众纳入共同心理健康情境。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "the counseling and Mental Health Center or cmhc here at UT",
+      "occurrence": 0,
+      "reason": "给出中心名称与缩写。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "the workshops include Su Suicide Prevention trainings",
+      "occurrence": 0,
+      "reason": "以自杀预防培训说明工作坊。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "cultural competency being able to feel understood being able to feel heard",
+      "occurrence": 0,
+      "reason": "引述中释义文化胜任力，句意需结合音频。",
+      "uncertain": true
+    }
+  ],
+  "notes": "父亲饮水祈祷话语属于引述，非当前讲者对听众指令；核心家庭故事不算附带评论。"
+}

@@ -1,0 +1,359 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=GkWDVjfesBw",
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.88,
+      "end": 4.48,
+      "text": "Welcome to Vet Science, where the future"
+    },
+    {
+      "start": 2.56,
+      "end": 5.92,
+      "text": "of veterary education begins. Our"
+    },
+    {
+      "start": 4.48,
+      "end": 7.68,
+      "text": "mission is to revolutionize the way"
+    },
+    {
+      "start": 5.92,
+      "end": 9.519,
+      "text": "veterary students learn, practice, and"
+    },
+    {
+      "start": 7.68,
+      "end": 11.44,
+      "text": "excel in their field. We are developing"
+    },
+    {
+      "start": 9.519,
+      "end": 13.28,
+      "text": "a realistic virtual simulation platform"
+    },
+    {
+      "start": 11.44,
+      "end": 14.639,
+      "text": "for anesthesia management training in"
+    },
+    {
+      "start": 13.28,
+      "end": 17.039,
+      "text": "which students can put their skills to"
+    },
+    {
+      "start": 14.639,
+      "end": 19.52,
+      "text": "the test in a wide range of scenarios."
+    },
+    {
+      "start": 17.039,
+      "end": 21.439,
+      "text": "Traditionally, students rely on lectures"
+    },
+    {
+      "start": 19.52,
+      "end": 23.199,
+      "text": "and limited hands-on experience to"
+    },
+    {
+      "start": 21.439,
+      "end": 24.96,
+      "text": "develop their anesthesia skill set prior"
+    },
+    {
+      "start": 23.199,
+      "end": 26.32,
+      "text": "to going into their first surgeries,"
+    },
+    {
+      "start": 24.96,
+      "end": 27.76,
+      "text": "which results in them developing the"
+    },
+    {
+      "start": 26.32,
+      "end": 29.599,
+      "text": "majority of their basic skills on the"
+    },
+    {
+      "start": 27.76,
+      "end": 31.84,
+      "text": "job during live surgeries with the"
+    },
+    {
+      "start": 29.599,
+      "end": 33.52,
+      "text": "guidance of their faculty members. Our"
+    },
+    {
+      "start": 31.84,
+      "end": 35.52,
+      "text": "virtual simulations allow students to"
+    },
+    {
+      "start": 33.52,
+      "end": 37.52,
+      "text": "gain invaluable practice and reassurance"
+    },
+    {
+      "start": 35.52,
+      "end": 39.6,
+      "text": "anytime, anywhere, without the need for"
+    },
+    {
+      "start": 37.52,
+      "end": 41.04,
+      "text": "specialized equipment. Although hands-on"
+    },
+    {
+      "start": 39.6,
+      "end": 42.64,
+      "text": "experience with live animals will always"
+    },
+    {
+      "start": 41.04,
+      "end": 44.0,
+      "text": "be crucial, it is essential that"
+    },
+    {
+      "start": 42.64,
+      "end": 45.6,
+      "text": "students feel prepared to handle the"
+    },
+    {
+      "start": 44.0,
+      "end": 47.36,
+      "text": "most common situations that may arise"
+    },
+    {
+      "start": 45.6,
+      "end": 49.52,
+      "text": "during their procedures before working"
+    },
+    {
+      "start": 47.36,
+      "end": 51.2,
+      "text": "with live animals. Universities or"
+    },
+    {
+      "start": 49.52,
+      "end": 53.12,
+      "text": "practices who purchase a subscription to"
+    },
+    {
+      "start": 51.2,
+      "end": 54.8,
+      "text": "vet scientia will provide access to"
+    },
+    {
+      "start": 53.12,
+      "end": 56.719,
+      "text": "their anesthesia faculty members or"
+    },
+    {
+      "start": 54.8,
+      "end": 58.64,
+      "text": "practice managers who will then assign"
+    },
+    {
+      "start": 56.719,
+      "end": 60.239,
+      "text": "cases to their students or staff."
+    },
+    {
+      "start": 58.64,
+      "end": 61.68,
+      "text": "Teachers will be able to view a report"
+    },
+    {
+      "start": 60.239,
+      "end": 64.559,
+      "text": "of the students performance in the"
+    },
+    {
+      "start": 61.68,
+      "end": 66.56,
+      "text": "recorded simulations. Within each class,"
+    },
+    {
+      "start": 64.559,
+      "end": 67.92,
+      "text": "students will see all the cases that"
+    },
+    {
+      "start": 66.56,
+      "end": 70.0,
+      "text": "have been assigned by that specific"
+    },
+    {
+      "start": 67.92,
+      "end": 71.84,
+      "text": "professor. Demo cases will be available"
+    },
+    {
+      "start": 70.0,
+      "end": 73.52,
+      "text": "to help orient students to the program"
+    },
+    {
+      "start": 71.84,
+      "end": 75.04,
+      "text": "and to provide an open environment for"
+    },
+    {
+      "start": 73.52,
+      "end": 77.759,
+      "text": "practice prior to completing the"
+    },
+    {
+      "start": 75.04,
+      "end": 79.92,
+      "text": "recorded cases. Upon opening the"
+    },
+    {
+      "start": 77.759,
+      "end": 81.68,
+      "text": "simulation, the user enters into the"
+    },
+    {
+      "start": 79.92,
+      "end": 83.68,
+      "text": "operating room where they can visualize"
+    },
+    {
+      "start": 81.68,
+      "end": 85.759,
+      "text": "their patient and anesthetic machine and"
+    },
+    {
+      "start": 83.68,
+      "end": 87.36,
+      "text": "a drug cabinet. When the student clicks"
+    },
+    {
+      "start": 85.759,
+      "end": 88.88,
+      "text": "on the patient, they are able to see the"
+    },
+    {
+      "start": 87.36,
+      "end": 90.64,
+      "text": "patient's vital signs and will be able"
+    },
+    {
+      "start": 88.88,
+      "end": 92.799,
+      "text": "to assess the patient's eye position and"
+    },
+    {
+      "start": 90.64,
+      "end": 95.04,
+      "text": "mucous membranes to assess the adequacy"
+    },
+    {
+      "start": 92.799,
+      "end": 96.56,
+      "text": "of the anesthetic plane. As in real"
+    },
+    {
+      "start": 95.04,
+      "end": 98.32,
+      "text": "life, the patients parameters will be"
+    },
+    {
+      "start": 96.56,
+      "end": 100.0,
+      "text": "visible on the anesthetic monitor and"
+    },
+    {
+      "start": 98.32,
+      "end": 102.159,
+      "text": "will be changing constantly based on the"
+    },
+    {
+      "start": 100.0,
+      "end": 103.6,
+      "text": "choices made by the user. Dials can be"
+    },
+    {
+      "start": 102.159,
+      "end": 105.52,
+      "text": "turned on the anesthetic machine to"
+    },
+    {
+      "start": 103.6,
+      "end": 107.6,
+      "text": "adjust the oxygen and gas anesthetic"
+    },
+    {
+      "start": 105.52,
+      "end": 109.28,
+      "text": "levels. Clicking on a specific drug in"
+    },
+    {
+      "start": 107.6,
+      "end": 110.88,
+      "text": "the drug cabinet allows the user to see"
+    },
+    {
+      "start": 109.28,
+      "end": 112.799,
+      "text": "a description and to administer it to"
+    },
+    {
+      "start": 110.88,
+      "end": 114.399,
+      "text": "the patient. Upon completion of the"
+    },
+    {
+      "start": 112.799,
+      "end": 115.92,
+      "text": "simulation, the user will receive a"
+    },
+    {
+      "start": 114.399,
+      "end": 117.92,
+      "text": "report that shows each parameter's"
+    },
+    {
+      "start": 115.92,
+      "end": 119.439,
+      "text": "trends over the course of the procedure."
+    },
+    {
+      "start": 117.92,
+      "end": 121.439,
+      "text": "By providing a safe, realistic"
+    },
+    {
+      "start": 119.439,
+      "end": 123.04,
+      "text": "environment, we empower students to"
+    },
+    {
+      "start": 121.439,
+      "end": 126.52,
+      "text": "excel and elevate the standard of"
+    },
+    {
+      "start": 123.04,
+      "end": 126.52,
+      "text": "veterary care."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=GkWDVjfesBw",
+  "caption_type": "自动字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:45.700295+08:00",
+  "source_page": "https://www.youtube.com/watch?v=GkWDVjfesBw",
+  "video_metadata": {
+    "title": "2025 Vet Scientia Video Pitch",
+    "author": "Morgan Lunn",
+    "lengthSeconds": "126",
+    "videoId": "GkWDVjfesBw"
+  }
+}

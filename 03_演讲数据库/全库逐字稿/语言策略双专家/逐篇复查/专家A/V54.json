@@ -1,0 +1,27 @@
+{
+  "id": "V54",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "This way we provide a wider variety of fresher ingredients more affordably and more conveniently.",
+      "occurrence": 0,
+      "reason": "交叉复核采纳：将供应方式概括为更鲜/便宜/便利，含收益新信息，重述边界需复核。",
+      "uncertain": true
+    }
+  ],
+  "notes": "主要为具体问题、供应模式和发展计划；个人观察直接支撑项目，不当旁语，也未硬将配餐清单认作code gloss。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "V54：复读本篇与B独立结果后，参考B并复核全文后补重述候选：This way we provide a wider variety of fresher ingredients m（不确定）。仍有1处依角色、字幕或分类边界待确认。",
+    "changes": [
+      "参考B并复核全文后补重述候选：This way we provide a wider variety of fresher ingredients m（不确定）"
+    ]
+  }
+}

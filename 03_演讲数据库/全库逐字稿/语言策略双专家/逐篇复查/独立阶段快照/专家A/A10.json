@@ -1,0 +1,21 @@
+{
+  "id": "A10",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "high impact challenges like Chronic Low Back Pain",
+      "occurrence": 0,
+      "reason": "以慢性腰痛举例说明高影响挑战。",
+      "uncertain": false
+    }
+  ],
+  "notes": "we/our为研究团队；重复句为字幕重复，未标重述。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

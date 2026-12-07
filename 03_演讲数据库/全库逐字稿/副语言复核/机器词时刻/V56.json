@@ -1,0 +1,1174 @@
+{
+  "video_id": "V56",
+  "audio_sha256": "614e1516078a54cadaded4406ada014d603d7426e5ea4c52d986ef29d9408ea1",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 4.88,
+      "end": 5.3,
+      "word": " It",
+      "probability": 0.63182
+    },
+    {
+      "start": 5.3,
+      "end": 5.36,
+      "word": " was",
+      "probability": 0.96485
+    },
+    {
+      "start": 5.36,
+      "end": 5.48,
+      "word": " my",
+      "probability": 0.98535
+    },
+    {
+      "start": 5.48,
+      "end": 5.7,
+      "word": " second",
+      "probability": 0.93401
+    },
+    {
+      "start": 5.7,
+      "end": 5.92,
+      "word": " week",
+      "probability": 0.99691
+    },
+    {
+      "start": 5.92,
+      "end": 6.04,
+      "word": " of",
+      "probability": 0.99442
+    },
+    {
+      "start": 6.04,
+      "end": 6.34,
+      "word": " college",
+      "probability": 0.9961
+    },
+    {
+      "start": 6.34,
+      "end": 6.78,
+      "word": " and",
+      "probability": 0.61645
+    },
+    {
+      "start": 6.78,
+      "end": 6.88,
+      "word": " I",
+      "probability": 0.98983
+    },
+    {
+      "start": 6.88,
+      "end": 6.98,
+      "word": " was",
+      "probability": 0.99844
+    },
+    {
+      "start": 6.98,
+      "end": 7.12,
+      "word": " out",
+      "probability": 0.99196
+    },
+    {
+      "start": 7.12,
+      "end": 7.2,
+      "word": " of",
+      "probability": 0.90247
+    },
+    {
+      "start": 7.2,
+      "end": 7.38,
+      "word": " shampoo,",
+      "probability": 0.8878
+    },
+    {
+      "start": 8.2,
+      "end": 8.28,
+      "word": " so",
+      "probability": 0.90219
+    },
+    {
+      "start": 8.28,
+      "end": 8.36,
+      "word": " I",
+      "probability": 0.99188
+    },
+    {
+      "start": 8.36,
+      "end": 8.5,
+      "word": " took",
+      "probability": 0.99693
+    },
+    {
+      "start": 8.5,
+      "end": 8.6,
+      "word": " an",
+      "probability": 0.98102
+    },
+    {
+      "start": 8.6,
+      "end": 8.74,
+      "word": " Uber",
+      "probability": 0.66725
+    },
+    {
+      "start": 8.74,
+      "end": 8.92,
+      "word": " to",
+      "probability": 0.98841
+    },
+    {
+      "start": 8.92,
+      "end": 9.0,
+      "word": " the",
+      "probability": 0.9851
+    },
+    {
+      "start": 9.0,
+      "end": 9.22,
+      "word": " nearest",
+      "probability": 0.9983
+    },
+    {
+      "start": 9.22,
+      "end": 9.54,
+      "word": " Walmart",
+      "probability": 0.92243
+    },
+    {
+      "start": 9.54,
+      "end": 9.74,
+      "word": " and",
+      "probability": 0.68708
+    },
+    {
+      "start": 9.74,
+      "end": 9.84,
+      "word": " by",
+      "probability": 0.98298
+    },
+    {
+      "start": 9.84,
+      "end": 9.96,
+      "word": " the",
+      "probability": 0.99598
+    },
+    {
+      "start": 9.96,
+      "end": 10.06,
+      "word": " end",
+      "probability": 0.9987
+    },
+    {
+      "start": 10.06,
+      "end": 10.14,
+      "word": " of",
+      "probability": 0.99498
+    },
+    {
+      "start": 10.14,
+      "end": 10.24,
+      "word": " the",
+      "probability": 0.99297
+    },
+    {
+      "start": 10.24,
+      "end": 10.4,
+      "word": " day",
+      "probability": 0.99839
+    },
+    {
+      "start": 10.4,
+      "end": 10.54,
+      "word": " that",
+      "probability": 0.78231
+    },
+    {
+      "start": 10.54,
+      "end": 10.74,
+      "word": " bottle",
+      "probability": 0.97094
+    },
+    {
+      "start": 10.74,
+      "end": 10.88,
+      "word": " of",
+      "probability": 0.98783
+    },
+    {
+      "start": 10.88,
+      "end": 11.06,
+      "word": " shampoo",
+      "probability": 0.97017
+    },
+    {
+      "start": 11.06,
+      "end": 11.38,
+      "word": " ended",
+      "probability": 0.91467
+    },
+    {
+      "start": 11.38,
+      "end": 11.52,
+      "word": " up",
+      "probability": 0.99451
+    },
+    {
+      "start": 11.52,
+      "end": 11.74,
+      "word": " costing",
+      "probability": 0.99728
+    },
+    {
+      "start": 11.74,
+      "end": 12.02,
+      "word": " me",
+      "probability": 0.99246
+    },
+    {
+      "start": 12.02,
+      "end": 12.08,
+      "word": " a",
+      "probability": 0.94105
+    },
+    {
+      "start": 12.08,
+      "end": 12.24,
+      "word": " little",
+      "probability": 0.98339
+    },
+    {
+      "start": 12.24,
+      "end": 12.36,
+      "word": " bit",
+      "probability": 0.9565
+    },
+    {
+      "start": 12.36,
+      "end": 12.5,
+      "word": " over",
+      "probability": 0.97572
+    },
+    {
+      "start": 12.5,
+      "end": 12.92,
+      "word": " $20",
+      "probability": 0.90266
+    },
+    {
+      "start": 12.92,
+      "end": 13.5,
+      "word": " after",
+      "probability": 0.8764
+    },
+    {
+      "start": 13.5,
+      "end": 13.68,
+      "word": " you",
+      "probability": 0.9668
+    },
+    {
+      "start": 13.68,
+      "end": 13.84,
+      "word": " factor",
+      "probability": 0.61882
+    },
+    {
+      "start": 13.84,
+      "end": 14.1,
+      "word": " in",
+      "probability": 0.95473
+    },
+    {
+      "start": 14.1,
+      "end": 14.16,
+      "word": " the",
+      "probability": 0.99092
+    },
+    {
+      "start": 14.16,
+      "end": 14.34,
+      "word": " price",
+      "probability": 0.99616
+    },
+    {
+      "start": 14.34,
+      "end": 14.5,
+      "word": " of",
+      "probability": 0.99225
+    },
+    {
+      "start": 14.5,
+      "end": 14.54,
+      "word": " the",
+      "probability": 0.99256
+    },
+    {
+      "start": 14.54,
+      "end": 14.7,
+      "word": " Uber.",
+      "probability": 0.96587
+    },
+    {
+      "start": 15.5,
+      "end": 15.58,
+      "word": " I",
+      "probability": 0.98832
+    },
+    {
+      "start": 15.58,
+      "end": 15.88,
+      "word": " needed",
+      "probability": 0.97903
+    },
+    {
+      "start": 15.88,
+      "end": 16.48,
+      "word": " college",
+      "probability": 0.99069
+    },
+    {
+      "start": 16.48,
+      "end": 16.96,
+      "word": " supply.",
+      "probability": 0.98045
+    },
+    {
+      "start": 17.66,
+      "end": 17.94,
+      "word": " Imagine",
+      "probability": 0.98641
+    },
+    {
+      "start": 17.94,
+      "end": 18.14,
+      "word": " the",
+      "probability": 0.99481
+    },
+    {
+      "start": 18.14,
+      "end": 18.34,
+      "word": " fruit",
+      "probability": 0.9581
+    },
+    {
+      "start": 18.34,
+      "end": 18.46,
+      "word": " of",
+      "probability": 0.99433
+    },
+    {
+      "start": 18.46,
+      "end": 18.54,
+      "word": " the",
+      "probability": 0.98055
+    },
+    {
+      "start": 18.54,
+      "end": 18.7,
+      "word": " month",
+      "probability": 0.92586
+    },
+    {
+      "start": 18.7,
+      "end": 18.96,
+      "word": " club",
+      "probability": 0.97265
+    },
+    {
+      "start": 18.96,
+      "end": 19.16,
+      "word": " but",
+      "probability": 0.48345
+    },
+    {
+      "start": 19.16,
+      "end": 19.22,
+      "word": " at",
+      "probability": 0.98379
+    },
+    {
+      "start": 19.22,
+      "end": 19.3,
+      "word": " the",
+      "probability": 0.99873
+    },
+    {
+      "start": 19.3,
+      "end": 19.52,
+      "word": " beginning",
+      "probability": 0.99868
+    },
+    {
+      "start": 19.52,
+      "end": 19.7,
+      "word": " of",
+      "probability": 0.99624
+    },
+    {
+      "start": 19.7,
+      "end": 19.88,
+      "word": " every",
+      "probability": 0.99454
+    },
+    {
+      "start": 19.88,
+      "end": 20.14,
+      "word": " month",
+      "probability": 0.99931
+    },
+    {
+      "start": 20.14,
+      "end": 20.36,
+      "word": " rather",
+      "probability": 0.81079
+    },
+    {
+      "start": 20.36,
+      "end": 20.62,
+      "word": " than",
+      "probability": 0.99426
+    },
+    {
+      "start": 20.62,
+      "end": 20.88,
+      "word": " fruit,",
+      "probability": 0.98509
+    },
+    {
+      "start": 21.34,
+      "end": 21.36,
+      "word": " you",
+      "probability": 0.99627
+    },
+    {
+      "start": 21.36,
+      "end": 21.58,
+      "word": " receive",
+      "probability": 0.8068
+    },
+    {
+      "start": 21.58,
+      "end": 22.3,
+      "word": " toiletries,",
+      "probability": 0.98192
+    },
+    {
+      "start": 22.52,
+      "end": 22.72,
+      "word": " things",
+      "probability": 0.9948
+    },
+    {
+      "start": 22.72,
+      "end": 22.96,
+      "word": " like",
+      "probability": 0.99854
+    },
+    {
+      "start": 22.96,
+      "end": 23.26,
+      "word": " shampoo",
+      "probability": 0.99494
+    },
+    {
+      "start": 23.26,
+      "end": 23.72,
+      "word": " or",
+      "probability": 0.79575
+    },
+    {
+      "start": 23.72,
+      "end": 24.0,
+      "word": " soap",
+      "probability": 0.99567
+    },
+    {
+      "start": 24.0,
+      "end": 24.3,
+      "word": " or",
+      "probability": 0.9902
+    },
+    {
+      "start": 24.3,
+      "end": 24.8,
+      "word": " deodorant.",
+      "probability": 0.89856
+    },
+    {
+      "start": 25.3,
+      "end": 25.36,
+      "word": " In",
+      "probability": 0.62359
+    },
+    {
+      "start": 25.36,
+      "end": 25.42,
+      "word": " a",
+      "probability": 0.99697
+    },
+    {
+      "start": 25.42,
+      "end": 25.8,
+      "word": " random",
+      "probability": 0.99361
+    },
+    {
+      "start": 25.8,
+      "end": 26.06,
+      "word": " anonymous",
+      "probability": 0.84944
+    },
+    {
+      "start": 26.06,
+      "end": 26.64,
+      "word": " sample",
+      "probability": 0.99422
+    },
+    {
+      "start": 26.64,
+      "end": 26.82,
+      "word": " of",
+      "probability": 0.96842
+    },
+    {
+      "start": 26.82,
+      "end": 27.14,
+      "word": " 14",
+      "probability": 0.96307
+    },
+    {
+      "start": 27.14,
+      "end": 27.6,
+      "word": "%",
+      "probability": 0.8905
+    },
+    {
+      "start": 27.6,
+      "end": 27.74,
+      "word": " of",
+      "probability": 0.99405
+    },
+    {
+      "start": 27.74,
+      "end": 27.84,
+      "word": " the",
+      "probability": 0.97298
+    },
+    {
+      "start": 27.84,
+      "end": 28.06,
+      "word": " people",
+      "probability": 0.99911
+    },
+    {
+      "start": 28.06,
+      "end": 28.3,
+      "word": " living",
+      "probability": 0.99802
+    },
+    {
+      "start": 28.3,
+      "end": 28.44,
+      "word": " in",
+      "probability": 0.99501
+    },
+    {
+      "start": 28.44,
+      "end": 28.6,
+      "word": " my",
+      "probability": 0.99766
+    },
+    {
+      "start": 28.6,
+      "end": 28.88,
+      "word": " hall",
+      "probability": 0.9189
+    },
+    {
+      "start": 28.88,
+      "end": 29.04,
+      "word": " at",
+      "probability": 0.98859
+    },
+    {
+      "start": 29.04,
+      "end": 29.1,
+      "word": " the",
+      "probability": 0.98622
+    },
+    {
+      "start": 29.1,
+      "end": 29.42,
+      "word": " University",
+      "probability": 0.95708
+    },
+    {
+      "start": 29.42,
+      "end": 29.72,
+      "word": " of",
+      "probability": 0.99564
+    },
+    {
+      "start": 29.72,
+      "end": 29.9,
+      "word": " Dayton,",
+      "probability": 0.99836
+    },
+    {
+      "start": 30.44,
+      "end": 30.66,
+      "word": " 42",
+      "probability": 0.99325
+    },
+    {
+      "start": 30.66,
+      "end": 31.18,
+      "word": "%",
+      "probability": 0.99134
+    },
+    {
+      "start": 31.18,
+      "end": 31.3,
+      "word": " of",
+      "probability": 0.98112
+    },
+    {
+      "start": 31.3,
+      "end": 31.52,
+      "word": " people",
+      "probability": 0.98574
+    },
+    {
+      "start": 31.52,
+      "end": 31.8,
+      "word": " surveyed",
+      "probability": 0.99056
+    },
+    {
+      "start": 31.8,
+      "end": 32.14,
+      "word": " said",
+      "probability": 0.96322
+    },
+    {
+      "start": 32.14,
+      "end": 32.26,
+      "word": " that",
+      "probability": 0.92437
+    },
+    {
+      "start": 32.26,
+      "end": 32.38,
+      "word": " they",
+      "probability": 0.99445
+    },
+    {
+      "start": 32.38,
+      "end": 32.6,
+      "word": " would",
+      "probability": 0.99591
+    },
+    {
+      "start": 32.6,
+      "end": 33.0,
+      "word": " purchase",
+      "probability": 0.99805
+    },
+    {
+      "start": 33.0,
+      "end": 33.16,
+      "word": " a",
+      "probability": 0.97802
+    },
+    {
+      "start": 33.16,
+      "end": 33.54,
+      "word": " subscription",
+      "probability": 0.99764
+    },
+    {
+      "start": 33.54,
+      "end": 33.76,
+      "word": " to",
+      "probability": 0.97405
+    },
+    {
+      "start": 33.76,
+      "end": 33.92,
+      "word": " college",
+      "probability": 0.97946
+    },
+    {
+      "start": 33.92,
+      "end": 34.34,
+      "word": " supply",
+      "probability": 0.28464
+    },
+    {
+      "start": 34.34,
+      "end": 34.86,
+      "word": " if",
+      "probability": 0.7908
+    },
+    {
+      "start": 34.86,
+      "end": 34.96,
+      "word": " it",
+      "probability": 0.99425
+    },
+    {
+      "start": 34.96,
+      "end": 35.22,
+      "word": " existed,",
+      "probability": 0.98622
+    },
+    {
+      "start": 35.7,
+      "end": 35.78,
+      "word": " and",
+      "probability": 0.98152
+    },
+    {
+      "start": 35.78,
+      "end": 35.94,
+      "word": " just",
+      "probability": 0.97605
+    },
+    {
+      "start": 35.94,
+      "end": 36.1,
+      "word": " over",
+      "probability": 0.99444
+    },
+    {
+      "start": 36.1,
+      "end": 36.42,
+      "word": " 30",
+      "probability": 0.96714
+    },
+    {
+      "start": 36.42,
+      "end": 36.78,
+      "word": "%",
+      "probability": 0.54107
+    },
+    {
+      "start": 36.78,
+      "end": 36.94,
+      "word": " said",
+      "probability": 0.98991
+    },
+    {
+      "start": 36.94,
+      "end": 37.04,
+      "word": " that",
+      "probability": 0.84291
+    },
+    {
+      "start": 37.04,
+      "end": 37.16,
+      "word": " they",
+      "probability": 0.98951
+    },
+    {
+      "start": 37.16,
+      "end": 37.28,
+      "word": " would",
+      "probability": 0.99302
+    },
+    {
+      "start": 37.28,
+      "end": 37.36,
+      "word": " at",
+      "probability": 0.9931
+    },
+    {
+      "start": 37.36,
+      "end": 37.52,
+      "word": " least",
+      "probability": 0.99755
+    },
+    {
+      "start": 37.52,
+      "end": 37.82,
+      "word": " consider",
+      "probability": 0.99892
+    },
+    {
+      "start": 37.82,
+      "end": 38.18,
+      "word": " it,",
+      "probability": 0.99771
+    },
+    {
+      "start": 38.52,
+      "end": 38.72,
+      "word": " because",
+      "probability": 0.9971
+    },
+    {
+      "start": 38.72,
+      "end": 38.8,
+      "word": " it",
+      "probability": 0.98712
+    },
+    {
+      "start": 38.8,
+      "end": 38.88,
+      "word": " would",
+      "probability": 0.99355
+    },
+    {
+      "start": 38.88,
+      "end": 39.16,
+      "word": " increase",
+      "probability": 0.99111
+    },
+    {
+      "start": 39.16,
+      "end": 39.64,
+      "word": " time,",
+      "probability": 0.99636
+    },
+    {
+      "start": 39.94,
+      "end": 40.18,
+      "word": " decrease",
+      "probability": 0.99578
+    },
+    {
+      "start": 40.18,
+      "end": 40.7,
+      "word": " stress,",
+      "probability": 0.99726
+    },
+    {
+      "start": 40.78,
+      "end": 40.9,
+      "word": " and",
+      "probability": 0.99911
+    },
+    {
+      "start": 40.9,
+      "end": 41.14,
+      "word": " improve",
+      "probability": 0.99522
+    },
+    {
+      "start": 41.14,
+      "end": 41.42,
+      "word": " the",
+      "probability": 0.99881
+    },
+    {
+      "start": 41.42,
+      "end": 41.62,
+      "word": " overall",
+      "probability": 0.99925
+    },
+    {
+      "start": 41.62,
+      "end": 42.06,
+      "word": " health",
+      "probability": 0.99957
+    },
+    {
+      "start": 42.06,
+      "end": 42.62,
+      "word": " of",
+      "probability": 0.99795
+    },
+    {
+      "start": 42.62,
+      "end": 42.94,
+      "word": " every",
+      "probability": 0.99408
+    },
+    {
+      "start": 42.94,
+      "end": 43.36,
+      "word": " user.",
+      "probability": 0.99894
+    },
+    {
+      "start": 43.94,
+      "end": 44.28,
+      "word": " As",
+      "probability": 0.99783
+    },
+    {
+      "start": 44.28,
+      "end": 44.4,
+      "word": " a",
+      "probability": 0.99773
+    },
+    {
+      "start": 44.4,
+      "end": 44.62,
+      "word": " current",
+      "probability": 0.99662
+    },
+    {
+      "start": 44.62,
+      "end": 44.98,
+      "word": " freshman",
+      "probability": 0.97065
+    },
+    {
+      "start": 44.98,
+      "end": 45.24,
+      "word": " in",
+      "probability": 0.99231
+    },
+    {
+      "start": 45.24,
+      "end": 45.46,
+      "word": " college,",
+      "probability": 0.99881
+    },
+    {
+      "start": 45.56,
+      "end": 45.96,
+      "word": " I",
+      "probability": 0.99842
+    },
+    {
+      "start": 45.96,
+      "end": 46.18,
+      "word": " am",
+      "probability": 0.99722
+    },
+    {
+      "start": 46.18,
+      "end": 46.34,
+      "word": " the",
+      "probability": 0.99579
+    },
+    {
+      "start": 46.34,
+      "end": 46.54,
+      "word": " target",
+      "probability": 0.97942
+    },
+    {
+      "start": 46.54,
+      "end": 46.96,
+      "word": " demographic",
+      "probability": 0.98972
+    },
+    {
+      "start": 46.96,
+      "end": 47.36,
+      "word": " for",
+      "probability": 0.99791
+    },
+    {
+      "start": 47.36,
+      "end": 47.56,
+      "word": " college",
+      "probability": 0.99595
+    },
+    {
+      "start": 47.56,
+      "end": 47.88,
+      "word": " supply,",
+      "probability": 0.9948
+    },
+    {
+      "start": 48.24,
+      "end": 48.48,
+      "word": " and",
+      "probability": 0.99904
+    },
+    {
+      "start": 48.48,
+      "end": 48.56,
+      "word": " I",
+      "probability": 0.99813
+    },
+    {
+      "start": 48.56,
+      "end": 48.7,
+      "word": " can",
+      "probability": 0.99822
+    },
+    {
+      "start": 48.7,
+      "end": 48.88,
+      "word": " tell",
+      "probability": 0.99863
+    },
+    {
+      "start": 48.88,
+      "end": 49.02,
+      "word": " you",
+      "probability": 0.99721
+    },
+    {
+      "start": 49.02,
+      "end": 49.16,
+      "word": " that",
+      "probability": 0.99672
+    },
+    {
+      "start": 49.16,
+      "end": 49.42,
+      "word": " it",
+      "probability": 0.99115
+    },
+    {
+      "start": 49.42,
+      "end": 49.8,
+      "word": " is",
+      "probability": 0.99661
+    },
+    {
+      "start": 49.8,
+      "end": 50.32,
+      "word": " much",
+      "probability": 0.99427
+    },
+    {
+      "start": 50.32,
+      "end": 50.72,
+      "word": " needed",
+      "probability": 0.84434
+    },
+    {
+      "start": 50.72,
+      "end": 51.44,
+      "word": " and",
+      "probability": 0.84425
+    },
+    {
+      "start": 51.44,
+      "end": 51.58,
+      "word": " an",
+      "probability": 0.95663
+    },
+    {
+      "start": 51.58,
+      "end": 52.24,
+      "word": " underserved",
+      "probability": 0.99381
+    },
+    {
+      "start": 52.24,
+      "end": 52.78,
+      "word": " market,",
+      "probability": 0.99834
+    },
+    {
+      "start": 53.06,
+      "end": 53.5,
+      "word": " because",
+      "probability": 0.9991
+    },
+    {
+      "start": 53.5,
+      "end": 53.66,
+      "word": " it's",
+      "probability": 0.96998
+    },
+    {
+      "start": 53.66,
+      "end": 53.98,
+      "word": " college",
+      "probability": 0.9966
+    },
+    {
+      "start": 53.98,
+      "end": 54.9,
+      "word": " simplified.",
+      "probability": 0.76818
+    },
+    {
+      "start": 55.68,
+      "end": 55.88,
+      "word": " Thank",
+      "probability": 0.99518
+    },
+    {
+      "start": 55.88,
+      "end": 56.02,
+      "word": " you.",
+      "probability": 0.99741
+    }
+  ],
+  "segments": [
+    {
+      "start": 4.88,
+      "end": 9.22,
+      "text": " It was my second week of college and I was out of shampoo, so I took an Uber to the nearest"
+    },
+    {
+      "start": 9.22,
+      "end": 12.36,
+      "text": " Walmart and by the end of the day that bottle of shampoo ended up costing me a little bit"
+    },
+    {
+      "start": 12.36,
+      "end": 14.7,
+      "text": " over $20 after you factor in the price of the Uber."
+    },
+    {
+      "start": 15.5,
+      "end": 16.96,
+      "text": " I needed college supply."
+    },
+    {
+      "start": 17.66,
+      "end": 20.88,
+      "text": " Imagine the fruit of the month club but at the beginning of every month rather than fruit,"
+    },
+    {
+      "start": 21.34,
+      "end": 24.8,
+      "text": " you receive toiletries, things like shampoo or soap or deodorant."
+    },
+    {
+      "start": 25.3,
+      "end": 29.42,
+      "text": " In a random anonymous sample of 14% of the people living in my hall at the University"
+    },
+    {
+      "start": 29.42,
+      "end": 33.92,
+      "text": " of Dayton, 42% of people surveyed said that they would purchase a subscription to college"
+    },
+    {
+      "start": 33.92,
+      "end": 38.72,
+      "text": " supply if it existed, and just over 30% said that they would at least consider it, because"
+    },
+    {
+      "start": 38.72,
+      "end": 43.36,
+      "text": " it would increase time, decrease stress, and improve the overall health of every user."
+    },
+    {
+      "start": 43.94,
+      "end": 48.48,
+      "text": " As a current freshman in college, I am the target demographic for college supply, and"
+    },
+    {
+      "start": 48.48,
+      "end": 53.98,
+      "text": " I can tell you that it is much needed and an underserved market, because it's college"
+    },
+    {
+      "start": 53.98,
+      "end": 54.9,
+      "text": " simplified."
+    },
+    {
+      "start": 55.68,
+      "end": 56.02,
+      "text": " Thank you."
+    }
+  ],
+  "created_at": "2026-12-07T13:30:11.706315+08:00"
+}

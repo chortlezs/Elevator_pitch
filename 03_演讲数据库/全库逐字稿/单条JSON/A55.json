@@ -1,0 +1,119 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=SIjtko3uZbk",
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.0,
+      "end": 9.36,
+      "text": "go um hello everyone I'm Viba Singh a"
+    },
+    {
+      "start": 6.08,
+      "end": 11.28,
+      "text": "senior postd at Institute C Paris and my"
+    },
+    {
+      "start": 9.36,
+      "end": 14.4,
+      "text": "research is funded by French public"
+    },
+    {
+      "start": 11.28,
+      "end": 16.92,
+      "text": "donations so um as we all know a major"
+    },
+    {
+      "start": 14.4,
+      "end": 19.32,
+      "text": "problem with the disease cancer is when"
+    },
+    {
+      "start": 16.92,
+      "end": 21.88,
+      "text": "cells do not follow the rules and end up"
+    },
+    {
+      "start": 19.32,
+      "end": 24.68,
+      "text": "at a wrong destinations in our body so"
+    },
+    {
+      "start": 21.88,
+      "end": 26.679,
+      "text": "in order to understand why cancer cells"
+    },
+    {
+      "start": 24.68,
+      "end": 28.92,
+      "text": "behave badly by not following these"
+    },
+    {
+      "start": 26.679,
+      "end": 31.439,
+      "text": "rules we need to First figure out how"
+    },
+    {
+      "start": 28.92,
+      "end": 34.28,
+      "text": "healthy cells are making instructions"
+    },
+    {
+      "start": 31.439,
+      "end": 37.48,
+      "text": "and behaving good so in my research I"
+    },
+    {
+      "start": 34.28,
+      "end": 40.079,
+      "text": "study cell surface protein culin and"
+    },
+    {
+      "start": 37.48,
+      "end": 43.52,
+      "text": "learn how it instructs and directs cells"
+    },
+    {
+      "start": 40.079,
+      "end": 46.079,
+      "text": "to migrate to reach the uh a proper"
+    },
+    {
+      "start": 43.52,
+      "end": 48.239,
+      "text": "destination in the cells and hopefully"
+    },
+    {
+      "start": 46.079,
+      "end": 50.84,
+      "text": "with my research outcome we will be able"
+    },
+    {
+      "start": 48.239,
+      "end": 53.52,
+      "text": "to tackle and Target those bad behaving"
+    },
+    {
+      "start": 50.84,
+      "end": 57.199,
+      "text": "cancer cells and help treat uh cancer"
+    },
+    {
+      "start": 53.52,
+      "end": 57.199,
+      "text": "growth thank you"
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=SIjtko3uZbk",
+  "caption_type": "自动字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:29.408378+08:00",
+  "source_page": "https://www.youtube.com/watch?v=SIjtko3uZbk",
+  "video_metadata": {
+    "title": "2023 Elevator Pitch Contest - Vibha Singh (Institute Curie)",
+    "author": "American Society for Cell Biology",
+    "lengthSeconds": "55",
+    "videoId": "SIjtko3uZbk"
+  }
+}

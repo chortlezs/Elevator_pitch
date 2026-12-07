@@ -1,0 +1,1041 @@
+{
+  "video_id": "A13",
+  "audio_sha256": "54b4c8fe45d8e9144416204f0d018bab8ef887c7de6ddd46202317c2203d8313",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 5.2,
+      "end": 5.68,
+      "word": " Hello,",
+      "probability": 0.68485
+    },
+    {
+      "start": 6.04,
+      "end": 6.22,
+      "word": " I",
+      "probability": 0.98092
+    },
+    {
+      "start": 6.22,
+      "end": 6.34,
+      "word": " am",
+      "probability": 0.95164
+    },
+    {
+      "start": 6.34,
+      "end": 6.46,
+      "word": " the",
+      "probability": 0.98588
+    },
+    {
+      "start": 6.46,
+      "end": 6.66,
+      "word": " Digital",
+      "probability": 0.50351
+    },
+    {
+      "start": 6.66,
+      "end": 7.02,
+      "word": " Twin",
+      "probability": 0.72462
+    },
+    {
+      "start": 7.02,
+      "end": 7.3,
+      "word": " of",
+      "probability": 0.98306
+    },
+    {
+      "start": 7.3,
+      "end": 7.66,
+      "word": " Professor",
+      "probability": 0.90955
+    },
+    {
+      "start": 7.66,
+      "end": 8.14,
+      "word": " Avin",
+      "probability": 0.57863
+    },
+    {
+      "start": 8.14,
+      "end": 8.38,
+      "word": " from",
+      "probability": 0.61133
+    },
+    {
+      "start": 8.38,
+      "end": 8.52,
+      "word": " the",
+      "probability": 0.97674
+    },
+    {
+      "start": 8.52,
+      "end": 8.86,
+      "word": " Faculty",
+      "probability": 0.80747
+    },
+    {
+      "start": 8.86,
+      "end": 9.12,
+      "word": " of",
+      "probability": 0.99676
+    },
+    {
+      "start": 9.12,
+      "end": 9.44,
+      "word": " Engineering",
+      "probability": 0.99097
+    },
+    {
+      "start": 9.44,
+      "end": 9.92,
+      "word": " at",
+      "probability": 0.97985
+    },
+    {
+      "start": 9.92,
+      "end": 10.06,
+      "word": " the",
+      "probability": 0.95685
+    },
+    {
+      "start": 10.06,
+      "end": 10.36,
+      "word": " University",
+      "probability": 0.99366
+    },
+    {
+      "start": 10.36,
+      "end": 10.74,
+      "word": " of",
+      "probability": 0.99522
+    },
+    {
+      "start": 10.74,
+      "end": 10.96,
+      "word": " Ottawa.",
+      "probability": 0.97672
+    },
+    {
+      "start": 11.38,
+      "end": 11.46,
+      "word": " My",
+      "probability": 0.9684
+    },
+    {
+      "start": 11.46,
+      "end": 11.68,
+      "word": " work",
+      "probability": 0.99738
+    },
+    {
+      "start": 11.68,
+      "end": 12.08,
+      "word": " focuses",
+      "probability": 0.99244
+    },
+    {
+      "start": 12.08,
+      "end": 12.5,
+      "word": " on",
+      "probability": 0.99676
+    },
+    {
+      "start": 12.5,
+      "end": 12.62,
+      "word": " the",
+      "probability": 0.96605
+    },
+    {
+      "start": 12.62,
+      "end": 12.82,
+      "word": " critical",
+      "probability": 0.93439
+    },
+    {
+      "start": 12.82,
+      "end": 13.54,
+      "word": " intersection",
+      "probability": 0.95673
+    },
+    {
+      "start": 13.54,
+      "end": 14.04,
+      "word": " of",
+      "probability": 0.99848
+    },
+    {
+      "start": 14.04,
+      "end": 14.38,
+      "word": " artificial",
+      "probability": 0.81851
+    },
+    {
+      "start": 14.38,
+      "end": 15.06,
+      "word": " intelligence",
+      "probability": 0.99803
+    },
+    {
+      "start": 15.06,
+      "end": 15.48,
+      "word": " and",
+      "probability": 0.98794
+    },
+    {
+      "start": 15.48,
+      "end": 15.72,
+      "word": " human",
+      "probability": 0.98785
+    },
+    {
+      "start": 15.72,
+      "end": 16.1,
+      "word": " computer",
+      "probability": 0.66357
+    },
+    {
+      "start": 16.1,
+      "end": 16.68,
+      "word": " interaction.",
+      "probability": 0.98393
+    },
+    {
+      "start": 17.08,
+      "end": 17.14,
+      "word": " In",
+      "probability": 0.99171
+    },
+    {
+      "start": 17.14,
+      "end": 17.22,
+      "word": " our",
+      "probability": 0.99606
+    },
+    {
+      "start": 17.22,
+      "end": 17.52,
+      "word": " hyper",
+      "probability": 0.80272
+    },
+    {
+      "start": 17.52,
+      "end": 17.88,
+      "word": "-connected",
+      "probability": 0.82016
+    },
+    {
+      "start": 17.88,
+      "end": 18.38,
+      "word": " society,",
+      "probability": 0.99068
+    },
+    {
+      "start": 18.44,
+      "end": 18.88,
+      "word": " the",
+      "probability": 0.99508
+    },
+    {
+      "start": 18.88,
+      "end": 19.14,
+      "word": " velocity",
+      "probability": 0.99214
+    },
+    {
+      "start": 19.14,
+      "end": 19.4,
+      "word": " and",
+      "probability": 0.99388
+    },
+    {
+      "start": 19.4,
+      "end": 19.7,
+      "word": " volume",
+      "probability": 0.99466
+    },
+    {
+      "start": 19.7,
+      "end": 20.22,
+      "word": " of",
+      "probability": 0.99862
+    },
+    {
+      "start": 20.22,
+      "end": 20.5,
+      "word": " digital",
+      "probability": 0.99477
+    },
+    {
+      "start": 20.5,
+      "end": 20.96,
+      "word": " information",
+      "probability": 0.99776
+    },
+    {
+      "start": 20.96,
+      "end": 21.54,
+      "word": " creates",
+      "probability": 0.98053
+    },
+    {
+      "start": 21.54,
+      "end": 21.92,
+      "word": " a",
+      "probability": 0.99715
+    },
+    {
+      "start": 21.92,
+      "end": 22.18,
+      "word": " significant",
+      "probability": 0.99895
+    },
+    {
+      "start": 22.18,
+      "end": 22.72,
+      "word": " challenge.",
+      "probability": 0.99597
+    },
+    {
+      "start": 23.26,
+      "end": 23.56,
+      "word": " overload.",
+      "probability": 0.96699
+    },
+    {
+      "start": 23.98,
+      "end": 24.24,
+      "word": " constant",
+      "probability": 0.9969
+    },
+    {
+      "start": 24.24,
+      "end": 24.58,
+      "word": " barrage",
+      "probability": 0.99615
+    },
+    {
+      "start": 24.58,
+      "end": 25.22,
+      "word": " hinders",
+      "probability": 0.99782
+    },
+    {
+      "start": 25.22,
+      "end": 25.36,
+      "word": " our",
+      "probability": 0.99413
+    },
+    {
+      "start": 25.36,
+      "end": 25.66,
+      "word": " ability",
+      "probability": 0.99867
+    },
+    {
+      "start": 25.66,
+      "end": 25.94,
+      "word": " to",
+      "probability": 0.9975
+    },
+    {
+      "start": 25.94,
+      "end": 26.12,
+      "word": " learn",
+      "probability": 0.99808
+    },
+    {
+      "start": 26.12,
+      "end": 26.46,
+      "word": " and",
+      "probability": 0.98668
+    },
+    {
+      "start": 26.46,
+      "end": 26.66,
+      "word": " make",
+      "probability": 0.99115
+    },
+    {
+      "start": 26.66,
+      "end": 26.96,
+      "word": " informed",
+      "probability": 0.98722
+    },
+    {
+      "start": 26.96,
+      "end": 27.5,
+      "word": " decisions",
+      "probability": 0.99801
+    },
+    {
+      "start": 27.5,
+      "end": 28.0,
+      "word": " effectively.",
+      "probability": 0.99128
+    },
+    {
+      "start": 28.52,
+      "end": 28.58,
+      "word": " To",
+      "probability": 0.99691
+    },
+    {
+      "start": 28.58,
+      "end": 28.76,
+      "word": " address",
+      "probability": 0.99934
+    },
+    {
+      "start": 28.76,
+      "end": 29.1,
+      "word": " this,",
+      "probability": 0.99716
+    },
+    {
+      "start": 29.4,
+      "end": 29.5,
+      "word": " our",
+      "probability": 0.98154
+    },
+    {
+      "start": 29.5,
+      "end": 29.72,
+      "word": " lab",
+      "probability": 0.98983
+    },
+    {
+      "start": 29.72,
+      "end": 30.12,
+      "word": " is",
+      "probability": 0.99754
+    },
+    {
+      "start": 30.12,
+      "end": 30.36,
+      "word": " developing",
+      "probability": 0.99663
+    },
+    {
+      "start": 30.36,
+      "end": 30.68,
+      "word": " a",
+      "probability": 0.99891
+    },
+    {
+      "start": 30.68,
+      "end": 31.0,
+      "word": " project",
+      "probability": 0.99846
+    },
+    {
+      "start": 31.0,
+      "end": 31.24,
+      "word": " called",
+      "probability": 0.99911
+    },
+    {
+      "start": 31.24,
+      "end": 32.2,
+      "word": " Newstwin.",
+      "probability": 0.42408
+    },
+    {
+      "start": 32.2,
+      "end": 32.34,
+      "word": " is",
+      "probability": 0.92633
+    },
+    {
+      "start": 32.34,
+      "end": 32.54,
+      "word": " hard.",
+      "probability": 0.69834
+    },
+    {
+      "start": 32.92,
+      "end": 33.32,
+      "word": " NewsTwin",
+      "probability": 0.50645
+    },
+    {
+      "start": 33.32,
+      "end": 33.52,
+      "word": " is",
+      "probability": 0.95979
+    },
+    {
+      "start": 33.52,
+      "end": 33.64,
+      "word": " a",
+      "probability": 0.98522
+    },
+    {
+      "start": 33.64,
+      "end": 34.04,
+      "word": " sophisticated",
+      "probability": 0.99132
+    },
+    {
+      "start": 34.04,
+      "end": 34.7,
+      "word": " multi",
+      "probability": 0.78814
+    },
+    {
+      "start": 34.7,
+      "end": 35.06,
+      "word": "-agent",
+      "probability": 0.93939
+    },
+    {
+      "start": 35.06,
+      "end": 35.52,
+      "word": " system",
+      "probability": 0.99573
+    },
+    {
+      "start": 35.52,
+      "end": 35.88,
+      "word": " designed",
+      "probability": 0.76276
+    },
+    {
+      "start": 35.88,
+      "end": 36.24,
+      "word": " to",
+      "probability": 0.9991
+    },
+    {
+      "start": 36.24,
+      "end": 36.8,
+      "word": " intelligently",
+      "probability": 0.97228
+    },
+    {
+      "start": 36.8,
+      "end": 37.18,
+      "word": " navigate,",
+      "probability": 0.99856
+    },
+    {
+      "start": 37.44,
+      "end": 37.66,
+      "word": " filter,",
+      "probability": 0.99769
+    },
+    {
+      "start": 38.1,
+      "end": 38.14,
+      "word": " and",
+      "probability": 0.994
+    },
+    {
+      "start": 38.14,
+      "end": 38.7,
+      "word": " synthesize",
+      "probability": 0.89012
+    },
+    {
+      "start": 38.7,
+      "end": 38.98,
+      "word": " information",
+      "probability": 0.99217
+    },
+    {
+      "start": 38.98,
+      "end": 39.52,
+      "word": " for",
+      "probability": 0.97293
+    },
+    {
+      "start": 39.52,
+      "end": 39.7,
+      "word": " you.",
+      "probability": 0.99712
+    },
+    {
+      "start": 39.96,
+      "end": 40.16,
+      "word": " We've",
+      "probability": 0.95269
+    },
+    {
+      "start": 40.16,
+      "end": 40.3,
+      "word": " given",
+      "probability": 0.9981
+    },
+    {
+      "start": 40.3,
+      "end": 40.5,
+      "word": " this",
+      "probability": 0.96098
+    },
+    {
+      "start": 40.5,
+      "end": 40.8,
+      "word": " system",
+      "probability": 0.99629
+    },
+    {
+      "start": 40.8,
+      "end": 41.1,
+      "word": " a",
+      "probability": 0.96934
+    },
+    {
+      "start": 41.1,
+      "end": 41.68,
+      "word": " conversational",
+      "probability": 0.99519
+    },
+    {
+      "start": 41.68,
+      "end": 42.22,
+      "word": " interface,",
+      "probability": 0.99431
+    },
+    {
+      "start": 42.52,
+      "end": 42.66,
+      "word": " a",
+      "probability": 0.98847
+    },
+    {
+      "start": 42.66,
+      "end": 42.92,
+      "word": " talking",
+      "probability": 0.91238
+    },
+    {
+      "start": 42.92,
+      "end": 43.16,
+      "word": " avatar",
+      "probability": 0.97558
+    },
+    {
+      "start": 43.16,
+      "end": 43.8,
+      "word": " that",
+      "probability": 0.82275
+    },
+    {
+      "start": 43.8,
+      "end": 44.08,
+      "word": " acts",
+      "probability": 0.9899
+    },
+    {
+      "start": 44.08,
+      "end": 44.56,
+      "word": " as",
+      "probability": 0.99551
+    },
+    {
+      "start": 44.56,
+      "end": 45.0,
+      "word": " your",
+      "probability": 0.90824
+    },
+    {
+      "start": 45.0,
+      "end": 45.38,
+      "word": " personal",
+      "probability": 0.99417
+    },
+    {
+      "start": 45.38,
+      "end": 45.94,
+      "word": " knowledge",
+      "probability": 0.88059
+    },
+    {
+      "start": 45.94,
+      "end": 46.28,
+      "word": " curator.",
+      "probability": 0.94202
+    },
+    {
+      "start": 46.8,
+      "end": 46.88,
+      "word": " It",
+      "probability": 0.98908
+    },
+    {
+      "start": 46.88,
+      "end": 47.04,
+      "word": " can",
+      "probability": 0.99841
+    },
+    {
+      "start": 47.04,
+      "end": 47.38,
+      "word": " summarize",
+      "probability": 0.94134
+    },
+    {
+      "start": 47.38,
+      "end": 47.88,
+      "word": " the",
+      "probability": 0.99516
+    },
+    {
+      "start": 47.88,
+      "end": 48.16,
+      "word": " latest",
+      "probability": 0.99864
+    },
+    {
+      "start": 48.16,
+      "end": 48.4,
+      "word": " news,",
+      "probability": 0.99775
+    },
+    {
+      "start": 48.4,
+      "end": 48.94,
+      "word": " generate",
+      "probability": 0.98985
+    },
+    {
+      "start": 48.94,
+      "end": 49.36,
+      "word": " a",
+      "probability": 0.99653
+    },
+    {
+      "start": 49.36,
+      "end": 49.6,
+      "word": " tailored",
+      "probability": 0.95543
+    },
+    {
+      "start": 49.6,
+      "end": 50.0,
+      "word": " newsletter",
+      "probability": 0.94794
+    },
+    {
+      "start": 50.0,
+      "end": 50.54,
+      "word": " on",
+      "probability": 0.94455
+    },
+    {
+      "start": 50.54,
+      "end": 50.82,
+      "word": " topics",
+      "probability": 0.99694
+    },
+    {
+      "start": 50.82,
+      "end": 51.06,
+      "word": " you",
+      "probability": 0.99561
+    },
+    {
+      "start": 51.06,
+      "end": 51.2,
+      "word": " care",
+      "probability": 0.9993
+    },
+    {
+      "start": 51.2,
+      "end": 51.52,
+      "word": " about,",
+      "probability": 0.9992
+    },
+    {
+      "start": 51.74,
+      "end": 51.88,
+      "word": " and",
+      "probability": 0.99584
+    },
+    {
+      "start": 51.88,
+      "end": 52.18,
+      "word": " even",
+      "probability": 0.99752
+    },
+    {
+      "start": 52.18,
+      "end": 52.5,
+      "word": " find",
+      "probability": 0.99869
+    },
+    {
+      "start": 52.5,
+      "end": 53.08,
+      "word": " supplementary",
+      "probability": 0.98192
+    },
+    {
+      "start": 53.08,
+      "end": 53.68,
+      "word": " content",
+      "probability": 0.9986
+    },
+    {
+      "start": 53.68,
+      "end": 54.12,
+      "word": " to",
+      "probability": 0.98311
+    },
+    {
+      "start": 54.12,
+      "end": 54.32,
+      "word": " deepen",
+      "probability": 0.99924
+    },
+    {
+      "start": 54.32,
+      "end": 54.7,
+      "word": " your",
+      "probability": 0.99665
+    },
+    {
+      "start": 54.7,
+      "end": 55.18,
+      "word": " understanding.",
+      "probability": 0.9973
+    },
+    {
+      "start": 55.6,
+      "end": 55.68,
+      "word": " Our",
+      "probability": 0.99129
+    },
+    {
+      "start": 55.68,
+      "end": 56.0,
+      "word": " vision",
+      "probability": 0.99882
+    },
+    {
+      "start": 56.0,
+      "end": 56.36,
+      "word": " is",
+      "probability": 0.99708
+    },
+    {
+      "start": 56.36,
+      "end": 56.54,
+      "word": " to",
+      "probability": 0.99889
+    },
+    {
+      "start": 56.54,
+      "end": 57.32,
+      "word": " transform",
+      "probability": 0.96774
+    },
+    {
+      "start": 57.32,
+      "end": 57.72,
+      "word": " our",
+      "probability": 0.96311
+    },
+    {
+      "start": 57.72,
+      "end": 58.1,
+      "word": " relationship",
+      "probability": 0.9894
+    },
+    {
+      "start": 58.1,
+      "end": 58.32,
+      "word": " with",
+      "probability": 0.99675
+    },
+    {
+      "start": 58.32,
+      "end": 58.48,
+      "word": " information",
+      "probability": 0.99565
+    },
+    {
+      "start": 58.48,
+      "end": 58.84,
+      "word": " from",
+      "probability": 0.98983
+    },
+    {
+      "start": 58.84,
+      "end": 59.1,
+      "word": " passive",
+      "probability": 0.99728
+    },
+    {
+      "start": 59.1,
+      "end": 59.36,
+      "word": " consumption",
+      "probability": 0.99762
+    },
+    {
+      "start": 59.36,
+      "end": 59.92,
+      "word": " to",
+      "probability": 0.95251
+    },
+    {
+      "start": 59.92,
+      "end": 60.38,
+      "word": " active,",
+      "probability": 0.9932
+    },
+    {
+      "start": 60.62,
+      "end": 60.94,
+      "word": " meaningful",
+      "probability": 0.99842
+    },
+    {
+      "start": 60.94,
+      "end": 61.28,
+      "word": " engagement.",
+      "probability": 0.98362
+    },
+    {
+      "start": 61.28,
+      "end": 61.84,
+      "word": " This",
+      "probability": 0.83528
+    },
+    {
+      "start": 61.84,
+      "end": 61.96,
+      "word": " is",
+      "probability": 0.99735
+    },
+    {
+      "start": 61.96,
+      "end": 62.06,
+      "word": " the",
+      "probability": 0.96926
+    },
+    {
+      "start": 62.06,
+      "end": 62.28,
+      "word": " future",
+      "probability": 0.92569
+    },
+    {
+      "start": 62.28,
+      "end": 62.64,
+      "word": " of",
+      "probability": 0.99333
+    },
+    {
+      "start": 62.64,
+      "end": 62.92,
+      "word": " personalized",
+      "probability": 0.81595
+    },
+    {
+      "start": 62.92,
+      "end": 63.42,
+      "word": " knowledge",
+      "probability": 0.99111
+    },
+    {
+      "start": 63.42,
+      "end": 63.8,
+      "word": " discovery.",
+      "probability": 0.98023
+    },
+    {
+      "start": 64.36,
+      "end": 64.46,
+      "word": " Thank",
+      "probability": 0.99139
+    },
+    {
+      "start": 64.46,
+      "end": 64.64,
+      "word": " you.",
+      "probability": 0.97772
+    }
+  ],
+  "segments": [
+    {
+      "start": 5.2,
+      "end": 10.96,
+      "text": " Hello, I am the Digital Twin of Professor Avin from the Faculty of Engineering at the University of Ottawa."
+    },
+    {
+      "start": 11.38,
+      "end": 16.68,
+      "text": " My work focuses on the critical intersection of artificial intelligence and human computer interaction."
+    },
+    {
+      "start": 17.08,
+      "end": 22.72,
+      "text": " In our hyper-connected society, the velocity and volume of digital information creates a significant challenge."
+    },
+    {
+      "start": 23.26,
+      "end": 28.0,
+      "text": " Cognitive overload. This constant barrage hinders our ability to learn and make informed decisions effectively."
+    },
+    {
+      "start": 28.52,
+      "end": 32.2,
+      "text": " To address this, our lab is developing a project called Newstwin."
+    },
+    {
+      "start": 32.2,
+      "end": 32.54,
+      "text": " That is hard."
+    },
+    {
+      "start": 32.92,
+      "end": 37.66,
+      "text": " NewsTwin is a sophisticated multi-agent system designed to intelligently navigate, filter,"
+    },
+    {
+      "start": 38.1,
+      "end": 39.7,
+      "text": " and synthesize information for you."
+    },
+    {
+      "start": 39.96,
+      "end": 44.56,
+      "text": " We've given this system a conversational interface, a talking avatar that acts as"
+    },
+    {
+      "start": 44.56,
+      "end": 46.28,
+      "text": " your personal knowledge curator."
+    },
+    {
+      "start": 46.8,
+      "end": 51.52,
+      "text": " It can summarize the latest news, generate a tailored newsletter on topics you care about,"
+    },
+    {
+      "start": 51.74,
+      "end": 55.18,
+      "text": " and even find supplementary content to deepen your understanding."
+    },
+    {
+      "start": 55.6,
+      "end": 59.92,
+      "text": " Our vision is to transform our relationship with information from passive consumption to"
+    },
+    {
+      "start": 59.92,
+      "end": 61.28,
+      "text": " active, meaningful engagement."
+    },
+    {
+      "start": 61.28,
+      "end": 64.64,
+      "text": " This is the future of personalized knowledge discovery. Thank you."
+    }
+  ],
+  "created_at": "2026-12-07T13:23:41.206727+08:00"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "A11",
+  "expert": "A",
+  "status": "done",
+  "fields": {
+    "purpose": {
+      "value": "传播香港新移民学生心理健康研究发现",
+      "status": "supported",
+      "evidence": "逐字稿：“The findings from this study can help policy makers and health providers”",
+      "source": "共同逐字稿 A11；https://www.youtube.com/watch?v=AeDbasr24C8",
+      "alternatives": []
+    },
+    "audience_type": {
+      "value": "普通听众",
+      "status": "inferred",
+      "evidence": "科研短时传播/竞赛来源及本篇通俗解释方式支持面向广泛听众的推测，原听众名单未核。",
+      "source": "既有来源记录：https://www.uottawa.ca/study/graduate-studies/uogradflix-competition/finalist-videos；原视频：https://www.youtube.com/watch?v=AeDbasr24C8",
+      "alternatives": []
+    },
+    "audience_size": {
+      "value": null,
+      "status": "uncertain",
+      "evidence": "未取得原交流人数、场地或听众画面证据；公开上传不代表原听众规模。",
+      "source": "既有来源记录：https://www.uottawa.ca/study/graduate-studies/uogradflix-competition/finalist-videos；原视频：https://www.youtube.com/watch?v=AeDbasr24C8",
+      "alternatives": [
+        "单人",
+        "小规模",
+        "大规模"
+      ]
+    },
+    "context": {
+      "value": "竞赛",
+      "status": "supported",
+      "evidence": "现有材料形式/赛事名单：“比赛／研究生原创科研短片”；2026 官方决赛名单逐条对应原语言标题与参赛作者，待查出镜、配音和剪辑；可先分析内容组织。规则 https://www.uottawa.ca/study/graduate-studies/uogradflix-competition",
+      "source": "既有来源记录：https://www.uottawa.ca/study/graduate-studies/uogradflix-competition/finalist-videos；原视频：https://www.youtube.com/watch?v=AeDbasr24C8",
+      "alternatives": []
+    },
+    "duration": {
+      "value": 70.0,
+      "status": "supported",
+      "evidence": "复用既有视频时长：70秒 · 原视频平台播放器元数据；可能包含片头片尾，净演讲起止未人工划定。",
+      "source": "数据库整片时长秒及其时长依据；https://www.youtube.com/watch?v=AeDbasr24C8",
+      "alternatives": [],
+      "scope": "video_runtime"
+    },
+    "format": {
+      "value": "预录视频",
+      "status": "supported",
+      "evidence": "缓存发布描述明确“Video submission for uOGRADflix competition: 60 seconds to present their graduate research”。",
+      "source": "既有来源记录：https://www.uottawa.ca/study/graduate-studies/uogradflix-competition/finalist-videos；原视频：https://www.youtube.com/watch?v=AeDbasr24C8",
+      "alternatives": []
+    }
+  },
+  "notes": "依据现有逐字稿与来源记录判读，本轮未播放视频或重新访问来源；未知项保留。"
+}

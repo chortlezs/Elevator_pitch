@@ -1,0 +1,32 @@
+{
+  "id": "C01",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "I'm very good at multitasking. Not only do I work full-time in the financial industry, but I also run a business on the side and I flip helps.",
+      "occurrence": 0,
+      "reason": "用同时就业、经营业务说明多任务能力；末词错识。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "I want you to call me.",
+      "occurrence": 0,
+      "reason": "you直接指向潜在雇主听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "I want you to call me.",
+      "occurrence": 0,
+      "reason": "请求听众联系。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

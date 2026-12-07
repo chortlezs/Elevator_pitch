@@ -1,0 +1,45 @@
+{
+  "id": "V18",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Imagine struggling to lift a glass, tie your shoes, or even just reach something on the shelf.",
+      "occurrence": 0,
+      "reason": "引导想象肩部行动困难。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "your shoes",
+      "occurrence": 0,
+      "reason": "your将困难联系听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "For most of us, these are thoughtless, everyday movements.",
+      "occurrence": 0,
+      "reason": "us纳入健康听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "诉诸共享知识",
+      "quote": "For most of us, these are thoughtless, everyday movements.",
+      "occurrence": 0,
+      "reason": "将日常无意识动作诉诸共同经验。",
+      "uncertain": false
+    }
+  ],
+  "notes": "开场想象问题情境无已述概念映射，不自动标类比；字幕retire/retor等待核。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "重读全文；日常动作想象引导和共识诉诸成立，但未自动全标类比，内部支撑功能非必需定义。"
+  }
+}

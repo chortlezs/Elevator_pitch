@@ -1,0 +1,192 @@
+{
+  "id": "A03",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "So we all love cookies, right?",
+      "occurrence": 0,
+      "reason": "we all将听众纳入共同经验。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "So we all love cookies, right?",
+      "occurrence": 0,
+      "reason": "right寻求听众认同。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "诉诸共享知识",
+      "quote": "So we all love cookies, right? But the only kind we almost always reject are the digital ones.",
+      "occurrence": 0,
+      "reason": "将爱饼干、拒绝数字cookies表述为共同经验。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "But the only kind we almost always reject are the digital ones.",
+      "occurrence": 0,
+      "reason": "we泛指包括听众的上网者。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "data is our true currency.",
+      "occurrence": 0,
+      "reason": "our将数据价值与听众相连。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "a true random number generator. Essentially, the devices that convert natural, unpredictable chaos into zeros, random zeros and ones.",
+      "occurrence": 0,
+      "reason": "解释真随机数发生器。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "like using flickering of lava lamps in a San Francisco headquartered or lithography patterned complicated circuit.",
+      "occurrence": 0,
+      "reason": "列举现有随机数生成技术。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "these nanotubes are nano magnets that can host these whirlpools of magnetic dipoles.",
+      "occurrence": 0,
+      "reason": "解释纳米管在此作为纳米磁体的特性。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "You can see over there.",
+      "occurrence": 0,
+      "reason": "引导观看展示位置。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "You can see over there.",
+      "occurrence": 0,
+      "reason": "you直接面向听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "So how are you going to detect them and then convert them into zeros and ones?",
+      "occurrence": 0,
+      "reason": "以问题引出检测方案。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "So how are you going to detect them and then convert them into zeros and ones?",
+      "occurrence": 0,
+      "reason": "you将听众置于问题解决者位置。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "You heard it right.",
+      "occurrence": 0,
+      "reason": "直接向听众确认刚才听到的内容。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "附带评论",
+      "quote": "You heard it right.",
+      "occurrence": 0,
+      "reason": "短暂回应听众对钻石的惊讶以建立互动；语用边界仍需原声。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "Diamond, but very tiny.",
+      "occurrence": 0,
+      "reason": "将nano diamond通俗重述为很小的钻石。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "You shine a green laser at it, and it shines back at you with a red light.",
+      "occurrence": 0,
+      "reason": "you将听众置于实验演示视角。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "And as you can see, it's extremely nonlinear.",
+      "occurrence": 0,
+      "reason": "you邀请听众参与观察。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "And as you can see, it's extremely nonlinear.",
+      "occurrence": 0,
+      "reason": "提示听众注意展示的非线性。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you have captured the random number generator djinn in a bottle that will futureproof your data.",
+      "occurrence": 0,
+      "reason": "you/your把成果回接听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "you have captured the random number generator djinn in a bottle",
+      "occurrence": 0,
+      "reason": "以瓶中精灵解释将随机性收集利用。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "向听众致谢。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "And to protect our encrypt this data, we use something called a true random number generator.",
+      "occurrence": 0,
+      "reason": "our/we将数据加密需要连到一般听众，字幕有错识。",
+      "uncertain": true
+    }
+  ],
+  "notes": "文本中设备操作you按演示听众视角处理，非所有实验we均算观众指称。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "修订附带评论：短暂回应听众对钻石的惊讶以建立互动；语用边界仍需原声。",
+      "增补观众指称：our/we将数据加密需要连到一般听众，字幕有错识。"
+    ],
+    "review_note": "重读全文；钻石微小是概念解释，不将整段当旁语；实验泛指you保留但不当实际操作要求。"
+  }
+}

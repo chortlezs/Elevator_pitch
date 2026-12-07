@@ -1,0 +1,23 @@
+{
+  "id": "V46",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "instead of helping students read more, case master will help them remember more.",
+      "occurrence": 0,
+      "reason": "重述平台定位亦可为新的对比卖点，保留code gloss功能待核。",
+      "uncertain": true
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "保留候选并标不确定：重述平台定位亦可为新的对比卖点，保留code gloss功能待核。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "C27",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you can go a long way",
+      "occurrence": 0,
+      "reason": "you可能泛指观众，音轨与说话者缺证。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you have to see the lion fish sometimes",
+      "occurrence": 0,
+      "reason": "you可能面向镜头听众，剪辑上下文有限。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "you have to see the lion fish sometimes",
+      "occurrence": 0,
+      "reason": "邀请看狮子鱼的指令候选，需说话者/原声核。",
+      "uncertain": true
+    }
+  ],
+  "notes": "他人证言和主讲交错，字幕连贯性差且无音轨；不将片中he当观众。"
+}

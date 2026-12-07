@@ -1,0 +1,129 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=3xn88qYx0OQ",
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.16,
+      "end": 7.62,
+      "text": "- Of the 46 billion dollars\nAmericans spend on fishing"
+    },
+    {
+      "start": 7.62,
+      "end": 10.14,
+      "text": "equipment each year, 30 billion of that"
+    },
+    {
+      "start": 10.14,
+      "end": 12.27,
+      "text": "is spent on fishing lures alone."
+    },
+    {
+      "start": 12.27,
+      "end": 14.36,
+      "text": "Wouldn't it be nice if\nfisherman didn't have to"
+    },
+    {
+      "start": 14.36,
+      "end": 17.79,
+      "text": "buy a lure of every type\nof fish they wanna catch?"
+    },
+    {
+      "start": 17.79,
+      "end": 20.87,
+      "text": "Our goal is to revolutionize\nthe economics of fishing"
+    },
+    {
+      "start": 20.87,
+      "end": 23.82,
+      "text": "in favor of the customer\nthrough the introduction"
+    },
+    {
+      "start": 23.82,
+      "end": 25.1,
+      "text": "of the Shake-N-Bait."
+    },
+    {
+      "start": 25.1,
+      "end": 27.62,
+      "text": "A universal lure that replaces hundreds"
+    },
+    {
+      "start": 27.62,
+      "end": 29.44,
+      "text": "of manually trolled lures."
+    },
+    {
+      "start": 29.44,
+      "end": 32.25,
+      "text": "With a combination of\nits vibrating DC motor"
+    },
+    {
+      "start": 32.25,
+      "end": 34.92,
+      "text": "and unique coloring,\nit is proven to imitate"
+    },
+    {
+      "start": 34.92,
+      "end": 37.96,
+      "text": "a struggling fresh water\nfish, leading to happy times"
+    },
+    {
+      "start": 37.96,
+      "end": 40.37,
+      "text": "and cost effective fishing."
+    },
+    {
+      "start": 40.37,
+      "end": 42.29,
+      "text": "Initially we will market at trade shows"
+    },
+    {
+      "start": 42.29,
+      "end": 45.08,
+      "text": "and plans are in the works to\nintroduce it to retail chains"
+    },
+    {
+      "start": 45.08,
+      "end": 47.75,
+      "text": "such as Gander Mountain\nand Field and Stream."
+    },
+    {
+      "start": 47.75,
+      "end": 50.78,
+      "text": "We seek a 50,000 dollar\ninvestment for production"
+    },
+    {
+      "start": 50.78,
+      "end": 53.0,
+      "text": "and marketing and investors can expect"
+    },
+    {
+      "start": 53.0,
+      "end": 55.49,
+      "text": "a 2X return in three years."
+    },
+    {
+      "start": 55.49,
+      "end": 57.717,
+      "text": "Why go fishing for lures when you could"
+    },
+    {
+      "start": 57.717,
+      "end": 59.983,
+      "text": "go fishing with a Shake-N-Bait."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=3xn88qYx0OQ",
+  "caption_type": "人工字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:52.264699+08:00",
+  "source_page": "https://www.youtube.com/watch?v=3xn88qYx0OQ",
+  "video_metadata": {
+    "title": "2014 Elevator Pitch Winner, University of Dayton Business Plan Competition",
+    "author": "University of Dayton",
+    "lengthSeconds": "61",
+    "videoId": "3xn88qYx0OQ"
+  }
+}

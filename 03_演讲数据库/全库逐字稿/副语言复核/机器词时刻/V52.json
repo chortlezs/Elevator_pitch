@@ -1,0 +1,1034 @@
+{
+  "video_id": "V52",
+  "audio_sha256": "183d3e4fb7f7c2cae95d0c7e114413bfb99318f9e35ce80e4e7939482101a9de",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 6.98,
+      "end": 7.46,
+      "word": " Hi,",
+      "probability": 0.7758
+    },
+    {
+      "start": 7.96,
+      "end": 8.12,
+      "word": " I",
+      "probability": 0.9825
+    },
+    {
+      "start": 8.12,
+      "end": 8.28,
+      "word": " am",
+      "probability": 0.82755
+    },
+    {
+      "start": 8.28,
+      "end": 8.54,
+      "word": " Beetham",
+      "probability": 0.2375
+    },
+    {
+      "start": 8.54,
+      "end": 8.82,
+      "word": " Maram.",
+      "probability": 0.47125
+    },
+    {
+      "start": 9.66,
+      "end": 9.82,
+      "word": " the",
+      "probability": 0.93836
+    },
+    {
+      "start": 9.82,
+      "end": 10.02,
+      "word": " challenge",
+      "probability": 0.98322
+    },
+    {
+      "start": 10.02,
+      "end": 10.42,
+      "word": " to",
+      "probability": 0.43483
+    },
+    {
+      "start": 10.42,
+      "end": 10.56,
+      "word": " find",
+      "probability": 0.34824
+    },
+    {
+      "start": 10.56,
+      "end": 10.68,
+      "word": " a",
+      "probability": 0.66894
+    },
+    {
+      "start": 10.68,
+      "end": 11.02,
+      "word": " solution",
+      "probability": 0.78201
+    },
+    {
+      "start": 11.02,
+      "end": 11.44,
+      "word": " to",
+      "probability": 0.94991
+    },
+    {
+      "start": 11.44,
+      "end": 12.0,
+      "word": " micronutrient",
+      "probability": 0.55646
+    },
+    {
+      "start": 12.0,
+      "end": 12.14,
+      "word": " malnutrition,",
+      "probability": 0.84461
+    },
+    {
+      "start": 13.1,
+      "end": 13.22,
+      "word": " my",
+      "probability": 0.97007
+    },
+    {
+      "start": 13.22,
+      "end": 13.42,
+      "word": " team",
+      "probability": 0.99063
+    },
+    {
+      "start": 13.42,
+      "end": 13.6,
+      "word": " came",
+      "probability": 0.93719
+    },
+    {
+      "start": 13.6,
+      "end": 13.74,
+      "word": " up",
+      "probability": 0.70346
+    },
+    {
+      "start": 13.74,
+      "end": 13.88,
+      "word": " with",
+      "probability": 0.98257
+    },
+    {
+      "start": 13.88,
+      "end": 14.0,
+      "word": " their",
+      "probability": 0.69165
+    },
+    {
+      "start": 14.0,
+      "end": 14.3,
+      "word": " projects,",
+      "probability": 0.70952
+    },
+    {
+      "start": 14.88,
+      "end": 14.96,
+      "word": " pack",
+      "probability": 0.21751
+    },
+    {
+      "start": 14.96,
+      "end": 15.14,
+      "word": " up",
+      "probability": 0.47989
+    },
+    {
+      "start": 15.14,
+      "end": 15.28,
+      "word": " my",
+      "probability": 0.20956
+    },
+    {
+      "start": 15.28,
+      "end": 15.44,
+      "word": " food",
+      "probability": 0.16809
+    },
+    {
+      "start": 15.44,
+      "end": 15.68,
+      "word": " food.",
+      "probability": 0.09623
+    },
+    {
+      "start": 16.32,
+      "end": 16.48,
+      "word": " May",
+      "probability": 0.38399
+    },
+    {
+      "start": 16.48,
+      "end": 16.74,
+      "word": " one",
+      "probability": 0.92824
+    },
+    {
+      "start": 16.74,
+      "end": 16.9,
+      "word": " of",
+      "probability": 0.52431
+    },
+    {
+      "start": 16.9,
+      "end": 17.0,
+      "word": " our",
+      "probability": 0.78023
+    },
+    {
+      "start": 17.0,
+      "end": 17.28,
+      "word": " packages,",
+      "probability": 0.82362
+    },
+    {
+      "start": 17.96,
+      "end": 18.22,
+      "word": " this",
+      "probability": 0.89298
+    },
+    {
+      "start": 18.22,
+      "end": 18.36,
+      "word": " is",
+      "probability": 0.9859
+    },
+    {
+      "start": 18.36,
+      "end": 18.46,
+      "word": " a",
+      "probability": 0.72975
+    },
+    {
+      "start": 18.46,
+      "end": 18.66,
+      "word": " movable",
+      "probability": 0.91721
+    },
+    {
+      "start": 18.66,
+      "end": 19.0,
+      "word": " clinic",
+      "probability": 0.52589
+    },
+    {
+      "start": 19.0,
+      "end": 19.4,
+      "word": " that",
+      "probability": 0.83388
+    },
+    {
+      "start": 19.4,
+      "end": 19.56,
+      "word": " is",
+      "probability": 0.7495
+    },
+    {
+      "start": 19.56,
+      "end": 19.96,
+      "word": " designed",
+      "probability": 0.99338
+    },
+    {
+      "start": 19.96,
+      "end": 20.36,
+      "word": " to",
+      "probability": 0.9925
+    },
+    {
+      "start": 20.36,
+      "end": 20.56,
+      "word": " deliver",
+      "probability": 0.99142
+    },
+    {
+      "start": 20.56,
+      "end": 20.9,
+      "word": " healthcare",
+      "probability": 0.85672
+    },
+    {
+      "start": 20.9,
+      "end": 21.46,
+      "word": " services",
+      "probability": 0.99829
+    },
+    {
+      "start": 21.46,
+      "end": 21.94,
+      "word": " as",
+      "probability": 0.24958
+    },
+    {
+      "start": 21.94,
+      "end": 22.08,
+      "word": " it",
+      "probability": 0.91098
+    },
+    {
+      "start": 22.08,
+      "end": 22.24,
+      "word": " does",
+      "probability": 0.97264
+    },
+    {
+      "start": 22.24,
+      "end": 22.5,
+      "word": " for",
+      "probability": 0.36174
+    },
+    {
+      "start": 22.5,
+      "end": 22.64,
+      "word": " our",
+      "probability": 0.44209
+    },
+    {
+      "start": 22.64,
+      "end": 22.9,
+      "word": " Canadian",
+      "probability": 0.34566
+    },
+    {
+      "start": 22.9,
+      "end": 23.3,
+      "word": " insurance.",
+      "probability": 0.15078
+    },
+    {
+      "start": 24.1,
+      "end": 24.24,
+      "word": " The",
+      "probability": 0.83401
+    },
+    {
+      "start": 24.24,
+      "end": 24.42,
+      "word": " movable",
+      "probability": 0.66906
+    },
+    {
+      "start": 24.42,
+      "end": 24.76,
+      "word": " clinic",
+      "probability": 0.93411
+    },
+    {
+      "start": 24.76,
+      "end": 24.94,
+      "word": " could",
+      "probability": 0.17858
+    },
+    {
+      "start": 24.94,
+      "end": 25.04,
+      "word": " be",
+      "probability": 0.96998
+    },
+    {
+      "start": 25.04,
+      "end": 25.2,
+      "word": " formed",
+      "probability": 0.18803
+    },
+    {
+      "start": 25.2,
+      "end": 25.36,
+      "word": " by",
+      "probability": 0.44044
+    },
+    {
+      "start": 25.36,
+      "end": 25.92,
+      "word": " an",
+      "probability": 0.93865
+    },
+    {
+      "start": 25.92,
+      "end": 26.12,
+      "word": " vehicle,",
+      "probability": 0.05152
+    },
+    {
+      "start": 26.54,
+      "end": 26.68,
+      "word": " which",
+      "probability": 0.94587
+    },
+    {
+      "start": 26.68,
+      "end": 26.78,
+      "word": " will",
+      "probability": 0.58111
+    },
+    {
+      "start": 26.78,
+      "end": 26.88,
+      "word": " be",
+      "probability": 0.99264
+    },
+    {
+      "start": 26.88,
+      "end": 27.22,
+      "word": " designed",
+      "probability": 0.98808
+    },
+    {
+      "start": 27.22,
+      "end": 27.62,
+      "word": " for",
+      "probability": 0.78448
+    },
+    {
+      "start": 27.62,
+      "end": 28.08,
+      "word": " movable",
+      "probability": 0.77536
+    },
+    {
+      "start": 28.08,
+      "end": 28.46,
+      "word": " clinics",
+      "probability": 0.33418
+    },
+    {
+      "start": 28.46,
+      "end": 28.96,
+      "word": " and",
+      "probability": 0.70364
+    },
+    {
+      "start": 28.96,
+      "end": 29.22,
+      "word": " equipped",
+      "probability": 0.94347
+    },
+    {
+      "start": 29.22,
+      "end": 29.42,
+      "word": " with",
+      "probability": 0.43283
+    },
+    {
+      "start": 29.42,
+      "end": 29.7,
+      "word": " medical",
+      "probability": 0.08519
+    },
+    {
+      "start": 29.7,
+      "end": 29.98,
+      "word": " insurance",
+      "probability": 0.54635
+    },
+    {
+      "start": 29.98,
+      "end": 30.22,
+      "word": " products.",
+      "probability": 0.70056
+    },
+    {
+      "start": 30.22,
+      "end": 30.76,
+      "word": " With",
+      "probability": 0.32342
+    },
+    {
+      "start": 30.76,
+      "end": 30.9,
+      "word": " our",
+      "probability": 0.98403
+    },
+    {
+      "start": 30.9,
+      "end": 31.3,
+      "word": " project,",
+      "probability": 0.64466
+    },
+    {
+      "start": 31.58,
+      "end": 31.66,
+      "word": " we",
+      "probability": 0.99211
+    },
+    {
+      "start": 31.66,
+      "end": 31.76,
+      "word": " have",
+      "probability": 0.89222
+    },
+    {
+      "start": 31.76,
+      "end": 31.88,
+      "word": " been",
+      "probability": 0.87995
+    },
+    {
+      "start": 31.88,
+      "end": 32.06,
+      "word": " able",
+      "probability": 0.99855
+    },
+    {
+      "start": 32.06,
+      "end": 32.24,
+      "word": " to",
+      "probability": 0.99529
+    },
+    {
+      "start": 32.24,
+      "end": 32.62,
+      "word": " impact",
+      "probability": 0.99413
+    },
+    {
+      "start": 32.62,
+      "end": 32.92,
+      "word": " post",
+      "probability": 0.20425
+    },
+    {
+      "start": 32.92,
+      "end": 33.16,
+      "word": "-TV",
+      "probability": 0.42551
+    },
+    {
+      "start": 33.16,
+      "end": 33.42,
+      "word": " on",
+      "probability": 0.87611
+    },
+    {
+      "start": 33.42,
+      "end": 33.54,
+      "word": " the",
+      "probability": 0.97172
+    },
+    {
+      "start": 33.54,
+      "end": 33.74,
+      "word": " last",
+      "probability": 0.48306
+    },
+    {
+      "start": 33.74,
+      "end": 33.96,
+      "word": " over",
+      "probability": 0.77948
+    },
+    {
+      "start": 33.96,
+      "end": 34.42,
+      "word": " 10",
+      "probability": 0.85526
+    },
+    {
+      "start": 34.42,
+      "end": 34.78,
+      "word": ",000",
+      "probability": 0.98601
+    },
+    {
+      "start": 34.78,
+      "end": 35.1,
+      "word": " people",
+      "probability": 0.99343
+    },
+    {
+      "start": 35.1,
+      "end": 35.26,
+      "word": " in",
+      "probability": 0.96441
+    },
+    {
+      "start": 35.26,
+      "end": 35.36,
+      "word": " the",
+      "probability": 0.98143
+    },
+    {
+      "start": 35.36,
+      "end": 35.54,
+      "word": " last",
+      "probability": 0.9968
+    },
+    {
+      "start": 35.54,
+      "end": 35.86,
+      "word": " week",
+      "probability": 0.07704
+    },
+    {
+      "start": 35.86,
+      "end": 36.42,
+      "word": " on",
+      "probability": 0.28999
+    },
+    {
+      "start": 36.42,
+      "end": 36.58,
+      "word": " the",
+      "probability": 0.25024
+    },
+    {
+      "start": 36.58,
+      "end": 36.64,
+      "word": " end",
+      "probability": 0.30238
+    },
+    {
+      "start": 36.64,
+      "end": 36.84,
+      "word": " to",
+      "probability": 0.84585
+    },
+    {
+      "start": 36.84,
+      "end": 37.18,
+      "word": " impact",
+      "probability": 0.86002
+    },
+    {
+      "start": 37.18,
+      "end": 37.46,
+      "word": " on",
+      "probability": 0.58928
+    },
+    {
+      "start": 37.46,
+      "end": 37.6,
+      "word": " the",
+      "probability": 0.82784
+    },
+    {
+      "start": 37.6,
+      "end": 37.82,
+      "word": " health",
+      "probability": 0.99543
+    },
+    {
+      "start": 37.82,
+      "end": 38.24,
+      "word": " and",
+      "probability": 0.9489
+    },
+    {
+      "start": 38.24,
+      "end": 38.58,
+      "word": " national",
+      "probability": 0.02758
+    },
+    {
+      "start": 38.58,
+      "end": 38.92,
+      "word": " state",
+      "probability": 0.74906
+    },
+    {
+      "start": 38.92,
+      "end": 39.12,
+      "word": " of",
+      "probability": 0.86185
+    },
+    {
+      "start": 39.12,
+      "end": 39.28,
+      "word": " the",
+      "probability": 0.25165
+    },
+    {
+      "start": 39.28,
+      "end": 39.36,
+      "word": " world",
+      "probability": 0.72783
+    },
+    {
+      "start": 39.36,
+      "end": 39.68,
+      "word": " we",
+      "probability": 0.56457
+    },
+    {
+      "start": 39.68,
+      "end": 39.82,
+      "word": " have",
+      "probability": 0.86609
+    },
+    {
+      "start": 39.82,
+      "end": 40.02,
+      "word": " in",
+      "probability": 0.07583
+    },
+    {
+      "start": 40.02,
+      "end": 40.56,
+      "word": " the",
+      "probability": 0.98319
+    },
+    {
+      "start": 40.56,
+      "end": 40.78,
+      "word": " next",
+      "probability": 0.99491
+    },
+    {
+      "start": 40.78,
+      "end": 40.96,
+      "word": " one",
+      "probability": 0.89356
+    },
+    {
+      "start": 40.96,
+      "end": 41.18,
+      "word": " year.",
+      "probability": 0.98584
+    },
+    {
+      "start": 41.66,
+      "end": 41.7,
+      "word": " To",
+      "probability": 0.17137
+    },
+    {
+      "start": 41.7,
+      "end": 41.98,
+      "word": " monitor",
+      "probability": 0.99195
+    },
+    {
+      "start": 41.98,
+      "end": 42.28,
+      "word": " the",
+      "probability": 0.95631
+    },
+    {
+      "start": 42.28,
+      "end": 42.56,
+      "word": " impact",
+      "probability": 0.74077
+    },
+    {
+      "start": 42.56,
+      "end": 42.82,
+      "word": " of",
+      "probability": 0.98871
+    },
+    {
+      "start": 42.82,
+      "end": 42.9,
+      "word": " our",
+      "probability": 0.98707
+    },
+    {
+      "start": 42.9,
+      "end": 43.28,
+      "word": " project,",
+      "probability": 0.91313
+    },
+    {
+      "start": 43.76,
+      "end": 43.8,
+      "word": " by",
+      "probability": 0.98702
+    },
+    {
+      "start": 43.8,
+      "end": 44.06,
+      "word": " measuring",
+      "probability": 0.99072
+    },
+    {
+      "start": 44.06,
+      "end": 44.34,
+      "word": " the",
+      "probability": 0.91698
+    },
+    {
+      "start": 44.34,
+      "end": 44.5,
+      "word": " rates",
+      "probability": 0.54592
+    },
+    {
+      "start": 44.5,
+      "end": 44.66,
+      "word": " of",
+      "probability": 0.99609
+    },
+    {
+      "start": 44.66,
+      "end": 44.9,
+      "word": " mobility",
+      "probability": 0.44763
+    },
+    {
+      "start": 44.9,
+      "end": 45.5,
+      "word": " among",
+      "probability": 0.35281
+    },
+    {
+      "start": 45.5,
+      "end": 45.68,
+      "word": " our",
+      "probability": 0.89379
+    },
+    {
+      "start": 45.68,
+      "end": 45.92,
+      "word": " tired",
+      "probability": 0.2912
+    },
+    {
+      "start": 45.92,
+      "end": 46.3,
+      "word": " clients,",
+      "probability": 0.93193
+    },
+    {
+      "start": 46.84,
+      "end": 46.86,
+      "word": " and",
+      "probability": 0.89963
+    },
+    {
+      "start": 46.86,
+      "end": 47.4,
+      "word": " evaluating",
+      "probability": 0.98976
+    },
+    {
+      "start": 47.4,
+      "end": 47.76,
+      "word": " the",
+      "probability": 0.98212
+    },
+    {
+      "start": 47.76,
+      "end": 47.98,
+      "word": " extent",
+      "probability": 0.14301
+    },
+    {
+      "start": 47.98,
+      "end": 48.34,
+      "word": " we",
+      "probability": 0.38357
+    },
+    {
+      "start": 48.34,
+      "end": 48.8,
+      "word": " supply",
+      "probability": 0.3422
+    },
+    {
+      "start": 48.8,
+      "end": 49.06,
+      "word": " our",
+      "probability": 0.32401
+    },
+    {
+      "start": 49.06,
+      "end": 49.26,
+      "word": " good",
+      "probability": 0.25136
+    },
+    {
+      "start": 49.26,
+      "end": 49.7,
+      "word": " in",
+      "probability": 0.47329
+    },
+    {
+      "start": 49.7,
+      "end": 49.96,
+      "word": " impacting",
+      "probability": 0.88906
+    },
+    {
+      "start": 49.96,
+      "end": 50.38,
+      "word": " post",
+      "probability": 0.94301
+    },
+    {
+      "start": 50.38,
+      "end": 50.7,
+      "word": "-TV",
+      "probability": 0.99042
+    },
+    {
+      "start": 50.7,
+      "end": 50.88,
+      "word": " on",
+      "probability": 0.59549
+    },
+    {
+      "start": 50.88,
+      "end": 51.02,
+      "word": " our",
+      "probability": 0.29382
+    },
+    {
+      "start": 51.02,
+      "end": 51.24,
+      "word": " health,",
+      "probability": 0.9912
+    },
+    {
+      "start": 51.68,
+      "end": 51.9,
+      "word": " we",
+      "probability": 0.96208
+    },
+    {
+      "start": 51.9,
+      "end": 52.0,
+      "word": " have",
+      "probability": 0.94075
+    },
+    {
+      "start": 52.0,
+      "end": 52.1,
+      "word": " a",
+      "probability": 0.17039
+    },
+    {
+      "start": 52.1,
+      "end": 52.36,
+      "word": " physical",
+      "probability": 0.7212
+    },
+    {
+      "start": 52.36,
+      "end": 52.68,
+      "word": " and",
+      "probability": 0.57061
+    },
+    {
+      "start": 52.68,
+      "end": 52.98,
+      "word": " financial",
+      "probability": 0.48056
+    },
+    {
+      "start": 52.98,
+      "end": 53.54,
+      "word": " difficulties",
+      "probability": 0.75443
+    },
+    {
+      "start": 53.54,
+      "end": 53.94,
+      "word": " and",
+      "probability": 0.64494
+    },
+    {
+      "start": 53.94,
+      "end": 54.18,
+      "word": " aim",
+      "probability": 0.10036
+    },
+    {
+      "start": 54.18,
+      "end": 54.42,
+      "word": " to",
+      "probability": 0.68526
+    },
+    {
+      "start": 54.42,
+      "end": 54.56,
+      "word": " work",
+      "probability": 0.11163
+    },
+    {
+      "start": 54.56,
+      "end": 54.76,
+      "word": " on",
+      "probability": 0.26404
+    },
+    {
+      "start": 54.76,
+      "end": 54.94,
+      "word": " it",
+      "probability": 0.42994
+    },
+    {
+      "start": 54.94,
+      "end": 55.28,
+      "word": " by",
+      "probability": 0.85222
+    },
+    {
+      "start": 55.28,
+      "end": 55.5,
+      "word": " winning.",
+      "probability": 0.28796
+    }
+  ],
+  "segments": [
+    {
+      "start": 6.98,
+      "end": 8.82,
+      "text": " Hi, I am Beetham Maram."
+    },
+    {
+      "start": 9.66,
+      "end": 15.68,
+      "text": " Given the challenge to find a solution to micronutrient malnutrition, my team came up with their projects, pack up my food food."
+    },
+    {
+      "start": 16.32,
+      "end": 23.3,
+      "text": " May one of our packages, this is a movable clinic that is designed to deliver healthcare services as it does for our Canadian insurance."
+    },
+    {
+      "start": 24.1,
+      "end": 30.22,
+      "text": " The movable clinic could be formed by an ambulance vehicle, which will be designed for movable clinics and equipped with medical insurance products."
+    },
+    {
+      "start": 30.22,
+      "end": 35.54,
+      "text": " With our project, we have been able to impact post-TV on the last over 10,000 people in the last"
+    },
+    {
+      "start": 35.54,
+      "end": 40.56,
+      "text": " week on the end to impact on the health and national state of the world we have in the"
+    },
+    {
+      "start": 40.56,
+      "end": 41.18,
+      "text": " next one year."
+    },
+    {
+      "start": 41.66,
+      "end": 45.92,
+      "text": " To monitor the impact of our project, by measuring the rates of mobility among our tired"
+    },
+    {
+      "start": 45.92,
+      "end": 51.24,
+      "text": " clients, and evaluating the extent we supply our good in impacting post-TV on our health,"
+    },
+    {
+      "start": 51.68,
+      "end": 55.5,
+      "text": " we have a physical and financial difficulties and aim to work on it by winning."
+    }
+  ],
+  "created_at": "2026-12-07T13:30:00.537510+08:00"
+}

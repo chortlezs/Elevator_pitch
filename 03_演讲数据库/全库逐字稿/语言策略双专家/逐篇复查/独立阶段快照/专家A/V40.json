@@ -1,0 +1,31 @@
+{
+  "id": "V40",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "Chai Kor is more than just tea, it's sustainability, empowerment, and culture in every cup.",
+      "occurrence": 0,
+      "reason": "品牌价值口号可重述既有社会意义，也可能为评价性新增主张，保留候选。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "向听众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "保留候选并标不确定：品牌价值口号可重述既有社会意义，也可能为评价性新增主张，保留候选。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "dataset_videos": 117,
+  "audio_available": 116,
+  "audio_unavailable": [
+    "C27"
+  ],
+  "expert_a_candidates": 13993,
+  "expert_b_candidates": 9785,
+  "comparisons": {
+    "双方同标签候选": 7586,
+    "同区域标签分歧": 302,
+    "A单方定位": 6105,
+    "B单方定位": 1897
+  },
+  "dimension_candidates": {
+    "A_P01": 1828,
+    "A_P02": 1704,
+    "A_P03": 2292,
+    "A_P04": 5387,
+    "A_P05": 2782,
+    "B_P01": 1711,
+    "B_P02": 3086,
+    "B_P03": 1089,
+    "B_P04": 1883,
+    "B_P05": 2016
+  },
+  "unclassified_observations": {},
+  "excluded_non_speech_candidates": 32,
+  "text_only_filler_cues": 45,
+  "same_label_is_not_confirmation": true,
+  "pending": "新口径语句边界、停顿/重音候选及句内音高方向需听辨；音量为本视频相对数字电平，音乐/换人/增益需排除。"
+}

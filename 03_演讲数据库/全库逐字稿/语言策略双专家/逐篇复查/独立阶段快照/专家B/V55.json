@@ -1,0 +1,21 @@
+{
+  "id": "V55",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "our planet.",
+      "occurrence": 0,
+      "reason": "our将可持续农业意义联系全体听众。",
+      "uncertain": false
+    }
+  ],
+  "notes": "我们的农民可指服务对象/本国而非现场共同体，未扩泛标。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "重读全文；our planet是公共共同体指称，our farmers指公司合作方不纳入；技术缩写未释义不补。"
+  }
+}

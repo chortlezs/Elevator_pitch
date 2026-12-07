@@ -1,0 +1,52 @@
+{
+  "id": "C21",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "Fake Records, a record label with a focus on local hip-hop.",
+      "occurrence": 0,
+      "reason": "对陌生机构名给同位解释。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "Studio Brussel, the national radio station with the biggest online community in Belgium.",
+      "occurrence": 0,
+      "reason": "解释机构所指。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "a great addition to your team.",
+      "occurrence": 0,
+      "reason": "your面向潜在雇主。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you very much for your time.",
+      "occurrence": 0,
+      "reason": "you/your向听众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": "技能逐项陈述，未强设每一软件都是举例；Cut that属拍摄交流非正式听众。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "重读全文；机构同位释义保留，软件使用经历是能力展示而非定义，剪辑口令Cut that不向当前听众。"
+  },
+  "cross_review": {
+    "note": "重读全文；机构同位释义保留，软件使用经历是能力展示而非定义，剪辑口令Cut that不向当前听众。 交叉查看A本稿全部意见后，按原文调整了2项范围/功能/不确定说明。 当前保留定义、观众指称；2处仍待确认。",
+    "changes": [
+      "交叉核对后保留双方任一未消除的不确定：定义",
+      "交叉核对后保留双方任一未消除的不确定：定义"
+    ]
+  }
+}

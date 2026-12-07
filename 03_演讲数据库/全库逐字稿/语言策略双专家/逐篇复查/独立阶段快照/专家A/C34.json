@@ -1,0 +1,95 @@
+{
+  "id": "C34",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "this july come with me on an adventure of a lifetime to hamilton island",
+      "occurrence": 0,
+      "reason": "邀请听众跟随海岛冒险。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "crazy situations like out of airplanes and into freezing cold water",
+      "occurrence": 0,
+      "reason": "以跳机、冰水例证冒险经历。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "documentaries about everything from swedish chocolate balls to orphanages in latin america",
+      "occurrence": 0,
+      "reason": "以不同题材说明纪录片经验范围。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "i want you there with me",
+      "occurrence": 0,
+      "reason": "you直接邀请听众共同在场。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "so let me be your virtual tour guide of this precious ecosystem",
+      "occurrence": 0,
+      "reason": "请求听众接受其虚拟导游角色。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "let me be your virtual tour guide of this precious ecosystem",
+      "occurrence": 0,
+      "reason": "your联系听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "i guarantee you'll have tons of fun and gain a better appreciation of this amazing planet",
+      "occurrence": 0,
+      "reason": "you将体验收益指向听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "please vote for me",
+      "occurrence": 0,
+      "reason": "直接请求投票。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "附带评论",
+      "quote": "but most of all vote for my mom she's sick of me living in her basement",
+      "occurrence": 0,
+      "reason": "以母亲厌倦同住的玩笑收尾拉近关系。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "vote for my mom",
+      "occurrence": 0,
+      "reason": "随后的母亲地下室笑话形成幽默请求，不是实际投票对象，是否为真正行动指令待核；旁语保留。",
+      "uncertain": true
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "保留候选并标不确定：随后的母亲地下室笑话形成幽默请求，不是实际投票对象，是否为真正行动指令待核；旁语保留。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

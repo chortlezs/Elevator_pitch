@@ -1,0 +1,91 @@
+{
+  "id": "V10",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "what are Chronicles",
+      "occurrence": 0,
+      "reason": "设问引出慢性伤口，Chronicles错识。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "these homes can happen anywhere in your body and they don't heal",
+      "occurrence": 0,
+      "reason": "解释慢性伤口不愈合特征，homes错识。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "these homes can happen anywhere in your body",
+      "occurrence": 0,
+      "reason": "身体相关your可让听众代入，也可能泛指患者身体；原医疗名词错识需核。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "it could be post-surgical it could be from a cut or it could be as simple as a blister from your shoe",
+      "occurrence": 0,
+      "reason": "用术后、割伤、鞋磨水泡说明伤口来源。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "a blister from your shoe",
+      "occurrence": 0,
+      "reason": "your联系听众日常经验。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "keeping the womb clean applying medication and dressings meaning they just put a nice Band-Aid on it",
+      "occurrence": 0,
+      "reason": "把标准护理换成贴创可贴的通俗说法，womb错识。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "what if you can monitor these needs with a smart wound patch",
+      "occurrence": 0,
+      "reason": "用假设问句引出智能贴片。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "what if you can monitor these needs with a smart wound patch",
+      "occurrence": 0,
+      "reason": "you把监测能力指向听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "protein biomarkers in your body",
+      "occurrence": 0,
+      "reason": "身体相关your可让听众代入，也可能泛指患者身体；原医疗名词错识需核。",
+      "uncertain": true
+    }
+  ],
+  "notes": "多处关键医疗名词ASR不可靠，功能可辨但需校听。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "两处身体your的患者/当前听众指向改为待确认。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "V10：与B对照本篇全文后，保留提问、定义、观众指称、举例、重述；相关原句与当前听众或被解释内容的关系可辨。其中4处原不确定继续待核。",
+    "changes": []
+  }
+}

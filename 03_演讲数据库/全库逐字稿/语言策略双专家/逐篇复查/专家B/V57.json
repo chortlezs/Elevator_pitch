@@ -1,0 +1,49 @@
+{
+  "id": "V57",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "Wouldn't it be nice if fisherman didn't have to buy a lure of every type of fish they wanna catch?",
+      "occurrence": 0,
+      "reason": "反问邀请认同通用鱼饵需求。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "retail chains such as Gander Mountain and Field and Stream.",
+      "occurrence": 0,
+      "reason": "列举拟进入零售商。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "Why go fishing for lures when you could go fishing with a Shake-N-Bait.",
+      "occurrence": 0,
+      "reason": "修辞问句劝用产品。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you could go fishing with a Shake-N-Bait.",
+      "occurrence": 0,
+      "reason": "you面向潜在钓鱼用户。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "重读全文；两问均为观众虚拟回应，零售链实例清楚；鱼饵仿鱼是产品机制而非话语类比，不补。"
+  },
+  "cross_review": {
+    "note": "重读全文；两问均为观众虚拟回应，零售链实例清楚；鱼饵仿鱼是产品机制而非话语类比，不补。 交叉查看A本稿全部意见后，本稿未发现需要采纳的额外标签或范围修改。 当前保留举例、提问、观众指称；0处仍待确认。",
+    "changes": []
+  }
+}

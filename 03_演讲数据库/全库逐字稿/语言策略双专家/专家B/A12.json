@@ -1,0 +1,24 @@
+{
+  "id": "A12",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "ceux en plein milieu de carrière, donc âgés entre 46 et 55 ans",
+      "occurrence": 0,
+      "reason": "把职业中期具体表述为46–55岁。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "que vivent les personnes dont la demande est refusée ?",
+      "occurrence": 0,
+      "reason": "以设问引出后续博士研究。",
+      "uncertain": false
+    }
+  ],
+  "notes": "法语逐字稿；on泛指公共讨论而非明确听众，未自动纳入观众指称。"
+}

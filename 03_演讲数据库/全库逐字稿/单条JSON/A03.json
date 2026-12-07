@@ -1,0 +1,199 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=D1eAelbEMew",
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.001,
+      "end": 4.262,
+      "text": "[ MUSIC ]"
+    },
+    {
+      "start": 4.337,
+      "end": 6.489,
+      "text": "So we all love cookies, right?"
+    },
+    {
+      "start": 6.489,
+      "end": 10.61,
+      "text": "But the only kind we almost always reject\nare the digital ones."
+    },
+    {
+      "start": 10.61,
+      "end": 14.764,
+      "text": "Because in today's chronically online\nworld, data is our true currency."
+    },
+    {
+      "start": 14.814,
+      "end": 19.052,
+      "text": "And to protect our encrypt\nthis data, we use something called a true"
+    },
+    {
+      "start": 19.052,
+      "end": 20.253,
+      "text": "random number generator."
+    },
+    {
+      "start": 20.253,
+      "end": 23.339,
+      "text": "Essentially,\nthe devices that convert natural,"
+    },
+    {
+      "start": 23.339,
+      "end": 27.01,
+      "text": "unpredictable chaos\ninto zeros, random zeros and ones."
+    },
+    {
+      "start": 27.06,
+      "end": 29.179,
+      "text": "Now, the issue\nis that the current technology"
+    },
+    {
+      "start": 29.179,
+      "end": 32.615,
+      "text": "that we are using to do\nthis is bulky and complicated,"
+    },
+    {
+      "start": 32.649,
+      "end": 36.486,
+      "text": "like using flickering of lava lamps\nin a San Francisco headquartered"
+    },
+    {
+      "start": 36.536,
+      "end": 39.939,
+      "text": "or lithography\npatterned complicated circuit."
+    },
+    {
+      "start": 40.056,
+      "end": 43.727,
+      "text": "So we are trying to bottle this\ndjinn of random number"
+    },
+    {
+      "start": 43.777,
+      "end": 46.846,
+      "text": "using iron oxide nanotubes right here."
+    },
+    {
+      "start": 46.846,
+      "end": 50.9,
+      "text": "So these nanotubes are nano magnets\nthat can host these whirlpools"
+    },
+    {
+      "start": 50.9,
+      "end": 52.969,
+      "text": "of magnetic dipoles.\nYou can see over there."
+    },
+    {
+      "start": 52.969,
+      "end": 56.372,
+      "text": "And with microwaves,\nyou can actually push these whirlpools"
+    },
+    {
+      "start": 56.372,
+      "end": 61.01,
+      "text": "or vortices into a magnetic storm\nwhich generates chaotic magnetic fields."
+    },
+    {
+      "start": 61.061,
+      "end": 65.048,
+      "text": "Now the issue is that\nthese magnetic storms are very localized"
+    },
+    {
+      "start": 65.048,
+      "end": 69.052,
+      "text": "and few hundred nanometers region,\nand their magnitude is less than Earth's"
+    },
+    {
+      "start": 69.052,
+      "end": 69.853,
+      "text": "magnetic field."
+    },
+    {
+      "start": 69.853,
+      "end": 73.54,
+      "text": "So how are you going to detect them\nand then convert them into zeros and ones?"
+    },
+    {
+      "start": 73.573,
+      "end": 76.526,
+      "text": "So there comes our quantum sensing\nnano diamond."
+    },
+    {
+      "start": 76.526,
+      "end": 79.129,
+      "text": "You heard it right. Diamond,\nbut very tiny."
+    },
+    {
+      "start": 79.129,
+      "end": 82.732,
+      "text": "You shine a green laser at it, and\nit shines back at you with a red light."
+    },
+    {
+      "start": 82.732,
+      "end": 87.72,
+      "text": "And this red light is extremely sensitive\nto the environmental magnetic fields."
+    },
+    {
+      "start": 87.737,
+      "end": 89.656,
+      "text": "So we did something very simple."
+    },
+    {
+      "start": 89.656,
+      "end": 90.974,
+      "text": "We take a nano diamond"
+    },
+    {
+      "start": 90.974,
+      "end": 94.811,
+      "text": "and we place it near our nanotubes,\nand we record the red light emission."
+    },
+    {
+      "start": 94.811,
+      "end": 97.697,
+      "text": "And as you can see,\nit's extremely nonlinear."
+    },
+    {
+      "start": 97.697,
+      "end": 101.618,
+      "text": "So in principle one can take these nano\ndiamonds, these nanotubes,"
+    },
+    {
+      "start": 101.651,
+      "end": 105.371,
+      "text": "put them in a vile, shine green light\nat them, excite them with microwaves,"
+    },
+    {
+      "start": 105.371,
+      "end": 110.059,
+      "text": "and read out this blinking red light\nand voila, you have captured the random"
+    },
+    {
+      "start": 110.059,
+      "end": 113.73,
+      "text": "number generator djinn in a bottle\nthat will futureproof your data."
+    },
+    {
+      "start": 113.78,
+      "end": 114.514,
+      "text": "Thank you."
+    },
+    {
+      "start": 114.72,
+      "end": 122.233,
+      "text": "[ MUSIC ]"
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=D1eAelbEMew",
+  "caption_type": "人工字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:01.673700+08:00",
+  "source_page": "https://www.youtube.com/watch?v=D1eAelbEMew",
+  "video_metadata": {
+    "title": "3rd Place Winner / Jyotirmay Dwivedi / 2026 PPG Pitch Competition",
+    "author": "Penn State MRI",
+    "lengthSeconds": "122",
+    "videoId": "D1eAelbEMew"
+  }
+}

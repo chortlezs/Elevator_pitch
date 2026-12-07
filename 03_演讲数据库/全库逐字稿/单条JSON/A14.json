@@ -1,0 +1,109 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=4-JpHVt4kaw",
+  "language": "en-CA",
+  "segments": [
+    {
+      "start": 9.6,
+      "end": 12.16,
+      "text": "Have you ever thought about \nhow long you sit each day?"
+    },
+    {
+      "start": 12.16,
+      "end": 16.0,
+      "text": "In Canada, it’s over nine and a \nhalf hours — more than we sleep."
+    },
+    {
+      "start": 16.0,
+      "end": 19.36,
+      "text": "No surprise then that four in five \nCanadians experience back pain,"
+    },
+    {
+      "start": 19.36,
+      "end": 21.68,
+      "text": "costing our economy billions each year."
+    },
+    {
+      "start": 21.68,
+      "end": 25.44,
+      "text": "We weren’t made to sit this much — and \nour chairs weren’t made to help us."
+    },
+    {
+      "start": 25.44,
+      "end": 29.36,
+      "text": "Poor posture isn’t just uncomfortable — \nit drains energy, causes chronic pain,"
+    },
+    {
+      "start": 29.36,
+      "end": 31.28,
+      "text": "and affects long-term health."
+    },
+    {
+      "start": 31.28,
+      "end": 35.28,
+      "text": "Yet most of us don’t even notice \nwe’re slouching… until it’s too late."
+    },
+    {
+      "start": 35.28,
+      "end": 39.36,
+      "text": "That’s why I’m creating a smart haptic \nchair that acts like a gentle coach."
+    },
+    {
+      "start": 39.36,
+      "end": 44.48,
+      "text": "It senses how you sit — and when your posture \nslips, it gives a soft vibration to remind you."
+    },
+    {
+      "start": 44.48,
+      "end": 48.96,
+      "text": "If you’ve been sitting too long, it \nnudges you to stand, stretch, and reset."
+    },
+    {
+      "start": 48.96,
+      "end": 52.24,
+      "text": "Over time, it learns your habits, \nbecoming more personalized — like"
+    },
+    {
+      "start": 52.24,
+      "end": 54.96,
+      "text": "a wellness companion built right into your chair."
+    },
+    {
+      "start": 54.96,
+      "end": 56.88,
+      "text": "By preventing pain before it starts,"
+    },
+    {
+      "start": 56.88,
+      "end": 61.04,
+      "text": "this chair helps Canadians work and live \nmore comfortably — every single day."
+    },
+    {
+      "start": 61.04,
+      "end": 64.32,
+      "text": "Because in a country where sitting \nhas quietly become a health crisis…"
+    },
+    {
+      "start": 64.32,
+      "end": 67.6,
+      "text": "maybe it’s time our chairs \ndid more than just support us."
+    },
+    {
+      "start": 67.6,
+      "end": 69.44,
+      "text": "Maybe they should care for us too."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=4-JpHVt4kaw",
+  "caption_type": "人工字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:07.974827+08:00",
+  "source_page": "https://www.youtube.com/watch?v=4-JpHVt4kaw",
+  "video_metadata": {
+    "title": "The Chair That Cares: Smart Sitting for a Healthier Canada_ Faisal Mohd",
+    "author": "uOGRADflix Concours-Competition",
+    "lengthSeconds": "70",
+    "videoId": "4-JpHVt4kaw"
+  }
+}

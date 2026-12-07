@@ -1,0 +1,104 @@
+{
+  "id": "C32",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "hello world",
+      "occurrence": 0,
+      "reason": "称呼全球观看者。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "附带评论",
+      "quote": "and nope I'm not a spy",
+      "occurrence": 0,
+      "reason": "用非间谍玩笑回应多国籍多语背景。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "I have a couple of things in common with his mesmerizing under the Great Barrier Reef diverse and complex except I'm not as old and huge and able to be seen from out of space",
+      "occurrence": 0,
+      "reason": "把个人多样复杂与珊瑚礁比较，自我推介解释功能较弱。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "please don't touch",
+      "occurrence": 0,
+      "reason": "要求观众保护自然不触碰。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we must respect and protect nature from Human disregard",
+      "occurrence": 0,
+      "reason": "we将听众纳入保护责任。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "we must respect and protect nature from Human disregard",
+      "occurrence": 0,
+      "reason": "must要求尊重保护自然。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "let's not forget that living the local culture is a must as well",
+      "occurrence": 0,
+      "reason": "let us包含观众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "let's not forget that living the local culture is a must as well",
+      "occurrence": 0,
+      "reason": "要求记得体验本地文化。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "I'll help you see what I see",
+      "occurrence": 0,
+      "reason": "you将观众纳入虚拟旅行。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "people of the world",
+      "occurrence": 0,
+      "reason": "直接呼告观众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "remember wisdom begins in Wonder",
+      "occurrence": 0,
+      "reason": "要求记住格言。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "make time for the world today",
+      "occurrence": 0,
+      "reason": "邀请投入时间探索世界。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

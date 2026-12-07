@@ -1,0 +1,62 @@
+{
+  "id": "V16",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we're here to talk to you today",
+      "occurrence": 0,
+      "reason": "you指向当前听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "elevated intraanial pressure or ICP",
+      "occurrence": 0,
+      "reason": "给出颅内压缩写，术语错识。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "Ocular ultrasound is a promising non-invasive approach to assessing elevated ICP by measuring the optic nerve sheath diameter or ONSD.",
+      "occurrence": 0,
+      "reason": "给出视神经鞘直径及缩写。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "the benefits of invasive monitoring devices, namely accurate brain pressure data",
+      "occurrence": 0,
+      "reason": "用namely澄清侵入式监测益处具体所指。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "can result from traumatic brain injuries, stroke and cardiac arrest.",
+      "occurrence": 0,
+      "reason": "以创伤、卒中和心停等说明颅压升高原因。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "补标疾病状态的一般原因与实例关系。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "V16：复读本篇与B独立结果后，与B核对同一定义功能，统一为完整分句原文范围。；与B核对同一重述功能，统一为完整分句原文范围。。仍有1处依角色、字幕或分类边界待确认。",
+    "changes": [
+      "与B核对同一定义功能，统一为完整分句原文范围。",
+      "与B核对同一重述功能，统一为完整分句原文范围。"
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "A54",
+  "expert": "B",
+  "status": "done",
+  "fields": {
+    "purpose": {
+      "value": "解释细胞生长调控研究及疾病意义",
+      "status": "supported",
+      "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+      "source": "逐字稿全文；https://www.youtube.com/watch?v=Y98RmB5uLa0",
+      "alternatives": []
+    },
+    "audience_type": {
+      "value": "普通听众",
+      "status": "inferred",
+      "evidence": "官方简介解释电梯演讲用于广泛人际联结，全文通俗类比且称room内人；实际受众知识构成未披露。",
+      "source": "cached_public_metadata.description；逐字稿；https://www.ascb.org/society-news/elevator-speech-video-contest-what-amazon-com-can-teach-us-about-cell-protein-delivery-systems-2/",
+      "alternatives": [
+        "有一定专业知识的非专家"
+      ]
+    },
+    "audience_size": {
+      "value": null,
+      "status": "uncertain",
+      "evidence": "没有本轮现场画面或可靠人数资料，无法确定原交流规模；上传平台不作人数证据。",
+      "source": "既有数据库材料形式/核验备注；https://www.ascb.org/society-news/elevator-speech-video-contest-what-amazon-com-can-teach-us-about-cell-protein-delivery-systems-2/",
+      "alternatives": [
+        "单人",
+        "小规模",
+        "大规模"
+      ]
+    },
+    "context": {
+      "value": "竞赛",
+      "status": "supported",
+      "evidence": "既有来源将此条标为真实参赛作品；本轮未重新访问来源。",
+      "source": "既有数据库材料形式/核验备注；https://www.ascb.org/society-news/elevator-speech-video-contest-what-amazon-com-can-teach-us-about-cell-protein-delivery-systems-2/",
+      "alternatives": []
+    },
+    "duration": {
+      "value": 110.261,
+      "status": "supported",
+      "evidence": "既有整片时长及依据：110.261秒 · 既有浏览器媒体播放检查；可能含片头片尾，尚未人工划定净演讲。",
+      "source": "record.整片时长秒；record.时长及依据；https://www.youtube.com/watch?v=Y98RmB5uLa0",
+      "alternatives": [],
+      "scope": "video_runtime"
+    },
+    "format": {
+      "value": "线下",
+      "status": "inferred",
+      "evidence": "every single person in this room提示同处一室，但可能是预录模拟场景，未观看。",
+      "source": "逐字稿every single person in this room；https://www.youtube.com/watch?v=Y98RmB5uLa0",
+      "alternatives": [
+        "预录视频"
+      ]
+    }
+  },
+  "notes": "依据已存来源和逐字稿判断，未冒充本轮视频观看或来源重访。"
+}

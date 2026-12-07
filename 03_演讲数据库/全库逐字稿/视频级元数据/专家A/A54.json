@@ -1,0 +1,55 @@
+{
+  "id": "A54",
+  "expert": "A",
+  "status": "done",
+  "fields": {
+    "purpose": {
+      "value": "介绍细胞生长调控研究并建立研究联系",
+      "status": "inferred",
+      "evidence": "逐字稿：“my work will hopefully help us understand these relationships”；该交流目的为全文功能概括，未出现明确同等请求。",
+      "source": "共同逐字稿 A54；https://www.youtube.com/watch?v=Y98RmB5uLa0",
+      "alternatives": []
+    },
+    "audience_type": {
+      "value": "有一定专业知识的非专家",
+      "status": "inferred",
+      "evidence": "依跨学科赛事/研究传播背景推测目标听众，未核对实际专业背景。",
+      "source": "既有来源记录：https://www.ascb.org/society-news/elevator-speech-video-contest-what-amazon-com-can-teach-us-about-cell-protein-delivery-systems-2/；原视频：https://www.youtube.com/watch?v=Y98RmB5uLa0",
+      "alternatives": []
+    },
+    "audience_size": {
+      "value": null,
+      "status": "uncertain",
+      "evidence": "未取得原交流人数、场地或听众画面证据；公开上传不代表原听众规模。",
+      "source": "既有来源记录：https://www.ascb.org/society-news/elevator-speech-video-contest-what-amazon-com-can-teach-us-about-cell-protein-delivery-systems-2/；原视频：https://www.youtube.com/watch?v=Y98RmB5uLa0",
+      "alternatives": [
+        "单人",
+        "小规模",
+        "大规模"
+      ]
+    },
+    "context": {
+      "value": "竞赛",
+      "status": "supported",
+      "evidence": "现有材料形式/赛事名单：“真实竞赛演讲／单人作品”；美国细胞生物学会 2023 年比赛获奖作品独立 YouTube 嵌入视频。",
+      "source": "既有来源记录：https://www.ascb.org/society-news/elevator-speech-video-contest-what-amazon-com-can-teach-us-about-cell-protein-delivery-systems-2/；原视频：https://www.youtube.com/watch?v=Y98RmB5uLa0",
+      "alternatives": []
+    },
+    "duration": {
+      "value": 110.261,
+      "status": "supported",
+      "evidence": "复用既有视频时长：110.261秒 · 既有浏览器媒体播放检查；可能包含片头片尾，净演讲起止未人工划定。",
+      "source": "数据库整片时长秒及其时长依据；https://www.youtube.com/watch?v=Y98RmB5uLa0",
+      "alternatives": [],
+      "scope": "video_runtime"
+    },
+    "format": {
+      "value": "线下",
+      "status": "supported",
+      "evidence": "逐字稿明确“every single person in this room”，指向与讲者同室听众。",
+      "source": "既有来源记录：https://www.ascb.org/society-news/elevator-speech-video-contest-what-amazon-com-can-teach-us-about-cell-protein-delivery-systems-2/；原视频：https://www.youtube.com/watch?v=Y98RmB5uLa0",
+      "alternatives": []
+    }
+  },
+  "notes": "依据现有逐字稿与来源记录判读，本轮未播放视频或重新访问来源；未知项保留。"
+}

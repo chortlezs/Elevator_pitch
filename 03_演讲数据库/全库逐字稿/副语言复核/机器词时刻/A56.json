@@ -1,0 +1,1770 @@
+{
+  "video_id": "A56",
+  "audio_sha256": "a5dc8463871c84910e122005d65bdc1b94ef3d6298d9ceeca4be50d3939326eb",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 4.4,
+      "end": 5.08,
+      "word": " magnets.",
+      "probability": 0.6096
+    },
+    {
+      "start": 5.72,
+      "end": 5.88,
+      "word": " They",
+      "probability": 0.97458
+    },
+    {
+      "start": 5.88,
+      "end": 5.92,
+      "word": " are",
+      "probability": 0.48643
+    },
+    {
+      "start": 5.92,
+      "end": 6.28,
+      "word": " complicated,",
+      "probability": 0.74782
+    },
+    {
+      "start": 6.6,
+      "end": 6.68,
+      "word": " but",
+      "probability": 0.98586
+    },
+    {
+      "start": 6.68,
+      "end": 7.0,
+      "word": " vital",
+      "probability": 0.9899
+    },
+    {
+      "start": 7.0,
+      "end": 7.2,
+      "word": " part",
+      "probability": 0.96593
+    },
+    {
+      "start": 7.2,
+      "end": 7.32,
+      "word": " of",
+      "probability": 0.99423
+    },
+    {
+      "start": 7.32,
+      "end": 7.54,
+      "word": " physics",
+      "probability": 0.9972
+    },
+    {
+      "start": 7.54,
+      "end": 7.8,
+      "word": " and",
+      "probability": 0.90462
+    },
+    {
+      "start": 7.8,
+      "end": 7.88,
+      "word": " the",
+      "probability": 0.93884
+    },
+    {
+      "start": 7.88,
+      "end": 8.04,
+      "word": " modern",
+      "probability": 0.99522
+    },
+    {
+      "start": 8.04,
+      "end": 8.4,
+      "word": " world.",
+      "probability": 0.99756
+    },
+    {
+      "start": 9.26,
+      "end": 9.42,
+      "word": " We",
+      "probability": 0.99335
+    },
+    {
+      "start": 9.42,
+      "end": 9.6,
+      "word": " use",
+      "probability": 0.98274
+    },
+    {
+      "start": 9.6,
+      "end": 9.86,
+      "word": " magnets",
+      "probability": 0.99909
+    },
+    {
+      "start": 9.86,
+      "end": 10.24,
+      "word": " for",
+      "probability": 0.99637
+    },
+    {
+      "start": 10.24,
+      "end": 10.52,
+      "word": " nearly",
+      "probability": 0.9954
+    },
+    {
+      "start": 10.52,
+      "end": 10.9,
+      "word": " all",
+      "probability": 0.99674
+    },
+    {
+      "start": 10.9,
+      "end": 11.2,
+      "word": " stable",
+      "probability": 0.99356
+    },
+    {
+      "start": 11.2,
+      "end": 11.6,
+      "word": " computer",
+      "probability": 0.96063
+    },
+    {
+      "start": 11.6,
+      "end": 12.02,
+      "word": " storage,",
+      "probability": 0.99567
+    },
+    {
+      "start": 12.58,
+      "end": 12.78,
+      "word": " so",
+      "probability": 0.99571
+    },
+    {
+      "start": 12.78,
+      "end": 13.1,
+      "word": " understanding",
+      "probability": 0.99561
+    },
+    {
+      "start": 13.1,
+      "end": 13.62,
+      "word": " how",
+      "probability": 0.99854
+    },
+    {
+      "start": 13.62,
+      "end": 13.8,
+      "word": " they",
+      "probability": 0.99879
+    },
+    {
+      "start": 13.8,
+      "end": 14.04,
+      "word": " work",
+      "probability": 0.99921
+    },
+    {
+      "start": 14.04,
+      "end": 14.42,
+      "word": " is",
+      "probability": 0.98598
+    },
+    {
+      "start": 14.42,
+      "end": 14.74,
+      "word": " critical.",
+      "probability": 0.99185
+    },
+    {
+      "start": 15.4,
+      "end": 15.92,
+      "word": " Not",
+      "probability": 0.99234
+    },
+    {
+      "start": 15.92,
+      "end": 16.22,
+      "word": " all",
+      "probability": 0.99879
+    },
+    {
+      "start": 16.22,
+      "end": 16.48,
+      "word": " materials",
+      "probability": 0.98751
+    },
+    {
+      "start": 16.48,
+      "end": 16.9,
+      "word": " behave",
+      "probability": 0.99628
+    },
+    {
+      "start": 16.9,
+      "end": 17.2,
+      "word": " the",
+      "probability": 0.99713
+    },
+    {
+      "start": 17.2,
+      "end": 17.38,
+      "word": " same",
+      "probability": 0.99949
+    },
+    {
+      "start": 17.38,
+      "end": 17.96,
+      "word": " magnetically,",
+      "probability": 0.99314
+    },
+    {
+      "start": 18.38,
+      "end": 18.48,
+      "word": " and",
+      "probability": 0.92177
+    },
+    {
+      "start": 18.48,
+      "end": 18.58,
+      "word": " this",
+      "probability": 0.98862
+    },
+    {
+      "start": 18.58,
+      "end": 18.7,
+      "word": " is",
+      "probability": 0.99388
+    },
+    {
+      "start": 18.7,
+      "end": 18.94,
+      "word": " because",
+      "probability": 0.9979
+    },
+    {
+      "start": 18.94,
+      "end": 19.3,
+      "word": " of",
+      "probability": 0.99888
+    },
+    {
+      "start": 19.3,
+      "end": 19.52,
+      "word": " certain",
+      "probability": 0.99727
+    },
+    {
+      "start": 19.52,
+      "end": 20.08,
+      "word": " values",
+      "probability": 0.99867
+    },
+    {
+      "start": 20.08,
+      "end": 20.24,
+      "word": " intrinsic",
+      "probability": 0.93995
+    },
+    {
+      "start": 20.24,
+      "end": 20.7,
+      "word": " to",
+      "probability": 0.99606
+    },
+    {
+      "start": 20.7,
+      "end": 20.92,
+      "word": " them.",
+      "probability": 0.99556
+    },
+    {
+      "start": 21.62,
+      "end": 21.82,
+      "word": " Materials",
+      "probability": 0.98662
+    },
+    {
+      "start": 21.82,
+      "end": 22.18,
+      "word": " have",
+      "probability": 0.98402
+    },
+    {
+      "start": 22.18,
+      "end": 22.32,
+      "word": " all",
+      "probability": 0.99702
+    },
+    {
+      "start": 22.32,
+      "end": 22.46,
+      "word": " sorts",
+      "probability": 0.98479
+    },
+    {
+      "start": 22.46,
+      "end": 22.66,
+      "word": " of",
+      "probability": 0.99855
+    },
+    {
+      "start": 22.66,
+      "end": 22.94,
+      "word": " values",
+      "probability": 0.99736
+    },
+    {
+      "start": 22.94,
+      "end": 23.14,
+      "word": " that",
+      "probability": 0.97294
+    },
+    {
+      "start": 23.14,
+      "end": 23.4,
+      "word": " determine",
+      "probability": 0.98533
+    },
+    {
+      "start": 23.4,
+      "end": 23.72,
+      "word": " how",
+      "probability": 0.99752
+    },
+    {
+      "start": 23.72,
+      "end": 23.88,
+      "word": " they",
+      "probability": 0.99794
+    },
+    {
+      "start": 23.88,
+      "end": 24.16,
+      "word": " behave",
+      "probability": 0.9971
+    },
+    {
+      "start": 24.16,
+      "end": 24.44,
+      "word": " physically.",
+      "probability": 0.99715
+    },
+    {
+      "start": 25.12,
+      "end": 25.24,
+      "word": " For",
+      "probability": 0.9908
+    },
+    {
+      "start": 25.24,
+      "end": 25.46,
+      "word": " example,",
+      "probability": 0.99941
+    },
+    {
+      "start": 26.52,
+      "end": 26.72,
+      "word": " If",
+      "probability": 0.70487
+    },
+    {
+      "start": 26.72,
+      "end": 26.8,
+      "word": " the",
+      "probability": 0.96761
+    },
+    {
+      "start": 26.8,
+      "end": 27.16,
+      "word": " density",
+      "probability": 0.99864
+    },
+    {
+      "start": 27.16,
+      "end": 27.36,
+      "word": " of",
+      "probability": 0.99796
+    },
+    {
+      "start": 27.36,
+      "end": 27.44,
+      "word": " a",
+      "probability": 0.93943
+    },
+    {
+      "start": 27.44,
+      "end": 27.66,
+      "word": " material",
+      "probability": 0.99849
+    },
+    {
+      "start": 27.66,
+      "end": 28.02,
+      "word": " is",
+      "probability": 0.99613
+    },
+    {
+      "start": 28.02,
+      "end": 28.3,
+      "word": " greater",
+      "probability": 0.99853
+    },
+    {
+      "start": 28.3,
+      "end": 28.56,
+      "word": " than",
+      "probability": 0.99677
+    },
+    {
+      "start": 28.56,
+      "end": 28.68,
+      "word": " that",
+      "probability": 0.97183
+    },
+    {
+      "start": 28.68,
+      "end": 28.76,
+      "word": " of",
+      "probability": 0.95059
+    },
+    {
+      "start": 28.76,
+      "end": 28.98,
+      "word": " water,",
+      "probability": 0.99774
+    },
+    {
+      "start": 29.24,
+      "end": 29.36,
+      "word": " it",
+      "probability": 0.99621
+    },
+    {
+      "start": 29.36,
+      "end": 29.46,
+      "word": " will",
+      "probability": 0.99416
+    },
+    {
+      "start": 29.46,
+      "end": 29.68,
+      "word": " sink.",
+      "probability": 0.91961
+    },
+    {
+      "start": 29.68,
+      "end": 30.22,
+      "word": " In",
+      "probability": 0.10109
+    },
+    {
+      "start": 30.22,
+      "end": 30.76,
+      "word": " the",
+      "probability": 0.85935
+    },
+    {
+      "start": 30.76,
+      "end": 30.9,
+      "word": " same",
+      "probability": 0.98755
+    },
+    {
+      "start": 30.9,
+      "end": 31.14,
+      "word": " way,",
+      "probability": 0.99234
+    },
+    {
+      "start": 31.48,
+      "end": 31.82,
+      "word": " materials",
+      "probability": 0.95333
+    },
+    {
+      "start": 31.82,
+      "end": 32.04,
+      "word": " have",
+      "probability": 0.9824
+    },
+    {
+      "start": 32.04,
+      "end": 32.34,
+      "word": " values",
+      "probability": 0.98248
+    },
+    {
+      "start": 32.34,
+      "end": 32.52,
+      "word": " that",
+      "probability": 0.97863
+    },
+    {
+      "start": 32.52,
+      "end": 32.74,
+      "word": " determine",
+      "probability": 0.99111
+    },
+    {
+      "start": 32.74,
+      "end": 33.12,
+      "word": " how",
+      "probability": 0.99021
+    },
+    {
+      "start": 33.12,
+      "end": 33.24,
+      "word": " they",
+      "probability": 0.4502
+    },
+    {
+      "start": 33.24,
+      "end": 33.42,
+      "word": " behave",
+      "probability": 0.97196
+    },
+    {
+      "start": 33.42,
+      "end": 34.04,
+      "word": " magnetically.",
+      "probability": 0.99229
+    },
+    {
+      "start": 35.16,
+      "end": 35.46,
+      "word": " As",
+      "probability": 0.92644
+    },
+    {
+      "start": 35.46,
+      "end": 35.58,
+      "word": " you",
+      "probability": 0.99681
+    },
+    {
+      "start": 35.58,
+      "end": 35.7,
+      "word": " might",
+      "probability": 0.97069
+    },
+    {
+      "start": 35.7,
+      "end": 35.96,
+      "word": " guess,",
+      "probability": 0.99084
+    },
+    {
+      "start": 36.46,
+      "end": 36.86,
+      "word": " scientists",
+      "probability": 0.98565
+    },
+    {
+      "start": 36.86,
+      "end": 37.16,
+      "word": " really",
+      "probability": 0.99039
+    },
+    {
+      "start": 37.16,
+      "end": 37.44,
+      "word": " want",
+      "probability": 0.99227
+    },
+    {
+      "start": 37.44,
+      "end": 37.58,
+      "word": " to",
+      "probability": 0.99778
+    },
+    {
+      "start": 37.58,
+      "end": 37.74,
+      "word": " know",
+      "probability": 0.99914
+    },
+    {
+      "start": 37.74,
+      "end": 37.94,
+      "word": " those",
+      "probability": 0.99092
+    },
+    {
+      "start": 37.94,
+      "end": 38.18,
+      "word": " magnetic",
+      "probability": 0.99285
+    },
+    {
+      "start": 38.18,
+      "end": 38.66,
+      "word": " values",
+      "probability": 0.99616
+    },
+    {
+      "start": 38.66,
+      "end": 38.94,
+      "word": " for",
+      "probability": 0.98388
+    },
+    {
+      "start": 38.94,
+      "end": 39.28,
+      "word": " all",
+      "probability": 0.99139
+    },
+    {
+      "start": 39.28,
+      "end": 39.5,
+      "word": " kinds",
+      "probability": 0.97157
+    },
+    {
+      "start": 39.5,
+      "end": 39.64,
+      "word": " of",
+      "probability": 0.99792
+    },
+    {
+      "start": 39.64,
+      "end": 39.88,
+      "word": " materials.",
+      "probability": 0.99682
+    },
+    {
+      "start": 40.72,
+      "end": 40.88,
+      "word": " But",
+      "probability": 0.89758
+    },
+    {
+      "start": 40.88,
+      "end": 41.02,
+      "word": " right",
+      "probability": 0.96832
+    },
+    {
+      "start": 41.02,
+      "end": 41.32,
+      "word": " now,",
+      "probability": 0.99918
+    },
+    {
+      "start": 41.32,
+      "end": 41.82,
+      "word": " it's",
+      "probability": 0.98205
+    },
+    {
+      "start": 41.82,
+      "end": 42.06,
+      "word": " very",
+      "probability": 0.99245
+    },
+    {
+      "start": 42.06,
+      "end": 42.52,
+      "word": " hard",
+      "probability": 0.99941
+    },
+    {
+      "start": 42.52,
+      "end": 42.7,
+      "word": " to",
+      "probability": 0.99797
+    },
+    {
+      "start": 42.7,
+      "end": 43.0,
+      "word": " accurately",
+      "probability": 0.99871
+    },
+    {
+      "start": 43.0,
+      "end": 43.46,
+      "word": " determine",
+      "probability": 0.99427
+    },
+    {
+      "start": 43.46,
+      "end": 43.78,
+      "word": " them.",
+      "probability": 0.98464
+    },
+    {
+      "start": 44.3,
+      "end": 44.64,
+      "word": " However,",
+      "probability": 0.99766
+    },
+    {
+      "start": 44.78,
+      "end": 45.14,
+      "word": " it",
+      "probability": 0.99584
+    },
+    {
+      "start": 45.14,
+      "end": 45.24,
+      "word": " is",
+      "probability": 0.99539
+    },
+    {
+      "start": 45.24,
+      "end": 45.54,
+      "word": " relatively",
+      "probability": 0.99536
+    },
+    {
+      "start": 45.54,
+      "end": 46.2,
+      "word": " easy",
+      "probability": 0.99898
+    },
+    {
+      "start": 46.2,
+      "end": 46.56,
+      "word": " to",
+      "probability": 0.99968
+    },
+    {
+      "start": 46.56,
+      "end": 47.04,
+      "word": " simulate",
+      "probability": 0.99841
+    },
+    {
+      "start": 47.04,
+      "end": 47.2,
+      "word": " a",
+      "probability": 0.9929
+    },
+    {
+      "start": 47.2,
+      "end": 47.5,
+      "word": " material",
+      "probability": 0.99846
+    },
+    {
+      "start": 47.5,
+      "end": 48.2,
+      "word": " if",
+      "probability": 0.92988
+    },
+    {
+      "start": 48.2,
+      "end": 48.58,
+      "word": " we",
+      "probability": 0.99899
+    },
+    {
+      "start": 48.58,
+      "end": 48.96,
+      "word": " randomly",
+      "probability": 0.99824
+    },
+    {
+      "start": 48.96,
+      "end": 49.68,
+      "word": " generate",
+      "probability": 0.99816
+    },
+    {
+      "start": 49.68,
+      "end": 50.12,
+      "word": " magnetic",
+      "probability": 0.99753
+    },
+    {
+      "start": 50.12,
+      "end": 50.84,
+      "word": " values",
+      "probability": 0.99678
+    },
+    {
+      "start": 50.84,
+      "end": 51.18,
+      "word": " for",
+      "probability": 0.99912
+    },
+    {
+      "start": 51.18,
+      "end": 51.44,
+      "word": " it.",
+      "probability": 0.99662
+    },
+    {
+      "start": 52.56,
+      "end": 53.16,
+      "word": " Because",
+      "probability": 0.98811
+    },
+    {
+      "start": 53.16,
+      "end": 53.34,
+      "word": " no",
+      "probability": 0.97136
+    },
+    {
+      "start": 53.34,
+      "end": 53.5,
+      "word": " two",
+      "probability": 0.89423
+    },
+    {
+      "start": 53.5,
+      "end": 53.72,
+      "word": " materials",
+      "probability": 0.99637
+    },
+    {
+      "start": 53.72,
+      "end": 54.04,
+      "word": " with",
+      "probability": 0.99687
+    },
+    {
+      "start": 54.04,
+      "end": 54.3,
+      "word": " different",
+      "probability": 0.99872
+    },
+    {
+      "start": 54.3,
+      "end": 54.72,
+      "word": " magnetic",
+      "probability": 0.99795
+    },
+    {
+      "start": 54.72,
+      "end": 55.42,
+      "word": " values",
+      "probability": 0.99386
+    },
+    {
+      "start": 55.42,
+      "end": 55.8,
+      "word": " should",
+      "probability": 0.9873
+    },
+    {
+      "start": 55.8,
+      "end": 56.02,
+      "word": " behave",
+      "probability": 0.99815
+    },
+    {
+      "start": 56.02,
+      "end": 56.66,
+      "word": " identically,",
+      "probability": 0.99792
+    },
+    {
+      "start": 56.66,
+      "end": 57.36,
+      "word": " in",
+      "probability": 0.23379
+    },
+    {
+      "start": 57.36,
+      "end": 57.6,
+      "word": " theory,",
+      "probability": 0.99731
+    },
+    {
+      "start": 57.6,
+      "end": 57.82,
+      "word": " the",
+      "probability": 0.99262
+    },
+    {
+      "start": 57.82,
+      "end": 58.06,
+      "word": " behavior",
+      "probability": 0.93858
+    },
+    {
+      "start": 58.06,
+      "end": 58.4,
+      "word": " of",
+      "probability": 0.9963
+    },
+    {
+      "start": 58.4,
+      "end": 58.44,
+      "word": " a",
+      "probability": 0.92346
+    },
+    {
+      "start": 58.44,
+      "end": 58.68,
+      "word": " material",
+      "probability": 0.99572
+    },
+    {
+      "start": 58.68,
+      "end": 59.18,
+      "word": " is",
+      "probability": 0.93617
+    },
+    {
+      "start": 59.18,
+      "end": 59.78,
+      "word": " uniquely",
+      "probability": 0.99428
+    },
+    {
+      "start": 59.78,
+      "end": 60.26,
+      "word": " dependent",
+      "probability": 0.9953
+    },
+    {
+      "start": 60.26,
+      "end": 60.64,
+      "word": " on",
+      "probability": 0.99768
+    },
+    {
+      "start": 60.64,
+      "end": 60.92,
+      "word": " and",
+      "probability": 0.8695
+    },
+    {
+      "start": 60.92,
+      "end": 61.18,
+      "word": " contains",
+      "probability": 0.96818
+    },
+    {
+      "start": 61.18,
+      "end": 61.5,
+      "word": " information",
+      "probability": 0.93108
+    },
+    {
+      "start": 61.5,
+      "end": 62.1,
+      "word": " about",
+      "probability": 0.99762
+    },
+    {
+      "start": 62.1,
+      "end": 62.42,
+      "word": " its",
+      "probability": 0.94735
+    },
+    {
+      "start": 62.42,
+      "end": 62.64,
+      "word": " magnetic",
+      "probability": 0.99523
+    },
+    {
+      "start": 62.64,
+      "end": 63.26,
+      "word": " values.",
+      "probability": 0.99513
+    },
+    {
+      "start": 64.26,
+      "end": 64.7,
+      "word": " The",
+      "probability": 0.99081
+    },
+    {
+      "start": 64.7,
+      "end": 64.88,
+      "word": " way",
+      "probability": 0.99952
+    },
+    {
+      "start": 64.88,
+      "end": 65.06,
+      "word": " we",
+      "probability": 0.99767
+    },
+    {
+      "start": 65.06,
+      "end": 65.2,
+      "word": " can",
+      "probability": 0.99774
+    },
+    {
+      "start": 65.2,
+      "end": 65.46,
+      "word": " observe",
+      "probability": 0.99198
+    },
+    {
+      "start": 65.46,
+      "end": 65.66,
+      "word": " a",
+      "probability": 0.98464
+    },
+    {
+      "start": 65.66,
+      "end": 66.82,
+      "word": " material's",
+      "probability": 0.70872
+    },
+    {
+      "start": 66.82,
+      "end": 67.28,
+      "word": " behavior",
+      "probability": 0.99299
+    },
+    {
+      "start": 67.28,
+      "end": 68.42,
+      "word": " reproducibly",
+      "probability": 0.9653
+    },
+    {
+      "start": 68.42,
+      "end": 68.92,
+      "word": " is",
+      "probability": 0.93714
+    },
+    {
+      "start": 68.92,
+      "end": 69.04,
+      "word": " by",
+      "probability": 0.99803
+    },
+    {
+      "start": 69.04,
+      "end": 69.28,
+      "word": " putting",
+      "probability": 0.99924
+    },
+    {
+      "start": 69.28,
+      "end": 69.42,
+      "word": " it",
+      "probability": 0.99294
+    },
+    {
+      "start": 69.42,
+      "end": 69.54,
+      "word": " in",
+      "probability": 0.99548
+    },
+    {
+      "start": 69.54,
+      "end": 69.64,
+      "word": " the",
+      "probability": 0.99752
+    },
+    {
+      "start": 69.64,
+      "end": 69.9,
+      "word": " field",
+      "probability": 0.99785
+    },
+    {
+      "start": 69.9,
+      "end": 70.12,
+      "word": " of",
+      "probability": 0.99457
+    },
+    {
+      "start": 70.12,
+      "end": 70.16,
+      "word": " a",
+      "probability": 0.99366
+    },
+    {
+      "start": 70.16,
+      "end": 70.38,
+      "word": " giant",
+      "probability": 0.99843
+    },
+    {
+      "start": 70.38,
+      "end": 70.76,
+      "word": " magnet.",
+      "probability": 0.99638
+    },
+    {
+      "start": 71.88,
+      "end": 72.44,
+      "word": " As",
+      "probability": 0.99318
+    },
+    {
+      "start": 72.44,
+      "end": 72.6,
+      "word": " we",
+      "probability": 0.99939
+    },
+    {
+      "start": 72.6,
+      "end": 72.84,
+      "word": " change",
+      "probability": 0.97288
+    },
+    {
+      "start": 72.84,
+      "end": 73.38,
+      "word": " the",
+      "probability": 0.99926
+    },
+    {
+      "start": 73.38,
+      "end": 73.8,
+      "word": " strength",
+      "probability": 0.99752
+    },
+    {
+      "start": 73.8,
+      "end": 73.98,
+      "word": " of",
+      "probability": 0.99821
+    },
+    {
+      "start": 73.98,
+      "end": 74.1,
+      "word": " that",
+      "probability": 0.99117
+    },
+    {
+      "start": 74.1,
+      "end": 74.4,
+      "word": " magnetic",
+      "probability": 0.99883
+    },
+    {
+      "start": 74.4,
+      "end": 74.84,
+      "word": " field,",
+      "probability": 0.99832
+    },
+    {
+      "start": 74.84,
+      "end": 75.2,
+      "word": " it's",
+      "probability": 0.97157
+    },
+    {
+      "start": 75.2,
+      "end": 75.4,
+      "word": " in,",
+      "probability": 0.99533
+    },
+    {
+      "start": 75.6,
+      "end": 75.68,
+      "word": " we",
+      "probability": 0.99771
+    },
+    {
+      "start": 75.68,
+      "end": 75.84,
+      "word": " can",
+      "probability": 0.99308
+    },
+    {
+      "start": 75.84,
+      "end": 76.14,
+      "word": " track",
+      "probability": 0.9977
+    },
+    {
+      "start": 76.14,
+      "end": 76.58,
+      "word": " how",
+      "probability": 0.9987
+    },
+    {
+      "start": 76.58,
+      "end": 76.76,
+      "word": " the",
+      "probability": 0.99864
+    },
+    {
+      "start": 76.76,
+      "end": 77.06,
+      "word": " material",
+      "probability": 0.99778
+    },
+    {
+      "start": 77.06,
+      "end": 77.6,
+      "word": " behaves",
+      "probability": 0.9988
+    },
+    {
+      "start": 77.6,
+      "end": 79.16,
+      "word": " and",
+      "probability": 0.86754
+    },
+    {
+      "start": 79.16,
+      "end": 79.4,
+      "word": " get",
+      "probability": 0.99919
+    },
+    {
+      "start": 79.4,
+      "end": 79.54,
+      "word": " a",
+      "probability": 0.99936
+    },
+    {
+      "start": 79.54,
+      "end": 80.0,
+      "word": " fingerprint",
+      "probability": 0.8703
+    },
+    {
+      "start": 80.0,
+      "end": 80.5,
+      "word": " of",
+      "probability": 0.998
+    },
+    {
+      "start": 80.5,
+      "end": 80.6,
+      "word": " the",
+      "probability": 0.99755
+    },
+    {
+      "start": 80.6,
+      "end": 80.9,
+      "word": " material.",
+      "probability": 0.99895
+    },
+    {
+      "start": 82.08,
+      "end": 82.64,
+      "word": " We're",
+      "probability": 0.9604
+    },
+    {
+      "start": 82.64,
+      "end": 82.88,
+      "word": " hopeful",
+      "probability": 0.99811
+    },
+    {
+      "start": 82.88,
+      "end": 83.36,
+      "word": " If",
+      "probability": 0.17711
+    },
+    {
+      "start": 83.36,
+      "end": 83.46,
+      "word": " we",
+      "probability": 0.89548
+    },
+    {
+      "start": 83.46,
+      "end": 83.82,
+      "word": " simulate",
+      "probability": 0.97705
+    },
+    {
+      "start": 83.82,
+      "end": 84.34,
+      "word": " thousands",
+      "probability": 0.96657
+    },
+    {
+      "start": 84.34,
+      "end": 84.58,
+      "word": " of",
+      "probability": 0.99619
+    },
+    {
+      "start": 84.58,
+      "end": 84.84,
+      "word": " materials,",
+      "probability": 0.98146
+    },
+    {
+      "start": 85.62,
+      "end": 85.8,
+      "word": " can",
+      "probability": 0.99276
+    },
+    {
+      "start": 85.8,
+      "end": 86.1,
+      "word": " feed",
+      "probability": 0.94654
+    },
+    {
+      "start": 86.1,
+      "end": 86.42,
+      "word": " the",
+      "probability": 0.97984
+    },
+    {
+      "start": 86.42,
+      "end": 86.82,
+      "word": " randomly",
+      "probability": 0.98952
+    },
+    {
+      "start": 86.82,
+      "end": 87.46,
+      "word": " generated",
+      "probability": 0.97553
+    },
+    {
+      "start": 87.46,
+      "end": 88.04,
+      "word": " values",
+      "probability": 0.9959
+    },
+    {
+      "start": 88.04,
+      "end": 89.16,
+      "word": " and",
+      "probability": 0.87975
+    },
+    {
+      "start": 89.16,
+      "end": 89.28,
+      "word": " the",
+      "probability": 0.99301
+    },
+    {
+      "start": 89.28,
+      "end": 89.62,
+      "word": " fingerprint",
+      "probability": 0.9728
+    },
+    {
+      "start": 89.62,
+      "end": 90.22,
+      "word": " image",
+      "probability": 0.98462
+    },
+    {
+      "start": 90.22,
+      "end": 90.94,
+      "word": " of",
+      "probability": 0.93691
+    },
+    {
+      "start": 90.94,
+      "end": 91.36,
+      "word": " each",
+      "probability": 0.99223
+    },
+    {
+      "start": 91.36,
+      "end": 91.8,
+      "word": " material",
+      "probability": 0.99099
+    },
+    {
+      "start": 91.8,
+      "end": 92.18,
+      "word": " into",
+      "probability": 0.98416
+    },
+    {
+      "start": 92.18,
+      "end": 92.36,
+      "word": " a",
+      "probability": 0.99303
+    },
+    {
+      "start": 92.36,
+      "end": 92.66,
+      "word": " computer",
+      "probability": 0.99949
+    },
+    {
+      "start": 92.66,
+      "end": 93.06,
+      "word": " and",
+      "probability": 0.95733
+    },
+    {
+      "start": 93.06,
+      "end": 93.26,
+      "word": " use",
+      "probability": 0.98155
+    },
+    {
+      "start": 93.26,
+      "end": 93.5,
+      "word": " artificial",
+      "probability": 0.98773
+    },
+    {
+      "start": 93.5,
+      "end": 93.94,
+      "word": " intelligence",
+      "probability": 0.99586
+    },
+    {
+      "start": 93.94,
+      "end": 94.58,
+      "word": " to",
+      "probability": 0.99574
+    },
+    {
+      "start": 94.58,
+      "end": 94.92,
+      "word": " train",
+      "probability": 0.98829
+    },
+    {
+      "start": 94.92,
+      "end": 95.08,
+      "word": " it",
+      "probability": 0.98993
+    },
+    {
+      "start": 95.08,
+      "end": 95.22,
+      "word": " to",
+      "probability": 0.99231
+    },
+    {
+      "start": 95.22,
+      "end": 95.5,
+      "word": " predict",
+      "probability": 0.99473
+    },
+    {
+      "start": 95.5,
+      "end": 95.74,
+      "word": " the",
+      "probability": 0.99482
+    },
+    {
+      "start": 95.74,
+      "end": 96.08,
+      "word": " values",
+      "probability": 0.98392
+    },
+    {
+      "start": 96.08,
+      "end": 96.28,
+      "word": " of",
+      "probability": 0.65739
+    },
+    {
+      "start": 96.28,
+      "end": 96.34,
+      "word": " the",
+      "probability": 0.91229
+    },
+    {
+      "start": 96.34,
+      "end": 96.68,
+      "word": " material",
+      "probability": 0.99174
+    },
+    {
+      "start": 96.68,
+      "end": 97.34,
+      "word": " just",
+      "probability": 0.87577
+    },
+    {
+      "start": 97.34,
+      "end": 97.6,
+      "word": " from",
+      "probability": 0.99811
+    },
+    {
+      "start": 97.6,
+      "end": 97.76,
+      "word": " the",
+      "probability": 0.99638
+    },
+    {
+      "start": 97.76,
+      "end": 98.04,
+      "word": " fingerprint",
+      "probability": 0.98912
+    },
+    {
+      "start": 98.04,
+      "end": 98.48,
+      "word": " image,",
+      "probability": 0.99878
+    },
+    {
+      "start": 98.68,
+      "end": 99.0,
+      "word": " even",
+      "probability": 0.99792
+    },
+    {
+      "start": 99.0,
+      "end": 99.14,
+      "word": " if",
+      "probability": 0.9947
+    },
+    {
+      "start": 99.14,
+      "end": 99.22,
+      "word": " it's",
+      "probability": 0.97909
+    },
+    {
+      "start": 99.22,
+      "end": 99.42,
+      "word": " never",
+      "probability": 0.98785
+    },
+    {
+      "start": 99.42,
+      "end": 99.72,
+      "word": " seen",
+      "probability": 0.99874
+    },
+    {
+      "start": 99.72,
+      "end": 99.86,
+      "word": " it",
+      "probability": 0.66536
+    },
+    {
+      "start": 99.86,
+      "end": 100.1,
+      "word": " before.",
+      "probability": 0.99746
+    },
+    {
+      "start": 101.02,
+      "end": 101.5,
+      "word": " If",
+      "probability": 0.98844
+    },
+    {
+      "start": 101.5,
+      "end": 101.9,
+      "word": " training",
+      "probability": 0.99491
+    },
+    {
+      "start": 101.9,
+      "end": 102.14,
+      "word": " the",
+      "probability": 0.9841
+    },
+    {
+      "start": 102.14,
+      "end": 102.32,
+      "word": " AI",
+      "probability": 0.97606
+    },
+    {
+      "start": 102.32,
+      "end": 102.72,
+      "word": " goes",
+      "probability": 0.99341
+    },
+    {
+      "start": 102.72,
+      "end": 102.96,
+      "word": " well,",
+      "probability": 0.9581
+    },
+    {
+      "start": 103.4,
+      "end": 103.56,
+      "word": " more",
+      "probability": 0.9974
+    },
+    {
+      "start": 103.56,
+      "end": 103.88,
+      "word": " research",
+      "probability": 0.99828
+    },
+    {
+      "start": 103.88,
+      "end": 104.12,
+      "word": " can",
+      "probability": 0.98749
+    },
+    {
+      "start": 104.12,
+      "end": 104.22,
+      "word": " be",
+      "probability": 0.99918
+    },
+    {
+      "start": 104.22,
+      "end": 104.36,
+      "word": " done",
+      "probability": 0.99956
+    },
+    {
+      "start": 104.36,
+      "end": 104.54,
+      "word": " to",
+      "probability": 0.99921
+    },
+    {
+      "start": 104.54,
+      "end": 104.8,
+      "word": " improve",
+      "probability": 0.99795
+    },
+    {
+      "start": 104.8,
+      "end": 105.0,
+      "word": " the",
+      "probability": 0.99547
+    },
+    {
+      "start": 105.0,
+      "end": 105.48,
+      "word": " accuracy",
+      "probability": 0.9996
+    },
+    {
+      "start": 105.48,
+      "end": 105.9,
+      "word": " of",
+      "probability": 0.99921
+    },
+    {
+      "start": 105.9,
+      "end": 105.96,
+      "word": " the",
+      "probability": 0.95034
+    },
+    {
+      "start": 105.96,
+      "end": 106.38,
+      "word": " computer's",
+      "probability": 0.99244
+    },
+    {
+      "start": 106.38,
+      "end": 106.52,
+      "word": " prediction.",
+      "probability": 0.99599
+    },
+    {
+      "start": 107.22,
+      "end": 107.78,
+      "word": " Thank",
+      "probability": 0.99223
+    },
+    {
+      "start": 107.78,
+      "end": 107.98,
+      "word": " you.",
+      "probability": 0.99843
+    },
+    {
+      "start": 107.98,
+      "end": 108.04,
+      "word": " you.",
+      "probability": 0.99285
+    }
+  ],
+  "segments": [
+    {
+      "start": 4.4,
+      "end": 8.4,
+      "text": " magnets. They are complicated, but vital part of physics and the modern world."
+    },
+    {
+      "start": 9.26,
+      "end": 14.74,
+      "text": " We use magnets for nearly all stable computer storage, so understanding how they work is critical."
+    },
+    {
+      "start": 15.4,
+      "end": 20.92,
+      "text": " Not all materials behave the same magnetically, and this is because of certain values intrinsic to them."
+    },
+    {
+      "start": 21.62,
+      "end": 24.44,
+      "text": " Materials have all sorts of values that determine how they behave physically."
+    },
+    {
+      "start": 25.12,
+      "end": 29.68,
+      "text": " For example, density. If the density of a material is greater than that of water, it will sink."
+    },
+    {
+      "start": 29.68,
+      "end": 34.04,
+      "text": " In the same way, materials have values that determine how they behave magnetically."
+    },
+    {
+      "start": 35.16,
+      "end": 39.88,
+      "text": " As you might guess, scientists really want to know those magnetic values for all kinds of materials."
+    },
+    {
+      "start": 40.72,
+      "end": 43.78,
+      "text": " But right now, it's very hard to accurately determine them."
+    },
+    {
+      "start": 44.3,
+      "end": 51.44,
+      "text": " However, it is relatively easy to simulate a material if we randomly generate magnetic values for it."
+    },
+    {
+      "start": 52.56,
+      "end": 56.66,
+      "text": " Because no two materials with different magnetic values should behave identically,"
+    },
+    {
+      "start": 56.66,
+      "end": 62.1,
+      "text": " in theory, the behavior of a material is uniquely dependent on and contains information about"
+    },
+    {
+      "start": 62.1,
+      "end": 69.28,
+      "text": " its magnetic values. The way we can observe a material's behavior reproducibly is by putting"
+    },
+    {
+      "start": 69.28,
+      "end": 75.4,
+      "text": " it in the field of a giant magnet. As we change the strength of that magnetic field, it's in,"
+    },
+    {
+      "start": 75.6,
+      "end": 82.88,
+      "text": " we can track how the material behaves and get a fingerprint of the material. We're hopeful"
+    },
+    {
+      "start": 82.88,
+      "end": 100.1,
+      "text": " If we simulate thousands of materials, we can feed the randomly generated values and the fingerprint image of each material into a computer and use artificial intelligence to train it to predict the values of the material just from the fingerprint image, even if it's never seen it before."
+    },
+    {
+      "start": 101.02,
+      "end": 106.52,
+      "text": " If training the AI goes well, more research can be done to improve the accuracy of the computer's prediction."
+    },
+    {
+      "start": 107.22,
+      "end": 107.98,
+      "text": " Thank you."
+    },
+    {
+      "start": 107.98,
+      "end": 108.04,
+      "text": " Thank you."
+    }
+  ],
+  "created_at": "2026-12-07T13:26:38.640906+08:00"
+}

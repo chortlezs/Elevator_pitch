@@ -1,0 +1,16 @@
+{
+  "id": "V46",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "So instead of helping students read more, case master will help them remember more.",
+      "occurrence": 0,
+      "reason": "将主动回忆的价值重述为记住更多而非多读。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

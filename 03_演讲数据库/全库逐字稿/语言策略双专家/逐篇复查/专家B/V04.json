@@ -1,0 +1,65 @@
+{
+  "id": "V04",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "Now, why is this important?",
+      "occurrence": 0,
+      "reason": "自问自答解释重要性。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Let's find out.",
+      "occurrence": 0,
+      "reason": "邀请听众继续了解。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Let's find out.",
+      "occurrence": 0,
+      "reason": "let us把听众带入探索。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you shouldn't have to put your future at risk to follow your dreams.",
+      "occurrence": 0,
+      "reason": "you/your将安全问题联系观众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "Now, you may be asking, whose future is at risk?",
+      "occurrence": 0,
+      "reason": "模拟听众提问。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you may be asking",
+      "occurrence": 0,
+      "reason": "you直接指当前听众。",
+      "uncertain": false
+    }
+  ],
+  "notes": "you shouldnt have to在此陈述应享有的保障，非实际要求观众行动，未当指令。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "重读全文；方案功能说明不机械标定义，两个设问明确模拟观众；不把shouldnt risk当命令。"
+  },
+  "cross_review": {
+    "note": "重读全文；方案功能说明不机械标定义，两个设问明确模拟观众；不把shouldnt risk当命令。 交叉查看A本稿全部意见后，本稿未发现需要采纳的额外标签或范围修改。 当前保留指令、提问、观众指称；0处仍待确认。",
+    "changes": []
+  }
+}

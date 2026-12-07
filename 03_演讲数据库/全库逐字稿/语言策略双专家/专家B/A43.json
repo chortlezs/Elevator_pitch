@@ -1,0 +1,48 @@
+{
+  "id": "A43",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "can you imagine a world where doctors could identify if a patient can be cured or not in just about two weeks",
+      "occurrence": 0,
+      "reason": "邀请听众想象研究愿景。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "can you imagine a world where doctors could identify if a patient can be cured or not in just about two weeks",
+      "occurrence": 0,
+      "reason": "问句形式邀请想象。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "can you imagine a world where doctors could identify if a patient can be cured or not in just about two weeks",
+      "occurrence": 0,
+      "reason": "you指向观众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "in just about two weeks",
+      "occurrence": 0,
+      "reason": "把上文18天换成约两周的直观尺度。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "thank you for your time",
+      "occurrence": 0,
+      "reason": "you/your致谢当前听众。",
+      "uncertain": false
+    }
+  ],
+  "notes": "world想象是研究结果愿景，缺乏独立类比对应关系，未自动标类比。"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "C26",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "greetings future employer",
+      "occurrence": 0,
+      "reason": "称呼潜在雇主。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "check out my portfolio and contact me through my email",
+      "occurrence": 0,
+      "reason": "要求查看作品并联系。",
+      "uncertain": false
+    }
+  ],
+  "notes": "专有名词、年龄前后矛盾与问句残片较多，保留错识，不强标不完整提问。 学历、年龄、项目名字幕错识明显，保留原文不以错误信息推元数据。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "重读全文；未来雇主称呼和作品集指令明确，列表是个人经历不强归举例；senior one工具释义字幕不够可靠未补。"
+  }
+}

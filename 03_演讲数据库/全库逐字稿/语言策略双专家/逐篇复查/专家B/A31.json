@@ -1,0 +1,96 @@
+{
+  "id": "A31",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "AI is becoming more common in daily life from chat boxes to Virtual assistance and now even in VR environments",
+      "occurrence": 0,
+      "reason": "以聊天框、虚拟助理和VR说明AI日常应用。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "Social presence the feeling of being together",
+      "occurrence": 0,
+      "reason": "解释社会临场感。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "诉诸共享知识",
+      "quote": "this high level social presence is widely recognized as a key factor in enhancing Communications outcome",
+      "occurrence": 0,
+      "reason": "widely recognized将知识呈现为领域公认，听众指向间接。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "agent likeability so how much they like the agent",
+      "occurrence": 0,
+      "reason": "通俗解释喜爱度指标。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "media enjoyment AK their enjoyment of just using VR",
+      "occurrence": 0,
+      "reason": "把媒体享受释义为使用VR的愉悦。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "areas like education and Healthcare",
+      "occurrence": 0,
+      "reason": "以教育医疗举例应用领域。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "help us understand how AI agents can be designed to feel more socially present",
+      "occurrence": 0,
+      "reason": "us可能将听众纳入理解成果，也可能仅指研究者。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "user experiences such as agent likeability",
+      "occurrence": 0,
+      "reason": "以智能体喜好度举例说明用户体验。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "alone or the control condition",
+      "occurrence": 0,
+      "reason": "alone组与对照条件的命名关系，亦可能只是组别名称，保留待核。",
+      "uncertain": true
+    }
+  ],
+  "notes": "could AI问句是明确团队研究问题，不直接算参与提问；方法和结果we排除。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "增补观众指称：us可能将听众纳入理解成果，也可能仅指研究者。"
+    ],
+    "review_note": "重读全文；量表构念释义可与定义区分，专家widely recognized为领域共识诉诸而非客观认可；末尾us指向尚不明。"
+  },
+  "cross_review": {
+    "note": "重读全文；量表构念释义可与定义区分，专家widely recognized为领域共识诉诸而非客观认可；末尾us指向尚不明。 交叉查看A本稿全部意见后，按原文调整了4项范围/功能/不确定说明。 当前保留举例、定义、观众指称、诉诸共享知识、重述；4处仍待确认。",
+    "changes": [
+      "同标签完整分句范围统一：举例",
+      "交叉核对后保留双方任一未消除的不确定：重述",
+      "交叉增补举例：以智能体喜好度举例说明用户体验。",
+      "交叉增补定义：alone组与对照条件的命名关系，亦可能只是组别名称，保留待核。"
+    ]
+  }
+}

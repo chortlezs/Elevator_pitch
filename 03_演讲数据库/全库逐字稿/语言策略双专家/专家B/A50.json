@@ -1,0 +1,24 @@
+{
+  "id": "A50",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "as you can see here",
+      "occurrence": 0,
+      "reason": "you指向看设备的听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "as you can see here",
+      "occurrence": 0,
+      "reason": "引导看演示设备。",
+      "uncertain": false
+    }
+  ],
+  "notes": "开头you chose bats疑为we chose/采访对象，不能确定听众指称；方法we排除。"
+}

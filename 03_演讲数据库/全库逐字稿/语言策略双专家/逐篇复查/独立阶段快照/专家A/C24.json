@@ -1,0 +1,56 @@
+{
+  "id": "C24",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "what can I bring to your company",
+      "occurrence": 0,
+      "reason": "用设问聚焦对雇主的价值。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "what can I bring to your company",
+      "occurrence": 0,
+      "reason": "your指向雇主听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "I collaborated with my team to create a lot of engaging tick tocks some of them go viral and have almost half a million views",
+      "occurrence": 0,
+      "reason": "可作为创作能力实例，也可能仅是履历主线成就陈述；code gloss关系边界待核。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "I want to tell you that I'm so excited about this opportunity",
+      "occurrence": 0,
+      "reason": "直接向听众表达求职态度。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "I want to show you why my last employee called me indispensable",
+      "occurrence": 0,
+      "reason": "you指向潜在雇主。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "删除附带评论：主要用于组织履历由背景转向贡献，尚不足以认定暂离主线经营关系。",
+      "保留候选并标不确定：可作为创作能力实例，也可能仅是履历主线成就陈述；code gloss关系边界待核。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

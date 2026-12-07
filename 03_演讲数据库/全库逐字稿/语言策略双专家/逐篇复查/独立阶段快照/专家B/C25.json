@@ -1,0 +1,80 @@
+{
+  "id": "C25",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "what if you only had two minutes to tell your story to let someone into your life just briefly enough so they could see where you're coming from and where you're going",
+      "occurrence": 0,
+      "reason": "假设问句引听众思考自我介绍。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "what if you only had two minutes to tell your story to let someone into your life just briefly enough so they could see where you're coming from and where you're going",
+      "occurrence": 0,
+      "reason": "you/your将听众置入讲述者位置。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "附带评论",
+      "quote": "well here goes nothing",
+      "occurrence": 0,
+      "reason": "here goes nothing短暂评论讲述姿态，关系作用需原声确认。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "what I'm about to share with you means everything to me",
+      "occurrence": 0,
+      "reason": "you直接面向听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you see I grew up skateboarding",
+      "occurrence": 0,
+      "reason": "you see面向听众引出经历。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "my work will make you laugh cry and leave a lasting impression",
+      "occurrence": 0,
+      "reason": "you将作品体验联系观看者。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "this is my story and I hope I get to share it with you",
+      "occurrence": 0,
+      "reason": "you结尾回接听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "you see I grew up skateboarding",
+      "occurrence": 0,
+      "reason": "you see可能是引导注意，也可能仅口头连接，语用不确定。",
+      "uncertain": true
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "修订附带评论：here goes nothing短暂评论讲述姿态，关系作用需原声确认。",
+      "增补指令：you see可能是引导注意，也可能仅口头连接，语用不确定。"
+    ],
+    "review_note": "重读全文；个人核心故事不作旁语，here goes nothing是紧张自我评论候选；补you see的注意引导边界。"
+  }
+}

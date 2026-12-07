@@ -1,0 +1,48 @@
+{
+  "id": "V45",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "You wake up on Saturday morning, you want to go somewhere, somewhere calm, comfortable, but 2 hours later, you're still scrolling through reviews",
+      "occurrence": 0,
+      "reason": "you将听众置于找舒适地点情境。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "How does this place actually feel?",
+      "occurrence": 0,
+      "reason": "模拟观众外出决策问题。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "Will it be loud, crowded, overwhelming, or calm enough to stay?",
+      "occurrence": 0,
+      "reason": "延续虚拟听众判断。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "this is not a Saturday inconvenience. It is every outing, every journey, and every decision.",
+      "occurrence": 0,
+      "reason": "把开场一次周末困扰重述为自闭症群体持续问题。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "致谢观众。",
+      "uncertain": false
+    }
+  ],
+  "notes": "想象场景未用比拟对象解释技术，不自动类比。"
+}

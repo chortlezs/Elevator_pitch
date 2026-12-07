@@ -1,0 +1,1960 @@
+{
+  "video_id": "V03",
+  "audio_sha256": "32e8f44cfa30049fec40784638f17ad9d4582ddac7561c2dc16a2c7a0d4eeddb",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 1.39,
+      "end": 1.85,
+      "word": " In",
+      "probability": 0.88017
+    },
+    {
+      "start": 1.85,
+      "end": 1.99,
+      "word": " the",
+      "probability": 0.99449
+    },
+    {
+      "start": 1.99,
+      "end": 2.17,
+      "word": " U",
+      "probability": 0.44671
+    },
+    {
+      "start": 2.17,
+      "end": 2.69,
+      "word": ".S.,",
+      "probability": 0.92503
+    },
+    {
+      "start": 2.69,
+      "end": 2.97,
+      "word": " millions",
+      "probability": 0.94435
+    },
+    {
+      "start": 2.97,
+      "end": 3.27,
+      "word": " of",
+      "probability": 0.99814
+    },
+    {
+      "start": 3.27,
+      "end": 3.61,
+      "word": " patients",
+      "probability": 0.9921
+    },
+    {
+      "start": 3.61,
+      "end": 4.21,
+      "word": " wait",
+      "probability": 0.87304
+    },
+    {
+      "start": 4.21,
+      "end": 4.53,
+      "word": " weeks,",
+      "probability": 0.99623
+    },
+    {
+      "start": 4.53,
+      "end": 5.11,
+      "word": " even",
+      "probability": 0.99499
+    },
+    {
+      "start": 5.11,
+      "end": 5.41,
+      "word": " months,",
+      "probability": 0.99809
+    },
+    {
+      "start": 5.67,
+      "end": 5.77,
+      "word": " for",
+      "probability": 0.9764
+    },
+    {
+      "start": 5.77,
+      "end": 5.97,
+      "word": " medical",
+      "probability": 0.95887
+    },
+    {
+      "start": 5.97,
+      "end": 6.43,
+      "word": " diagnosis.",
+      "probability": 0.94382
+    },
+    {
+      "start": 7.25,
+      "end": 7.45,
+      "word": " Every",
+      "probability": 0.99374
+    },
+    {
+      "start": 7.45,
+      "end": 7.77,
+      "word": " minute",
+      "probability": 0.9992
+    },
+    {
+      "start": 7.77,
+      "end": 7.95,
+      "word": " of",
+      "probability": 0.99789
+    },
+    {
+      "start": 7.95,
+      "end": 8.19,
+      "word": " waiting",
+      "probability": 0.99169
+    },
+    {
+      "start": 8.19,
+      "end": 8.79,
+      "word": " increases",
+      "probability": 0.97834
+    },
+    {
+      "start": 8.79,
+      "end": 9.19,
+      "word": " the",
+      "probability": 0.99006
+    },
+    {
+      "start": 9.19,
+      "end": 9.35,
+      "word": " risk",
+      "probability": 0.99788
+    },
+    {
+      "start": 9.35,
+      "end": 9.53,
+      "word": " of",
+      "probability": 0.9967
+    },
+    {
+      "start": 9.53,
+      "end": 9.79,
+      "word": " serious",
+      "probability": 0.99786
+    },
+    {
+      "start": 9.79,
+      "end": 10.09,
+      "word": " health",
+      "probability": 0.99619
+    },
+    {
+      "start": 10.09,
+      "end": 10.59,
+      "word": " complications,",
+      "probability": 0.99839
+    },
+    {
+      "start": 11.27,
+      "end": 11.87,
+      "word": " styrokiting",
+      "probability": 0.42997
+    },
+    {
+      "start": 11.87,
+      "end": 12.11,
+      "word": " medical",
+      "probability": 0.99332
+    },
+    {
+      "start": 12.11,
+      "end": 12.69,
+      "word": " costs,",
+      "probability": 0.99485
+    },
+    {
+      "start": 12.95,
+      "end": 12.99,
+      "word": " and",
+      "probability": 0.99799
+    },
+    {
+      "start": 12.99,
+      "end": 13.33,
+      "word": " adding",
+      "probability": 0.99144
+    },
+    {
+      "start": 13.33,
+      "end": 13.57,
+      "word": " unnecessary",
+      "probability": 0.99797
+    },
+    {
+      "start": 13.57,
+      "end": 14.33,
+      "word": " stress.",
+      "probability": 0.99789
+    },
+    {
+      "start": 15.11,
+      "end": 15.29,
+      "word": " For",
+      "probability": 0.99721
+    },
+    {
+      "start": 15.29,
+      "end": 15.59,
+      "word": " example,",
+      "probability": 0.99405
+    },
+    {
+      "start": 16.17,
+      "end": 16.31,
+      "word": " a",
+      "probability": 0.99132
+    },
+    {
+      "start": 16.31,
+      "end": 16.59,
+      "word": " patient",
+      "probability": 0.99931
+    },
+    {
+      "start": 16.59,
+      "end": 16.83,
+      "word": " with",
+      "probability": 0.99715
+    },
+    {
+      "start": 16.83,
+      "end": 17.09,
+      "word": " early",
+      "probability": 0.9901
+    },
+    {
+      "start": 17.09,
+      "end": 17.51,
+      "word": "-ribity",
+      "probability": 0.61505
+    },
+    {
+      "start": 17.51,
+      "end": 17.91,
+      "word": " symptoms",
+      "probability": 0.99673
+    },
+    {
+      "start": 17.91,
+      "end": 18.57,
+      "word": " could",
+      "probability": 0.99269
+    },
+    {
+      "start": 18.57,
+      "end": 18.79,
+      "word": " face",
+      "probability": 0.99261
+    },
+    {
+      "start": 18.79,
+      "end": 19.07,
+      "word": " life",
+      "probability": 0.98127
+    },
+    {
+      "start": 19.07,
+      "end": 19.49,
+      "word": "-threatening",
+      "probability": 0.98993
+    },
+    {
+      "start": 19.49,
+      "end": 20.11,
+      "word": " complications",
+      "probability": 0.99861
+    },
+    {
+      "start": 20.11,
+      "end": 20.63,
+      "word": " simply",
+      "probability": 0.84091
+    },
+    {
+      "start": 20.63,
+      "end": 21.05,
+      "word": " because",
+      "probability": 0.99788
+    },
+    {
+      "start": 21.05,
+      "end": 21.19,
+      "word": " they",
+      "probability": 0.98739
+    },
+    {
+      "start": 21.19,
+      "end": 21.47,
+      "word": " couldn't",
+      "probability": 0.99347
+    },
+    {
+      "start": 21.47,
+      "end": 21.61,
+      "word": " get",
+      "probability": 0.99573
+    },
+    {
+      "start": 21.61,
+      "end": 21.87,
+      "word": " seen",
+      "probability": 0.99146
+    },
+    {
+      "start": 21.87,
+      "end": 22.25,
+      "word": " fast",
+      "probability": 0.56265
+    },
+    {
+      "start": 22.25,
+      "end": 22.47,
+      "word": " enough.",
+      "probability": 0.98054
+    },
+    {
+      "start": 23.63,
+      "end": 24.23,
+      "word": " DPX",
+      "probability": 0.68297
+    },
+    {
+      "start": 24.23,
+      "end": 24.69,
+      "word": " is",
+      "probability": 0.96044
+    },
+    {
+      "start": 24.69,
+      "end": 24.83,
+      "word": " the",
+      "probability": 0.32548
+    },
+    {
+      "start": 24.83,
+      "end": 24.89,
+      "word": " way",
+      "probability": 0.44055
+    },
+    {
+      "start": 24.89,
+      "end": 25.07,
+      "word": " to",
+      "probability": 0.96624
+    },
+    {
+      "start": 25.07,
+      "end": 25.35,
+      "word": " change",
+      "probability": 0.99444
+    },
+    {
+      "start": 25.35,
+      "end": 25.59,
+      "word": " that.",
+      "probability": 0.99542
+    },
+    {
+      "start": 25.59,
+      "end": 26.21,
+      "word": " By",
+      "probability": 0.55923
+    },
+    {
+      "start": 26.21,
+      "end": 26.55,
+      "word": " leveraging",
+      "probability": 0.82228
+    },
+    {
+      "start": 26.55,
+      "end": 26.93,
+      "word": " cutting",
+      "probability": 0.95155
+    },
+    {
+      "start": 26.93,
+      "end": 27.21,
+      "word": "-edge",
+      "probability": 0.76259
+    },
+    {
+      "start": 27.21,
+      "end": 27.51,
+      "word": " AI",
+      "probability": 0.99034
+    },
+    {
+      "start": 27.51,
+      "end": 27.91,
+      "word": " technology,",
+      "probability": 0.9873
+    },
+    {
+      "start": 28.75,
+      "end": 28.79,
+      "word": " we",
+      "probability": 0.99521
+    },
+    {
+      "start": 28.79,
+      "end": 29.01,
+      "word": " deliver",
+      "probability": 0.98285
+    },
+    {
+      "start": 29.01,
+      "end": 29.55,
+      "word": " rapid,",
+      "probability": 0.99085
+    },
+    {
+      "start": 29.55,
+      "end": 30.07,
+      "word": " accurate",
+      "probability": 0.99879
+    },
+    {
+      "start": 30.07,
+      "end": 30.43,
+      "word": " and",
+      "probability": 0.62505
+    },
+    {
+      "start": 30.43,
+      "end": 30.79,
+      "word": " accessible",
+      "probability": 0.94785
+    },
+    {
+      "start": 30.79,
+      "end": 31.49,
+      "word": " diagnostics,",
+      "probability": 0.99757
+    },
+    {
+      "start": 31.81,
+      "end": 32.05,
+      "word": " reducing",
+      "probability": 0.99564
+    },
+    {
+      "start": 32.05,
+      "end": 32.41,
+      "word": " wait",
+      "probability": 0.97186
+    },
+    {
+      "start": 32.41,
+      "end": 32.71,
+      "word": " times",
+      "probability": 0.80604
+    },
+    {
+      "start": 32.71,
+      "end": 33.17,
+      "word": " from",
+      "probability": 0.9811
+    },
+    {
+      "start": 33.17,
+      "end": 33.61,
+      "word": " months",
+      "probability": 0.98345
+    },
+    {
+      "start": 33.61,
+      "end": 33.93,
+      "word": " to",
+      "probability": 0.99669
+    },
+    {
+      "start": 33.93,
+      "end": 34.23,
+      "word": " minutes.",
+      "probability": 0.99552
+    },
+    {
+      "start": 35.25,
+      "end": 35.75,
+      "word": " Using",
+      "probability": 0.99496
+    },
+    {
+      "start": 35.75,
+      "end": 35.93,
+      "word": " our",
+      "probability": 0.75323
+    },
+    {
+      "start": 35.93,
+      "end": 36.15,
+      "word": " mixture",
+      "probability": 0.92854
+    },
+    {
+      "start": 36.15,
+      "end": 36.43,
+      "word": " of",
+      "probability": 0.99538
+    },
+    {
+      "start": 36.43,
+      "end": 36.69,
+      "word": " experts'",
+      "probability": 0.89497
+    },
+    {
+      "start": 37.07,
+      "end": 37.37,
+      "word": " approach,",
+      "probability": 0.98126
+    },
+    {
+      "start": 37.77,
+      "end": 38.07,
+      "word": " multiple",
+      "probability": 0.96278
+    },
+    {
+      "start": 38.07,
+      "end": 38.51,
+      "word": " specialized",
+      "probability": 0.97384
+    },
+    {
+      "start": 38.51,
+      "end": 39.05,
+      "word": " AI",
+      "probability": 0.98771
+    },
+    {
+      "start": 39.05,
+      "end": 39.37,
+      "word": " models",
+      "probability": 0.85638
+    },
+    {
+      "start": 39.37,
+      "end": 39.75,
+      "word": " work",
+      "probability": 0.96827
+    },
+    {
+      "start": 39.75,
+      "end": 40.11,
+      "word": " together",
+      "probability": 0.99812
+    },
+    {
+      "start": 40.11,
+      "end": 40.49,
+      "word": " to",
+      "probability": 0.99733
+    },
+    {
+      "start": 40.49,
+      "end": 40.75,
+      "word": " analyze",
+      "probability": 0.93974
+    },
+    {
+      "start": 40.75,
+      "end": 41.25,
+      "word": " lab",
+      "probability": 0.98531
+    },
+    {
+      "start": 41.25,
+      "end": 41.63,
+      "word": " reports,",
+      "probability": 0.99762
+    },
+    {
+      "start": 42.15,
+      "end": 42.83,
+      "word": " MRI's",
+      "probability": 0.59984
+    },
+    {
+      "start": 42.83,
+      "end": 42.95,
+      "word": " and",
+      "probability": 0.6915
+    },
+    {
+      "start": 42.95,
+      "end": 43.15,
+      "word": " CT",
+      "probability": 0.99287
+    },
+    {
+      "start": 43.15,
+      "end": 43.55,
+      "word": " scans,",
+      "probability": 0.99737
+    },
+    {
+      "start": 44.05,
+      "end": 44.39,
+      "word": " delivering",
+      "probability": 0.99895
+    },
+    {
+      "start": 44.39,
+      "end": 44.65,
+      "word": " a",
+      "probability": 0.9546
+    },
+    {
+      "start": 44.65,
+      "end": 45.09,
+      "word": " consensus",
+      "probability": 0.99891
+    },
+    {
+      "start": 45.09,
+      "end": 45.53,
+      "word": " diagnosis",
+      "probability": 0.99209
+    },
+    {
+      "start": 45.53,
+      "end": 46.09,
+      "word": " with",
+      "probability": 0.99299
+    },
+    {
+      "start": 46.09,
+      "end": 46.71,
+      "word": " unmatched",
+      "probability": 0.98352
+    },
+    {
+      "start": 46.71,
+      "end": 47.27,
+      "word": " precision.",
+      "probability": 0.99969
+    },
+    {
+      "start": 48.21,
+      "end": 48.41,
+      "word": " We",
+      "probability": 0.25629
+    },
+    {
+      "start": 48.41,
+      "end": 48.89,
+      "word": " streamline",
+      "probability": 0.97831
+    },
+    {
+      "start": 48.89,
+      "end": 49.19,
+      "word": " diagnostic",
+      "probability": 0.99364
+    },
+    {
+      "start": 49.19,
+      "end": 50.01,
+      "word": " workflows,",
+      "probability": 0.97723
+    },
+    {
+      "start": 50.33,
+      "end": 50.63,
+      "word": " easing",
+      "probability": 0.97457
+    },
+    {
+      "start": 50.63,
+      "end": 50.87,
+      "word": " the",
+      "probability": 0.99346
+    },
+    {
+      "start": 50.87,
+      "end": 51.09,
+      "word": " burden",
+      "probability": 0.99591
+    },
+    {
+      "start": 51.09,
+      "end": 51.29,
+      "word": " on",
+      "probability": 0.99774
+    },
+    {
+      "start": 51.29,
+      "end": 51.67,
+      "word": " doctors",
+      "probability": 0.99328
+    },
+    {
+      "start": 51.67,
+      "end": 52.25,
+      "word": " and",
+      "probability": 0.54741
+    },
+    {
+      "start": 52.25,
+      "end": 52.45,
+      "word": " thereby",
+      "probability": 0.9977
+    },
+    {
+      "start": 52.45,
+      "end": 52.99,
+      "word": " reducing",
+      "probability": 0.99452
+    },
+    {
+      "start": 52.99,
+      "end": 53.47,
+      "word": " strain",
+      "probability": 0.99805
+    },
+    {
+      "start": 53.47,
+      "end": 53.73,
+      "word": " on",
+      "probability": 0.02941
+    },
+    {
+      "start": 53.73,
+      "end": 53.89,
+      "word": " the",
+      "probability": 0.84021
+    },
+    {
+      "start": 53.89,
+      "end": 54.13,
+      "word": " system.",
+      "probability": 0.98544
+    },
+    {
+      "start": 55.03,
+      "end": 55.33,
+      "word": " With",
+      "probability": 0.94928
+    },
+    {
+      "start": 55.33,
+      "end": 55.99,
+      "word": " DPX,",
+      "probability": 0.57877
+    },
+    {
+      "start": 56.25,
+      "end": 56.41,
+      "word": " we",
+      "probability": 0.87068
+    },
+    {
+      "start": 56.41,
+      "end": 56.51,
+      "word": " are",
+      "probability": 0.95847
+    },
+    {
+      "start": 56.51,
+      "end": 57.21,
+      "word": " revolutionizing",
+      "probability": 0.84175
+    },
+    {
+      "start": 57.21,
+      "end": 57.83,
+      "word": " diagnostics",
+      "probability": 0.99665
+    },
+    {
+      "start": 57.83,
+      "end": 58.11,
+      "word": " by",
+      "probability": 0.98766
+    },
+    {
+      "start": 58.11,
+      "end": 58.41,
+      "word": " empowering",
+      "probability": 0.68856
+    },
+    {
+      "start": 58.41,
+      "end": 58.83,
+      "word": " healthcare.",
+      "probability": 0.80855
+    },
+    {
+      "start": 59.45,
+      "end": 59.67,
+      "word": " No",
+      "probability": 0.84441
+    },
+    {
+      "start": 59.67,
+      "end": 59.83,
+      "word": " more",
+      "probability": 0.72238
+    },
+    {
+      "start": 59.83,
+      "end": 60.13,
+      "word": " waiting,",
+      "probability": 0.9766
+    },
+    {
+      "start": 60.41,
+      "end": 60.59,
+      "word": " just",
+      "probability": 0.98284
+    },
+    {
+      "start": 60.59,
+      "end": 60.77,
+      "word": " the",
+      "probability": 0.98838
+    },
+    {
+      "start": 60.77,
+      "end": 60.97,
+      "word": " care",
+      "probability": 0.99606
+    },
+    {
+      "start": 60.97,
+      "end": 61.11,
+      "word": " you",
+      "probability": 0.9934
+    },
+    {
+      "start": 61.11,
+      "end": 61.35,
+      "word": " deserve,",
+      "probability": 0.99262
+    },
+    {
+      "start": 61.79,
+      "end": 61.85,
+      "word": " right",
+      "probability": 0.88314
+    },
+    {
+      "start": 61.85,
+      "end": 62.21,
+      "word": " when",
+      "probability": 0.93186
+    },
+    {
+      "start": 62.21,
+      "end": 62.37,
+      "word": " you",
+      "probability": 0.99691
+    },
+    {
+      "start": 62.37,
+      "end": 62.53,
+      "word": " need",
+      "probability": 0.98977
+    },
+    {
+      "start": 62.53,
+      "end": 62.71,
+      "word": " it.",
+      "probability": 0.99617
+    },
+    {
+      "start": 65.43,
+      "end": 65.85,
+      "word": " Hi,",
+      "probability": 0.75127
+    },
+    {
+      "start": 66.15,
+      "end": 66.27,
+      "word": " I'm",
+      "probability": 0.854
+    },
+    {
+      "start": 66.27,
+      "end": 66.85,
+      "word": " Ritavikas,",
+      "probability": 0.45118
+    },
+    {
+      "start": 67.19,
+      "end": 67.33,
+      "word": " founder",
+      "probability": 0.61004
+    },
+    {
+      "start": 67.33,
+      "end": 67.81,
+      "word": " CEO",
+      "probability": 0.47866
+    },
+    {
+      "start": 67.81,
+      "end": 68.19,
+      "word": " of",
+      "probability": 0.99309
+    },
+    {
+      "start": 68.19,
+      "end": 68.67,
+      "word": " DPX.",
+      "probability": 0.63172
+    },
+    {
+      "start": 69.21,
+      "end": 69.65,
+      "word": " So",
+      "probability": 0.90623
+    },
+    {
+      "start": 69.65,
+      "end": 70.21,
+      "word": " firstly,",
+      "probability": 0.84785
+    },
+    {
+      "start": 70.43,
+      "end": 70.49,
+      "word": " who",
+      "probability": 0.98582
+    },
+    {
+      "start": 70.49,
+      "end": 70.65,
+      "word": " is",
+      "probability": 0.96447
+    },
+    {
+      "start": 70.65,
+      "end": 71.17,
+      "word": " DPX",
+      "probability": 0.931
+    },
+    {
+      "start": 71.17,
+      "end": 71.51,
+      "word": " for?",
+      "probability": 0.67245
+    },
+    {
+      "start": 72.13,
+      "end": 72.25,
+      "word": " So",
+      "probability": 0.86799
+    },
+    {
+      "start": 72.25,
+      "end": 72.81,
+      "word": " DPX",
+      "probability": 0.83924
+    },
+    {
+      "start": 72.81,
+      "end": 73.13,
+      "word": " is",
+      "probability": 0.99025
+    },
+    {
+      "start": 73.13,
+      "end": 73.59,
+      "word": " basically",
+      "probability": 0.99027
+    },
+    {
+      "start": 73.59,
+      "end": 74.29,
+      "word": " built",
+      "probability": 0.9777
+    },
+    {
+      "start": 74.29,
+      "end": 74.83,
+      "word": " for",
+      "probability": 0.99561
+    },
+    {
+      "start": 74.83,
+      "end": 75.09,
+      "word": " healthcare",
+      "probability": 0.87352
+    },
+    {
+      "start": 75.09,
+      "end": 75.59,
+      "word": " professional",
+      "probability": 0.74123
+    },
+    {
+      "start": 75.59,
+      "end": 76.69,
+      "word": " to",
+      "probability": 0.91996
+    },
+    {
+      "start": 76.69,
+      "end": 77.13,
+      "word": " accelerate",
+      "probability": 0.99678
+    },
+    {
+      "start": 77.13,
+      "end": 77.71,
+      "word": " their",
+      "probability": 0.99002
+    },
+    {
+      "start": 77.71,
+      "end": 78.33,
+      "word": " decision",
+      "probability": 0.99793
+    },
+    {
+      "start": 78.33,
+      "end": 78.69,
+      "word": "-making",
+      "probability": 0.80871
+    },
+    {
+      "start": 78.69,
+      "end": 79.15,
+      "word": " speed",
+      "probability": 0.96091
+    },
+    {
+      "start": 79.15,
+      "end": 79.63,
+      "word": " for",
+      "probability": 0.98373
+    },
+    {
+      "start": 79.63,
+      "end": 79.85,
+      "word": " diagnosis.",
+      "probability": 0.85835
+    },
+    {
+      "start": 81.01,
+      "end": 81.35,
+      "word": " How",
+      "probability": 0.97934
+    },
+    {
+      "start": 81.35,
+      "end": 81.51,
+      "word": " does",
+      "probability": 0.99852
+    },
+    {
+      "start": 81.51,
+      "end": 81.67,
+      "word": " it",
+      "probability": 0.99727
+    },
+    {
+      "start": 81.67,
+      "end": 81.93,
+      "word": " work?",
+      "probability": 0.99915
+    },
+    {
+      "start": 82.67,
+      "end": 82.95,
+      "word": " So",
+      "probability": 0.9858
+    },
+    {
+      "start": 82.95,
+      "end": 83.23,
+      "word": " using",
+      "probability": 0.83444
+    },
+    {
+      "start": 83.23,
+      "end": 83.99,
+      "word": " DPX,",
+      "probability": 0.98543
+    },
+    {
+      "start": 84.51,
+      "end": 84.75,
+      "word": " the",
+      "probability": 0.9912
+    },
+    {
+      "start": 84.75,
+      "end": 85.07,
+      "word": " healthcare",
+      "probability": 0.95192
+    },
+    {
+      "start": 85.07,
+      "end": 85.17,
+      "word": " healthcare",
+      "probability": 0.04958
+    },
+    {
+      "start": 85.17,
+      "end": 85.43,
+      "word": " professional",
+      "probability": 0.83958
+    },
+    {
+      "start": 85.43,
+      "end": 86.01,
+      "word": " just",
+      "probability": 0.82901
+    },
+    {
+      "start": 86.01,
+      "end": 86.29,
+      "word": " has",
+      "probability": 0.94078
+    },
+    {
+      "start": 86.29,
+      "end": 86.51,
+      "word": " to",
+      "probability": 0.99478
+    },
+    {
+      "start": 86.51,
+      "end": 86.91,
+      "word": " upload",
+      "probability": 0.9905
+    },
+    {
+      "start": 86.91,
+      "end": 87.55,
+      "word": " patients",
+      "probability": 0.55938
+    },
+    {
+      "start": 87.55,
+      "end": 87.89,
+      "word": " medical",
+      "probability": 0.68912
+    },
+    {
+      "start": 87.89,
+      "end": 88.53,
+      "word": " reports",
+      "probability": 0.95634
+    },
+    {
+      "start": 88.53,
+      "end": 88.73,
+      "word": " and",
+      "probability": 0.89118
+    },
+    {
+      "start": 88.73,
+      "end": 88.95,
+      "word": " tests",
+      "probability": 0.62277
+    },
+    {
+      "start": 88.95,
+      "end": 89.37,
+      "word": " into",
+      "probability": 0.94903
+    },
+    {
+      "start": 89.37,
+      "end": 89.55,
+      "word": " our",
+      "probability": 0.93505
+    },
+    {
+      "start": 89.55,
+      "end": 89.89,
+      "word": " platform",
+      "probability": 0.9634
+    },
+    {
+      "start": 89.89,
+      "end": 90.81,
+      "word": " and",
+      "probability": 0.6669
+    },
+    {
+      "start": 90.81,
+      "end": 91.07,
+      "word": " using",
+      "probability": 0.9848
+    },
+    {
+      "start": 91.07,
+      "end": 91.41,
+      "word": " mixture",
+      "probability": 0.78711
+    },
+    {
+      "start": 91.41,
+      "end": 91.73,
+      "word": " of",
+      "probability": 0.99204
+    },
+    {
+      "start": 91.73,
+      "end": 91.91,
+      "word": " expert",
+      "probability": 0.66671
+    },
+    {
+      "start": 91.91,
+      "end": 92.35,
+      "word": " AI",
+      "probability": 0.95352
+    },
+    {
+      "start": 92.35,
+      "end": 92.67,
+      "word": " model",
+      "probability": 0.92703
+    },
+    {
+      "start": 92.67,
+      "end": 93.37,
+      "word": " will",
+      "probability": 0.82677
+    },
+    {
+      "start": 93.37,
+      "end": 93.67,
+      "word": " analyze",
+      "probability": 0.83935
+    },
+    {
+      "start": 93.67,
+      "end": 94.19,
+      "word": " the",
+      "probability": 0.9888
+    },
+    {
+      "start": 94.19,
+      "end": 94.81,
+      "word": " records",
+      "probability": 0.95566
+    },
+    {
+      "start": 94.81,
+      "end": 95.13,
+      "word": " of",
+      "probability": 0.9961
+    },
+    {
+      "start": 95.13,
+      "end": 95.27,
+      "word": " the",
+      "probability": 0.9693
+    },
+    {
+      "start": 95.27,
+      "end": 95.63,
+      "word": " patients",
+      "probability": 0.9437
+    },
+    {
+      "start": 95.63,
+      "end": 96.55,
+      "word": " and",
+      "probability": 0.92624
+    },
+    {
+      "start": 96.55,
+      "end": 96.77,
+      "word": " then",
+      "probability": 0.98855
+    },
+    {
+      "start": 96.77,
+      "end": 97.33,
+      "word": " come",
+      "probability": 0.98565
+    },
+    {
+      "start": 97.33,
+      "end": 97.53,
+      "word": " up",
+      "probability": 0.99602
+    },
+    {
+      "start": 97.53,
+      "end": 97.75,
+      "word": " with",
+      "probability": 0.99623
+    },
+    {
+      "start": 97.75,
+      "end": 98.31,
+      "word": " insightful",
+      "probability": 0.99068
+    },
+    {
+      "start": 98.31,
+      "end": 99.01,
+      "word": " results",
+      "probability": 0.99737
+    },
+    {
+      "start": 99.01,
+      "end": 99.79,
+      "word": " and",
+      "probability": 0.9855
+    },
+    {
+      "start": 99.79,
+      "end": 100.03,
+      "word": " final",
+      "probability": 0.97696
+    },
+    {
+      "start": 100.03,
+      "end": 100.43,
+      "word": " diagnosis",
+      "probability": 0.98813
+    },
+    {
+      "start": 100.43,
+      "end": 100.99,
+      "word": " of",
+      "probability": 0.99151
+    },
+    {
+      "start": 100.99,
+      "end": 101.21,
+      "word": " what",
+      "probability": 0.99496
+    },
+    {
+      "start": 101.21,
+      "end": 101.45,
+      "word": " disease",
+      "probability": 0.92179
+    },
+    {
+      "start": 101.45,
+      "end": 101.73,
+      "word": " it",
+      "probability": 0.98848
+    },
+    {
+      "start": 101.73,
+      "end": 101.89,
+      "word": " could",
+      "probability": 0.89456
+    },
+    {
+      "start": 101.89,
+      "end": 102.13,
+      "word": " be.",
+      "probability": 0.99663
+    },
+    {
+      "start": 102.81,
+      "end": 102.91,
+      "word": " And",
+      "probability": 0.84178
+    },
+    {
+      "start": 102.91,
+      "end": 103.01,
+      "word": " the",
+      "probability": 0.93282
+    },
+    {
+      "start": 103.01,
+      "end": 103.15,
+      "word": " healthcare",
+      "probability": 0.94163
+    },
+    {
+      "start": 103.15,
+      "end": 103.61,
+      "word": " professional",
+      "probability": 0.97399
+    },
+    {
+      "start": 103.61,
+      "end": 104.19,
+      "word": " will",
+      "probability": 0.96262
+    },
+    {
+      "start": 104.19,
+      "end": 104.43,
+      "word": " just",
+      "probability": 0.96312
+    },
+    {
+      "start": 104.43,
+      "end": 104.67,
+      "word": " have",
+      "probability": 0.9949
+    },
+    {
+      "start": 104.67,
+      "end": 104.85,
+      "word": " to",
+      "probability": 0.99775
+    },
+    {
+      "start": 104.85,
+      "end": 104.99,
+      "word": " look",
+      "probability": 0.99798
+    },
+    {
+      "start": 104.99,
+      "end": 105.15,
+      "word": " at",
+      "probability": 0.99744
+    },
+    {
+      "start": 105.15,
+      "end": 105.43,
+      "word": " all",
+      "probability": 0.99125
+    },
+    {
+      "start": 105.43,
+      "end": 105.55,
+      "word": " the",
+      "probability": 0.99088
+    },
+    {
+      "start": 105.55,
+      "end": 105.81,
+      "word": " data",
+      "probability": 0.99698
+    },
+    {
+      "start": 105.81,
+      "end": 106.03,
+      "word": " that",
+      "probability": 0.83052
+    },
+    {
+      "start": 106.03,
+      "end": 106.17,
+      "word": " is",
+      "probability": 0.86195
+    },
+    {
+      "start": 106.17,
+      "end": 106.41,
+      "word": " available",
+      "probability": 0.99875
+    },
+    {
+      "start": 107.23,
+      "end": 107.51,
+      "word": " and",
+      "probability": 0.94462
+    },
+    {
+      "start": 107.51,
+      "end": 107.75,
+      "word": " then",
+      "probability": 0.97802
+    },
+    {
+      "start": 107.75,
+      "end": 108.33,
+      "word": " see",
+      "probability": 0.99192
+    },
+    {
+      "start": 108.33,
+      "end": 108.51,
+      "word": " the",
+      "probability": 0.99673
+    },
+    {
+      "start": 108.51,
+      "end": 108.83,
+      "word": " final",
+      "probability": 0.9974
+    },
+    {
+      "start": 108.83,
+      "end": 109.19,
+      "word": " diagnosis",
+      "probability": 0.9942
+    },
+    {
+      "start": 109.19,
+      "end": 110.05,
+      "word": " and",
+      "probability": 0.98095
+    },
+    {
+      "start": 110.05,
+      "end": 110.27,
+      "word": " sort",
+      "probability": 0.98133
+    },
+    {
+      "start": 110.27,
+      "end": 110.45,
+      "word": " of",
+      "probability": 0.99793
+    },
+    {
+      "start": 110.45,
+      "end": 110.73,
+      "word": " take",
+      "probability": 0.99546
+    },
+    {
+      "start": 110.73,
+      "end": 111.05,
+      "word": " the",
+      "probability": 0.98973
+    },
+    {
+      "start": 111.05,
+      "end": 111.35,
+      "word": " decision",
+      "probability": 0.99863
+    },
+    {
+      "start": 111.35,
+      "end": 111.83,
+      "word": " to",
+      "probability": 0.99183
+    },
+    {
+      "start": 111.83,
+      "end": 112.03,
+      "word": " either",
+      "probability": 0.99479
+    },
+    {
+      "start": 112.03,
+      "end": 112.33,
+      "word": " go",
+      "probability": 0.98706
+    },
+    {
+      "start": 112.33,
+      "end": 112.53,
+      "word": " with",
+      "probability": 0.9985
+    },
+    {
+      "start": 112.53,
+      "end": 112.73,
+      "word": " it",
+      "probability": 0.99295
+    },
+    {
+      "start": 112.73,
+      "end": 113.01,
+      "word": " or",
+      "probability": 0.99496
+    },
+    {
+      "start": 113.01,
+      "end": 113.27,
+      "word": " not.",
+      "probability": 0.99911
+    },
+    {
+      "start": 113.27,
+      "end": 114.37,
+      "word": " So,",
+      "probability": 0.85376
+    },
+    {
+      "start": 114.45,
+      "end": 114.67,
+      "word": " using",
+      "probability": 0.98977
+    },
+    {
+      "start": 114.67,
+      "end": 115.05,
+      "word": " this,",
+      "probability": 0.99245
+    },
+    {
+      "start": 115.51,
+      "end": 116.27,
+      "word": " we",
+      "probability": 0.96435
+    },
+    {
+      "start": 116.27,
+      "end": 116.61,
+      "word": " accelerate",
+      "probability": 0.73019
+    },
+    {
+      "start": 116.61,
+      "end": 117.11,
+      "word": " the",
+      "probability": 0.99077
+    },
+    {
+      "start": 117.11,
+      "end": 117.35,
+      "word": " speed",
+      "probability": 0.99928
+    },
+    {
+      "start": 117.35,
+      "end": 117.59,
+      "word": " of",
+      "probability": 0.9964
+    },
+    {
+      "start": 117.59,
+      "end": 117.77,
+      "word": " decision",
+      "probability": 0.9796
+    },
+    {
+      "start": 117.77,
+      "end": 118.27,
+      "word": " making",
+      "probability": 0.68111
+    },
+    {
+      "start": 118.27,
+      "end": 118.61,
+      "word": " for",
+      "probability": 0.99452
+    },
+    {
+      "start": 118.61,
+      "end": 119.07,
+      "word": " diagnosis",
+      "probability": 0.9917
+    },
+    {
+      "start": 119.07,
+      "end": 119.91,
+      "word": " for",
+      "probability": 0.92922
+    },
+    {
+      "start": 119.91,
+      "end": 120.07,
+      "word": " an",
+      "probability": 0.91942
+    },
+    {
+      "start": 120.07,
+      "end": 120.21,
+      "word": " healthcare",
+      "probability": 0.68331
+    },
+    {
+      "start": 120.21,
+      "end": 120.79,
+      "word": " professional",
+      "probability": 0.99672
+    },
+    {
+      "start": 120.79,
+      "end": 122.19,
+      "word": " and",
+      "probability": 0.56541
+    },
+    {
+      "start": 122.19,
+      "end": 122.39,
+      "word": " this",
+      "probability": 0.99334
+    },
+    {
+      "start": 122.39,
+      "end": 122.63,
+      "word": " will",
+      "probability": 0.99656
+    },
+    {
+      "start": 122.63,
+      "end": 123.59,
+      "word": " tremendously",
+      "probability": 0.99203
+    },
+    {
+      "start": 123.59,
+      "end": 124.19,
+      "word": " decrease",
+      "probability": 0.9819
+    },
+    {
+      "start": 124.19,
+      "end": 124.63,
+      "word": " their",
+      "probability": 0.88837
+    },
+    {
+      "start": 124.63,
+      "end": 124.93,
+      "word": " load",
+      "probability": 0.99157
+    },
+    {
+      "start": 124.93,
+      "end": 125.75,
+      "word": " and",
+      "probability": 0.96521
+    },
+    {
+      "start": 125.75,
+      "end": 126.21,
+      "word": " increase",
+      "probability": 0.99129
+    },
+    {
+      "start": 126.21,
+      "end": 126.69,
+      "word": " their",
+      "probability": 0.5473
+    },
+    {
+      "start": 126.69,
+      "end": 126.95,
+      "word": " decision",
+      "probability": 0.99472
+    },
+    {
+      "start": 126.95,
+      "end": 127.31,
+      "word": " making",
+      "probability": 0.91029
+    },
+    {
+      "start": 127.31,
+      "end": 127.79,
+      "word": " speed",
+      "probability": 0.99608
+    },
+    {
+      "start": 127.79,
+      "end": 128.59,
+      "word": " and",
+      "probability": 0.86816
+    },
+    {
+      "start": 128.59,
+      "end": 128.85,
+      "word": " in",
+      "probability": 0.9354
+    },
+    {
+      "start": 128.85,
+      "end": 129.13,
+      "word": " turn",
+      "probability": 0.99
+    },
+    {
+      "start": 129.13,
+      "end": 129.57,
+      "word": " making",
+      "probability": 0.78801
+    },
+    {
+      "start": 129.57,
+      "end": 130.11,
+      "word": " patients",
+      "probability": 0.90717
+    },
+    {
+      "start": 130.11,
+      "end": 131.41,
+      "word": " weight",
+      "probability": 0.57254
+    },
+    {
+      "start": 131.41,
+      "end": 131.87,
+      "word": " less",
+      "probability": 0.94507
+    },
+    {
+      "start": 131.87,
+      "end": 132.35,
+      "word": " longer.",
+      "probability": 0.97654
+    },
+    {
+      "start": 133.43,
+      "end": 133.49,
+      "word": " Thank",
+      "probability": 0.99198
+    },
+    {
+      "start": 133.49,
+      "end": 133.65,
+      "word": " you",
+      "probability": 0.99631
+    },
+    {
+      "start": 133.65,
+      "end": 133.79,
+      "word": " so",
+      "probability": 0.98341
+    },
+    {
+      "start": 133.79,
+      "end": 134.03,
+      "word": " much.",
+      "probability": 0.99788
+    }
+  ],
+  "segments": [
+    {
+      "start": 1.39,
+      "end": 6.43,
+      "text": " In the U.S., millions of patients wait weeks, even months, for medical diagnosis."
+    },
+    {
+      "start": 7.25,
+      "end": 10.59,
+      "text": " Every minute of waiting increases the risk of serious health complications,"
+    },
+    {
+      "start": 11.27,
+      "end": 14.33,
+      "text": " styrokiting medical costs, and adding unnecessary stress."
+    },
+    {
+      "start": 15.11,
+      "end": 20.11,
+      "text": " For example, a patient with early-ribity symptoms could face life-threatening complications"
+    },
+    {
+      "start": 20.11,
+      "end": 22.47,
+      "text": " simply because they couldn't get seen fast enough."
+    },
+    {
+      "start": 23.63,
+      "end": 25.59,
+      "text": " DPX is the way to change that."
+    },
+    {
+      "start": 25.59,
+      "end": 31.49,
+      "text": " By leveraging cutting-edge AI technology, we deliver rapid, accurate and accessible diagnostics,"
+    },
+    {
+      "start": 31.81,
+      "end": 34.23,
+      "text": " reducing wait times from months to minutes."
+    },
+    {
+      "start": 35.25,
+      "end": 40.75,
+      "text": " Using our mixture of experts' approach, multiple specialized AI models work together to analyze"
+    },
+    {
+      "start": 40.75,
+      "end": 47.27,
+      "text": " lab reports, MRI's and CT scans, delivering a consensus diagnosis with unmatched precision."
+    },
+    {
+      "start": 48.21,
+      "end": 53.47,
+      "text": " We streamline diagnostic workflows, easing the burden on doctors and thereby reducing strain"
+    },
+    {
+      "start": 53.47,
+      "end": 58.11,
+      "text": " on the system. With DPX, we are revolutionizing diagnostics by"
+    },
+    {
+      "start": 58.11,
+      "end": 62.71,
+      "text": " empowering healthcare. No more waiting, just the care you deserve, right when you need it."
+    },
+    {
+      "start": 65.43,
+      "end": 73.13,
+      "text": " Hi, I'm Ritavikas, founder CEO of DPX. So firstly, who is DPX for? So DPX is"
+    },
+    {
+      "start": 73.13,
+      "end": 78.69,
+      "text": " basically built for healthcare professional to accelerate their decision-making"
+    },
+    {
+      "start": 78.69,
+      "end": 85.07,
+      "text": " speed for diagnosis. How does it work? So using DPX, the healthcare"
+    },
+    {
+      "start": 85.07,
+      "end": 89.55,
+      "text": " healthcare professional just has to upload patients medical reports and tests into our"
+    },
+    {
+      "start": 89.55,
+      "end": 96.55,
+      "text": " platform and using mixture of expert AI model will analyze the records of the patients and"
+    },
+    {
+      "start": 96.55,
+      "end": 102.91,
+      "text": " then come up with insightful results and final diagnosis of what disease it could be. And"
+    },
+    {
+      "start": 102.91,
+      "end": 106.41,
+      "text": " the healthcare professional will just have to look at all the data that is available"
+    },
+    {
+      "start": 107.23,
+      "end": 113.01,
+      "text": " and then see the final diagnosis and sort of take the decision to either go with it or"
+    },
+    {
+      "start": 113.01,
+      "end": 113.27,
+      "text": " not."
+    },
+    {
+      "start": 113.27,
+      "end": 120.21,
+      "text": " So, using this, we accelerate the speed of decision making for diagnosis for an healthcare"
+    },
+    {
+      "start": 120.21,
+      "end": 127.31,
+      "text": " professional and this will tremendously decrease their load and increase their decision making"
+    },
+    {
+      "start": 127.31,
+      "end": 132.35,
+      "text": " speed and in turn making patients weight less longer."
+    },
+    {
+      "start": 133.43,
+      "end": 134.03,
+      "text": " Thank you so much."
+    }
+  ],
+  "created_at": "2026-12-07T13:28:08.517381+08:00"
+}

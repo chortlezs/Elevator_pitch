@@ -1,0 +1,1826 @@
+{
+  "video_id": "V01",
+  "audio_sha256": "88210234e9c2e72aa074f9d961762beff84e5b084281720d227dbe2452a59d8f",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 1.55,
+      "end": 2.05,
+      "word": " Hi,",
+      "probability": 0.70108
+    },
+    {
+      "start": 2.15,
+      "end": 2.19,
+      "word": " I'm",
+      "probability": 0.96201
+    },
+    {
+      "start": 2.19,
+      "end": 2.53,
+      "word": " Deshina",
+      "probability": 0.53982
+    },
+    {
+      "start": 2.53,
+      "end": 2.71,
+      "word": " Payne,",
+      "probability": 0.82957
+    },
+    {
+      "start": 3.29,
+      "end": 3.33,
+      "word": " founder",
+      "probability": 0.68156
+    },
+    {
+      "start": 3.33,
+      "end": 3.55,
+      "word": " and",
+      "probability": 0.98934
+    },
+    {
+      "start": 3.55,
+      "end": 3.87,
+      "word": " CEO",
+      "probability": 0.99245
+    },
+    {
+      "start": 3.87,
+      "end": 4.27,
+      "word": " at",
+      "probability": 0.90461
+    },
+    {
+      "start": 4.27,
+      "end": 4.47,
+      "word": " Cage.",
+      "probability": 0.26441
+    },
+    {
+      "start": 4.47,
+      "end": 4.87,
+      "word": " We",
+      "probability": 0.97863
+    },
+    {
+      "start": 4.87,
+      "end": 5.19,
+      "word": " create",
+      "probability": 0.97657
+    },
+    {
+      "start": 5.19,
+      "end": 5.93,
+      "word": " innovative",
+      "probability": 0.9971
+    },
+    {
+      "start": 5.93,
+      "end": 6.41,
+      "word": " user",
+      "probability": 0.89261
+    },
+    {
+      "start": 6.41,
+      "end": 6.73,
+      "word": "-friendly",
+      "probability": 0.66793
+    },
+    {
+      "start": 6.73,
+      "end": 7.17,
+      "word": " solutions",
+      "probability": 0.99851
+    },
+    {
+      "start": 7.17,
+      "end": 7.57,
+      "word": " for",
+      "probability": 0.97303
+    },
+    {
+      "start": 7.57,
+      "end": 7.73,
+      "word": " our",
+      "probability": 0.67525
+    },
+    {
+      "start": 7.73,
+      "end": 7.97,
+      "word": " hair",
+      "probability": 0.98906
+    },
+    {
+      "start": 7.97,
+      "end": 8.23,
+      "word": " and",
+      "probability": 0.97548
+    },
+    {
+      "start": 8.23,
+      "end": 8.47,
+      "word": " scalp",
+      "probability": 0.98427
+    },
+    {
+      "start": 8.47,
+      "end": 8.71,
+      "word": " care",
+      "probability": 0.14439
+    },
+    {
+      "start": 8.71,
+      "end": 8.95,
+      "word": " needs.",
+      "probability": 0.90057
+    },
+    {
+      "start": 9.89,
+      "end": 10.35,
+      "word": " We",
+      "probability": 0.67204
+    },
+    {
+      "start": 10.35,
+      "end": 10.65,
+      "word": " make",
+      "probability": 0.7082
+    },
+    {
+      "start": 10.65,
+      "end": 11.21,
+      "word": " hair,",
+      "probability": 0.9084
+    },
+    {
+      "start": 11.65,
+      "end": 13.21,
+      "word": " hair",
+      "probability": 0.84494
+    },
+    {
+      "start": 13.21,
+      "end": 13.49,
+      "word": " care",
+      "probability": 0.89631
+    },
+    {
+      "start": 13.49,
+      "end": 13.87,
+      "word": " easier,",
+      "probability": 0.97347
+    },
+    {
+      "start": 14.25,
+      "end": 14.59,
+      "word": " faster,",
+      "probability": 0.98827
+    },
+    {
+      "start": 15.13,
+      "end": 15.21,
+      "word": " and",
+      "probability": 0.99572
+    },
+    {
+      "start": 15.21,
+      "end": 15.49,
+      "word": " more",
+      "probability": 0.99727
+    },
+    {
+      "start": 15.49,
+      "end": 15.83,
+      "word": " empowering,",
+      "probability": 0.81204
+    },
+    {
+      "start": 16.49,
+      "end": 16.73,
+      "word": " especially",
+      "probability": 0.99454
+    },
+    {
+      "start": 16.73,
+      "end": 17.13,
+      "word": " for",
+      "probability": 0.87603
+    },
+    {
+      "start": 17.13,
+      "end": 17.35,
+      "word": " women",
+      "probability": 0.71277
+    },
+    {
+      "start": 17.35,
+      "end": 17.55,
+      "word": " with",
+      "probability": 0.87453
+    },
+    {
+      "start": 17.55,
+      "end": 17.77,
+      "word": " curly",
+      "probability": 0.99322
+    },
+    {
+      "start": 17.77,
+      "end": 18.13,
+      "word": " cords",
+      "probability": 0.2819
+    },
+    {
+      "start": 18.13,
+      "end": 18.45,
+      "word": " hair.",
+      "probability": 0.83781
+    },
+    {
+      "start": 18.95,
+      "end": 18.99,
+      "word": " And",
+      "probability": 0.86332
+    },
+    {
+      "start": 18.99,
+      "end": 19.07,
+      "word": " the",
+      "probability": 0.98681
+    },
+    {
+      "start": 19.07,
+      "end": 19.27,
+      "word": " problem",
+      "probability": 0.99837
+    },
+    {
+      "start": 19.27,
+      "end": 19.67,
+      "word": " is",
+      "probability": 0.99684
+    },
+    {
+      "start": 19.67,
+      "end": 19.99,
+      "word": " that",
+      "probability": 0.98893
+    },
+    {
+      "start": 19.99,
+      "end": 20.39,
+      "word": " we",
+      "probability": 0.9432
+    },
+    {
+      "start": 20.39,
+      "end": 20.77,
+      "word": " struggle",
+      "probability": 0.99074
+    },
+    {
+      "start": 20.77,
+      "end": 21.23,
+      "word": " like",
+      "probability": 0.39596
+    },
+    {
+      "start": 21.23,
+      "end": 21.47,
+      "word": " millions",
+      "probability": 0.99621
+    },
+    {
+      "start": 21.47,
+      "end": 21.79,
+      "word": " of",
+      "probability": 0.98556
+    },
+    {
+      "start": 21.79,
+      "end": 21.93,
+      "word": " us",
+      "probability": 0.98849
+    },
+    {
+      "start": 21.93,
+      "end": 22.21,
+      "word": " struggle",
+      "probability": 0.9754
+    },
+    {
+      "start": 22.21,
+      "end": 22.53,
+      "word": " to",
+      "probability": 0.9176
+    },
+    {
+      "start": 22.53,
+      "end": 22.79,
+      "word": " apply",
+      "probability": 0.9974
+    },
+    {
+      "start": 22.79,
+      "end": 23.03,
+      "word": " hair",
+      "probability": 0.97228
+    },
+    {
+      "start": 23.03,
+      "end": 23.19,
+      "word": " oil",
+      "probability": 0.37248
+    },
+    {
+      "start": 23.19,
+      "end": 23.41,
+      "word": " to",
+      "probability": 0.99499
+    },
+    {
+      "start": 23.41,
+      "end": 23.49,
+      "word": " our",
+      "probability": 0.99199
+    },
+    {
+      "start": 23.49,
+      "end": 23.71,
+      "word": " scalp.",
+      "probability": 0.97288
+    },
+    {
+      "start": 24.17,
+      "end": 24.47,
+      "word": " It's",
+      "probability": 0.99242
+    },
+    {
+      "start": 24.47,
+      "end": 24.71,
+      "word": " messy",
+      "probability": 0.99847
+    },
+    {
+      "start": 24.71,
+      "end": 25.09,
+      "word": " and",
+      "probability": 0.87864
+    },
+    {
+      "start": 25.09,
+      "end": 25.45,
+      "word": " consistent.",
+      "probability": 0.99829
+    },
+    {
+      "start": 26.41,
+      "end": 26.49,
+      "word": " It's",
+      "probability": 0.99688
+    },
+    {
+      "start": 26.49,
+      "end": 26.91,
+      "word": " frustrating.",
+      "probability": 0.99564
+    },
+    {
+      "start": 27.67,
+      "end": 27.81,
+      "word": " It's",
+      "probability": 0.99493
+    },
+    {
+      "start": 27.81,
+      "end": 28.05,
+      "word": " time",
+      "probability": 0.99736
+    },
+    {
+      "start": 28.05,
+      "end": 28.45,
+      "word": "-consuming.",
+      "probability": 0.90331
+    },
+    {
+      "start": 29.69,
+      "end": 30.29,
+      "word": " is",
+      "probability": 0.10959
+    },
+    {
+      "start": 30.29,
+      "end": 30.77,
+      "word": " uncomfortable",
+      "probability": 0.51232
+    },
+    {
+      "start": 30.77,
+      "end": 31.41,
+      "word": " and",
+      "probability": 0.85805
+    },
+    {
+      "start": 31.41,
+      "end": 31.65,
+      "word": " it's",
+      "probability": 0.60608
+    },
+    {
+      "start": 31.65,
+      "end": 32.15,
+      "word": " inefficient",
+      "probability": 0.97191
+    },
+    {
+      "start": 32.15,
+      "end": 33.55,
+      "word": " and",
+      "probability": 0.39957
+    },
+    {
+      "start": 33.55,
+      "end": 33.69,
+      "word": " the",
+      "probability": 0.96404
+    },
+    {
+      "start": 33.69,
+      "end": 33.97,
+      "word": " solution",
+      "probability": 0.99724
+    },
+    {
+      "start": 33.97,
+      "end": 34.45,
+      "word": " is",
+      "probability": 0.99103
+    },
+    {
+      "start": 34.45,
+      "end": 34.75,
+      "word": " the",
+      "probability": 0.96689
+    },
+    {
+      "start": 34.75,
+      "end": 35.93,
+      "word": " moisturizing",
+      "probability": 0.89769
+    },
+    {
+      "start": 35.93,
+      "end": 36.15,
+      "word": " oil",
+      "probability": 0.67049
+    },
+    {
+      "start": 36.15,
+      "end": 36.45,
+      "word": " calm",
+      "probability": 0.23256
+    },
+    {
+      "start": 36.45,
+      "end": 36.75,
+      "word": " that",
+      "probability": 0.91326
+    },
+    {
+      "start": 36.75,
+      "end": 37.09,
+      "word": " I've",
+      "probability": 0.89554
+    },
+    {
+      "start": 37.09,
+      "end": 37.51,
+      "word": " created.",
+      "probability": 0.9971
+    },
+    {
+      "start": 38.35,
+      "end": 38.95,
+      "word": " It's",
+      "probability": 0.95222
+    },
+    {
+      "start": 38.95,
+      "end": 39.09,
+      "word": " a",
+      "probability": 0.92767
+    },
+    {
+      "start": 39.09,
+      "end": 39.33,
+      "word": " blue",
+      "probability": 0.18606
+    },
+    {
+      "start": 39.33,
+      "end": 39.73,
+      "word": " wine,",
+      "probability": 0.49083
+    },
+    {
+      "start": 39.85,
+      "end": 40.45,
+      "word": " patentable",
+      "probability": 0.65241
+    },
+    {
+      "start": 40.45,
+      "end": 40.87,
+      "word": " beauty",
+      "probability": 0.62463
+    },
+    {
+      "start": 40.87,
+      "end": 41.23,
+      "word": " tool",
+      "probability": 0.9837
+    },
+    {
+      "start": 41.23,
+      "end": 41.99,
+      "word": " that",
+      "probability": 0.8386
+    },
+    {
+      "start": 41.99,
+      "end": 42.19,
+      "word": " is",
+      "probability": 0.94634
+    },
+    {
+      "start": 42.19,
+      "end": 42.51,
+      "word": " easy",
+      "probability": 0.99788
+    },
+    {
+      "start": 42.51,
+      "end": 42.69,
+      "word": " to",
+      "probability": 0.99787
+    },
+    {
+      "start": 42.69,
+      "end": 43.01,
+      "word": " use.",
+      "probability": 0.99815
+    },
+    {
+      "start": 43.29,
+      "end": 43.47,
+      "word": " remove",
+      "probability": 0.90735
+    },
+    {
+      "start": 43.47,
+      "end": 43.77,
+      "word": " the",
+      "probability": 0.99479
+    },
+    {
+      "start": 43.77,
+      "end": 44.01,
+      "word": " cap,",
+      "probability": 0.94739
+    },
+    {
+      "start": 44.57,
+      "end": 44.61,
+      "word": " pull",
+      "probability": 0.44716
+    },
+    {
+      "start": 44.61,
+      "end": 44.79,
+      "word": " the",
+      "probability": 0.78402
+    },
+    {
+      "start": 44.79,
+      "end": 44.93,
+      "word": " oil",
+      "probability": 0.994
+    },
+    {
+      "start": 44.93,
+      "end": 45.25,
+      "word": " into",
+      "probability": 0.96081
+    },
+    {
+      "start": 45.25,
+      "end": 45.43,
+      "word": " the",
+      "probability": 0.997
+    },
+    {
+      "start": 45.43,
+      "end": 45.79,
+      "word": " chamber,",
+      "probability": 0.99929
+    },
+    {
+      "start": 46.63,
+      "end": 46.69,
+      "word": " close",
+      "probability": 0.9383
+    },
+    {
+      "start": 46.69,
+      "end": 46.93,
+      "word": " the",
+      "probability": 0.99562
+    },
+    {
+      "start": 46.93,
+      "end": 47.19,
+      "word": " cap.",
+      "probability": 0.99255
+    },
+    {
+      "start": 47.99,
+      "end": 48.05,
+      "word": " The",
+      "probability": 0.96784
+    },
+    {
+      "start": 48.05,
+      "end": 48.25,
+      "word": " oil",
+      "probability": 0.99382
+    },
+    {
+      "start": 48.25,
+      "end": 48.55,
+      "word": " comes",
+      "probability": 0.92339
+    },
+    {
+      "start": 48.55,
+      "end": 48.75,
+      "word": " out",
+      "probability": 0.95445
+    },
+    {
+      "start": 48.75,
+      "end": 48.83,
+      "word": " of",
+      "probability": 0.87074
+    },
+    {
+      "start": 48.83,
+      "end": 48.97,
+      "word": " the",
+      "probability": 0.99118
+    },
+    {
+      "start": 48.97,
+      "end": 49.21,
+      "word": " teeth",
+      "probability": 0.99343
+    },
+    {
+      "start": 49.21,
+      "end": 49.51,
+      "word": " as",
+      "probability": 0.96345
+    },
+    {
+      "start": 49.51,
+      "end": 49.65,
+      "word": " we",
+      "probability": 0.99147
+    },
+    {
+      "start": 49.65,
+      "end": 49.81,
+      "word": " come",
+      "probability": 0.62793
+    },
+    {
+      "start": 49.81,
+      "end": 50.05,
+      "word": " through",
+      "probability": 0.94735
+    },
+    {
+      "start": 50.05,
+      "end": 50.17,
+      "word": " our",
+      "probability": 0.97989
+    },
+    {
+      "start": 50.17,
+      "end": 50.39,
+      "word": " hair.",
+      "probability": 0.99779
+    },
+    {
+      "start": 51.39,
+      "end": 51.95,
+      "word": " This",
+      "probability": 0.90462
+    },
+    {
+      "start": 51.95,
+      "end": 52.81,
+      "word": " is",
+      "probability": 0.94676
+    },
+    {
+      "start": 52.81,
+      "end": 53.37,
+      "word": " a",
+      "probability": 0.96969
+    },
+    {
+      "start": 53.37,
+      "end": 53.59,
+      "word": " is",
+      "probability": 0.17624
+    },
+    {
+      "start": 53.59,
+      "end": 53.71,
+      "word": " a",
+      "probability": 0.83544
+    },
+    {
+      "start": 53.71,
+      "end": 53.95,
+      "word": " container",
+      "probability": 0.3371
+    },
+    {
+      "start": 53.95,
+      "end": 54.73,
+      "word": " massager",
+      "probability": 0.8226
+    },
+    {
+      "start": 54.73,
+      "end": 55.43,
+      "word": " and",
+      "probability": 0.68163
+    },
+    {
+      "start": 55.43,
+      "end": 56.39,
+      "word": " a",
+      "probability": 0.93377
+    },
+    {
+      "start": 56.39,
+      "end": 56.79,
+      "word": " hair",
+      "probability": 0.93787
+    },
+    {
+      "start": 56.79,
+      "end": 56.99,
+      "word": " oil",
+      "probability": 0.70283
+    },
+    {
+      "start": 56.99,
+      "end": 57.75,
+      "word": " dispenser",
+      "probability": 0.99
+    },
+    {
+      "start": 57.75,
+      "end": 58.75,
+      "word": " and",
+      "probability": 0.35133
+    },
+    {
+      "start": 58.75,
+      "end": 59.75,
+      "word": " it",
+      "probability": 0.94967
+    },
+    {
+      "start": 59.75,
+      "end": 59.87,
+      "word": " does",
+      "probability": 0.95148
+    },
+    {
+      "start": 59.87,
+      "end": 60.07,
+      "word": " all",
+      "probability": 0.97414
+    },
+    {
+      "start": 60.07,
+      "end": 60.19,
+      "word": " the",
+      "probability": 0.98434
+    },
+    {
+      "start": 60.19,
+      "end": 60.33,
+      "word": " work",
+      "probability": 0.98669
+    },
+    {
+      "start": 60.33,
+      "end": 60.53,
+      "word": " for",
+      "probability": 0.98861
+    },
+    {
+      "start": 60.53,
+      "end": 60.71,
+      "word": " us.",
+      "probability": 0.99668
+    },
+    {
+      "start": 60.87,
+      "end": 60.91,
+      "word": " It",
+      "probability": 0.75237
+    },
+    {
+      "start": 60.91,
+      "end": 61.33,
+      "word": " pops",
+      "probability": 0.20496
+    },
+    {
+      "start": 61.33,
+      "end": 61.89,
+      "word": " our",
+      "probability": 0.98322
+    },
+    {
+      "start": 61.89,
+      "end": 62.19,
+      "word": " hair",
+      "probability": 0.9933
+    },
+    {
+      "start": 62.19,
+      "end": 62.49,
+      "word": " for",
+      "probability": 0.98826
+    },
+    {
+      "start": 62.49,
+      "end": 62.77,
+      "word": " us",
+      "probability": 0.99806
+    },
+    {
+      "start": 62.77,
+      "end": 63.57,
+      "word": " and",
+      "probability": 0.57122
+    },
+    {
+      "start": 63.57,
+      "end": 64.01,
+      "word": " it",
+      "probability": 0.97649
+    },
+    {
+      "start": 64.01,
+      "end": 64.51,
+      "word": " simplifies",
+      "probability": 0.99588
+    },
+    {
+      "start": 64.51,
+      "end": 64.69,
+      "word": " the",
+      "probability": 0.99316
+    },
+    {
+      "start": 64.69,
+      "end": 65.03,
+      "word": " process",
+      "probability": 0.99729
+    },
+    {
+      "start": 65.03,
+      "end": 65.39,
+      "word": " of",
+      "probability": 0.94917
+    },
+    {
+      "start": 65.39,
+      "end": 65.65,
+      "word": " applying",
+      "probability": 0.96696
+    },
+    {
+      "start": 65.65,
+      "end": 65.91,
+      "word": " hair",
+      "probability": 0.95849
+    },
+    {
+      "start": 65.91,
+      "end": 66.11,
+      "word": " oil",
+      "probability": 0.98186
+    },
+    {
+      "start": 66.11,
+      "end": 66.43,
+      "word": " precisely",
+      "probability": 0.94912
+    },
+    {
+      "start": 66.43,
+      "end": 66.77,
+      "word": " to",
+      "probability": 0.97994
+    },
+    {
+      "start": 66.77,
+      "end": 66.91,
+      "word": " the",
+      "probability": 0.99494
+    },
+    {
+      "start": 66.91,
+      "end": 67.09,
+      "word": " root",
+      "probability": 0.68941
+    },
+    {
+      "start": 67.09,
+      "end": 67.25,
+      "word": " and",
+      "probability": 0.96486
+    },
+    {
+      "start": 67.25,
+      "end": 67.49,
+      "word": " scalp",
+      "probability": 0.97726
+    },
+    {
+      "start": 67.49,
+      "end": 67.83,
+      "word": " while",
+      "probability": 0.34803
+    },
+    {
+      "start": 67.83,
+      "end": 68.09,
+      "word": " delivering",
+      "probability": 0.77767
+    },
+    {
+      "start": 68.09,
+      "end": 68.35,
+      "word": " a",
+      "probability": 0.76575
+    },
+    {
+      "start": 68.35,
+      "end": 68.63,
+      "word": " spotlight",
+      "probability": 0.37896
+    },
+    {
+      "start": 68.63,
+      "end": 69.05,
+      "word": " experience",
+      "probability": 0.57466
+    },
+    {
+      "start": 69.05,
+      "end": 69.43,
+      "word": " in",
+      "probability": 0.97179
+    },
+    {
+      "start": 69.43,
+      "end": 69.71,
+      "word": " under",
+      "probability": 0.90132
+    },
+    {
+      "start": 69.71,
+      "end": 69.99,
+      "word": " 30",
+      "probability": 0.95186
+    },
+    {
+      "start": 69.99,
+      "end": 70.31,
+      "word": " minutes.",
+      "probability": 0.99416
+    },
+    {
+      "start": 71.15,
+      "end": 71.19,
+      "word": " We",
+      "probability": 0.82747
+    },
+    {
+      "start": 71.19,
+      "end": 71.43,
+      "word": " don't",
+      "probability": 0.99539
+    },
+    {
+      "start": 71.43,
+      "end": 71.67,
+      "word": " have,",
+      "probability": 0.97428
+    },
+    {
+      "start": 71.81,
+      "end": 72.01,
+      "word": " because",
+      "probability": 0.99041
+    },
+    {
+      "start": 72.01,
+      "end": 72.19,
+      "word": " of",
+      "probability": 0.46109
+    },
+    {
+      "start": 72.19,
+      "end": 72.27,
+      "word": " the",
+      "probability": 0.99235
+    },
+    {
+      "start": 72.27,
+      "end": 72.43,
+      "word": " mod,",
+      "probability": 0.26259
+    },
+    {
+      "start": 72.63,
+      "end": 72.65,
+      "word": " we",
+      "probability": 0.98957
+    },
+    {
+      "start": 72.65,
+      "end": 72.87,
+      "word": " don't",
+      "probability": 0.99885
+    },
+    {
+      "start": 72.87,
+      "end": 73.07,
+      "word": " have",
+      "probability": 0.9971
+    },
+    {
+      "start": 73.07,
+      "end": 73.31,
+      "word": " to",
+      "probability": 0.98828
+    },
+    {
+      "start": 73.31,
+      "end": 73.57,
+      "word": " wipe",
+      "probability": 0.5546
+    },
+    {
+      "start": 73.57,
+      "end": 73.85,
+      "word": " the",
+      "probability": 0.98943
+    },
+    {
+      "start": 73.85,
+      "end": 74.03,
+      "word": " excess",
+      "probability": 0.82351
+    },
+    {
+      "start": 74.03,
+      "end": 74.29,
+      "word": " of",
+      "probability": 0.50135
+    },
+    {
+      "start": 74.29,
+      "end": 74.53,
+      "word": " oil",
+      "probability": 0.57243
+    },
+    {
+      "start": 74.53,
+      "end": 74.95,
+      "word": " from",
+      "probability": 0.9569
+    },
+    {
+      "start": 74.95,
+      "end": 75.05,
+      "word": " our",
+      "probability": 0.98714
+    },
+    {
+      "start": 75.05,
+      "end": 75.57,
+      "word": " forehating",
+      "probability": 0.59085
+    },
+    {
+      "start": 75.57,
+      "end": 75.87,
+      "word": " more.",
+      "probability": 0.58609
+    },
+    {
+      "start": 76.31,
+      "end": 76.51,
+      "word": " We're",
+      "probability": 0.97957
+    },
+    {
+      "start": 76.51,
+      "end": 76.69,
+      "word": " getting",
+      "probability": 0.98565
+    },
+    {
+      "start": 76.69,
+      "end": 76.99,
+      "word": " three",
+      "probability": 0.92964
+    },
+    {
+      "start": 76.99,
+      "end": 77.33,
+      "word": " days",
+      "probability": 0.99765
+    },
+    {
+      "start": 77.33,
+      "end": 77.61,
+      "word": " back",
+      "probability": 0.96719
+    },
+    {
+      "start": 77.61,
+      "end": 77.99,
+      "word": " to",
+      "probability": 0.9965
+    },
+    {
+      "start": 77.99,
+      "end": 78.19,
+      "word": " do",
+      "probability": 0.9402
+    },
+    {
+      "start": 78.19,
+      "end": 78.55,
+      "word": " whatever",
+      "probability": 0.96356
+    },
+    {
+      "start": 78.55,
+      "end": 79.73,
+      "word": " and",
+      "probability": 0.17329
+    },
+    {
+      "start": 79.73,
+      "end": 80.51,
+      "word": " the",
+      "probability": 0.83176
+    },
+    {
+      "start": 80.51,
+      "end": 81.47,
+      "word": " discomfort",
+      "probability": 0.97105
+    },
+    {
+      "start": 81.47,
+      "end": 81.77,
+      "word": " is",
+      "probability": 0.98645
+    },
+    {
+      "start": 81.77,
+      "end": 82.07,
+      "word": " reduced",
+      "probability": 0.99167
+    },
+    {
+      "start": 82.07,
+      "end": 82.37,
+      "word": " tremendously",
+      "probability": 0.99177
+    },
+    {
+      "start": 82.37,
+      "end": 83.05,
+      "word": " because",
+      "probability": 0.96188
+    },
+    {
+      "start": 83.05,
+      "end": 83.23,
+      "word": " a",
+      "probability": 0.18647
+    },
+    {
+      "start": 83.23,
+      "end": 83.41,
+      "word": " lot",
+      "probability": 0.99626
+    },
+    {
+      "start": 83.41,
+      "end": 83.57,
+      "word": " of",
+      "probability": 0.72808
+    },
+    {
+      "start": 83.57,
+      "end": 83.65,
+      "word": " people",
+      "probability": 0.34994
+    },
+    {
+      "start": 83.65,
+      "end": 83.89,
+      "word": " going",
+      "probability": 0.50396
+    },
+    {
+      "start": 83.89,
+      "end": 84.11,
+      "word": " to",
+      "probability": 0.98992
+    },
+    {
+      "start": 84.11,
+      "end": 84.43,
+      "word": " sign.",
+      "probability": 0.21805
+    },
+    {
+      "start": 85.21,
+      "end": 85.67,
+      "word": " That's",
+      "probability": 0.90029
+    },
+    {
+      "start": 85.67,
+      "end": 85.77,
+      "word": " why",
+      "probability": 0.99657
+    },
+    {
+      "start": 85.77,
+      "end": 85.91,
+      "word": " we're",
+      "probability": 0.85955
+    },
+    {
+      "start": 85.91,
+      "end": 86.01,
+      "word": " super",
+      "probability": 0.79255
+    },
+    {
+      "start": 86.01,
+      "end": 86.55,
+      "word": " excited",
+      "probability": 0.98697
+    },
+    {
+      "start": 86.55,
+      "end": 86.89,
+      "word": " for",
+      "probability": 0.9619
+    },
+    {
+      "start": 86.89,
+      "end": 87.05,
+      "word": " our",
+      "probability": 0.93233
+    },
+    {
+      "start": 87.05,
+      "end": 87.31,
+      "word": " initial",
+      "probability": 0.99091
+    },
+    {
+      "start": 87.31,
+      "end": 88.05,
+      "word": " customer",
+      "probability": 0.93931
+    },
+    {
+      "start": 88.05,
+      "end": 88.47,
+      "word": " base",
+      "probability": 0.66648
+    },
+    {
+      "start": 88.47,
+      "end": 88.75,
+      "word": " of",
+      "probability": 0.98026
+    },
+    {
+      "start": 88.75,
+      "end": 89.13,
+      "word": " African",
+      "probability": 0.97072
+    },
+    {
+      "start": 89.13,
+      "end": 89.51,
+      "word": " American",
+      "probability": 0.82133
+    },
+    {
+      "start": 89.51,
+      "end": 89.93,
+      "word": " women",
+      "probability": 0.86072
+    },
+    {
+      "start": 89.93,
+      "end": 90.59,
+      "word": " with",
+      "probability": 0.89866
+    },
+    {
+      "start": 90.59,
+      "end": 90.85,
+      "word": " curly",
+      "probability": 0.13299
+    },
+    {
+      "start": 90.85,
+      "end": 91.29,
+      "word": " coiss",
+      "probability": 0.34765
+    },
+    {
+      "start": 91.29,
+      "end": 91.55,
+      "word": " hair.",
+      "probability": 0.99265
+    },
+    {
+      "start": 92.07,
+      "end": 92.51,
+      "word": " Even",
+      "probability": 0.98035
+    },
+    {
+      "start": 92.51,
+      "end": 92.77,
+      "word": " though",
+      "probability": 0.99398
+    },
+    {
+      "start": 92.77,
+      "end": 92.89,
+      "word": " the",
+      "probability": 0.98745
+    },
+    {
+      "start": 92.89,
+      "end": 93.15,
+      "word": " mock",
+      "probability": 0.89557
+    },
+    {
+      "start": 93.15,
+      "end": 93.53,
+      "word": " is",
+      "probability": 0.97151
+    },
+    {
+      "start": 93.53,
+      "end": 93.93,
+      "word": " made",
+      "probability": 0.98733
+    },
+    {
+      "start": 93.93,
+      "end": 94.15,
+      "word": " for",
+      "probability": 0.96844
+    },
+    {
+      "start": 94.15,
+      "end": 94.39,
+      "word": " all",
+      "probability": 0.95957
+    },
+    {
+      "start": 94.39,
+      "end": 94.75,
+      "word": " hair",
+      "probability": 0.54604
+    },
+    {
+      "start": 94.75,
+      "end": 95.05,
+      "word": " types,",
+      "probability": 0.98672
+    },
+    {
+      "start": 95.43,
+      "end": 95.65,
+      "word": " anyone",
+      "probability": 0.96724
+    },
+    {
+      "start": 95.65,
+      "end": 95.93,
+      "word": " that",
+      "probability": 0.98608
+    },
+    {
+      "start": 95.93,
+      "end": 96.25,
+      "word": " applies",
+      "probability": 0.99701
+    },
+    {
+      "start": 96.25,
+      "end": 96.55,
+      "word": " hair",
+      "probability": 0.97699
+    },
+    {
+      "start": 96.55,
+      "end": 96.79,
+      "word": " oil",
+      "probability": 0.17932
+    },
+    {
+      "start": 96.79,
+      "end": 96.99,
+      "word": " to",
+      "probability": 0.991
+    },
+    {
+      "start": 96.99,
+      "end": 97.15,
+      "word": " their",
+      "probability": 0.99553
+    },
+    {
+      "start": 97.15,
+      "end": 97.37,
+      "word": " scalp",
+      "probability": 0.97262
+    },
+    {
+      "start": 97.37,
+      "end": 98.07,
+      "word": " will",
+      "probability": 0.85055
+    },
+    {
+      "start": 98.07,
+      "end": 98.33,
+      "word": " benefit",
+      "probability": 0.99525
+    },
+    {
+      "start": 98.33,
+      "end": 98.87,
+      "word": " from",
+      "probability": 0.9933
+    },
+    {
+      "start": 98.87,
+      "end": 99.17,
+      "word": " the",
+      "probability": 0.98855
+    },
+    {
+      "start": 99.17,
+      "end": 99.89,
+      "word": " mock",
+      "probability": 0.98704
+    },
+    {
+      "start": 99.89,
+      "end": 100.29,
+      "word": " tremendously.",
+      "probability": 0.99575
+    },
+    {
+      "start": 101.57,
+      "end": 102.05,
+      "word": " We",
+      "probability": 0.98223
+    },
+    {
+      "start": 102.05,
+      "end": 102.15,
+      "word": " are",
+      "probability": 0.62792
+    },
+    {
+      "start": 102.15,
+      "end": 102.37,
+      "word": " gearing",
+      "probability": 0.9949
+    },
+    {
+      "start": 102.37,
+      "end": 102.81,
+      "word": " up",
+      "probability": 0.99705
+    },
+    {
+      "start": 102.81,
+      "end": 104.29,
+      "word": " for",
+      "probability": 0.98458
+    },
+    {
+      "start": 104.29,
+      "end": 104.75,
+      "word": " our",
+      "probability": 0.99562
+    },
+    {
+      "start": 106.61,
+      "end": 107.13,
+      "word": " official",
+      "probability": 0.32014
+    },
+    {
+      "start": 107.13,
+      "end": 107.65,
+      "word": " pre",
+      "probability": 0.98244
+    },
+    {
+      "start": 107.65,
+      "end": 107.89,
+      "word": "-order",
+      "probability": 0.93937
+    },
+    {
+      "start": 107.89,
+      "end": 108.37,
+      "word": " campaign.",
+      "probability": 0.97741
+    },
+    {
+      "start": 109.17,
+      "end": 109.21,
+      "word": " We're",
+      "probability": 0.83725
+    },
+    {
+      "start": 109.21,
+      "end": 109.47,
+      "word": " finding",
+      "probability": 0.97913
+    },
+    {
+      "start": 109.47,
+      "end": 109.81,
+      "word": " our",
+      "probability": 0.94364
+    },
+    {
+      "start": 109.81,
+      "end": 110.97,
+      "word": " functional",
+      "probability": 0.9125
+    },
+    {
+      "start": 110.97,
+      "end": 111.67,
+      "word": " prototype",
+      "probability": 0.9975
+    },
+    {
+      "start": 111.67,
+      "end": 112.55,
+      "word": " and",
+      "probability": 0.80541
+    },
+    {
+      "start": 112.55,
+      "end": 112.81,
+      "word": " we're",
+      "probability": 0.99253
+    },
+    {
+      "start": 112.81,
+      "end": 112.99,
+      "word": " just",
+      "probability": 0.99615
+    },
+    {
+      "start": 112.99,
+      "end": 113.23,
+      "word": " getting",
+      "probability": 0.99611
+    },
+    {
+      "start": 113.23,
+      "end": 113.65,
+      "word": " started.",
+      "probability": 0.99791
+    },
+    {
+      "start": 114.33,
+      "end": 114.39,
+      "word": " Thank",
+      "probability": 0.98793
+    },
+    {
+      "start": 114.39,
+      "end": 114.69,
+      "word": " you.",
+      "probability": 0.99212
+    },
+    {
+      "start": 115.15,
+      "end": 115.33,
+      "word": " Thank",
+      "probability": 0.98997
+    },
+    {
+      "start": 115.33,
+      "end": 115.51,
+      "word": " you",
+      "probability": 0.99679
+    },
+    {
+      "start": 115.51,
+      "end": 115.65,
+      "word": " for",
+      "probability": 0.9917
+    },
+    {
+      "start": 115.65,
+      "end": 115.77,
+      "word": " your",
+      "probability": 0.99746
+    },
+    {
+      "start": 115.77,
+      "end": 116.03,
+      "word": " time",
+      "probability": 0.99945
+    },
+    {
+      "start": 116.03,
+      "end": 116.15,
+      "word": " and",
+      "probability": 0.856
+    },
+    {
+      "start": 116.15,
+      "end": 116.39,
+      "word": " support.",
+      "probability": 0.92884
+    },
+    {
+      "start": 116.87,
+      "end": 117.09,
+      "word": " Bye.",
+      "probability": 0.95018
+    }
+  ],
+  "segments": [
+    {
+      "start": 1.55,
+      "end": 4.47,
+      "text": " Hi, I'm Deshina Payne, founder and CEO at Cage."
+    },
+    {
+      "start": 4.47,
+      "end": 8.95,
+      "text": " We create innovative user-friendly solutions for our hair and scalp care needs."
+    },
+    {
+      "start": 9.89,
+      "end": 17.55,
+      "text": " We make hair, hair care easier, faster, and more empowering, especially for women with"
+    },
+    {
+      "start": 17.55,
+      "end": 18.45,
+      "text": " curly cords hair."
+    },
+    {
+      "start": 18.95,
+      "end": 23.71,
+      "text": " And the problem is that we struggle like millions of us struggle to apply hair oil to our scalp."
+    },
+    {
+      "start": 24.17,
+      "end": 25.45,
+      "text": " It's messy and consistent."
+    },
+    {
+      "start": 26.41,
+      "end": 26.91,
+      "text": " It's frustrating."
+    },
+    {
+      "start": 27.67,
+      "end": 28.45,
+      "text": " It's time-consuming."
+    },
+    {
+      "start": 29.69,
+      "end": 35.93,
+      "text": " is uncomfortable and it's inefficient and the solution is the moisturizing"
+    },
+    {
+      "start": 35.93,
+      "end": 42.51,
+      "text": " oil calm that I've created. It's a blue wine, patentable beauty tool that is easy"
+    },
+    {
+      "start": 42.51,
+      "end": 48.25,
+      "text": " to use. You remove the cap, pull the oil into the chamber, close the cap. The oil"
+    },
+    {
+      "start": 48.25,
+      "end": 53.37,
+      "text": " comes out of the teeth as we come through our hair. This is a"
+    },
+    {
+      "start": 53.37,
+      "end": 62.19,
+      "text": " is a container massager and a hair oil dispenser and it does all the work for us. It pops our hair"
+    },
+    {
+      "start": 62.19,
+      "end": 67.83,
+      "text": " for us and it simplifies the process of applying hair oil precisely to the root and scalp while"
+    },
+    {
+      "start": 67.83,
+      "end": 72.87,
+      "text": " delivering a spotlight experience in under 30 minutes. We don't have, because of the mod, we don't"
+    },
+    {
+      "start": 72.87,
+      "end": 78.55,
+      "text": " have to wipe the excess of oil from our forehating more. We're getting three days back to do whatever"
+    },
+    {
+      "start": 78.55,
+      "end": 84.43,
+      "text": " and the discomfort is reduced tremendously because a lot of people are going to sign."
+    },
+    {
+      "start": 85.21,
+      "end": 90.59,
+      "text": " That's why we're super excited for our initial customer base of African American women with"
+    },
+    {
+      "start": 90.59,
+      "end": 96.25,
+      "text": " curly coiss hair. Even though the mock is made for all hair types, anyone that applies"
+    },
+    {
+      "start": 96.25,
+      "end": 104.75,
+      "text": " hair oil to their scalp will benefit from the mock tremendously. We are gearing up for our"
+    },
+    {
+      "start": 106.61,
+      "end": 112.81,
+      "text": " official pre-order campaign. We're finding our functional prototype and we're"
+    },
+    {
+      "start": 112.81,
+      "end": 117.09,
+      "text": " just getting started. Thank you. Thank you for your time and support. Bye."
+    }
+  ],
+  "created_at": "2026-12-07T13:27:58.040921+08:00"
+}

@@ -1,0 +1,2313 @@
+{
+  "video_id": "A34",
+  "audio_sha256": "a74a1639c9a1c43b7d369ac7602149f2e3161cf53f58359d08174eee93ac388d",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.72,
+      "end": 1.28,
+      "word": " How",
+      "probability": 0.62138
+    },
+    {
+      "start": 1.28,
+      "end": 1.52,
+      "word": " important",
+      "probability": 0.92109
+    },
+    {
+      "start": 1.52,
+      "end": 1.92,
+      "word": " was",
+      "probability": 0.8497
+    },
+    {
+      "start": 1.92,
+      "end": 2.12,
+      "word": " guilt",
+      "probability": 0.69594
+    },
+    {
+      "start": 2.12,
+      "end": 2.56,
+      "word": " to",
+      "probability": 0.97447
+    },
+    {
+      "start": 2.56,
+      "end": 2.66,
+      "word": " the",
+      "probability": 0.98289
+    },
+    {
+      "start": 2.66,
+      "end": 2.9,
+      "word": " ancient",
+      "probability": 0.89431
+    },
+    {
+      "start": 2.9,
+      "end": 3.18,
+      "word": " Roman",
+      "probability": 0.99053
+    },
+    {
+      "start": 3.18,
+      "end": 3.58,
+      "word": " Empire,",
+      "probability": 0.89334
+    },
+    {
+      "start": 4.16,
+      "end": 4.24,
+      "word": " and",
+      "probability": 0.98597
+    },
+    {
+      "start": 4.24,
+      "end": 4.44,
+      "word": " how",
+      "probability": 0.98328
+    },
+    {
+      "start": 4.44,
+      "end": 4.54,
+      "word": " has",
+      "probability": 0.86498
+    },
+    {
+      "start": 4.54,
+      "end": 4.64,
+      "word": " it",
+      "probability": 0.94628
+    },
+    {
+      "start": 4.64,
+      "end": 4.84,
+      "word": " changed",
+      "probability": 0.98955
+    },
+    {
+      "start": 4.84,
+      "end": 5.08,
+      "word": " over",
+      "probability": 0.97596
+    },
+    {
+      "start": 5.08,
+      "end": 5.44,
+      "word": " time?",
+      "probability": 0.99922
+    },
+    {
+      "start": 6.2,
+      "end": 6.6,
+      "word": " While",
+      "probability": 0.91445
+    },
+    {
+      "start": 6.6,
+      "end": 6.76,
+      "word": " we",
+      "probability": 0.9956
+    },
+    {
+      "start": 6.76,
+      "end": 6.96,
+      "word": " don't",
+      "probability": 0.97862
+    },
+    {
+      "start": 6.96,
+      "end": 7.1,
+      "word": " have",
+      "probability": 0.99806
+    },
+    {
+      "start": 7.1,
+      "end": 7.3,
+      "word": " time",
+      "probability": 0.97104
+    },
+    {
+      "start": 7.3,
+      "end": 7.54,
+      "word": " machines",
+      "probability": 0.9537
+    },
+    {
+      "start": 7.54,
+      "end": 7.88,
+      "word": " that",
+      "probability": 0.99497
+    },
+    {
+      "start": 7.88,
+      "end": 8.0,
+      "word": " can",
+      "probability": 0.97396
+    },
+    {
+      "start": 8.0,
+      "end": 8.18,
+      "word": " take",
+      "probability": 0.9948
+    },
+    {
+      "start": 8.18,
+      "end": 8.34,
+      "word": " us",
+      "probability": 0.99736
+    },
+    {
+      "start": 8.34,
+      "end": 8.56,
+      "word": " back",
+      "probability": 0.99542
+    },
+    {
+      "start": 8.56,
+      "end": 8.74,
+      "word": " to",
+      "probability": 0.99651
+    },
+    {
+      "start": 8.74,
+      "end": 8.88,
+      "word": " these",
+      "probability": 0.86372
+    },
+    {
+      "start": 8.88,
+      "end": 9.18,
+      "word": " ancient",
+      "probability": 0.99483
+    },
+    {
+      "start": 9.18,
+      "end": 9.52,
+      "word": " societies,",
+      "probability": 0.99426
+    },
+    {
+      "start": 9.92,
+      "end": 10.1,
+      "word": " what",
+      "probability": 0.91118
+    },
+    {
+      "start": 10.1,
+      "end": 10.22,
+      "word": " we",
+      "probability": 0.99658
+    },
+    {
+      "start": 10.22,
+      "end": 10.34,
+      "word": " do",
+      "probability": 0.94294
+    },
+    {
+      "start": 10.34,
+      "end": 10.58,
+      "word": " have",
+      "probability": 0.99792
+    },
+    {
+      "start": 10.58,
+      "end": 10.82,
+      "word": " is",
+      "probability": 0.90982
+    },
+    {
+      "start": 10.82,
+      "end": 10.94,
+      "word": " their",
+      "probability": 0.95035
+    },
+    {
+      "start": 10.94,
+      "end": 11.2,
+      "word": " texts.",
+      "probability": 0.62847
+    },
+    {
+      "start": 11.92,
+      "end": 11.98,
+      "word": " At",
+      "probability": 0.97074
+    },
+    {
+      "start": 11.98,
+      "end": 12.12,
+      "word": " the",
+      "probability": 0.973
+    },
+    {
+      "start": 12.12,
+      "end": 12.62,
+      "word": " Quantitative",
+      "probability": 0.8764
+    },
+    {
+      "start": 12.62,
+      "end": 13.08,
+      "word": " Criticism",
+      "probability": 0.88565
+    },
+    {
+      "start": 13.08,
+      "end": 13.38,
+      "word": " Lab,",
+      "probability": 0.9489
+    },
+    {
+      "start": 13.64,
+      "end": 13.8,
+      "word": " we",
+      "probability": 0.99448
+    },
+    {
+      "start": 13.8,
+      "end": 13.96,
+      "word": " seek",
+      "probability": 0.99947
+    },
+    {
+      "start": 13.96,
+      "end": 14.14,
+      "word": " to",
+      "probability": 0.99571
+    },
+    {
+      "start": 14.14,
+      "end": 14.44,
+      "word": " explore",
+      "probability": 0.99484
+    },
+    {
+      "start": 14.44,
+      "end": 14.78,
+      "word": " questions",
+      "probability": 0.99552
+    },
+    {
+      "start": 14.78,
+      "end": 15.12,
+      "word": " about",
+      "probability": 0.99736
+    },
+    {
+      "start": 15.12,
+      "end": 15.52,
+      "word": " historical",
+      "probability": 0.98259
+    },
+    {
+      "start": 15.52,
+      "end": 16.28,
+      "word": " society's",
+      "probability": 0.89666
+    },
+    {
+      "start": 16.28,
+      "end": 16.6,
+      "word": " psychological",
+      "probability": 0.99708
+    },
+    {
+      "start": 16.6,
+      "end": 17.26,
+      "word": " perspectives",
+      "probability": 0.96638
+    },
+    {
+      "start": 17.26,
+      "end": 17.82,
+      "word": " by",
+      "probability": 0.95251
+    },
+    {
+      "start": 17.82,
+      "end": 18.1,
+      "word": " analyzing",
+      "probability": 0.97758
+    },
+    {
+      "start": 18.1,
+      "end": 18.44,
+      "word": " their",
+      "probability": 0.99071
+    },
+    {
+      "start": 18.44,
+      "end": 18.76,
+      "word": " texts",
+      "probability": 0.85082
+    },
+    {
+      "start": 18.76,
+      "end": 18.96,
+      "word": " through",
+      "probability": 0.99612
+    },
+    {
+      "start": 18.96,
+      "end": 19.24,
+      "word": " computational",
+      "probability": 0.99578
+    },
+    {
+      "start": 19.24,
+      "end": 19.9,
+      "word": " methods.",
+      "probability": 0.99675
+    },
+    {
+      "start": 20.34,
+      "end": 20.44,
+      "word": " In",
+      "probability": 0.99413
+    },
+    {
+      "start": 20.44,
+      "end": 20.68,
+      "word": " particular,",
+      "probability": 0.99775
+    },
+    {
+      "start": 20.68,
+      "end": 21.16,
+      "word": " we're",
+      "probability": 0.86913
+    },
+    {
+      "start": 21.16,
+      "end": 21.42,
+      "word": " interested",
+      "probability": 0.99877
+    },
+    {
+      "start": 21.42,
+      "end": 21.7,
+      "word": " in",
+      "probability": 0.99813
+    },
+    {
+      "start": 21.7,
+      "end": 22.16,
+      "word": " understanding",
+      "probability": 0.99717
+    },
+    {
+      "start": 22.16,
+      "end": 22.52,
+      "word": " the",
+      "probability": 0.99663
+    },
+    {
+      "start": 22.52,
+      "end": 22.86,
+      "word": " importance",
+      "probability": 0.99633
+    },
+    {
+      "start": 22.86,
+      "end": 23.22,
+      "word": " and",
+      "probability": 0.98826
+    },
+    {
+      "start": 23.22,
+      "end": 23.5,
+      "word": " evolution",
+      "probability": 0.98586
+    },
+    {
+      "start": 23.5,
+      "end": 23.78,
+      "word": " of",
+      "probability": 0.9992
+    },
+    {
+      "start": 23.78,
+      "end": 24.1,
+      "word": " constructs",
+      "probability": 0.99768
+    },
+    {
+      "start": 24.1,
+      "end": 24.48,
+      "word": " like",
+      "probability": 0.86204
+    },
+    {
+      "start": 24.48,
+      "end": 24.96,
+      "word": " individuality,",
+      "probability": 0.98848
+    },
+    {
+      "start": 25.54,
+      "end": 26.08,
+      "word": " religiosity,",
+      "probability": 0.99742
+    },
+    {
+      "start": 27.12,
+      "end": 27.14,
+      "word": " and",
+      "probability": 0.95883
+    },
+    {
+      "start": 27.14,
+      "end": 27.34,
+      "word": " shame",
+      "probability": 0.99572
+    },
+    {
+      "start": 27.34,
+      "end": 27.7,
+      "word": " in",
+      "probability": 0.98264
+    },
+    {
+      "start": 27.7,
+      "end": 28.0,
+      "word": " ancient",
+      "probability": 0.99103
+    },
+    {
+      "start": 28.0,
+      "end": 28.22,
+      "word": " Latin",
+      "probability": 0.40248
+    },
+    {
+      "start": 28.22,
+      "end": 28.62,
+      "word": " societies.",
+      "probability": 0.98605
+    },
+    {
+      "start": 28.62,
+      "end": 29.3,
+      "word": " In",
+      "probability": 0.76058
+    },
+    {
+      "start": 29.3,
+      "end": 29.36,
+      "word": " the",
+      "probability": 0.8781
+    },
+    {
+      "start": 29.36,
+      "end": 29.56,
+      "word": " modern",
+      "probability": 0.9778
+    },
+    {
+      "start": 29.56,
+      "end": 29.84,
+      "word": " day,",
+      "probability": 0.94906
+    },
+    {
+      "start": 29.92,
+      "end": 30.0,
+      "word": " we",
+      "probability": 0.99063
+    },
+    {
+      "start": 30.0,
+      "end": 30.2,
+      "word": " often",
+      "probability": 0.99452
+    },
+    {
+      "start": 30.2,
+      "end": 30.44,
+      "word": " ask",
+      "probability": 0.98943
+    },
+    {
+      "start": 30.44,
+      "end": 30.76,
+      "word": " people",
+      "probability": 0.99514
+    },
+    {
+      "start": 30.76,
+      "end": 30.86,
+      "word": " to",
+      "probability": 0.98259
+    },
+    {
+      "start": 30.86,
+      "end": 31.08,
+      "word": " fill",
+      "probability": 0.989
+    },
+    {
+      "start": 31.08,
+      "end": 31.24,
+      "word": " out",
+      "probability": 0.9942
+    },
+    {
+      "start": 31.24,
+      "end": 31.62,
+      "word": " psychological",
+      "probability": 0.98898
+    },
+    {
+      "start": 31.62,
+      "end": 32.42,
+      "word": " questionnaires",
+      "probability": 0.98189
+    },
+    {
+      "start": 32.42,
+      "end": 32.68,
+      "word": " to",
+      "probability": 0.88062
+    },
+    {
+      "start": 32.68,
+      "end": 32.84,
+      "word": " understand",
+      "probability": 0.99329
+    },
+    {
+      "start": 32.84,
+      "end": 33.32,
+      "word": " human",
+      "probability": 0.99217
+    },
+    {
+      "start": 33.32,
+      "end": 33.62,
+      "word": " behavior.",
+      "probability": 0.77341
+    },
+    {
+      "start": 34.06,
+      "end": 34.12,
+      "word": " You",
+      "probability": 0.89122
+    },
+    {
+      "start": 34.12,
+      "end": 34.26,
+      "word": " might",
+      "probability": 0.995
+    },
+    {
+      "start": 34.26,
+      "end": 34.38,
+      "word": " have",
+      "probability": 0.92178
+    },
+    {
+      "start": 34.38,
+      "end": 34.58,
+      "word": " seen",
+      "probability": 0.99268
+    },
+    {
+      "start": 34.58,
+      "end": 34.88,
+      "word": " something",
+      "probability": 0.98524
+    },
+    {
+      "start": 34.88,
+      "end": 35.14,
+      "word": " like",
+      "probability": 0.9947
+    },
+    {
+      "start": 35.14,
+      "end": 35.3,
+      "word": " this",
+      "probability": 0.99381
+    },
+    {
+      "start": 35.3,
+      "end": 35.48,
+      "word": " if",
+      "probability": 0.91048
+    },
+    {
+      "start": 35.48,
+      "end": 35.56,
+      "word": " you've",
+      "probability": 0.92359
+    },
+    {
+      "start": 35.56,
+      "end": 35.84,
+      "word": " taken",
+      "probability": 0.99028
+    },
+    {
+      "start": 35.84,
+      "end": 35.94,
+      "word": " a",
+      "probability": 0.99179
+    },
+    {
+      "start": 35.94,
+      "end": 36.26,
+      "word": " personality",
+      "probability": 0.99264
+    },
+    {
+      "start": 36.26,
+      "end": 36.7,
+      "word": " type",
+      "probability": 0.88205
+    },
+    {
+      "start": 36.7,
+      "end": 37.0,
+      "word": " test,",
+      "probability": 0.99393
+    },
+    {
+      "start": 37.18,
+      "end": 37.24,
+      "word": " or",
+      "probability": 0.99201
+    },
+    {
+      "start": 37.24,
+      "end": 37.38,
+      "word": " maybe",
+      "probability": 0.96438
+    },
+    {
+      "start": 37.38,
+      "end": 37.62,
+      "word": " even",
+      "probability": 0.94927
+    },
+    {
+      "start": 37.62,
+      "end": 37.8,
+      "word": " as",
+      "probability": 0.96672
+    },
+    {
+      "start": 37.8,
+      "end": 37.96,
+      "word": " part",
+      "probability": 0.97606
+    },
+    {
+      "start": 37.96,
+      "end": 38.12,
+      "word": " of",
+      "probability": 0.99822
+    },
+    {
+      "start": 38.12,
+      "end": 38.2,
+      "word": " a",
+      "probability": 0.98455
+    },
+    {
+      "start": 38.2,
+      "end": 38.42,
+      "word": " work",
+      "probability": 0.97126
+    },
+    {
+      "start": 38.42,
+      "end": 38.64,
+      "word": " in",
+      "probability": 0.46463
+    },
+    {
+      "start": 38.64,
+      "end": 38.74,
+      "word": " a",
+      "probability": 0.61035
+    },
+    {
+      "start": 38.74,
+      "end": 39.08,
+      "word": " recent",
+      "probability": 0.26371
+    },
+    {
+      "start": 39.08,
+      "end": 39.6,
+      "word": " literature",
+      "probability": 0.99857
+    },
+    {
+      "start": 39.6,
+      "end": 40.04,
+      "word": " outlines",
+      "probability": 0.62438
+    },
+    {
+      "start": 40.04,
+      "end": 40.42,
+      "word": " how",
+      "probability": 0.9912
+    },
+    {
+      "start": 40.42,
+      "end": 40.52,
+      "word": " to",
+      "probability": 0.99741
+    },
+    {
+      "start": 40.52,
+      "end": 40.82,
+      "word": " utilize",
+      "probability": 0.98945
+    },
+    {
+      "start": 40.82,
+      "end": 41.08,
+      "word": " these",
+      "probability": 0.50172
+    },
+    {
+      "start": 41.08,
+      "end": 41.3,
+      "word": " same",
+      "probability": 0.99662
+    },
+    {
+      "start": 41.3,
+      "end": 41.9,
+      "word": " questionnaires",
+      "probability": 0.99047
+    },
+    {
+      "start": 41.9,
+      "end": 42.46,
+      "word": " to",
+      "probability": 0.92781
+    },
+    {
+      "start": 42.46,
+      "end": 42.64,
+      "word": " understand",
+      "probability": 0.96301
+    },
+    {
+      "start": 42.64,
+      "end": 43.26,
+      "word": " someone's",
+      "probability": 0.97028
+    },
+    {
+      "start": 43.26,
+      "end": 43.58,
+      "word": " psychology",
+      "probability": 0.99825
+    },
+    {
+      "start": 43.58,
+      "end": 44.06,
+      "word": " through",
+      "probability": 0.97641
+    },
+    {
+      "start": 44.06,
+      "end": 44.22,
+      "word": " their",
+      "probability": 0.7383
+    },
+    {
+      "start": 44.22,
+      "end": 44.42,
+      "word": " written",
+      "probability": 0.9491
+    },
+    {
+      "start": 44.42,
+      "end": 44.74,
+      "word": " text",
+      "probability": 0.84227
+    },
+    {
+      "start": 44.74,
+      "end": 45.0,
+      "word": " using",
+      "probability": 0.79523
+    },
+    {
+      "start": 45.0,
+      "end": 45.22,
+      "word": " a",
+      "probability": 0.97671
+    },
+    {
+      "start": 45.22,
+      "end": 45.48,
+      "word": " metric",
+      "probability": 0.9913
+    },
+    {
+      "start": 45.48,
+      "end": 45.78,
+      "word": " called",
+      "probability": 0.95733
+    },
+    {
+      "start": 45.78,
+      "end": 46.38,
+      "word": " CCR.",
+      "probability": 0.88842
+    },
+    {
+      "start": 46.66,
+      "end": 46.74,
+      "word": " This",
+      "probability": 0.97476
+    },
+    {
+      "start": 46.74,
+      "end": 46.96,
+      "word": " involves",
+      "probability": 0.93289
+    },
+    {
+      "start": 46.96,
+      "end": 47.54,
+      "word": " calculating",
+      "probability": 0.99463
+    },
+    {
+      "start": 47.54,
+      "end": 47.76,
+      "word": " the",
+      "probability": 0.90117
+    },
+    {
+      "start": 47.76,
+      "end": 48.16,
+      "word": " similarity",
+      "probability": 0.99219
+    },
+    {
+      "start": 48.16,
+      "end": 48.58,
+      "word": " between",
+      "probability": 0.99816
+    },
+    {
+      "start": 48.58,
+      "end": 48.72,
+      "word": " a",
+      "probability": 0.95626
+    },
+    {
+      "start": 48.72,
+      "end": 48.98,
+      "word": " text",
+      "probability": 0.99073
+    },
+    {
+      "start": 48.98,
+      "end": 49.34,
+      "word": " and",
+      "probability": 0.98013
+    },
+    {
+      "start": 49.34,
+      "end": 49.42,
+      "word": " a",
+      "probability": 0.97988
+    },
+    {
+      "start": 49.42,
+      "end": 49.76,
+      "word": " questionnaire",
+      "probability": 0.83319
+    },
+    {
+      "start": 49.76,
+      "end": 50.22,
+      "word": " question",
+      "probability": 0.99278
+    },
+    {
+      "start": 50.22,
+      "end": 50.9,
+      "word": " to",
+      "probability": 0.95333
+    },
+    {
+      "start": 50.9,
+      "end": 51.18,
+      "word": " understand",
+      "probability": 0.98739
+    },
+    {
+      "start": 51.18,
+      "end": 51.56,
+      "word": " the",
+      "probability": 0.99913
+    },
+    {
+      "start": 51.56,
+      "end": 51.86,
+      "word": " relevance",
+      "probability": 0.99743
+    },
+    {
+      "start": 51.86,
+      "end": 52.16,
+      "word": " of",
+      "probability": 0.99856
+    },
+    {
+      "start": 52.16,
+      "end": 52.26,
+      "word": " the",
+      "probability": 0.99002
+    },
+    {
+      "start": 52.26,
+      "end": 52.52,
+      "word": " text",
+      "probability": 0.98104
+    },
+    {
+      "start": 52.52,
+      "end": 52.88,
+      "word": " to",
+      "probability": 0.98707
+    },
+    {
+      "start": 52.88,
+      "end": 53.0,
+      "word": " a",
+      "probability": 0.99327
+    },
+    {
+      "start": 53.0,
+      "end": 53.22,
+      "word": " certain",
+      "probability": 0.99817
+    },
+    {
+      "start": 53.22,
+      "end": 53.62,
+      "word": " construct",
+      "probability": 0.99607
+    },
+    {
+      "start": 53.62,
+      "end": 54.02,
+      "word": " using",
+      "probability": 0.53421
+    },
+    {
+      "start": 54.02,
+      "end": 54.38,
+      "word": " established",
+      "probability": 0.95841
+    },
+    {
+      "start": 54.38,
+      "end": 54.84,
+      "word": " natural",
+      "probability": 0.92501
+    },
+    {
+      "start": 54.84,
+      "end": 55.32,
+      "word": " language",
+      "probability": 0.99605
+    },
+    {
+      "start": 55.32,
+      "end": 55.64,
+      "word": " processing",
+      "probability": 0.99336
+    },
+    {
+      "start": 55.64,
+      "end": 56.18,
+      "word": " techniques.",
+      "probability": 0.99266
+    },
+    {
+      "start": 56.18,
+      "end": 56.74,
+      "word": " This",
+      "probability": 0.62849
+    },
+    {
+      "start": 56.74,
+      "end": 56.84,
+      "word": " is",
+      "probability": 0.9877
+    },
+    {
+      "start": 56.84,
+      "end": 57.06,
+      "word": " really",
+      "probability": 0.97494
+    },
+    {
+      "start": 57.06,
+      "end": 57.4,
+      "word": " useful",
+      "probability": 0.99271
+    },
+    {
+      "start": 57.4,
+      "end": 57.8,
+      "word": " because",
+      "probability": 0.80158
+    },
+    {
+      "start": 57.8,
+      "end": 57.94,
+      "word": " it",
+      "probability": 0.98843
+    },
+    {
+      "start": 57.94,
+      "end": 58.12,
+      "word": " allows",
+      "probability": 0.99248
+    },
+    {
+      "start": 58.12,
+      "end": 58.34,
+      "word": " us",
+      "probability": 0.97358
+    },
+    {
+      "start": 58.34,
+      "end": 58.48,
+      "word": " to",
+      "probability": 0.99137
+    },
+    {
+      "start": 58.48,
+      "end": 58.62,
+      "word": " understand",
+      "probability": 0.98211
+    },
+    {
+      "start": 58.62,
+      "end": 59.06,
+      "word": " social",
+      "probability": 0.98355
+    },
+    {
+      "start": 59.06,
+      "end": 59.6,
+      "word": " perspectives",
+      "probability": 0.9849
+    },
+    {
+      "start": 59.6,
+      "end": 59.92,
+      "word": " from",
+      "probability": 0.98772
+    },
+    {
+      "start": 59.92,
+      "end": 60.12,
+      "word": " free",
+      "probability": 0.97914
+    },
+    {
+      "start": 60.12,
+      "end": 60.32,
+      "word": "-form",
+      "probability": 0.51114
+    },
+    {
+      "start": 60.32,
+      "end": 60.54,
+      "word": " content",
+      "probability": 0.99251
+    },
+    {
+      "start": 60.54,
+      "end": 61.08,
+      "word": " like",
+      "probability": 0.51955
+    },
+    {
+      "start": 61.08,
+      "end": 61.3,
+      "word": " social",
+      "probability": 0.98976
+    },
+    {
+      "start": 61.3,
+      "end": 61.7,
+      "word": " media",
+      "probability": 0.99745
+    },
+    {
+      "start": 61.7,
+      "end": 61.88,
+      "word": " and",
+      "probability": 0.96128
+    },
+    {
+      "start": 61.88,
+      "end": 62.18,
+      "word": " essays,",
+      "probability": 0.99872
+    },
+    {
+      "start": 62.58,
+      "end": 62.8,
+      "word": " rather",
+      "probability": 0.98339
+    },
+    {
+      "start": 62.8,
+      "end": 63.08,
+      "word": " than",
+      "probability": 0.99684
+    },
+    {
+      "start": 63.08,
+      "end": 63.3,
+      "word": " having",
+      "probability": 0.96497
+    },
+    {
+      "start": 63.3,
+      "end": 63.42,
+      "word": " to",
+      "probability": 0.95872
+    },
+    {
+      "start": 63.42,
+      "end": 63.56,
+      "word": " ask",
+      "probability": 0.99723
+    },
+    {
+      "start": 63.56,
+      "end": 63.88,
+      "word": " people",
+      "probability": 0.99614
+    },
+    {
+      "start": 63.88,
+      "end": 64.0,
+      "word": " to",
+      "probability": 0.99757
+    },
+    {
+      "start": 64.0,
+      "end": 64.14,
+      "word": " fill",
+      "probability": 0.53885
+    },
+    {
+      "start": 64.14,
+      "end": 64.28,
+      "word": " out",
+      "probability": 0.9915
+    },
+    {
+      "start": 64.28,
+      "end": 64.32,
+      "word": " a",
+      "probability": 0.99273
+    },
+    {
+      "start": 64.32,
+      "end": 64.54,
+      "word": " survey.",
+      "probability": 0.99261
+    },
+    {
+      "start": 64.86,
+      "end": 65.0,
+      "word": " It's",
+      "probability": 0.97953
+    },
+    {
+      "start": 65.0,
+      "end": 65.14,
+      "word": " even",
+      "probability": 0.99367
+    },
+    {
+      "start": 65.14,
+      "end": 65.38,
+      "word": " more",
+      "probability": 0.99802
+    },
+    {
+      "start": 65.38,
+      "end": 65.7,
+      "word": " useful",
+      "probability": 0.9967
+    },
+    {
+      "start": 65.7,
+      "end": 65.92,
+      "word": " to",
+      "probability": 0.99507
+    },
+    {
+      "start": 65.92,
+      "end": 66.16,
+      "word": " understand",
+      "probability": 0.99806
+    },
+    {
+      "start": 66.16,
+      "end": 66.7,
+      "word": " historical",
+      "probability": 0.99654
+    },
+    {
+      "start": 66.7,
+      "end": 67.34,
+      "word": " societies",
+      "probability": 0.99664
+    },
+    {
+      "start": 67.34,
+      "end": 67.92,
+      "word": " who",
+      "probability": 0.47958
+    },
+    {
+      "start": 67.92,
+      "end": 68.0,
+      "word": " we",
+      "probability": 0.97913
+    },
+    {
+      "start": 68.0,
+      "end": 68.24,
+      "word": " can't",
+      "probability": 0.99412
+    },
+    {
+      "start": 68.24,
+      "end": 68.42,
+      "word": " bring",
+      "probability": 0.99785
+    },
+    {
+      "start": 68.42,
+      "end": 68.66,
+      "word": " back",
+      "probability": 0.99378
+    },
+    {
+      "start": 68.66,
+      "end": 68.84,
+      "word": " to",
+      "probability": 0.98909
+    },
+    {
+      "start": 68.84,
+      "end": 69.02,
+      "word": " life",
+      "probability": 0.99593
+    },
+    {
+      "start": 69.02,
+      "end": 69.2,
+      "word": " to",
+      "probability": 0.86004
+    },
+    {
+      "start": 69.2,
+      "end": 69.34,
+      "word": " ask",
+      "probability": 0.99008
+    },
+    {
+      "start": 69.34,
+      "end": 69.54,
+      "word": " questions",
+      "probability": 0.99463
+    },
+    {
+      "start": 69.54,
+      "end": 69.82,
+      "word": " to.",
+      "probability": 0.74377
+    },
+    {
+      "start": 70.02,
+      "end": 70.16,
+      "word": " However,",
+      "probability": 0.98969
+    },
+    {
+      "start": 70.24,
+      "end": 70.48,
+      "word": " since",
+      "probability": 0.99499
+    },
+    {
+      "start": 70.48,
+      "end": 70.64,
+      "word": " we're",
+      "probability": 0.96146
+    },
+    {
+      "start": 70.64,
+      "end": 70.88,
+      "word": " analyzing",
+      "probability": 0.97874
+    },
+    {
+      "start": 70.88,
+      "end": 71.28,
+      "word": " texts",
+      "probability": 0.72725
+    },
+    {
+      "start": 71.28,
+      "end": 71.6,
+      "word": " from",
+      "probability": 0.9979
+    },
+    {
+      "start": 71.6,
+      "end": 71.8,
+      "word": " large",
+      "probability": 0.99261
+    },
+    {
+      "start": 71.8,
+      "end": 72.32,
+      "word": " novels",
+      "probability": 0.99509
+    },
+    {
+      "start": 72.32,
+      "end": 72.52,
+      "word": " written",
+      "probability": 0.9694
+    },
+    {
+      "start": 72.52,
+      "end": 72.74,
+      "word": " in",
+      "probability": 0.93401
+    },
+    {
+      "start": 72.74,
+      "end": 72.92,
+      "word": " Latin,",
+      "probability": 0.94757
+    },
+    {
+      "start": 73.38,
+      "end": 73.58,
+      "word": " we",
+      "probability": 0.98998
+    },
+    {
+      "start": 73.58,
+      "end": 73.7,
+      "word": " need",
+      "probability": 0.99749
+    },
+    {
+      "start": 73.7,
+      "end": 73.84,
+      "word": " to",
+      "probability": 0.99858
+    },
+    {
+      "start": 73.84,
+      "end": 74.14,
+      "word": " accommodate",
+      "probability": 0.99778
+    },
+    {
+      "start": 74.14,
+      "end": 74.48,
+      "word": " for",
+      "probability": 0.79119
+    },
+    {
+      "start": 74.48,
+      "end": 74.6,
+      "word": " the",
+      "probability": 0.92363
+    },
+    {
+      "start": 74.6,
+      "end": 74.94,
+      "word": " linguistic",
+      "probability": 0.98943
+    },
+    {
+      "start": 74.94,
+      "end": 75.38,
+      "word": " and",
+      "probability": 0.98859
+    },
+    {
+      "start": 75.38,
+      "end": 75.62,
+      "word": " style",
+      "probability": 0.97822
+    },
+    {
+      "start": 75.62,
+      "end": 76.02,
+      "word": " differences",
+      "probability": 0.996
+    },
+    {
+      "start": 76.02,
+      "end": 76.52,
+      "word": " between",
+      "probability": 0.99851
+    },
+    {
+      "start": 76.52,
+      "end": 76.96,
+      "word": " artics",
+      "probability": 0.40727
+    },
+    {
+      "start": 76.96,
+      "end": 77.6,
+      "word": " and",
+      "probability": 0.94971
+    },
+    {
+      "start": 77.6,
+      "end": 77.94,
+      "word": " psychological",
+      "probability": 0.99777
+    },
+    {
+      "start": 77.94,
+      "end": 78.72,
+      "word": " questioners",
+      "probability": 0.66829
+    },
+    {
+      "start": 78.72,
+      "end": 78.98,
+      "word": " that",
+      "probability": 0.99144
+    },
+    {
+      "start": 78.98,
+      "end": 79.06,
+      "word": " are",
+      "probability": 0.99857
+    },
+    {
+      "start": 79.06,
+      "end": 79.24,
+      "word": " written",
+      "probability": 0.9979
+    },
+    {
+      "start": 79.24,
+      "end": 79.44,
+      "word": " in",
+      "probability": 0.9986
+    },
+    {
+      "start": 79.44,
+      "end": 79.66,
+      "word": " modern",
+      "probability": 0.92321
+    },
+    {
+      "start": 79.66,
+      "end": 80.08,
+      "word": " English.",
+      "probability": 0.98535
+    },
+    {
+      "start": 80.08,
+      "end": 80.36,
+      "word": " We",
+      "probability": 0.70758
+    },
+    {
+      "start": 80.36,
+      "end": 80.5,
+      "word": " do",
+      "probability": 0.98503
+    },
+    {
+      "start": 80.5,
+      "end": 80.7,
+      "word": " this",
+      "probability": 0.99462
+    },
+    {
+      "start": 80.7,
+      "end": 80.86,
+      "word": " by",
+      "probability": 0.9916
+    },
+    {
+      "start": 80.86,
+      "end": 81.32,
+      "word": " replacing",
+      "probability": 0.98578
+    },
+    {
+      "start": 81.32,
+      "end": 81.9,
+      "word": " questionnaires",
+      "probability": 0.86359
+    },
+    {
+      "start": 81.9,
+      "end": 82.32,
+      "word": " with",
+      "probability": 0.97798
+    },
+    {
+      "start": 82.32,
+      "end": 82.62,
+      "word": " something",
+      "probability": 0.99309
+    },
+    {
+      "start": 82.62,
+      "end": 82.92,
+      "word": " more",
+      "probability": 0.98859
+    },
+    {
+      "start": 82.92,
+      "end": 83.34,
+      "word": " representative",
+      "probability": 0.99582
+    },
+    {
+      "start": 83.34,
+      "end": 83.84,
+      "word": " of",
+      "probability": 0.98587
+    },
+    {
+      "start": 83.84,
+      "end": 84.02,
+      "word": " what",
+      "probability": 0.99293
+    },
+    {
+      "start": 84.02,
+      "end": 84.1,
+      "word": " we",
+      "probability": 0.99587
+    },
+    {
+      "start": 84.1,
+      "end": 84.3,
+      "word": " might",
+      "probability": 0.99282
+    },
+    {
+      "start": 84.3,
+      "end": 84.56,
+      "word": " see",
+      "probability": 0.99367
+    },
+    {
+      "start": 84.56,
+      "end": 84.82,
+      "word": " in",
+      "probability": 0.99179
+    },
+    {
+      "start": 84.82,
+      "end": 84.92,
+      "word": " our",
+      "probability": 0.83923
+    },
+    {
+      "start": 84.92,
+      "end": 85.14,
+      "word": " Latin",
+      "probability": 0.72442
+    },
+    {
+      "start": 85.14,
+      "end": 85.44,
+      "word": " corpus.",
+      "probability": 0.77218
+    },
+    {
+      "start": 86.12,
+      "end": 86.3,
+      "word": " I",
+      "probability": 0.97113
+    },
+    {
+      "start": 86.3,
+      "end": 86.46,
+      "word": " work",
+      "probability": 0.99268
+    },
+    {
+      "start": 86.46,
+      "end": 86.66,
+      "word": " on",
+      "probability": 0.99628
+    },
+    {
+      "start": 86.66,
+      "end": 86.88,
+      "word": " creating",
+      "probability": 0.99416
+    },
+    {
+      "start": 86.88,
+      "end": 87.08,
+      "word": " a",
+      "probability": 0.9987
+    },
+    {
+      "start": 87.08,
+      "end": 87.36,
+      "word": " sentence",
+      "probability": 0.98869
+    },
+    {
+      "start": 87.36,
+      "end": 87.6,
+      "word": " retrieval",
+      "probability": 0.9882
+    },
+    {
+      "start": 87.6,
+      "end": 88.22,
+      "word": " system",
+      "probability": 0.99544
+    },
+    {
+      "start": 88.22,
+      "end": 88.54,
+      "word": " that",
+      "probability": 0.9887
+    },
+    {
+      "start": 88.54,
+      "end": 88.84,
+      "word": " utilizes",
+      "probability": 0.98699
+    },
+    {
+      "start": 88.84,
+      "end": 89.7,
+      "word": " LLMs",
+      "probability": 0.81744
+    },
+    {
+      "start": 89.7,
+      "end": 89.94,
+      "word": " to",
+      "probability": 0.99565
+    },
+    {
+      "start": 89.94,
+      "end": 90.3,
+      "word": " automatically",
+      "probability": 0.99496
+    },
+    {
+      "start": 90.3,
+      "end": 90.72,
+      "word": " find",
+      "probability": 0.9881
+    },
+    {
+      "start": 90.72,
+      "end": 91.16,
+      "word": " sentences",
+      "probability": 0.99025
+    },
+    {
+      "start": 91.16,
+      "end": 91.48,
+      "word": " in",
+      "probability": 0.99301
+    },
+    {
+      "start": 91.48,
+      "end": 91.58,
+      "word": " the",
+      "probability": 0.99239
+    },
+    {
+      "start": 91.58,
+      "end": 91.8,
+      "word": " corpus",
+      "probability": 0.99287
+    },
+    {
+      "start": 91.8,
+      "end": 92.3,
+      "word": " that",
+      "probability": 0.94927
+    },
+    {
+      "start": 92.3,
+      "end": 92.42,
+      "word": " we",
+      "probability": 0.99886
+    },
+    {
+      "start": 92.42,
+      "end": 92.56,
+      "word": " can",
+      "probability": 0.99827
+    },
+    {
+      "start": 92.56,
+      "end": 92.86,
+      "word": " replace",
+      "probability": 0.99494
+    },
+    {
+      "start": 92.86,
+      "end": 93.26,
+      "word": " questionnaire",
+      "probability": 0.48069
+    },
+    {
+      "start": 93.26,
+      "end": 93.64,
+      "word": " questions",
+      "probability": 0.98742
+    },
+    {
+      "start": 93.64,
+      "end": 94.04,
+      "word": " with.",
+      "probability": 0.99786
+    },
+    {
+      "start": 94.28,
+      "end": 94.36,
+      "word": " This",
+      "probability": 0.97842
+    },
+    {
+      "start": 94.36,
+      "end": 94.48,
+      "word": " is",
+      "probability": 0.79665
+    },
+    {
+      "start": 94.48,
+      "end": 94.76,
+      "word": " involved",
+      "probability": 0.85815
+    },
+    {
+      "start": 94.76,
+      "end": 95.26,
+      "word": " advanced",
+      "probability": 0.73356
+    },
+    {
+      "start": 95.26,
+      "end": 95.6,
+      "word": " computational",
+      "probability": 0.98285
+    },
+    {
+      "start": 95.6,
+      "end": 96.3,
+      "word": " techniques",
+      "probability": 0.99907
+    },
+    {
+      "start": 96.3,
+      "end": 96.68,
+      "word": " like",
+      "probability": 0.82577
+    },
+    {
+      "start": 96.68,
+      "end": 96.9,
+      "word": " fine",
+      "probability": 0.6879
+    },
+    {
+      "start": 96.9,
+      "end": 97.24,
+      "word": "-tuning",
+      "probability": 0.84198
+    },
+    {
+      "start": 97.24,
+      "end": 97.36,
+      "word": " with",
+      "probability": 0.99709
+    },
+    {
+      "start": 97.36,
+      "end": 97.68,
+      "word": " contrast",
+      "probability": 0.97262
+    },
+    {
+      "start": 97.68,
+      "end": 97.92,
+      "word": " of",
+      "probability": 0.90428
+    },
+    {
+      "start": 97.92,
+      "end": 98.18,
+      "word": " learning,",
+      "probability": 0.99797
+    },
+    {
+      "start": 98.4,
+      "end": 98.6,
+      "word": " hierarchical,",
+      "probability": 0.99566
+    },
+    {
+      "start": 99.0,
+      "end": 99.18,
+      "word": " retrieval,",
+      "probability": 0.9545
+    },
+    {
+      "start": 99.78,
+      "end": 99.82,
+      "word": " and",
+      "probability": 0.99719
+    },
+    {
+      "start": 99.82,
+      "end": 100.22,
+      "word": " optimizing",
+      "probability": 0.97387
+    },
+    {
+      "start": 100.22,
+      "end": 100.6,
+      "word": " code",
+      "probability": 0.97728
+    },
+    {
+      "start": 100.6,
+      "end": 100.86,
+      "word": " for",
+      "probability": 0.99642
+    },
+    {
+      "start": 100.86,
+      "end": 101.06,
+      "word": " tax",
+      "probability": 0.33376
+    },
+    {
+      "start": 101.06,
+      "end": 101.76,
+      "word": " supercomputers.",
+      "probability": 0.91053
+    },
+    {
+      "start": 102.2,
+      "end": 102.26,
+      "word": " This",
+      "probability": 0.97935
+    },
+    {
+      "start": 102.26,
+      "end": 102.6,
+      "word": " project",
+      "probability": 0.99851
+    },
+    {
+      "start": 102.6,
+      "end": 102.86,
+      "word": " is",
+      "probability": 0.78872
+    },
+    {
+      "start": 102.86,
+      "end": 103.02,
+      "word": " an",
+      "probability": 0.99492
+    },
+    {
+      "start": 103.02,
+      "end": 103.24,
+      "word": " important",
+      "probability": 0.99812
+    },
+    {
+      "start": 103.24,
+      "end": 103.54,
+      "word": " step",
+      "probability": 0.99973
+    },
+    {
+      "start": 103.54,
+      "end": 103.7,
+      "word": " in",
+      "probability": 0.99536
+    },
+    {
+      "start": 103.7,
+      "end": 103.9,
+      "word": " understanding",
+      "probability": 0.95281
+    },
+    {
+      "start": 103.9,
+      "end": 104.68,
+      "word": " ancient",
+      "probability": 0.99234
+    },
+    {
+      "start": 104.68,
+      "end": 105.06,
+      "word": " classical",
+      "probability": 0.79578
+    },
+    {
+      "start": 105.06,
+      "end": 105.72,
+      "word": " societies",
+      "probability": 0.99267
+    },
+    {
+      "start": 105.72,
+      "end": 106.24,
+      "word": " through",
+      "probability": 0.9174
+    },
+    {
+      "start": 106.24,
+      "end": 106.58,
+      "word": " numbers.",
+      "probability": 0.98635
+    },
+    {
+      "start": 106.58,
+      "end": 107.22,
+      "word": " Combining",
+      "probability": 0.9394
+    },
+    {
+      "start": 107.22,
+      "end": 107.42,
+      "word": " this",
+      "probability": 0.99193
+    },
+    {
+      "start": 107.42,
+      "end": 107.74,
+      "word": " information",
+      "probability": 0.99595
+    },
+    {
+      "start": 107.74,
+      "end": 108.1,
+      "word": " with",
+      "probability": 0.99383
+    },
+    {
+      "start": 108.1,
+      "end": 108.32,
+      "word": " major",
+      "probability": 0.98369
+    },
+    {
+      "start": 108.32,
+      "end": 108.86,
+      "word": " historical",
+      "probability": 0.99618
+    },
+    {
+      "start": 108.86,
+      "end": 109.2,
+      "word": " events,",
+      "probability": 0.99843
+    },
+    {
+      "start": 109.52,
+      "end": 109.66,
+      "word": " can",
+      "probability": 0.99547
+    },
+    {
+      "start": 109.66,
+      "end": 109.8,
+      "word": " uncover",
+      "probability": 0.99942
+    },
+    {
+      "start": 109.8,
+      "end": 110.24,
+      "word": " new",
+      "probability": 0.99736
+    },
+    {
+      "start": 110.24,
+      "end": 110.68,
+      "word": " insights",
+      "probability": 0.99767
+    },
+    {
+      "start": 110.68,
+      "end": 111.04,
+      "word": " in",
+      "probability": 0.98607
+    },
+    {
+      "start": 111.04,
+      "end": 111.32,
+      "word": " historical",
+      "probability": 0.99156
+    },
+    {
+      "start": 111.32,
+      "end": 111.98,
+      "word": " psychology.",
+      "probability": 0.98969
+    },
+    {
+      "start": 112.18,
+      "end": 112.28,
+      "word": " Furthermore,",
+      "probability": 0.98692
+    },
+    {
+      "start": 112.78,
+      "end": 112.98,
+      "word": " this",
+      "probability": 0.97057
+    },
+    {
+      "start": 112.98,
+      "end": 113.5,
+      "word": " adaptation",
+      "probability": 0.96725
+    },
+    {
+      "start": 113.5,
+      "end": 113.8,
+      "word": " of",
+      "probability": 0.99609
+    },
+    {
+      "start": 113.8,
+      "end": 114.22,
+      "word": " CCR",
+      "probability": 0.97098
+    },
+    {
+      "start": 114.22,
+      "end": 114.64,
+      "word": " demonstrates",
+      "probability": 0.99534
+    },
+    {
+      "start": 114.64,
+      "end": 114.96,
+      "word": " a",
+      "probability": 0.7696
+    },
+    {
+      "start": 114.96,
+      "end": 115.2,
+      "word": " valuable",
+      "probability": 0.9981
+    },
+    {
+      "start": 115.2,
+      "end": 115.62,
+      "word": " pipeline",
+      "probability": 0.99684
+    },
+    {
+      "start": 115.62,
+      "end": 116.02,
+      "word": " to",
+      "probability": 0.98405
+    },
+    {
+      "start": 116.02,
+      "end": 116.24,
+      "word": " analyzing",
+      "probability": 0.94657
+    },
+    {
+      "start": 116.24,
+      "end": 116.74,
+      "word": " texts",
+      "probability": 0.75538
+    },
+    {
+      "start": 116.74,
+      "end": 117.24,
+      "word": " across",
+      "probability": 0.96677
+    },
+    {
+      "start": 117.24,
+      "end": 117.7,
+      "word": " languages",
+      "probability": 0.96789
+    },
+    {
+      "start": 117.7,
+      "end": 118.34,
+      "word": " and",
+      "probability": 0.92364
+    },
+    {
+      "start": 118.34,
+      "end": 118.6,
+      "word": " across",
+      "probability": 0.98793
+    },
+    {
+      "start": 118.6,
+      "end": 118.84,
+      "word": " time",
+      "probability": 0.96631
+    },
+    {
+      "start": 118.84,
+      "end": 119.14,
+      "word": " periods.",
+      "probability": 0.96527
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.72,
+      "end": 5.44,
+      "text": " How important was guilt to the ancient Roman Empire, and how has it changed over time?"
+    },
+    {
+      "start": 6.2,
+      "end": 11.2,
+      "text": " While we don't have time machines that can take us back to these ancient societies, what we do have is their texts."
+    },
+    {
+      "start": 11.92,
+      "end": 19.9,
+      "text": " At the Quantitative Criticism Lab, we seek to explore questions about historical society's psychological perspectives by analyzing their texts through computational methods."
+    },
+    {
+      "start": 20.34,
+      "end": 28.62,
+      "text": " In particular, we're interested in understanding the importance and evolution of constructs like individuality, religiosity, guilt, and shame in ancient Latin societies."
+    },
+    {
+      "start": 28.62,
+      "end": 32.84,
+      "text": " In the modern day, we often ask people to fill out psychological questionnaires to understand"
+    },
+    {
+      "start": 32.84,
+      "end": 33.62,
+      "text": " human behavior."
+    },
+    {
+      "start": 34.06,
+      "end": 37.62,
+      "text": " You might have seen something like this if you've taken a personality type test, or maybe even"
+    },
+    {
+      "start": 37.62,
+      "end": 42.46,
+      "text": " as part of a work in a recent literature outlines how to utilize these same questionnaires to"
+    },
+    {
+      "start": 42.46,
+      "end": 46.38,
+      "text": " understand someone's psychology through their written text using a metric called CCR."
+    },
+    {
+      "start": 46.66,
+      "end": 51.18,
+      "text": " This involves calculating the similarity between a text and a questionnaire question to understand"
+    },
+    {
+      "start": 51.18,
+      "end": 55.64,
+      "text": " the relevance of the text to a certain construct using established natural language processing"
+    },
+    {
+      "start": 55.64,
+      "end": 56.18,
+      "text": " techniques."
+    },
+    {
+      "start": 56.18,
+      "end": 64.54,
+      "text": " This is really useful because it allows us to understand social perspectives from free-form content like social media and essays, rather than having to ask people to fill out a survey."
+    },
+    {
+      "start": 64.86,
+      "end": 69.82,
+      "text": " It's even more useful to understand historical societies who we can't bring back to life to ask questions to."
+    },
+    {
+      "start": 70.02,
+      "end": 80.08,
+      "text": " However, since we're analyzing texts from large novels written in Latin, we need to accommodate for the linguistic and style differences between artics and psychological questioners that are written in modern English."
+    },
+    {
+      "start": 80.08,
+      "end": 85.44,
+      "text": " We do this by replacing questionnaires with something more representative of what we might see in our Latin corpus."
+    },
+    {
+      "start": 86.12,
+      "end": 92.86,
+      "text": " I work on creating a sentence retrieval system that utilizes LLMs to automatically find sentences in the corpus that we can replace"
+    },
+    {
+      "start": 92.86,
+      "end": 99.82,
+      "text": " questionnaire questions with. This is involved advanced computational techniques like fine-tuning with contrast of learning, hierarchical, retrieval, and"
+    },
+    {
+      "start": 99.82,
+      "end": 106.58,
+      "text": " optimizing code for tax supercomputers. This project is an important step in understanding ancient classical societies through numbers."
+    },
+    {
+      "start": 106.58,
+      "end": 111.98,
+      "text": " Combining this information with major historical events, we can uncover new insights in historical psychology."
+    },
+    {
+      "start": 112.18,
+      "end": 119.14,
+      "text": " Furthermore, this adaptation of CCR demonstrates a valuable pipeline to analyzing texts across languages and across time periods."
+    }
+  ],
+  "created_at": "2026-12-07T13:25:18.344391+08:00"
+}

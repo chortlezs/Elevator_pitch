@@ -1,0 +1,1144 @@
+{
+  "video_id": "A05",
+  "audio_sha256": "002e6bcc8d7a55d2bc79c7d4fd87383a26be9f6a75142af7f1a9489ec96118e5",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 2.77,
+      "end": 3.27,
+      "word": " Hi,",
+      "probability": 0.80408
+    },
+    {
+      "start": 3.31,
+      "end": 3.53,
+      "word": " I'm",
+      "probability": 0.99276
+    },
+    {
+      "start": 3.53,
+      "end": 3.65,
+      "word": " Michael",
+      "probability": 0.57805
+    },
+    {
+      "start": 3.65,
+      "end": 3.89,
+      "word": " Barnett",
+      "probability": 0.74263
+    },
+    {
+      "start": 3.89,
+      "end": 4.27,
+      "word": " and",
+      "probability": 0.55639
+    },
+    {
+      "start": 4.27,
+      "end": 4.43,
+      "word": " I'm",
+      "probability": 0.98754
+    },
+    {
+      "start": 4.43,
+      "end": 4.57,
+      "word": " studying",
+      "probability": 0.97163
+    },
+    {
+      "start": 4.57,
+      "end": 4.79,
+      "word": " the",
+      "probability": 0.99645
+    },
+    {
+      "start": 4.79,
+      "end": 5.07,
+      "word": " effect",
+      "probability": 0.77882
+    },
+    {
+      "start": 5.07,
+      "end": 5.25,
+      "word": " of",
+      "probability": 0.99566
+    },
+    {
+      "start": 5.25,
+      "end": 5.41,
+      "word": " weed",
+      "probability": 0.96928
+    },
+    {
+      "start": 5.41,
+      "end": 5.67,
+      "word": " removal",
+      "probability": 0.99572
+    },
+    {
+      "start": 5.67,
+      "end": 6.09,
+      "word": " on",
+      "probability": 0.99421
+    },
+    {
+      "start": 6.09,
+      "end": 6.63,
+      "word": " grapevines",
+      "probability": 0.91247
+    },
+    {
+      "start": 6.63,
+      "end": 7.01,
+      "word": " directed",
+      "probability": 0.67086
+    },
+    {
+      "start": 7.01,
+      "end": 7.69,
+      "word": " by",
+      "probability": 0.99728
+    },
+    {
+      "start": 7.69,
+      "end": 7.87,
+      "word": " Dr.",
+      "probability": 0.86804
+    },
+    {
+      "start": 8.17,
+      "end": 8.31,
+      "word": "'Brien",
+      "probability": 0.95173
+    },
+    {
+      "start": 8.31,
+      "end": 9.15,
+      "word": " We",
+      "probability": 0.28768
+    },
+    {
+      "start": 9.15,
+      "end": 9.33,
+      "word": " became",
+      "probability": 0.99044
+    },
+    {
+      "start": 9.33,
+      "end": 9.75,
+      "word": " interested",
+      "probability": 0.99805
+    },
+    {
+      "start": 9.75,
+      "end": 10.19,
+      "word": " in",
+      "probability": 0.99844
+    },
+    {
+      "start": 10.19,
+      "end": 10.37,
+      "word": " this",
+      "probability": 0.9985
+    },
+    {
+      "start": 10.37,
+      "end": 10.85,
+      "word": " project",
+      "probability": 0.99557
+    },
+    {
+      "start": 10.85,
+      "end": 11.39,
+      "word": " after",
+      "probability": 0.95823
+    },
+    {
+      "start": 11.39,
+      "end": 11.55,
+      "word": " an",
+      "probability": 0.99492
+    },
+    {
+      "start": 11.55,
+      "end": 11.67,
+      "word": " outside",
+      "probability": 0.99808
+    },
+    {
+      "start": 11.67,
+      "end": 12.21,
+      "word": " researcher",
+      "probability": 0.99355
+    },
+    {
+      "start": 12.21,
+      "end": 12.69,
+      "word": " told",
+      "probability": 0.98192
+    },
+    {
+      "start": 12.69,
+      "end": 13.01,
+      "word": " the",
+      "probability": 0.97184
+    },
+    {
+      "start": 13.01,
+      "end": 13.35,
+      "word": " vineyard",
+      "probability": 0.99224
+    },
+    {
+      "start": 13.35,
+      "end": 13.57,
+      "word": " owners",
+      "probability": 0.99266
+    },
+    {
+      "start": 13.57,
+      "end": 13.81,
+      "word": " here",
+      "probability": 0.95289
+    },
+    {
+      "start": 13.81,
+      "end": 14.11,
+      "word": " on",
+      "probability": 0.20619
+    },
+    {
+      "start": 14.11,
+      "end": 14.55,
+      "word": " Delaney",
+      "probability": 0.88452
+    },
+    {
+      "start": 14.55,
+      "end": 15.11,
+      "word": " that",
+      "probability": 0.86415
+    },
+    {
+      "start": 15.11,
+      "end": 15.27,
+      "word": " they",
+      "probability": 0.99051
+    },
+    {
+      "start": 15.27,
+      "end": 15.43,
+      "word": " needed",
+      "probability": 0.92116
+    },
+    {
+      "start": 15.43,
+      "end": 15.65,
+      "word": " to",
+      "probability": 0.99784
+    },
+    {
+      "start": 15.65,
+      "end": 15.73,
+      "word": " be",
+      "probability": 0.91845
+    },
+    {
+      "start": 15.73,
+      "end": 15.89,
+      "word": " using",
+      "probability": 0.99936
+    },
+    {
+      "start": 15.89,
+      "end": 16.37,
+      "word": " herbicides",
+      "probability": 0.9928
+    },
+    {
+      "start": 16.37,
+      "end": 17.13,
+      "word": " They",
+      "probability": 0.24436
+    },
+    {
+      "start": 17.13,
+      "end": 17.41,
+      "word": " questioned",
+      "probability": 0.98029
+    },
+    {
+      "start": 17.41,
+      "end": 17.67,
+      "word": " this",
+      "probability": 0.98449
+    },
+    {
+      "start": 17.67,
+      "end": 17.99,
+      "word": " advice",
+      "probability": 0.9858
+    },
+    {
+      "start": 17.99,
+      "end": 18.23,
+      "word": " based",
+      "probability": 0.96732
+    },
+    {
+      "start": 18.23,
+      "end": 18.47,
+      "word": " off",
+      "probability": 0.97579
+    },
+    {
+      "start": 18.47,
+      "end": 18.63,
+      "word": " of",
+      "probability": 0.97089
+    },
+    {
+      "start": 18.63,
+      "end": 18.75,
+      "word": " their",
+      "probability": 0.99867
+    },
+    {
+      "start": 18.75,
+      "end": 19.45,
+      "word": " experiences",
+      "probability": 0.98695
+    },
+    {
+      "start": 19.45,
+      "end": 19.83,
+      "word": " and",
+      "probability": 0.99007
+    },
+    {
+      "start": 19.83,
+      "end": 19.99,
+      "word": " reached",
+      "probability": 0.99851
+    },
+    {
+      "start": 19.99,
+      "end": 20.21,
+      "word": " out",
+      "probability": 0.99617
+    },
+    {
+      "start": 20.21,
+      "end": 20.35,
+      "word": " to",
+      "probability": 0.99938
+    },
+    {
+      "start": 20.35,
+      "end": 20.45,
+      "word": " the",
+      "probability": 0.99864
+    },
+    {
+      "start": 20.45,
+      "end": 20.81,
+      "word": " University",
+      "probability": 0.79987
+    },
+    {
+      "start": 20.81,
+      "end": 21.51,
+      "word": " for",
+      "probability": 0.98759
+    },
+    {
+      "start": 21.51,
+      "end": 21.71,
+      "word": " data",
+      "probability": 0.93506
+    },
+    {
+      "start": 22.41,
+      "end": 22.93,
+      "word": " Our",
+      "probability": 0.95752
+    },
+    {
+      "start": 22.93,
+      "end": 23.15,
+      "word": " goal",
+      "probability": 0.99988
+    },
+    {
+      "start": 23.15,
+      "end": 23.39,
+      "word": " was",
+      "probability": 0.9988
+    },
+    {
+      "start": 23.39,
+      "end": 23.53,
+      "word": " to",
+      "probability": 0.99972
+    },
+    {
+      "start": 23.53,
+      "end": 23.67,
+      "word": " see",
+      "probability": 0.99973
+    },
+    {
+      "start": 23.67,
+      "end": 23.87,
+      "word": " how",
+      "probability": 0.9983
+    },
+    {
+      "start": 23.87,
+      "end": 24.05,
+      "word": " much",
+      "probability": 0.99939
+    },
+    {
+      "start": 24.05,
+      "end": 24.39,
+      "word": " weeds",
+      "probability": 0.86611
+    },
+    {
+      "start": 24.39,
+      "end": 24.85,
+      "word": " influenced",
+      "probability": 0.769
+    },
+    {
+      "start": 24.85,
+      "end": 25.15,
+      "word": " the",
+      "probability": 0.99788
+    },
+    {
+      "start": 25.15,
+      "end": 25.37,
+      "word": " internal",
+      "probability": 0.99902
+    },
+    {
+      "start": 25.37,
+      "end": 25.71,
+      "word": " water",
+      "probability": 0.99696
+    },
+    {
+      "start": 25.71,
+      "end": 26.07,
+      "word": " pressure",
+      "probability": 0.9986
+    },
+    {
+      "start": 26.07,
+      "end": 26.79,
+      "word": " of",
+      "probability": 0.97248
+    },
+    {
+      "start": 26.79,
+      "end": 27.37,
+      "word": " grapevines",
+      "probability": 0.98771
+    },
+    {
+      "start": 27.37,
+      "end": 27.97,
+      "word": " to",
+      "probability": 0.28641
+    },
+    {
+      "start": 27.97,
+      "end": 28.13,
+      "word": " test",
+      "probability": 0.9965
+    },
+    {
+      "start": 28.13,
+      "end": 28.37,
+      "word": " this",
+      "probability": 0.97712
+    },
+    {
+      "start": 28.37,
+      "end": 28.65,
+      "word": " We",
+      "probability": 0.15466
+    },
+    {
+      "start": 28.65,
+      "end": 28.91,
+      "word": " randomly",
+      "probability": 0.99862
+    },
+    {
+      "start": 28.91,
+      "end": 29.31,
+      "word": " selected",
+      "probability": 0.97395
+    },
+    {
+      "start": 29.31,
+      "end": 29.87,
+      "word": " 40",
+      "probability": 0.80797
+    },
+    {
+      "start": 29.87,
+      "end": 31.03,
+      "word": " grapevines",
+      "probability": 0.99567
+    },
+    {
+      "start": 31.03,
+      "end": 31.11,
+      "word": " of",
+      "probability": 0.97391
+    },
+    {
+      "start": 31.11,
+      "end": 31.21,
+      "word": " the",
+      "probability": 0.99947
+    },
+    {
+      "start": 31.21,
+      "end": 31.41,
+      "word": " same",
+      "probability": 0.99963
+    },
+    {
+      "start": 31.41,
+      "end": 32.03,
+      "word": " cultivar",
+      "probability": 0.9214
+    },
+    {
+      "start": 32.77,
+      "end": 32.85,
+      "word": " We",
+      "probability": 0.8613
+    },
+    {
+      "start": 32.85,
+      "end": 33.07,
+      "word": " paired",
+      "probability": 0.99135
+    },
+    {
+      "start": 33.07,
+      "end": 33.33,
+      "word": " each",
+      "probability": 0.99232
+    },
+    {
+      "start": 33.33,
+      "end": 33.51,
+      "word": " of",
+      "probability": 0.99608
+    },
+    {
+      "start": 33.51,
+      "end": 33.71,
+      "word": " these",
+      "probability": 0.99762
+    },
+    {
+      "start": 33.71,
+      "end": 34.25,
+      "word": " with",
+      "probability": 0.99538
+    },
+    {
+      "start": 34.25,
+      "end": 34.45,
+      "word": " a",
+      "probability": 0.97018
+    },
+    {
+      "start": 34.45,
+      "end": 34.61,
+      "word": " nearby",
+      "probability": 0.99899
+    },
+    {
+      "start": 34.61,
+      "end": 35.09,
+      "word": " plant",
+      "probability": 0.99412
+    },
+    {
+      "start": 35.09,
+      "end": 35.61,
+      "word": " of",
+      "probability": 0.94665
+    },
+    {
+      "start": 35.61,
+      "end": 35.93,
+      "word": " similar",
+      "probability": 0.99691
+    },
+    {
+      "start": 35.93,
+      "end": 36.33,
+      "word": " size",
+      "probability": 0.99665
+    },
+    {
+      "start": 36.33,
+      "end": 36.53,
+      "word": " and",
+      "probability": 0.99649
+    },
+    {
+      "start": 36.53,
+      "end": 36.83,
+      "word": " maturity.",
+      "probability": 0.99598
+    },
+    {
+      "start": 37.61,
+      "end": 37.77,
+      "word": " We",
+      "probability": 0.98199
+    },
+    {
+      "start": 37.77,
+      "end": 38.01,
+      "word": " randomly",
+      "probability": 0.99092
+    },
+    {
+      "start": 38.01,
+      "end": 38.43,
+      "word": " selected",
+      "probability": 0.99875
+    },
+    {
+      "start": 38.43,
+      "end": 38.73,
+      "word": " one",
+      "probability": 0.99441
+    },
+    {
+      "start": 38.73,
+      "end": 38.83,
+      "word": " of",
+      "probability": 0.99887
+    },
+    {
+      "start": 38.83,
+      "end": 38.91,
+      "word": " these",
+      "probability": 0.99065
+    },
+    {
+      "start": 38.91,
+      "end": 39.13,
+      "word": " pairs",
+      "probability": 0.98396
+    },
+    {
+      "start": 39.13,
+      "end": 39.35,
+      "word": " to",
+      "probability": 0.57924
+    },
+    {
+      "start": 39.35,
+      "end": 39.55,
+      "word": " have",
+      "probability": 0.99822
+    },
+    {
+      "start": 39.55,
+      "end": 39.75,
+      "word": " weeds",
+      "probability": 0.95088
+    },
+    {
+      "start": 39.75,
+      "end": 40.03,
+      "word": " removed.",
+      "probability": 0.99959
+    },
+    {
+      "start": 41.11,
+      "end": 41.67,
+      "word": " After",
+      "probability": 0.99788
+    },
+    {
+      "start": 41.67,
+      "end": 42.01,
+      "word": " ensuring",
+      "probability": 0.93405
+    },
+    {
+      "start": 42.01,
+      "end": 42.45,
+      "word": " identical",
+      "probability": 0.98915
+    },
+    {
+      "start": 42.45,
+      "end": 42.87,
+      "word": " irrigation,",
+      "probability": 0.99221
+    },
+    {
+      "start": 43.63,
+      "end": 43.73,
+      "word": " we",
+      "probability": 0.99764
+    },
+    {
+      "start": 43.73,
+      "end": 43.95,
+      "word": " returned",
+      "probability": 0.63527
+    },
+    {
+      "start": 43.95,
+      "end": 44.15,
+      "word": " the",
+      "probability": 0.99251
+    },
+    {
+      "start": 44.15,
+      "end": 44.33,
+      "word": " next",
+      "probability": 0.99946
+    },
+    {
+      "start": 44.33,
+      "end": 44.55,
+      "word": " day",
+      "probability": 0.9973
+    },
+    {
+      "start": 44.55,
+      "end": 44.83,
+      "word": " and",
+      "probability": 0.97015
+    },
+    {
+      "start": 44.83,
+      "end": 45.13,
+      "word": " measured",
+      "probability": 0.99277
+    },
+    {
+      "start": 45.13,
+      "end": 45.49,
+      "word": " xylem",
+      "probability": 0.60281
+    },
+    {
+      "start": 45.49,
+      "end": 45.69,
+      "word": " pressure",
+      "probability": 0.97134
+    },
+    {
+      "start": 45.69,
+      "end": 46.13,
+      "word": " potential.",
+      "probability": 0.98852
+    },
+    {
+      "start": 46.99,
+      "end": 47.19,
+      "word": " As",
+      "probability": 0.99806
+    },
+    {
+      "start": 47.19,
+      "end": 47.29,
+      "word": " the",
+      "probability": 0.99288
+    },
+    {
+      "start": 47.29,
+      "end": 47.53,
+      "word": " vineyard",
+      "probability": 0.98896
+    },
+    {
+      "start": 47.53,
+      "end": 47.69,
+      "word": " owners",
+      "probability": 0.98035
+    },
+    {
+      "start": 47.69,
+      "end": 48.09,
+      "word": " expected,",
+      "probability": 0.99147
+    },
+    {
+      "start": 48.25,
+      "end": 48.45,
+      "word": " we",
+      "probability": 0.99918
+    },
+    {
+      "start": 48.45,
+      "end": 48.65,
+      "word": " found",
+      "probability": 0.99617
+    },
+    {
+      "start": 48.65,
+      "end": 48.95,
+      "word": " no",
+      "probability": 0.99092
+    },
+    {
+      "start": 48.95,
+      "end": 49.35,
+      "word": " significant",
+      "probability": 0.99721
+    },
+    {
+      "start": 49.35,
+      "end": 49.77,
+      "word": " difference",
+      "probability": 0.99759
+    },
+    {
+      "start": 49.77,
+      "end": 50.33,
+      "word": " between",
+      "probability": 0.99934
+    },
+    {
+      "start": 50.33,
+      "end": 50.81,
+      "word": " weeded",
+      "probability": 0.80607
+    },
+    {
+      "start": 50.81,
+      "end": 50.97,
+      "word": " and",
+      "probability": 0.98796
+    },
+    {
+      "start": 50.97,
+      "end": 51.23,
+      "word": " control",
+      "probability": 0.45028
+    },
+    {
+      "start": 51.23,
+      "end": 51.47,
+      "word": " vines.",
+      "probability": 0.99485
+    },
+    {
+      "start": 52.11,
+      "end": 52.21,
+      "word": " This",
+      "probability": 0.99329
+    },
+    {
+      "start": 52.21,
+      "end": 52.63,
+      "word": " aligns",
+      "probability": 0.99705
+    },
+    {
+      "start": 52.63,
+      "end": 52.73,
+      "word": " with",
+      "probability": 0.9991
+    },
+    {
+      "start": 52.73,
+      "end": 52.97,
+      "word": " previous",
+      "probability": 0.99779
+    },
+    {
+      "start": 52.97,
+      "end": 53.53,
+      "word": " research",
+      "probability": 0.99713
+    },
+    {
+      "start": 53.53,
+      "end": 54.05,
+      "word": " showing",
+      "probability": 0.66403
+    },
+    {
+      "start": 54.05,
+      "end": 54.41,
+      "word": " that",
+      "probability": 0.99798
+    },
+    {
+      "start": 54.41,
+      "end": 54.65,
+      "word": " while",
+      "probability": 0.96456
+    },
+    {
+      "start": 54.65,
+      "end": 54.97,
+      "word": " weeds",
+      "probability": 0.95771
+    },
+    {
+      "start": 54.97,
+      "end": 55.29,
+      "word": " do",
+      "probability": 0.99269
+    },
+    {
+      "start": 55.29,
+      "end": 55.59,
+      "word": " affect",
+      "probability": 0.92957
+    },
+    {
+      "start": 55.59,
+      "end": 56.01,
+      "word": " younger",
+      "probability": 0.94336
+    },
+    {
+      "start": 56.01,
+      "end": 56.33,
+      "word": " grape",
+      "probability": 0.89641
+    },
+    {
+      "start": 56.33,
+      "end": 56.61,
+      "word": " vines,",
+      "probability": 0.74968
+    },
+    {
+      "start": 56.79,
+      "end": 56.89,
+      "word": " they",
+      "probability": 0.98919
+    },
+    {
+      "start": 56.89,
+      "end": 57.05,
+      "word": " have",
+      "probability": 0.99867
+    },
+    {
+      "start": 57.05,
+      "end": 57.25,
+      "word": " no",
+      "probability": 0.9986
+    },
+    {
+      "start": 57.25,
+      "end": 57.73,
+      "word": " impact",
+      "probability": 0.99864
+    },
+    {
+      "start": 57.73,
+      "end": 58.01,
+      "word": " on",
+      "probability": 0.99822
+    },
+    {
+      "start": 58.01,
+      "end": 58.15,
+      "word": " more",
+      "probability": 0.99542
+    },
+    {
+      "start": 58.15,
+      "end": 58.31,
+      "word": " mature",
+      "probability": 0.99837
+    },
+    {
+      "start": 58.31,
+      "end": 58.69,
+      "word": " ones,",
+      "probability": 0.99848
+    },
+    {
+      "start": 59.19,
+      "end": 59.47,
+      "word": " showing",
+      "probability": 0.99858
+    },
+    {
+      "start": 59.47,
+      "end": 59.69,
+      "word": " that",
+      "probability": 0.52451
+    },
+    {
+      "start": 59.69,
+      "end": 60.09,
+      "word": " herbicides",
+      "probability": 0.99633
+    },
+    {
+      "start": 60.09,
+      "end": 60.39,
+      "word": " are",
+      "probability": 0.99864
+    },
+    {
+      "start": 60.39,
+      "end": 60.53,
+      "word": " used",
+      "probability": 0.99749
+    },
+    {
+      "start": 60.53,
+      "end": 60.81,
+      "word": " more",
+      "probability": 0.99618
+    },
+    {
+      "start": 60.81,
+      "end": 61.15,
+      "word": " often",
+      "probability": 0.99913
+    },
+    {
+      "start": 61.15,
+      "end": 61.31,
+      "word": " than",
+      "probability": 0.99021
+    },
+    {
+      "start": 61.31,
+      "end": 61.61,
+      "word": " necessary.",
+      "probability": 0.99789
+    },
+    {
+      "start": 61.61,
+      "end": 61.77,
+      "word": " sir.",
+      "probability": 0.38761
+    }
+  ],
+  "segments": [
+    {
+      "start": 2.77,
+      "end": 8.31,
+      "text": " Hi, I'm Michael Barnett and I'm studying the effect of weed removal on grapevines directed by Dr. O'Brien"
+    },
+    {
+      "start": 8.31,
+      "end": 16.37,
+      "text": " We became interested in this project after an outside researcher told the vineyard owners here on Delaney that they needed to be using herbicides"
+    },
+    {
+      "start": 16.37,
+      "end": 21.71,
+      "text": " They questioned this advice based off of their experiences and reached out to the University for data"
+    },
+    {
+      "start": 22.41,
+      "end": 28.37,
+      "text": " Our goal was to see how much weeds influenced the internal water pressure of grapevines to test this"
+    },
+    {
+      "start": 28.37,
+      "end": 32.03,
+      "text": " We randomly selected 40 grapevines of the same cultivar"
+    },
+    {
+      "start": 32.77,
+      "end": 35.09,
+      "text": " We paired each of these with a nearby plant"
+    },
+    {
+      "start": 35.09,
+      "end": 36.83,
+      "text": " of similar size and maturity."
+    },
+    {
+      "start": 37.61,
+      "end": 39.13,
+      "text": " We randomly selected one of these pairs"
+    },
+    {
+      "start": 39.13,
+      "end": 40.03,
+      "text": " to have weeds removed."
+    },
+    {
+      "start": 41.11,
+      "end": 42.87,
+      "text": " After ensuring identical irrigation,"
+    },
+    {
+      "start": 43.63,
+      "end": 44.55,
+      "text": " we returned the next day"
+    },
+    {
+      "start": 44.55,
+      "end": 46.13,
+      "text": " and measured xylem pressure potential."
+    },
+    {
+      "start": 46.99,
+      "end": 48.09,
+      "text": " As the vineyard owners expected,"
+    },
+    {
+      "start": 48.25,
+      "end": 49.77,
+      "text": " we found no significant difference"
+    },
+    {
+      "start": 49.77,
+      "end": 51.47,
+      "text": " between weeded and control vines."
+    },
+    {
+      "start": 52.11,
+      "end": 53.53,
+      "text": " This aligns with previous research"
+    },
+    {
+      "start": 53.53,
+      "end": 56.61,
+      "text": " showing that while weeds do affect younger grape vines,"
+    },
+    {
+      "start": 56.79,
+      "end": 58.69,
+      "text": " they have no impact on more mature ones,"
+    },
+    {
+      "start": 59.19,
+      "end": 61.61,
+      "text": " showing that herbicides are used more often than necessary."
+    },
+    {
+      "start": 61.61,
+      "end": 61.77,
+      "text": " Thank you, sir."
+    }
+  ],
+  "created_at": "2026-12-07T13:22:32.489148+08:00"
+}

@@ -1,0 +1,5406 @@
+{
+  "version": 1,
+  "reviewer": "A",
+  "method": "A/B各自全文独立完成后实际互发意见，协商同义目的及证据强弱；原独立结果已冻结。",
+  "videos": {
+    "A01": {
+      "fields": {
+        "purpose": {
+          "value": "向听众说明废塑料转石墨的研究及价值",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“I upcycle waste plastics into graphite”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家",
+            "普通听众"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“比赛／两分钟科研推介”；学校逐条列名并嵌入播放器，已定位单条视频 ID。画面与播放待查。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 127.781,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都缺原始交流形式的直接证据，缓存的拍摄剪辑记录不等于线下，也不等于预录投稿。",
+          "alternatives": [
+            "线下",
+            "线上实时",
+            "预录视频"
+          ]
+        }
+      }
+    },
+    "A02": {
+      "fields": {
+        "purpose": {
+          "value": "解释代谢模型在可持续航空燃料中的作用",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“We need a tool that can decrypt how they operate”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家",
+            "普通听众"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“比赛／两分钟科研推介”；学校逐条列名并嵌入播放器，已定位单条视频 ID。画面与播放待查。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 127.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都缺原始交流形式的直接证据，缓存的拍摄剪辑记录不等于线下，也不等于预录投稿。",
+          "alternatives": [
+            "线下",
+            "线上实时",
+            "预录视频"
+          ]
+        }
+      }
+    },
+    "A03": {
+      "fields": {
+        "purpose": {
+          "value": "解释纳米磁体随机数生成方案",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“you have captured the random number generator djinn in a bottle”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家",
+            "普通听众"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“比赛／两分钟科研推介”；学校逐条列名并嵌入播放器，已定位单条视频 ID。画面与播放待查。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 122.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都缺原始交流形式的直接证据，缓存的拍摄剪辑记录不等于线下，也不等于预录投稿。",
+          "alternatives": [
+            "线下",
+            "线上实时",
+            "预录视频"
+          ]
+        }
+      }
+    },
+    "A04": {
+      "fields": {
+        "purpose": {
+          "value": "介绍冻土材料研究与气候风险的关联",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“Our goal is to help satellites detect the earliest warning signs of thaw”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家",
+            "普通听众"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“比赛／两分钟科研推介”；学校逐条列名并嵌入播放器，已定位单条视频 ID。画面与播放待查。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 117.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都缺原始交流形式的直接证据，缓存的拍摄剪辑记录不等于线下，也不等于预录投稿。",
+          "alternatives": [
+            "线下",
+            "线上实时",
+            "预录视频"
+          ]
+        }
+      }
+    },
+    "A05": {
+      "fields": {
+        "purpose": {
+          "value": "介绍除草与葡萄藤水分研究及用药启示",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“Showing that herbicides are used more often than necessary.”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "普通听众"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“比赛／一分钟科研视频”；官方获提名名单对应单条视频。原页按作者署名，未披露讲题；姓名为参赛署名，出镜待核。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 62.401,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；材料形式明确为一分钟科研视频参赛作品；仍非本轮画面核验。",
+          "alternatives": []
+        }
+      }
+    },
+    "A07": {
+      "fields": {
+        "purpose": {
+          "value": "介绍河流景观梯度与鸟类调查",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“looking at bird activity along this gradient”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "普通听众"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“比赛／一分钟科研视频”；官方获提名名单对应单条视频。原页按作者署名，未披露讲题；姓名为参赛署名，出镜待核。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 61.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；现有来源明确Research in a Minute科研视频作品。",
+          "alternatives": []
+        }
+      }
+    },
+    "A08": {
+      "fields": {
+        "purpose": {
+          "value": "介绍火灾后植被调查及恢复评估",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“My research will help us know if current methods”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "普通听众"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“比赛／一分钟科研视频”；官方获提名名单对应单条视频。原页按作者署名，未披露讲题；姓名为参赛署名，出镜待核。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 48.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；现有来源明确Research in a Minute科研视频作品。",
+          "alternatives": []
+        }
+      }
+    },
+    "A09": {
+      "fields": {
+        "purpose": {
+          "value": "介绍二维码店面设计研究及应用",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“Research like mine is important for technical writers and business marketers.”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "普通听众"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“比赛／一分钟科研视频”；官方获提名名单对应单条视频。原页按作者署名，未披露讲题；姓名为参赛署名，出镜待核。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 62.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；现有来源明确Research in a Minute科研视频作品。",
+          "alternatives": []
+        }
+      }
+    },
+    "A10": {
+      "fields": {
+        "purpose": {
+          "value": "介绍面向慢性腰痛的习惯支持系统",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“We help people regain control over their daily routines”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": "普通听众",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；科研短时传播/竞赛来源及本篇通俗解释方式支持面向广泛听众的推测，原听众名单未核。",
+          "alternatives": []
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“比赛／研究生原创科研短片”；2026 官方决赛名单逐条对应原语言标题与参赛作者，待查出镜、配音和剪辑；可先分析内容组织。规则 https://www.uottawa.ca/study/graduate-studies/uogradflix-competition",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 71.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；缓存发布描述明确“Video submission for uOGRADflix competition: 60 seconds to present their graduate research”。",
+          "alternatives": []
+        }
+      }
+    },
+    "A11": {
+      "fields": {
+        "purpose": {
+          "value": "传播香港新移民学生心理健康研究发现",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“The findings from this study can help policy makers and health providers”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": "普通听众",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；科研短时传播/竞赛来源及本篇通俗解释方式支持面向广泛听众的推测，原听众名单未核。",
+          "alternatives": []
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“比赛／研究生原创科研短片”；2026 官方决赛名单逐条对应原语言标题与参赛作者，待查出镜、配音和剪辑；可先分析内容组织。规则 https://www.uottawa.ca/study/graduate-studies/uogradflix-competition",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 70.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；缓存发布描述明确“Video submission for uOGRADflix competition: 60 seconds to present their graduate research”。",
+          "alternatives": []
+        }
+      }
+    },
+    "A12": {
+      "fields": {
+        "purpose": {
+          "value": "介绍医疗协助死亡拒绝案例及后续研究",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“Ces résultats mettent en lumière un angle mort”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": "普通听众",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；科研短时传播/竞赛来源及本篇通俗解释方式支持面向广泛听众的推测，原听众名单未核。",
+          "alternatives": []
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“比赛／研究生原创科研短片”；2026 官方决赛名单逐条对应原语言标题与参赛作者，待查出镜、配音和剪辑；可先分析内容组织。规则 https://www.uottawa.ca/study/graduate-studies/uogradflix-competition",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 70.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；缓存发布描述明确“Video submission for uOGRADflix competition: 60 seconds to present their graduate research”。",
+          "alternatives": []
+        }
+      }
+    },
+    "A13": {
+      "fields": {
+        "purpose": {
+          "value": "介绍NewsTwin信息筛选系统及愿景",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“Our vision is to transform our relationship with information”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": "普通听众",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；科研短时传播/竞赛来源及本篇通俗解释方式支持面向广泛听众的推测，原听众名单未核。",
+          "alternatives": []
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“比赛／研究生原创科研短片”；2026 官方决赛名单逐条对应原语言标题与参赛作者，待查出镜、配音和剪辑；可先分析内容组织。规则 https://www.uottawa.ca/study/graduate-studies/uogradflix-competition",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 66.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；缓存发布描述明确“Video submission for uOGRADflix competition: 60 seconds to present their graduate research”。",
+          "alternatives": []
+        }
+      }
+    },
+    "A14": {
+      "fields": {
+        "purpose": {
+          "value": "介绍智能触觉座椅的健康支持作用",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“this chair helps Canadians work and live more comfortably”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": "普通听众",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；科研短时传播/竞赛来源及本篇通俗解释方式支持面向广泛听众的推测，原听众名单未核。",
+          "alternatives": []
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“比赛／研究生原创科研短片”；2026 官方决赛名单逐条对应原语言标题与参赛作者，待查出镜、配音和剪辑；可先分析内容组织。规则 https://www.uottawa.ca/study/graduate-studies/uogradflix-competition",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 70.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；缓存发布描述明确“Video submission for uOGRADflix competition: 60 seconds to present their graduate research”。",
+          "alternatives": []
+        }
+      }
+    },
+    "A15": {
+      "fields": {
+        "purpose": {
+          "value": "解释结理论不变量及持久性研究",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“The goal is to use this method to find a formal classification”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": "普通听众",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；科研短时传播/竞赛来源及本篇通俗解释方式支持面向广泛听众的推测，原听众名单未核。",
+          "alternatives": []
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“比赛／研究生原创科研短片”；2026 官方决赛名单逐条对应原语言标题与参赛作者，待查出镜、配音和剪辑；可先分析内容组织。规则 https://www.uottawa.ca/study/graduate-studies/uogradflix-competition",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 70.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；缓存发布描述明确“Video submission for uOGRADflix competition: 60 seconds to present their graduate research”。",
+          "alternatives": []
+        }
+      }
+    },
+    "A16": {
+      "fields": {
+        "purpose": {
+          "value": "介绍人工湿地去除水体污染的研究",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“developing a constructed wetland, a biofilter system”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": "普通听众",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；科研短时传播/竞赛来源及本篇通俗解释方式支持面向广泛听众的推测，原听众名单未核。",
+          "alternatives": []
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“比赛／研究生原创科研短片”；2026 官方决赛名单逐条对应原语言标题与参赛作者，待查出镜、配音和剪辑；可先分析内容组织。规则 https://www.uottawa.ca/study/graduate-studies/uogradflix-competition",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 71.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；缓存发布描述明确“Video submission for uOGRADflix competition: 60 seconds to present their graduate research”。",
+          "alternatives": []
+        }
+      }
+    },
+    "A23": {
+      "fields": {
+        "purpose": {
+          "value": "解释LAMP疟疾快速检测方案",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“our project uses Loop mediated isothermal amplification”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": "普通听众",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；大学研究传播竞赛及本篇向观看者解释研究的内容支持一般听众推测，听众专业程度未直接核实。",
+          "alternatives": []
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实参赛作品／研究传播视频（是否讲者持续出镜待核）”；2025 Texas Student Research Showdown 大学官方参赛目录列出此作品并附单条视频；是否为连续真人演讲而非旁白视频，需要亲自观看核验",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 120.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；缓存发布描述明确submission或video contest，指向供赛事提交的视频作品。",
+          "alternatives": []
+        }
+      }
+    },
+    "A24": {
+      "fields": {
+        "purpose": {
+          "value": "介绍运动能力的遗传与表观遗传研究",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“this project highlights the incredible interplay of biology and human potential”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": "普通听众",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；大学研究传播竞赛及本篇向观看者解释研究的内容支持一般听众推测，听众专业程度未直接核实。",
+          "alternatives": []
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实参赛作品／研究传播视频（是否讲者持续出镜待核）”；2025 Texas Student Research Showdown 大学官方参赛目录列出此作品并附单条视频；是否为连续真人演讲而非旁白视频，需要亲自观看核验",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 119.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；既有记录为Texas Student Research Showdown独立作品；部分缓存明确submission/video contest，推测预制投稿，非仅凭YouTube判断。",
+          "alternatives": []
+        }
+      }
+    },
+    "A25": {
+      "fields": {
+        "purpose": {
+          "value": "展示鱼类捕食反应实验与发现",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“we are excited to share our findings through URF and this video”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": "普通听众",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；大学研究传播竞赛及本篇向观看者解释研究的内容支持一般听众推测，听众专业程度未直接核实。",
+          "alternatives": []
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实参赛作品／研究传播视频（是否讲者持续出镜待核）”；2025 Texas Student Research Showdown 大学官方参赛目录列出此作品并附单条视频；是否为连续真人演讲而非旁白视频，需要亲自观看核验",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 119.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；缓存发布描述明确submission或video contest，指向供赛事提交的视频作品。",
+          "alternatives": []
+        }
+      }
+    },
+    "A26": {
+      "fields": {
+        "purpose": {
+          "value": "展示医学影像生成身体3D模型的研究",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“today I'm going to talk about one of my most personal and longlasting projects”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": "普通听众",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；大学研究传播竞赛及本篇向观看者解释研究的内容支持一般听众推测，听众专业程度未直接核实。",
+          "alternatives": []
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实参赛作品／研究传播视频（是否讲者持续出镜待核）”；2025 Texas Student Research Showdown 大学官方参赛目录列出此作品并附单条视频；是否为连续真人演讲而非旁白视频，需要亲自观看核验",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 115.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；缓存发布描述明确submission或video contest，指向供赛事提交的视频作品。",
+          "alternatives": []
+        }
+      }
+    },
+    "A28": {
+      "fields": {
+        "purpose": {
+          "value": "介绍乳腺癌药物研究并争取校内投票",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；缓存描述明确“VOTE FOR ME HERE (UT students only)”；逐字稿介绍药物实验与研究目标。",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": "普通听众",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；大学研究传播竞赛及本篇向观看者解释研究的内容支持一般听众推测，听众专业程度未直接核实。",
+          "alternatives": []
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实参赛作品／研究传播视频（是否讲者持续出镜待核）”；2025 Texas Student Research Showdown 大学官方参赛目录列出此作品并附单条视频；是否为连续真人演讲而非旁白视频，需要亲自观看核验",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 116.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；缓存发布描述明确submission或video contest，指向供赛事提交的视频作品。",
+          "alternatives": []
+        }
+      }
+    },
+    "A29": {
+      "fields": {
+        "purpose": {
+          "value": "介绍洞穴蝾螈适应性与保护意义",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“by revealing how the environment can drive adaptation”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": "普通听众",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；大学研究传播竞赛及本篇向观看者解释研究的内容支持一般听众推测，听众专业程度未直接核实。",
+          "alternatives": []
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实参赛作品／研究传播视频（是否讲者持续出镜待核）”；2025 Texas Student Research Showdown 大学官方参赛目录列出此作品并附单条视频；是否为连续真人演讲而非旁白视频，需要亲自观看核验",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 121.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；既有记录为Texas Student Research Showdown独立作品；部分缓存明确submission/video contest，推测预制投稿，非仅凭YouTube判断。",
+          "alternatives": []
+        }
+      }
+    },
+    "A30": {
+      "fields": {
+        "purpose": {
+          "value": "介绍南亚学生自杀预防培训的文化适配研究",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“we aim to promote the creation of more South Asian specific Mental Health Resources”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": "普通听众",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；大学研究传播竞赛及本篇向观看者解释研究的内容支持一般听众推测，听众专业程度未直接核实。",
+          "alternatives": []
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实参赛作品／研究传播视频（是否讲者持续出镜待核）”；2025 Texas Student Research Showdown 大学官方参赛目录列出此作品并附单条视频；是否为连续真人演讲而非旁白视频，需要亲自观看核验",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 120.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；既有记录为Texas Student Research Showdown独立作品；部分缓存明确submission/video contest，推测预制投稿，非仅凭YouTube判断。",
+          "alternatives": []
+        }
+      }
+    },
+    "A31": {
+      "fields": {
+        "purpose": {
+          "value": "介绍VR中人类与AI社会临场感比较",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“these findings serve as a foundation for future research on AI in VR”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": "普通听众",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；大学研究传播竞赛及本篇向观看者解释研究的内容支持一般听众推测，听众专业程度未直接核实。",
+          "alternatives": []
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实参赛作品／研究传播视频（是否讲者持续出镜待核）”；2025 Texas Student Research Showdown 大学官方参赛目录列出此作品并附单条视频；是否为连续真人演讲而非旁白视频，需要亲自观看核验",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 119.961,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；既有记录为Texas Student Research Showdown独立作品；部分缓存明确submission/video contest，推测预制投稿，非仅凭YouTube判断。",
+          "alternatives": []
+        }
+      }
+    },
+    "A32": {
+      "fields": {
+        "purpose": {
+          "value": "介绍德州英语与人口变化研究",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“We can start to understand what makes Texas, Texas.”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": "普通听众",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；大学研究传播竞赛及本篇向观看者解释研究的内容支持一般听众推测，听众专业程度未直接核实。",
+          "alternatives": []
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实参赛作品／研究传播视频（是否讲者持续出镜待核）”；2025 Texas Student Research Showdown 大学官方参赛目录列出此作品并附单条视频；是否为连续真人演讲而非旁白视频，需要亲自观看核验",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 120.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；既有记录为Texas Student Research Showdown独立作品；部分缓存明确submission/video contest，推测预制投稿，非仅凭YouTube判断。",
+          "alternatives": []
+        }
+      }
+    },
+    "A33": {
+      "fields": {
+        "purpose": {
+          "value": "介绍城市农业的社会支持与跨地区研究计划",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“our next step is to travel to Scandinavia this summer”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": "普通听众",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；大学研究传播竞赛及本篇向观看者解释研究的内容支持一般听众推测，听众专业程度未直接核实。",
+          "alternatives": []
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实参赛作品／研究传播视频（是否讲者持续出镜待核）”；2025 Texas Student Research Showdown 大学官方参赛目录列出此作品并附单条视频；是否为连续真人演讲而非旁白视频，需要亲自观看核验",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 110.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；既有记录为Texas Student Research Showdown独立作品；部分缓存明确submission/video contest，推测预制投稿，非仅凭YouTube判断。",
+          "alternatives": []
+        }
+      }
+    },
+    "A34": {
+      "fields": {
+        "purpose": {
+          "value": "介绍跨语言历史心理文本分析方法",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“this adaptation of CCR demonstrates a valuable pipeline”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": "普通听众",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；大学研究传播竞赛及本篇向观看者解释研究的内容支持一般听众推测，听众专业程度未直接核实。",
+          "alternatives": []
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实参赛作品／研究传播视频（是否讲者持续出镜待核）”；2025 Texas Student Research Showdown 大学官方参赛目录列出此作品并附单条视频；是否为连续真人演讲而非旁白视频，需要亲自观看核验",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 120.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；缓存发布描述明确submission或video contest，指向供赛事提交的视频作品。",
+          "alternatives": []
+        }
+      }
+    },
+    "A35": {
+      "fields": {
+        "purpose": {
+          "value": "解释马术治疗的机制与儿童获益",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“how horses can empower children and their families through hippotherapy”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": "普通听众",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；大学研究传播竞赛及本篇向观看者解释研究的内容支持一般听众推测，听众专业程度未直接核实。",
+          "alternatives": []
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实参赛作品／研究传播视频（是否讲者持续出镜待核）”；2025 Texas Student Research Showdown 大学官方参赛目录列出此作品并附单条视频；是否为连续真人演讲而非旁白视频，需要亲自观看核验",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 102.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；既有记录为Texas Student Research Showdown独立作品；部分缓存明确submission/video contest，推测预制投稿，非仅凭YouTube判断。",
+          "alternatives": []
+        }
+      }
+    },
+    "A36": {
+      "fields": {
+        "purpose": {
+          "value": "传播南亚学生自杀风险差异及支持需求",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“we hope our work helps spark more research”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": "普通听众",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；大学研究传播竞赛及本篇向观看者解释研究的内容支持一般听众推测，听众专业程度未直接核实。",
+          "alternatives": []
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实参赛作品／研究传播视频（是否讲者持续出镜待核）”；2025 Texas Student Research Showdown 大学官方参赛目录列出此作品并附单条视频；是否为连续真人演讲而非旁白视频，需要亲自观看核验",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 120.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；既有记录为Texas Student Research Showdown独立作品；部分缓存明确submission/video contest，推测预制投稿，非仅凭YouTube判断。",
+          "alternatives": []
+        }
+      }
+    },
+    "A38": {
+      "fields": {
+        "purpose": {
+          "value": "解释冰芯二氧化碳扩散建模及气候意义",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“This research is a step forward in interpreting very old CO2 climate data”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": "普通听众",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；大学研究传播竞赛及本篇向观看者解释研究的内容支持一般听众推测，听众专业程度未直接核实。",
+          "alternatives": []
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实参赛作品／研究传播视频（是否讲者持续出镜待核）”；2025 Texas Student Research Showdown 大学官方参赛目录列出此作品并附单条视频；是否为连续真人演讲而非旁白视频，需要亲自观看核验",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 106.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；缓存发布描述明确submission或video contest，指向供赛事提交的视频作品。",
+          "alternatives": []
+        }
+      }
+    },
+    "A39": {
+      "fields": {
+        "purpose": {
+          "value": "介绍无障碍入口导航界面",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“it doesn't just guide you to an accessible entrance it helps you see it”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": "普通听众",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；大学研究传播竞赛及本篇向观看者解释研究的内容支持一般听众推测，听众专业程度未直接核实。",
+          "alternatives": []
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实参赛作品／研究传播视频（是否讲者持续出镜待核）”；2025 Texas Student Research Showdown 大学官方参赛目录列出此作品并附单条视频；是否为连续真人演讲而非旁白视频，需要亲自观看核验",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 97.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；既有记录为Texas Student Research Showdown独立作品；部分缓存明确submission/video contest，推测预制投稿，非仅凭YouTube判断。",
+          "alternatives": []
+        }
+      }
+    },
+    "A40": {
+      "fields": {
+        "purpose": {
+          "value": "解释CRISPR编辑与mca1基因研究",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“think of it as molecular scissors Guided by a GPS system”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": "普通听众",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；依跨学科赛事/研究传播背景推测目标听众，未核对实际专业背景。",
+          "alternatives": []
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实参赛作品／研究传播视频（是否讲者持续出镜待核）”；2025 Texas Student Research Showdown 大学官方参赛目录列出此作品并附单条视频；是否为连续真人演讲而非旁白视频，需要亲自观看核验",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 106.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；既有记录为研究传播竞赛作品，缓存描述This video explores；仍待核是否原现场。",
+          "alternatives": []
+        }
+      }
+    },
+    "A41": {
+      "fields": {
+        "purpose": {
+          "value": "介绍深海古菌的采样与基因组研究",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“metagenomic sequencing has allowed for the discovery”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": "普通听众",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；依跨学科赛事/研究传播背景推测目标听众，未核对实际专业背景。",
+          "alternatives": []
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实参赛作品／研究传播视频（是否讲者持续出镜待核）”；2025 Texas Student Research Showdown 大学官方参赛目录列出此作品并附单条视频；是否为连续真人演讲而非旁白视频，需要亲自观看核验",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 110.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；缓存描述明确Video submission及Video production by。",
+          "alternatives": []
+        }
+      }
+    },
+    "A43": {
+      "fields": {
+        "purpose": {
+          "value": "介绍癌症药物反应预测模型的潜在价值",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“can you imagine a world where doctors could identify”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": "普通听众",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；依跨学科赛事/研究传播背景推测目标听众，未核对实际专业背景。",
+          "alternatives": []
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实参赛作品／研究传播视频（是否讲者持续出镜待核）”；2025 Texas Student Research Showdown 大学官方参赛目录列出此作品并附单条视频；是否为连续真人演讲而非旁白视频，需要亲自观看核验",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 111.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；缓存描述明确2025 Texas Student Research Showdown Submission。",
+          "alternatives": []
+        }
+      }
+    },
+    "A44": {
+      "fields": {
+        "purpose": {
+          "value": "介绍电解炼铁方法及环境价值",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“my research. Replace coal with electricity.”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家",
+            "普通听众"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实赛事演讲／2026 PPG两分钟演讲”；Penn State 官方独立视频页，介绍参赛者与完整2分钟科研推介；当前尚未核验能否直接在其官网嵌入播放",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 142.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都缺原始交流形式的直接证据，缓存的拍摄剪辑记录不等于线下，也不等于预录投稿。",
+          "alternatives": [
+            "线下",
+            "线上实时",
+            "预录视频"
+          ]
+        }
+      }
+    },
+    "A45": {
+      "fields": {
+        "purpose": {
+          "value": "解释PET化学回收与循环利用愿景",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“I'm working on chemical recycling of PET.”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家",
+            "普通听众"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实赛事演讲／2026 PPG两分钟演讲”；Penn State 官方独立视频页，介绍参赛者与完整2分钟科研推介；当前尚未核验能否直接在其官网嵌入播放",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 124.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都缺原始交流形式的直接证据，缓存的拍摄剪辑记录不等于线下，也不等于预录投稿。",
+          "alternatives": [
+            "线下",
+            "线上实时",
+            "预录视频"
+          ]
+        }
+      }
+    },
+    "A46": {
+      "fields": {
+        "purpose": {
+          "value": "解释碳化硅晶体生长研究",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“I want to unlock the chemistry behind it.”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家",
+            "普通听众"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实赛事演讲／2026 PPG两分钟演讲”；Penn State 官方独立视频页，介绍参赛者与完整2分钟科研推介；当前尚未核验能否直接在其官网嵌入播放",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 171.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都缺原始交流形式的直接证据，缓存的拍摄剪辑记录不等于线下，也不等于预录投稿。",
+          "alternatives": [
+            "线下",
+            "线上实时",
+            "预录视频"
+          ]
+        }
+      }
+    },
+    "A47": {
+      "fields": {
+        "purpose": {
+          "value": "介绍舞台灯光与舞蹈编创研究",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“the purpose of my research is to investigate how stage lighting”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "普通听众"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实竞赛演讲／单人作品”；Utah Tech 大学研究办公室原始竞赛页面列名，并链接独立 YouTube 作品。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 62.361,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；Research in a Minute作品来源，原发布描述空，预制视频仍作推测。",
+          "alternatives": []
+        }
+      }
+    },
+    "A48": {
+      "fields": {
+        "purpose": {
+          "value": "介绍大麻素透皮输送载体研究",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“researching the efficacy of a transdermal Delivery Agent”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "普通听众"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实竞赛演讲／单人作品”；Utah Tech 大学研究办公室原始竞赛页面列名，并链接独立 YouTube 作品。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 64.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；Research in a Minute作品来源，未以播放平台判断。",
+          "alternatives": []
+        }
+      }
+    },
+    "A49": {
+      "fields": {
+        "purpose": {
+          "value": "介绍诗歌转化为舞蹈的创作研究",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“my creative research investigation has aimed to explore”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "普通听众"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实竞赛演讲／单人作品”；Utah Tech 大学研究办公室原始竞赛页面列名，并链接独立 YouTube 作品。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 65.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；Research in a Minute作品来源，原画面未核。",
+          "alternatives": []
+        }
+      }
+    },
+    "A50": {
+      "fields": {
+        "purpose": {
+          "value": "介绍城乡蝙蝠调查方法与初步发现",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“what we're studying is the prevalence of different fat species”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "普通听众"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实竞赛演讲／单人作品”；Utah Tech 大学研究办公室原始竞赛页面列名，并链接独立 YouTube 作品。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 63.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；Research in a Minute作品来源且逐字稿含展示过程，不能排除现场录制。",
+          "alternatives": []
+        }
+      }
+    },
+    "A51": {
+      "fields": {
+        "purpose": {
+          "value": "介绍塑料瓶再生3D打印材料研究",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“transforming plastic bottles into high-quality 3D printing filament.”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": "普通听众",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；依跨学科赛事/研究传播背景推测目标听众，未核对实际专业背景。",
+          "alternatives": []
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实竞赛演讲／单人作品”；USF Engineering 官方获奖报道的 YouTube 嵌入视频。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 60.001,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；缓存标题明确One Minute Research Video Challenge作品。",
+          "alternatives": []
+        }
+      }
+    },
+    "A52": {
+      "fields": {
+        "purpose": {
+          "value": "介绍无永久化学品的疏水表面研究",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“The goal of my research is to find better ways to repel water”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": "普通听众",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；依跨学科赛事/研究传播背景推测目标听众，未核对实际专业背景。",
+          "alternatives": []
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实竞赛演讲／单人作品”；USF Engineering 官方获奖报道的 YouTube 嵌入视频。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 61.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；缓存描述明确Research Video Challenge作品。",
+          "alternatives": []
+        }
+      }
+    },
+    "A53": {
+      "fields": {
+        "purpose": {
+          "value": "介绍炼油可再生碳实时预测模型",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“we built an explainable AI soft sensor”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": "普通听众",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；依跨学科赛事/研究传播背景推测目标听众，未核对实际专业背景。",
+          "alternatives": []
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实竞赛演讲／单人作品”；USF Engineering 官方获奖报道的 YouTube 嵌入视频。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 57.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；缓存描述明确Research Video Challenge作品。",
+          "alternatives": []
+        }
+      }
+    },
+    "A54": {
+      "fields": {
+        "purpose": {
+          "value": "介绍细胞生长调控研究并建立研究联系",
+          "status": "inferred",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“my work will hopefully help us understand these relationships”；该交流目的为全文功能概括，未出现明确同等请求。",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家",
+            "普通听众"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实竞赛演讲／单人作品”；美国细胞生物学会 2023 年比赛获奖作品独立 YouTube 嵌入视频。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 110.261,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "线下",
+          "status": "inferred",
+          "reason": "双方同意“every single person in this room”支持线下候选，但本轮未观看原场景，保留推测。",
+          "alternatives": []
+        }
+      }
+    },
+    "A55": {
+      "fields": {
+        "purpose": {
+          "value": "介绍细胞迁移研究与癌症治疗潜力",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“in my research I study cell surface protein”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家",
+            "普通听众"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实竞赛演讲／单人作品”；美国细胞生物学会 2023 年比赛获奖作品独立 YouTube 嵌入视频。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 55.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都缺原始交流形式的直接证据，缓存的拍摄剪辑记录不等于线下，也不等于预录投稿。",
+          "alternatives": [
+            "线下",
+            "线上实时",
+            "预录视频"
+          ]
+        }
+      }
+    },
+    "A56": {
+      "fields": {
+        "purpose": {
+          "value": "解释磁性材料参数的AI预测研究",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“use artificial intelligence to train it to predict the values”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "普通听众"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "官网REU Videos能支持研究传播，但无明确竞赛证据；正式程度也未见直接场景。",
+          "alternatives": [
+            "正式",
+            "竞赛"
+          ]
+        },
+        "duration": {
+          "value": 108.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；标题及既有大学来源明确REU Research Video。",
+          "alternatives": []
+        }
+      }
+    },
+    "C01": {
+      "fields": {
+        "purpose": {
+          "value": "在课程作业中模拟职业推介并邀请联系",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“I want you to call me.”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "正式",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；职业/课程作品的任务性支持“正式”的推测；是否半正式需原制作和使用场合证据。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 42.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；发布描述明确BUS 6050课程作品，标题为Sample Assignment，非实际招聘交流。",
+          "alternatives": []
+        }
+      }
+    },
+    "C02": {
+      "fields": {
+        "purpose": {
+          "value": "在口语课程中以模拟视频简历展示求职能力",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“I am applying for the position of accounting clerk”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "正式",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；职业/课程作品的任务性支持“正式”的推测；是否半正式需原制作和使用场合证据。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 91.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；描述明确Oral Communication - Midterm Exam Output与recreated sample video resume。",
+          "alternatives": []
+        }
+      }
+    },
+    "C03": {
+      "fields": {
+        "purpose": {
+          "value": "以个人经历展示自然影像创作方向",
+          "status": "inferred",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“capturing and sharing these timeless wonders through wildlife photography and videography.”；该交流目的为全文功能概括，未出现明确同等请求。",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": []
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "正式",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；职业/课程作品的任务性支持“正式”的推测；是否半正式需原制作和使用场合证据。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 125.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；既有校方作品记录明确课程视频履历、旁白作品集。",
+          "alternatives": []
+        }
+      }
+    },
+    "C04": {
+      "fields": {
+        "purpose": {
+          "value": "争取2024暑期实习并邀请后续交流",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“I am currently looking for an internship position”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "同领域同行",
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“竞赛个人推介（研究背景转述为职业价值）”；校方链接原视频，报道确认获一等奖。机构页面的嵌入链接或链接已核，待试听。YouTube oEmbed 实时返回标题，未逐帧观看。片长来自播放页 lengthSeconds。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 119.741,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；逐字稿thank you for watching this video及未来Expo邀约，推测为预制职业推介，尚未核原画面。",
+          "alternatives": []
+        }
+      }
+    },
+    "C08": {
+      "fields": {
+        "purpose": {
+          "value": "应征摄影岗位并争取合作创作",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“我想要应征的是即时摄影师”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“作者上传／竞赛视频履历”；作者题名明确参赛作品，是否有连续口述需播放复核。YouTube oEmbed 实时返回标题，未逐帧观看。片长来自播放页 lengthSeconds。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 180.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；既有作者题名为影音履历竞赛作品。",
+          "alternatives": []
+        }
+      }
+    },
+    "C09": {
+      "fields": {
+        "purpose": {
+          "value": "通过视频履历展示经历与技能",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“我是个泰狼、活泼、细心的人”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": []
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“作者上传／竞赛视频履历”；简介确认讲者与作品关系，适合核验是否连续出镜。YouTube oEmbed 实时返回标题，未逐帧观看。片长来自播放页 lengthSeconds。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 69.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；题名影音履历竞赛，缓存描述明确“以上是我的影音履歷”。",
+          "alternatives": []
+        }
+      }
+    },
+    "C15": {
+      "fields": {
+        "purpose": {
+          "value": "竞赛中推介咨询、传播与政策职业能力",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“my background makes me an ideal candidate for positions”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；原文明确面向雇主/企业或课程评阅者，可推测具有一定职业领域知识，但具体专业层级未核。",
+          "alternatives": []
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实职业推介参赛录像／单人”；本轮核实链接是Holly Chapman单人参赛录像，平台时长121秒；旧播放列表标签已修正。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 121.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方复核后认为现有赛事/称呼/掌声/成品录像记录不足以唯一确定原交流形式；不以上传或not_live推断。",
+          "alternatives": [
+            "线下",
+            "预录视频"
+          ]
+        }
+      }
+    },
+    "C21": {
+      "fields": {
+        "purpose": {
+          "value": "争取伦敦视觉设计岗位",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“I'm currently looking for my first job in London”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "正式",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；职业/课程作品的任务性支持“正式”的推测；是否半正式需原制作和使用场合证据。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 82.281,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；既有作者原创video resume记录，结尾Cut that等显示成品制作但未推断现场人数。",
+          "alternatives": []
+        }
+      }
+    },
+    "C22": {
+      "fields": {
+        "purpose": {
+          "value": "向企业主推介社媒及行政服务并邀请联系",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“send me a vm now and let us work together”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "职业作品用途清楚，但缺使用场合，正式与半正式均有可能，不能仅按作品任务强判。",
+          "alternatives": [
+            "正式",
+            "半正式"
+          ]
+        },
+        "duration": {
+          "value": 92.661,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；逐字稿欢迎频道和观看此视频，既有作品为视频履历；发布描述Hire me。",
+          "alternatives": []
+        }
+      }
+    },
+    "C24": {
+      "fields": {
+        "purpose": {
+          "value": "向潜在雇主展示社媒创作与营销能力",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“what can I bring to your company”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "正式",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；职业/课程作品的任务性支持“正式”的推测；是否半正式需原制作和使用场合证据。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 102.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；既有作者原创视频履历记录，未据此确认实际观众数量。",
+          "alternatives": []
+        }
+      }
+    },
+    "C25": {
+      "fields": {
+        "purpose": {
+          "value": "展示影像制作经历并寻求职业机会",
+          "status": "inferred",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“my work will make you laugh cry and leave a lasting impression”；该交流目的为全文功能概括，未出现明确同等请求。",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": []
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "职业作品用途清楚，但缺使用场合，正式与半正式均有可能，不能仅按作品任务强判。",
+          "alternatives": [
+            "正式",
+            "半正式"
+          ]
+        },
+        "duration": {
+          "value": 162.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；既有原创视频履历，逐字稿说明分享两分钟个人故事。",
+          "alternatives": []
+        }
+      }
+    },
+    "C26": {
+      "fields": {
+        "purpose": {
+          "value": "申请电气工程岗位并邀请查看作品联系",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“check out my portfolio and contact me through my email”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "正式",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；职业/课程作品的任务性支持“正式”的推测；是否半正式需原制作和使用场合证据。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 146.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；逐字稿this is my video resume及缓存求职描述。",
+          "alternatives": []
+        }
+      }
+    },
+    "C27": {
+      "fields": {
+        "purpose": {
+          "value": "申请岛屿管理员岗位并展示个人优势",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“I cannot think of anyone that is better for this job than Cody”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": []
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实岗位申请短视频（60秒任务）”；真实岛屿管理员岗位招募的视频申请，原招聘要求60秒；部分参赛者为创意剪辑，需复核是否完整口头推介。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 60.021,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；既有真实岗位视频申请及60秒提交任务记录。",
+          "alternatives": []
+        }
+      }
+    },
+    "C28": {
+      "fields": {
+        "purpose": {
+          "value": "申请野生动物管理员岗位并争取支持",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“Australia let's do this”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实岗位申请短视频（60秒任务）”；真实岛屿管理员岗位招募的视频申请，原招聘要求60秒；部分参赛者为创意剪辑，需复核是否完整口头推介。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 30.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；缓存描述明确This is my application video及Top25申请人。",
+          "alternatives": []
+        }
+      }
+    },
+    "C29": {
+      "fields": {
+        "purpose": {
+          "value": "申请岛屿管理员并展示旅行拍摄能力",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“thank you for your consideration”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实岗位申请短视频（60秒任务）”；真实岛屿管理员岗位招募的视频申请，原招聘要求60秒；部分参赛者为创意剪辑，需复核是否完整口头推介。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 60.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；既有真实岗位视频申请/明确预录项目参赛作品记录；缓存描述与原文一致。",
+          "alternatives": []
+        }
+      }
+    },
+    "C30": {
+      "fields": {
+        "purpose": {
+          "value": "以模拟采访推介岛屿管理员申请能力",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“I could show off Hamilton Island and the rest of the Great Barrier Reef”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实岗位申请短视频（60秒任务）”；真实岛屿管理员岗位招募的视频申请，原招聘要求60秒；部分参赛者为创意剪辑，需复核是否完整口头推介。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 59.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；既有真实岗位视频申请/明确预录项目参赛作品记录；缓存描述与原文一致。",
+          "alternatives": []
+        }
+      }
+    },
+    "C31": {
+      "fields": {
+        "purpose": {
+          "value": "申请岛屿管理员并争取观看者支持",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“tell and engaging stories for you”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实岗位申请短视频（60秒任务）”；真实岛屿管理员岗位招募的视频申请，原招聘要求60秒；部分参赛者为创意剪辑，需复核是否完整口头推介。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 59.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；既有真实岗位视频申请/明确预录项目参赛作品记录；缓存描述与原文一致。",
+          "alternatives": []
+        }
+      }
+    },
+    "C32": {
+      "fields": {
+        "purpose": {
+          "value": "申请岛屿管理员并展示跨文化经历",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“I'll help you see what I see”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实岗位申请短视频（60秒任务）”；真实岛屿管理员岗位招募的视频申请，原招聘要求60秒；部分参赛者为创意剪辑，需复核是否完整口头推介。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 60.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；既有真实岗位视频申请/明确预录项目参赛作品记录；缓存描述与原文一致。",
+          "alternatives": []
+        }
+      }
+    },
+    "C33": {
+      "fields": {
+        "purpose": {
+          "value": "申请岛屿管理员并请求选中自己",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“choose me, Andrew Sema, for island caretaker”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实岗位申请短视频（60秒任务）”；真实岛屿管理员岗位招募的视频申请，原招聘要求60秒；部分参赛者为创意剪辑，需复核是否完整口头推介。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 61.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；既有真实岗位视频申请/明确预录项目参赛作品记录；缓存描述与原文一致。",
+          "alternatives": []
+        }
+      }
+    },
+    "C34": {
+      "fields": {
+        "purpose": {
+          "value": "申请岛屿管理员并请求投票",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“please vote for me”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实岗位申请短视频（60秒任务）”；由真实申请者 Ryan Van Duzer 在2009年上传，视频简介明确表明是 Tourism Queensland 招聘竞赛申请作品。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 59.606,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；既有真实岗位视频申请/明确预录项目参赛作品记录；缓存描述与原文一致。",
+          "alternatives": []
+        }
+      }
+    },
+    "V01": {
+      "fields": {
+        "purpose": {
+          "value": "推介头皮护理梳并争取上市支持",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“we're gearing up um for our official um pre-order campaign.”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“决赛入围作品；预录项目介绍”；主办方视频嵌入地址已定位。主题为护发产品；讲者出镜和剪辑待看。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 117.801,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；既有真实岗位视频申请/明确预录项目参赛作品记录；缓存描述与原文一致。",
+          "alternatives": []
+        }
+      }
+    },
+    "V02": {
+      "fields": {
+        "purpose": {
+          "value": "推介校园服务市场并吸引共同参与",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“Together, let's redefine side hustle culture.”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“决赛入围作品；预录项目介绍”；主办方视频嵌入地址已定位。主题为学生服务市场；讲者出镜和剪辑待看。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 119.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；既有真实岗位视频申请/明确预录项目参赛作品记录；缓存描述与原文一致。",
+          "alternatives": []
+        }
+      }
+    },
+    "V03": {
+      "fields": {
+        "purpose": {
+          "value": "推介AI诊断平台及医疗工作流价值",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“we accelerate the speed of decision making for diagnosis”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“决赛入围作品；预录项目介绍”；主办方视频嵌入地址已定位。主题为医疗诊断；讲者出镜和剪辑待看。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 137.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；既有真实岗位视频申请/明确预录项目参赛作品记录；缓存描述与原文一致。",
+          "alternatives": []
+        }
+      }
+    },
+    "V04": {
+      "fields": {
+        "purpose": {
+          "value": "推介拳击脑损伤监测护具",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“Our goal is to make combat sports safer”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“决赛入围作品；预录项目介绍”；主办方视频嵌入地址已定位。主题为拳击训练护具；讲者出镜和剪辑待看。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 112.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；既有真实岗位视频申请/明确预录项目参赛作品记录；缓存描述与原文一致。",
+          "alternatives": []
+        }
+      }
+    },
+    "V05": {
+      "fields": {
+        "purpose": {
+          "value": "推介垃圾分类设备及商业模式",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“Our product retails at $39.99”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“决赛入围作品；预录项目介绍”；主办方视频嵌入地址已定位。主题为垃圾分类；讲者出镜和剪辑待看。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 119.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；既有真实岗位视频申请/明确预录项目参赛作品记录；缓存描述与原文一致。",
+          "alternatives": []
+        }
+      }
+    },
+    "V06": {
+      "fields": {
+        "purpose": {
+          "value": "推介果园漏水监测并争取支持",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“With your support, we'll expand pilot testing”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“决赛入围作品；预录项目介绍”；主办方视频嵌入地址已定位。主题为果园灌溉；讲者出镜和剪辑待看。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 121.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；既有真实岗位视频申请/明确预录项目参赛作品记录；缓存描述与原文一致。",
+          "alternatives": []
+        }
+      }
+    },
+    "V07": {
+      "fields": {
+        "purpose": {
+          "value": "推介职业培训项目并招募伙伴与支持",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“We're currently looking for passionate board members”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“决赛入围作品；预录项目介绍”；主办方视频嵌入地址已定位。主题为职业培训；讲者出镜和剪辑待看。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 115.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；既有真实岗位视频申请/明确预录项目参赛作品记录；缓存描述与原文一致。",
+          "alternatives": []
+        }
+      }
+    },
+    "V08": {
+      "fields": {
+        "purpose": {
+          "value": "推介兽医麻醉模拟训练平台及订阅使用",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“Universities or practices who purchase a subscription”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“决赛入围作品；预录项目介绍”；主办方视频嵌入地址已定位。主题为兽医模拟训练；讲者出镜和剪辑待看。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 126.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；既有真实岗位视频申请/明确预录项目参赛作品记录；缓存描述与原文一致。",
+          "alternatives": []
+        }
+      }
+    },
+    "V09": {
+      "fields": {
+        "purpose": {
+          "value": "推介自升式船罩解决积水问题",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“so here's my solution the self-lifting boat cover”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": []
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“高校赛事获奖示例”；校方逐项列出演讲人和片址。样本实际时长、场景与画面待核。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 71.161,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方复核后认为现有赛事/称呼/掌声/成品录像记录不足以唯一确定原交流形式；不以上传或not_live推断。",
+          "alternatives": [
+            "线下",
+            "预录视频"
+          ]
+        }
+      }
+    },
+    "V10": {
+      "fields": {
+        "purpose": {
+          "value": "推介智能伤口贴的实时监测与给药功能",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“what if you can monitor these needs with a smart wound patch”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“高校赛事获奖示例”；校方逐项列出演讲人和片址。样本实际时长、场景与画面待核。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 71.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方复核后认为现有赛事/称呼/掌声/成品录像记录不足以唯一确定原交流形式；不以上传或not_live推断。",
+          "alternatives": [
+            "线下",
+            "预录视频"
+          ]
+        }
+      }
+    },
+    "V11": {
+      "fields": {
+        "purpose": {
+          "value": "推介咖啡杯广告商业模式及增长潜力",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“we advertise on coffee cups.”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“高校赛事获奖示例”；校方逐项列出演讲人和片址。样本实际时长、场景与画面待核。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 115.661,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方复核后认为现有赛事/称呼/掌声/成品录像记录不足以唯一确定原交流形式；不以上传或not_live推断。",
+          "alternatives": [
+            "线下",
+            "预录视频"
+          ]
+        }
+      }
+    },
+    "V12": {
+      "fields": {
+        "purpose": {
+          "value": "推介加热体育场座椅并寻求19K投资",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“I need 19K for development, manufacturing, and marketing.”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“高校赛事获奖示例”；校方逐项列出演讲人和片址。样本实际时长、场景与画面待核。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 51.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方复核后认为现有赛事/称呼/掌声/成品录像记录不足以唯一确定原交流形式；不以上传或not_live推断。",
+          "alternatives": [
+            "线下",
+            "预录视频"
+          ]
+        }
+      }
+    },
+    "V16": {
+      "fields": {
+        "purpose": {
+          "value": "推介无创颅压监测方案与临床价值",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“continuous hands-free monitoring solution”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实创业竞赛报名视频”；UC Davis 2025 Big Bang! 官方决赛选手名单收录此项目及作品视频；演讲出镜、完整性与真实时长尚需人工复看",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 119.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；现有项目报名视频记录指向预制投稿，但尚未核原始拍摄场合。",
+          "alternatives": []
+        }
+      }
+    },
+    "V17": {
+      "fields": {
+        "purpose": {
+          "value": "推介肩难产装置并邀请后续联系",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“Please contact us if you're interested in hearing more.”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实创业竞赛报名视频”；UC Davis 2025 Big Bang! 官方决赛选手名单收录此项目及作品视频；演讲出镜、完整性与真实时长尚需人工复看",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 122.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；现有项目报名视频记录指向预制投稿，但尚未核原始拍摄场合。",
+          "alternatives": []
+        }
+      }
+    },
+    "V18": {
+      "fields": {
+        "purpose": {
+          "value": "推介肩袖术后防再撕裂装置",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“a revolutionary implantable system to prevent rotator cuff retars”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实创业竞赛报名视频”；UC Davis 2025 Big Bang! 官方决赛选手名单收录此项目及作品视频；演讲出镜、完整性与真实时长尚需人工复看",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 97.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；现有项目报名视频记录指向预制投稿，但尚未核原始拍摄场合。",
+          "alternatives": []
+        }
+      }
+    },
+    "V19": {
+      "fields": {
+        "purpose": {
+          "value": "推介牲畜健康传感芯片并邀请问答",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“We'd love to answer any questions”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实创业竞赛报名视频”；UC Davis 2025 Big Bang! 官方决赛选手名单收录此项目及作品视频；演讲出镜、完整性与真实时长尚需人工复看",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 126.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；现有项目报名视频记录指向预制投稿，但尚未核原始拍摄场合。",
+          "alternatives": []
+        }
+      }
+    },
+    "V20": {
+      "fields": {
+        "purpose": {
+          "value": "推介营养零食并寻求投资合作",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“With a $36,000 investment”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实创业竞赛报名视频”；UC Davis 2025 Big Bang! 官方决赛选手名单收录此项目及作品视频；演讲出镜、完整性与真实时长尚需人工复看",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 119.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；现有项目报名视频记录指向预制投稿，但尚未核原始拍摄场合。",
+          "alternatives": []
+        }
+      }
+    },
+    "V21": {
+      "fields": {
+        "purpose": {
+          "value": "推介光控磁分离抗体纯化方案",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“Meet Opto Maglock, a breakthrough purification platform”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；缓存描述另面向bioprocessing/CDMO/therapeutic antibody development用户，但该条属于商业竞赛；不可据产品用户领域改认现场全为同行。",
+          "alternatives": []
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实创业竞赛报名视频”；UC Davis 2025 Big Bang! 官方决赛选手名单收录此项目及作品视频；演讲出镜、完整性与真实时长尚需人工复看",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 98.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；现有项目报名视频记录指向预制投稿，但尚未核原始拍摄场合。",
+          "alternatives": []
+        }
+      }
+    },
+    "V22": {
+      "fields": {
+        "purpose": {
+          "value": "推介泳池自动检测并请求投票",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“vote for us and help us make a splash”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实创业竞赛报名视频”；UC Davis 2025 Big Bang! 官方决赛选手名单收录此项目及作品视频；演讲出镜、完整性与真实时长尚需人工复看",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 99.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；现有项目报名视频记录指向预制投稿，但尚未核原始拍摄场合。",
+          "alternatives": []
+        }
+      }
+    },
+    "V23": {
+      "fields": {
+        "purpose": {
+          "value": "推介模块化机器人教学套件",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“we created Snapbots, a reusable modular robotics kit”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实创业竞赛报名视频”；UC Davis 2025 Big Bang! 官方决赛选手名单收录此项目及作品视频；演讲出镜、完整性与真实时长尚需人工复看",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 120.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；现有项目报名视频记录指向预制投稿，但尚未核原始拍摄场合。",
+          "alternatives": []
+        }
+      }
+    },
+    "V24": {
+      "fields": {
+        "purpose": {
+          "value": "推介口碑促销平台并争取进一步交流",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“I hope to share more with you soon.”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实创业竞赛报名视频”；UC Davis 2025 Big Bang! 官方决赛选手名单收录此项目及作品视频；演讲出镜、完整性与真实时长尚需人工复看",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 120.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；现有项目报名视频记录指向预制投稿，但尚未核原始拍摄场合。",
+          "alternatives": []
+        }
+      }
+    },
+    "V33": {
+      "fields": {
+        "purpose": {
+          "value": "推介数字活动筹集慈善资金平台",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“Join us and together, let's make waves.”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“2026 WYBI 正式参赛者独立60秒视频”；学校视频平台官方展示页包含单个参赛选手及片长。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 68.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；既有记录为独立60秒视频参赛者展示，支持预录作品。",
+          "alternatives": []
+        }
+      }
+    },
+    "V34": {
+      "fields": {
+        "purpose": {
+          "value": "推介心理健康贺卡并邀请投资",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“Invest in Ok(ish)”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“2026 WYBI 正式参赛者独立60秒视频”；学校视频平台官方展示页包含单个参赛选手及片长。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 61.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；既有记录为独立60秒视频参赛者展示，支持预录作品。",
+          "alternatives": []
+        }
+      }
+    },
+    "V35": {
+      "fields": {
+        "purpose": {
+          "value": "推介高校学生反馈闭环平台",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“Polis helps universities close that feedback loop.”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“2026 WYBI 正式参赛者独立60秒视频”；学校视频平台官方展示页包含单个参赛选手及片长。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 61.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；既有记录为独立60秒视频参赛者展示，支持预录作品。",
+          "alternatives": []
+        }
+      }
+    },
+    "V36": {
+      "fields": {
+        "purpose": {
+          "value": "推介一站式美容品牌并寻求建设支持",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“I'm seeking support to build a brand”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“2026 WYBI 正式参赛者独立60秒视频”；学校视频平台官方展示页包含单个参赛选手及片长。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 76.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；现有官方展示来源为独立60秒参赛视频，支持预先提交作品。",
+          "alternatives": []
+        }
+      }
+    },
+    "V37": {
+      "fields": {
+        "purpose": {
+          "value": "推介小组贡献追踪平台并募集试点资金",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“I'm raising £25,000 to secure our first pilot”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“2026 WYBI 正式参赛者独立60秒视频”；学校视频平台官方展示页包含单个参赛选手及片长。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 61.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；现有官方展示来源为独立60秒参赛视频，支持预先提交作品。",
+          "alternatives": []
+        }
+      }
+    },
+    "V38": {
+      "fields": {
+        "purpose": {
+          "value": "推介校园自助饮品设备与扩张愿景",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“After makes quality drinks available whenever people need them.”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“2026 WYBI 正式参赛者独立60秒视频”；学校视频平台官方展示页包含单个参赛选手及片长。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 62.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；现有官方展示来源为独立60秒参赛视频，支持预先提交作品。",
+          "alternatives": []
+        }
+      }
+    },
+    "V39": {
+      "fields": {
+        "purpose": {
+          "value": "推介可视化AI学习平台并募集股权投资",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“our ask is for 25,000 pounds for 10% equity”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“2026 WYBI 正式参赛者独立60秒视频”；学校视频平台官方展示页包含单个参赛选手及片长。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 74.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；现有官方展示来源为独立60秒参赛视频，支持预先提交作品。",
+          "alternatives": []
+        }
+      }
+    },
+    "V40": {
+      "fields": {
+        "purpose": {
+          "value": "推介阿富汗绿茶品牌及社会价值",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“Chai Kor is unique, combining Afghan heritage”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“2026 WYBI 正式参赛者独立60秒视频”；学校视频平台官方展示页包含单个参赛选手及片长。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 56.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；现有官方展示来源为独立60秒参赛视频，支持预先提交作品。",
+          "alternatives": []
+        }
+      }
+    },
+    "V41": {
+      "fields": {
+        "purpose": {
+          "value": "推介儿童安全互动平台并请求支持",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“Help me make safety a reflex, not a memory.”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“2026 WYBI 正式参赛者独立60秒视频”；学校视频平台官方展示页包含单个参赛选手及片长。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 61.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；现有官方展示来源为独立60秒参赛视频，支持预先提交作品。",
+          "alternatives": []
+        }
+      }
+    },
+    "V42": {
+      "fields": {
+        "purpose": {
+          "value": "推介艺术品订阅并寻求种子资金",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“I'm seeking seed funding”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“2026 WYBI 正式参赛者独立60秒视频”；学校视频平台官方展示页包含单个参赛选手及片长。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 52.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；现有官方展示来源为独立60秒参赛视频，支持预先提交作品。",
+          "alternatives": []
+        }
+      }
+    },
+    "V43": {
+      "fields": {
+        "purpose": {
+          "value": "推介定制串珠品牌及就业价值",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“we're creating livelihoods, personality, and income opportunities.”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“2026 WYBI 正式参赛者独立60秒视频”；学校视频平台官方展示页包含单个参赛选手及片长。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 60.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；现有官方展示来源为独立60秒参赛视频，支持预先提交作品。",
+          "alternatives": []
+        }
+      }
+    },
+    "V44": {
+      "fields": {
+        "purpose": {
+          "value": "推介肯尼亚本地文化旅游平台",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“Our vision is to become the trusted platform for authentic African travel”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“2026 WYBI 正式参赛者独立60秒视频”；学校视频平台官方展示页包含单个参赛选手及片长。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 67.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；现有官方展示来源为独立60秒参赛视频，支持预先提交作品。",
+          "alternatives": []
+        }
+      }
+    },
+    "V45": {
+      "fields": {
+        "purpose": {
+          "value": "推介感官友好地点查询并准备试点",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“Mind Haven exists to answer this question.”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“2026 WYBI 正式参赛者独立60秒视频”；学校视频平台官方展示页包含单个参赛选手及片长。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 57.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；现有官方展示来源为独立60秒参赛视频，支持预先提交作品。",
+          "alternatives": []
+        }
+      }
+    },
+    "V46": {
+      "fields": {
+        "purpose": {
+          "value": "推介法律案例记忆平台并寻求开发资金",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“I'm seeking 5,000 pounds to build the a MVP”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“2026 WYBI 正式参赛者独立60秒视频”；学校视频平台官方展示页包含单个参赛选手及片长。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 60.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；现有官方展示来源为独立60秒参赛视频，支持预先提交作品。",
+          "alternatives": []
+        }
+      }
+    },
+    "V47": {
+      "fields": {
+        "purpose": {
+          "value": "推介艺术倡导服务并邀请投资",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“With your investment, we'll formalise our partnership structure”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“2026 WYBI 正式参赛者独立60秒视频”；学校视频平台官方展示页包含单个参赛选手及片长。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 60.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；现有官方展示来源为独立60秒参赛视频，支持预先提交作品。",
+          "alternatives": []
+        }
+      }
+    },
+    "V48": {
+      "fields": {
+        "purpose": {
+          "value": "推介木薯营养食品与农户支持模式",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“we process cassava tubers into affordable and nutritious gluten free flour”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“Pandemic-Proof Innovations 公开一分钟参赛作品”；官方播放列表提供单个演讲作品及实际长度；同一参赛者较长的访谈/获奖视频未重复收录。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 84.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；当前短片与缓存另行邀请观看五分钟直播相区分，推测为预录投稿；不能将未来直播当成本条线上实时。",
+          "alternatives": []
+        }
+      }
+    },
+    "V49": {
+      "fields": {
+        "purpose": {
+          "value": "推介Traza Geospatials的Green Basket生鲜与营养服务",
+          "status": "supported",
+          "reason": "双方核对缓存描述：Traza Geospatials为机构，Green Basket为开发产品，非名称冲突。",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“Pandemic-Proof Innovations 公开一分钟参赛作品”；官方播放列表提供单个演讲作品及实际长度；同一参赛者较长的访谈/获奖视频未重复收录。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 76.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；当前短片与缓存另行邀请观看五分钟直播相区分，推测为预录投稿；不能将未来直播当成本条线上实时。",
+          "alternatives": []
+        }
+      }
+    },
+    "V50": {
+      "fields": {
+        "purpose": {
+          "value": "推介农户知识共享平台并请求支持",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“So support us.”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“Pandemic-Proof Innovations 公开一分钟参赛作品”；官方播放列表提供单个演讲作品及实际长度；同一参赛者较长的访谈/获奖视频未重复收录。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 83.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；当前短片与缓存另行邀请观看五分钟直播相区分，推测为预录投稿；不能将未来直播当成本条线上实时。",
+          "alternatives": []
+        }
+      }
+    },
+    "V51": {
+      "fields": {
+        "purpose": {
+          "value": "推介乡村诊所自主食品补充加工方案",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“ensure that rural clinics are less dependent on central government”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“Pandemic-Proof Innovations 公开一分钟参赛作品”；官方播放列表提供单个演讲作品及实际长度；同一参赛者较长的访谈/获奖视频未重复收录。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 83.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；当前短片与缓存另行邀请观看五分钟直播相区分，推测为预录投稿；不能将未来直播当成本条线上实时。",
+          "alternatives": []
+        }
+      }
+    },
+    "V52": {
+      "fields": {
+        "purpose": {
+          "value": "推介移动诊所并寻求竞赛资金",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“aim to overcome it by winning.”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“Pandemic-Proof Innovations 公开一分钟参赛作品”；官方播放列表提供单个演讲作品及实际长度；同一参赛者较长的访谈/获奖视频未重复收录。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 60.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；当前短片与缓存另行邀请观看五分钟直播相区分，推测为预录投稿；不能将未来直播当成本条线上实时。",
+          "alternatives": []
+        }
+      }
+    },
+    "V53": {
+      "fields": {
+        "purpose": {
+          "value": "倡议相关机构采纳微量营养素强化食品方案",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“proposed to health authorities in Ghana”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“Pandemic-Proof Innovations 公开一分钟参赛作品”；官方播放列表提供单个演讲作品及实际长度；同一参赛者较长的访谈/获奖视频未重复收录。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 70.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；当前短片与缓存另行邀请观看五分钟直播相区分，推测为预录投稿；不能将未来直播当成本条线上实时。",
+          "alternatives": []
+        }
+      }
+    },
+    "V54": {
+      "fields": {
+        "purpose": {
+          "value": "推介学校鲜食配餐与降低成本的模式",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“we provide ingredient packages directly from local farmers”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“Pandemic-Proof Innovations 公开一分钟参赛作品”；官方播放列表提供单个演讲作品及实际长度；同一参赛者较长的访谈/获奖视频未重复收录。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 68.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；当前短片与缓存另行邀请观看五分钟直播相区分，推测为预录投稿；不能将未来直播当成本条线上实时。",
+          "alternatives": []
+        }
+      }
+    },
+    "V55": {
+      "fields": {
+        "purpose": {
+          "value": "推介按需求生产的农产品分销与扩张计划",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“we hope to spread our solution to the rest of the country.”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“Pandemic-Proof Innovations 公开一分钟参赛作品”；官方播放列表提供单个演讲作品及实际长度；同一参赛者较长的访谈/获奖视频未重复收录。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 73.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": "预录视频",
+          "status": "inferred",
+          "reason": "双方复核来源与原句后同意该值；当前短片与缓存另行邀请观看五分钟直播相区分，推测为预录投稿；不能将未来直播当成本条线上实时。",
+          "alternatives": []
+        }
+      }
+    },
+    "V56": {
+      "fields": {
+        "purpose": {
+          "value": "推介学生洗护用品订阅服务",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“I needed college supply imagine the fruit of the Month Club”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实竞赛演讲／单人作品”；大学官方 YouTube 账号明确注明 2018 Flyer Pitch 竞赛第一轮赢家及创业项目 College Supply。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 57.801,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方复核后认为现有赛事/称呼/掌声/成品录像记录不足以唯一确定原交流形式；不以上传或not_live推断。",
+          "alternatives": [
+            "线下",
+            "预录视频"
+          ]
+        }
+      }
+    },
+    "V57": {
+      "fields": {
+        "purpose": {
+          "value": "推介通用鱼饵并寻求五万美元投资",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“We seek a 50,000 dollar investment for production and marketing”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实竞赛演讲／单人作品”；University of Dayton 官方公开的2014年 FLYER PITCH 优胜者电梯演讲录像。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 61.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方复核后认为现有赛事/称呼/掌声/成品录像记录不足以唯一确定原交流形式；不以上传或not_live推断。",
+          "alternatives": [
+            "线下",
+            "预录视频"
+          ]
+        }
+      }
+    },
+    "V58": {
+      "fields": {
+        "purpose": {
+          "value": "推介健身握带并寻求六万美元股权投资",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“We are seeking $60,000”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实竞赛演讲／单人作品”；University of Dayton 官方公开的2015年 FLYER PITCH 优胜者电梯演讲录像。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 63.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方复核后认为现有赛事/称呼/掌声/成品录像记录不足以唯一确定原交流形式；不以上传或not_live推断。",
+          "alternatives": [
+            "线下",
+            "预录视频"
+          ]
+        }
+      }
+    },
+    "V59": {
+      "fields": {
+        "purpose": {
+          "value": "推介生涯选择平台并寻求十万美元投资",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“We're seeking 100K for marketing and programming”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实竞赛演讲／单人作品”；University of Dayton 官方发布的2016年 FLYER PITCH Shark Tank 风格电梯演讲首轮第一名。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 62.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方复核后认为现有赛事/称呼/掌声/成品录像记录不足以唯一确定原交流形式；不以上传或not_live推断。",
+          "alternatives": [
+            "线下",
+            "预录视频"
+          ]
+        }
+      }
+    },
+    "V60": {
+      "fields": {
+        "purpose": {
+          "value": "推介一体洗手设施并争取投资",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“a $100,000 investment within 5 years.”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实竞赛演讲／单人作品”；University of Dayton 官方发布的2017年电梯演讲竞赛优胜者作品。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 63.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方复核后认为现有赛事/称呼/掌声/成品录像记录不足以唯一确定原交流形式；不以上传或not_live推断。",
+          "alternatives": [
+            "线下",
+            "预录视频"
+          ]
+        }
+      }
+    },
+    "V62": {
+      "fields": {
+        "purpose": {
+          "value": "推介社交旅行服务并说明投资回报潜力",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“With a fifty thousand dollar investment”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实竞赛演讲／单人作品”；University of Dayton 2011–12商业计划赛第一名，官方频道单人真实电梯演讲录像。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 67.261,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方复核后认为现有赛事/称呼/掌声/成品录像记录不足以唯一确定原交流形式；不以上传或not_live推断。",
+          "alternatives": [
+            "线下",
+            "预录视频"
+          ]
+        }
+      }
+    },
+    "V63": {
+      "fields": {
+        "purpose": {
+          "value": "推介女性应用团队并寻求十万美元股权投资",
+          "status": "supported",
+          "reason": "双方逐篇核对全文后统一同义目的表述；逐字稿：“We're seeking a 100,000 dollar investment”",
+          "alternatives": []
+        },
+        "audience_type": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        },
+        "audience_size": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方都未取得原交流人数或清晰听众画面，不能以播放量替代；用户尚未给人数阈值。",
+          "alternatives": [
+            "单人",
+            "小规模",
+            "大规模"
+          ]
+        },
+        "context": {
+          "value": "竞赛",
+          "status": "supported",
+          "reason": "双方复核来源与原句后同意该值；现有材料形式/赛事名单：“真实竞赛演讲／单人作品”；University of Dayton 2010年Business Plan Competition 电梯演讲赛段第一名，大学官方频道作品。",
+          "alternatives": []
+        },
+        "duration": {
+          "value": 65.0,
+          "status": "supported",
+          "reason": "双方复用相同现有视频秒数及来源；该值是整片视频时长，净演讲起止未人工划定。",
+          "alternatives": []
+        },
+        "format": {
+          "value": null,
+          "status": "uncertain",
+          "reason": "双方复核后认为现有赛事/称呼/掌声/成品录像记录不足以唯一确定原交流形式；不以上传或not_live推断。",
+          "alternatives": [
+            "线下",
+            "预录视频"
+          ]
+        }
+      }
+    }
+  }
+}

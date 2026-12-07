@@ -1,0 +1,309 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=zmFrx75A75U",
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.08,
+      "end": 6.96,
+      "text": "You might think that disposing this"
+    },
+    {
+      "start": 5.359,
+      "end": 8.559,
+      "text": "coffee cup might be an easy thing to do."
+    },
+    {
+      "start": 6.96,
+      "end": 10.719,
+      "text": "Just dump it into recycling once you're"
+    },
+    {
+      "start": 8.559,
+      "end": 12.24,
+      "text": "done, but that's not true. The cup goes"
+    },
+    {
+      "start": 10.719,
+      "end": 14.24,
+      "text": "to compost while the lid goes to"
+    },
+    {
+      "start": 12.24,
+      "end": 15.92,
+      "text": "landfill. This is a commonly used item"
+    },
+    {
+      "start": 14.24,
+      "end": 17.6,
+      "text": "and yet not too many people know how to"
+    },
+    {
+      "start": 15.92,
+      "end": 20.08,
+      "text": "dispose it correctly. So, you can"
+    },
+    {
+      "start": 17.6,
+      "end": 22.0,
+      "text": "imagine when 292 million tons of waste"
+    },
+    {
+      "start": 20.08,
+      "end": 24.24,
+      "text": "is generated in this country every year,"
+    },
+    {
+      "start": 22.0,
+      "end": 26.32,
+      "text": "why only 30% of it is disposed of"
+    },
+    {
+      "start": 24.24,
+      "end": 27.84,
+      "text": "correctly? At Certify, this is the"
+    },
+    {
+      "start": 26.32,
+      "end": 29.439,
+      "text": "problem that we want to solve. So,"
+    },
+    {
+      "start": 27.84,
+      "end": 31.199,
+      "text": "Cortify introduces a smart device that"
+    },
+    {
+      "start": 29.439,
+      "end": 33.28,
+      "text": "clips onto any trash can and uses the"
+    },
+    {
+      "start": 31.199,
+      "end": 34.88,
+      "text": "YOLO V8 object detection algorithm for"
+    },
+    {
+      "start": 33.28,
+      "end": 37.12,
+      "text": "real-time waste sorting. This reduces"
+    },
+    {
+      "start": 34.88,
+      "end": 38.96,
+      "text": "contamination and lowers disposal costs,"
+    },
+    {
+      "start": 37.12,
+      "end": 41.2,
+      "text": "which simplifies recycling. It is"
+    },
+    {
+      "start": 38.96,
+      "end": 42.96,
+      "text": "equipped with an ESP32 camera for image"
+    },
+    {
+      "start": 41.2,
+      "end": 44.879,
+      "text": "processing and a rechargeable module."
+    },
+    {
+      "start": 42.96,
+      "end": 46.48,
+      "text": "Plus, it's affordable and adaptable for"
+    },
+    {
+      "start": 44.879,
+      "end": 48.559,
+      "text": "extensive use in various locations such"
+    },
+    {
+      "start": 46.48,
+      "end": 50.879,
+      "text": "as universities, businesses, and"
+    },
+    {
+      "start": 48.559,
+      "end": 52.879,
+      "text": "schools. Right. So when schools and"
+    },
+    {
+      "start": 50.879,
+      "end": 54.16,
+      "text": "universities use our dynamic attachable,"
+    },
+    {
+      "start": 52.879,
+      "end": 57.039,
+      "text": "they get the benefit of providing"
+    },
+    {
+      "start": 54.16,
+      "end": 58.559,
+      "text": "students with applicable waste disposal"
+    },
+    {
+      "start": 57.039,
+      "end": 60.559,
+      "text": "education. This helps reduce"
+    },
+    {
+      "start": 58.559,
+      "end": 62.48,
+      "text": "contamination and also prevents the"
+    },
+    {
+      "start": 60.559,
+      "end": 64.479,
+      "text": "fines that they have to pay when waste"
+    },
+    {
+      "start": 62.48,
+      "end": 65.84,
+      "text": "disposing correctly. This greatly helps"
+    },
+    {
+      "start": 64.479,
+      "end": 67.119,
+      "text": "waste management companies and local"
+    },
+    {
+      "start": 65.84,
+      "end": 68.92,
+      "text": "governments that spend millions of"
+    },
+    {
+      "start": 67.119,
+      "end": 71.119,
+      "text": "dollars every year just dealing with the"
+    },
+    {
+      "start": 68.92,
+      "end": 73.04,
+      "text": "contamination. After talking to several"
+    },
+    {
+      "start": 71.119,
+      "end": 75.36,
+      "text": "stakeholders such as the ex director of"
+    },
+    {
+      "start": 73.04,
+      "end": 77.36,
+      "text": "YOLO waste management facility and other"
+    },
+    {
+      "start": 75.36,
+      "end": 79.439,
+      "text": "waste management facilities, we have"
+    },
+    {
+      "start": 77.36,
+      "end": 81.2,
+      "text": "identified four beneficiaries. Our first"
+    },
+    {
+      "start": 79.439,
+      "end": 83.28,
+      "text": "beneficiary is made waste management"
+    },
+    {
+      "start": 81.2,
+      "end": 85.2,
+      "text": "facilities. Our second beneficiary is"
+    },
+    {
+      "start": 83.28,
+      "end": 87.119,
+      "text": "local and state governments. Our third"
+    },
+    {
+      "start": 85.2,
+      "end": 88.799,
+      "text": "beneficiary is schools and universities"
+    },
+    {
+      "start": 87.119,
+      "end": 90.24,
+      "text": "where the system will be implemented."
+    },
+    {
+      "start": 88.799,
+      "end": 92.96,
+      "text": "And our fourth beneficiary is"
+    },
+    {
+      "start": 90.24,
+      "end": 95.52,
+      "text": "commercialized spaces such as malls. Our"
+    },
+    {
+      "start": 92.96,
+      "end": 98.6,
+      "text": "product retails at $39.99 with an annual"
+    },
+    {
+      "start": 95.52,
+      "end": 100.64,
+      "text": "lifetime value for a customer at"
+    },
+    {
+      "start": 98.6,
+      "end": 102.88,
+      "text": "$9,700. And we have a monthly"
+    },
+    {
+      "start": 100.64,
+      "end": 105.92,
+      "text": "subscription plan of $30 a month to"
+    },
+    {
+      "start": 102.88,
+      "end": 107.439,
+      "text": "manage these cameras and systems online."
+    },
+    {
+      "start": 105.92,
+      "end": 109.2,
+      "text": "So let's give a demonstration of how"
+    },
+    {
+      "start": 107.439,
+      "end": 111.2,
+      "text": "this product works. When I approach a"
+    },
+    {
+      "start": 109.2,
+      "end": 113.119,
+      "text": "trash can, the camera will detect that"
+    },
+    {
+      "start": 111.2,
+      "end": 114.799,
+      "text": "this is a coffee cup with the lid. It"
+    },
+    {
+      "start": 113.119,
+      "end": 119.079,
+      "text": "will tell me to throw the lid in"
+    },
+    {
+      "start": 114.799,
+      "end": 119.079,
+      "text": "composting and the cup in recycling."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=zmFrx75A75U",
+  "caption_type": "自动字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:43.443681+08:00",
+  "source_page": "https://www.youtube.com/watch?v=zmFrx75A75U",
+  "video_metadata": {
+    "title": "Sortify 2 Minute Pitch",
+    "author": "Yash Nadge",
+    "lengthSeconds": "119",
+    "videoId": "zmFrx75A75U"
+  }
+}

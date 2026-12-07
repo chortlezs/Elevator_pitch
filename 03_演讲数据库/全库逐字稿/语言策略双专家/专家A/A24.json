@@ -1,0 +1,72 @@
+{
+  "id": "A24",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "What makes an athlete excel in their sport?",
+      "occurrence": 0,
+      "reason": "设问引入运动表现。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "Is it training, determination… or something deeper?",
+      "occurrence": 0,
+      "reason": "引导听众考虑多种解释。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "the tiny architects of life itself—our genes.",
+      "occurrence": 0,
+      "reason": "用生命建筑师形象解释基因的塑造作用。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "our genes.",
+      "occurrence": 0,
+      "reason": "包容性our联系共同生物基础。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "the ACE gene, a well-studied gene associated with physical fitness.",
+      "occurrence": 0,
+      "reason": "同位说明ACE基因。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "Why this population?",
+      "occurrence": 0,
+      "reason": "设问引出样本选择理由。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "how our genetics influence not only our inherited traits but also how they adapt and change throughout our lives.",
+      "occurrence": 0,
+      "reason": "our将遗传问题联系听众生命历程。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you for watching!",
+      "occurrence": 0,
+      "reason": "向观看听众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": "直接陈述的具体研究问题未另标参与提问；we分析样本等为研究团队。"
+}

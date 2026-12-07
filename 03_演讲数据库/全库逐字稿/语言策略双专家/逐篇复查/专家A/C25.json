@@ -1,0 +1,86 @@
+{
+  "id": "C25",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "what if you only had two minutes to tell your story to let someone into your life just briefly enough so they could see where you're coming from and where you're going",
+      "occurrence": 0,
+      "reason": "邀请听众设想两分钟自述的处境。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "what if you only had two minutes to tell your story to let someone into your life just briefly enough so they could see where you're coming from and where you're going",
+      "occurrence": 0,
+      "reason": "you/your把听众纳入叙事处境。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "what I'm about to share with you means everything to me",
+      "occurrence": 0,
+      "reason": "直接向听众分享核心故事。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you see I grew up skateboarding",
+      "occurrence": 0,
+      "reason": "以you see与听众搭话。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "my work will make you laugh cry and leave a lasting impression",
+      "occurrence": 0,
+      "reason": "you将作品情感影响指向听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "this is my story and I hope I get to share it with you",
+      "occurrence": 0,
+      "reason": "you指向共同分享故事的听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "附带评论",
+      "quote": "well here goes nothing",
+      "occurrence": 0,
+      "reason": "交叉复核采纳：here goes nothing短暂评论讲述姿态，关系作用需原声确认。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "you see I grew up skateboarding",
+      "occurrence": 0,
+      "reason": "交叉复核采纳：you see可能是引导注意，也可能仅口头连接，语用不确定。",
+      "uncertain": true
+    }
+  ],
+  "notes": "个人故事为职业主线，不是附带评论。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "C25：复读本篇与B独立结果后，与B核对同一观众指称功能，统一为完整分句原文范围。；与B核对同一观众指称功能，统一为完整分句原文范围。；参考B并复核全文后补附带评论候选：well here goes nothing（不确定）。仍有2处依角色、字幕或分类边界待确认。",
+    "changes": [
+      "与B核对同一观众指称功能，统一为完整分句原文范围。",
+      "与B核对同一观众指称功能，统一为完整分句原文范围。",
+      "参考B并复核全文后补附带评论候选：well here goes nothing（不确定）",
+      "参考B并复核全文后补指令候选：you see I grew up skateboarding（不确定）"
+    ]
+  }
+}

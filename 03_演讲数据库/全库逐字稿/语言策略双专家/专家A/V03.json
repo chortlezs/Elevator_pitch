@@ -1,0 +1,48 @@
+{
+  "id": "V03",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "For example, a patient with early diabetes symptoms could face life-threatening complications simply because they couldn't get seen fast enough.",
+      "occurrence": 0,
+      "reason": "以糖尿病延误情境说明诊断等待风险。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "our mixture of experts approach, multiple specialized AI models work together to analyze lab reports, MRIs, and CT scans, delivering a consensus diagnosis",
+      "occurrence": 0,
+      "reason": "解释专家混合方法所指协作机制。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "the care you deserve right when you need it.",
+      "occurrence": 0,
+      "reason": "you将医疗利益联系听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "who is Deeptx for?",
+      "occurrence": 0,
+      "reason": "设问引出目标用户。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "How does it work?",
+      "occurrence": 0,
+      "reason": "设问引出使用机制。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

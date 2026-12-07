@@ -1,0 +1,78 @@
+{
+  "status": "本地自动转写，待人工逐字校听",
+  "source": "公开可访问音轨 / faster-whisper small 本地转写 · https://www.youtube.com/watch?v=XrQaUD1B9Xc",
+  "language": "en",
+  "segments": [
+    {
+      "start": 6.93,
+      "end": 11.49,
+      "text": "I'm Jonathan Hurst, professional, an athlete, a musician, and an MBA student now."
+    },
+    {
+      "start": 11.49,
+      "end": 15.25,
+      "text": "I've been working in the financial industry for the last four years, helping my clients"
+    },
+    {
+      "start": 15.25,
+      "end": 16.81,
+      "text": "meet their needs."
+    },
+    {
+      "start": 16.81,
+      "end": 19.45,
+      "text": "Over that time, I've learned a few important things about myself."
+    },
+    {
+      "start": 19.45,
+      "end": 21.33,
+      "text": "Number one, I'm very competitive."
+    },
+    {
+      "start": 21.33,
+      "end": 25.09,
+      "text": "I always strive to do my absolute best at every task I have."
+    },
+    {
+      "start": 25.09,
+      "end": 28.65,
+      "text": "Number two, I'm a strong leader, and I work well on a team, which I feel"
+    },
+    {
+      "start": 28.65,
+      "end": 29.65,
+      "text": "is pretty unique."
+    },
+    {
+      "start": 29.65,
+      "end": 32.61,
+      "text": "And number three, I'm very good at multitasking."
+    },
+    {
+      "start": 32.61,
+      "end": 35.97,
+      "text": "Not only do I work full-time in the financial industry, but I also run a business on"
+    },
+    {
+      "start": 35.97,
+      "end": 39.97,
+      "text": "the side and I flip helps. My name is Jonathan Hurst and I want you to call me."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=XrQaUD1B9Xc",
+  "caption_type": "本地ASR",
+  "review_status": "未逐字校听；不得当作已校对字幕",
+  "timing": "模型句段时间（非词级；未经强制对齐）",
+  "retrieved_at": "2026-12-07T11:52:12.157093+08:00",
+  "video_metadata": {
+    "title": "Sample Elevator Pitch Assignment",
+    "author": "U of G Library",
+    "duration": 42,
+    "id": "XrQaUD1B9Xc"
+  },
+  "transcription_scope": {
+    "start": 0,
+    "end": 42.028125,
+    "description": "完整公开视频音轨"
+  }
+}

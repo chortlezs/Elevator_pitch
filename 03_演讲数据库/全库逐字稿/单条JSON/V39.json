@@ -1,0 +1,187 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "Kaltura 平台字幕（制作方式未标明） / 公开播放器 · https://www.play.mdx.ac.uk/media/Danish%2BSindhi%2B-%2BSigma%2Bclasses%2BLTD/1_i25u04a4/411068722",
+  "language": "en_gb",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.68,
+      "text": "Hello, my name is Danish."
+    },
+    {
+      "start": 3.68,
+      "end": 7.6,
+      "text": "I'm the founder of Sigma Classes and"
+    },
+    {
+      "start": 7.6,
+      "end": 9.6,
+      "text": "the problem I'm solving"
+    },
+    {
+      "start": 9.6,
+      "end": 12.52,
+      "text": "is my personal learning experience."
+    },
+    {
+      "start": 12.52,
+      "end": 14.96,
+      "text": "My professor gave me a dissolution test."
+    },
+    {
+      "start": 14.96,
+      "end": 17.4,
+      "text": "He only provided me a PDF,"
+    },
+    {
+      "start": 17.4,
+      "end": 19.92,
+      "text": "so I went to like ChatGPT."
+    },
+    {
+      "start": 19.92,
+      "end": 21.44,
+      "text": "He gave me the summary for it."
+    },
+    {
+      "start": 21.44,
+      "end": 23.04,
+      "text": "I was not happy with summary."
+    },
+    {
+      "start": 23.04,
+      "end": 24.44,
+      "text": "I wanted something more visual"
+    },
+    {
+      "start": 24.44,
+      "end": 26.44,
+      "text": "out of it. I asked him for a video."
+    },
+    {
+      "start": 26.44,
+      "end": 28.24,
+      "text": "He provided me a YouTube video,"
+    },
+    {
+      "start": 28.24,
+      "end": 30.32,
+      "text": "but that was 10-years-old and"
+    },
+    {
+      "start": 30.32,
+      "end": 31.8,
+      "text": "the professor was speaking in"
+    },
+    {
+      "start": 31.8,
+      "end": 33.76,
+      "text": "some Czech Republic language."
+    },
+    {
+      "start": 33.76,
+      "end": 35.84,
+      "text": "I was like, this is not going to work."
+    },
+    {
+      "start": 35.84,
+      "end": 38.495,
+      "text": "I was like, why there's no AI for it?"
+    },
+    {
+      "start": 38.495,
+      "end": 41.35,
+      "text": "So we are building a platform where you can"
+    },
+    {
+      "start": 41.35,
+      "end": 42.59,
+      "text": "click pictures of"
+    },
+    {
+      "start": 42.59,
+      "end": 44.55,
+      "text": "anything which is around you,"
+    },
+    {
+      "start": 44.55,
+      "end": 46.71,
+      "text": "and, like, it will"
+    },
+    {
+      "start": 46.71,
+      "end": 48.31,
+      "text": "tell you what the thing is,"
+    },
+    {
+      "start": 48.31,
+      "end": 50.99,
+      "text": "how you can make that thing from scratch."
+    },
+    {
+      "start": 50.99,
+      "end": 52.31,
+      "text": "And if this thing is not"
+    },
+    {
+      "start": 52.31,
+      "end": 53.95,
+      "text": "working, how you can fix it."
+    },
+    {
+      "start": 53.95,
+      "end": 55.63,
+      "text": "And that to visually,"
+    },
+    {
+      "start": 55.63,
+      "end": 56.99,
+      "text": "and that's what I believe"
+    },
+    {
+      "start": 56.99,
+      "end": 59.15,
+      "text": "is the future of education."
+    },
+    {
+      "start": 59.15,
+      "end": 61.19,
+      "text": "And we're entering this market"
+    },
+    {
+      "start": 61.19,
+      "end": 62.99,
+      "text": "through affordable tuition so"
+    },
+    {
+      "start": 62.99,
+      "end": 64.47,
+      "text": "we can build trust and"
+    },
+    {
+      "start": 64.47,
+      "end": 67.07,
+      "text": "a ground network of paying students."
+    },
+    {
+      "start": 67.07,
+      "end": 69.39,
+      "text": "And our ask is for"
+    },
+    {
+      "start": 69.39,
+      "end": 73.51,
+      "text": "25,000 pounds for 10% equity in our company."
+    }
+  ],
+  "video_url": "https://www.play.mdx.ac.uk/media/Danish%2BSindhi%2B-%2BSigma%2Bclasses%2BLTD/1_i25u04a4/411068722",
+  "caption_type": "平台字幕，人工/自动未确认",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:45:18.900087+08:00",
+  "video_metadata": {
+    "title": "Danish Sindhi - Sigma classes LTD",
+    "duration": 74,
+    "id": "1_i25u04a4"
+  }
+}

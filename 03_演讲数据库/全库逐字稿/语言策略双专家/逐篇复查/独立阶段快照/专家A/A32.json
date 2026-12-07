@@ -1,0 +1,53 @@
+{
+  "id": "A32",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "the state we love today",
+      "occurrence": 0,
+      "reason": "we将听众纳入德州认同。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "So, what does it mean to be a Texan?",
+      "occurrence": 0,
+      "reason": "以问题引发地方身份思考。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "What does Texan sound like?",
+      "occurrence": 0,
+      "reason": "设问引出语言分析。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "How has it changed?",
+      "occurrence": 0,
+      "reason": "设问引出语言变化研究。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "losing features such as the monofungal, ah, and the price vowel",
+      "occurrence": 0,
+      "reason": "以语音特征说明新德州英语差异，术语错识。",
+      "uncertain": true
+    }
+  ],
+  "notes": "后段you remember疑为访谈受访者对话，未指向当前听众；研究人员we不标。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

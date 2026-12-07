@@ -1,0 +1,21 @@
+{
+  "id": "C30",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "In short, Tourism Queens knew I could show off Hamilton Island and the rest of the Great Barrier Reef in the most enticing and attractive way possible.",
+      "occurrence": 0,
+      "reason": "概括此前摄影与故事能力为推广景点。",
+      "uncertain": false
+    }
+  ],
+  "notes": "采用虚拟访谈角色结构，Josh问题和tell us等主要面向片中角色，不混作当前听众资源。 模拟采访角色与真实评审区分，未把角色问题标成当前听众提问。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "重读全文；主持提问与应答属于作品角色，不自动编码当前受众参与；末尾In short重述能力意义保留。"
+  }
+}

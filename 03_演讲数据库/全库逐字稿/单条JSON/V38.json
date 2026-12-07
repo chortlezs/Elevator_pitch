@@ -1,0 +1,152 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "Kaltura 平台字幕（制作方式未标明） / 公开播放器 · https://www.play.mdx.ac.uk/media/Feyzagul%2B-%2BAfter%2BSmart%2BTap%2B-%2B60s%2BPitch.mov/1_6ty137sn/411068722",
+  "language": "en_gb",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.24,
+      "text": "Hi, everyone. I'm Feyza."
+    },
+    {
+      "start": 2.24,
+      "end": 3.68,
+      "text": "As a university student,"
+    },
+    {
+      "start": 3.68,
+      "end": 5.28,
+      "text": "I noticed that after 6:00"
+    },
+    {
+      "start": 5.28,
+      "end": 7.32,
+      "text": "P.M. And sometimes even earlier,"
+    },
+    {
+      "start": 7.32,
+      "end": 10.4,
+      "text": "most coffee shops on the campuses are closed,"
+    },
+    {
+      "start": 10.4,
+      "end": 13.76,
+      "text": "but we still need some coffee, Macha"
+    },
+    {
+      "start": 13.76,
+      "end": 15.24,
+      "text": "or a protein shake when"
+    },
+    {
+      "start": 15.24,
+      "end": 17.4,
+      "text": "you're studying in the library."
+    },
+    {
+      "start": 17.4,
+      "end": 19.32,
+      "text": "That's why I created After."
+    },
+    {
+      "start": 19.32,
+      "end": 23.1,
+      "text": "After is a smart self-service for the students."
+    },
+    {
+      "start": 23.2,
+      "end": 24.72,
+      "text": "There are three tabs,"
+    },
+    {
+      "start": 24.72,
+      "end": 27.24,
+      "text": "coffee, Macha, and protein shake."
+    },
+    {
+      "start": 27.24,
+      "end": 29.72,
+      "text": "Students simply scan a QR code,"
+    },
+    {
+      "start": 29.72,
+      "end": 31.08,
+      "text": "pay through the After app,"
+    },
+    {
+      "start": 31.08,
+      "end": 32.52,
+      "text": "and enjoy their drink in"
+    },
+    {
+      "start": 32.52,
+      "end": 34.72,
+      "text": "seconds in their campuses."
+    },
+    {
+      "start": 34.72,
+      "end": 37.24,
+      "text": "They can also choose a monthly membership"
+    },
+    {
+      "start": 37.24,
+      "end": 39.72,
+      "text": "for some special offers."
+    },
+    {
+      "start": 39.72,
+      "end": 42.32,
+      "text": "We're starting on university campuses,"
+    },
+    {
+      "start": 42.32,
+      "end": 44.96,
+      "text": "but our vision goes far beyond that."
+    },
+    {
+      "start": 44.96,
+      "end": 46.72,
+      "text": "After has a potential"
+    },
+    {
+      "start": 46.72,
+      "end": 49.36,
+      "text": "to become a daily habit in the office,"
+    },
+    {
+      "start": 49.36,
+      "end": 50.92,
+      "text": "gyms, airports,"
+    },
+    {
+      "start": 50.92,
+      "end": 52.44,
+      "text": "and other busy spaces"
+    },
+    {
+      "start": 52.44,
+      "end": 55.32,
+      "text": "wherever people want coffee."
+    },
+    {
+      "start": 55.32,
+      "end": 57.16,
+      "text": "After makes quality drinks"
+    },
+    {
+      "start": 57.16,
+      "end": 59.88,
+      "text": "available whenever people need them."
+    }
+  ],
+  "video_url": "https://www.play.mdx.ac.uk/media/Feyzagul%2B-%2BAfter%2BSmart%2BTap%2B-%2B60s%2BPitch.mov/1_6ty137sn/411068722",
+  "caption_type": "平台字幕，人工/自动未确认",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:45:15.414856+08:00",
+  "video_metadata": {
+    "title": "Feyzagul - After Smart Tap - 60s Pitch.mov",
+    "duration": 62,
+    "id": "1_6ty137sn"
+  }
+}

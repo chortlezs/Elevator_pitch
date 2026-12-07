@@ -1,0 +1,98 @@
+{
+  "status": "本地自动转写，待人工逐字校听",
+  "source": "公开可访问音轨 / faster-whisper small 本地转写 · https://www.youtube.com/watch?v=E-qNLwdZaso",
+  "language": "en",
+  "segments": [
+    {
+      "start": 11.15,
+      "end": 15.47,
+      "text": "Hi, we're Avery and Sarah. We're seniors at the University of Texas and interns at"
+    },
+    {
+      "start": 15.47,
+      "end": 19.07,
+      "text": "Red Arena, a non-profit in Dripping Springs where we're learning about how horses can"
+    },
+    {
+      "start": 19.07,
+      "end": 23.35,
+      "text": "empower children and their families through HIPPO therapy. HIPPO therapy is a tool used"
+    },
+    {
+      "start": 23.35,
+      "end": 27.95,
+      "text": "in physical, occupational, and speech therapy that utilizes the natural gait and movement"
+    },
+    {
+      "start": 27.95,
+      "end": 32.46,
+      "text": "of a horse to provide motor and sensory input."
+    },
+    {
+      "start": 32.46,
+      "end": 37.22,
+      "text": "But why horses? First, the average horse walks at a rate of approximately 100 steps"
+    },
+    {
+      "start": 37.22,
+      "end": 41.94,
+      "text": "per minute, meaning that just 15 minutes of equine movement can represent 1,500"
+    },
+    {
+      "start": 41.94,
+      "end": 45.06,
+      "text": "neuromotor inputs to the patient, which are signals from the nervous system that"
+    },
+    {
+      "start": 45.06,
+      "end": 48.78,
+      "text": "control and influence muscle activity. Additionally, the movement of the horse"
+    },
+    {
+      "start": 48.78,
+      "end": 52.18,
+      "text": "mimics the normal movements of a person during walking. This is because the"
+    },
+    {
+      "start": 52.18,
+      "end": 56.22,
+      "text": "horse's pelvis, just like the human pelvis, displays a three-axial movement"
+    },
+    {
+      "start": 56.22,
+      "end": 60.26,
+      "text": "pattern while walking, allowing patients to improve their balance, posture, range"
+    },
+    {
+      "start": 60.26,
+      "end": 64.82,
+      "text": "of motion, mobility, and gross motor skills. Finally, hip-width therapy is a"
+    },
+    {
+      "start": 64.82,
+      "end": 69.34,
+      "text": "great way for a child to gain a sense of body and self-awareness while improving sensory"
+    },
+    {
+      "start": 69.34,
+      "end": 74.46,
+      "text": "integration, which sets the stage for improved confidence, concentration and communication."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=E-qNLwdZaso",
+  "caption_type": "本地ASR",
+  "review_status": "未逐字校听；不得当作已校对字幕",
+  "timing": "模型句段时间（非词级；未经强制对齐）",
+  "retrieved_at": "2026-12-07T11:48:57.670354+08:00",
+  "video_metadata": {
+    "title": "Empowerment Through Horses @ REDArena",
+    "author": "Sarah Tarrance",
+    "duration": 102,
+    "id": "E-qNLwdZaso"
+  },
+  "transcription_scope": {
+    "start": 0,
+    "end": 102.307125,
+    "description": "完整公开视频音轨"
+  }
+}

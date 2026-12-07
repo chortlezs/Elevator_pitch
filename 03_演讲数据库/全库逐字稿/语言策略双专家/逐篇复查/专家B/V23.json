@@ -1,0 +1,45 @@
+{
+  "id": "V23",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we're still using ineffective tools to teach the future generation.",
+      "occurrence": 0,
+      "reason": "we泛指教育者/社会，也可能含团队观点，是否当前听众共同体不明。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "build moodbot, an alarm bot, and a music bot, or take it apart, remix, and invent their own projects.",
+      "occurrence": 0,
+      "reason": "以具体机器人说明可搭建项目。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "B2B markets, including school camps and after school programs",
+      "occurrence": 0,
+      "reason": "具体机构阐释B2B目标市场。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "修订观众指称：we泛指教育者/社会，也可能含团队观点，是否当前听众共同体不明。"
+    ],
+    "review_note": "重读全文；开头we为教育社会共同体但也可能公司立场，标不确定；机器人名称是产品示例可保留。"
+  },
+  "cross_review": {
+    "note": "重读全文；开头we为教育社会共同体但也可能公司立场，标不确定；机器人名称是产品示例可保留。 交叉查看A本稿全部意见后，按原文调整了1项范围/功能/不确定说明。 当前保留举例、观众指称；1处仍待确认。",
+    "changes": [
+      "同标签完整分句范围统一：举例"
+    ]
+  }
+}

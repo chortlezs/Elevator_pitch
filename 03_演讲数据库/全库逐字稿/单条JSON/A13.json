@@ -1,0 +1,94 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=dOU-k2NODYc",
+  "language": "en-CA",
+  "segments": [
+    {
+      "start": 5.52,
+      "end": 8.32,
+      "text": "Hello. I am the digital twin of Professor Abed,"
+    },
+    {
+      "start": 8.32,
+      "end": 12.32,
+      "text": "from the Faculty of Engineering at the \nUniversity of Ottawa. My work focuses"
+    },
+    {
+      "start": 12.32,
+      "end": 16.96,
+      "text": "on the critical intersection of artificial \nintelligence and human-computer interaction."
+    },
+    {
+      "start": 16.96,
+      "end": 22.0,
+      "text": "In our hyper-connected society, the velocity \nand volume of digital information creates a"
+    },
+    {
+      "start": 22.0,
+      "end": 24.88,
+      "text": "significant challenge: cognitive \noverload. This constant barrage"
+    },
+    {
+      "start": 24.88,
+      "end": 28.4,
+      "text": "hinders our ability to learn and \nmake informed decisions effectively."
+    },
+    {
+      "start": 28.4,
+      "end": 32.0,
+      "text": "To address this, our lab is \ndeveloping a project called Newstwin."
+    },
+    {
+      "start": 32.0,
+      "end": 36.88,
+      "text": "At its heart, Newstwin is a sophisticated \nmulti-agent system designed to intelligently"
+    },
+    {
+      "start": 36.88,
+      "end": 41.92,
+      "text": "navigate, filter, and synthesize information for \nyou. We’ve given this system a conversational"
+    },
+    {
+      "start": 41.92,
+      "end": 46.72,
+      "text": "interface—a talking avatar that acts \nas your personal knowledge curator."
+    },
+    {
+      "start": 46.72,
+      "end": 51.76,
+      "text": "It can summarize the latest news, generate a \ntailored newsletter on topics you care about,"
+    },
+    {
+      "start": 51.76,
+      "end": 55.36,
+      "text": "and even find supplementary video \ncontent to deepen your understanding."
+    },
+    {
+      "start": 55.36,
+      "end": 60.64,
+      "text": "Our vision is to transform our relationship with \ninformation from passive consumption to active,"
+    },
+    {
+      "start": 60.64,
+      "end": 64.4,
+      "text": "meaningful engagement. This is the future \nof personalized knowledge discovery."
+    },
+    {
+      "start": 64.4,
+      "end": 65.2,
+      "text": "Thank you."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=dOU-k2NODYc",
+  "caption_type": "人工字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:07.227729+08:00",
+  "source_page": "https://www.youtube.com/watch?v=dOU-k2NODYc",
+  "video_metadata": {
+    "title": "NewsTwin: A Multiagent Digital Twin for News Briefing _ Zhaoyu Wang",
+    "author": "uOGRADflix Concours-Competition",
+    "lengthSeconds": "66",
+    "videoId": "dOU-k2NODYc"
+  }
+}

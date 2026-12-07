@@ -1,0 +1,60 @@
+{
+  "id": "V18",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Imagine struggling to lift a glass, tie your shoes, or even just reach something on the shelf.",
+      "occurrence": 0,
+      "reason": "引导想象肩部行动困难。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "tie your shoes",
+      "occurrence": 0,
+      "reason": "your将困难联系听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "For most of us, these are thoughtless, everyday movements.",
+      "occurrence": 0,
+      "reason": "us纳入健康听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "诉诸共享知识",
+      "quote": "For most of us, these are thoughtless, everyday movements.",
+      "occurrence": 0,
+      "reason": "将日常无意识动作诉诸共同经验。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "lift a glass, tie your shoes, or even just reach something on the shelf.",
+      "occurrence": 0,
+      "reason": "具体日常任务说明前述肩袖损伤的困难。",
+      "uncertain": false
+    }
+  ],
+  "notes": "开场想象问题情境无已述概念映射，不自动标类比；字幕retire/retor等待核。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "重读全文；日常动作想象引导和共识诉诸成立，但未自动全标类比，内部支撑功能非必需定义。"
+  },
+  "cross_review": {
+    "note": "重读全文；日常动作想象引导和共识诉诸成立，但未自动全标类比，内部支撑功能非必需定义。 交叉查看A本稿全部意见后，按原文调整了2项范围/功能/不确定说明。 当前保留举例、指令、观众指称、诉诸共享知识；0处仍待确认。",
+    "changes": [
+      "同标签完整分句范围统一：观众指称",
+      "交叉增补举例：具体日常任务说明前述肩袖损伤的困难。"
+    ]
+  }
+}

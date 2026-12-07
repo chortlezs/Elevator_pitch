@@ -1,0 +1,24 @@
+{
+  "id": "A53",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "every drop of fuel we burn releases carbon.",
+      "occurrence": 0,
+      "reason": "we将碳排放关联共同燃料消费。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "But what if some of that carbon is actually renewable [music] and we just can't measure it?",
+      "occurrence": 0,
+      "reason": "假设问句引出检测需求。",
+      "uncertain": false
+    }
+  ],
+  "notes": "we built为研究团队；soft sensor后predicts偏产品功能，未机械算定义。"
+}

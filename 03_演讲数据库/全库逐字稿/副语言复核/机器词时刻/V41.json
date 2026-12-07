@@ -1,0 +1,1033 @@
+{
+  "video_id": "V41",
+  "audio_sha256": "f56017b585ea795718fbd997d273f42741d5b9d2b8fb1ec43984825c9cc81af0",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.28,
+      "word": " Over",
+      "probability": 0.65131
+    },
+    {
+      "start": 0.28,
+      "end": 0.62,
+      "word": " 20",
+      "probability": 0.86406
+    },
+    {
+      "start": 0.62,
+      "end": 1.1,
+      "word": ",000",
+      "probability": 0.96924
+    },
+    {
+      "start": 1.1,
+      "end": 1.4,
+      "word": " primary",
+      "probability": 0.90518
+    },
+    {
+      "start": 1.4,
+      "end": 1.78,
+      "word": " and",
+      "probability": 0.9878
+    },
+    {
+      "start": 1.78,
+      "end": 2.14,
+      "word": " secondary",
+      "probability": 0.99287
+    },
+    {
+      "start": 2.14,
+      "end": 2.64,
+      "word": " schools",
+      "probability": 0.99474
+    },
+    {
+      "start": 2.64,
+      "end": 2.84,
+      "word": " in",
+      "probability": 0.94419
+    },
+    {
+      "start": 2.84,
+      "end": 3.12,
+      "word": " England",
+      "probability": 0.99549
+    },
+    {
+      "start": 3.12,
+      "end": 3.44,
+      "word": " must",
+      "probability": 0.95442
+    },
+    {
+      "start": 3.44,
+      "end": 3.64,
+      "word": " legally",
+      "probability": 0.97708
+    },
+    {
+      "start": 3.64,
+      "end": 4.1,
+      "word": " teach",
+      "probability": 0.94922
+    },
+    {
+      "start": 4.1,
+      "end": 4.34,
+      "word": " nearly",
+      "probability": 0.98691
+    },
+    {
+      "start": 4.34,
+      "end": 4.74,
+      "word": " 8",
+      "probability": 0.86158
+    },
+    {
+      "start": 4.74,
+      "end": 4.96,
+      "word": " million",
+      "probability": 0.98059
+    },
+    {
+      "start": 4.96,
+      "end": 5.32,
+      "word": " children",
+      "probability": 0.99804
+    },
+    {
+      "start": 5.32,
+      "end": 6.04,
+      "word": " how",
+      "probability": 0.96963
+    },
+    {
+      "start": 6.04,
+      "end": 6.22,
+      "word": " to",
+      "probability": 0.99885
+    },
+    {
+      "start": 6.22,
+      "end": 6.44,
+      "word": " stay",
+      "probability": 0.99693
+    },
+    {
+      "start": 6.44,
+      "end": 6.88,
+      "word": " safe,",
+      "probability": 0.99898
+    },
+    {
+      "start": 7.3,
+      "end": 7.4,
+      "word": " yet",
+      "probability": 0.95854
+    },
+    {
+      "start": 7.4,
+      "end": 7.62,
+      "word": " most",
+      "probability": 0.76751
+    },
+    {
+      "start": 7.62,
+      "end": 7.88,
+      "word": " still",
+      "probability": 0.91373
+    },
+    {
+      "start": 7.88,
+      "end": 8.1,
+      "word": " rely",
+      "probability": 0.99539
+    },
+    {
+      "start": 8.1,
+      "end": 8.44,
+      "word": " on",
+      "probability": 0.99774
+    },
+    {
+      "start": 8.44,
+      "end": 8.9,
+      "word": " assemblies",
+      "probability": 0.99302
+    },
+    {
+      "start": 8.9,
+      "end": 9.22,
+      "word": " and",
+      "probability": 0.99509
+    },
+    {
+      "start": 9.22,
+      "end": 9.96,
+      "word": " worksheets",
+      "probability": 0.97984
+    },
+    {
+      "start": 9.96,
+      "end": 10.46,
+      "word": " delivered",
+      "probability": 0.94604
+    },
+    {
+      "start": 10.46,
+      "end": 10.92,
+      "word": " once",
+      "probability": 0.95677
+    },
+    {
+      "start": 10.92,
+      "end": 11.2,
+      "word": " forgotten",
+      "probability": 0.97275
+    },
+    {
+      "start": 11.2,
+      "end": 11.72,
+      "word": " by",
+      "probability": 0.99865
+    },
+    {
+      "start": 11.72,
+      "end": 11.8,
+      "word": " the",
+      "probability": 0.94816
+    },
+    {
+      "start": 11.8,
+      "end": 12.24,
+      "word": " afternoon.",
+      "probability": 0.85323
+    },
+    {
+      "start": 12.92,
+      "end": 12.98,
+      "word": " This",
+      "probability": 0.98806
+    },
+    {
+      "start": 12.98,
+      "end": 13.28,
+      "word": " fails",
+      "probability": 0.99686
+    },
+    {
+      "start": 13.28,
+      "end": 13.56,
+      "word": " those",
+      "probability": 0.99249
+    },
+    {
+      "start": 13.56,
+      "end": 13.82,
+      "word": " who",
+      "probability": 0.99443
+    },
+    {
+      "start": 13.82,
+      "end": 13.94,
+      "word": " need",
+      "probability": 0.98915
+    },
+    {
+      "start": 13.94,
+      "end": 14.32,
+      "word": " safety",
+      "probability": 0.99304
+    },
+    {
+      "start": 14.32,
+      "end": 14.62,
+      "word": " most,",
+      "probability": 0.79019
+    },
+    {
+      "start": 15.04,
+      "end": 15.32,
+      "word": " with",
+      "probability": 0.98902
+    },
+    {
+      "start": 15.32,
+      "end": 15.68,
+      "word": " special",
+      "probability": 0.99598
+    },
+    {
+      "start": 15.68,
+      "end": 16.28,
+      "word": " educational",
+      "probability": 0.98301
+    },
+    {
+      "start": 16.28,
+      "end": 16.72,
+      "word": " needs",
+      "probability": 0.97872
+    },
+    {
+      "start": 16.72,
+      "end": 17.36,
+      "word": " and",
+      "probability": 0.92494
+    },
+    {
+      "start": 17.36,
+      "end": 17.66,
+      "word": " disabilities.",
+      "probability": 0.95117
+    },
+    {
+      "start": 18.82,
+      "end": 19.04,
+      "word": " Repaying",
+      "probability": 0.8655
+    },
+    {
+      "start": 19.04,
+      "end": 19.24,
+      "word": " for",
+      "probability": 0.99199
+    },
+    {
+      "start": 19.24,
+      "end": 19.36,
+      "word": " the",
+      "probability": 0.73563
+    },
+    {
+      "start": 19.36,
+      "end": 19.62,
+      "word": " cure",
+      "probability": 0.57561
+    },
+    {
+      "start": 19.62,
+      "end": 19.84,
+      "word": " when",
+      "probability": 0.82243
+    },
+    {
+      "start": 19.84,
+      "end": 20.06,
+      "word": " prevention",
+      "probability": 0.99672
+    },
+    {
+      "start": 20.06,
+      "end": 20.66,
+      "word": " is",
+      "probability": 0.99744
+    },
+    {
+      "start": 20.66,
+      "end": 20.88,
+      "word": " right",
+      "probability": 0.99867
+    },
+    {
+      "start": 20.88,
+      "end": 21.14,
+      "word": " there.",
+      "probability": 0.99577
+    },
+    {
+      "start": 21.78,
+      "end": 22.06,
+      "word": " Safe",
+      "probability": 0.81824
+    },
+    {
+      "start": 22.06,
+      "end": 22.34,
+      "word": " story",
+      "probability": 0.78781
+    },
+    {
+      "start": 22.34,
+      "end": 22.86,
+      "word": " changes",
+      "probability": 0.99329
+    },
+    {
+      "start": 22.86,
+      "end": 23.16,
+      "word": " that,",
+      "probability": 0.99475
+    },
+    {
+      "start": 23.42,
+      "end": 23.56,
+      "word": " it's",
+      "probability": 0.95635
+    },
+    {
+      "start": 23.56,
+      "end": 23.66,
+      "word": " an",
+      "probability": 0.98944
+    },
+    {
+      "start": 23.66,
+      "end": 23.96,
+      "word": " online",
+      "probability": 0.99307
+    },
+    {
+      "start": 23.96,
+      "end": 24.32,
+      "word": " platform",
+      "probability": 0.99701
+    },
+    {
+      "start": 24.32,
+      "end": 24.68,
+      "word": " that",
+      "probability": 0.99618
+    },
+    {
+      "start": 24.68,
+      "end": 24.88,
+      "word": " works",
+      "probability": 0.99848
+    },
+    {
+      "start": 24.88,
+      "end": 25.12,
+      "word": " in",
+      "probability": 0.99081
+    },
+    {
+      "start": 25.12,
+      "end": 25.3,
+      "word": " any",
+      "probability": 0.98834
+    },
+    {
+      "start": 25.3,
+      "end": 25.66,
+      "word": " school.",
+      "probability": 0.99604
+    },
+    {
+      "start": 26.48,
+      "end": 26.76,
+      "word": " step",
+      "probability": 0.80441
+    },
+    {
+      "start": 26.76,
+      "end": 27.1,
+      "word": " inside",
+      "probability": 0.98611
+    },
+    {
+      "start": 27.1,
+      "end": 27.6,
+      "word": " age",
+      "probability": 0.98402
+    },
+    {
+      "start": 27.6,
+      "end": 27.94,
+      "word": " appropriate",
+      "probability": 0.52394
+    },
+    {
+      "start": 27.94,
+      "end": 28.2,
+      "word": " create",
+      "probability": 0.15253
+    },
+    {
+      "start": 28.2,
+      "end": 28.52,
+      "word": " cinematic",
+      "probability": 0.98711
+    },
+    {
+      "start": 28.52,
+      "end": 29.12,
+      "word": " films,",
+      "probability": 0.98343
+    },
+    {
+      "start": 29.62,
+      "end": 29.8,
+      "word": " from",
+      "probability": 0.97516
+    },
+    {
+      "start": 29.8,
+      "end": 29.9,
+      "word": " a",
+      "probability": 0.99183
+    },
+    {
+      "start": 29.9,
+      "end": 30.18,
+      "word": " stranger",
+      "probability": 0.98345
+    },
+    {
+      "start": 30.18,
+      "end": 30.68,
+      "word": " offering",
+      "probability": 0.98695
+    },
+    {
+      "start": 30.68,
+      "end": 30.9,
+      "word": " a",
+      "probability": 0.72195
+    },
+    {
+      "start": 30.9,
+      "end": 31.14,
+      "word": " lift",
+      "probability": 0.90856
+    },
+    {
+      "start": 31.14,
+      "end": 31.54,
+      "word": " to",
+      "probability": 0.80666
+    },
+    {
+      "start": 31.54,
+      "end": 31.7,
+      "word": " a",
+      "probability": 0.97976
+    },
+    {
+      "start": 31.7,
+      "end": 31.94,
+      "word": " stranger",
+      "probability": 0.99596
+    },
+    {
+      "start": 31.94,
+      "end": 32.54,
+      "word": " messaging",
+      "probability": 0.9932
+    },
+    {
+      "start": 32.54,
+      "end": 32.86,
+      "word": " them",
+      "probability": 0.99297
+    },
+    {
+      "start": 32.86,
+      "end": 33.14,
+      "word": " online,",
+      "probability": 0.99712
+    },
+    {
+      "start": 33.78,
+      "end": 33.86,
+      "word": " they",
+      "probability": 0.6991
+    },
+    {
+      "start": 33.86,
+      "end": 34.06,
+      "word": " choose",
+      "probability": 0.97874
+    },
+    {
+      "start": 34.06,
+      "end": 34.34,
+      "word": " what",
+      "probability": 0.99672
+    },
+    {
+      "start": 34.34,
+      "end": 34.5,
+      "word": " to",
+      "probability": 0.98613
+    },
+    {
+      "start": 34.5,
+      "end": 34.68,
+      "word": " do,",
+      "probability": 0.99818
+    },
+    {
+      "start": 35.04,
+      "end": 35.26,
+      "word": " safely",
+      "probability": 0.99351
+    },
+    {
+      "start": 35.26,
+      "end": 35.72,
+      "word": " see",
+      "probability": 0.98863
+    },
+    {
+      "start": 35.72,
+      "end": 35.92,
+      "word": " what",
+      "probability": 0.99569
+    },
+    {
+      "start": 35.92,
+      "end": 36.2,
+      "word": " happens",
+      "probability": 0.99665
+    },
+    {
+      "start": 36.2,
+      "end": 36.62,
+      "word": " if",
+      "probability": 0.89175
+    },
+    {
+      "start": 36.62,
+      "end": 36.8,
+      "word": " they",
+      "probability": 0.99713
+    },
+    {
+      "start": 36.8,
+      "end": 36.98,
+      "word": " get",
+      "probability": 0.99546
+    },
+    {
+      "start": 36.98,
+      "end": 37.26,
+      "word": " wrong,",
+      "probability": 0.40092
+    },
+    {
+      "start": 37.8,
+      "end": 37.86,
+      "word": " then",
+      "probability": 0.97325
+    },
+    {
+      "start": 37.86,
+      "end": 38.1,
+      "word": " replay",
+      "probability": 0.82818
+    },
+    {
+      "start": 38.1,
+      "end": 38.44,
+      "word": " it",
+      "probability": 0.82512
+    },
+    {
+      "start": 38.44,
+      "end": 38.62,
+      "word": " through",
+      "probability": 0.91566
+    },
+    {
+      "start": 38.62,
+      "end": 38.74,
+      "word": " a",
+      "probability": 0.98598
+    },
+    {
+      "start": 38.74,
+      "end": 38.98,
+      "word": " learning",
+      "probability": 0.97949
+    },
+    {
+      "start": 38.98,
+      "end": 39.3,
+      "word": " loop,",
+      "probability": 0.99767
+    },
+    {
+      "start": 39.6,
+      "end": 40.04,
+      "word": " practicing",
+      "probability": 0.77777
+    },
+    {
+      "start": 40.04,
+      "end": 40.48,
+      "word": " until",
+      "probability": 0.99395
+    },
+    {
+      "start": 40.48,
+      "end": 40.7,
+      "word": " the",
+      "probability": 0.88284
+    },
+    {
+      "start": 40.7,
+      "end": 40.96,
+      "word": " safe",
+      "probability": 0.95978
+    },
+    {
+      "start": 40.96,
+      "end": 41.2,
+      "word": " choice",
+      "probability": 0.9979
+    },
+    {
+      "start": 41.2,
+      "end": 41.62,
+      "word": " becomes",
+      "probability": 0.99627
+    },
+    {
+      "start": 41.62,
+      "end": 42.16,
+      "word": " instinct.",
+      "probability": 0.96567
+    },
+    {
+      "start": 42.9,
+      "end": 43.24,
+      "word": " Every",
+      "probability": 0.99257
+    },
+    {
+      "start": 43.24,
+      "end": 43.68,
+      "word": " scenario",
+      "probability": 0.9989
+    },
+    {
+      "start": 43.68,
+      "end": 44.18,
+      "word": " is",
+      "probability": 0.97175
+    },
+    {
+      "start": 44.18,
+      "end": 44.4,
+      "word": " validated",
+      "probability": 0.99614
+    },
+    {
+      "start": 44.4,
+      "end": 44.9,
+      "word": " by",
+      "probability": 0.99897
+    },
+    {
+      "start": 44.9,
+      "end": 45.18,
+      "word": " child",
+      "probability": 0.8875
+    },
+    {
+      "start": 45.18,
+      "end": 45.8,
+      "word": " psychologist",
+      "probability": 0.27928
+    },
+    {
+      "start": 45.8,
+      "end": 46.22,
+      "word": " and",
+      "probability": 0.96442
+    },
+    {
+      "start": 46.22,
+      "end": 46.84,
+      "word": " safeguarding",
+      "probability": 0.958
+    },
+    {
+      "start": 46.84,
+      "end": 47.06,
+      "word": " leads,",
+      "probability": 0.98181
+    },
+    {
+      "start": 47.62,
+      "end": 47.92,
+      "word": " trusted",
+      "probability": 0.98182
+    },
+    {
+      "start": 47.92,
+      "end": 48.36,
+      "word": " and",
+      "probability": 0.96604
+    },
+    {
+      "start": 48.36,
+      "end": 48.6,
+      "word": " made",
+      "probability": 0.99631
+    },
+    {
+      "start": 48.6,
+      "end": 48.88,
+      "word": " for",
+      "probability": 0.98717
+    },
+    {
+      "start": 48.88,
+      "end": 49.18,
+      "word": " children,",
+      "probability": 0.99866
+    },
+    {
+      "start": 49.68,
+      "end": 49.94,
+      "word": " and",
+      "probability": 0.96963
+    },
+    {
+      "start": 49.94,
+      "end": 50.26,
+      "word": " every",
+      "probability": 0.99674
+    },
+    {
+      "start": 50.26,
+      "end": 50.56,
+      "word": " child",
+      "probability": 0.99784
+    },
+    {
+      "start": 50.56,
+      "end": 50.78,
+      "word": " gets",
+      "probability": 0.93446
+    },
+    {
+      "start": 50.78,
+      "end": 50.92,
+      "word": " a",
+      "probability": 0.99088
+    },
+    {
+      "start": 50.92,
+      "end": 51.16,
+      "word": " confidential",
+      "probability": 0.99723
+    },
+    {
+      "start": 51.16,
+      "end": 51.82,
+      "word": " way",
+      "probability": 0.99477
+    },
+    {
+      "start": 51.82,
+      "end": 52.0,
+      "word": " to",
+      "probability": 0.99781
+    },
+    {
+      "start": 52.0,
+      "end": 52.2,
+      "word": " ask",
+      "probability": 0.9945
+    },
+    {
+      "start": 52.2,
+      "end": 52.52,
+      "word": " for",
+      "probability": 0.99757
+    },
+    {
+      "start": 52.52,
+      "end": 52.74,
+      "word": " help.",
+      "probability": 0.99888
+    },
+    {
+      "start": 53.3,
+      "end": 53.58,
+      "word": " Help",
+      "probability": 0.96156
+    },
+    {
+      "start": 53.58,
+      "end": 53.9,
+      "word": " me",
+      "probability": 0.90317
+    },
+    {
+      "start": 53.9,
+      "end": 54.26,
+      "word": " make",
+      "probability": 0.99542
+    },
+    {
+      "start": 54.26,
+      "end": 54.76,
+      "word": " safety",
+      "probability": 0.98838
+    },
+    {
+      "start": 54.76,
+      "end": 55.08,
+      "word": " a",
+      "probability": 0.97524
+    },
+    {
+      "start": 55.08,
+      "end": 55.42,
+      "word": " reflex,",
+      "probability": 0.99041
+    },
+    {
+      "start": 55.82,
+      "end": 55.88,
+      "word": " not",
+      "probability": 0.9948
+    },
+    {
+      "start": 55.88,
+      "end": 55.98,
+      "word": " a",
+      "probability": 0.98747
+    },
+    {
+      "start": 55.98,
+      "end": 56.22,
+      "word": " memory,",
+      "probability": 0.9996
+    },
+    {
+      "start": 56.64,
+      "end": 56.68,
+      "word": " well",
+      "probability": 0.40703
+    },
+    {
+      "start": 56.68,
+      "end": 56.9,
+      "word": " for",
+      "probability": 0.94952
+    },
+    {
+      "start": 56.9,
+      "end": 57.2,
+      "word": " safe",
+      "probability": 0.50248
+    },
+    {
+      "start": 57.2,
+      "end": 57.62,
+      "word": " story,",
+      "probability": 0.9931
+    },
+    {
+      "start": 57.62,
+      "end": 58.14,
+      "word": " for",
+      "probability": 0.898
+    },
+    {
+      "start": 58.14,
+      "end": 58.36,
+      "word": " every",
+      "probability": 0.99555
+    },
+    {
+      "start": 58.36,
+      "end": 58.7,
+      "word": " child",
+      "probability": 0.99446
+    },
+    {
+      "start": 58.7,
+      "end": 59.06,
+      "word": " deserves",
+      "probability": 0.98124
+    },
+    {
+      "start": 59.06,
+      "end": 59.48,
+      "word": " to",
+      "probability": 0.99714
+    },
+    {
+      "start": 59.48,
+      "end": 59.68,
+      "word": " be",
+      "probability": 0.99777
+    },
+    {
+      "start": 59.68,
+      "end": 60.02,
+      "word": " safe.",
+      "probability": 0.99319
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.32,
+      "text": " Over 20,000 primary and secondary schools in England must legally teach nearly 8 million children"
+    },
+    {
+      "start": 5.32,
+      "end": 11.8,
+      "text": " how to stay safe, yet most still rely on assemblies and worksheets delivered once forgotten by the"
+    },
+    {
+      "start": 11.8,
+      "end": 16.72,
+      "text": " afternoon. This fails those who need safety most, children with special educational needs"
+    },
+    {
+      "start": 16.72,
+      "end": 23.16,
+      "text": " and disabilities. Repaying for the cure when prevention is right there. Safe story changes that,"
+    },
+    {
+      "start": 23.42,
+      "end": 27.94,
+      "text": " it's an online platform that works in any school. Children step inside age appropriate"
+    },
+    {
+      "start": 27.94,
+      "end": 33.14,
+      "text": " create cinematic films, from a stranger offering a lift to a stranger messaging them online,"
+    },
+    {
+      "start": 33.78,
+      "end": 38.98,
+      "text": " they choose what to do, safely see what happens if they get wrong, then replay it through a learning"
+    },
+    {
+      "start": 38.98,
+      "end": 45.18,
+      "text": " loop, practicing until the safe choice becomes instinct. Every scenario is validated by child"
+    },
+    {
+      "start": 45.18,
+      "end": 50.78,
+      "text": " psychologist and safeguarding leads, trusted and made for children, and every child gets"
+    },
+    {
+      "start": 50.78,
+      "end": 56.9,
+      "text": " a confidential way to ask for help. Help me make safety a reflex, not a memory, well for"
+    },
+    {
+      "start": 56.9,
+      "end": 60.02,
+      "text": " safe story, for every child deserves to be safe."
+    }
+  ],
+  "created_at": "2026-12-07T13:30:42.001578+08:00"
+}

@@ -1,0 +1,244 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=ygv-_kx4AoQ",
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.64,
+      "end": 6.68,
+      "text": "this is a worm and these are worms that"
+    },
+    {
+      "start": 4.08,
+      "end": 9.12,
+      "text": "have been genetically edited to Glow how"
+    },
+    {
+      "start": 6.68,
+      "end": 12.799,
+      "text": "is this possible you ask through crisper"
+    },
+    {
+      "start": 9.12,
+      "end": 15.04,
+      "text": "cast 9 Gene editing crisper cast 9 is a"
+    },
+    {
+      "start": 12.799,
+      "end": 18.4,
+      "text": "powerful genome editing tool that allows"
+    },
+    {
+      "start": 15.04,
+      "end": 20.68,
+      "text": "precise modifications to DNA think of it"
+    },
+    {
+      "start": 18.4,
+      "end": 22.96,
+      "text": "as molecular scissors Guided by a GPS"
+    },
+    {
+      "start": 20.68,
+      "end": 24.4,
+      "text": "system enabling targeted cuts at"
+    },
+    {
+      "start": 22.96,
+      "end": 26.96,
+      "text": "specific genetic"
+    },
+    {
+      "start": 24.4,
+      "end": 28.32,
+      "text": "locations C Elegance is an excellent"
+    },
+    {
+      "start": 26.96,
+      "end": 30.48,
+      "text": "model organism due to its"
+    },
+    {
+      "start": 28.32,
+      "end": 31.92,
+      "text": "well-characterized genome and ease of"
+    },
+    {
+      "start": 30.48,
+      "end": 34.48,
+      "text": "genetic"
+    },
+    {
+      "start": 31.92,
+      "end": 36.44,
+      "text": "engineering we can use crisper cast 9 to"
+    },
+    {
+      "start": 34.48,
+      "end": 37.8,
+      "text": "add fluorescent markers to genes"
+    },
+    {
+      "start": 36.44,
+      "end": 40.0,
+      "text": "allowing us to observe protein"
+    },
+    {
+      "start": 37.8,
+      "end": 42.079,
+      "text": "expression in live worms to help us"
+    },
+    {
+      "start": 40.0,
+      "end": 44.96,
+      "text": "understand a Gene's biological"
+    },
+    {
+      "start": 42.079,
+      "end": 47.52,
+      "text": "role to achieve this we design a guide"
+    },
+    {
+      "start": 44.96,
+      "end": 49.48,
+      "text": "RNA that directs the castin enzyme to"
+    },
+    {
+      "start": 47.52,
+      "end": 51.96,
+      "text": "cut a specific location in the worm's"
+    },
+    {
+      "start": 49.48,
+      "end": 53.64,
+      "text": "genome we also design a homologous"
+    },
+    {
+      "start": 51.96,
+      "end": 56.399,
+      "text": "repair template containing a fluorescent"
+    },
+    {
+      "start": 53.64,
+      "end": 59.28,
+      "text": "protein like gfp embedded within the"
+    },
+    {
+      "start": 56.399,
+      "end": 61.16,
+      "text": "gene sequence these two components are"
+    },
+    {
+      "start": 59.28,
+      "end": 62.96,
+      "text": "injected into the worm's gonad where the"
+    },
+    {
+      "start": 61.16,
+      "end": 64.96,
+      "text": "worm's natural repair mechanisms"
+    },
+    {
+      "start": 62.96,
+      "end": 66.119,
+      "text": "incorporate the modified sequence into"
+    },
+    {
+      "start": 64.96,
+      "end": 69.04,
+      "text": "its gam"
+    },
+    {
+      "start": 66.119,
+      "end": 70.799,
+      "text": "genome this process generates transgenic"
+    },
+    {
+      "start": 69.04,
+      "end": 73.0,
+      "text": "embryos which are selected for using"
+    },
+    {
+      "start": 70.799,
+      "end": 74.36,
+      "text": "markers such as a roller phenotype and"
+    },
+    {
+      "start": 73.0,
+      "end": 77.04,
+      "text": "hygromycin"
+    },
+    {
+      "start": 74.36,
+      "end": 79.0,
+      "text": "resistance once these embos develop we"
+    },
+    {
+      "start": 77.04,
+      "end": 81.36,
+      "text": "can visualize the localized expression"
+    },
+    {
+      "start": 79.0,
+      "end": 84.119,
+      "text": "of our protein using fluorescent"
+    },
+    {
+      "start": 81.36,
+      "end": 86.24,
+      "text": "microscopy in the seren genenic lab I am"
+    },
+    {
+      "start": 84.119,
+      "end": 89.04,
+      "text": "using this process to endogenously tag"
+    },
+    {
+      "start": 86.24,
+      "end": 91.64,
+      "text": "the mca1 gene which encodes a calcium"
+    },
+    {
+      "start": 89.04,
+      "end": 94.96,
+      "text": "atpa essential for maintaining calcium"
+    },
+    {
+      "start": 91.64,
+      "end": 97.399,
+      "text": "ion homeostasis and activating cellular"
+    },
+    {
+      "start": 94.96,
+      "end": 99.88,
+      "text": "secretion this transgenic worm line will"
+    },
+    {
+      "start": 97.399,
+      "end": 101.96,
+      "text": "help us understand how mca1 regulates"
+    },
+    {
+      "start": 99.88,
+      "end": 104.96,
+      "text": "organism wide growth coordination under"
+    },
+    {
+      "start": 101.96,
+      "end": 104.96,
+      "text": "stress"
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=ygv-_kx4AoQ",
+  "caption_type": "自动字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:19.012906+08:00",
+  "source_page": "https://www.youtube.com/watch?v=ygv-_kx4AoQ",
+  "video_metadata": {
+    "title": "How is CRISPR Cas9 Used to Genetically Engineer C. elegans?",
+    "author": "oatmeal raisin",
+    "lengthSeconds": "106",
+    "videoId": "ygv-_kx4AoQ"
+  }
+}

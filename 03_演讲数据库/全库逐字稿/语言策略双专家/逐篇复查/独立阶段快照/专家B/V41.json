@@ -1,0 +1,39 @@
+{
+  "id": "V41",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we're paying for the cure when prevention is right there.",
+      "occurrence": 0,
+      "reason": "we可能泛指政策/学校群体，也可能纳入听众，不由社会论断自动判断。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "from a stranger offering the lift through a stranger messaging them online.",
+      "occurrence": 0,
+      "reason": "以搭车和网络陌生信息说明影片场景。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Help me make safety a reflex, not a memory.",
+      "occurrence": 0,
+      "reason": "请求帮助推广安全训练。",
+      "uncertain": false
+    }
+  ],
+  "notes": "Work for safe story疑vote for，未静默改字或硬加投票标签。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "修订观众指称：we可能泛指政策/学校群体，也可能纳入听众，不由社会论断自动判断。"
+    ],
+    "review_note": "重读全文；陌生人场景是安全课程实例，开头we社会支付共同体可含听众但不确定。"
+  }
+}

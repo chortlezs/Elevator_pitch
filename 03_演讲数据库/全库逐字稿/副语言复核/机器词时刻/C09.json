@@ -1,0 +1,766 @@
+{
+  "video_id": "C09",
+  "audio_sha256": "e4b11ca502ad7bb03a9880fda42b45e47d46e6706a33b1662a2e5c4cbedcba82",
+  "model": "base",
+  "language": "zh",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 1.04,
+      "end": 1.56,
+      "word": "嗨,",
+      "probability": 0.60408
+    },
+    {
+      "start": 1.8,
+      "end": 2.14,
+      "word": "我是",
+      "probability": 0.9663
+    },
+    {
+      "start": 2.14,
+      "end": 2.46,
+      "word": "S",
+      "probability": 0.21015
+    },
+    {
+      "start": 2.46,
+      "end": 2.58,
+      "word": "hal",
+      "probability": 0.02882
+    },
+    {
+      "start": 2.58,
+      "end": 2.66,
+      "word": "i",
+      "probability": 0.12602
+    },
+    {
+      "start": 2.66,
+      "end": 2.78,
+      "word": "A",
+      "probability": 0.01348
+    },
+    {
+      "start": 2.78,
+      "end": 2.88,
+      "word": "ping,",
+      "probability": 0.12689
+    },
+    {
+      "start": 3.1,
+      "end": 3.2,
+      "word": "來",
+      "probability": 0.7558
+    },
+    {
+      "start": 3.2,
+      "end": 3.38,
+      "word": "自",
+      "probability": 0.99217
+    },
+    {
+      "start": 3.38,
+      "end": 3.6,
+      "word": "印",
+      "probability": 0.81913
+    },
+    {
+      "start": 3.6,
+      "end": 3.68,
+      "word": "度",
+      "probability": 0.95858
+    },
+    {
+      "start": 3.68,
+      "end": 3.86,
+      "word": "泥",
+      "probability": 0.5645
+    },
+    {
+      "start": 3.86,
+      "end": 4.06,
+      "word": "西",
+      "probability": 0.65858
+    },
+    {
+      "start": 4.06,
+      "end": 4.3,
+      "word": "亞",
+      "probability": 0.95979
+    },
+    {
+      "start": 5.02,
+      "end": 5.5,
+      "word": "這",
+      "probability": 0.3205
+    },
+    {
+      "start": 5.5,
+      "end": 5.66,
+      "word": "對",
+      "probability": 0.80973
+    },
+    {
+      "start": 5.66,
+      "end": 6.08,
+      "word": "國",
+      "probability": 0.12111
+    },
+    {
+      "start": 6.08,
+      "end": 6.22,
+      "word": "理",
+      "probability": 0.19462
+    },
+    {
+      "start": 6.22,
+      "end": 6.38,
+      "word": "台",
+      "probability": 0.79341
+    },
+    {
+      "start": 6.38,
+      "end": 6.62,
+      "word": "中",
+      "probability": 0.98721
+    },
+    {
+      "start": 6.62,
+      "end": 6.84,
+      "word": "科",
+      "probability": 0.99927
+    },
+    {
+      "start": 6.84,
+      "end": 6.98,
+      "word": "技",
+      "probability": 0.96229
+    },
+    {
+      "start": 6.98,
+      "end": 7.16,
+      "word": "大",
+      "probability": 0.99793
+    },
+    {
+      "start": 7.16,
+      "end": 7.38,
+      "word": "學",
+      "probability": 0.999
+    },
+    {
+      "start": 7.38,
+      "end": 7.76,
+      "word": "應",
+      "probability": 0.13797
+    },
+    {
+      "start": 7.76,
+      "end": 7.92,
+      "word": "用",
+      "probability": 0.9881
+    },
+    {
+      "start": 7.92,
+      "end": 8.16,
+      "word": "這種",
+      "probability": 0.20102
+    },
+    {
+      "start": 8.16,
+      "end": 8.54,
+      "word": "氣",
+      "probability": 0.31647
+    },
+    {
+      "start": 10.36,
+      "end": 10.84,
+      "word": "我是",
+      "probability": 0.70142
+    },
+    {
+      "start": 10.84,
+      "end": 11.14,
+      "word": "個",
+      "probability": 0.96863
+    },
+    {
+      "start": 11.14,
+      "end": 11.54,
+      "word": "泰",
+      "probability": 0.56162
+    },
+    {
+      "start": 11.54,
+      "end": 11.72,
+      "word": "蘭",
+      "probability": 0.54875
+    },
+    {
+      "start": 11.72,
+      "end": 12.16,
+      "word": "火",
+      "probability": 0.67637
+    },
+    {
+      "start": 12.16,
+      "end": 12.38,
+      "word": "波",
+      "probability": 0.69525
+    },
+    {
+      "start": 12.38,
+      "end": 12.82,
+      "word": "西",
+      "probability": 0.18872
+    },
+    {
+      "start": 12.82,
+      "end": 13.0,
+      "word": "線",
+      "probability": 0.65299
+    },
+    {
+      "start": 13.0,
+      "end": 13.18,
+      "word": "等",
+      "probability": 0.48627
+    },
+    {
+      "start": 13.18,
+      "end": 13.68,
+      "word": "人",
+      "probability": 0.75701
+    },
+    {
+      "start": 13.68,
+      "end": 14.32,
+      "word": "我",
+      "probability": 0.13163
+    },
+    {
+      "start": 16.66,
+      "end": 16.94,
+      "word": "上",
+      "probability": 0.81324
+    },
+    {
+      "start": 16.94,
+      "end": 17.38,
+      "word": "雨",
+      "probability": 0.27718
+    },
+    {
+      "start": 18.28,
+      "end": 18.76,
+      "word": "會",
+      "probability": 0.87378
+    },
+    {
+      "start": 18.76,
+      "end": 18.98,
+      "word": "整",
+      "probability": 0.69006
+    },
+    {
+      "start": 18.98,
+      "end": 19.18,
+      "word": "自",
+      "probability": 0.52279
+    },
+    {
+      "start": 19.18,
+      "end": 19.72,
+      "word": "去",
+      "probability": 0.84388
+    },
+    {
+      "start": 20.38,
+      "end": 20.64,
+      "word": "W",
+      "probability": 0.01696
+    },
+    {
+      "start": 20.64,
+      "end": 20.78,
+      "word": "er",
+      "probability": 0.10097
+    },
+    {
+      "start": 21.68,
+      "end": 22.16,
+      "word": "T",
+      "probability": 0.02459
+    },
+    {
+      "start": 22.16,
+      "end": 22.32,
+      "word": "or",
+      "probability": 0.40912
+    },
+    {
+      "start": 22.32,
+      "end": 22.56,
+      "word": "po",
+      "probability": 0.49442
+    },
+    {
+      "start": 22.56,
+      "end": 23.1,
+      "word": "id",
+      "probability": 0.23739
+    },
+    {
+      "start": 23.7,
+      "end": 24.18,
+      "word": "影片",
+      "probability": 0.71803
+    },
+    {
+      "start": 24.18,
+      "end": 24.52,
+      "word": "簡",
+      "probability": 0.21102
+    },
+    {
+      "start": 24.52,
+      "end": 24.76,
+      "word": "直",
+      "probability": 0.20523
+    },
+    {
+      "start": 25.24,
+      "end": 25.48,
+      "word": "可",
+      "probability": 0.32565
+    },
+    {
+      "start": 28.36,
+      "end": 28.54,
+      "word": "供",
+      "probability": 0.73544
+    },
+    {
+      "start": 28.54,
+      "end": 28.9,
+      "word": "UI",
+      "probability": 0.28675
+    },
+    {
+      "start": 32.07,
+      "end": 32.55,
+      "word": "另外",
+      "probability": 0.73962
+    },
+    {
+      "start": 32.55,
+      "end": 32.87,
+      "word": "我也",
+      "probability": 0.56372
+    },
+    {
+      "start": 32.87,
+      "end": 33.15,
+      "word": "參",
+      "probability": 0.99191
+    },
+    {
+      "start": 33.15,
+      "end": 33.37,
+      "word": "加",
+      "probability": 0.99666
+    },
+    {
+      "start": 33.37,
+      "end": 33.85,
+      "word": "很多",
+      "probability": 0.99271
+    },
+    {
+      "start": 33.85,
+      "end": 34.13,
+      "word": "資",
+      "probability": 0.2055
+    },
+    {
+      "start": 34.13,
+      "end": 34.23,
+      "word": "本",
+      "probability": 0.82908
+    },
+    {
+      "start": 34.23,
+      "end": 34.47,
+      "word": "活",
+      "probability": 0.87871
+    },
+    {
+      "start": 34.47,
+      "end": 34.75,
+      "word": "動",
+      "probability": 0.9997
+    },
+    {
+      "start": 34.75,
+      "end": 35.59,
+      "word": "如",
+      "probability": 0.05488
+    },
+    {
+      "start": 35.59,
+      "end": 36.25,
+      "word": "金",
+      "probability": 0.49251
+    },
+    {
+      "start": 36.25,
+      "end": 36.57,
+      "word": "山、",
+      "probability": 0.98131
+    },
+    {
+      "start": 37.17,
+      "end": 37.27,
+      "word": "金",
+      "probability": 0.96039
+    },
+    {
+      "start": 37.27,
+      "end": 37.57,
+      "word": "灘、",
+      "probability": 0.64272
+    },
+    {
+      "start": 38.21,
+      "end": 38.37,
+      "word": "金",
+      "probability": 0.99711
+    },
+    {
+      "start": 38.37,
+      "end": 38.67,
+      "word": "河、",
+      "probability": 0.98071
+    },
+    {
+      "start": 39.31,
+      "end": 39.41,
+      "word": "光",
+      "probability": 0.55334
+    },
+    {
+      "start": 39.41,
+      "end": 39.59,
+      "word": "海",
+      "probability": 0.23431
+    },
+    {
+      "start": 39.59,
+      "end": 39.77,
+      "word": "枪",
+      "probability": 0.35787
+    },
+    {
+      "start": 39.77,
+      "end": 39.97,
+      "word": "圆",
+      "probability": 0.41106
+    },
+    {
+      "start": 39.97,
+      "end": 40.55,
+      "word": "一起",
+      "probability": 0.59625
+    },
+    {
+      "start": 40.55,
+      "end": 40.89,
+      "word": "躲",
+      "probability": 0.5393
+    },
+    {
+      "start": 40.89,
+      "end": 41.07,
+      "word": "进",
+      "probability": 0.80388
+    },
+    {
+      "start": 41.07,
+      "end": 41.35,
+      "word": "班",
+      "probability": 0.88387
+    },
+    {
+      "start": 42.53,
+      "end": 43.01,
+      "word": "参",
+      "probability": 0.74826
+    },
+    {
+      "start": 43.01,
+      "end": 43.19,
+      "word": "加",
+      "probability": 0.99659
+    },
+    {
+      "start": 43.19,
+      "end": 43.43,
+      "word": "志",
+      "probability": 0.2393
+    },
+    {
+      "start": 43.43,
+      "end": 43.61,
+      "word": "工",
+      "probability": 0.55664
+    },
+    {
+      "start": 43.61,
+      "end": 43.87,
+      "word": "能",
+      "probability": 0.91158
+    },
+    {
+      "start": 43.87,
+      "end": 44.03,
+      "word": "让",
+      "probability": 0.98044
+    },
+    {
+      "start": 44.03,
+      "end": 44.21,
+      "word": "我",
+      "probability": 0.99662
+    },
+    {
+      "start": 44.21,
+      "end": 44.37,
+      "word": "体",
+      "probability": 0.41348
+    },
+    {
+      "start": 44.37,
+      "end": 44.53,
+      "word": "味",
+      "probability": 0.42626
+    },
+    {
+      "start": 44.53,
+      "end": 44.77,
+      "word": "到",
+      "probability": 0.63162
+    },
+    {
+      "start": 44.77,
+      "end": 45.09,
+      "word": "付",
+      "probability": 0.9381
+    },
+    {
+      "start": 45.09,
+      "end": 45.33,
+      "word": "出",
+      "probability": 0.99883
+    },
+    {
+      "start": 45.33,
+      "end": 45.59,
+      "word": "最",
+      "probability": 0.11453
+    },
+    {
+      "start": 45.59,
+      "end": 45.83,
+      "word": "重",
+      "probability": 0.29741
+    },
+    {
+      "start": 45.83,
+      "end": 46.01,
+      "word": "幸",
+      "probability": 0.59408
+    },
+    {
+      "start": 46.01,
+      "end": 46.51,
+      "word": "福",
+      "probability": 0.99892
+    },
+    {
+      "start": 49.36,
+      "end": 49.74,
+      "word": "接",
+      "probability": 0.49687
+    },
+    {
+      "start": 49.74,
+      "end": 49.96,
+      "word": "下",
+      "probability": 0.98894
+    },
+    {
+      "start": 49.96,
+      "end": 50.12,
+      "word": "来",
+      "probability": 0.99984
+    },
+    {
+      "start": 50.12,
+      "end": 50.36,
+      "word": "做",
+      "probability": 0.94241
+    },
+    {
+      "start": 50.36,
+      "end": 50.66,
+      "word": "我的",
+      "probability": 0.99048
+    },
+    {
+      "start": 50.66,
+      "end": 50.84,
+      "word": "讲",
+      "probability": 0.57793
+    },
+    {
+      "start": 50.84,
+      "end": 51.14,
+      "word": "庄",
+      "probability": 0.47192
+    },
+    {
+      "start": 51.14,
+      "end": 51.54,
+      "word": "及",
+      "probability": 0.2388
+    },
+    {
+      "start": 51.54,
+      "end": 51.74,
+      "word": "正",
+      "probability": 0.54552
+    },
+    {
+      "start": 51.74,
+      "end": 52.18,
+      "word": "书、",
+      "probability": 0.71925
+    },
+    {
+      "start": 52.56,
+      "end": 53.0,
+      "word": "说",
+      "probability": 0.63928
+    },
+    {
+      "start": 65.44,
+      "end": 65.62,
+      "word": "的",
+      "probability": 0.76381
+    },
+    {
+      "start": 65.62,
+      "end": 65.82,
+      "word": "自",
+      "probability": 0.90735
+    },
+    {
+      "start": 65.82,
+      "end": 65.94,
+      "word": "我",
+      "probability": 0.9848
+    },
+    {
+      "start": 65.94,
+      "end": 66.12,
+      "word": "介",
+      "probability": 0.95577
+    },
+    {
+      "start": 66.12,
+      "end": 66.32,
+      "word": "绍",
+      "probability": 0.99306
+    },
+    {
+      "start": 66.32,
+      "end": 66.94,
+      "word": "谢谢",
+      "probability": 0.74
+    }
+  ],
+  "segments": [
+    {
+      "start": 1.04,
+      "end": 4.3,
+      "text": "嗨,我是SenthaliAping,來自印度泥西亞"
+    },
+    {
+      "start": 5.02,
+      "end": 8.54,
+      "text": "這對國理台中科技大學應用這種氣"
+    },
+    {
+      "start": 10.36,
+      "end": 13.68,
+      "text": "我是個泰蘭火波西線等人"
+    },
+    {
+      "start": 13.68,
+      "end": 17.38,
+      "text": "我上雨"
+    },
+    {
+      "start": 18.28,
+      "end": 19.72,
+      "text": "會整自去"
+    },
+    {
+      "start": 20.38,
+      "end": 20.78,
+      "text": "Wer"
+    },
+    {
+      "start": 21.68,
+      "end": 23.1,
+      "text": "Torpoid"
+    },
+    {
+      "start": 23.7,
+      "end": 24.76,
+      "text": "影片簡直"
+    },
+    {
+      "start": 25.24,
+      "end": 28.9,
+      "text": "可供UI"
+    },
+    {
+      "start": 32.07,
+      "end": 34.75,
+      "text": "另外我也參加很多資本活動"
+    },
+    {
+      "start": 34.75,
+      "end": 41.35,
+      "text": "如金山、金灘、金河、光海枪圆一起躲进班"
+    },
+    {
+      "start": 42.53,
+      "end": 46.51,
+      "text": "参加志工能让我体味到付出最重幸福"
+    },
+    {
+      "start": 49.36,
+      "end": 66.32,
+      "text": "接下来做我的讲庄及正书、说的自我介绍"
+    },
+    {
+      "start": 66.32,
+      "end": 66.94,
+      "text": "谢谢"
+    }
+  ],
+  "created_at": "2026-12-07T13:27:08.158575+08:00"
+}

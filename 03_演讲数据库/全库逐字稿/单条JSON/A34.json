@@ -1,0 +1,349 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=3gOj0-Px5Iw",
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.079,
+      "end": 5.399,
+      "text": "how important was guilt to the ancient"
+    },
+    {
+      "start": 3.0,
+      "end": 7.72,
+      "text": "Roman Empire and how has it changed over"
+    },
+    {
+      "start": 5.399,
+      "end": 9.32,
+      "text": "time while we don't have time machines"
+    },
+    {
+      "start": 7.72,
+      "end": 11.799,
+      "text": "that can take us back to these ancient"
+    },
+    {
+      "start": 9.32,
+      "end": 13.719,
+      "text": "societies what we do have is their text"
+    },
+    {
+      "start": 11.799,
+      "end": 15.24,
+      "text": "at the quantitative criticism lab we"
+    },
+    {
+      "start": 13.719,
+      "end": 16.96,
+      "text": "seek to explore questions about"
+    },
+    {
+      "start": 15.24,
+      "end": 18.76,
+      "text": "historical society psychological"
+    },
+    {
+      "start": 16.96,
+      "end": 20.48,
+      "text": "perspectives by analyzing their text"
+    },
+    {
+      "start": 18.76,
+      "end": 22.039,
+      "text": "through computational methods in"
+    },
+    {
+      "start": 20.48,
+      "end": 23.199,
+      "text": "particular we're interested in"
+    },
+    {
+      "start": 22.039,
+      "end": 24.519,
+      "text": "understanding the importance and"
+    },
+    {
+      "start": 23.199,
+      "end": 27.119,
+      "text": "evolution of constructs like"
+    },
+    {
+      "start": 24.519,
+      "end": 29.32,
+      "text": "individuality religiosity guilt and"
+    },
+    {
+      "start": 27.119,
+      "end": 31.0,
+      "text": "shame in ancient Latin Societies in the"
+    },
+    {
+      "start": 29.32,
+      "end": 32.88,
+      "text": "modern day we often ask people to fill"
+    },
+    {
+      "start": 31.0,
+      "end": 34.32,
+      "text": "out psychological questionnaires to"
+    },
+    {
+      "start": 32.88,
+      "end": 35.76,
+      "text": "understand human behavior you might have"
+    },
+    {
+      "start": 34.32,
+      "end": 37.76,
+      "text": "seen something like this if you've taken"
+    },
+    {
+      "start": 35.76,
+      "end": 39.2,
+      "text": "a personality type test or maybe even as"
+    },
+    {
+      "start": 37.76,
+      "end": 41.079,
+      "text": "part of a work interview recent"
+    },
+    {
+      "start": 39.2,
+      "end": 42.84,
+      "text": "literature outlines how to utilize these"
+    },
+    {
+      "start": 41.079,
+      "end": 44.16,
+      "text": "same questionnaires to understand"
+    },
+    {
+      "start": 42.84,
+      "end": 46.559,
+      "text": "someone's psychology through their"
+    },
+    {
+      "start": 44.16,
+      "end": 48.28,
+      "text": "written text using a metric called CCR"
+    },
+    {
+      "start": 46.559,
+      "end": 50.0,
+      "text": "this involves calculating the similarity"
+    },
+    {
+      "start": 48.28,
+      "end": 52.079,
+      "text": "between a text and a questionnaire"
+    },
+    {
+      "start": 50.0,
+      "end": 54.16,
+      "text": "question to understand the relevance of"
+    },
+    {
+      "start": 52.079,
+      "end": 55.92,
+      "text": "the text to a certain construct using"
+    },
+    {
+      "start": 54.16,
+      "end": 57.719,
+      "text": "established natural language processing"
+    },
+    {
+      "start": 55.92,
+      "end": 59.199,
+      "text": "techniques this is really useful because"
+    },
+    {
+      "start": 57.719,
+      "end": 61.079,
+      "text": "it allows us to understand social"
+    },
+    {
+      "start": 59.199,
+      "end": 63.039,
+      "text": "perspectives from free form content like"
+    },
+    {
+      "start": 61.079,
+      "end": 64.28,
+      "text": "social media and essays rather than"
+    },
+    {
+      "start": 63.039,
+      "end": 66.159,
+      "text": "having to ask people to fill out a"
+    },
+    {
+      "start": 64.28,
+      "end": 68.0,
+      "text": "survey it's even more useful to"
+    },
+    {
+      "start": 66.159,
+      "end": 69.32,
+      "text": "understand historical societies who we"
+    },
+    {
+      "start": 68.0,
+      "end": 70.6,
+      "text": "can't bring back to life to ask"
+    },
+    {
+      "start": 69.32,
+      "end": 72.32,
+      "text": "questions to however since we're"
+    },
+    {
+      "start": 70.6,
+      "end": 74.2,
+      "text": "analyzing texts from large novels"
+    },
+    {
+      "start": 72.32,
+      "end": 76.24,
+      "text": "written in Latin we need to accommodate"
+    },
+    {
+      "start": 74.2,
+      "end": 78.2,
+      "text": "for the linguistic and style differences"
+    },
+    {
+      "start": 76.24,
+      "end": 79.439,
+      "text": "between our text and psychological"
+    },
+    {
+      "start": 78.2,
+      "end": 81.36,
+      "text": "questionnaires that are written in"
+    },
+    {
+      "start": 79.439,
+      "end": 82.92,
+      "text": "Modern English we do this by replacing"
+    },
+    {
+      "start": 81.36,
+      "end": 84.68,
+      "text": "questionnaires with something more"
+    },
+    {
+      "start": 82.92,
+      "end": 87.04,
+      "text": "representative of what we might see in"
+    },
+    {
+      "start": 84.68,
+      "end": 89.079,
+      "text": "our ladin Corpus I work on creating a"
+    },
+    {
+      "start": 87.04,
+      "end": 91.4,
+      "text": "sentence retrieval system that utilizes"
+    },
+    {
+      "start": 89.079,
+      "end": 92.88,
+      "text": "llms to automatically find sentences in"
+    },
+    {
+      "start": 91.4,
+      "end": 94.479,
+      "text": "the Corpus that we can replace"
+    },
+    {
+      "start": 92.88,
+      "end": 96.0,
+      "text": "questionnaire questions with this has"
+    },
+    {
+      "start": 94.479,
+      "end": 97.36,
+      "text": "involved Advanced computational"
+    },
+    {
+      "start": 96.0,
+      "end": 98.88,
+      "text": "Techniques like fine-tuning with"
+    },
+    {
+      "start": 97.36,
+      "end": 101.119,
+      "text": "contrast of learning hierarchical"
+    },
+    {
+      "start": 98.88,
+      "end": 103.0,
+      "text": "retrieval and optimizing code for attack"
+    },
+    {
+      "start": 101.119,
+      "end": 104.84,
+      "text": "supercomputers this project is an"
+    },
+    {
+      "start": 103.0,
+      "end": 106.84,
+      "text": "important step in understanding ancient"
+    },
+    {
+      "start": 104.84,
+      "end": 108.439,
+      "text": "classical societies through numbers"
+    },
+    {
+      "start": 106.84,
+      "end": 110.28,
+      "text": "combining this information with major"
+    },
+    {
+      "start": 108.439,
+      "end": 112.119,
+      "text": "historical events we can uncover new"
+    },
+    {
+      "start": 110.28,
+      "end": 114.32,
+      "text": "insights in historical psychology"
+    },
+    {
+      "start": 112.119,
+      "end": 116.0,
+      "text": "furthermore this adaptation of CCR"
+    },
+    {
+      "start": 114.32,
+      "end": 118.32,
+      "text": "demonstrates a valuable pipeline to"
+    },
+    {
+      "start": 116.0,
+      "end": 121.759,
+      "text": "analyzing texts across languages and"
+    },
+    {
+      "start": 118.32,
+      "end": 121.759,
+      "text": "across time periods"
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=3gOj0-Px5Iw",
+  "caption_type": "自动字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:15.951313+08:00",
+  "source_page": "https://www.youtube.com/watch?v=3gOj0-Px5Iw",
+  "video_metadata": {
+    "title": "Ancient Wisdom: Uncovering the Psychology of Past Societies through Text",
+    "author": "Bumpy Goat",
+    "lengthSeconds": "120",
+    "videoId": "3gOj0-Px5Iw"
+  }
+}

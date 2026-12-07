@@ -1,0 +1,159 @@
+{
+  "id": "A46",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Right now we are making and as well as running some of the most power-hungry machines that the humanity has ever seen",
+      "occurrence": 0,
+      "reason": "we将电力社会处境共享。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "some of the most power-hungry machines that the humanity has ever seen, AI data centers and the cloud.",
+      "occurrence": 0,
+      "reason": "以AI中心与云说明高耗电机器。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "You might have different views on AI.",
+      "occurrence": 0,
+      "reason": "you承认听众看法。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "附带评论",
+      "quote": "I love it personally.",
+      "occurrence": 0,
+      "reason": "短暂插入个人喜好，主要与听众建立关系而非推进技术解释。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "You might be surprised that 15% of the energy that's used in this It's just wasted transferring the electricity around the grid.",
+      "occurrence": 0,
+      "reason": "you直接指听众反应。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "That's equivalent to around six million households electricity needs",
+      "occurrence": 0,
+      "reason": "把浪费能量换算成家庭电力需求。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "Because making it is similar to making a cake. This looks like a badly burnt cake. It looks pretty under UV, but yeah. So it is made in a graphite oven. Imagine you are making a cake, which is sealed, and you use $10,000 of raw material, and then you open up and found out, OK, it got burnt or it got cracked. That's what happens in silicon carbide processes.",
+      "occurrence": 0,
+      "reason": "将封闭晶体生长过程与高成本烘焙失败完整对应，按同一延展类比事件记录。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Imagine you are making a cake, which is sealed",
+      "occurrence": 0,
+      "reason": "要求听众想象蛋糕制作。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you are making a cake, which is sealed, and you use $10,000 of raw material",
+      "occurrence": 0,
+      "reason": "you将听众代入制作者。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you open up and found out, OK, it got burnt or it got cracked.",
+      "occurrence": 0,
+      "reason": "you继续听众情境。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "secret ingredients that are used, like the porous sulfide plate or serum oxide pinch.",
+      "occurrence": 0,
+      "reason": "列举生长添加剂，名词错识待校。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "It's like uses kind of a salt that's used in the processes.",
+      "occurrence": 0,
+      "reason": "以盐说明添加剂角色，语句残缺。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "instead of making this huge cake, I go small like make a muffin in a small scale oven as well as a small scale crucible.",
+      "occurrence": 0,
+      "reason": "用小松饼解释缩小实验尺度。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "this recipe, it's like a grandmas recipe. It's been there since the 1950s, 60s.",
+      "occurrence": 0,
+      "reason": "用祖传配方说明工艺沿用已久。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "different fields, like electric vehicles, AI",
+      "occurrence": 0,
+      "reason": "列举晶体应用领域。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you for listening.",
+      "occurrence": 0,
+      "reason": "you致谢。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "附带评论",
+      "quote": "It looks pretty under UV, but yeah.",
+      "occurrence": 0,
+      "reason": "暂插对样品外观的轻松评价。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "修订附带评论：短暂插入个人喜好，主要与听众建立关系而非推进技术解释。"
+    ],
+    "review_note": "重读全文；蛋糕小蛋糕类比按不同解释步骤保留，祖母配方比喻与工艺传承有阐释联系；原料和salt不确定不消除。"
+  },
+  "cross_review": {
+    "note": "重读全文；蛋糕小蛋糕类比按不同解释步骤保留，祖母配方比喻与工艺传承有阐释联系；原料和salt不确定不消除。 交叉查看A本稿全部意见后，按原文调整了3项范围/功能/不确定说明。 当前保留举例、指令、类比、观众指称、重述、附带评论；2处仍待确认。",
+    "changes": [
+      "交叉撤下类比：与后续完整烘焙场景为同一解释事件，合并避免重复。",
+      "交叉修订类比：将封闭晶体生长过程与高成本烘焙失败完整对应，按同一延展类比事件记录。",
+      "交叉增补附带评论：暂插对样品外观的轻松评价。"
+    ]
+  }
+}

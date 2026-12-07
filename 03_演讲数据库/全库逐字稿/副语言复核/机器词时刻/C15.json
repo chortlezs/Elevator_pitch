@@ -1,0 +1,1348 @@
+{
+  "video_id": "C15",
+  "audio_sha256": "6838d6c0274943b14701735c71069db6f9281cbc48c0e7f8e5c816f47fa584dd",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.2,
+      "word": " When",
+      "probability": 0.10132
+    },
+    {
+      "start": 0.2,
+      "end": 0.44,
+      "word": " you're",
+      "probability": 0.81686
+    },
+    {
+      "start": 0.44,
+      "end": 0.68,
+      "word": " ready.",
+      "probability": 0.98847
+    },
+    {
+      "start": 0.98,
+      "end": 1.2,
+      "word": " Okay.",
+      "probability": 0.55534
+    },
+    {
+      "start": 6.18,
+      "end": 6.52,
+      "word": " Good.",
+      "probability": 0.58179
+    },
+    {
+      "start": 9.2,
+      "end": 9.84,
+      "word": " Hi,",
+      "probability": 0.45382
+    },
+    {
+      "start": 19.29,
+      "end": 19.53,
+      "word": " I'm",
+      "probability": 0.99641
+    },
+    {
+      "start": 19.53,
+      "end": 19.69,
+      "word": " Holly",
+      "probability": 0.97128
+    },
+    {
+      "start": 19.69,
+      "end": 19.97,
+      "word": " Chapman,",
+      "probability": 0.98199
+    },
+    {
+      "start": 20.51,
+      "end": 20.73,
+      "word": " a",
+      "probability": 0.98807
+    },
+    {
+      "start": 20.73,
+      "end": 21.23,
+      "word": " translational",
+      "probability": 0.86366
+    },
+    {
+      "start": 21.23,
+      "end": 21.75,
+      "word": " scientist",
+      "probability": 0.99092
+    },
+    {
+      "start": 21.75,
+      "end": 22.03,
+      "word": " at",
+      "probability": 0.98726
+    },
+    {
+      "start": 22.03,
+      "end": 22.59,
+      "word": " UTMB.",
+      "probability": 0.89767
+    },
+    {
+      "start": 23.53,
+      "end": 23.57,
+      "word": " And",
+      "probability": 0.9177
+    },
+    {
+      "start": 23.57,
+      "end": 23.83,
+      "word": " I",
+      "probability": 0.99205
+    },
+    {
+      "start": 23.83,
+      "end": 24.17,
+      "word": " specialize",
+      "probability": 0.99121
+    },
+    {
+      "start": 24.17,
+      "end": 24.97,
+      "word": " in",
+      "probability": 0.99797
+    },
+    {
+      "start": 24.97,
+      "end": 27.07,
+      "word": " brain",
+      "probability": 0.7962
+    },
+    {
+      "start": 27.07,
+      "end": 27.37,
+      "word": " and",
+      "probability": 0.99699
+    },
+    {
+      "start": 27.37,
+      "end": 27.75,
+      "word": " behavioral",
+      "probability": 0.97412
+    },
+    {
+      "start": 27.75,
+      "end": 28.95,
+      "word": " risk",
+      "probability": 0.99158
+    },
+    {
+      "start": 28.95,
+      "end": 29.29,
+      "word": " factors",
+      "probability": 0.99663
+    },
+    {
+      "start": 29.29,
+      "end": 29.55,
+      "word": " for",
+      "probability": 0.98998
+    },
+    {
+      "start": 29.55,
+      "end": 29.79,
+      "word": " addiction",
+      "probability": 0.99872
+    },
+    {
+      "start": 29.79,
+      "end": 31.59,
+      "word": " outside",
+      "probability": 0.4553
+    },
+    {
+      "start": 31.59,
+      "end": 31.87,
+      "word": " of",
+      "probability": 0.97762
+    },
+    {
+      "start": 31.87,
+      "end": 31.95,
+      "word": " the",
+      "probability": 0.99818
+    },
+    {
+      "start": 31.95,
+      "end": 32.19,
+      "word": " lab.",
+      "probability": 0.99279
+    },
+    {
+      "start": 32.19,
+      "end": 33.23,
+      "word": " I",
+      "probability": 0.46741
+    },
+    {
+      "start": 33.23,
+      "end": 33.79,
+      "word": " am",
+      "probability": 0.8596
+    },
+    {
+      "start": 33.79,
+      "end": 34.31,
+      "word": " trying",
+      "probability": 0.98572
+    },
+    {
+      "start": 34.31,
+      "end": 34.51,
+      "word": " to",
+      "probability": 0.99873
+    },
+    {
+      "start": 34.51,
+      "end": 34.75,
+      "word": " bridge",
+      "probability": 0.99261
+    },
+    {
+      "start": 34.75,
+      "end": 35.11,
+      "word": " both",
+      "probability": 0.99386
+    },
+    {
+      "start": 35.11,
+      "end": 35.47,
+      "word": " science",
+      "probability": 0.94509
+    },
+    {
+      "start": 35.47,
+      "end": 35.73,
+      "word": " and",
+      "probability": 0.99634
+    },
+    {
+      "start": 35.73,
+      "end": 36.05,
+      "word": " society",
+      "probability": 0.99585
+    },
+    {
+      "start": 36.05,
+      "end": 36.43,
+      "word": " by",
+      "probability": 0.97507
+    },
+    {
+      "start": 36.43,
+      "end": 36.83,
+      "word": " mentoring",
+      "probability": 0.9994
+    },
+    {
+      "start": 36.83,
+      "end": 37.05,
+      "word": " future",
+      "probability": 0.98346
+    },
+    {
+      "start": 37.05,
+      "end": 37.41,
+      "word": " steam",
+      "probability": 0.44522
+    },
+    {
+      "start": 37.41,
+      "end": 37.69,
+      "word": " leaders",
+      "probability": 0.99713
+    },
+    {
+      "start": 37.69,
+      "end": 38.43,
+      "word": " as",
+      "probability": 0.65423
+    },
+    {
+      "start": 38.43,
+      "end": 38.69,
+      "word": " well",
+      "probability": 0.99872
+    },
+    {
+      "start": 38.69,
+      "end": 39.39,
+      "word": " as",
+      "probability": 0.99849
+    },
+    {
+      "start": 39.39,
+      "end": 40.15,
+      "word": " leading",
+      "probability": 0.81413
+    },
+    {
+      "start": 40.15,
+      "end": 40.67,
+      "word": " a",
+      "probability": 0.99309
+    },
+    {
+      "start": 40.67,
+      "end": 41.11,
+      "word": " community",
+      "probability": 0.9897
+    },
+    {
+      "start": 41.11,
+      "end": 41.51,
+      "word": "-driven",
+      "probability": 0.73638
+    },
+    {
+      "start": 41.51,
+      "end": 41.81,
+      "word": " effort",
+      "probability": 0.99969
+    },
+    {
+      "start": 41.81,
+      "end": 42.45,
+      "word": " for",
+      "probability": 0.99799
+    },
+    {
+      "start": 42.45,
+      "end": 42.83,
+      "word": " harm",
+      "probability": 0.98585
+    },
+    {
+      "start": 42.83,
+      "end": 43.11,
+      "word": " reduction.",
+      "probability": 0.99859
+    },
+    {
+      "start": 43.89,
+      "end": 44.13,
+      "word": " So",
+      "probability": 0.92888
+    },
+    {
+      "start": 44.13,
+      "end": 44.33,
+      "word": " during",
+      "probability": 0.86819
+    },
+    {
+      "start": 44.33,
+      "end": 44.49,
+      "word": " my",
+      "probability": 0.99574
+    },
+    {
+      "start": 44.49,
+      "end": 44.65,
+      "word": " graduate",
+      "probability": 0.99582
+    },
+    {
+      "start": 44.65,
+      "end": 45.25,
+      "word": " studies,",
+      "probability": 0.99704
+    },
+    {
+      "start": 45.61,
+      "end": 45.77,
+      "word": " I",
+      "probability": 0.99518
+    },
+    {
+      "start": 45.77,
+      "end": 45.93,
+      "word": " co",
+      "probability": 0.98761
+    },
+    {
+      "start": 45.93,
+      "end": 46.15,
+      "word": "-founded",
+      "probability": 0.97639
+    },
+    {
+      "start": 46.15,
+      "end": 46.45,
+      "word": " Core,",
+      "probability": 0.38987
+    },
+    {
+      "start": 46.79,
+      "end": 46.87,
+      "word": " which",
+      "probability": 0.99737
+    },
+    {
+      "start": 46.87,
+      "end": 46.97,
+      "word": " is",
+      "probability": 0.99854
+    },
+    {
+      "start": 46.97,
+      "end": 47.07,
+      "word": " an",
+      "probability": 0.99749
+    },
+    {
+      "start": 47.07,
+      "end": 47.57,
+      "word": " organization",
+      "probability": 0.99534
+    },
+    {
+      "start": 48.11,
+      "end": 48.93,
+      "word": " that's",
+      "probability": 0.6452
+    },
+    {
+      "start": 48.93,
+      "end": 49.47,
+      "word": " trained",
+      "probability": 0.949
+    },
+    {
+      "start": 49.47,
+      "end": 49.79,
+      "word": " communities",
+      "probability": 0.99379
+    },
+    {
+      "start": 49.79,
+      "end": 50.25,
+      "word": " to",
+      "probability": 0.98911
+    },
+    {
+      "start": 50.25,
+      "end": 50.33,
+      "word": " be",
+      "probability": 0.99808
+    },
+    {
+      "start": 50.33,
+      "end": 50.47,
+      "word": " able",
+      "probability": 0.9997
+    },
+    {
+      "start": 50.47,
+      "end": 50.61,
+      "word": " to",
+      "probability": 0.9995
+    },
+    {
+      "start": 50.61,
+      "end": 51.11,
+      "word": " recognize",
+      "probability": 0.99608
+    },
+    {
+      "start": 51.11,
+      "end": 52.05,
+      "word": " and",
+      "probability": 0.95277
+    },
+    {
+      "start": 55.43,
+      "end": 56.15,
+      "word": " recognize",
+      "probability": 0.98671
+    },
+    {
+      "start": 56.15,
+      "end": 56.87,
+      "word": " and",
+      "probability": 0.99513
+    },
+    {
+      "start": 56.87,
+      "end": 57.31,
+      "word": " reverse",
+      "probability": 0.99452
+    },
+    {
+      "start": 57.31,
+      "end": 57.71,
+      "word": " opioid",
+      "probability": 0.90833
+    },
+    {
+      "start": 57.71,
+      "end": 58.23,
+      "word": " overdoses.",
+      "probability": 0.99833
+    },
+    {
+      "start": 62.63,
+      "end": 63.23,
+      "word": " Co",
+      "probability": 0.01973
+    },
+    {
+      "start": 63.23,
+      "end": 63.59,
+      "word": "-founding",
+      "probability": 0.9466
+    },
+    {
+      "start": 63.59,
+      "end": 63.75,
+      "word": " this",
+      "probability": 0.93476
+    },
+    {
+      "start": 63.75,
+      "end": 66.23,
+      "word": " effort",
+      "probability": 0.90839
+    },
+    {
+      "start": 66.23,
+      "end": 66.75,
+      "word": " has",
+      "probability": 0.97125
+    },
+    {
+      "start": 66.75,
+      "end": 66.99,
+      "word": " allowed",
+      "probability": 0.9905
+    },
+    {
+      "start": 66.99,
+      "end": 67.17,
+      "word": " me",
+      "probability": 0.99231
+    },
+    {
+      "start": 67.17,
+      "end": 67.27,
+      "word": " to",
+      "probability": 0.99449
+    },
+    {
+      "start": 67.27,
+      "end": 67.43,
+      "word": " bridge",
+      "probability": 0.99623
+    },
+    {
+      "start": 67.43,
+      "end": 67.73,
+      "word": " medical",
+      "probability": 0.99224
+    },
+    {
+      "start": 67.73,
+      "end": 68.31,
+      "word": " communications",
+      "probability": 0.95865
+    },
+    {
+      "start": 68.31,
+      "end": 69.17,
+      "word": " with",
+      "probability": 0.98321
+    },
+    {
+      "start": 69.17,
+      "end": 69.49,
+      "word": " civic",
+      "probability": 0.9622
+    },
+    {
+      "start": 69.49,
+      "end": 69.81,
+      "word": " entrepreneurship",
+      "probability": 0.9948
+    },
+    {
+      "start": 69.81,
+      "end": 70.43,
+      "word": " to",
+      "probability": 0.97474
+    },
+    {
+      "start": 70.43,
+      "end": 70.59,
+      "word": " drive",
+      "probability": 0.98201
+    },
+    {
+      "start": 70.59,
+      "end": 70.79,
+      "word": " societal",
+      "probability": 0.99821
+    },
+    {
+      "start": 70.79,
+      "end": 71.29,
+      "word": " impact.",
+      "probability": 0.70877
+    },
+    {
+      "start": 71.89,
+      "end": 72.09,
+      "word": " So",
+      "probability": 0.8885
+    },
+    {
+      "start": 72.09,
+      "end": 72.39,
+      "word": " I'm",
+      "probability": 0.88705
+    },
+    {
+      "start": 72.39,
+      "end": 72.55,
+      "word": " really",
+      "probability": 0.98169
+    },
+    {
+      "start": 72.55,
+      "end": 73.05,
+      "word": " pursuing",
+      "probability": 0.98427
+    },
+    {
+      "start": 73.05,
+      "end": 73.61,
+      "word": " a",
+      "probability": 0.99615
+    },
+    {
+      "start": 73.61,
+      "end": 74.73,
+      "word": " career",
+      "probability": 0.99692
+    },
+    {
+      "start": 74.73,
+      "end": 75.03,
+      "word": " in",
+      "probability": 0.99877
+    },
+    {
+      "start": 75.03,
+      "end": 75.25,
+      "word": " medical",
+      "probability": 0.99077
+    },
+    {
+      "start": 75.25,
+      "end": 75.85,
+      "word": " communications",
+      "probability": 0.96686
+    },
+    {
+      "start": 75.85,
+      "end": 76.43,
+      "word": " with",
+      "probability": 0.97529
+    },
+    {
+      "start": 76.43,
+      "end": 76.73,
+      "word": " a",
+      "probability": 0.9905
+    },
+    {
+      "start": 76.73,
+      "end": 79.35,
+      "word": " mental",
+      "probability": 0.81634
+    },
+    {
+      "start": 79.35,
+      "end": 79.59,
+      "word": " health",
+      "probability": 0.98839
+    },
+    {
+      "start": 79.59,
+      "end": 79.99,
+      "word": " policy",
+      "probability": 0.99057
+    },
+    {
+      "start": 79.99,
+      "end": 80.35,
+      "word": " focus.",
+      "probability": 0.99406
+    },
+    {
+      "start": 82.73,
+      "end": 83.33,
+      "word": " During",
+      "probability": 0.88894
+    },
+    {
+      "start": 83.33,
+      "end": 83.49,
+      "word": " the",
+      "probability": 0.94873
+    },
+    {
+      "start": 83.49,
+      "end": 83.69,
+      "word": " summer",
+      "probability": 0.99147
+    },
+    {
+      "start": 83.69,
+      "end": 84.03,
+      "word": " I",
+      "probability": 0.43578
+    },
+    {
+      "start": 84.03,
+      "end": 84.17,
+      "word": " will",
+      "probability": 0.99395
+    },
+    {
+      "start": 84.17,
+      "end": 84.33,
+      "word": " be",
+      "probability": 0.99917
+    },
+    {
+      "start": 84.33,
+      "end": 84.47,
+      "word": " a",
+      "probability": 0.99216
+    },
+    {
+      "start": 84.47,
+      "end": 84.63,
+      "word": " graduate",
+      "probability": 0.98844
+    },
+    {
+      "start": 84.63,
+      "end": 84.85,
+      "word": " art",
+      "probability": 0.2313
+    },
+    {
+      "start": 84.85,
+      "end": 84.99,
+      "word": " of",
+      "probability": 0.04291
+    },
+    {
+      "start": 84.99,
+      "end": 85.19,
+      "word": " fellow",
+      "probability": 0.95264
+    },
+    {
+      "start": 85.19,
+      "end": 86.31,
+      "word": " and",
+      "probability": 0.50352
+    },
+    {
+      "start": 86.31,
+      "end": 87.71,
+      "word": " where",
+      "probability": 0.92851
+    },
+    {
+      "start": 87.71,
+      "end": 87.91,
+      "word": " I",
+      "probability": 0.99755
+    },
+    {
+      "start": 87.91,
+      "end": 88.03,
+      "word": " will",
+      "probability": 0.99743
+    },
+    {
+      "start": 88.03,
+      "end": 88.25,
+      "word": " draft",
+      "probability": 0.99701
+    },
+    {
+      "start": 88.25,
+      "end": 88.75,
+      "word": " legislation",
+      "probability": 0.98731
+    },
+    {
+      "start": 88.75,
+      "end": 89.49,
+      "word": " as",
+      "probability": 0.42469
+    },
+    {
+      "start": 89.49,
+      "end": 89.65,
+      "word": " well",
+      "probability": 0.98341
+    },
+    {
+      "start": 89.65,
+      "end": 90.29,
+      "word": " as",
+      "probability": 0.99627
+    },
+    {
+      "start": 90.29,
+      "end": 91.27,
+      "word": " interning",
+      "probability": 0.98229
+    },
+    {
+      "start": 91.27,
+      "end": 91.47,
+      "word": " with",
+      "probability": 0.99707
+    },
+    {
+      "start": 91.47,
+      "end": 91.67,
+      "word": " the",
+      "probability": 0.98584
+    },
+    {
+      "start": 91.67,
+      "end": 91.83,
+      "word": " O",
+      "probability": 0.95618
+    },
+    {
+      "start": 91.83,
+      "end": 92.05,
+      "word": "'Neill",
+      "probability": 0.87483
+    },
+    {
+      "start": 92.05,
+      "end": 92.85,
+      "word": " Institute",
+      "probability": 0.9858
+    },
+    {
+      "start": 92.85,
+      "end": 94.19,
+      "word": " Center",
+      "probability": 0.12147
+    },
+    {
+      "start": 94.19,
+      "end": 94.41,
+      "word": " for",
+      "probability": 0.89607
+    },
+    {
+      "start": 94.41,
+      "end": 94.59,
+      "word": " Addiction",
+      "probability": 0.9765
+    },
+    {
+      "start": 94.59,
+      "end": 94.87,
+      "word": " Public",
+      "probability": 0.89325
+    },
+    {
+      "start": 94.87,
+      "end": 95.25,
+      "word": " Policy",
+      "probability": 0.98562
+    },
+    {
+      "start": 95.25,
+      "end": 95.65,
+      "word": " in",
+      "probability": 0.9892
+    },
+    {
+      "start": 95.65,
+      "end": 95.91,
+      "word": " Washington,",
+      "probability": 0.99935
+    },
+    {
+      "start": 96.15,
+      "end": 96.35,
+      "word": ".C.",
+      "probability": 0.99703
+    },
+    {
+      "start": 96.49,
+      "end": 96.73,
+      "word": " During",
+      "probability": 0.41302
+    },
+    {
+      "start": 96.73,
+      "end": 96.89,
+      "word": " this",
+      "probability": 0.93168
+    },
+    {
+      "start": 96.89,
+      "end": 97.01,
+      "word": " immersive",
+      "probability": 0.99665
+    },
+    {
+      "start": 97.01,
+      "end": 97.71,
+      "word": " experience,",
+      "probability": 0.9992
+    },
+    {
+      "start": 98.39,
+      "end": 98.61,
+      "word": " I",
+      "probability": 0.99906
+    },
+    {
+      "start": 98.61,
+      "end": 98.87,
+      "word": " will",
+      "probability": 0.99856
+    },
+    {
+      "start": 98.87,
+      "end": 99.15,
+      "word": " be",
+      "probability": 0.99896
+    },
+    {
+      "start": 99.15,
+      "end": 99.41,
+      "word": " able",
+      "probability": 0.99965
+    },
+    {
+      "start": 99.41,
+      "end": 99.65,
+      "word": " to",
+      "probability": 0.99769
+    },
+    {
+      "start": 99.65,
+      "end": 101.37,
+      "word": " translate",
+      "probability": 0.99814
+    },
+    {
+      "start": 101.37,
+      "end": 102.05,
+      "word": " scientific",
+      "probability": 0.99773
+    },
+    {
+      "start": 102.05,
+      "end": 102.41,
+      "word": " evidence",
+      "probability": 0.99951
+    },
+    {
+      "start": 102.41,
+      "end": 102.87,
+      "word": " into",
+      "probability": 0.99773
+    },
+    {
+      "start": 102.87,
+      "end": 103.31,
+      "word": " actionable",
+      "probability": 0.96527
+    },
+    {
+      "start": 103.31,
+      "end": 103.65,
+      "word": " policy.",
+      "probability": 0.99796
+    },
+    {
+      "start": 104.45,
+      "end": 104.61,
+      "word": " So",
+      "probability": 0.93563
+    },
+    {
+      "start": 104.61,
+      "end": 104.81,
+      "word": " I",
+      "probability": 0.79495
+    },
+    {
+      "start": 104.81,
+      "end": 105.03,
+      "word": " believe",
+      "probability": 0.99244
+    },
+    {
+      "start": 105.03,
+      "end": 105.19,
+      "word": " that",
+      "probability": 0.98858
+    },
+    {
+      "start": 105.19,
+      "end": 105.27,
+      "word": " my",
+      "probability": 0.99888
+    },
+    {
+      "start": 105.27,
+      "end": 105.61,
+      "word": " background",
+      "probability": 0.99919
+    },
+    {
+      "start": 105.61,
+      "end": 105.85,
+      "word": " makes",
+      "probability": 0.99584
+    },
+    {
+      "start": 105.85,
+      "end": 106.01,
+      "word": " me",
+      "probability": 0.99434
+    },
+    {
+      "start": 106.01,
+      "end": 106.07,
+      "word": " an",
+      "probability": 0.99599
+    },
+    {
+      "start": 106.07,
+      "end": 106.31,
+      "word": " ideal",
+      "probability": 0.99863
+    },
+    {
+      "start": 106.31,
+      "end": 106.69,
+      "word": " candidate",
+      "probability": 0.99985
+    },
+    {
+      "start": 106.69,
+      "end": 106.97,
+      "word": " for",
+      "probability": 0.99114
+    },
+    {
+      "start": 106.97,
+      "end": 107.27,
+      "word": " positions",
+      "probability": 0.96981
+    },
+    {
+      "start": 107.27,
+      "end": 107.63,
+      "word": " in",
+      "probability": 0.99847
+    },
+    {
+      "start": 107.63,
+      "end": 107.99,
+      "word": " consulting,",
+      "probability": 0.99212
+    },
+    {
+      "start": 108.49,
+      "end": 108.83,
+      "word": " communications,",
+      "probability": 0.98757
+    },
+    {
+      "start": 109.13,
+      "end": 109.51,
+      "word": " as",
+      "probability": 0.99534
+    },
+    {
+      "start": 109.51,
+      "end": 109.69,
+      "word": " well",
+      "probability": 0.99968
+    },
+    {
+      "start": 109.69,
+      "end": 109.97,
+      "word": " as",
+      "probability": 0.99831
+    },
+    {
+      "start": 109.97,
+      "end": 110.25,
+      "word": " policy.",
+      "probability": 0.99592
+    },
+    {
+      "start": 111.01,
+      "end": 111.45,
+      "word": " And",
+      "probability": 0.94662
+    },
+    {
+      "start": 111.45,
+      "end": 111.71,
+      "word": " I",
+      "probability": 0.99391
+    },
+    {
+      "start": 111.71,
+      "end": 111.91,
+      "word": " want",
+      "probability": 0.99851
+    },
+    {
+      "start": 111.91,
+      "end": 112.09,
+      "word": " to",
+      "probability": 0.99851
+    },
+    {
+      "start": 112.09,
+      "end": 112.59,
+      "word": " start",
+      "probability": 0.99948
+    },
+    {
+      "start": 112.59,
+      "end": 112.83,
+      "word": " these",
+      "probability": 0.99711
+    },
+    {
+      "start": 112.83,
+      "end": 113.11,
+      "word": " positions",
+      "probability": 0.99962
+    },
+    {
+      "start": 113.11,
+      "end": 113.53,
+      "word": " around",
+      "probability": 0.99828
+    },
+    {
+      "start": 113.53,
+      "end": 113.85,
+      "word": " August,",
+      "probability": 0.99862
+    },
+    {
+      "start": 114.39,
+      "end": 114.71,
+      "word": " and",
+      "probability": 0.98348
+    },
+    {
+      "start": 114.71,
+      "end": 115.43,
+      "word": " thank",
+      "probability": 0.9856
+    },
+    {
+      "start": 115.43,
+      "end": 115.59,
+      "word": " you",
+      "probability": 0.99752
+    },
+    {
+      "start": 115.59,
+      "end": 115.69,
+      "word": " for",
+      "probability": 0.99604
+    },
+    {
+      "start": 115.69,
+      "end": 115.75,
+      "word": " your",
+      "probability": 0.99487
+    },
+    {
+      "start": 115.75,
+      "end": 116.01,
+      "word": " time,",
+      "probability": 0.99983
+    },
+    {
+      "start": 116.25,
+      "end": 116.39,
+      "word": " and",
+      "probability": 0.9986
+    },
+    {
+      "start": 116.39,
+      "end": 116.49,
+      "word": " I",
+      "probability": 0.99911
+    },
+    {
+      "start": 116.49,
+      "end": 116.57,
+      "word": " hope",
+      "probability": 0.9988
+    },
+    {
+      "start": 116.57,
+      "end": 116.69,
+      "word": " to",
+      "probability": 0.9955
+    },
+    {
+      "start": 116.69,
+      "end": 116.85,
+      "word": " connect.",
+      "probability": 0.72388
+    },
+    {
+      "start": 116.85,
+      "end": 117.01,
+      "word": " Alright.",
+      "probability": 0.08196
+    },
+    {
+      "start": 117.97,
+      "end": 118.89,
+      "word": " Thank",
+      "probability": 0.04458
+    },
+    {
+      "start": 118.89,
+      "end": 118.93,
+      "word": " you.",
+      "probability": 0.99243
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.68,
+      "text": " When you're ready."
+    },
+    {
+      "start": 0.98,
+      "end": 1.2,
+      "text": " Okay."
+    },
+    {
+      "start": 6.18,
+      "end": 6.52,
+      "text": " Good."
+    },
+    {
+      "start": 9.2,
+      "end": 22.59,
+      "text": " Hi, I'm Holly Chapman, a translational scientist at UTMB."
+    },
+    {
+      "start": 23.53,
+      "end": 32.19,
+      "text": " And I specialize in brain and behavioral risk factors for addiction outside of the lab."
+    },
+    {
+      "start": 32.19,
+      "end": 39.39,
+      "text": " I am trying to bridge both science and society by mentoring future steam leaders as well as"
+    },
+    {
+      "start": 39.39,
+      "end": 47.57,
+      "text": " leading a community-driven effort for harm reduction. So during my graduate studies, I co-founded Core, which is an organization"
+    },
+    {
+      "start": 48.11,
+      "end": 52.05,
+      "text": " that's trained communities to be able to recognize and"
+    },
+    {
+      "start": 55.43,
+      "end": 58.23,
+      "text": " recognize and reverse opioid overdoses."
+    },
+    {
+      "start": 62.63,
+      "end": 69.81,
+      "text": " Co-founding this effort has allowed me to bridge medical communications with civic entrepreneurship"
+    },
+    {
+      "start": 69.81,
+      "end": 71.29,
+      "text": " to drive societal impact."
+    },
+    {
+      "start": 71.89,
+      "end": 79.99,
+      "text": " So I'm really pursuing a career in medical communications with a mental health policy"
+    },
+    {
+      "start": 79.99,
+      "end": 80.35,
+      "text": " focus."
+    },
+    {
+      "start": 82.73,
+      "end": 88.75,
+      "text": " During the summer I will be a graduate art of fellow and where I will draft legislation"
+    },
+    {
+      "start": 88.75,
+      "end": 96.35,
+      "text": " as well as interning with the O'Neill Institute Center for Addiction Public Policy in Washington, D.C."
+    },
+    {
+      "start": 96.49,
+      "end": 103.65,
+      "text": " During this immersive experience, I will be able to translate scientific evidence into actionable policy."
+    },
+    {
+      "start": 104.45,
+      "end": 110.25,
+      "text": " So I believe that my background makes me an ideal candidate for positions in consulting, communications, as well as policy."
+    },
+    {
+      "start": 111.01,
+      "end": 116.85,
+      "text": " And I want to start these positions around August, and thank you for your time, and I hope to connect."
+    },
+    {
+      "start": 116.85,
+      "end": 117.01,
+      "text": " Alright."
+    },
+    {
+      "start": 117.97,
+      "end": 118.93,
+      "text": " Thank you."
+    }
+  ],
+  "created_at": "2026-12-07T13:27:12.079185+08:00"
+}

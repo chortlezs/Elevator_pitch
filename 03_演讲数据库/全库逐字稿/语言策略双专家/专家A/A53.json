@@ -1,0 +1,32 @@
+{
+  "id": "A53",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "every drop of fuel we burn releases carbon.",
+      "occurrence": 0,
+      "reason": "we把燃料排放联系听众社会。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "But what if some of that carbon is actually renewable [music] and we just can't measure it?",
+      "occurrence": 0,
+      "reason": "以假设问句引入测量难题。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we can transform one of the world's largest industries into part of the climate solution.",
+      "occurrence": 0,
+      "reason": "we以共同愿景联系听众。",
+      "uncertain": false
+    }
+  ],
+  "notes": "科研方法we为团队，不标。"
+}

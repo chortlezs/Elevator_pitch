@@ -1,0 +1,383 @@
+﻿视频ID,原文,开始秒,结束秒,作用说明,解释依据,说明范围,需音视频确认,起始字幕序号,末尾字幕序号,起始字符UTF16,末尾字符UTF16
+A01,"Unlike other synthetic graphite production
+processes that use metal catalysts like iron and nickel,",82.382,90.423,现有技术对照,这里只说明传统工艺使用何种催化剂；尚未指出该做法有什么问题，不能仅凭后文优势逆推此句就是Hook。,proposed-removal,False,22,23,0,21
+A01,[ MUSIC ],1.251,5.5,音乐提示,片头音乐，无语言命题。,unmarked,False,0,0,0,9
+A01,Here's the scary part.,18.985,20.22,风险转折提示,提示后文微塑料后果，自己未说出风险内容。,unmarked,False,5,5,0,22
+A01,How many of us use smartphones?,32.749,34.701,听众经验唤起,请听众想起手机使用经验，引出石墨需求，不是后续合作邀约。,unmarked,False,10,10,0,31
+A01,"Now this is where my research
+makes a difference.",52.502,56.139,转入研究的过渡,预告研究差异，尚无具体做法。,unmarked,False,15,15,0,49
+A01,"which cost $700 per metric ton,
+whereas my starting material weighs.",101.734,106.055,字幕残句,weighs在价格比较中语义不通，可能为waste误识；不据此补结论。,unmarked,False,27,27,0,68
+A01,Thank you.,118.818,119.686,礼貌致谢,结束感谢，不等同Ask。,unmarked,False,32,32,0,10
+A05,we found no significant difference between weeded and control vines.,47.12,54.8,研究结果报告,未见显著差异是研究结果报告；此处尚未说明对谁有何收益。其后的除草剂使用建议另属Sinker，不能让结果句自动继承价值标签。,proposed-removal,False,20,22,30,18
+A05,"while weeds do affect younger grape vines, they have no impact on more mature ones.",52.879,60.879,结果与既有研究对照,这一句说明与既有研究相符的年龄差异，属于结果对照；真正实践意义在后续除草剂不必要使用的句子。,proposed-removal,False,23,25,31,40
+A05,"Hi, I'm Michael Barnett and I'm studying",2.96,6.879,问候与语法衔接,Hi和and围绕自我介绍，并非单独阶段。,unmarked,False,0,0,0,40
+A05,directed by Dr. O'Brien. We became interested in this project after an,6.879,13.36,研究缘起的连接,说明因何产生兴趣，需接后文园主疑问才能成为具体问题。,unmarked,False,2,3,0,35
+A05,"water pressure of grape vines. To test this, we randomly selected 40 grape",25.6,33.2,方法过渡,To test this引出方法，脱离具体步骤不单独成阶段。,unmarked,False,11,12,0,35
+A05,"measured xyllem pressure potential. As the vineyard owners expected, we found",44.879,50.879,结果归因限定,指出结果与园主预期相符，不是另一个发现。,unmarked,False,19,20,0,38
+A05,and control vines. This aligns with previous research showing that while,50.879,56.8,文献对照引导,连接已有研究与本次结果。,unmarked,False,22,23,0,36
+A51,"Hi, I'm Breanna Jordan, a senior",2.72,7.36,问候,Hi礼貌开场。,unmarked,False,0,0,0,32
+A51,"tons of plastic waste. [music] I wanted to take this global crisis and recycle it into a sustainable solution,",9.12,15.48,研究动机和愿望,希望将塑料危机转为可持续方案；具体转化方法另标。,unmarked,False,3,5,0,31
+A51,high-quality 3D printing filament. My dream began by building a protrusion,15.48,20.48,个人愿望衔接,My dream began引入动手制作。,unmarked,False,7,8,0,36
+A51,you could do [music] it at home. My next steps included cleaning and slicing the,24.6,29.24,方法步骤衔接,My next steps included引出实际处理。,unmarked,False,12,13,0,39
+A51,"tensile tests to prove their strength. The result, my recycled PET achieved a",35.8,41.72,结果引导,The result引出性能比较。,unmarked,False,19,20,0,38
+A51,[music] While I'm still refining the process for,43.885,48.2,音乐与转折,音乐和While连接局限与后文。,unmarked,False,23,24,0,40
+A54,life begins as a single cell that cell grows and divides again and again in an orchestrated dance called the cell cycle the cellet uh that cell becomes a complex multicellular organism just like every single person in this room,12.799,34.92,生物学概念铺垫,单细胞成长分裂的通识解释本身未提出问题或机会，不应整段标Hook。,proposed-removal,False,5,11,11,4
+A54,this process is an important series of accelerations and breaks the gas to go and the brake pedal when it's time to stop,28.96,42.719,概念类比,油门刹车是细胞周期调控的类比解释；尚非明确待解难题。,proposed-removal,False,11,14,9,12
+A54,decades ago when we made tremendous strides in understanding the molecules involved in the cell cycle new cancer drugs and a deeper understanding of our own growth and development from children to adulthood uh followed,37.32,58.519,既有研究的历史意义,陈述数十年前领域进步带来的新药和认识，解释学科历史重要性；不能当作本项目创造的价值。,proposed-removal,False,14,21,17,8
+A54,when the cell grows the scaffold holds tight to the DNA and the brake has to be on but at some point the cell has to decide that the brakes must come off,75.119,89.36,已知机制说明,介绍组蛋白与细胞周期的既有关系；知识缺口在下一条puzzling role才出现。,proposed-removal,False,30,33,7,39
+A54,hello everybody my name is Eric Albert,1.0,4.88,问候,hello everybody开场。,unmarked,False,0,0,0,38
+A54,and when to divide so as we all can appreciate life begins as a single cell,10.36,18.279,听众共同知识引导,as we can appreciate引入细胞知识。,unmarked,False,4,5,0,39
+A54,followed and while we've made tremendous strides since then we are constantly learning new things about out fundamental processes that govern all life and so my lab funded by the NIH,54.239,68.32,学科发展背景,说仍在发现基础生命过程，衔接具体项目。,unmarked,False,21,25,0,36
+A54,to decide that the brakes must come off and we know that the scaffold plays an,84.04,92.52,语法衔接,and we know引入已知与未知边界。,unmarked,False,33,34,0,38
+A54,cancers thank you,106.68,112.159,致谢,感谢听众。,unmarked,False,41,42,0,3
+A54, and ,28.96,34.92,并列连接,and连接前后要素，仅作为并列衔接，不单独承担五阶段功能。,unmarked,False,11,11,4,9
+A54, and ,37.32,42.719,并列连接,and连接讲述内容中的并列成分，功能应看完整命题，连词本身不另标。,unmarked,False,14,14,12,17
+A54, so ,95.159,100.68,承接转折,so将前文推向下一层说明，是话语承接，不是独立的问题、做法或价值陈述。,unmarked,False,37,37,7,11
+C04,and I'm a PhD student at the Earth and,1.94,7.259,前文衔接,and接续缺失的前句，不能凭空补姓名。,unmarked,False,0,0,0,38
+C04,research vessel Marcus July said operated by Lamor and dorati at observatory in Columbia University during the space of six weeks aboard the,29.4,42.0,航船与机构背景,补足航船名称和运营机构，支持前后经历。,unmarked,False,11,14,0,40
+C04,entire suit of geophysical data and most especially or most specifically we,42.0,49.14,强调/自我修正,especially/or more specifically收窄数据类型。,unmarked,False,16,17,0,34
+C04,reflection data once we descend back to the Marcus July said I was taxed with,49.14,57.0,叙事时间衔接,从船上采集转入个人处理任务。,unmarked,False,19,20,0,37
+C04,at different International conferences to wide acclaim as a result of this I,83.659,92.58,自我评价,wide acclaim是讲者自述认可程度。,unmarked,False,31,32,0,37
+C04,its interpretation to your company thank you so much for watching this video and I hope to see you at the Houston geological society's student Expo,107.52,119.899,结束致谢与社交期待,感谢和希望展会见面；未明确请对方安排会面，保留弱社交收束。,unmarked,False,40,44,0,4
+C04,and pursuance to this ,26.939,31.199,话题承接,and pursuance to this承接前述目标并引出后续邀请；这部分本身只是衔接，不额外标Ask。,unmarked,False,10,10,0,22
+C04, and ,97.38,102.0,并列连接,and连接前后内容，单独连词不足以作为结构阶段。,unmarked,False,36,36,24,29
+C21,They taught me the importance of the right word at the right time.,31.92,37.6,实习反思,right word at right time是实习收获概括，未说明为谁产生何种结果。,proposed-removal,False,20,21,0,29
+C21,Hey. Hey.,0.48,3.24,问候,两次Hey为开场。,unmarked,False,0,1,0,4
+C21,I'm proud to say that I just graduated,8.64,11.28,情绪限定,I’m proud to say是毕业经历的态度。,unmarked,False,6,6,0,38
+C21,Wow.,12.68,14.84,感叹,Wow过场。,unmarked,False,9,9,0,4
+C21,"During my four years of education, I had opportunity to do two different internships. My first internship was at",13.12,20.08,经历提纲,预告四年内两次实习。,unmarked,False,10,12,0,39
+C21,"right word at the right time. Thanks to these internships and my education, I acquired a lot of different skills. The first one I want to talk about is Photoshop.",33.64,44.08,能力清单过渡,引出技能和软件，不独立证明价值。,unmarked,False,21,25,0,10
+C21,Next is Illustrator. I mostly use it to,46.16,50.84,工具切换,Next is Illustrator只是转到另一工具。,unmarked,False,28,28,0,39
+C21,make logos and customize fonts. I also really like to work with Premiere Pro. I,48.6,55.28,工具偏好过渡,提到喜欢Premiere后将接具体做法。,unmarked,False,29,30,0,40
+C21,visuals with this software. Last in the Creative Cloud family is InDesign. I,55.28,61.16,工具类别过渡,Creative Cloud family引入InDesign。,unmarked,False,32,33,0,36
+C21,Thank you very much for your time.,69.96,74.6,致谢,感谢时间。,unmarked,False,40,40,0,34
+C21,Cut that.,76.0,78.24,录制收尾,Cut that是拍摄话语，非观众Ask。,unmarked,False,42,42,0,9
+C21, and ,64.8,68.44,并列连接,and为前后列举内容的连接成分，不单独扩展标注范围。,unmarked,False,37,37,10,15
+C27,I cannot think of anyone that is better for this job than Cody,33.6,43.2,第三方推荐,第三方说“没人更适合这份工作”是推荐证言，未具体说何种能力将如何为岗位产生价值。,proposed-removal,False,13,15,0,4
+C27,communication he is on one hand really adventurous and spontaneous pretty cool day out but he's also very driven and very detail oriented it's not a 5 square,6.279,20.76,第三方性格描述,他人描述冒险、细致等，属于证言。,unmarked,False,3,6,0,40
+C27,very detail oriented it's not a 5 square kilometer beautiful island off the Northeast Coast of Australia Cody is one,15.44,24.68,岛屿背景,地理/面积表述，字幕是否否定错识待核。,unmarked,False,6,8,0,40
+C27,Northeast Coast of Australia Cody is one of the most energetic and passionate people I know but with a little bit of creativity Cody serious brings life everywhere he goes you can go a long way,20.76,35.239,第三方形象证言,他人描述活力、热情与创意，不是具体岗位收益。,unmarked,False,8,12,0,40
+C27,videography I'm not going to go over there cuz there's some uh some iri jellyfish so I don't we going to steer clear and I'm willing to go to Great Lengths I can feel ice happening you have to see the lion fish sometimes,46.039,61.76,体验式片段与口语残句,水母/狮子鱼等画面或活动叙事，未说明清楚的工作策略。,unmarked,False,18,23,0,35
+C27,hi ,1.079,4.759,问候,hi是面向听众的开场问候；不包含身份或角色信息，故不强标Intro。,unmarked,False,0,0,0,3
+C34,this july come with me on an adventure,0.16,6.64,时间定位,this July限定邀请发生的时间。,unmarked,False,0,0,0,38
+C34,most tv shows show people getting voted off the island but i want to get voted on so please vote for me but most of all,44.399,54.079,幽默对照铺垫,把被投出/投上岛的综艺表达作对照，引出投票请求。,unmarked,False,18,20,0,40
+C34,on so please vote for me but most of all vote for my mom she's sick of me living in her basement,48.879,59.84,幽默请求附带理由,为妈妈投票是离家/住地下室笑话，不应据此增造第二个真实投票对象。,unmarked,False,20,22,0,15
+C34,hi there ,10.32,14.639,问候,hi there用于开场招呼；不独立交代身份，不强标Intro。,unmarked,False,2,2,0,9
+C34, and ,32.0,34.64,并列连接,and承接并列叙述，不单独作为五阶段标签。,unmarked,False,11,11,27,32
+C22,[Music] hello there welcome to my channel thank you so much for watching this video my,0.11,16.0,音乐、问候与观看感谢,频道式开场，未发后续行动邀请。,unmarked,False,0,2,0,38
+C22,an online presence through social media i also provide admin support to help,20.48,27.68,语法衔接,through social media后转admin support。,unmarked,False,6,7,0,36
+C22,well you as a business owner should focus on doing more important roles in,60.079,66.56,受众称呼,you as a business owner为价值建议的引入。,unmarked,False,22,23,0,38
+C22,well thank you so much for watching and i'm looking forward to working with you have a great day bye [Music] you,78.4,94.479,致谢、合作期待与片尾,look forward不是新的具体请求；已明确联系邀请在前文。,unmarked,False,31,35,0,3
+C22, that is ,16.0,20.48,补充说明引导,that is引出对前文的补充或解释；作用是话语澄清，非独立五阶段内容。,unmarked,False,4,4,7,16
+C22, to,35.36,39.2,语法衔接,to是后续不定式短语的语法成分，单独不能判断为研究方法或行动邀请。,unmarked,False,12,12,32,35
+V01,our initial customer base of African-American women with curly coarse hair.,86.88,96.64,目标客户说明,这段只界定初始客户群，没有说明行动或服务机制；不是Line。,proposed-removal,False,33,35,0,5
+V01,"Hi, I'm Dasha Payne, founder and CEO at",1.68,6.24,问候,Hi是姓名前礼貌开场。,unmarked,False,0,0,0,39
+V01,"scalp care needs. Um, we make care hair hair care easier, faster, and",8.32,17.359,口语重复与修正,um/we make/care hair为口头修正，不另成五阶段。,unmarked,False,3,4,0,39
+V01,"inefficient. And the solution is the M the moisturizing oil comb that I've created. Um it's a three in one patentable beauty tool that is easy to use. You remove the cap, pour the oil",32.44,48.399,方案引入与属性概括,the solution/three in one/patentable/easy to use引入产品，具体工作机制已另标。,unmarked,False,12,16,0,37
+V01,"our hair. This uh is a is a detangler massager and a hair oil dispenser. Um, and it does all the work for us. It parts our hair for us and it simplifies",50.079,66.159,功能清单承接,补充三合一、自动分发和分开发缝等；碎片依赖前后语义，不另立标签。,unmarked,False,19,22,0,39
+V01,"precisely to the root and scalp while delivering a spa-like experience in under 30 minutes. We don't have because of the mop, we don't have to wipe the",66.159,76.32,语法衔接和字幕错识,while/because of the mop把前后收益连接，MOC等名称错识待核。,unmarked,False,24,27,0,37
+V01,and uh the discomfort is reduced tremendously because of LA Virgo design. And that's why we're super excited for our initial customer base of,79.52,91.439,因果连接与情绪表达,提到设计原因和团队兴奋，是主张理由/态度。,unmarked,False,30,33,0,28
+V01,tremendously. Um we're gearing up um for our official um pre-order campaign. We're finding our uh functional prototype and we're just getting started. Thank you. Thank you for your time and support. Bye.,100.6,119.36,原型进度与结束致谢,正改进原型、刚起步和感谢时间支持；没有明确请求下一步行动。,unmarked,False,39,44,0,31
+V09,all right my name is Gavin Clark um so did you know that there are over 12,1.26,14.16,开场与填充语,all right/um/so连接姓名和问题，不另标。,unmarked,False,0,2,0,38
+V09,um there's a lot of solutions out there and one of our main ones that we do as a country is we have boat covers those are,20.22,28.019,现有解决办法的铺垫,先说明船罩普遍做法，问题在后续积水。,unmarked,False,7,9,0,40
+V09,also destroying the cover itself so how do we fix and there have been people that have come before me and have tried to solve this problem as well there's pull support which is a single pull that,30.539,41.399,转入对照方案的过渡,how do we fix、已有他人尝试引入不同支持方案。,unmarked,False,12,16,0,40
+V09,boats and as well as making their own,47.219,52.26,并列连接,and as well as连接两类现有办法。,unmarked,False,21,21,0,37
+V09,with and take a lot of time so here's my solution the self-lifting boat cover,52.26,59.039,引出自己方案,so here’s my solution仅提示下文产品名。,unmarked,False,23,24,0,36
+V09,to put on taking only a few seconds and,66.119,69.9,语法并列,and连接速度和价格收益。,unmarked,False,29,29,0,39
+V09,cover thank you,69.9,72.799,致谢,thank you。,unmarked,False,31,31,0,15
+V11,we believe that we have the most effective form of advertising available in the market today.,4.2,11.56,价值预告与自我评价,“most effective”只是未经展开的自我评价；没有明确效果或比较依据，不能单凭形容词作Sinker。,proposed-removal,False,1,3,11,30
+V11,approximately 80% of the stands that we've con- contacted have signed exclusivity agreements to distribute our cups.,73.36,80.88,商业牵引/合作进展,签排他协议的比例是客户获取进展；本段没有再解释客户为何受益。,proposed-removal,False,41,44,20,20
+V11,"The last month alone, we got 58 coffee stands in California to sign exclusivity agreements with us to distribute our cups.",80.88,90.56,客户拓展结果,58家签约是活动结果/商业进展，不能直接当作产品或受众价值。,proposed-removal,False,46,49,9,20
+V11,"If we continue to get 58 coffee stands every single month for the next 12 months, we will have 700 coffee stands at the end of the year.",86.12,96.6,有条件的业务规模预测,700家是有条件的渠道增长预测，本段未说明对谁的收益；利润预测在下一条才明确。,proposed-removal,False,49,52,21,37
+V11,Cup Ad and we believe that we have the,4.2,8.28,语法衔接,and连接身份与评价。,unmarked,False,1,1,0,38
+V11,"time? Ladies and gentlemen, we advertise on coffee cups. That's right, we put your brand in their hand. So, how does",16.56,25.0,受众称呼与强调,Ladies and gentlemen/That’s right强调后文模式，不单独判段。,unmarked,False,8,10,0,38
+V11,"your brand in their hand. So, how does coffee cup advertising work? Well, we got an advertiser, they pay us money, we",20.56,28.44,运作提问引导,how does ... work引出机制，不是请观众给答案。,unmarked,False,10,12,0,40
+V11,"for free. Now, why does someone want to advertise on a coffee cup? Because it",32.04,37.68,价值解释设问,why advertise引出曝光收益。,unmarked,False,16,17,0,37
+V11,times before it's fully consumed. And,42.16,45.16,语法并列,And连接另一个曝光场景。,unmarked,False,22,22,0,37
+V11,"before that cup is drank. Why does cup What's in it for Cup Ad? We make 13 cents of profit on every single cup that we distribute. And what's in it for the coffee stands? Well,",48.52,58.72,商业价值提问引导,what’s in it提出企业和咖啡店获益角度，本身不是独立结果。,unmarked,False,26,30,0,20
+V11,"when most people think about coffee stands, they think about Starbucks. But what about the 25,000 coffee stands in",57.48,63.28,咖啡店类型对比铺垫,Starbucks引出小店定制成本问题。,unmarked,False,31,33,0,38
+V11,"own brand on the cup. So, we give them",66.28,70.56,因果连接,So引出免费杯与节省成本。,unmarked,False,37,37,0,38
+V11,"They like these savings so much, ladies and gentlemen, that approximately 80% of",72.08,76.96,结果引入与称呼,like these savings/ladies and gentlemen承接签约数据。,unmarked,False,40,41,0,40
+V11,"distribute our cups. What kind of momentum have we started for this company? The last month alone, we got 58",78.28,84.68,进展设问引导,momentum问题引出签约进展。,unmarked,False,44,46,0,40
+V11,"every single month. And we've already started this, ladies and gentlemen. In fact, our first customer, overstock.com,",102.68,109.48,已启动的强调,already started/in fact强调当前落地，不新增效果。,unmarked,False,57,59,0,40
+V11,market in 21 days. Thank you very much. Woo!,109.48,114.6,致谢与欢呼,Thank you/Woo片尾。,unmarked,False,61,62,0,4
+V56,42% of people surveyed said that they would purchase a subscription to college supply if it existed,29.73,37.44,购买意向调查结果,42%表示愿意购买的是假设产品存在时的购买意向，不是已下单，更没有说明使用者获得什么价值；宜作为需求调查结果说明。,proposed-removal,False,13,15,7,28
+V56,just over 30 percent said that they would at least consider it,33.809,40.98,购买意向调查结果,30%以上愿意考虑订阅反映潜在需求；“考虑购买”不等于已经实现的节时、减压或健康收益。,proposed-removal,False,15,17,33,17
+V56,and,9.0,11.58,连接语,把经历与价格后果连接起来，本词不独立构成五阶段功能。,unmarked,False,2,2,20,23
+V56,I needed college supply,14.61,19.349,个人需要与方案引入,说自己需要college supply并引向下文类比；本短句没有独立说明服务怎么运作，具体方案由后段承接。,unmarked,False,6,6,5,28
+V56,and,33.809,37.44,连接语,连接两组购买意向数据，本词无独立五阶段功能。,unmarked,False,15,15,29,32
+V56,and I can tell you that,47.67,52.55,陈述的引入,“I can tell you”引出下一段需求判断，是个人立场的过渡。,unmarked,False,22,22,7,30
+V56,because it's college simplified thank you,52.55,58.07,口号与致谢,用college simplified概括项目，再感谢听众；未提出回应、联系或后续行动。,unmarked,False,24,25,0,3
+V62,"- Make Friends, Go Places!",61.77,64.44,项目口号,"Make Friends, Go Places概括服务定位；没有在这句要求投资、注册或联系的具体下一步。",unmarked,False,18,18,19,45
+V62,"Our target is the 68 percent of
+adults, 30 to 44, who go on vacation each year, those who don't enjoy the bar scene or rec leagues.",38.69,47.28,目标客户说明,这里只界定目标客户的年龄、旅行习惯与社交偏好，未独立提出问题或说明行动/服务机制；需求在下一条说明，暂不强标Hook或Line。,proposed-removal,False,10,12,0,51
+A47,research as my methodology which is appropriate for my major as I explore working against anticipated norms and dance to conduct This research I started,15.08,23.48,方法选择理由,说明艺术本位方法与专业及挑战既有规范的关系。,unmarked,False,6,9,0,40
+A47,progress showings and I'm looking,27.599,29.96,语法过渡,and连接方法和展示计划。,unmarked,False,13,13,0,33
+A47,of dance my research is leading me to,37.64,41.64,研究结果转入,连接前一个预期收获与当前认识。,unmarked,False,20,20,0,37
+A47,reinforce movement intent investigations like this are valuable to the dance,45.32,50.719,价值说明的主语衔接,investigations like this承接后文价值。,unmarked,False,24,25,0,35
+A47,experiences thank you for considering my research,56.199,61.199,致谢,感谢考虑研究。,unmarked,False,30,31,0,8
+A02,[ MUSIC ],1.711,5.716,音乐提示,片头音乐。,unmarked,False,0,0,0,9
+A02,"This process is reliant on one key
+linchpin...bacteria, which take the plants and convert them into compounds,
+which we use to make the fuel.",47.213,56.056,过程机制铺垫,解释植物转化燃料依赖细菌，衔接后续优化问题。,unmarked,False,15,16,0,63
+A02,"Without them, we'd be trying to speak a foreign language
+with little more than trial and error.",102.368,106.523,解释性类比,用外语与试错说明没有模型的困境，强化前后价值。,unmarked,False,31,32,0,76
+A02,Thank you. [ CLAPPING ] [ MUSIC ],116.449,126.199,礼貌致谢与非言语声音,谢谢、掌声和音乐，不编码五阶段。,unmarked,False,36,38,0,9
+A02,",
+",32.732,36.569,标点与换行,分句之间的逗号和字幕换行，用于衔接原文，不是独立表达功能。,unmarked,False,10,10,32,34
+A03,[ MUSIC ],0.001,4.262,音乐提示,片头。,unmarked,False,0,0,0,9
+A03,"So we all love cookies, right? But the only kind we almost always reject
+are the digital ones.",4.337,10.61,双关开场,用食品cookie与网络cookie的双关吸引注意，单有趣味不等同Hook。,unmarked,False,1,2,0,63
+A03,"Essentially,
+the devices that convert natural, unpredictable chaos
+into zeros, random zeros and ones.",20.253,27.01,术语解释,解释随机数发生器的输入输出。,unmarked,False,6,7,0,54
+A03,"And as you can see,
+it's extremely nonlinear.",94.811,97.697,实验现象描述,非线性发光是观察到的信号特点，不自动意味着用户价值。,unmarked,False,29,29,0,45
+A03,Thank you. [ MUSIC ],113.78,122.233,结束致谢/音乐,未发后续邀请。,unmarked,False,34,35,0,9
+A04,[ MUSIC ],0.001,4.636,音乐提示,片头。,unmarked,False,0,0,0,9
+A04,"Have you ever heard of Permafrost? You might have,
+but living here in Pennsylvania, it probably doesn't feel like something
+that matters to you. But actually it does. Permafrost is the frozen ground beneath the Arctic? Now, let's think about this for a moment.",4.954,19.636,听众熟悉度与概念铺垫,先问是否听过冻土、说明其定义，服务后文风险问题。,unmarked,False,1,6,0,41
+A04,"You might ask me, how is that possible? Well, to find the answer, we have to
+travel to the coldest part of art. Places
+like Siberia, Alaska and the Arctic, which you could call the true home
+of Permafrost.",25.592,38.438,设问与空间场景转换,带听众从宾州转到北极地区，不是研究实施步骤。,unmarked,False,9,12,0,49
+A04,And that's where my research comes in.,80.68,83.666,转入研究的过渡,表明研究即将介入，未给具体内容。,unmarked,False,26,26,0,38
+A04,Thank you. [ APPLAUSE ] [ MUSIC ],108.558,116.95,致谢与掌声音乐,结束礼貌和声音。,unmarked,False,34,36,0,9
+A07,"The landscape around the river changes quite a bit as you move downstream. It starts at high elevation up on Cedar Mountain, moves through Zion National Park and some smaller rural areas before it reaches St. George, which is much lower elevation and higher development compared to up at the top.",5.839,27.119,研究地点与环境背景,仅描述河段海拔、城镇化梯度，尚未提出听众的问题、需求或机会；研究问题在下一条。,proposed-removal,False,0,7,0,26
+A07,I expect there to be lower richness at developed sites and to see more urban adapted birds.,54.64,62.879,研究预期/假设,“I expect”提出尚待检验的鸟类丰富度假设，没有交代结果对谁的价值；不应作Sinker。,proposed-removal,False,21,23,10,25
+A08,"Hey, my name is Taylor and this semester I'll be doing a research project focused on doing vegetation surveys in and around the area affected by the flat fire of 2021. That fire burned 10,000",4.88,17.76,研究计划预告,说明本学期做火灾区植被调查；具体比较方案与价值已另标。,unmarked,False,0,4,0,37
+A09,"My research involves QR codes. QR technology has rapidly become a popular design element in all kinds of deliverables like flyers, signs, commercials, and more. My focus is on storefronts.",10.639,26.16,研究对象与现象背景,二维码普及、材料形式和店面焦点属于研究对象介绍；尚无问题、缺口或机会的明确陈述。,proposed-removal,False,4,9,18,18
+A09,"Overall, signs are the most popular deliverable, followed by decals and flyers, and most captions were imperative.",43.6,53.12,描述性研究结果,招牌/贴花使用频次与祈使句为描述性研究结果，没有在本段交代结果对谁的意义。后文应用意义可另保留Sinker。,proposed-removal,False,19,22,14,16
+A09,effective for users and customers. Thank you for considering my research.,58.48,63.6,致谢,感谢考虑研究，不是明确要求回复。,unmarked,False,27,28,0,32
+A10,"Rebuilding habits Relieving pain. Every 
+day millions live with chronic low back",14.64,18.96,主题口号,Rebuilding habits/Relieving pain概括主题。,unmarked,False,0,0,0,80
+A10,"to Motivate and Regulators to Sustain Progress. 
+We help people regain control over their daily routinesWe help people regain control over their 
+daily routines, we combine Behavioral Science,",32.96,41.2,价值概括与字幕重复,regain control表达日常自主的价值，但滚动重复、粘连routinesWe，需先核字幕。,unmarked,False,4,5,0,96
+A11,"These Hong Kong newcomer students experienced 
+language, financial and social challenges, and tend to not seek help due to 
+fear of stigma and lack of awareness. They generally relied on existing 
+social networks for support, and suggested the need to increase awareness.",45.04,60.88,访谈发现,本段列出访谈发现（挑战、求助障碍、支持来源），价值应用在下一条政策/服务改进才明确。,proposed-removal,False,9,12,0,45
+A12,"Résultat :
+Les femmes voient plus souvent leur demande acceptée.
+En revanche, la présence de symptômes psychologiques ou cognitifs 
+rend le refus plus probable. Et du côté des médecins, il semblerait 
+que ceux en plein milieu de carrière, donc âgés entre 46 et 55 ans, soient 
+moins ouverts à accorder la demande.",43.96,60.24,研究结果报告,法语段报告哪些人更易获准和医生年龄的差异；是统计发现，不是明确收益或研究意义。,proposed-removal,False,9,13,0,74
+A13,Thank you.,64.4,65.2,致谢,感谢听众，无下一步行动。,unmarked,False,14,14,0,10
+A15,"My laces may look knotted, but 
+they can still be easily undone. But, if I fuse the ends to form a closed 
+loop, now it can’t be untied without cutting. This is a mathematical knot — a tangled 
+loop that lives in 3-dimensional space. These are just the simplest of knots living in 
+the infinitely tangled universe of knot theory. To understand knots more deeply, 
+mathematicians use tools called invariants, which are properties that stay the 
+same no matter how the knot looks. Invariants can be in various forms such 
+as a number, equations and pictures. One of the most powerful invariants comes 
+in a package called knot Floer homology.",9.68,42.64,概念引入与类比,鞋带、数学结和不变量的解释是入门概念铺垫，未明确知识缺口或实际需求；不能把所有开场科普都标Hook。,proposed-removal,False,0,7,0,83
+A15,"The goal is to use this method to find a formal classification of this 
+powerful invariant, CFK infinity.",61.76,69.84,研究目标,形成不变量的正式分类是研究目标，并未说明达成后对谁有什么意义；不直接标Sinker。,proposed-removal,False,12,13,36,71
+A23,[Music],0.39,3.28,音乐提示,片头。,unmarked,False,0,0,0,7
+A23,current tests we focus on the pvx trrain because it has a high genetic variability and dormant liver stage allowing fatal symptoms to resurface unexpectedly so how exactly does lamp,69.64,84.159,研究对象选择理由,解释为何关注某疟原虫菌株及复发特点；术语错识明显，需核实。,unmarked,False,31,35,0,37
+A24,"athletes across boxing, wrestling, and 
+martial arts. Why this population? Well,",50.96,56.56,方法说明的反问衔接,Why this population为解释采样选择的过渡。,unmarked,False,10,10,0,80
+A24,"the incredible interplay of biology and 
+human potential. Thank you for watching!",113.2,118.48,致谢,观看感谢。,unmarked,False,23,23,0,81
+A25,what we found with that each bird presentation being the Heron and the Falcon elicited different anti-predator responses so based on the graph on the left you can see this was a trial without the Heron present and with the present you saw an increase in jumps and startles when the Heron was presented and then on this graph on the right you can see this was comparing the Heron to the Falcon trials versus a Noir trial and focal fish were significantly slower to visit the Falcon Predator versus the H,76.52,112.6,实验结果与图表解说,本段比较不同捕食模型引发的行为，是实验结果而非价值解释；未说出该发现的实际或理论意义。,proposed-removal,False,34,47,0,1
+A25,[Music],0.0,3.32,音乐提示,片头。,unmarked,False,0,0,0,7
+A25,come run an experiment with us our,3.32,7.52,演示式邀请,come run an experiment是邀请跟看视频，不是参加研究/联系的具体请求。,unmarked,False,2,2,0,34
+A25,analyze patterns let's take a look at what we found with that each bird,74.36,80.159,结果展示引导,let’s take a look引出图表结果。,unmarked,False,33,34,0,33
+A25,H after months of hard work we are excited to share our findings through URF and this video thanks for watching,109.28,117.759,项目感受与发表说明,报告愿分享研究的感受和渠道，末尾感谢观看。,unmarked,False,47,49,0,38
+A26,chemistry track and today I'm going to talk about one of my most personal and longlasting projects and the question,4.24,12.679,项目介绍过渡,预告个人项目及要讲的问题。,unmarked,False,2,4,0,37
+A26,project and this set is not complete because we're missing the the spine so far I only have the first verb the atlas also known as C1 which is the bone that connects the skull to the spine thank you for your attention,100.079,117.04,产物不完整的说明,解释当前缺少脊柱及已有椎骨，属于展示细节和局限；末尾感谢。,unmarked,False,39,44,0,34
+A28,growth and breast cancer progression so how do we test if a drug work that against cancer,55.0,63.96,方法提问引导,如何测药效是后续流程说明的引入，不是向听众索取答案。,unmarked,False,21,23,0,14
+A29,level this isn't just a salamander story it's a window into the resilience of Life how it evolves to overcome the challenges of an extreme environment we collected RNA from 20,42.52,55.96,主题意义的过渡,将蝾螈故事提升为极端环境生命韧性主题，作为之后具体方法/价值的衔接。,unmarked,False,20,24,0,36
+A29,and adapting programs we thank Dr Tom devit peer mentors and UT's Computing facility staff on their guidance,82.96,93.119,致谢研究支持,感谢导师、同伴与计算设施人员。,unmarked,False,38,40,0,32
+A30,we found that our peers didn't know where to find the help they needed they also encountered unique issues with family Dynamics public perceptions and stigma within their Community,70.6,82.56,学习者/社区访谈发现,不知道求助渠道、家庭与污名困扰是访谈发现；尚未交代研究如何创造价值。,proposed-removal,False,34,39,31,22
+A30,these providers noticed that South Asians hesitate to share mental health experiences discouraging mental health conversations and solidifying our previous understanding standard trainings often Overlook cultural barriers which can hinder South Asian mental health Improvement significantly,84.28,102.439,访谈发现与问题解释,服务提供者观察和文化障碍陈述属于结果与问题解释；资源改善意义在后续。,proposed-removal,False,42,50,21,25
+A30,mental health isn't a thing for us one time I told my dad I was feeling sad and he was like drink water and pray but how far can water really take you we are currently living in a mental,0.44,17.359,个人经历/引语开场,用与父亲对话呈现文化处境；说话者/引语边界需视频核实。,unmarked,False,0,4,0,39
+A30,counseling we began our work at the counseling and Mental Health Center or cmhc here at UT cmhc provides individual counseling support groups and workshops to students the workshops include Su Suicide Prevention trainings which teach students how to identify signs of suicidal ideations and peers and where to go for help the mental health,40.84,59.96,机构服务背景,介绍UT中心、服务及预防培训，为项目改编提供情境。,unmarked,False,17,25,0,32
+A30,Improvement significantly our research highlights the effectiveness of tailored models so we plan to integrate our,98.759,106.04,未充分支持的效果概括,提到tailored models effectiveness，但前文仅访谈；不据此认定训练效果。,unmarked,False,50,52,0,34
+A31,to explore this we investigated how social presence differ when people interact with an AI agent versus a human agent in VR we also examined how social presence affects user experiences such as agent likeability so how much they like the agent user satisfaction and media enjoyment AK their enjoyment of just using VR,35.239,55.28,研究目标与变量说明,这段列出研究要比较/考察的变量和目标；真正操作方法是后续三组实验，不能将目标直接作为做法。,proposed-removal,False,17,25,0,13
+A31,measuring various variables the results suggests that participants experien a higher level of social presence with a human agent compared to an AI agent or the loone condition however there was no significant difference in perceived social presence between the AI agent or the loan condition indicating that participants did not perceive AI as socially present the impact of social,79.08,98.28,实验结果与统计限定,人类代理较高、AI与独处无显著差别；与后续价值解释分开。,unmarked,False,39,48,0,37
+A31, with,103.64,107.88,话题过渡,with承接后文技术进展和消费市场背景，是转入研究意义的连接成分，本身不足以归入五阶段。,unmarked,False,53,53,35,40
+A32,"We observed that younger speakers in more urban areas tended to adopt the new Texas English, losing features such as the monofungal, ah, and the price vowel, while older speakers preserve that classic Texas sound.",77.37,89.39,语言学观察结果,年轻/年长讲者差异只是观察结果，未交代其用途；最后两句理解德州变化才是意义。,proposed-removal,False,16,18,0,34
+A32,So the beauty of the Home to Texas research component is that students from all over the state of Texas are engaged in the same research activities with different faculty. They are very effective data collectors.,60.31,77.37,数据采集组织说明,说明学生和教师合作开展访谈，不是单独研究价值。,unmarked,False,13,15,0,40
+A32,"The AIDS, that was my high school year and so that's the one you remember.",99.03,104.75,引语或听辨不清,AIDS/high school语境突兀，可能是访谈插播或错识。,unmarked,False,21,21,0,74
+A33,you know I just wanted to tell you that changed my life we are an interdisciplinary team of,0.16,14.679,引语开场,changed my life为他人或片段感受，指代未清。,unmarked,False,0,2,0,40
+A33,from ours stay tuned see plants can change lives,105.04,111.68,总结性价值口号,plants can change lives是主题收束，不是实证效果。,unmarked,False,44,45,0,12
+A34,at the quantitative criticism lab we seek to explore questions about historical society psychological perspectives by analyzing their text through computational methods in particular we're interested in,11.799,23.199,研究问题与方法概述,实验室以计算方式分析文本理解古代心理，补充说明研究取径。,unmarked,False,5,10,0,30
+A34,shame in ancient Latin Societies in the modern day we often ask people to fill out psychological questionnaires to understand human behavior you might have seen something like this if you've taken a personality type test or maybe even as part of a work interview recent,27.119,41.079,问卷方法的通俗铺垫,用人格测试/工作面试帮助理解后续CCR。,unmarked,False,14,20,0,31
+A36,Dr Ryan do you think I'm crazy Davy is not,1.16,8.12,片中称呼/对话,Dr Ryan开头是引语或影视片段，身份和语气需回看。,unmarked,False,0,1,0,39
+A38,Natural Sciences thanks for watching,102.72,107.759,致谢,感谢观看，不是Ask。,unmarked,False,46,46,0,36
+A39,to find that's where able comes in hi,26.359,32.719,方案转折提示,that’s where ABLE comes in预告方案。,unmarked,False,10,10,0,37
+A39,disciplines program inspired by my sister a wheelchair user and the limitations of traditional map apps my,36.96,45.719,个人研究动机,轮椅使用者姐姐和地图局限说明起因，不是新标签。,unmarked,False,14,16,0,38
+A39,ahead of time is through real immersive visuals that's why able doesn't just use,65.199,73.799,解释句的承接,through real immersive visuals补全前句，连接方案。,unmarked,False,25,26,0,40
+A39,it a in [Music],85.84,95.98,字幕残片/音乐,a in不成义，片尾音乐。,unmarked,False,33,34,0,7
+A40,this is a worm and these are worms that have been genetically edited to Glow how is this possible you ask,0.64,12.799,演示后的提问引导,“这些线虫如何发光”用于演示后的提问引导，并未表达研究需要或机会；后续给出机制解释，不应因问号即判Hook。,proposed-removal,False,0,2,0,24
+A40,locations C Elegance is an excellent model organism due to its well-characterized genome and ease of genetic engineering we can use crisper cast 9 to,24.4,36.44,模式生物选择理由,解释线虫基因组清晰、易编辑，属于方法背景。,unmarked,False,9,13,0,40
+A41,in the darkest crevices of the deepest part of the ocean there lies a Mysterious World of diversity yet to be discovered until now Loki or Koto were first identified in event we call Loki's Castle its Discovery paved the way for the identification of related novel lineages called Asgard archa,0.04,22.68,研究对象与发现背景,此段介绍古菌发现历史和深海多样性，未明确待解决问题；“mysterious”不足以自动成为Hook。,proposed-removal,False,0,8,0,5
+A41,[Music] analysis I have an important mission for you I want you to uncover a [Music] your we are on it and now and now I'll show you the behind,39.47,61.239,音乐与片中角色对话,mission/you等出现在实验演示情境，不能自动当对真实听众Ask。,unmarked,False,17,23,0,6
+A43,it turned out to be the logistic model which had a pretty strong correlation of 0.78,52.68,62.64,模型拟合结果,相关系数0.78仅说明拟合结果，没有直接说明对谁有什么价值；模型应用价值在后段。,proposed-removal,False,24,27,7,4
+A43,plating I chose to get involved in this because of my skills in computational engineering and my passion for oncology cancer research is an ongoing Mission and I want to be a part of that by making groundbreaking progress in this vast field of the unknown Baylor College of Medicine,20.4,38.2,个人参与动机,技能、肿瘤学兴趣和突破愿望，不是已创造的价值。,unmarked,False,8,15,0,34
+A43,weeks thank you for your time,105.399,110.0,致谢,感谢时间。,unmarked,False,50,50,0,29
+A44,[ MUSIC ],0.001,4.214,音乐提示,片头。,unmarked,False,0,0,0,9
+A44,The iron is the same. But our century demands something more.,129.846,133.533,总结性对照口号,same iron/new century重申创新必要性，不另造功能标签。,unmarked,False,35,36,0,39
+A44,Thank you. [ CLAPPING ] [ MUSIC ],133.533,141.541,致谢与声音,感谢、掌声和音乐。,unmarked,False,37,39,0,9
+A45,"[ MUSIC ] Take a moment... and think about the last plastic bottle
+you threw away.",0.001,8.058,场景唤起,请回想丢弃塑料瓶，引出后文回收问题；不是合作Ask。,unmarked,False,0,2,0,55
+A45,"By the way, PET is the most common
+plastic used in beverage models. When people hear about chemical recycling,
+they might think about harsh chemicals or toxic solvents.",57.006,65.815,概念解释与预期澄清,解释PET及大众对化学回收的疑虑。,unmarked,False,17,19,0,18
+A45,Thank you. [ APPLAUSE ] [ MUSIC ],116.589,124.753,致谢与声音,感谢、掌声、音乐。,unmarked,False,36,38,0,9
+A46,"There's a way to plug that leak. It's called silicon carbide. It's silicon stuff or sibling, which is which gets less limelight, But it's built for the heat and high voltage and high power. It's a billion dollar industry.",50.44,66.4,现有材料方案背景,介绍碳化硅用途与市场，再引出生长缺陷问题；不是讲者本人的方法。,unmarked,False,8,12,0,31
+A46,"So this recipe, it's like a grandmas recipe. It's been there since the 1950s, 60s.",136.14,142.22,配方历史类比,以祖母配方形容长期沿用的工艺，帮助理解。,unmarked,False,34,35,0,37
+A46,That's all from me. Thank you for listening.,160.54,163.54,收束与致谢,结束语。,unmarked,False,42,43,0,24
+A48,um here at Utah Tech there's a lot of opportunities for Innovative exploration within the sciences and aligned with this principle we're researching the,7.879,16.56,机构背景与选题衔接,介绍学校创新机会，未具体提出问题。,unmarked,False,3,6,0,36
+A48,a lot of these compounds have therapeutic effects like as an analgesic anti-inflammatory anti-anxiety and to,25.88,33.16,相关化合物的既有用途,镇痛抗炎等作用为研究背景，不等同本研究效果。,unmarked,False,13,15,0,37
+A48,known as Chine drate or cage this compound is amphilic and non-toxic which makes it a great asset for a transal delivery compound test on the efficacy,34.96,45.28,材料性质与选择理由,载体两亲性、无毒等解释为何采用；名词错识待核。,unmarked,False,18,21,0,38
+A49,some of my initial findings have indicated that poetry serves as a powerful Catalyst for movement two key themes that emerged included emotional resonance conveying the nuances present in the poem and collaboration in connection with dancer feedback,32.8,49.559,创作研究的初步发现,情感共鸣和协作主题是初步研究发现；艺术/人类经验的价值在下一段，不能将主题名称自身等同收益。,proposed-removal,False,14,20,0,31
+A49,about body image which I'm excited to show at the student dance concert this fall by translating the emotive power of,12.799,21.199,未来展示安排,说明秋季舞蹈演出展示，不是邀请购票或参加。,unmarked,False,5,7,0,40
+A49,into The Human Experience thank you,55.64,60.8,致谢,Thank you礼貌收束。,unmarked,False,25,25,0,35
+A50,so what we're studying is the prevalence of different fat species down here in southern Utah,13.639,23.48,研究主题,仅说明研究蝙蝠物种分布，未指出问题、知识缺口或听众需求；可作为研究主题。,proposed-removal,False,3,5,22,38
+A50,and what we found so far is the most prevalent species of bats at the time we do our recordings are Canyon bats big freetail bats and Mexican freetail bats and we have not found a correlation between the time of year and the bat prev once,42.12,63.039,调查结果,报告常见物种及未见季节相关，没有进一步说明这些结果对谁或什么决策有用。,proposed-removal,False,15,21,6,17
+A50,you chose bats because bats are just super interesting they're all around southern Utah and they're just really cool little creatures so what we're,7.72,17.88,兴趣动机,说明喜欢蝙蝠及其常见性，未明确研究缺口。,unmarked,False,0,3,0,35
+A52,through my one small step. Thank you.,56.28,60.32,致谢,感谢听众。,unmarked,False,31,31,0,37
+A53,"[music] the model achieved an 0.92 R squared, matching real C14 experiments.",37.99,45.04,模型性能结果,R²及与同位素实验匹配是模型表现证据，而非对谁有何收益；下一段气候应用才是Sinker。,proposed-removal,False,20,21,0,39
+A53,[music],8.515,10.96,音乐提示,音乐字幕。,unmarked,False,5,5,0,7
+A53,"[music] Developed with MIT collaborators and presented at INFORMS, this work",42.575,48.44,合作与发表资历,说明与MIT合作及会议展示，不能单独证明技术有效。,unmarked,False,22,23,0,35
+A55,growth thank you,53.52,57.199,致谢,thank you不编码Ask。,unmarked,False,19,19,0,16
+A56,thank you,107.439,110.079,致谢,没有明确行动邀请。,unmarked,False,48,48,0,9
+C01,"Over that time, I've learned a few important things about myself.",16.81,19.45,自我反思过渡,列优点前的引导，非独立阶段。,unmarked,False,3,3,0,65
+C02,"management. My passions are making art, editing, and dancing.",18.0,33.7,个人兴趣,艺术、剪辑和舞蹈兴趣，补充个人形象。,unmarked,False,7,9,0,12
+C02,"I am an optimistic, passionate, hardworking, creative, and well-organized.",46.7,55.4,自我特征,乐观勤奋等自我描述，没有行为证据。,unmarked,False,14,16,0,15
+C02,I am willing to do my best and learn new things so that I could be truly globally competitive.,77.4,85.1,职业学习意愿,表达努力和学习以适应全球竞争的愿望。,unmarked,False,27,29,0,12
+C02,Thank you for lending your time watching my video resume.,86.5,91.3,致谢,感谢观看。,unmarked,False,32,33,0,16
+C03,"Unfortunately, being away from the farm without any real ties to the outdoors really left me in limbo. I felt like I didn't belong.",20.74,27.74,个人经历与情绪转折,这是个人离乡归属困扰，是自我叙事的转折；未提出此次推介要替听众解决的问题或机会。,proposed-removal,False,2,3,0,28
+C03,which has allowed me to blend my love of nature and passion for digital media.,33.4,37.02,个人选择的意义,转专业让本人兴趣融合，是个人经历的意义；没有明确面向听众的能力价值或项目收益。,proposed-removal,False,5,5,0,78
+C03,"Living in rural Wisconsin is unlike any experience known to man. Whether they are rising with the roosters to start morning chores or moonlighting to cap off a bountiful fall harvest, the farmer can always find another challenge awaiting them. The times exhausted outdoors cultivate a gratitude and admiration for Mother Nature's magnificent marbles. Throughout my life, a reunion at the countryside brings with it a sense of nostalgia and yearning for childhood memories. It reminds me of crisp autumn mornings spent milking cows and warm summer nights spent over a roaring campfire laughing with friends.",37.64,74.68,成长记忆与情感叙事,借乡村劳动、季节和童年回忆塑造个人审美，不是单独问题/方案。,unmarked,False,6,11,0,133
+C08,"这一跳,跳出我的舒适圈,跳出不凡的二十岁",0.82,8.06,主题口号,用跳出舒适圈引出个人故事。,unmarked,False,0,0,0,20
+C08,满满的经验目前持续转写中 今天要和大家分享的两个方向分别是 我拍摄过的故事还有工作经验分享,24.27,34.51,讲述提纲,预告摄影故事和工作经验，不是研究方法。,unmarked,False,4,6,0,15
+C08,每一个人都是独立的故事 构图和调色都决定着 能不能将故事说得完整、真切,34.51,45.07,职业理念,表达摄影构图调色与讲故事的关系。,unmarked,False,7,9,0,13
+C08,在广告专案管理中 比较著名的是 巴菲特防华鞋的40秒广告 以及王霞峻老师协领的 八方星期团队,76.89,86.35,作品例证,列广告项目/团队作为履历佐证，专名错识需核。,unmarked,False,24,28,0,6
+C08,我喜欢斜杠的原因是因为 我认为固定的工作模式 对我来说都是太撕板 太无趣的 我喜欢斜杠的样子 它是每天有不同的考题 不同的难关 那它的工作上面会比较机器符符一点 但是我觉得对我来说它是具有挑战性 然后有冒险的感觉 所以我非常喜欢血缸的样子 因为它可以使我就是去 接触更多我想要了解 然后我喜欢的事物 那我找工作的依据的话 就是以我喜好的方向 比如说摄影跟善与人沟通的这两块 然后再加上符合我时间的部分 下去延伸做寻找我的工作的部分,101.43,154.64,职业偏好与求职条件,讲斜杠、挑战、个人兴趣和时间安排，未直接提出雇主需求或后续请求。,unmarked,False,36,54,0,14
+C08,谢谢看到这边的你们 我是Bonnie 赖文慧,170.35,173.19,致谢与重报姓名,感谢观看并重述本人。,unmarked,False,60,61,0,12
+C08,拜拜,178.47,179.03,告别,拜拜结束。,unmarked,False,64,64,0,2
+C09,参加志工能让我体会到付出是一种幸福,41.39,46.33,个人感受与动机,这句话是志工活动给本人的幸福感，不是对雇主或受众的明确贡献说明。,proposed-removal,False,6,6,0,17
+C09,接下来是我的讲狀及证书 是我的自我介绍,46.33,66.38,履历展示与收束,指示接下来展示奖状证书，未直接说明价值。,unmarked,False,7,8,0,7
+C09,谢谢,66.38,66.98,致谢,谢谢。,unmarked,False,9,9,0,2
+C15,when you're ready. Okay. Okay. Thank you. Good. One second. I wasn't sorry. Now I'm ready. Thumbs up.,0.08,21.439,录制准备对话,ready/one second等为开始前确认，不是演讲正文阶段。,unmarked,False,0,6,0,10
+C15,Um,59.92,62.92,填充语,um是思考/停顿的语词，没有独立功能内容。,unmarked,False,22,22,0,2
+C15,"impact. So, I'm really pursuing a uh career in medical communications with a uh medical uh mental health policy focus.",71.119,84.479,职业目标,说明医疗传播/心理政策方向。,unmarked,False,27,30,0,6
+C15,August. And uh thank you for your time,113.68,118.35,致谢,感谢时间。,unmarked,False,44,44,0,38
+C15,[Applause],118.35,122.319,掌声,观众声音提示。,unmarked,False,46,46,0,10
+C24,foreign,0.299,2.48,字幕异常,foreign可能非语音正文，需核。,unmarked,False,0,0,0,7
+C24,foreign ER and I know how to handle deadlines,35.04,48.26,字幕残句/能力描述,foreign/ER疑似漏识，deadline能力仍需上下文。,unmarked,False,9,10,0,37
+C24,okay enough about this I think but the real question is what can I bring to your company and hugely enthusiastic about photography videography video editing and I'm a quick learner in my previous,54.059,70.02,设问与技能自述,询问能带来什么并说摄影/剪辑热情、学习快；仅动机与能力，非结果。,unmarked,False,11,16,0,38
+C24,okay so that's all about me I want to tell you that I'm so excited about this opportunity and I want to show you why my last employee called me indispensable,87.42,97.46,自我评价与结尾愿望,兴奋和被称不可替代是自评/评价线索，不据此认定贡献。,unmarked,False,26,29,0,40
+C25,and I hope I get to share it with you,112.92,120.0,分享愿望与收束,“hope I get to share it with you”只表达分享愿望，没有明确请联系、回应或采取下一步，作为弱修辞收束更稳妥。,proposed-removal,False,37,38,29,26
+C25,[Music] what if you only had two minutes to tell your story to let someone into your life just briefly enough so they could see where you're coming from and where you're going well here goes nothing my,1.47,30.8,音乐与叙事邀请,两分钟讲故事的设问是形式引入，不等于问题需求。,unmarked,False,0,5,0,38
+C25,[Music] what started out as the means of getting sponsored turned into a passion that allowed me to continue my creativity even after hanging up my [Music],60.83,83.4,职业兴趣的形成,创作从赞助工具转为长期热情，夹音乐。,unmarked,False,19,24,0,7
+C25,impression so here I am today making my way out to Denver Colorado to fulfill my dream of eventually buying some land and building a tiny house it may not be average but this is my story and I hope,101.56,120.0,个人未来计划,搬家、买地和小房愿望是个人生活目标。,unmarked,False,33,37,0,39
+C25,[Music] oh [Music],120.09,162.499,音乐与感叹,片尾声音。,unmarked,False,39,41,0,7
+C26,I've done so many programs from spots volunteering professional costs multimedia even a technical professional organization and many more even though I am in my early twenties I have few working experiences that helped me to explore myself and my passion in 2018 I,41.46,65.25,经历总述与个人成长,概括参与活动和工作探索，没有完整具体步骤。,unmarked,False,10,16,0,39
+C26,a primary school and from here I finally discover myself as a mentally strong and confident person I am also capable of,79.38,89.31,个人特征反思,认为自己心理强大、自信，是经历后的自我认识。,unmarked,False,23,25,0,37
+C26,health and well-being team my goals for agilely wanna be happy and make my one and only mother problem and of course many things and Deaf culture so do I have for it tips check out my portfolio,124.409,142.55,个人目标及字幕不清,希望幸福、让母亲骄傲，部分词错识明显。,unmarked,False,39,43,0,39
+C26,[Music],142.55,147.36,音乐,片尾提示。,unmarked,False,45,45,0,7
+C28,however it's time for a change from the Canadian rocky mountains I learned early,8.12,13.639,职业转变过渡,说想改变并引出加拿大背景。,unmarked,False,4,5,0,40
+C28,too Australia let's do this s,27.16,32.32,行动感叹,Australia let’s do this是自我鼓励式收束，不是具体雇主请求。,unmarked,False,13,13,0,29
+C29,and for me to have the opportunity to live on Hamilton Island for 6 months to explore one of the most magnificent natural structures to have this opportunity would be absolutely amazing,45.44,58.879,应聘动机,此段只说获岗对本人探索自然非常棒；应保留个人动机，不当雇主/受众价值。,proposed-removal,False,19,24,17,7
+C29,from Kingston Ontario Canada snow is deep here folks so excuse wobbling I wasn't really sure what job I'd do so I graduated from high school went straight,4.72,15.679,环境插话与生涯犹豫,雪地致歉和不知道做什么工作，塑造个人叙事。,unmarked,False,1,4,0,40
+C29,try new things the Great barer Reef is located off the Northeast Coast of Queensland Australia it's composed of over 900 islands and for me to have the,40.559,49.28,目的地背景,介绍大堡礁位置和岛屿数，不能当个人能力。,unmarked,False,16,19,0,39
+C29,amazing thank you for your consideration and I hope to see you on Hamilton Allen soon,55.719,61.879,致谢与见面期待,希望在岛上见是弱社交期待，未要求下一步安排。,unmarked,False,24,26,0,4
+C30,"caretaker for Hamilton Island. Let's start with some questions. Josh, tell us about your first few days on the island. They've been a real whirlwind. I've been stung by a box jellyfish and a dingo ate my baby carrots. What did Tourism Queensland pick you for this job? Well, like some other",2.159,20.08,虚构采访场景,问答及水母/胡萝卜桥段设置为已获岗的想象，不能当真实履历。,unmarked,False,1,8,0,31
+C30,What else? I love to tell travel stories. And that's when the walrus leapt out of the bushes.,34.48,42.559,幽默叙事示例,海象故事展示讲故事风格，不能据此推断真实经历。,unmarked,False,18,20,0,24
+C31,with CBC I know the importance of the Great barer Reef as an ecological miracle and part of a tourism industry from The 1975 gbr MPA to the four criteria fit to become a wh a volunteer in South America building bathrooms for families a bunge jump water out at scuo served all extreme but what's more,8.559,27.08,目的地知识与个人经历杂糅,介绍生态地位及志愿/极限活动，ASR缩写和断句多，需回听。,unmarked,False,4,11,0,34
+C31,through hi there thanks for watching before wrapping up i' just like to say that I've lived on both of Canada's coast and I've come to truly love and admire the ocean I just want to open,44.239,55.0,致谢与个人海洋情感,补充加拿大沿海居住和对海洋的欣赏。,unmarked,False,22,26,0,36
+C31,help others do the same thanks for your consideration,56.64,61.28,致谢,感谢考虑。,unmarked,False,29,30,0,13
+C32,I'll be happy to bridge the gap between exploring reporter and with my training to visualize and materialize,43.2,52.28,岗位能力意向，字幕待辨,exploring reporter/visualize materialize组合语意不清，缺少可确认具体行动；需校听，暂不强标Line。,proposed-removal,False,21,24,15,11
+C32,but until then people of the world remember wisdom begins in Wonder so make time for the world today any you,50.719,61.92,结尾格言与劝勉,“make time for the world”是宽泛劝勉，并非本次应聘的后续行动/回应请求；避免把格言自动标Ask。,proposed-removal,False,25,28,0,13
+C32,worked and lived around the world and nope I'm not a spy variety and passion are what fuel my way so when opportunity and timing line up I'm on my way I play many different roles and activities and that's how I train and maintain both body and mind so turns out I have a couple of,6.96,24.96,性格/生活方式描述,不是间谍、热情、活动及身心训练，塑造个人形象。,unmarked,False,3,10,0,36
+C32,mind so turns out I have a couple of things in common with his mesmerizing under the Great Barrier Reef diverse and complex except I'm not as old and huge and able to be seen from out of space unless there's thousands of creatures and Hidden Treasures to discover but caution is required so please don't touch we must respect and protect nature from Human disregard and let's not forget that living the local culture is a must as well I'll be happy to bridge,21.16,47.0,目的地类比与环保提醒,把自身与珊瑚礁作幽默对照，提醒保护自然文化；并非岗位方案。,unmarked,False,10,21,0,38
+C33,[Music],0.28,2.839,音乐,片头。,unmarked,False,0,0,0,7
+C33,"on the beach. Welcome to the Great Barrier Reef. Acclaimed as one of the seven wonders of the world, the reef stretches over 2,000 km and is brimming with all kinds of marine wildlife. Ever since I was a little toddler, still in diapers, I've dreamed of going to Australia, even being a kangaroo. Come to daddy. Hop on over here. So, choose",38.879,57.44,目的地背景与个人愿望,介绍大堡礁并说童年梦想，kangaroo片中喊话非真实听众Ask。,unmarked,False,19,27,0,38
+V02,"invisible in the gig economy. Imagine if there was a platform where student barbers, nail techs, photographers, really anybody with a talent could showcase their work and offer their services to the peers around them right at their campus. Hi, my name is Pionita.",7.68,26.0,假设方案场景,Imagine if平台情境预告学生互售服务，后续实际机制已另标；可考虑为Line补充，未作为独立diff。,unmarked,False,4,10,0,40
+V02,"I'm Harsh. I'm Vika. I'm Rayon. And we're not just launching an app. We're starting a movement to empower student creators and build stronger communities. Buzz is not just another gig platform. It's a revolutionary student first marketplace designed to empower students to monetize their talents, connect with peers, and confidently access services.",22.4,46.879,团队愿景和产品定位,从成员介绍转到赋能学生创作者、社区和平台定位；与后文具体机制/价值相呼应。,unmarked,False,11,19,0,39
+V02,"services nearby. Buzz is exclusive to students, ensuring a safer and more tailored experience. With the Pinterest",69.68,78.32,目标群体与信任主张,强调只对学生开放和安全适配，属于产品定位/预期价值。,unmarked,False,31,33,0,39
+V02,"Together, let's redefine side hustle culture.",114.56,119.799,共同愿景式口号,redefine side hustle culture没有具体联系、购买或支持动作，不自动Ask。,unmarked,False,53,54,0,8
+V03,enough. Deeptx is here to change that.,22.68,28.64,方案转折提示,here to change that承接诊断问题。,unmarked,False,10,10,0,38
+V03,"Deept DX. So firstly, who is Deeptx for? So Deeptx is basically built for health care professional to accelerate their decision making speed for diagnosis. How does it work? So using",68.159,86.159,目标用户与用途解释,问谁适用，回答医疗工作者及诊断速度，不是新Ask；字幕残句需并读。,unmarked,False,28,32,0,37
+V03,longer. Thank you so much.,132.36,136.92,致谢,感谢听众。,unmarked,False,51,51,0,26
+V04,And we know it's working because we've already built up a weight list of over 30 boxers eager to try our prototype. Real athletes are asking for this solution right now.,83.439,98.799,候补试用意向与项目进展,30多名候补者是需求/进展信号，并不能由此说产品安全效果在起作用；此段未独立解释受益。,proposed-removal,False,32,36,7,24
+V04,"injuries in these sports. That's why we built Headshot X, and here is what it does.",18.64,27.84,方案预告,表示已做产品并要展示，实际机制在后文。,unmarked,False,6,8,0,5
+V04,"the risk of brain injury. Now, why is this important? Let's find out.",45.52,54.96,价值解释的提问过渡,why is this important不是向现场索取答案，而是引导下文。,unmarked,False,18,19,0,31
+V04,This is headshot X. Protecting athletes one round at a time.,106.0,113.079,品牌重述与口号,Protecting athletes概括目标，不作疗效实证。,unmarked,False,41,42,0,20
+V05,"waste management facilities, we have identified four beneficiaries. Our first beneficiary is made waste management facilities. Our second beneficiary is local and state governments. Our third beneficiary is schools and universities where the system will be implemented. And our fourth beneficiary is commercialized spaces such as malls. Our",75.36,95.52,受益对象清单,列出设施、政府、学校和商业场所；仅列谁可能受益，具体收益在已有标注。,unmarked,False,38,46,0,40
+V06,"save up to $7,000 per orchard. And we're thinking beyond just leaks. Our stretch",87.92,94.64,话题转折,And we’re thinking beyond leaks转到扩展路线，未单独提出功能。,unmarked,False,43,44,0,39
+V07,"financial independence. After graduating high school, I didn't attend college. I went straight into the workforce, working toward becoming a mechanic. If I had a program like this, it could have accelerated my career by years. Graduates leave with job ready",44.399,61.52,个人经历与反事实动机,讲者回顾没读大学、做技工，并设想这类课程可加速职业；不是项目实际成效。,unmarked,False,18,24,0,37
+V07,"power shorts industry. Our program is designed for underserved individuals, people who have been overlooked by the traditional education systems, veterans, young adults, justice involved folks. We're creating opportunities one student at a time. We're starting with the goal",63.76,83.759,目标服务对象与愿景,退伍者、青年、司法相关人群是目标对象；one student at a time概括社会意图。,unmarked,False,27,33,0,39
+V07,a model that can grow city by city. The Rev Academy is more than a training program. It's a movement. Let's unlock potential together. We're currently,83.759,94.96,共同愿景式口号,movement/unlock potential为情感号召，后面才有明确找董事/场地/伙伴。,unmarked,False,35,38,0,35
+V07,"hands-on learning and support. At the Rev Academy, we're not just fixing motorcycles. We're building futures.",102.799,111.68,品牌重述与价值口号,不只修车而是build futures，概括使命。,unmarked,False,44,46,0,36
+V08,"of veterary education begins. Our mission is to revolutionize the way veterary students learn, practice, and excel in their field. We are developing",2.56,11.44,使命预告,revolutionize learning是愿景，具体训练平台和收益已另标。,unmarked,False,1,4,0,39
+V10,hello my name is,1.02,4.34,未完成的身份开场,hello my name is后没有可辨姓名，不据此补Intro。,unmarked,False,0,0,0,16
+V10,it's not that's a big idea,69.0,72.38,含混收束,it’s not that’s a big idea语意不清，保留待校听。,unmarked,False,24,24,0,26
+V12,Don't let frost bite your buns.,46.88,49.34,幽默劝购铺垫,frost bite your buns为押韵笑话，后句Get the Hot Seat才明确购买行动。,unmarked,False,20,20,0,31
+V18,"during recovery. With the mobile cup, we're helping patients feel right the first",92.64,98.88,未完成的价值收束,With the ... helping patients ... first末句截断，品牌错识、语意未全，不能补写收益。,unmarked,False,40,42,0,5
+V19,"Nexa. Now, I'm going to take a random guess and say that you probably don't spend that much time daily thinking about the health of cattle. But I'm here",3.12,13.679,听众关注度引导,预设听众少关心牛健康，引入后续经济损失，自己未完整陈述问题。,unmarked,False,1,4,0,40
+V20,"investment over 10 years. The investment provides the opportunity to fuel that growth by allocating funds from pilot testing to product and market development, capitalized on rising demand for healthy snacks and a projected $313,000 Filipino snack market by 2029.",86.439,107.64,融资用途与市场预测,说明拟把钱用于试点和市场开发并引用需求预测；属于计划/商业情境，不是已获收益。,unmarked,False,35,42,0,39
+V20,at the heart of nutrition with masoy. I from the philippines hum fellow at Davis. Thank you very much. Salamat po.,110.2,120.84,身份残句与多语致谢,hum fellow/Davis可能资助身份但错识不全；感谢和Salamat po为致谢。,unmarked,False,45,47,0,39
+V21,[Music],0.08,2.72,音乐提示,片头。,unmarked,False,0,0,0,7
+V21,"most. At Lightlock Bio, we're building the new standard in antibbody purification to power the next generation of biootherrapeutics and diagnostics. Together, we're redefining the future of antibbody purification, one light triggered breakthrough at a time.",80.92,99.76,企业愿景与总结口号,building new standard/redefining future重申定位，未提出具体听众行动。,unmarked,False,37,44,0,5
+V21,[Music],97.2,99.76,音乐提示,片尾。,unmarked,False,45,45,0,7
+V22,in their home. So that's where we come along. Splash is a box that you put by,36.719,42.8,方案转折,that’s where we come along接到设备说明。,unmarked,False,18,19,0,38
+V22,"a longer life equipment wise. So, thank you so much for your time and vote for",90.799,97.759,致谢,感谢时间后才提出vote请求。,unmarked,False,44,45,0,38
+V22,industry. Thank you.,97.759,100.88,致谢,结尾thank you。,unmarked,False,47,47,0,20
+V23,"support their children's learning. At the Makebox, we believe in inspiring the next generation of innovators. With one makebox, there are endless possibilities.",110.24,121.079,使命与可能性口号,inspiring innovators/endless possibilities总结愿景，没有具体行为请求。,unmarked,False,44,48,0,14
+V24,I hope to share more with you soon.,105.119,115.439,交流愿望与礼貌收束,“I hope to share more with you soon”没有明确要求对方回应或联系，是后续分享愿望；不强标Ask。,proposed-removal,False,38,39,15,9
+V24,for real influence. Vibe is performance-based and designed to scale model. We are focusing on Zenzi and,58.879,70.08,模式定位,performance-based and designed to scale形容商业模式，具体收益与收费已经另标。,unmarked,False,21,23,0,35
+V24,"you soon. With VIP, shoppers help brands grow. No big ad spend, just real people sharing what they love. Let's make growth simple.",108.159,121.2,价值重述与口号,顾客帮助品牌成长、无大额广告支出以及make growth simple是收束，不等同具体Ask。,unmarked,False,39,42,0,14
+V33,But this is only the beginning.,29.52,31.2,过渡,提示从现有应用转向未来愿景，本句本身未交代新做法。,unmarked,False,17,17,0,31
+V33,"Imagine a world where simply buying grocery, shopping online or completing challenges in your favourite games automatically generates funding for causes you care about.",31.2,39.65,未来使用情景,设想购物和游戏产生公益资金，尚未说明这些渠道如何接入；可保留为未来使用愿景，不能读作已经实现的功能。,unmarked,False,18,21,0,44
+V34,Thank you.,57.96,61.44,致谢,感谢听众，没有新增回应或后续行动请求。,unmarked,False,23,23,28,38
+V36,This business is built on real life experience.,37.27,40.15,经验依据的引入,用亲身经验引出下一段从业经历，是资历说明的过渡。,unmarked,False,17,18,0,24
+V37,I lived this problem. Now I'm working towards helping the future generation to never experience it again.,54.32,59.52,个人动机与愿望,以自身经历解释创业动机，并表达不让后来者重复困境的愿望；没有新增服务方式或明确听众行动。,unmarked,False,29,31,0,29
+V37,Thank you.,59.52,61.0,致谢,仅感谢听众。,unmarked,False,32,32,0,10
+V38,"We're starting on university campuses, but our vision goes far beyond that. After has a potential to become a daily habit in the office, gyms, airports, and other busy spaces wherever people want coffee.",39.72,55.32,市场扩张愿景,说明起步校园和未来覆盖的场所，尚未陈述扩张已经完成；与最后明确的随时可得价值区分。,proposed-removal,False,18,24,0,28
+V39,and that's what I believe is the future of education.,55.63,59.15,未来愿景,评价这种视觉学习方式代表教育未来，是信念性收束，没有新增可核实的受益或行动请求。,unmarked,False,26,27,0,27
+V40,"Over 90% of participants gave positive feedback. They would consider purchasing our product, highlighting the strong demand.",26.68,32.88,市场测试反馈,报告参与者评价及购买意向，可作为需求证据；不能把意向反馈当作已实现的健康、环境或收入收益。,proposed-removal,False,15,18,0,31
+V40,Thank you.,54.32,57.16,致谢,仅感谢听众。,unmarked,False,31,31,26,36
+V41,Work for safe story for every child deserves to be safe.,56.48,61.12,结尾号召，字幕待辨,“Work for safe story for”语法和请求对象不清，不能自行改成投票或加入请求；下一句是每个儿童应当安全的价值立场。,unmarked,True,31,32,0,32
+V42,"Your walls are working against you, to like for story, to sit and, pause, photograph, or return.",0.07,5.95,问题铺垫，字幕待辨,墙面与顾客停留、拍照或回访之间的铺垫有明显转写断裂；可推知在吸引注意，但不足以精确确认整段问题陈述。,proposed-removal,True,0,2,0,41
+V42,The ones that you spend 67% for. The difference is how space need them feel.,8.67,14.35,成本与体验背景，字幕待辨,“spend 67% for”和“space need them feel”均不完整，不能补写成本含义或因果关系。,proposed-removal,True,4,5,0,43
+V42,Nandos fill the entire brand identity through original art from emerging artists.,14.35,19.31,参照案例,举Nandos通过新兴艺术家作品建立品牌识别的案例，为后面的服务模式提供参照；这不是讲者自己服务的实施过程。,unmarked,False,6,7,0,43
+V42,This is all our collective art. Thank you.,48.75,53.03,结尾署名与致谢,在末尾再提项目名称并致谢，项目名称转写不清；没有可确认的新增行动请求。,unmarked,True,24,24,0,42
+V43,Thank you.,57.45,60.25,致谢,结束时感谢听众，没有提出新的请求。,unmarked,False,32,32,20,30
+V44,"The future of travel isn't seeing more places, it's experiencing places more deeply.",19.72,25.155,旅行理念,以深度体验而非到访数量表达旅游理念，为后面服务定位铺垫；没有具体呈现讲者的实施做法。,unmarked,False,10,12,0,37
+V44,and,45.95,47.07,连接语,连接体验服务与下一段游客及社区受益说明，本词不独立承担五阶段功能。,unmarked,False,24,24,20,23
+V44,Thank you.,63.71,66.83,致谢,仅感谢听众。,unmarked,False,33,33,21,31
+V44,"Our vision is to become the trusted platform for authentic African travel, starting with Kenya.",58.39,66.83,平台发展愿景,希望成为可信的非洲旅游平台并从肯尼亚起步，主要说明企业定位和发展愿景；明确的游客体验及社区收入收益已经在前段给出，本段没有新增具体收益。,proposed-removal,False,30,33,0,20
+V45,Thank you.,56.06,57.9,致谢,仅感谢听众。,unmarked,False,26,26,0,10
+V46,"The demand is already there. 86% of the students surveyed said a tool like this would be extremely useful, and 20 students already signed up for early access.",40.04,51.64,需求调查与注册反馈,调查认为有用及提前注册人数反映潜在需求和兴趣；没有报告学生记忆或学习表现的变化，不能把兴趣指标直接当Sinker。,proposed-removal,False,17,22,0,27
+V48,Thank you.,74.13,76.69,致谢,仅感谢听众。,unmarked,False,11,11,28,38
+V49,Most of our children are frontline workers.,37.6,40.6,群体背景，字幕待辨,“children are frontline workers”与上下文关系异常，不能推断是在说医护、家庭或儿童中的哪一群体；需校听后再判断。,unmarked,True,4,4,0,43
+V49,Microwave macronutrients are a great source of inluminescent bulletproof against the pandemic in this China times.,40.6,47.6,营养作用陈述，字幕待辨,此处把营养成分、疫情和保护作用混成不可连贯理解的句子，无法从原文确认具体主张；不能补成免疫或防疫功效。,unmarked,True,5,5,0,114
+V49,"Greenbasket makes you stay home most with your fruits and vegetables to use safely, but by a hassle, without a hassle, and in order to time your nutritional at the quietest of your home.",47.6,60.6,服务描述，字幕待辨,可辨项目、果蔬与居家安全等词，但配送动作、时效和服务流程转写不完整；暂不据此补Line或产品功效，需回听。,unmarked,True,6,7,0,102
+V49,Thank you.,60.6,67.6,致谢,仅感谢听众。,unmarked,False,8,8,72,82
+V50,The beautiful thing is that most of them have simple mobile phones.,52.96,57.6,实施条件,指出农户已有简单手机，为随后手机问答服务提供实施前提；本句没有提出新的问题或具体干预流程。,unmarked,False,11,12,0,26
+V50,Thank you.,73.96,74.8,致谢,仅感谢听众。,unmarked,False,20,20,0,10
+V51,Thank you.,74.15,75.15,致谢,仅感谢听众。,unmarked,False,10,10,0,10
+V52,We have a physical financial difficulties and aim to overcome it by winning.,51.24,55.24,项目资金约束,资金困难和希望靠获奖解决是项目自身约束与参赛动机；尚未提出听众所面对的问题，也没有直接请求听众投资或采取下一步，暂不强标Hook/Ask。,proposed-removal,False,11,11,0,76
+V57,Why go fishing for lures when you could go fishing with a Shake-N-Bait.,55.49,59.983,结尾推介,以“与其买鱼饵不如用本产品钓鱼”的问句重述卖点，没有明确要听众投资、联系或购买的下一步，保留修辞收束。,unmarked,False,20,21,0,31
+V58,"This proprietary feature has been so well received that we sold
+out of our initial stock and cannot keep up with demand.",30.15,45.02,销售与需求反馈,首批售罄和供不应求是销售进展，用来证明市场兴趣；原句没有说明使用者或投资者因此获得何种收益，不能仅因结果积极就标Sinker。,proposed-removal,False,5,7,78,12
+V58,So who's ready to get a grip on getting rich?,50.59,61.899,对投资者的邀请,承接明确融资条件，who's ready要求现场听众作出参与回应，建议补Ask；这一解释不另设新标签。,unmarked,False,9,10,85,42
+V58,"
+Slap Wraps, an instant equal grip. Thank you.",56.019,61.899,产品口号与致谢,Slap Wraps之后以产品口号结束并感谢听众，不在新增Ask范围内。,unmarked,False,10,10,42,88
+V59,"Career Lead, helping students choose so that they can't lose.",58.71,62.133,结尾口号,用choose/lose押韵概括学生选择方向的好处；未给进一步行动，也没有增加比前文更具体的收益说明。,unmarked,False,24,25,0,24
+V60,"It's not every day someone
+innovates the bathroom. Sink 2.0.",58.04,61.467,创新评价与项目署名,用浴室创新评价和产品名结束，没有请求听众采取下一步。,unmarked,False,26,27,0,9
+V63,"- Let's face it, sometimes men just don't understand women and that's okay. We don't expect you to
+all the time but",4.35,10.67,立场铺垫,用男女可能互不理解的概括建立后面应用设计话题，具体供给不足的问题从现有Hook处开始；性别归因仅是讲者观点。,unmarked,False,0,2,0,39
+V63,"we're
+designing for women and it's because well, women like technology too.",58.89,64.833,服务定位与结尾主张,重申为女性设计及女性也使用技术的主张，承接已经标出的项目名与女性应用路线；没有进一步行动请求。,unmarked,False,20,21,15,40

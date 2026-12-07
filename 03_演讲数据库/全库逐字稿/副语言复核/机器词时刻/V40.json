@@ -1,0 +1,1012 @@
+{
+  "video_id": "V40",
+  "audio_sha256": "7b5042cadb3892c2dbdce3b1ad0cf6c965d4326ebb592bf6b87c54711f94fa58",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.3,
+      "end": 0.84,
+      "word": " Hi,",
+      "probability": 0.81339
+    },
+    {
+      "start": 1.02,
+      "end": 1.14,
+      "word": " I'm",
+      "probability": 0.92087
+    },
+    {
+      "start": 1.14,
+      "end": 1.28,
+      "word": " R",
+      "probability": 0.08186
+    },
+    {
+      "start": 1.28,
+      "end": 1.42,
+      "word": ".S.",
+      "probability": 0.49141
+    },
+    {
+      "start": 1.48,
+      "end": 1.68,
+      "word": " Uzari,",
+      "probability": 0.22877
+    },
+    {
+      "start": 1.9,
+      "end": 2.14,
+      "word": " founder",
+      "probability": 0.89052
+    },
+    {
+      "start": 2.14,
+      "end": 2.3,
+      "word": " of",
+      "probability": 0.99623
+    },
+    {
+      "start": 2.3,
+      "end": 2.54,
+      "word": " Chai",
+      "probability": 0.4403
+    },
+    {
+      "start": 2.54,
+      "end": 2.78,
+      "word": " Kour",
+      "probability": 0.19541
+    },
+    {
+      "start": 2.78,
+      "end": 2.98,
+      "word": " App",
+      "probability": 0.30658
+    },
+    {
+      "start": 2.98,
+      "end": 3.18,
+      "word": " Gen",
+      "probability": 0.23658
+    },
+    {
+      "start": 3.18,
+      "end": 3.46,
+      "word": " Green",
+      "probability": 0.86056
+    },
+    {
+      "start": 3.46,
+      "end": 3.66,
+      "word": " Tea.",
+      "probability": 0.90234
+    },
+    {
+      "start": 4.02,
+      "end": 4.42,
+      "word": " Consumers",
+      "probability": 0.96356
+    },
+    {
+      "start": 4.42,
+      "end": 4.8,
+      "word": " want",
+      "probability": 0.99494
+    },
+    {
+      "start": 4.8,
+      "end": 5.16,
+      "word": " healthier,",
+      "probability": 0.96398
+    },
+    {
+      "start": 5.4,
+      "end": 5.46,
+      "word": " more",
+      "probability": 0.97861
+    },
+    {
+      "start": 5.46,
+      "end": 5.76,
+      "word": " sustainable",
+      "probability": 0.99842
+    },
+    {
+      "start": 5.76,
+      "end": 6.36,
+      "word": " products",
+      "probability": 0.9822
+    },
+    {
+      "start": 6.36,
+      "end": 6.62,
+      "word": " and",
+      "probability": 0.76128
+    },
+    {
+      "start": 6.62,
+      "end": 7.14,
+      "word": " authentic",
+      "probability": 0.99474
+    },
+    {
+      "start": 7.14,
+      "end": 7.36,
+      "word": " App",
+      "probability": 0.16576
+    },
+    {
+      "start": 7.36,
+      "end": 7.56,
+      "word": " Gen",
+      "probability": 0.96766
+    },
+    {
+      "start": 7.56,
+      "end": 7.76,
+      "word": " Tea",
+      "probability": 0.68392
+    },
+    {
+      "start": 7.76,
+      "end": 7.88,
+      "word": " is",
+      "probability": 0.93134
+    },
+    {
+      "start": 7.88,
+      "end": 8.08,
+      "word": " largely",
+      "probability": 0.98879
+    },
+    {
+      "start": 8.08,
+      "end": 8.48,
+      "word": " unavailable",
+      "probability": 0.96372
+    },
+    {
+      "start": 8.48,
+      "end": 8.94,
+      "word": " in",
+      "probability": 0.98609
+    },
+    {
+      "start": 8.94,
+      "end": 9.06,
+      "word": " the",
+      "probability": 0.99596
+    },
+    {
+      "start": 9.06,
+      "end": 9.28,
+      "word": " UK.",
+      "probability": 0.93055
+    },
+    {
+      "start": 10.06,
+      "end": 10.26,
+      "word": " Women",
+      "probability": 0.98432
+    },
+    {
+      "start": 10.26,
+      "end": 10.46,
+      "word": " in",
+      "probability": 0.99574
+    },
+    {
+      "start": 10.46,
+      "end": 10.78,
+      "word": " Afghanistan",
+      "probability": 0.99682
+    },
+    {
+      "start": 10.78,
+      "end": 11.34,
+      "word": " face",
+      "probability": 0.9791
+    },
+    {
+      "start": 11.34,
+      "end": 11.62,
+      "word": " limited",
+      "probability": 0.99683
+    },
+    {
+      "start": 11.62,
+      "end": 12.5,
+      "word": " opportunities",
+      "probability": 0.99482
+    },
+    {
+      "start": 12.5,
+      "end": 12.74,
+      "word": " for",
+      "probability": 0.99705
+    },
+    {
+      "start": 12.74,
+      "end": 12.96,
+      "word": " sustainable",
+      "probability": 0.99211
+    },
+    {
+      "start": 12.96,
+      "end": 13.6,
+      "word": " income.",
+      "probability": 0.99336
+    },
+    {
+      "start": 14.12,
+      "end": 14.38,
+      "word": " Chai",
+      "probability": 0.9916
+    },
+    {
+      "start": 14.38,
+      "end": 14.6,
+      "word": " Kour",
+      "probability": 0.98764
+    },
+    {
+      "start": 14.6,
+      "end": 14.84,
+      "word": " offers",
+      "probability": 0.9949
+    },
+    {
+      "start": 14.84,
+      "end": 15.26,
+      "word": " premium",
+      "probability": 0.9758
+    },
+    {
+      "start": 15.26,
+      "end": 15.58,
+      "word": " App",
+      "probability": 0.93528
+    },
+    {
+      "start": 15.58,
+      "end": 15.8,
+      "word": " Gen",
+      "probability": 0.9918
+    },
+    {
+      "start": 15.8,
+      "end": 16.08,
+      "word": " Green",
+      "probability": 0.98671
+    },
+    {
+      "start": 16.08,
+      "end": 16.32,
+      "word": " Tea",
+      "probability": 0.9513
+    },
+    {
+      "start": 16.32,
+      "end": 16.78,
+      "word": " and",
+      "probability": 0.56518
+    },
+    {
+      "start": 16.78,
+      "end": 17.16,
+      "word": " innovative,",
+      "probability": 0.98826
+    },
+    {
+      "start": 17.3,
+      "end": 18.04,
+      "word": " dissolvable",
+      "probability": 0.79501
+    },
+    {
+      "start": 18.04,
+      "end": 18.32,
+      "word": " tea",
+      "probability": 0.63648
+    },
+    {
+      "start": 18.32,
+      "end": 18.48,
+      "word": " bag",
+      "probability": 0.93491
+    },
+    {
+      "start": 18.48,
+      "end": 18.62,
+      "word": " that",
+      "probability": 0.95013
+    },
+    {
+      "start": 18.62,
+      "end": 18.9,
+      "word": " allows",
+      "probability": 0.99638
+    },
+    {
+      "start": 18.9,
+      "end": 19.22,
+      "word": " tea",
+      "probability": 0.95701
+    },
+    {
+      "start": 19.22,
+      "end": 19.36,
+      "word": " leaves",
+      "probability": 0.95988
+    },
+    {
+      "start": 19.36,
+      "end": 19.58,
+      "word": " to",
+      "probability": 0.99825
+    },
+    {
+      "start": 19.58,
+      "end": 19.84,
+      "word": " fully",
+      "probability": 0.97926
+    },
+    {
+      "start": 19.84,
+      "end": 20.3,
+      "word": " open,",
+      "probability": 0.9972
+    },
+    {
+      "start": 20.9,
+      "end": 21.1,
+      "word": " delivering",
+      "probability": 0.96254
+    },
+    {
+      "start": 21.1,
+      "end": 21.6,
+      "word": " better",
+      "probability": 0.99341
+    },
+    {
+      "start": 21.6,
+      "end": 21.82,
+      "word": " flavour,",
+      "probability": 0.68536
+    },
+    {
+      "start": 22.2,
+      "end": 22.3,
+      "word": " more",
+      "probability": 0.9932
+    },
+    {
+      "start": 22.3,
+      "end": 22.46,
+      "word": " anti",
+      "probability": 0.57886
+    },
+    {
+      "start": 22.46,
+      "end": 23.04,
+      "word": "-oxidants",
+      "probability": 0.81722
+    },
+    {
+      "start": 23.04,
+      "end": 23.32,
+      "word": " and",
+      "probability": 0.86057
+    },
+    {
+      "start": 23.32,
+      "end": 23.54,
+      "word": " less",
+      "probability": 0.99868
+    },
+    {
+      "start": 23.54,
+      "end": 23.8,
+      "word": " waste.",
+      "probability": 0.9947
+    },
+    {
+      "start": 24.42,
+      "end": 24.56,
+      "word": " We've",
+      "probability": 0.872
+    },
+    {
+      "start": 24.56,
+      "end": 24.72,
+      "word": " tested",
+      "probability": 0.99915
+    },
+    {
+      "start": 24.72,
+      "end": 25.08,
+      "word": " market",
+      "probability": 0.99091
+    },
+    {
+      "start": 25.08,
+      "end": 25.52,
+      "word": " interest",
+      "probability": 0.98694
+    },
+    {
+      "start": 25.52,
+      "end": 25.78,
+      "word": " through",
+      "probability": 0.98774
+    },
+    {
+      "start": 25.78,
+      "end": 25.96,
+      "word": " taste",
+      "probability": 0.83142
+    },
+    {
+      "start": 25.96,
+      "end": 26.32,
+      "word": " testing.",
+      "probability": 0.98547
+    },
+    {
+      "start": 26.9,
+      "end": 26.94,
+      "word": " Over",
+      "probability": 0.97782
+    },
+    {
+      "start": 26.94,
+      "end": 27.22,
+      "word": " 90",
+      "probability": 0.97179
+    },
+    {
+      "start": 27.22,
+      "end": 27.56,
+      "word": "%",
+      "probability": 0.83626
+    },
+    {
+      "start": 27.56,
+      "end": 27.7,
+      "word": " of",
+      "probability": 0.97017
+    },
+    {
+      "start": 27.7,
+      "end": 28.12,
+      "word": " participants",
+      "probability": 0.93299
+    },
+    {
+      "start": 28.12,
+      "end": 28.46,
+      "word": " get",
+      "probability": 0.3854
+    },
+    {
+      "start": 28.46,
+      "end": 28.82,
+      "word": " positive",
+      "probability": 0.99502
+    },
+    {
+      "start": 28.82,
+      "end": 29.22,
+      "word": " feedback.",
+      "probability": 0.99902
+    },
+    {
+      "start": 29.7,
+      "end": 29.86,
+      "word": " They",
+      "probability": 0.98671
+    },
+    {
+      "start": 29.86,
+      "end": 29.98,
+      "word": " will",
+      "probability": 0.63997
+    },
+    {
+      "start": 29.98,
+      "end": 30.28,
+      "word": " consider",
+      "probability": 0.97987
+    },
+    {
+      "start": 30.28,
+      "end": 30.76,
+      "word": " purchasing",
+      "probability": 0.99881
+    },
+    {
+      "start": 30.76,
+      "end": 31.04,
+      "word": " our",
+      "probability": 0.94748
+    },
+    {
+      "start": 31.04,
+      "end": 31.26,
+      "word": " product,",
+      "probability": 0.73808
+    },
+    {
+      "start": 31.5,
+      "end": 31.68,
+      "word": " highlighting",
+      "probability": 0.99928
+    },
+    {
+      "start": 31.68,
+      "end": 31.94,
+      "word": " a",
+      "probability": 0.80037
+    },
+    {
+      "start": 31.94,
+      "end": 32.16,
+      "word": " strong",
+      "probability": 0.99851
+    },
+    {
+      "start": 32.16,
+      "end": 32.46,
+      "word": " demand.",
+      "probability": 0.98619
+    },
+    {
+      "start": 33.14,
+      "end": 33.16,
+      "word": " We",
+      "probability": 0.42181
+    },
+    {
+      "start": 33.16,
+      "end": 33.28,
+      "word": " will",
+      "probability": 0.98843
+    },
+    {
+      "start": 33.28,
+      "end": 33.46,
+      "word": " sell",
+      "probability": 0.98412
+    },
+    {
+      "start": 33.46,
+      "end": 33.7,
+      "word": " through",
+      "probability": 0.96074
+    },
+    {
+      "start": 33.7,
+      "end": 33.84,
+      "word": " our",
+      "probability": 0.98959
+    },
+    {
+      "start": 33.84,
+      "end": 34.14,
+      "word": " website",
+      "probability": 0.95051
+    },
+    {
+      "start": 34.14,
+      "end": 34.9,
+      "word": " subscriptions,",
+      "probability": 0.89222
+    },
+    {
+      "start": 35.24,
+      "end": 35.3,
+      "word": " gift",
+      "probability": 0.98664
+    },
+    {
+      "start": 35.3,
+      "end": 35.62,
+      "word": " boxes",
+      "probability": 0.96114
+    },
+    {
+      "start": 35.62,
+      "end": 35.9,
+      "word": " and",
+      "probability": 0.74245
+    },
+    {
+      "start": 35.9,
+      "end": 36.08,
+      "word": " retail",
+      "probability": 0.99782
+    },
+    {
+      "start": 36.08,
+      "end": 36.64,
+      "word": " partnerships.",
+      "probability": 0.96622
+    },
+    {
+      "start": 37.36,
+      "end": 37.38,
+      "word": " Our",
+      "probability": 0.98789
+    },
+    {
+      "start": 37.38,
+      "end": 37.62,
+      "word": " growth",
+      "probability": 0.87045
+    },
+    {
+      "start": 37.62,
+      "end": 37.84,
+      "word": " goal",
+      "probability": 0.99727
+    },
+    {
+      "start": 37.84,
+      "end": 38.0,
+      "word": " is",
+      "probability": 0.99317
+    },
+    {
+      "start": 38.0,
+      "end": 38.1,
+      "word": " to",
+      "probability": 0.99379
+    },
+    {
+      "start": 38.1,
+      "end": 38.38,
+      "word": " purchase",
+      "probability": 0.99924
+    },
+    {
+      "start": 38.38,
+      "end": 38.68,
+      "word": " 20",
+      "probability": 0.60095
+    },
+    {
+      "start": 38.68,
+      "end": 39.1,
+      "word": ",000",
+      "probability": 0.95377
+    },
+    {
+      "start": 39.1,
+      "end": 39.32,
+      "word": " pounds",
+      "probability": 0.95102
+    },
+    {
+      "start": 39.32,
+      "end": 39.54,
+      "word": " of",
+      "probability": 0.99465
+    },
+    {
+      "start": 39.54,
+      "end": 39.72,
+      "word": " tea",
+      "probability": 0.97971
+    },
+    {
+      "start": 39.72,
+      "end": 39.96,
+      "word": " monthly,",
+      "probability": 0.97035
+    },
+    {
+      "start": 40.6,
+      "end": 40.98,
+      "word": " supporting",
+      "probability": 0.9764
+    },
+    {
+      "start": 40.98,
+      "end": 41.4,
+      "word": " women",
+      "probability": 0.98069
+    },
+    {
+      "start": 41.4,
+      "end": 41.58,
+      "word": " in",
+      "probability": 0.99698
+    },
+    {
+      "start": 41.58,
+      "end": 41.86,
+      "word": " Afghanistan.",
+      "probability": 0.9989
+    },
+    {
+      "start": 42.72,
+      "end": 42.8,
+      "word": " Chai",
+      "probability": 0.49987
+    },
+    {
+      "start": 42.8,
+      "end": 43.02,
+      "word": " Kour",
+      "probability": 0.20295
+    },
+    {
+      "start": 43.02,
+      "end": 43.18,
+      "word": " is",
+      "probability": 0.98098
+    },
+    {
+      "start": 43.18,
+      "end": 43.5,
+      "word": " unique,",
+      "probability": 0.88934
+    },
+    {
+      "start": 44.04,
+      "end": 44.3,
+      "word": " combining",
+      "probability": 0.99415
+    },
+    {
+      "start": 44.3,
+      "end": 44.6,
+      "word": " Afghan",
+      "probability": 0.90627
+    },
+    {
+      "start": 44.6,
+      "end": 45.08,
+      "word": " heritage",
+      "probability": 0.99734
+    },
+    {
+      "start": 45.08,
+      "end": 45.42,
+      "word": " in",
+      "probability": 0.98023
+    },
+    {
+      "start": 45.42,
+      "end": 45.54,
+      "word": " the",
+      "probability": 0.99672
+    },
+    {
+      "start": 45.54,
+      "end": 45.72,
+      "word": " UK",
+      "probability": 0.84907
+    },
+    {
+      "start": 45.72,
+      "end": 46.2,
+      "word": " market.",
+      "probability": 0.98647
+    },
+    {
+      "start": 46.9,
+      "end": 47.38,
+      "word": " Environmental",
+      "probability": 0.9496
+    },
+    {
+      "start": 47.38,
+      "end": 47.92,
+      "word": " sustainability,",
+      "probability": 0.98298
+    },
+    {
+      "start": 48.7,
+      "end": 48.84,
+      "word": " health",
+      "probability": 0.99817
+    },
+    {
+      "start": 48.84,
+      "end": 49.18,
+      "word": " benefits",
+      "probability": 0.98578
+    },
+    {
+      "start": 49.18,
+      "end": 49.56,
+      "word": " and",
+      "probability": 0.84111
+    },
+    {
+      "start": 49.56,
+      "end": 49.86,
+      "word": " social",
+      "probability": 0.9962
+    },
+    {
+      "start": 49.86,
+      "end": 50.36,
+      "word": " impact.",
+      "probability": 0.96955
+    },
+    {
+      "start": 51.08,
+      "end": 51.22,
+      "word": " Chai",
+      "probability": 0.99439
+    },
+    {
+      "start": 51.22,
+      "end": 51.42,
+      "word": " Kour",
+      "probability": 0.99501
+    },
+    {
+      "start": 51.42,
+      "end": 51.58,
+      "word": " is",
+      "probability": 0.99438
+    },
+    {
+      "start": 51.58,
+      "end": 51.8,
+      "word": " more",
+      "probability": 0.99637
+    },
+    {
+      "start": 51.8,
+      "end": 51.96,
+      "word": " than",
+      "probability": 0.99765
+    },
+    {
+      "start": 51.96,
+      "end": 52.16,
+      "word": " just",
+      "probability": 0.98881
+    },
+    {
+      "start": 52.16,
+      "end": 52.4,
+      "word": " tea.",
+      "probability": 0.99474
+    },
+    {
+      "start": 52.64,
+      "end": 52.7,
+      "word": " It's",
+      "probability": 0.89604
+    },
+    {
+      "start": 52.7,
+      "end": 53.04,
+      "word": " sustainability,",
+      "probability": 0.9853
+    },
+    {
+      "start": 53.66,
+      "end": 53.8,
+      "word": " empowerment",
+      "probability": 0.99735
+    },
+    {
+      "start": 53.8,
+      "end": 54.36,
+      "word": " and",
+      "probability": 0.94023
+    },
+    {
+      "start": 54.36,
+      "end": 54.58,
+      "word": " culture",
+      "probability": 0.99836
+    },
+    {
+      "start": 54.58,
+      "end": 54.88,
+      "word": " in",
+      "probability": 0.99063
+    },
+    {
+      "start": 54.88,
+      "end": 55.12,
+      "word": " every",
+      "probability": 0.99701
+    },
+    {
+      "start": 55.12,
+      "end": 55.38,
+      "word": " cup.",
+      "probability": 0.61124
+    },
+    {
+      "start": 55.92,
+      "end": 56.18,
+      "word": " you.",
+      "probability": 0.99054
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 5.16,
+      "text": " Hi, I'm R.S. Uzari, founder of Chai Kour App Gen Green Tea. Consumers want healthier,"
+    },
+    {
+      "start": 5.4,
+      "end": 9.28,
+      "text": " more sustainable products and authentic App Gen Tea is largely unavailable in the UK."
+    },
+    {
+      "start": 10.06,
+      "end": 14.84,
+      "text": " Women in Afghanistan face limited opportunities for sustainable income. Chai Kour offers"
+    },
+    {
+      "start": 14.84,
+      "end": 19.36,
+      "text": " premium App Gen Green Tea and innovative, dissolvable tea bag that allows tea leaves"
+    },
+    {
+      "start": 19.36,
+      "end": 24.72,
+      "text": " to fully open, delivering better flavour, more anti-oxidants and less waste. We've tested"
+    },
+    {
+      "start": 24.72,
+      "end": 29.86,
+      "text": " market interest through taste testing. Over 90% of participants get positive feedback. They"
+    },
+    {
+      "start": 29.86,
+      "end": 32.46,
+      "text": " They will consider purchasing our product, highlighting a strong demand."
+    },
+    {
+      "start": 33.14,
+      "end": 36.64,
+      "text": " We will sell through our website subscriptions, gift boxes and retail partnerships."
+    },
+    {
+      "start": 37.36,
+      "end": 41.86,
+      "text": " Our growth goal is to purchase 20,000 pounds of tea monthly, supporting women in Afghanistan."
+    },
+    {
+      "start": 42.72,
+      "end": 46.2,
+      "text": " Chai Kour is unique, combining Afghan heritage in the UK market."
+    },
+    {
+      "start": 46.9,
+      "end": 50.36,
+      "text": " Environmental sustainability, health benefits and social impact."
+    },
+    {
+      "start": 51.08,
+      "end": 52.4,
+      "text": " Chai Kour is more than just tea."
+    },
+    {
+      "start": 52.64,
+      "end": 55.38,
+      "text": " It's sustainability, empowerment and culture in every cup."
+    },
+    {
+      "start": 55.92,
+      "end": 56.18,
+      "text": " Thank you."
+    }
+  ],
+  "created_at": "2026-12-07T13:30:39.189530+08:00"
+}

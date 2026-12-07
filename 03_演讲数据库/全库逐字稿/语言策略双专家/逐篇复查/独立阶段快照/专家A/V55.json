@@ -1,0 +1,21 @@
+{
+  "id": "V55",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "help save our planet.",
+      "occurrence": 0,
+      "reason": "our将环境价值联系听众共享地球。",
+      "uncertain": false
+    }
+  ],
+  "notes": "其余we/our为团队或农户伙伴；机构缩写无展开不虚构定义。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

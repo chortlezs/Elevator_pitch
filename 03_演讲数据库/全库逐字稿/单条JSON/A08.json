@@ -1,0 +1,114 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=xYgopyrbd60",
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.88,
+      "end": 8.32,
+      "text": "Hey, my name is Taylor and this semester"
+    },
+    {
+      "start": 6.72,
+      "end": 10.32,
+      "text": "I'll be doing a research project focused"
+    },
+    {
+      "start": 8.32,
+      "end": 12.559,
+      "text": "on doing vegetation surveys in and"
+    },
+    {
+      "start": 10.32,
+      "end": 15.679,
+      "text": "around the area affected by the flat"
+    },
+    {
+      "start": 12.559,
+      "end": 17.76,
+      "text": "fire of 2021. That fire burned 10,000"
+    },
+    {
+      "start": 15.679,
+      "end": 20.8,
+      "text": "acres northwest of Enterprise, Utah. And"
+    },
+    {
+      "start": 17.76,
+      "end": 23.439,
+      "text": "afterwards, there was a receding project"
+    },
+    {
+      "start": 20.8,
+      "end": 25.279,
+      "text": "done to help establish native vegetation"
+    },
+    {
+      "start": 23.439,
+      "end": 27.76,
+      "text": "in the area as well as keep the"
+    },
+    {
+      "start": 25.279,
+      "end": 30.24,
+      "text": "prevalence of invasive annual grasses"
+    },
+    {
+      "start": 27.76,
+      "end": 32.48,
+      "text": "down. I will be doing surveys in the"
+    },
+    {
+      "start": 30.24,
+      "end": 35.92,
+      "text": "area that was burned and receded as well"
+    },
+    {
+      "start": 32.48,
+      "end": 37.84,
+      "text": "as areas that were unburned nearby to"
+    },
+    {
+      "start": 35.92,
+      "end": 40.64,
+      "text": "help determine the success of that"
+    },
+    {
+      "start": 37.84,
+      "end": 42.399,
+      "text": "project. My research will help us know"
+    },
+    {
+      "start": 40.64,
+      "end": 43.92,
+      "text": "if current methods of receding after a"
+    },
+    {
+      "start": 42.399,
+      "end": 45.6,
+      "text": "fire are adequate or if there needs to"
+    },
+    {
+      "start": 43.92,
+      "end": 48.84,
+      "text": "be further research done to help improve"
+    },
+    {
+      "start": 45.6,
+      "end": 48.84,
+      "text": "those efforts."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=xYgopyrbd60",
+  "caption_type": "自动字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:03.341288+08:00",
+  "source_page": "https://www.youtube.com/watch?v=xYgopyrbd60",
+  "video_metadata": {
+    "title": "Taylor Truman",
+    "author": "Utah Tech University Research Office",
+    "lengthSeconds": "48",
+    "videoId": "xYgopyrbd60"
+  }
+}

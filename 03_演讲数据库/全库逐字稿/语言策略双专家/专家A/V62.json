@@ -1,0 +1,32 @@
+{
+  "id": "V62",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "It's like a match.com for friends.",
+      "occurrence": 0,
+      "reason": "用交友配对网站解释旅行伙伴匹配平台。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Register online for free, tell us about yourself, your ideal travel partners, and where you wanna go.",
+      "occurrence": 0,
+      "reason": "引导听众注册并提供个人偏好。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "yourself, your ideal travel partners, and where you wanna go.",
+      "occurrence": 0,
+      "reason": "yourself/your/you将操作指向听众。",
+      "uncertain": false
+    }
+  ],
+  "notes": "our travel experts为公司团队，已排除听众指称。"
+}

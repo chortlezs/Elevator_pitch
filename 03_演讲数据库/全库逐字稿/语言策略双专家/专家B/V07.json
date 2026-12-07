@@ -1,0 +1,48 @@
+{
+  "id": "V07",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "How do you get a job in a skilled trade if you have no experience, no money for training, and no one to guide you?",
+      "occurrence": 0,
+      "reason": "向听众提出求职困境。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "How do you get a job in a skilled trade if you have no experience, no money for training, and no one to guide you?",
+      "occurrence": 0,
+      "reason": "you代入缺乏资源的学习者。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "underserved individuals, people who have been overlooked by the traditional education systems, veterans, young adults, justice involved folks.",
+      "occurrence": 0,
+      "reason": "以退役军人等说明被忽视群体。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Let's unlock potential together.",
+      "occurrence": 0,
+      "reason": "邀请共同释放潜力。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Let's unlock potential together.",
+      "occurrence": 0,
+      "reason": "let us纳入听众。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

@@ -1,0 +1,36 @@
+{
+  "id": "A50",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "as you can see here we take the uh echometer",
+      "occurrence": 0,
+      "reason": "you指向看设备的听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "as you can see here we take the uh echometer",
+      "occurrence": 0,
+      "reason": "引导看演示设备。",
+      "uncertain": false
+    }
+  ],
+  "notes": "开头you chose bats疑为we chose/采访对象，不能确定听众指称；方法we排除。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "重读全文；片首you chose可能采访问答残句，不纳入；as you can see面向展示听众保留。"
+  },
+  "cross_review": {
+    "note": "重读全文；片首you chose可能采访问答残句，不纳入；as you can see面向展示听众保留。 交叉查看A本稿全部意见后，按原文调整了2项范围/功能/不确定说明。 当前保留指令、观众指称；0处仍待确认。",
+    "changes": [
+      "同标签完整分句范围统一：指令",
+      "同标签完整分句范围统一：观众指称"
+    ]
+  }
+}

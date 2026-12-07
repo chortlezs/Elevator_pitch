@@ -1,0 +1,43 @@
+{
+  "id": "A48",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "therapeutic effects like as an analgesic anti-inflammatory anti-anxiety",
+      "occurrence": 0,
+      "reason": "以镇痛抗炎抗焦虑举例治疗效果。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "a carrier compound known as Chine drate or cage",
+      "occurrence": 0,
+      "reason": "名称与缩写互释，原名明显ASR疑错。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "simulated in futural conditions like with this diffusion cell",
+      "occurrence": 0,
+      "reason": "扩散池为模拟条件的具体示例，但字幕futural等错识，需确认一般与实例关系。",
+      "uncertain": true
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "修订举例：扩散池为模拟条件的具体示例，但字幕futural等错识，需确认一般与实例关系。"
+    ],
+    "review_note": "重读全文；治疗效应实例与载体命名保留；实验条件句不充分是上位下位举例，改为不确定。"
+  },
+  "cross_review": {
+    "note": "重读全文；治疗效应实例与载体命名保留；实验条件句不充分是上位下位举例，改为不确定。 交叉查看A本稿全部意见后，本稿未发现需要采纳的额外标签或范围修改。 当前保留举例、定义；2处仍待确认。",
+    "changes": []
+  }
+}

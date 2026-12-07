@@ -1,0 +1,2094 @@
+{
+  "video_id": "A02",
+  "audio_sha256": "0181a09d7f836ffb5439dd9a9955f4a42365dbb3810218842951d6f1b9919436",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 6.0,
+      "end": 6.4,
+      "word": " U",
+      "probability": 0.29233
+    },
+    {
+      "start": 6.4,
+      "end": 6.52,
+      "word": ".S.",
+      "probability": 0.98629
+    },
+    {
+      "start": 6.88,
+      "end": 7.46,
+      "word": " produces",
+      "probability": 0.99325
+    },
+    {
+      "start": 7.46,
+      "end": 7.86,
+      "word": " over",
+      "probability": 0.99509
+    },
+    {
+      "start": 7.86,
+      "end": 8.62,
+      "word": " 180",
+      "probability": 0.97923
+    },
+    {
+      "start": 8.62,
+      "end": 9.54,
+      "word": " million",
+      "probability": 0.97917
+    },
+    {
+      "start": 9.54,
+      "end": 10.08,
+      "word": " metric",
+      "probability": 0.86916
+    },
+    {
+      "start": 10.08,
+      "end": 10.52,
+      "word": " tons",
+      "probability": 0.97382
+    },
+    {
+      "start": 10.52,
+      "end": 10.82,
+      "word": " of",
+      "probability": 0.98696
+    },
+    {
+      "start": 10.82,
+      "end": 11.0,
+      "word": " carbon",
+      "probability": 0.99369
+    },
+    {
+      "start": 11.0,
+      "end": 11.38,
+      "word": " dioxide",
+      "probability": 0.99513
+    },
+    {
+      "start": 11.38,
+      "end": 11.94,
+      "word": " each",
+      "probability": 0.97984
+    },
+    {
+      "start": 11.94,
+      "end": 12.18,
+      "word": " year",
+      "probability": 0.99936
+    },
+    {
+      "start": 12.18,
+      "end": 12.44,
+      "word": " through",
+      "probability": 0.9648
+    },
+    {
+      "start": 12.44,
+      "end": 12.66,
+      "word": " fossil",
+      "probability": 0.99831
+    },
+    {
+      "start": 12.66,
+      "end": 13.08,
+      "word": " fuels,",
+      "probability": 0.99746
+    },
+    {
+      "start": 13.3,
+      "end": 13.74,
+      "word": " resulting",
+      "probability": 0.99419
+    },
+    {
+      "start": 13.74,
+      "end": 13.92,
+      "word": " in",
+      "probability": 0.99935
+    },
+    {
+      "start": 13.92,
+      "end": 14.22,
+      "word": " disastrous",
+      "probability": 0.9961
+    },
+    {
+      "start": 14.22,
+      "end": 14.7,
+      "word": " ecological",
+      "probability": 0.99572
+    },
+    {
+      "start": 14.7,
+      "end": 15.28,
+      "word": " effects,",
+      "probability": 0.98272
+    },
+    {
+      "start": 15.56,
+      "end": 15.66,
+      "word": " most",
+      "probability": 0.97648
+    },
+    {
+      "start": 15.66,
+      "end": 16.0,
+      "word": " notably",
+      "probability": 0.99487
+    },
+    {
+      "start": 16.0,
+      "end": 16.32,
+      "word": " global",
+      "probability": 0.97222
+    },
+    {
+      "start": 16.32,
+      "end": 16.74,
+      "word": " warming.",
+      "probability": 0.99953
+    },
+    {
+      "start": 17.16,
+      "end": 17.46,
+      "word": " Combined",
+      "probability": 0.98064
+    },
+    {
+      "start": 17.46,
+      "end": 17.64,
+      "word": " with",
+      "probability": 0.99878
+    },
+    {
+      "start": 17.64,
+      "end": 17.72,
+      "word": " the",
+      "probability": 0.99138
+    },
+    {
+      "start": 17.72,
+      "end": 18.24,
+      "word": " skyrocketing",
+      "probability": 0.91708
+    },
+    {
+      "start": 18.24,
+      "end": 18.44,
+      "word": " price",
+      "probability": 0.99663
+    },
+    {
+      "start": 18.44,
+      "end": 18.58,
+      "word": " of",
+      "probability": 0.99718
+    },
+    {
+      "start": 18.58,
+      "end": 18.82,
+      "word": " oil,",
+      "probability": 0.99694
+    },
+    {
+      "start": 19.04,
+      "end": 19.06,
+      "word": " which",
+      "probability": 0.99521
+    },
+    {
+      "start": 19.06,
+      "end": 19.2,
+      "word": " you'll",
+      "probability": 0.97474
+    },
+    {
+      "start": 19.2,
+      "end": 19.42,
+      "word": " see",
+      "probability": 0.99859
+    },
+    {
+      "start": 19.42,
+      "end": 19.5,
+      "word": " if",
+      "probability": 0.96742
+    },
+    {
+      "start": 19.5,
+      "end": 19.6,
+      "word": " you",
+      "probability": 0.9973
+    },
+    {
+      "start": 19.6,
+      "end": 19.86,
+      "word": " pass",
+      "probability": 0.61867
+    },
+    {
+      "start": 19.86,
+      "end": 20.08,
+      "word": " by",
+      "probability": 0.99269
+    },
+    {
+      "start": 20.08,
+      "end": 20.22,
+      "word": " the",
+      "probability": 0.98752
+    },
+    {
+      "start": 20.22,
+      "end": 20.42,
+      "word": " sheets",
+      "probability": 0.9796
+    },
+    {
+      "start": 20.42,
+      "end": 20.76,
+      "word": " down",
+      "probability": 0.98043
+    },
+    {
+      "start": 20.76,
+      "end": 20.86,
+      "word": " the",
+      "probability": 0.9987
+    },
+    {
+      "start": 20.86,
+      "end": 21.1,
+      "word": " road,",
+      "probability": 0.99926
+    },
+    {
+      "start": 21.36,
+      "end": 21.54,
+      "word": " it's",
+      "probability": 0.98911
+    },
+    {
+      "start": 21.54,
+      "end": 21.78,
+      "word": " clear",
+      "probability": 0.99802
+    },
+    {
+      "start": 21.78,
+      "end": 22.0,
+      "word": " that",
+      "probability": 0.99449
+    },
+    {
+      "start": 22.0,
+      "end": 22.1,
+      "word": " our",
+      "probability": 0.99648
+    },
+    {
+      "start": 22.1,
+      "end": 22.42,
+      "word": " reliance",
+      "probability": 0.99903
+    },
+    {
+      "start": 22.42,
+      "end": 22.84,
+      "word": " on",
+      "probability": 0.99859
+    },
+    {
+      "start": 22.84,
+      "end": 23.08,
+      "word": " fossil",
+      "probability": 0.99974
+    },
+    {
+      "start": 23.08,
+      "end": 23.5,
+      "word": " fuels",
+      "probability": 0.99734
+    },
+    {
+      "start": 23.5,
+      "end": 23.76,
+      "word": " for",
+      "probability": 0.98597
+    },
+    {
+      "start": 23.76,
+      "end": 24.28,
+      "word": " transportation",
+      "probability": 0.99855
+    },
+    {
+      "start": 24.28,
+      "end": 24.68,
+      "word": " is",
+      "probability": 0.99574
+    },
+    {
+      "start": 24.68,
+      "end": 24.98,
+      "word": " creating",
+      "probability": 0.99865
+    },
+    {
+      "start": 24.98,
+      "end": 25.54,
+      "word": " economic",
+      "probability": 0.9955
+    },
+    {
+      "start": 25.54,
+      "end": 26.04,
+      "word": " and",
+      "probability": 0.99228
+    },
+    {
+      "start": 26.04,
+      "end": 26.52,
+      "word": " environmental",
+      "probability": 0.99753
+    },
+    {
+      "start": 26.52,
+      "end": 27.02,
+      "word": " crises",
+      "probability": 0.98207
+    },
+    {
+      "start": 27.02,
+      "end": 27.42,
+      "word": " that",
+      "probability": 0.99116
+    },
+    {
+      "start": 27.42,
+      "end": 27.54,
+      "word": " we",
+      "probability": 0.99929
+    },
+    {
+      "start": 27.54,
+      "end": 27.8,
+      "word": " have",
+      "probability": 0.99073
+    },
+    {
+      "start": 27.8,
+      "end": 28.14,
+      "word": " to",
+      "probability": 0.99855
+    },
+    {
+      "start": 28.14,
+      "end": 28.42,
+      "word": " tackle.",
+      "probability": 0.99947
+    },
+    {
+      "start": 28.9,
+      "end": 29.06,
+      "word": " One",
+      "probability": 0.99532
+    },
+    {
+      "start": 29.06,
+      "end": 29.14,
+      "word": " of",
+      "probability": 0.99947
+    },
+    {
+      "start": 29.14,
+      "end": 29.2,
+      "word": " the",
+      "probability": 0.99944
+    },
+    {
+      "start": 29.2,
+      "end": 29.48,
+      "word": " solutions",
+      "probability": 0.99928
+    },
+    {
+      "start": 29.48,
+      "end": 29.68,
+      "word": " I'm",
+      "probability": 0.99266
+    },
+    {
+      "start": 29.68,
+      "end": 29.96,
+      "word": " interested",
+      "probability": 0.99897
+    },
+    {
+      "start": 29.96,
+      "end": 30.46,
+      "word": " in",
+      "probability": 0.99483
+    },
+    {
+      "start": 30.46,
+      "end": 30.72,
+      "word": " is",
+      "probability": 0.95704
+    },
+    {
+      "start": 30.72,
+      "end": 31.28,
+      "word": " substituting",
+      "probability": 0.9968
+    },
+    {
+      "start": 31.28,
+      "end": 31.44,
+      "word": " our",
+      "probability": 0.99664
+    },
+    {
+      "start": 31.44,
+      "end": 31.7,
+      "word": " oil",
+      "probability": 0.9967
+    },
+    {
+      "start": 31.7,
+      "end": 32.04,
+      "word": "-based",
+      "probability": 0.91066
+    },
+    {
+      "start": 32.04,
+      "end": 32.36,
+      "word": " jet",
+      "probability": 0.99142
+    },
+    {
+      "start": 32.36,
+      "end": 32.62,
+      "word": " fuel",
+      "probability": 0.99551
+    },
+    {
+      "start": 32.62,
+      "end": 32.92,
+      "word": " for",
+      "probability": 0.89756
+    },
+    {
+      "start": 32.92,
+      "end": 33.24,
+      "word": " jet",
+      "probability": 0.99398
+    },
+    {
+      "start": 33.24,
+      "end": 33.44,
+      "word": " fuel",
+      "probability": 0.8414
+    },
+    {
+      "start": 33.44,
+      "end": 33.7,
+      "word": " produced",
+      "probability": 0.92832
+    },
+    {
+      "start": 33.7,
+      "end": 34.08,
+      "word": " via",
+      "probability": 0.66354
+    },
+    {
+      "start": 34.08,
+      "end": 34.34,
+      "word": " plants,",
+      "probability": 0.99247
+    },
+    {
+      "start": 34.82,
+      "end": 35.02,
+      "word": " which",
+      "probability": 0.99873
+    },
+    {
+      "start": 35.02,
+      "end": 35.1,
+      "word": " would",
+      "probability": 0.9855
+    },
+    {
+      "start": 35.1,
+      "end": 35.38,
+      "word": " lower",
+      "probability": 0.99858
+    },
+    {
+      "start": 35.38,
+      "end": 35.58,
+      "word": " the",
+      "probability": 0.99794
+    },
+    {
+      "start": 35.58,
+      "end": 35.76,
+      "word": " US",
+      "probability": 0.75392
+    },
+    {
+      "start": 35.76,
+      "end": 36.06,
+      "word": " oil",
+      "probability": 0.98852
+    },
+    {
+      "start": 36.06,
+      "end": 36.42,
+      "word": " demand",
+      "probability": 0.99942
+    },
+    {
+      "start": 36.42,
+      "end": 36.76,
+      "word": " by",
+      "probability": 0.98585
+    },
+    {
+      "start": 36.76,
+      "end": 36.98,
+      "word": " giving",
+      "probability": 0.99835
+    },
+    {
+      "start": 36.98,
+      "end": 37.18,
+      "word": " us",
+      "probability": 0.99488
+    },
+    {
+      "start": 37.18,
+      "end": 37.28,
+      "word": " an",
+      "probability": 0.99414
+    },
+    {
+      "start": 37.28,
+      "end": 37.6,
+      "word": " alternative",
+      "probability": 0.99878
+    },
+    {
+      "start": 37.6,
+      "end": 37.98,
+      "word": " way",
+      "probability": 0.99686
+    },
+    {
+      "start": 37.98,
+      "end": 38.2,
+      "word": " to",
+      "probability": 0.99805
+    },
+    {
+      "start": 38.2,
+      "end": 38.56,
+      "word": " domestically",
+      "probability": 0.99347
+    },
+    {
+      "start": 38.56,
+      "end": 39.02,
+      "word": " produce",
+      "probability": 0.66191
+    },
+    {
+      "start": 39.02,
+      "end": 39.32,
+      "word": " fuel",
+      "probability": 0.99734
+    },
+    {
+      "start": 39.32,
+      "end": 39.94,
+      "word": " while",
+      "probability": 0.65349
+    },
+    {
+      "start": 39.94,
+      "end": 40.5,
+      "word": " simultaneously",
+      "probability": 0.99806
+    },
+    {
+      "start": 40.5,
+      "end": 41.3,
+      "word": " lowering",
+      "probability": 0.99823
+    },
+    {
+      "start": 41.3,
+      "end": 41.54,
+      "word": " the",
+      "probability": 0.99819
+    },
+    {
+      "start": 41.54,
+      "end": 41.76,
+      "word": " net",
+      "probability": 0.99738
+    },
+    {
+      "start": 41.76,
+      "end": 42.08,
+      "word": " carbon",
+      "probability": 0.99714
+    },
+    {
+      "start": 42.08,
+      "end": 42.42,
+      "word": " emissions",
+      "probability": 0.99761
+    },
+    {
+      "start": 42.42,
+      "end": 42.76,
+      "word": " of",
+      "probability": 0.99851
+    },
+    {
+      "start": 42.76,
+      "end": 42.94,
+      "word": " US",
+      "probability": 0.94727
+    },
+    {
+      "start": 42.94,
+      "end": 43.42,
+      "word": " transportation",
+      "probability": 0.99178
+    },
+    {
+      "start": 43.87,
+      "end": 44.14,
+      "word": " as",
+      "probability": 0.54711
+    },
+    {
+      "start": 44.14,
+      "end": 44.24,
+      "word": " the",
+      "probability": 0.99401
+    },
+    {
+      "start": 44.24,
+      "end": 44.42,
+      "word": " plants",
+      "probability": 0.99157
+    },
+    {
+      "start": 44.42,
+      "end": 44.6,
+      "word": " use",
+      "probability": 0.4298
+    },
+    {
+      "start": 44.6,
+      "end": 44.78,
+      "word": " to",
+      "probability": 0.99363
+    },
+    {
+      "start": 44.78,
+      "end": 45.02,
+      "word": " generate",
+      "probability": 0.99889
+    },
+    {
+      "start": 45.02,
+      "end": 45.2,
+      "word": " the",
+      "probability": 0.99554
+    },
+    {
+      "start": 45.2,
+      "end": 45.44,
+      "word": " fuel",
+      "probability": 0.99929
+    },
+    {
+      "start": 45.44,
+      "end": 45.92,
+      "word": " capture",
+      "probability": 0.79095
+    },
+    {
+      "start": 45.92,
+      "end": 46.22,
+      "word": " carbon",
+      "probability": 0.9887
+    },
+    {
+      "start": 46.22,
+      "end": 46.48,
+      "word": " while",
+      "probability": 0.96753
+    },
+    {
+      "start": 46.48,
+      "end": 46.6,
+      "word": " they",
+      "probability": 0.99888
+    },
+    {
+      "start": 46.6,
+      "end": 46.78,
+      "word": " grow.",
+      "probability": 0.99869
+    },
+    {
+      "start": 47.28,
+      "end": 47.48,
+      "word": " This",
+      "probability": 0.99653
+    },
+    {
+      "start": 47.48,
+      "end": 47.86,
+      "word": " process",
+      "probability": 0.99909
+    },
+    {
+      "start": 47.86,
+      "end": 48.28,
+      "word": " is",
+      "probability": 0.99898
+    },
+    {
+      "start": 48.28,
+      "end": 48.6,
+      "word": " reliant",
+      "probability": 0.9995
+    },
+    {
+      "start": 48.6,
+      "end": 49.1,
+      "word": " on",
+      "probability": 0.99879
+    },
+    {
+      "start": 49.1,
+      "end": 49.34,
+      "word": " one",
+      "probability": 0.98488
+    },
+    {
+      "start": 49.34,
+      "end": 49.74,
+      "word": " key",
+      "probability": 0.85911
+    },
+    {
+      "start": 49.74,
+      "end": 50.44,
+      "word": " linchpin,",
+      "probability": 0.86052
+    },
+    {
+      "start": 50.74,
+      "end": 51.28,
+      "word": " bacteria,",
+      "probability": 0.98541
+    },
+    {
+      "start": 51.54,
+      "end": 52.08,
+      "word": " which",
+      "probability": 0.9993
+    },
+    {
+      "start": 52.08,
+      "end": 52.32,
+      "word": " take",
+      "probability": 0.9768
+    },
+    {
+      "start": 52.32,
+      "end": 52.5,
+      "word": " the",
+      "probability": 0.99873
+    },
+    {
+      "start": 52.5,
+      "end": 52.76,
+      "word": " plants",
+      "probability": 0.99853
+    },
+    {
+      "start": 52.76,
+      "end": 53.1,
+      "word": " and",
+      "probability": 0.97955
+    },
+    {
+      "start": 53.1,
+      "end": 53.3,
+      "word": " convert",
+      "probability": 0.99786
+    },
+    {
+      "start": 53.3,
+      "end": 53.5,
+      "word": " them",
+      "probability": 0.99642
+    },
+    {
+      "start": 53.5,
+      "end": 53.66,
+      "word": " into",
+      "probability": 0.9967
+    },
+    {
+      "start": 53.66,
+      "end": 53.94,
+      "word": " compounds",
+      "probability": 0.99817
+    },
+    {
+      "start": 53.94,
+      "end": 54.38,
+      "word": " which",
+      "probability": 0.71587
+    },
+    {
+      "start": 54.38,
+      "end": 54.54,
+      "word": " we",
+      "probability": 0.9977
+    },
+    {
+      "start": 54.54,
+      "end": 54.74,
+      "word": " use",
+      "probability": 0.95898
+    },
+    {
+      "start": 54.74,
+      "end": 54.96,
+      "word": " to",
+      "probability": 0.99958
+    },
+    {
+      "start": 54.96,
+      "end": 55.14,
+      "word": " make",
+      "probability": 0.99877
+    },
+    {
+      "start": 55.14,
+      "end": 55.42,
+      "word": " the",
+      "probability": 0.99378
+    },
+    {
+      "start": 55.42,
+      "end": 55.7,
+      "word": " fuel.",
+      "probability": 0.99913
+    },
+    {
+      "start": 56.14,
+      "end": 56.3,
+      "word": " To",
+      "probability": 0.99779
+    },
+    {
+      "start": 56.3,
+      "end": 56.48,
+      "word": " stay",
+      "probability": 0.99511
+    },
+    {
+      "start": 56.48,
+      "end": 56.82,
+      "word": " economically",
+      "probability": 0.99307
+    },
+    {
+      "start": 56.82,
+      "end": 57.3,
+      "word": " viable,",
+      "probability": 0.99926
+    },
+    {
+      "start": 57.46,
+      "end": 57.62,
+      "word": " we",
+      "probability": 0.99908
+    },
+    {
+      "start": 57.62,
+      "end": 57.76,
+      "word": " have",
+      "probability": 0.99933
+    },
+    {
+      "start": 57.76,
+      "end": 57.9,
+      "word": " to",
+      "probability": 0.99962
+    },
+    {
+      "start": 57.9,
+      "end": 58.36,
+      "word": " optimize",
+      "probability": 0.9808
+    },
+    {
+      "start": 58.36,
+      "end": 58.64,
+      "word": " the",
+      "probability": 0.99935
+    },
+    {
+      "start": 58.64,
+      "end": 59.04,
+      "word": " bacteria",
+      "probability": 0.99905
+    },
+    {
+      "start": 59.04,
+      "end": 59.6,
+      "word": " and",
+      "probability": 0.98729
+    },
+    {
+      "start": 59.6,
+      "end": 59.7,
+      "word": " the",
+      "probability": 0.99426
+    },
+    {
+      "start": 59.7,
+      "end": 60.08,
+      "word": " conditions",
+      "probability": 0.99908
+    },
+    {
+      "start": 60.08,
+      "end": 60.4,
+      "word": " they",
+      "probability": 0.98113
+    },
+    {
+      "start": 60.4,
+      "end": 60.64,
+      "word": " exist",
+      "probability": 0.99528
+    },
+    {
+      "start": 60.64,
+      "end": 61.12,
+      "word": " to",
+      "probability": 0.12569
+    },
+    {
+      "start": 61.12,
+      "end": 61.46,
+      "word": " maximize",
+      "probability": 0.73057
+    },
+    {
+      "start": 61.46,
+      "end": 62.08,
+      "word": " fuel",
+      "probability": 0.93921
+    },
+    {
+      "start": 62.08,
+      "end": 62.44,
+      "word": " conversion.",
+      "probability": 0.98443
+    },
+    {
+      "start": 63.18,
+      "end": 63.54,
+      "word": " Unfortunately,",
+      "probability": 0.95936
+    },
+    {
+      "start": 63.68,
+      "end": 64.04,
+      "word": " bacteria",
+      "probability": 0.99844
+    },
+    {
+      "start": 64.04,
+      "end": 64.42,
+      "word": " are",
+      "probability": 0.99784
+    },
+    {
+      "start": 64.42,
+      "end": 64.64,
+      "word": " harder",
+      "probability": 0.99606
+    },
+    {
+      "start": 64.64,
+      "end": 64.82,
+      "word": " to",
+      "probability": 0.99745
+    },
+    {
+      "start": 64.82,
+      "end": 65.24,
+      "word": " understand",
+      "probability": 0.99762
+    },
+    {
+      "start": 65.24,
+      "end": 65.56,
+      "word": " than",
+      "probability": 0.97961
+    },
+    {
+      "start": 65.56,
+      "end": 65.82,
+      "word": " humans",
+      "probability": 0.98252
+    },
+    {
+      "start": 65.82,
+      "end": 66.16,
+      "word": " or",
+      "probability": 0.97815
+    },
+    {
+      "start": 66.16,
+      "end": 66.44,
+      "word": " machines.",
+      "probability": 0.99722
+    },
+    {
+      "start": 67.1,
+      "end": 67.22,
+      "word": " We",
+      "probability": 0.99345
+    },
+    {
+      "start": 67.22,
+      "end": 67.46,
+      "word": " need",
+      "probability": 0.99879
+    },
+    {
+      "start": 67.46,
+      "end": 67.86,
+      "word": " a",
+      "probability": 0.99233
+    },
+    {
+      "start": 67.86,
+      "end": 68.24,
+      "word": " tool",
+      "probability": 0.99927
+    },
+    {
+      "start": 68.24,
+      "end": 68.5,
+      "word": " that",
+      "probability": 0.99267
+    },
+    {
+      "start": 68.5,
+      "end": 68.62,
+      "word": " can",
+      "probability": 0.97338
+    },
+    {
+      "start": 68.62,
+      "end": 68.78,
+      "word": " decrypt",
+      "probability": 0.99346
+    },
+    {
+      "start": 68.78,
+      "end": 69.3,
+      "word": " how",
+      "probability": 0.99756
+    },
+    {
+      "start": 69.3,
+      "end": 69.54,
+      "word": " they",
+      "probability": 0.99764
+    },
+    {
+      "start": 69.54,
+      "end": 69.82,
+      "word": " operate,",
+      "probability": 0.99945
+    },
+    {
+      "start": 70.3,
+      "end": 70.42,
+      "word": " which",
+      "probability": 0.99804
+    },
+    {
+      "start": 70.42,
+      "end": 70.52,
+      "word": " is",
+      "probability": 0.99836
+    },
+    {
+      "start": 70.52,
+      "end": 70.66,
+      "word": " what",
+      "probability": 0.99888
+    },
+    {
+      "start": 70.66,
+      "end": 70.9,
+      "word": " I",
+      "probability": 0.99617
+    },
+    {
+      "start": 70.9,
+      "end": 71.16,
+      "word": " make",
+      "probability": 0.99408
+    },
+    {
+      "start": 71.16,
+      "end": 71.62,
+      "word": " in",
+      "probability": 0.93591
+    },
+    {
+      "start": 71.62,
+      "end": 71.88,
+      "word": " genome",
+      "probability": 0.97567
+    },
+    {
+      "start": 71.88,
+      "end": 72.42,
+      "word": "-scale",
+      "probability": 0.6705
+    },
+    {
+      "start": 72.42,
+      "end": 73.04,
+      "word": " metabolic",
+      "probability": 0.96133
+    },
+    {
+      "start": 73.04,
+      "end": 73.7,
+      "word": " models.",
+      "probability": 0.99745
+    },
+    {
+      "start": 74.14,
+      "end": 74.34,
+      "word": " These",
+      "probability": 0.99553
+    },
+    {
+      "start": 74.34,
+      "end": 74.46,
+      "word": " are",
+      "probability": 0.99905
+    },
+    {
+      "start": 74.46,
+      "end": 74.78,
+      "word": " mathematical",
+      "probability": 0.99842
+    },
+    {
+      "start": 74.78,
+      "end": 75.36,
+      "word": " networks",
+      "probability": 0.99795
+    },
+    {
+      "start": 75.36,
+      "end": 75.64,
+      "word": " that",
+      "probability": 0.9914
+    },
+    {
+      "start": 75.64,
+      "end": 75.82,
+      "word": " contain",
+      "probability": 0.99644
+    },
+    {
+      "start": 75.82,
+      "end": 76.18,
+      "word": " all",
+      "probability": 0.99903
+    },
+    {
+      "start": 76.18,
+      "end": 76.34,
+      "word": " of",
+      "probability": 0.97432
+    },
+    {
+      "start": 76.34,
+      "end": 76.46,
+      "word": " the",
+      "probability": 0.99797
+    },
+    {
+      "start": 76.46,
+      "end": 76.94,
+      "word": " molecules",
+      "probability": 0.99831
+    },
+    {
+      "start": 76.94,
+      "end": 77.4,
+      "word": " and",
+      "probability": 0.99344
+    },
+    {
+      "start": 77.4,
+      "end": 77.72,
+      "word": " reactions",
+      "probability": 0.99561
+    },
+    {
+      "start": 77.72,
+      "end": 78.14,
+      "word": " that",
+      "probability": 0.9973
+    },
+    {
+      "start": 78.14,
+      "end": 78.32,
+      "word": " exist",
+      "probability": 0.99044
+    },
+    {
+      "start": 78.32,
+      "end": 78.72,
+      "word": " within",
+      "probability": 0.99708
+    },
+    {
+      "start": 78.72,
+      "end": 78.8,
+      "word": " a",
+      "probability": 0.99012
+    },
+    {
+      "start": 78.8,
+      "end": 79.16,
+      "word": " bacteria,",
+      "probability": 0.99558
+    },
+    {
+      "start": 79.56,
+      "end": 79.72,
+      "word": " and",
+      "probability": 0.99841
+    },
+    {
+      "start": 79.72,
+      "end": 79.86,
+      "word": " once",
+      "probability": 0.70287
+    },
+    {
+      "start": 79.86,
+      "end": 80.26,
+      "word": " constructed",
+      "probability": 0.99441
+    },
+    {
+      "start": 80.26,
+      "end": 80.62,
+      "word": " can",
+      "probability": 0.62007
+    },
+    {
+      "start": 80.62,
+      "end": 80.88,
+      "word": " predict",
+      "probability": 0.99909
+    },
+    {
+      "start": 80.88,
+      "end": 81.16,
+      "word": " how",
+      "probability": 0.99906
+    },
+    {
+      "start": 81.16,
+      "end": 81.34,
+      "word": " they",
+      "probability": 0.99927
+    },
+    {
+      "start": 81.34,
+      "end": 81.6,
+      "word": " grow",
+      "probability": 0.99794
+    },
+    {
+      "start": 81.6,
+      "end": 82.14,
+      "word": " and",
+      "probability": 0.86559
+    },
+    {
+      "start": 82.14,
+      "end": 82.3,
+      "word": " how",
+      "probability": 0.99417
+    },
+    {
+      "start": 82.3,
+      "end": 82.42,
+      "word": " they",
+      "probability": 0.99625
+    },
+    {
+      "start": 82.42,
+      "end": 82.56,
+      "word": " can",
+      "probability": 0.99846
+    },
+    {
+      "start": 82.56,
+      "end": 82.64,
+      "word": " be",
+      "probability": 0.99878
+    },
+    {
+      "start": 82.64,
+      "end": 82.98,
+      "word": " optimized",
+      "probability": 0.98714
+    },
+    {
+      "start": 82.98,
+      "end": 83.5,
+      "word": " for",
+      "probability": 0.99707
+    },
+    {
+      "start": 83.5,
+      "end": 83.76,
+      "word": " bio",
+      "probability": 0.67129
+    },
+    {
+      "start": 83.76,
+      "end": 84.18,
+      "word": "-production",
+      "probability": 0.87403
+    },
+    {
+      "start": 84.18,
+      "end": 84.58,
+      "word": " through",
+      "probability": 0.93379
+    },
+    {
+      "start": 84.58,
+      "end": 84.76,
+      "word": " things",
+      "probability": 0.99883
+    },
+    {
+      "start": 84.76,
+      "end": 85.06,
+      "word": " like",
+      "probability": 0.999
+    },
+    {
+      "start": 85.06,
+      "end": 85.28,
+      "word": " DNA",
+      "probability": 0.99728
+    },
+    {
+      "start": 85.28,
+      "end": 85.72,
+      "word": " alterations,",
+      "probability": 0.99318
+    },
+    {
+      "start": 86.44,
+      "end": 86.6,
+      "word": " temperature",
+      "probability": 0.99457
+    },
+    {
+      "start": 86.6,
+      "end": 87.06,
+      "word": " changes,",
+      "probability": 0.99709
+    },
+    {
+      "start": 87.4,
+      "end": 87.54,
+      "word": " pH,",
+      "probability": 0.95049
+    },
+    {
+      "start": 87.56,
+      "end": 88.04,
+      "word": " the",
+      "probability": 0.96196
+    },
+    {
+      "start": 88.04,
+      "end": 88.18,
+      "word": " list",
+      "probability": 0.99608
+    },
+    {
+      "start": 88.18,
+      "end": 88.38,
+      "word": " goes",
+      "probability": 0.99899
+    },
+    {
+      "start": 88.38,
+      "end": 88.6,
+      "word": " on.",
+      "probability": 0.95679
+    },
+    {
+      "start": 88.6,
+      "end": 89.18,
+      "word": " As",
+      "probability": 0.85463
+    },
+    {
+      "start": 89.18,
+      "end": 89.3,
+      "word": " an",
+      "probability": 0.99739
+    },
+    {
+      "start": 89.3,
+      "end": 89.66,
+      "word": " example,",
+      "probability": 0.99939
+    },
+    {
+      "start": 90.08,
+      "end": 90.16,
+      "word": " the",
+      "probability": 0.99708
+    },
+    {
+      "start": 90.16,
+      "end": 90.48,
+      "word": " ability",
+      "probability": 0.99856
+    },
+    {
+      "start": 90.48,
+      "end": 90.72,
+      "word": " to",
+      "probability": 0.99855
+    },
+    {
+      "start": 90.72,
+      "end": 91.08,
+      "word": " take",
+      "probability": 0.99681
+    },
+    {
+      "start": 91.08,
+      "end": 91.5,
+      "word": " plants",
+      "probability": 0.96686
+    },
+    {
+      "start": 91.5,
+      "end": 92.08,
+      "word": " and",
+      "probability": 0.89769
+    },
+    {
+      "start": 92.08,
+      "end": 92.32,
+      "word": " convert",
+      "probability": 0.99827
+    },
+    {
+      "start": 92.32,
+      "end": 92.46,
+      "word": " it",
+      "probability": 0.99428
+    },
+    {
+      "start": 92.46,
+      "end": 92.6,
+      "word": " to",
+      "probability": 0.99623
+    },
+    {
+      "start": 92.6,
+      "end": 92.84,
+      "word": " ethanol,",
+      "probability": 0.98914
+    },
+    {
+      "start": 93.2,
+      "end": 93.22,
+      "word": " a",
+      "probability": 0.99649
+    },
+    {
+      "start": 93.22,
+      "end": 93.42,
+      "word": " key",
+      "probability": 0.99006
+    },
+    {
+      "start": 93.42,
+      "end": 93.86,
+      "word": " step",
+      "probability": 0.99594
+    },
+    {
+      "start": 93.86,
+      "end": 94.36,
+      "word": " inside",
+      "probability": 0.96764
+    },
+    {
+      "start": 94.36,
+      "end": 94.72,
+      "word": " of",
+      "probability": 0.96895
+    },
+    {
+      "start": 94.72,
+      "end": 94.88,
+      "word": " this",
+      "probability": 0.99402
+    },
+    {
+      "start": 94.88,
+      "end": 95.1,
+      "word": " jet",
+      "probability": 0.93132
+    },
+    {
+      "start": 95.1,
+      "end": 95.26,
+      "word": " fuel",
+      "probability": 0.89325
+    },
+    {
+      "start": 95.26,
+      "end": 95.58,
+      "word": " production",
+      "probability": 0.9941
+    },
+    {
+      "start": 95.58,
+      "end": 96.12,
+      "word": " process",
+      "probability": 0.99741
+    },
+    {
+      "start": 96.12,
+      "end": 96.42,
+      "word": " was",
+      "probability": 0.79272
+    },
+    {
+      "start": 96.42,
+      "end": 96.76,
+      "word": " increased",
+      "probability": 0.99675
+    },
+    {
+      "start": 96.76,
+      "end": 97.22,
+      "word": " by",
+      "probability": 0.99444
+    },
+    {
+      "start": 97.22,
+      "end": 97.56,
+      "word": " 50",
+      "probability": 0.96986
+    },
+    {
+      "start": 97.56,
+      "end": 98.18,
+      "word": "%",
+      "probability": 0.7527
+    },
+    {
+      "start": 98.18,
+      "end": 98.62,
+      "word": " in",
+      "probability": 0.99334
+    },
+    {
+      "start": 98.62,
+      "end": 98.74,
+      "word": " a",
+      "probability": 0.99693
+    },
+    {
+      "start": 98.74,
+      "end": 99.04,
+      "word": " single",
+      "probability": 0.99968
+    },
+    {
+      "start": 99.04,
+      "end": 99.6,
+      "word": " bacteria",
+      "probability": 0.99623
+    },
+    {
+      "start": 99.6,
+      "end": 100.36,
+      "word": " using",
+      "probability": 0.94548
+    },
+    {
+      "start": 100.36,
+      "end": 100.8,
+      "word": " metabolic",
+      "probability": 0.96514
+    },
+    {
+      "start": 100.8,
+      "end": 101.3,
+      "word": " model",
+      "probability": 0.99177
+    },
+    {
+      "start": 101.3,
+      "end": 101.74,
+      "word": " predictions.",
+      "probability": 0.99529
+    },
+    {
+      "start": 102.56,
+      "end": 102.66,
+      "word": " Without",
+      "probability": 0.9979
+    },
+    {
+      "start": 102.66,
+      "end": 103.0,
+      "word": " them,",
+      "probability": 0.99026
+    },
+    {
+      "start": 103.0,
+      "end": 103.3,
+      "word": " we'd",
+      "probability": 0.98823
+    },
+    {
+      "start": 103.3,
+      "end": 103.4,
+      "word": " be",
+      "probability": 0.9939
+    },
+    {
+      "start": 103.4,
+      "end": 103.58,
+      "word": " trying",
+      "probability": 0.99652
+    },
+    {
+      "start": 103.58,
+      "end": 103.7,
+      "word": " to",
+      "probability": 0.99904
+    },
+    {
+      "start": 103.7,
+      "end": 103.88,
+      "word": " speak",
+      "probability": 0.99801
+    },
+    {
+      "start": 103.88,
+      "end": 103.98,
+      "word": " a",
+      "probability": 0.98062
+    },
+    {
+      "start": 103.98,
+      "end": 104.18,
+      "word": " foreign",
+      "probability": 0.99788
+    },
+    {
+      "start": 104.18,
+      "end": 104.54,
+      "word": " language",
+      "probability": 0.99919
+    },
+    {
+      "start": 104.54,
+      "end": 104.94,
+      "word": " with",
+      "probability": 0.92863
+    },
+    {
+      "start": 104.94,
+      "end": 105.36,
+      "word": " little",
+      "probability": 0.7219
+    },
+    {
+      "start": 105.36,
+      "end": 105.5,
+      "word": " more",
+      "probability": 0.99723
+    },
+    {
+      "start": 105.5,
+      "end": 105.62,
+      "word": " than",
+      "probability": 0.99673
+    },
+    {
+      "start": 105.62,
+      "end": 105.82,
+      "word": " trial",
+      "probability": 0.99828
+    },
+    {
+      "start": 105.82,
+      "end": 106.1,
+      "word": " and",
+      "probability": 0.99241
+    },
+    {
+      "start": 106.1,
+      "end": 106.38,
+      "word": " error,",
+      "probability": 0.99988
+    },
+    {
+      "start": 106.76,
+      "end": 106.96,
+      "word": " but",
+      "probability": 0.99816
+    },
+    {
+      "start": 106.96,
+      "end": 107.18,
+      "word": " these",
+      "probability": 0.99192
+    },
+    {
+      "start": 107.18,
+      "end": 107.42,
+      "word": " models",
+      "probability": 0.9471
+    },
+    {
+      "start": 107.42,
+      "end": 107.8,
+      "word": " creation",
+      "probability": 0.7051
+    },
+    {
+      "start": 107.8,
+      "end": 108.3,
+      "word": " and",
+      "probability": 0.99052
+    },
+    {
+      "start": 108.3,
+      "end": 108.66,
+      "word": " analysis",
+      "probability": 0.99756
+    },
+    {
+      "start": 108.66,
+      "end": 109.2,
+      "word": " serve",
+      "probability": 0.99011
+    },
+    {
+      "start": 109.2,
+      "end": 109.48,
+      "word": " as",
+      "probability": 0.99934
+    },
+    {
+      "start": 109.48,
+      "end": 110.0,
+      "word": " biological",
+      "probability": 0.99338
+    },
+    {
+      "start": 110.0,
+      "end": 110.6,
+      "word": " Rosetta",
+      "probability": 0.8451
+    },
+    {
+      "start": 110.6,
+      "end": 111.02,
+      "word": " stones,",
+      "probability": 0.85171
+    },
+    {
+      "start": 111.02,
+      "end": 111.74,
+      "word": " pushing",
+      "probability": 0.99893
+    },
+    {
+      "start": 111.74,
+      "end": 112.02,
+      "word": " forward",
+      "probability": 0.54578
+    },
+    {
+      "start": 112.02,
+      "end": 112.14,
+      "word": " the",
+      "probability": 0.99561
+    },
+    {
+      "start": 112.14,
+      "end": 112.62,
+      "word": " optimization",
+      "probability": 0.98214
+    },
+    {
+      "start": 112.62,
+      "end": 112.9,
+      "word": " of",
+      "probability": 0.99729
+    },
+    {
+      "start": 112.9,
+      "end": 113.08,
+      "word": " jet",
+      "probability": 0.97131
+    },
+    {
+      "start": 113.08,
+      "end": 113.32,
+      "word": " fuel",
+      "probability": 0.99881
+    },
+    {
+      "start": 113.32,
+      "end": 113.52,
+      "word": " from",
+      "probability": 0.99509
+    },
+    {
+      "start": 113.52,
+      "end": 113.76,
+      "word": " plants",
+      "probability": 0.99845
+    },
+    {
+      "start": 113.76,
+      "end": 114.32,
+      "word": " and",
+      "probability": 0.87258
+    },
+    {
+      "start": 114.32,
+      "end": 114.4,
+      "word": " our",
+      "probability": 0.98576
+    },
+    {
+      "start": 114.4,
+      "end": 114.76,
+      "word": " knowledge",
+      "probability": 0.9987
+    },
+    {
+      "start": 114.76,
+      "end": 115.0,
+      "word": " of",
+      "probability": 0.9984
+    },
+    {
+      "start": 115.0,
+      "end": 115.22,
+      "word": " biology",
+      "probability": 0.99754
+    },
+    {
+      "start": 115.22,
+      "end": 115.86,
+      "word": " at",
+      "probability": 0.99545
+    },
+    {
+      "start": 115.86,
+      "end": 116.06,
+      "word": " large.",
+      "probability": 0.9946
+    },
+    {
+      "start": 116.64,
+      "end": 116.7,
+      "word": " Thank",
+      "probability": 0.98954
+    },
+    {
+      "start": 116.7,
+      "end": 116.84,
+      "word": " you.",
+      "probability": 0.99817
+    }
+  ],
+  "segments": [
+    {
+      "start": 6.0,
+      "end": 12.44,
+      "text": " U.S. transportation produces over 180 million metric tons of carbon dioxide each year through"
+    },
+    {
+      "start": 12.44,
+      "end": 16.74,
+      "text": " fossil fuels, resulting in disastrous ecological effects, most notably global warming."
+    },
+    {
+      "start": 17.16,
+      "end": 20.42,
+      "text": " Combined with the skyrocketing price of oil, which you'll see if you pass by the sheets"
+    },
+    {
+      "start": 20.42,
+      "end": 24.98,
+      "text": " down the road, it's clear that our reliance on fossil fuels for transportation is creating"
+    },
+    {
+      "start": 24.98,
+      "end": 28.42,
+      "text": " economic and environmental crises that we have to tackle."
+    },
+    {
+      "start": 28.9,
+      "end": 33.24,
+      "text": " One of the solutions I'm interested in is substituting our oil-based jet fuel for jet"
+    },
+    {
+      "start": 33.24,
+      "end": 37.6,
+      "text": " fuel produced via plants, which would lower the US oil demand by giving us an alternative"
+    },
+    {
+      "start": 37.6,
+      "end": 43.42,
+      "text": " way to domestically produce fuel while simultaneously lowering the net carbon emissions of US transportation"
+    },
+    {
+      "start": 43.87,
+      "end": 46.78,
+      "text": " as the plants use to generate the fuel capture carbon while they grow."
+    },
+    {
+      "start": 47.28,
+      "end": 53.3,
+      "text": " This process is reliant on one key linchpin, bacteria, which take the plants and convert"
+    },
+    {
+      "start": 53.3,
+      "end": 55.7,
+      "text": " them into compounds which we use to make the fuel."
+    },
+    {
+      "start": 56.14,
+      "end": 60.64,
+      "text": " To stay economically viable, we have to optimize the bacteria and the conditions they exist"
+    },
+    {
+      "start": 60.64,
+      "end": 66.44,
+      "text": " to maximize fuel conversion. Unfortunately, bacteria are harder to understand than humans or machines."
+    },
+    {
+      "start": 67.1,
+      "end": 73.7,
+      "text": " We need a tool that can decrypt how they operate, which is what I make in genome-scale metabolic models."
+    },
+    {
+      "start": 74.14,
+      "end": 79.16,
+      "text": " These are mathematical networks that contain all of the molecules and reactions that exist within a bacteria,"
+    },
+    {
+      "start": 79.56,
+      "end": 84.18,
+      "text": " and once constructed can predict how they grow and how they can be optimized for bio-production"
+    },
+    {
+      "start": 84.18,
+      "end": 88.6,
+      "text": " through things like DNA alterations, temperature changes, pH, the list goes on."
+    },
+    {
+      "start": 88.6,
+      "end": 94.36,
+      "text": " As an example, the ability to take plants and convert it to ethanol, a key step inside"
+    },
+    {
+      "start": 94.36,
+      "end": 100.8,
+      "text": " of this jet fuel production process was increased by 50% in a single bacteria using metabolic"
+    },
+    {
+      "start": 100.8,
+      "end": 101.74,
+      "text": " model predictions."
+    },
+    {
+      "start": 102.56,
+      "end": 106.38,
+      "text": " Without them, we'd be trying to speak a foreign language with little more than trial and error,"
+    },
+    {
+      "start": 106.76,
+      "end": 112.02,
+      "text": " but these models creation and analysis serve as biological Rosetta stones, pushing forward"
+    },
+    {
+      "start": 112.02,
+      "end": 116.06,
+      "text": " the optimization of jet fuel from plants and our knowledge of biology at large."
+    },
+    {
+      "start": 116.64,
+      "end": 116.84,
+      "text": " Thank you."
+    }
+  ],
+  "created_at": "2026-12-07T13:22:02.733848+08:00"
+}

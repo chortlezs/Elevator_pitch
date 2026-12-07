@@ -1,0 +1,9 @@
+{
+  "original_disputes": 302,
+  "uncertain": 294,
+  "concrete_agreement": 8,
+  "reviewed_audio_tracks": 101,
+  "agreed_does_not_mean_verified": true,
+  "consensus_annotations": 15,
+  "raw_302_and_original_annotations_preserved": true
+}

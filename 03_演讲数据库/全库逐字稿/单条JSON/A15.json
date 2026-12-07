@@ -1,0 +1,89 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=fAT4ZIPObXY",
+  "language": "en-CA",
+  "segments": [
+    {
+      "start": 9.68,
+      "end": 13.12,
+      "text": "My laces may look knotted, but \nthey can still be easily undone."
+    },
+    {
+      "start": 13.12,
+      "end": 17.36,
+      "text": "But, if I fuse the ends to form a closed \nloop, now it can’t be untied without cutting."
+    },
+    {
+      "start": 17.36,
+      "end": 21.2,
+      "text": "This is a mathematical knot — a tangled \nloop that lives in 3-dimensional space."
+    },
+    {
+      "start": 21.2,
+      "end": 26.16,
+      "text": "These are just the simplest of knots living in \nthe infinitely tangled universe of knot theory."
+    },
+    {
+      "start": 26.16,
+      "end": 30.24,
+      "text": "To understand knots more deeply, \nmathematicians use tools called invariants,"
+    },
+    {
+      "start": 30.24,
+      "end": 33.68,
+      "text": "which are properties that stay the \nsame no matter how the knot looks."
+    },
+    {
+      "start": 33.68,
+      "end": 37.92,
+      "text": "Invariants can be in various forms such \nas a number, equations and pictures."
+    },
+    {
+      "start": 37.92,
+      "end": 42.64,
+      "text": "One of the most powerful invariants comes \nin a package called knot Floer homology."
+    },
+    {
+      "start": 42.64,
+      "end": 47.84,
+      "text": "Knot floer homology is a machine — it takes as \ninput a Heegaard diagram —a special picture of"
+    },
+    {
+      "start": 47.84,
+      "end": 52.8,
+      "text": "the knot — and produces the infinity \nknot Floer complex, or CFK infinity."
+    },
+    {
+      "start": 52.8,
+      "end": 56.32,
+      "text": "This is the invariant — a \nmultilayered, algebraic structure."
+    },
+    {
+      "start": 56.32,
+      "end": 61.76,
+      "text": "I simplify CFK in my research using a method \ncalled persistence — a kind of scanner that"
+    },
+    {
+      "start": 61.76,
+      "end": 65.44,
+      "text": "extracts only essential patterns.\n \nThe goal is to use this method to"
+    },
+    {
+      "start": 65.44,
+      "end": 69.84,
+      "text": "find a formal classification of this \npowerful invariant, CFK infinity."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=fAT4ZIPObXY",
+  "caption_type": "人工字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:08.151753+08:00",
+  "source_page": "https://www.youtube.com/watch?v=fAT4ZIPObXY",
+  "video_metadata": {
+    "title": "Untangling Knots, Algebraically: Knot Floer Homology _ Jordan Isaacs",
+    "author": "uOGRADflix Concours-Competition",
+    "lengthSeconds": "70",
+    "videoId": "fAT4ZIPObXY"
+  }
+}

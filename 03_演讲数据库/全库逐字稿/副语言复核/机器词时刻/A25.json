@@ -1,0 +1,2061 @@
+{
+  "video_id": "A25",
+  "audio_sha256": "683af231ec50587d97a65e729b7de2f0f13051856b60158adda32676c1f2da67",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.34,
+      "end": 0.78,
+      "word": " Hey",
+      "probability": 0.81612
+    },
+    {
+      "start": 0.78,
+      "end": 1.1,
+      "word": " there,",
+      "probability": 0.91738
+    },
+    {
+      "start": 1.54,
+      "end": 1.72,
+      "word": " we're",
+      "probability": 0.69996
+    },
+    {
+      "start": 1.72,
+      "end": 1.82,
+      "word": " the",
+      "probability": 0.94975
+    },
+    {
+      "start": 1.82,
+      "end": 1.96,
+      "word": " UT",
+      "probability": 0.97791
+    },
+    {
+      "start": 1.96,
+      "end": 2.2,
+      "word": " Fish",
+      "probability": 0.97888
+    },
+    {
+      "start": 2.2,
+      "end": 2.5,
+      "word": " Behavior",
+      "probability": 0.77126
+    },
+    {
+      "start": 2.5,
+      "end": 2.88,
+      "word": " Lab.",
+      "probability": 0.97694
+    },
+    {
+      "start": 3.54,
+      "end": 3.6,
+      "word": " Come",
+      "probability": 0.99136
+    },
+    {
+      "start": 3.6,
+      "end": 3.74,
+      "word": " on",
+      "probability": 0.69968
+    },
+    {
+      "start": 3.74,
+      "end": 3.84,
+      "word": " an",
+      "probability": 0.88869
+    },
+    {
+      "start": 3.84,
+      "end": 4.16,
+      "word": " experiment",
+      "probability": 0.99812
+    },
+    {
+      "start": 4.16,
+      "end": 4.52,
+      "word": " with",
+      "probability": 0.99887
+    },
+    {
+      "start": 4.52,
+      "end": 4.72,
+      "word": " us.",
+      "probability": 0.99864
+    },
+    {
+      "start": 5.6,
+      "end": 5.7,
+      "word": " Our",
+      "probability": 0.99342
+    },
+    {
+      "start": 5.7,
+      "end": 6.0,
+      "word": " research",
+      "probability": 0.99805
+    },
+    {
+      "start": 6.0,
+      "end": 6.4,
+      "word": " begins",
+      "probability": 0.99564
+    },
+    {
+      "start": 6.4,
+      "end": 6.74,
+      "word": " at",
+      "probability": 0.98747
+    },
+    {
+      "start": 6.74,
+      "end": 7.14,
+      "word": " Bracken",
+      "probability": 0.798
+    },
+    {
+      "start": 7.14,
+      "end": 7.28,
+      "word": " Ridge",
+      "probability": 0.95573
+    },
+    {
+      "start": 7.28,
+      "end": 7.52,
+      "word": " Field",
+      "probability": 0.80719
+    },
+    {
+      "start": 7.52,
+      "end": 7.8,
+      "word": " Laboratory,",
+      "probability": 0.9916
+    },
+    {
+      "start": 8.36,
+      "end": 8.38,
+      "word": " where",
+      "probability": 0.99596
+    },
+    {
+      "start": 8.38,
+      "end": 8.48,
+      "word": " we",
+      "probability": 0.99818
+    },
+    {
+      "start": 8.48,
+      "end": 8.76,
+      "word": " collect",
+      "probability": 0.9953
+    },
+    {
+      "start": 8.76,
+      "end": 9.0,
+      "word": " piece",
+      "probability": 0.39082
+    },
+    {
+      "start": 9.0,
+      "end": 9.18,
+      "word": " of",
+      "probability": 0.30858
+    },
+    {
+      "start": 9.18,
+      "end": 9.5,
+      "word": " leons,",
+      "probability": 0.50904
+    },
+    {
+      "start": 10.02,
+      "end": 10.16,
+      "word": " an",
+      "probability": 0.99186
+    },
+    {
+      "start": 10.16,
+      "end": 10.4,
+      "word": " invasive",
+      "probability": 0.9994
+    },
+    {
+      "start": 10.4,
+      "end": 11.0,
+      "word": " species",
+      "probability": 0.99954
+    },
+    {
+      "start": 11.0,
+      "end": 11.32,
+      "word": " of",
+      "probability": 0.98975
+    },
+    {
+      "start": 11.32,
+      "end": 11.66,
+      "word": " small,",
+      "probability": 0.99281
+    },
+    {
+      "start": 11.94,
+      "end": 12.18,
+      "word": " live",
+      "probability": 0.8707
+    },
+    {
+      "start": 12.18,
+      "end": 12.54,
+      "word": "-bearing,",
+      "probability": 0.90135
+    },
+    {
+      "start": 12.8,
+      "end": 12.94,
+      "word": " freshwater",
+      "probability": 0.94
+    },
+    {
+      "start": 12.94,
+      "end": 13.48,
+      "word": " fish,",
+      "probability": 0.99159
+    },
+    {
+      "start": 13.7,
+      "end": 14.2,
+      "word": " often",
+      "probability": 0.99739
+    },
+    {
+      "start": 14.2,
+      "end": 14.46,
+      "word": " used",
+      "probability": 0.98449
+    },
+    {
+      "start": 14.46,
+      "end": 14.68,
+      "word": " in",
+      "probability": 0.99772
+    },
+    {
+      "start": 14.68,
+      "end": 14.92,
+      "word": " behavioral",
+      "probability": 0.96504
+    },
+    {
+      "start": 14.92,
+      "end": 15.48,
+      "word": " studies.",
+      "probability": 0.99949
+    },
+    {
+      "start": 16.44,
+      "end": 16.94,
+      "word": " Specifically,",
+      "probability": 0.99483
+    },
+    {
+      "start": 17.28,
+      "end": 17.4,
+      "word": " we",
+      "probability": 0.998
+    },
+    {
+      "start": 17.4,
+      "end": 17.58,
+      "word": " work",
+      "probability": 0.99621
+    },
+    {
+      "start": 17.58,
+      "end": 17.76,
+      "word": " with",
+      "probability": 0.70484
+    },
+    {
+      "start": 17.76,
+      "end": 18.14,
+      "word": " gumbisia",
+      "probability": 0.3097
+    },
+    {
+      "start": 18.14,
+      "end": 18.66,
+      "word": " oftenus",
+      "probability": 0.27679
+    },
+    {
+      "start": 18.66,
+      "end": 18.9,
+      "word": " or",
+      "probability": 0.69958
+    },
+    {
+      "start": 18.9,
+      "end": 19.12,
+      "word": " western",
+      "probability": 0.6794
+    },
+    {
+      "start": 19.12,
+      "end": 19.5,
+      "word": " mosquito",
+      "probability": 0.9963
+    },
+    {
+      "start": 19.5,
+      "end": 20.0,
+      "word": " fish.",
+      "probability": 0.97411
+    },
+    {
+      "start": 20.78,
+      "end": 20.9,
+      "word": " These",
+      "probability": 0.97978
+    },
+    {
+      "start": 20.9,
+      "end": 21.26,
+      "word": " fish",
+      "probability": 0.99664
+    },
+    {
+      "start": 21.26,
+      "end": 21.6,
+      "word": " have",
+      "probability": 0.99109
+    },
+    {
+      "start": 21.6,
+      "end": 21.82,
+      "word": " likely",
+      "probability": 0.99697
+    },
+    {
+      "start": 21.82,
+      "end": 22.42,
+      "word": " experienced",
+      "probability": 0.73029
+    },
+    {
+      "start": 22.42,
+      "end": 22.88,
+      "word": " predation",
+      "probability": 0.98893
+    },
+    {
+      "start": 22.88,
+      "end": 23.04,
+      "word": " in",
+      "probability": 0.99303
+    },
+    {
+      "start": 23.04,
+      "end": 23.12,
+      "word": " the",
+      "probability": 0.998
+    },
+    {
+      "start": 23.12,
+      "end": 23.36,
+      "word": " wild",
+      "probability": 0.99829
+    },
+    {
+      "start": 23.36,
+      "end": 23.68,
+      "word": " from",
+      "probability": 0.97838
+    },
+    {
+      "start": 23.68,
+      "end": 23.9,
+      "word": " larger",
+      "probability": 0.99475
+    },
+    {
+      "start": 23.9,
+      "end": 24.34,
+      "word": " fish",
+      "probability": 0.99895
+    },
+    {
+      "start": 24.34,
+      "end": 24.88,
+      "word": " and",
+      "probability": 0.81873
+    },
+    {
+      "start": 24.88,
+      "end": 25.1,
+      "word": " birds",
+      "probability": 0.99037
+    },
+    {
+      "start": 25.1,
+      "end": 25.44,
+      "word": " such",
+      "probability": 0.8569
+    },
+    {
+      "start": 25.44,
+      "end": 25.62,
+      "word": " as",
+      "probability": 0.99883
+    },
+    {
+      "start": 25.62,
+      "end": 26.04,
+      "word": " herons.",
+      "probability": 0.68541
+    },
+    {
+      "start": 26.68,
+      "end": 27.32,
+      "word": " Once",
+      "probability": 0.87786
+    },
+    {
+      "start": 27.32,
+      "end": 27.74,
+      "word": " collected,",
+      "probability": 0.99155
+    },
+    {
+      "start": 28.14,
+      "end": 28.18,
+      "word": " the",
+      "probability": 0.98727
+    },
+    {
+      "start": 28.18,
+      "end": 28.42,
+      "word": " fish",
+      "probability": 0.9976
+    },
+    {
+      "start": 28.42,
+      "end": 28.62,
+      "word": " are",
+      "probability": 0.99611
+    },
+    {
+      "start": 28.62,
+      "end": 29.06,
+      "word": " transported",
+      "probability": 0.99947
+    },
+    {
+      "start": 29.06,
+      "end": 29.38,
+      "word": " to",
+      "probability": 0.9942
+    },
+    {
+      "start": 29.38,
+      "end": 29.48,
+      "word": " our",
+      "probability": 0.89197
+    },
+    {
+      "start": 29.48,
+      "end": 29.76,
+      "word": " temperature",
+      "probability": 0.97838
+    },
+    {
+      "start": 29.76,
+      "end": 30.14,
+      "word": "-controlled",
+      "probability": 0.71617
+    },
+    {
+      "start": 30.14,
+      "end": 30.56,
+      "word": " fish",
+      "probability": 0.98295
+    },
+    {
+      "start": 30.56,
+      "end": 30.82,
+      "word": " room,",
+      "probability": 0.8888
+    },
+    {
+      "start": 31.18,
+      "end": 31.36,
+      "word": " home",
+      "probability": 0.98022
+    },
+    {
+      "start": 31.36,
+      "end": 31.52,
+      "word": " to",
+      "probability": 0.99889
+    },
+    {
+      "start": 31.52,
+      "end": 31.76,
+      "word": " several",
+      "probability": 0.99408
+    },
+    {
+      "start": 31.76,
+      "end": 32.22,
+      "word": " species",
+      "probability": 0.99733
+    },
+    {
+      "start": 32.22,
+      "end": 32.46,
+      "word": " of",
+      "probability": 0.99596
+    },
+    {
+      "start": 32.46,
+      "end": 32.6,
+      "word": " piece",
+      "probability": 0.24353
+    },
+    {
+      "start": 32.6,
+      "end": 32.8,
+      "word": " of",
+      "probability": 0.3331
+    },
+    {
+      "start": 32.8,
+      "end": 33.16,
+      "word": " leons.",
+      "probability": 0.79899
+    },
+    {
+      "start": 33.78,
+      "end": 34.02,
+      "word": " Check",
+      "probability": 0.99396
+    },
+    {
+      "start": 34.02,
+      "end": 34.2,
+      "word": " out",
+      "probability": 0.99548
+    },
+    {
+      "start": 34.2,
+      "end": 34.36,
+      "word": " these",
+      "probability": 0.97671
+    },
+    {
+      "start": 34.36,
+      "end": 34.5,
+      "word": " puppies.",
+      "probability": 0.24935
+    },
+    {
+      "start": 35.16,
+      "end": 35.22,
+      "word": " Their",
+      "probability": 0.87527
+    },
+    {
+      "start": 35.22,
+      "end": 35.44,
+      "word": " vibrant",
+      "probability": 0.99918
+    },
+    {
+      "start": 35.44,
+      "end": 35.78,
+      "word": " colors",
+      "probability": 0.95579
+    },
+    {
+      "start": 35.78,
+      "end": 36.08,
+      "word": " make",
+      "probability": 0.96602
+    },
+    {
+      "start": 36.08,
+      "end": 36.24,
+      "word": " them",
+      "probability": 0.99408
+    },
+    {
+      "start": 36.24,
+      "end": 36.42,
+      "word": " stand",
+      "probability": 0.94318
+    },
+    {
+      "start": 36.42,
+      "end": 36.64,
+      "word": " out.",
+      "probability": 0.98197
+    },
+    {
+      "start": 37.66,
+      "end": 37.86,
+      "word": " We",
+      "probability": 0.98632
+    },
+    {
+      "start": 37.86,
+      "end": 38.2,
+      "word": " study",
+      "probability": 0.99265
+    },
+    {
+      "start": 38.2,
+      "end": 38.58,
+      "word": " predator",
+      "probability": 0.97472
+    },
+    {
+      "start": 38.58,
+      "end": 39.12,
+      "word": "-prey",
+      "probability": 0.75066
+    },
+    {
+      "start": 39.12,
+      "end": 39.62,
+      "word": " interactions",
+      "probability": 0.99561
+    },
+    {
+      "start": 39.62,
+      "end": 40.04,
+      "word": " using",
+      "probability": 0.97279
+    },
+    {
+      "start": 40.04,
+      "end": 40.4,
+      "word": " automated",
+      "probability": 0.99593
+    },
+    {
+      "start": 40.4,
+      "end": 40.78,
+      "word": " predators,",
+      "probability": 0.99847
+    },
+    {
+      "start": 41.42,
+      "end": 41.6,
+      "word": " a",
+      "probability": 0.96293
+    },
+    {
+      "start": 41.6,
+      "end": 41.84,
+      "word": " robotic",
+      "probability": 0.98635
+    },
+    {
+      "start": 41.84,
+      "end": 42.48,
+      "word": " heron",
+      "probability": 0.90097
+    },
+    {
+      "start": 42.48,
+      "end": 42.66,
+      "word": " and",
+      "probability": 0.92453
+    },
+    {
+      "start": 42.66,
+      "end": 43.0,
+      "word": " novel",
+      "probability": 0.95608
+    },
+    {
+      "start": 43.0,
+      "end": 43.52,
+      "word": " falcon",
+      "probability": 0.94986
+    },
+    {
+      "start": 43.52,
+      "end": 43.92,
+      "word": " programmed",
+      "probability": 0.58063
+    },
+    {
+      "start": 43.92,
+      "end": 44.28,
+      "word": " with",
+      "probability": 0.99696
+    },
+    {
+      "start": 44.28,
+      "end": 44.66,
+      "word": " arduino",
+      "probability": 0.76659
+    },
+    {
+      "start": 44.66,
+      "end": 45.34,
+      "word": " to",
+      "probability": 0.90502
+    },
+    {
+      "start": 45.34,
+      "end": 45.56,
+      "word": " mimic",
+      "probability": 0.99858
+    },
+    {
+      "start": 45.56,
+      "end": 45.96,
+      "word": " natural",
+      "probability": 0.99021
+    },
+    {
+      "start": 45.96,
+      "end": 46.5,
+      "word": " predation",
+      "probability": 0.99486
+    },
+    {
+      "start": 46.5,
+      "end": 46.78,
+      "word": " threats.",
+      "probability": 0.8956
+    },
+    {
+      "start": 47.88,
+      "end": 48.04,
+      "word": " Our",
+      "probability": 0.99555
+    },
+    {
+      "start": 48.04,
+      "end": 48.56,
+      "word": " experiments",
+      "probability": 0.97955
+    },
+    {
+      "start": 48.56,
+      "end": 48.96,
+      "word": " test",
+      "probability": 0.98573
+    },
+    {
+      "start": 48.96,
+      "end": 49.24,
+      "word": " whether",
+      "probability": 0.99017
+    },
+    {
+      "start": 49.24,
+      "end": 49.52,
+      "word": " fish",
+      "probability": 0.99639
+    },
+    {
+      "start": 49.52,
+      "end": 49.74,
+      "word": " can",
+      "probability": 0.91397
+    },
+    {
+      "start": 49.74,
+      "end": 49.92,
+      "word": " learn",
+      "probability": 0.98683
+    },
+    {
+      "start": 49.92,
+      "end": 50.08,
+      "word": " to",
+      "probability": 0.34204
+    },
+    {
+      "start": 50.08,
+      "end": 50.48,
+      "word": " associate",
+      "probability": 0.9879
+    },
+    {
+      "start": 50.48,
+      "end": 50.68,
+      "word": " the",
+      "probability": 0.98468
+    },
+    {
+      "start": 50.68,
+      "end": 50.9,
+      "word": " color",
+      "probability": 0.97226
+    },
+    {
+      "start": 50.9,
+      "end": 51.22,
+      "word": " green",
+      "probability": 0.96785
+    },
+    {
+      "start": 51.22,
+      "end": 51.88,
+      "word": " or",
+      "probability": 0.91024
+    },
+    {
+      "start": 51.88,
+      "end": 52.14,
+      "word": " red",
+      "probability": 0.99634
+    },
+    {
+      "start": 52.14,
+      "end": 52.42,
+      "word": " with",
+      "probability": 0.983
+    },
+    {
+      "start": 52.42,
+      "end": 52.9,
+      "word": " predation.",
+      "probability": 0.99857
+    },
+    {
+      "start": 52.9,
+      "end": 53.66,
+      "word": " We",
+      "probability": 0.68567
+    },
+    {
+      "start": 53.66,
+      "end": 53.92,
+      "word": " expose",
+      "probability": 0.73269
+    },
+    {
+      "start": 53.92,
+      "end": 54.36,
+      "word": " them",
+      "probability": 0.99702
+    },
+    {
+      "start": 54.36,
+      "end": 54.54,
+      "word": " to",
+      "probability": 0.99451
+    },
+    {
+      "start": 54.54,
+      "end": 54.8,
+      "word": " learning",
+      "probability": 0.9903
+    },
+    {
+      "start": 54.8,
+      "end": 55.14,
+      "word": " trials",
+      "probability": 0.98902
+    },
+    {
+      "start": 55.14,
+      "end": 55.48,
+      "word": " in",
+      "probability": 0.95028
+    },
+    {
+      "start": 55.48,
+      "end": 55.6,
+      "word": " which",
+      "probability": 0.99863
+    },
+    {
+      "start": 55.6,
+      "end": 55.84,
+      "word": " bird",
+      "probability": 0.96722
+    },
+    {
+      "start": 55.84,
+      "end": 56.12,
+      "word": " heads",
+      "probability": 0.86194
+    },
+    {
+      "start": 56.12,
+      "end": 56.28,
+      "word": " are",
+      "probability": 0.99772
+    },
+    {
+      "start": 56.28,
+      "end": 56.76,
+      "word": " activated",
+      "probability": 0.99515
+    },
+    {
+      "start": 56.76,
+      "end": 57.44,
+      "word": " and",
+      "probability": 0.70371
+    },
+    {
+      "start": 57.44,
+      "end": 57.64,
+      "word": " assess",
+      "probability": 0.98769
+    },
+    {
+      "start": 57.64,
+      "end": 57.94,
+      "word": " their",
+      "probability": 0.98754
+    },
+    {
+      "start": 57.94,
+      "end": 58.28,
+      "word": " avoidance",
+      "probability": 0.95103
+    },
+    {
+      "start": 58.28,
+      "end": 58.7,
+      "word": " behavior",
+      "probability": 0.96898
+    },
+    {
+      "start": 58.7,
+      "end": 59.08,
+      "word": " in",
+      "probability": 0.89775
+    },
+    {
+      "start": 59.08,
+      "end": 59.16,
+      "word": " a",
+      "probability": 0.98371
+    },
+    {
+      "start": 59.16,
+      "end": 59.42,
+      "word": " testing",
+      "probability": 0.99747
+    },
+    {
+      "start": 59.42,
+      "end": 59.84,
+      "word": " trial.",
+      "probability": 0.99797
+    },
+    {
+      "start": 60.62,
+      "end": 60.72,
+      "word": " We",
+      "probability": 0.98976
+    },
+    {
+      "start": 60.72,
+      "end": 61.06,
+      "word": " examine",
+      "probability": 0.98687
+    },
+    {
+      "start": 61.06,
+      "end": 61.4,
+      "word": " whether",
+      "probability": 0.99384
+    },
+    {
+      "start": 61.4,
+      "end": 61.56,
+      "word": " they",
+      "probability": 0.99471
+    },
+    {
+      "start": 61.56,
+      "end": 61.88,
+      "word": " avoid",
+      "probability": 0.99508
+    },
+    {
+      "start": 61.88,
+      "end": 62.04,
+      "word": " the",
+      "probability": 0.9031
+    },
+    {
+      "start": 62.04,
+      "end": 62.36,
+      "word": " corresponding",
+      "probability": 0.99688
+    },
+    {
+      "start": 62.36,
+      "end": 62.8,
+      "word": " color",
+      "probability": 0.96301
+    },
+    {
+      "start": 62.8,
+      "end": 63.2,
+      "word": " without",
+      "probability": 0.98715
+    },
+    {
+      "start": 63.2,
+      "end": 63.64,
+      "word": " predator",
+      "probability": 0.9958
+    },
+    {
+      "start": 63.64,
+      "end": 63.84,
+      "word": " in",
+      "probability": 0.9576
+    },
+    {
+      "start": 63.84,
+      "end": 64.02,
+      "word": " motion.",
+      "probability": 0.99856
+    },
+    {
+      "start": 65.26,
+      "end": 65.64,
+      "word": " Using",
+      "probability": 0.99455
+    },
+    {
+      "start": 65.64,
+      "end": 66.12,
+      "word": " Kellogg,",
+      "probability": 0.56577
+    },
+    {
+      "start": 66.36,
+      "end": 66.4,
+      "word": " we",
+      "probability": 0.99736
+    },
+    {
+      "start": 66.4,
+      "end": 66.58,
+      "word": " score",
+      "probability": 0.97742
+    },
+    {
+      "start": 66.58,
+      "end": 66.92,
+      "word": " behaviors",
+      "probability": 0.98599
+    },
+    {
+      "start": 66.92,
+      "end": 67.42,
+      "word": " like",
+      "probability": 0.98863
+    },
+    {
+      "start": 67.42,
+      "end": 67.78,
+      "word": " freezes,",
+      "probability": 0.86771
+    },
+    {
+      "start": 68.26,
+      "end": 68.5,
+      "word": " jumps,",
+      "probability": 0.96824
+    },
+    {
+      "start": 69.0,
+      "end": 69.26,
+      "word": " startles,",
+      "probability": 0.92713
+    },
+    {
+      "start": 69.44,
+      "end": 69.46,
+      "word": " and",
+      "probability": 0.99852
+    },
+    {
+      "start": 69.46,
+      "end": 69.7,
+      "word": " predator",
+      "probability": 0.99776
+    },
+    {
+      "start": 69.7,
+      "end": 70.04,
+      "word": " inspections.",
+      "probability": 0.96191
+    },
+    {
+      "start": 71.16,
+      "end": 71.24,
+      "word": " Then",
+      "probability": 0.99712
+    },
+    {
+      "start": 71.24,
+      "end": 71.42,
+      "word": " we",
+      "probability": 0.73343
+    },
+    {
+      "start": 71.42,
+      "end": 71.58,
+      "word": " compile",
+      "probability": 0.98054
+    },
+    {
+      "start": 71.58,
+      "end": 71.94,
+      "word": " the",
+      "probability": 0.99144
+    },
+    {
+      "start": 71.94,
+      "end": 72.16,
+      "word": " data",
+      "probability": 0.99958
+    },
+    {
+      "start": 72.16,
+      "end": 72.5,
+      "word": " and",
+      "probability": 0.97089
+    },
+    {
+      "start": 72.5,
+      "end": 72.72,
+      "word": " use",
+      "probability": 0.99292
+    },
+    {
+      "start": 72.72,
+      "end": 72.92,
+      "word": " our",
+      "probability": 0.64784
+    },
+    {
+      "start": 72.92,
+      "end": 73.2,
+      "word": " studio",
+      "probability": 0.96244
+    },
+    {
+      "start": 73.2,
+      "end": 73.52,
+      "word": " to",
+      "probability": 0.99899
+    },
+    {
+      "start": 73.52,
+      "end": 73.84,
+      "word": " generate",
+      "probability": 0.99861
+    },
+    {
+      "start": 73.84,
+      "end": 74.14,
+      "word": " graphs",
+      "probability": 0.99084
+    },
+    {
+      "start": 74.14,
+      "end": 74.4,
+      "word": " and",
+      "probability": 0.98985
+    },
+    {
+      "start": 74.4,
+      "end": 74.7,
+      "word": " analyze",
+      "probability": 0.99532
+    },
+    {
+      "start": 74.7,
+      "end": 74.96,
+      "word": " patterns.",
+      "probability": 0.99956
+    },
+    {
+      "start": 75.8,
+      "end": 76.08,
+      "word": " Let's",
+      "probability": 0.9945
+    },
+    {
+      "start": 76.08,
+      "end": 76.22,
+      "word": " take",
+      "probability": 0.98962
+    },
+    {
+      "start": 76.22,
+      "end": 76.32,
+      "word": " a",
+      "probability": 0.9991
+    },
+    {
+      "start": 76.32,
+      "end": 76.48,
+      "word": " look",
+      "probability": 0.99933
+    },
+    {
+      "start": 76.48,
+      "end": 76.56,
+      "word": " at",
+      "probability": 0.9933
+    },
+    {
+      "start": 76.56,
+      "end": 76.66,
+      "word": " what",
+      "probability": 0.99941
+    },
+    {
+      "start": 76.66,
+      "end": 76.76,
+      "word": " we",
+      "probability": 0.9993
+    },
+    {
+      "start": 76.76,
+      "end": 77.02,
+      "word": " found.",
+      "probability": 0.96468
+    },
+    {
+      "start": 77.02,
+      "end": 77.54,
+      "word": " With",
+      "probability": 0.31507
+    },
+    {
+      "start": 77.54,
+      "end": 77.72,
+      "word": " that",
+      "probability": 0.94897
+    },
+    {
+      "start": 77.72,
+      "end": 78.08,
+      "word": " each",
+      "probability": 0.81367
+    },
+    {
+      "start": 78.08,
+      "end": 78.52,
+      "word": " bird",
+      "probability": 0.53994
+    },
+    {
+      "start": 78.52,
+      "end": 79.08,
+      "word": " presentation",
+      "probability": 0.98762
+    },
+    {
+      "start": 79.08,
+      "end": 79.58,
+      "word": " being",
+      "probability": 0.91306
+    },
+    {
+      "start": 79.58,
+      "end": 79.72,
+      "word": " the",
+      "probability": 0.96266
+    },
+    {
+      "start": 79.72,
+      "end": 80.04,
+      "word": " heron",
+      "probability": 0.63593
+    },
+    {
+      "start": 80.04,
+      "end": 80.1,
+      "word": " and",
+      "probability": 0.53272
+    },
+    {
+      "start": 80.1,
+      "end": 80.22,
+      "word": " the",
+      "probability": 0.96454
+    },
+    {
+      "start": 80.22,
+      "end": 80.58,
+      "word": " falcon,",
+      "probability": 0.96878
+    },
+    {
+      "start": 80.88,
+      "end": 80.94,
+      "word": " it",
+      "probability": 0.98414
+    },
+    {
+      "start": 80.94,
+      "end": 81.2,
+      "word": " listed",
+      "probability": 0.94669
+    },
+    {
+      "start": 81.2,
+      "end": 81.78,
+      "word": " different",
+      "probability": 0.58305
+    },
+    {
+      "start": 81.78,
+      "end": 82.1,
+      "word": " anti",
+      "probability": 0.77696
+    },
+    {
+      "start": 82.1,
+      "end": 82.5,
+      "word": " predator",
+      "probability": 0.43322
+    },
+    {
+      "start": 82.5,
+      "end": 83.24,
+      "word": " responses.",
+      "probability": 0.99051
+    },
+    {
+      "start": 83.86,
+      "end": 83.98,
+      "word": " So",
+      "probability": 0.94975
+    },
+    {
+      "start": 83.98,
+      "end": 84.18,
+      "word": " based",
+      "probability": 0.91677
+    },
+    {
+      "start": 84.18,
+      "end": 84.4,
+      "word": " on",
+      "probability": 0.99404
+    },
+    {
+      "start": 84.4,
+      "end": 84.56,
+      "word": " the",
+      "probability": 0.99613
+    },
+    {
+      "start": 84.56,
+      "end": 84.76,
+      "word": " graph",
+      "probability": 0.95534
+    },
+    {
+      "start": 84.76,
+      "end": 85.02,
+      "word": " on",
+      "probability": 0.97511
+    },
+    {
+      "start": 85.02,
+      "end": 85.14,
+      "word": " the",
+      "probability": 0.99501
+    },
+    {
+      "start": 85.14,
+      "end": 85.34,
+      "word": " left,",
+      "probability": 0.99719
+    },
+    {
+      "start": 85.64,
+      "end": 85.66,
+      "word": " you",
+      "probability": 0.9779
+    },
+    {
+      "start": 85.66,
+      "end": 85.8,
+      "word": " can",
+      "probability": 0.98574
+    },
+    {
+      "start": 85.8,
+      "end": 86.16,
+      "word": " see",
+      "probability": 0.99618
+    },
+    {
+      "start": 86.16,
+      "end": 86.68,
+      "word": " this",
+      "probability": 0.90769
+    },
+    {
+      "start": 86.68,
+      "end": 86.82,
+      "word": " was",
+      "probability": 0.99525
+    },
+    {
+      "start": 86.82,
+      "end": 86.92,
+      "word": " a",
+      "probability": 0.99552
+    },
+    {
+      "start": 86.92,
+      "end": 87.28,
+      "word": " trial",
+      "probability": 0.97509
+    },
+    {
+      "start": 87.28,
+      "end": 87.6,
+      "word": " without",
+      "probability": 0.94182
+    },
+    {
+      "start": 87.6,
+      "end": 88.08,
+      "word": " the",
+      "probability": 0.99323
+    },
+    {
+      "start": 88.08,
+      "end": 88.38,
+      "word": " heron",
+      "probability": 0.72857
+    },
+    {
+      "start": 88.38,
+      "end": 88.68,
+      "word": " present",
+      "probability": 0.97202
+    },
+    {
+      "start": 88.68,
+      "end": 89.14,
+      "word": " and",
+      "probability": 0.47206
+    },
+    {
+      "start": 89.14,
+      "end": 89.62,
+      "word": " with",
+      "probability": 0.94013
+    },
+    {
+      "start": 89.62,
+      "end": 89.8,
+      "word": " the",
+      "probability": 0.99061
+    },
+    {
+      "start": 89.8,
+      "end": 90.08,
+      "word": " heron",
+      "probability": 0.82826
+    },
+    {
+      "start": 90.08,
+      "end": 90.32,
+      "word": " present,",
+      "probability": 0.97996
+    },
+    {
+      "start": 90.48,
+      "end": 90.6,
+      "word": " you",
+      "probability": 0.99443
+    },
+    {
+      "start": 90.6,
+      "end": 90.8,
+      "word": " saw",
+      "probability": 0.99713
+    },
+    {
+      "start": 90.8,
+      "end": 90.94,
+      "word": " an",
+      "probability": 0.98335
+    },
+    {
+      "start": 90.94,
+      "end": 91.4,
+      "word": " increase",
+      "probability": 0.99304
+    },
+    {
+      "start": 91.4,
+      "end": 91.84,
+      "word": " in",
+      "probability": 0.99353
+    },
+    {
+      "start": 91.84,
+      "end": 92.08,
+      "word": " jumps",
+      "probability": 0.98461
+    },
+    {
+      "start": 92.08,
+      "end": 92.44,
+      "word": " and",
+      "probability": 0.99672
+    },
+    {
+      "start": 92.44,
+      "end": 93.04,
+      "word": " snarles",
+      "probability": 0.52382
+    },
+    {
+      "start": 93.04,
+      "end": 93.52,
+      "word": " when",
+      "probability": 0.9482
+    },
+    {
+      "start": 93.52,
+      "end": 93.66,
+      "word": " the",
+      "probability": 0.99438
+    },
+    {
+      "start": 93.66,
+      "end": 93.96,
+      "word": " heron",
+      "probability": 0.97838
+    },
+    {
+      "start": 93.96,
+      "end": 94.06,
+      "word": " was",
+      "probability": 0.99594
+    },
+    {
+      "start": 94.06,
+      "end": 94.38,
+      "word": " presented",
+      "probability": 0.98903
+    },
+    {
+      "start": 94.38,
+      "end": 95.3,
+      "word": " and",
+      "probability": 0.19401
+    },
+    {
+      "start": 95.3,
+      "end": 95.44,
+      "word": " then",
+      "probability": 0.88173
+    },
+    {
+      "start": 95.44,
+      "end": 95.62,
+      "word": " on",
+      "probability": 0.97922
+    },
+    {
+      "start": 95.62,
+      "end": 95.82,
+      "word": " this",
+      "probability": 0.99523
+    },
+    {
+      "start": 95.82,
+      "end": 96.08,
+      "word": " graph",
+      "probability": 0.99392
+    },
+    {
+      "start": 96.08,
+      "end": 96.28,
+      "word": " on",
+      "probability": 0.95581
+    },
+    {
+      "start": 96.28,
+      "end": 96.38,
+      "word": " the",
+      "probability": 0.99887
+    },
+    {
+      "start": 96.38,
+      "end": 96.64,
+      "word": " right,",
+      "probability": 0.99828
+    },
+    {
+      "start": 96.86,
+      "end": 96.92,
+      "word": " you",
+      "probability": 0.98986
+    },
+    {
+      "start": 96.92,
+      "end": 97.08,
+      "word": " can",
+      "probability": 0.99587
+    },
+    {
+      "start": 97.08,
+      "end": 97.42,
+      "word": " see",
+      "probability": 0.99862
+    },
+    {
+      "start": 97.42,
+      "end": 97.82,
+      "word": " this",
+      "probability": 0.95704
+    },
+    {
+      "start": 97.82,
+      "end": 97.94,
+      "word": " was",
+      "probability": 0.98731
+    },
+    {
+      "start": 97.94,
+      "end": 98.32,
+      "word": " comparing",
+      "probability": 0.98401
+    },
+    {
+      "start": 98.32,
+      "end": 98.74,
+      "word": " the",
+      "probability": 0.99339
+    },
+    {
+      "start": 98.74,
+      "end": 99.38,
+      "word": " heron",
+      "probability": 0.98821
+    },
+    {
+      "start": 99.38,
+      "end": 99.62,
+      "word": " to",
+      "probability": 0.9952
+    },
+    {
+      "start": 99.62,
+      "end": 99.76,
+      "word": " the",
+      "probability": 0.98263
+    },
+    {
+      "start": 99.76,
+      "end": 100.28,
+      "word": " falcon",
+      "probability": 0.99586
+    },
+    {
+      "start": 100.28,
+      "end": 101.16,
+      "word": " trials",
+      "probability": 0.84477
+    },
+    {
+      "start": 101.16,
+      "end": 101.72,
+      "word": " versus",
+      "probability": 0.95004
+    },
+    {
+      "start": 101.72,
+      "end": 102.04,
+      "word": " a",
+      "probability": 0.77062
+    },
+    {
+      "start": 102.04,
+      "end": 102.24,
+      "word": " no",
+      "probability": 0.35154
+    },
+    {
+      "start": 102.24,
+      "end": 102.44,
+      "word": " bird",
+      "probability": 0.75076
+    },
+    {
+      "start": 102.44,
+      "end": 102.8,
+      "word": " trial",
+      "probability": 0.97707
+    },
+    {
+      "start": 102.8,
+      "end": 103.52,
+      "word": " and",
+      "probability": 0.69543
+    },
+    {
+      "start": 103.52,
+      "end": 103.94,
+      "word": " focal",
+      "probability": 0.46468
+    },
+    {
+      "start": 103.94,
+      "end": 104.36,
+      "word": " fish",
+      "probability": 0.98438
+    },
+    {
+      "start": 104.36,
+      "end": 104.56,
+      "word": " were",
+      "probability": 0.96413
+    },
+    {
+      "start": 104.56,
+      "end": 105.22,
+      "word": " significantly",
+      "probability": 0.99893
+    },
+    {
+      "start": 105.22,
+      "end": 105.84,
+      "word": " slower",
+      "probability": 0.99847
+    },
+    {
+      "start": 105.84,
+      "end": 106.24,
+      "word": " to",
+      "probability": 0.9954
+    },
+    {
+      "start": 106.24,
+      "end": 106.6,
+      "word": " visit",
+      "probability": 0.99905
+    },
+    {
+      "start": 106.6,
+      "end": 106.8,
+      "word": " in",
+      "probability": 0.05918
+    },
+    {
+      "start": 106.8,
+      "end": 107.2,
+      "word": " the",
+      "probability": 0.83331
+    },
+    {
+      "start": 107.2,
+      "end": 108.24,
+      "word": " Falcon",
+      "probability": 0.95168
+    },
+    {
+      "start": 108.24,
+      "end": 108.52,
+      "word": " Predator",
+      "probability": 0.45379
+    },
+    {
+      "start": 108.52,
+      "end": 109.14,
+      "word": " courses.",
+      "probability": 0.04135
+    },
+    {
+      "start": 109.38,
+      "end": 109.66,
+      "word": " After",
+      "probability": 0.84731
+    },
+    {
+      "start": 109.66,
+      "end": 109.94,
+      "word": " months",
+      "probability": 0.99133
+    },
+    {
+      "start": 109.94,
+      "end": 110.18,
+      "word": " of",
+      "probability": 0.99623
+    },
+    {
+      "start": 110.18,
+      "end": 110.38,
+      "word": " hard",
+      "probability": 0.99746
+    },
+    {
+      "start": 110.38,
+      "end": 110.68,
+      "word": " work,",
+      "probability": 0.99426
+    },
+    {
+      "start": 110.72,
+      "end": 111.02,
+      "word": " we",
+      "probability": 0.99623
+    },
+    {
+      "start": 111.02,
+      "end": 111.12,
+      "word": " are",
+      "probability": 0.93324
+    },
+    {
+      "start": 111.12,
+      "end": 111.44,
+      "word": " excited",
+      "probability": 0.99523
+    },
+    {
+      "start": 111.44,
+      "end": 111.64,
+      "word": " to",
+      "probability": 0.99746
+    },
+    {
+      "start": 111.64,
+      "end": 111.88,
+      "word": " share",
+      "probability": 0.99841
+    },
+    {
+      "start": 111.88,
+      "end": 112.02,
+      "word": " our",
+      "probability": 0.93859
+    },
+    {
+      "start": 112.02,
+      "end": 112.36,
+      "word": " findings",
+      "probability": 0.99845
+    },
+    {
+      "start": 112.36,
+      "end": 112.66,
+      "word": " through",
+      "probability": 0.64617
+    },
+    {
+      "start": 112.66,
+      "end": 112.88,
+      "word": " your",
+      "probability": 0.95369
+    },
+    {
+      "start": 112.88,
+      "end": 113.14,
+      "word": " F",
+      "probability": 0.65641
+    },
+    {
+      "start": 113.14,
+      "end": 113.42,
+      "word": " in",
+      "probability": 0.49874
+    },
+    {
+      "start": 113.42,
+      "end": 113.6,
+      "word": " this",
+      "probability": 0.99803
+    },
+    {
+      "start": 113.6,
+      "end": 113.8,
+      "word": " video.",
+      "probability": 0.99918
+    },
+    {
+      "start": 114.42,
+      "end": 114.56,
+      "word": " Thanks",
+      "probability": 0.9946
+    },
+    {
+      "start": 114.56,
+      "end": 114.74,
+      "word": " for",
+      "probability": 0.99941
+    },
+    {
+      "start": 114.74,
+      "end": 115.14,
+      "word": " watching.",
+      "probability": 0.99919
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.34,
+      "end": 4.72,
+      "text": " Hey there, we're the UT Fish Behavior Lab. Come on an experiment with us."
+    },
+    {
+      "start": 5.6,
+      "end": 9.5,
+      "text": " Our research begins at Bracken Ridge Field Laboratory, where we collect piece of leons,"
+    },
+    {
+      "start": 10.02,
+      "end": 15.48,
+      "text": " an invasive species of small, live-bearing, freshwater fish, often used in behavioral studies."
+    },
+    {
+      "start": 16.44,
+      "end": 20.0,
+      "text": " Specifically, we work with gumbisia oftenus or western mosquito fish."
+    },
+    {
+      "start": 20.78,
+      "end": 26.04,
+      "text": " These fish have likely experienced predation in the wild from larger fish and birds such as herons."
+    },
+    {
+      "start": 26.68,
+      "end": 31.36,
+      "text": " Once collected, the fish are transported to our temperature-controlled fish room, home"
+    },
+    {
+      "start": 31.36,
+      "end": 33.16,
+      "text": " to several species of piece of leons."
+    },
+    {
+      "start": 33.78,
+      "end": 34.5,
+      "text": " Check out these puppies."
+    },
+    {
+      "start": 35.16,
+      "end": 36.64,
+      "text": " Their vibrant colors make them stand out."
+    },
+    {
+      "start": 37.66,
+      "end": 43.0,
+      "text": " We study predator-prey interactions using automated predators, a robotic heron and novel"
+    },
+    {
+      "start": 43.0,
+      "end": 46.78,
+      "text": " falcon programmed with arduino to mimic natural predation threats."
+    },
+    {
+      "start": 47.88,
+      "end": 52.9,
+      "text": " Our experiments test whether fish can learn to associate the color green or red with predation."
+    },
+    {
+      "start": 52.9,
+      "end": 59.84,
+      "text": " We expose them to learning trials in which bird heads are activated and assess their avoidance behavior in a testing trial."
+    },
+    {
+      "start": 60.62,
+      "end": 64.02,
+      "text": " We examine whether they avoid the corresponding color without a predator in motion."
+    },
+    {
+      "start": 65.26,
+      "end": 70.04,
+      "text": " Using Kellogg, we score behaviors like freezes, jumps, startles, and predator inspections."
+    },
+    {
+      "start": 71.16,
+      "end": 74.96,
+      "text": " Then we compile the data and use our studio to generate graphs and analyze patterns."
+    },
+    {
+      "start": 75.8,
+      "end": 77.02,
+      "text": " Let's take a look at what we found."
+    },
+    {
+      "start": 77.02,
+      "end": 81.2,
+      "text": " With that each bird presentation being the heron and the falcon, it listed"
+    },
+    {
+      "start": 81.2,
+      "end": 85.8,
+      "text": " different anti predator responses. So based on the graph on the left, you can"
+    },
+    {
+      "start": 85.8,
+      "end": 90.6,
+      "text": " see this was a trial without the heron present and with the heron present, you"
+    },
+    {
+      "start": 90.6,
+      "end": 95.62,
+      "text": " saw an increase in jumps and snarles when the heron was presented and then on"
+    },
+    {
+      "start": 95.62,
+      "end": 100.28,
+      "text": " this graph on the right, you can see this was comparing the heron to the falcon"
+    },
+    {
+      "start": 100.28,
+      "end": 106.6,
+      "text": " trials versus a no bird trial and focal fish were significantly slower to visit"
+    },
+    {
+      "start": 106.6,
+      "end": 109.14,
+      "text": " in the Falcon Predator courses."
+    },
+    {
+      "start": 109.38,
+      "end": 112.36,
+      "text": " After months of hard work, we are excited to share our findings"
+    },
+    {
+      "start": 112.36,
+      "end": 113.8,
+      "text": " through your F in this video."
+    },
+    {
+      "start": 114.42,
+      "end": 115.14,
+      "text": " Thanks for watching."
+    }
+  ],
+  "created_at": "2026-12-07T13:24:12.024951+08:00"
+}

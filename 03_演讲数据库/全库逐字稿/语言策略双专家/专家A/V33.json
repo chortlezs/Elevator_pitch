@@ -1,0 +1,56 @@
+{
+  "id": "V33",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "digital activity inside the app, so watching advertisements, completing surveys, and interaction with brand partnerships.",
+      "occurrence": 0,
+      "reason": "用广告、问卷等说明应用数字活动。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Imagine a world where simply buying grocery, shopping online or completing challenges in your favourite games automatically generates funding for causes you care about.",
+      "occurrence": 0,
+      "reason": "要求听众想象日常行为产生慈善资金。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "your favourite games",
+      "occurrence": 0,
+      "reason": "your联系听众游戏偏好。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "causes you care about.",
+      "occurrence": 0,
+      "reason": "you指向听众关心的公益。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Join us and together, let's make waves.",
+      "occurrence": 0,
+      "reason": "邀请加入共同公益行动。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "together, let's make waves.",
+      "occurrence": 0,
+      "reason": "let us将听众纳入倡议。",
+      "uncertain": false
+    }
+  ],
+  "notes": "未来应用情境阐述产品愿景，是否延展类比不足，未机械标类比。"
+}

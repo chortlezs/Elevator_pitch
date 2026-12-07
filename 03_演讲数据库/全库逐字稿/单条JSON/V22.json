@@ -1,0 +1,259 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=Hc80ppT02TI",
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.56,
+      "end": 4.0,
+      "text": "Hello everyone. My name is Gabriel"
+    },
+    {
+      "start": 2.0,
+      "end": 5.839,
+      "text": "Seagala and my company Splash is aiming"
+    },
+    {
+      "start": 4.0,
+      "end": 8.72,
+      "text": "to automate the pool chemical testing"
+    },
+    {
+      "start": 5.839,
+      "end": 10.8,
+      "text": "industry. There are over 10.7 million"
+    },
+    {
+      "start": 8.72,
+      "end": 12.8,
+      "text": "pools in America. And according to a"
+    },
+    {
+      "start": 10.8,
+      "end": 15.12,
+      "text": "survey performed by Leslie's, they found"
+    },
+    {
+      "start": 12.8,
+      "end": 17.199,
+      "text": "that 71% of people who manage their own"
+    },
+    {
+      "start": 15.12,
+      "end": 18.96,
+      "text": "pools struggle with balancing chemicals."
+    },
+    {
+      "start": 17.199,
+      "end": 20.56,
+      "text": "And we believe that this is because pool"
+    },
+    {
+      "start": 18.96,
+      "end": 22.96,
+      "text": "testing methods haven't changed since"
+    },
+    {
+      "start": 20.56,
+      "end": 24.32,
+      "text": "the 1940s. The same little test strips"
+    },
+    {
+      "start": 22.96,
+      "end": 26.24,
+      "text": "that they invented back then are the"
+    },
+    {
+      "start": 24.32,
+      "end": 27.84,
+      "text": "same ones being used today. And we"
+    },
+    {
+      "start": 26.24,
+      "end": 29.439,
+      "text": "believe that now is the best time to"
+    },
+    {
+      "start": 27.84,
+      "end": 32.559,
+      "text": "attack this problem because people who"
+    },
+    {
+      "start": 29.439,
+      "end": 34.559,
+      "text": "are aged 35 to 55 are not only the most"
+    },
+    {
+      "start": 32.559,
+      "end": 36.719,
+      "text": "likely to own a pool, but are also the"
+    },
+    {
+      "start": 34.559,
+      "end": 38.64,
+      "text": "most likely to incorporate IoT devices"
+    },
+    {
+      "start": 36.719,
+      "end": 40.879,
+      "text": "in their home. So that's where we come"
+    },
+    {
+      "start": 38.64,
+      "end": 42.8,
+      "text": "along. Splash is a box that you put by"
+    },
+    {
+      "start": 40.879,
+      "end": 44.8,
+      "text": "that you install next to your pool pump,"
+    },
+    {
+      "start": 42.8,
+      "end": 47.28,
+      "text": "which measures seven key chemicals every"
+    },
+    {
+      "start": 44.8,
+      "end": 49.12,
+      "text": "single day. These chemicals are then um"
+    },
+    {
+      "start": 47.28,
+      "end": 51.2,
+      "text": "viewable on our app and accessible to"
+    },
+    {
+      "start": 49.12,
+      "end": 52.719,
+      "text": "their homeowners to see. And if"
+    },
+    {
+      "start": 51.2,
+      "end": 54.48,
+      "text": "something's goes wrong, then we create"
+    },
+    {
+      "start": 52.719,
+      "end": 56.8,
+      "text": "tailored step-by-step instructions on"
+    },
+    {
+      "start": 54.48,
+      "end": 58.8,
+      "text": "how to rebalance your pool. We believe"
+    },
+    {
+      "start": 56.8,
+      "end": 60.32,
+      "text": "that balance managing your own pool"
+    },
+    {
+      "start": 58.8,
+      "end": 62.64,
+      "text": "should be easy, reliable, and"
+    },
+    {
+      "start": 60.32,
+      "end": 64.96,
+      "text": "affordable. We remove the stress out of"
+    },
+    {
+      "start": 62.64,
+      "end": 66.32,
+      "text": "pool management. We save our customers"
+    },
+    {
+      "start": 64.96,
+      "end": 68.479,
+      "text": "time by providing them simple"
+    },
+    {
+      "start": 66.32,
+      "end": 70.64,
+      "text": "instructions and tailored step-by-step"
+    },
+    {
+      "start": 68.479,
+      "end": 72.72,
+      "text": "notifications if something goes wrong."
+    },
+    {
+      "start": 70.64,
+      "end": 74.96,
+      "text": "We also bring a high level precision"
+    },
+    {
+      "start": 72.72,
+      "end": 77.2,
+      "text": "since we test seven chemicals every day."
+    },
+    {
+      "start": 74.96,
+      "end": 79.52,
+      "text": "We prevent murky and al murky water and"
+    },
+    {
+      "start": 77.2,
+      "end": 81.84,
+      "text": "algae from ever forming. And lastly,"
+    },
+    {
+      "start": 79.52,
+      "end": 84.24,
+      "text": "we're affordable. We save our customers"
+    },
+    {
+      "start": 81.84,
+      "end": 86.56,
+      "text": "on average 50% more than if they had a"
+    },
+    {
+      "start": 84.24,
+      "end": 88.799,
+      "text": "service. We also prevent chemical waste"
+    },
+    {
+      "start": 86.56,
+      "end": 90.799,
+      "text": "from overusing chemicals, which helps to"
+    },
+    {
+      "start": 88.799,
+      "end": 93.68,
+      "text": "lead which helps lead the pool to having"
+    },
+    {
+      "start": 90.799,
+      "end": 95.68,
+      "text": "a longer life equipment wise. So, thank"
+    },
+    {
+      "start": 93.68,
+      "end": 97.759,
+      "text": "you so much for your time and vote for"
+    },
+    {
+      "start": 95.68,
+      "end": 100.88,
+      "text": "us and help us make a splash in the pool"
+    },
+    {
+      "start": 97.759,
+      "end": 100.88,
+      "text": "industry. Thank you."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=Hc80ppT02TI",
+  "caption_type": "自动字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:50.814422+08:00",
+  "source_page": "https://www.youtube.com/watch?v=Hc80ppT02TI",
+  "video_metadata": {
+    "title": "Splash Big Bang Video",
+    "author": "Gabriel Sigala",
+    "lengthSeconds": "99",
+    "videoId": "Hc80ppT02TI"
+  }
+}

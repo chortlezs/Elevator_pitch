@@ -1,0 +1,61 @@
+{
+  "id": "C25",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "what if you only had two minutes to tell your story to let someone into your life just briefly enough so they could see where you're coming from and where you're going",
+      "occurrence": 0,
+      "reason": "邀请听众设想两分钟自述的处境。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you only had two minutes to tell your story to let someone into your life just briefly enough so they could see where you're coming from and where you're going",
+      "occurrence": 0,
+      "reason": "you/your把听众纳入叙事处境。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "what I'm about to share with you means everything to me",
+      "occurrence": 0,
+      "reason": "直接向听众分享核心故事。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you see I grew up skateboarding",
+      "occurrence": 0,
+      "reason": "以you see与听众搭话。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "my work will make you laugh cry and leave a lasting impression",
+      "occurrence": 0,
+      "reason": "you将作品情感影响指向听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "I hope I get to share it with you",
+      "occurrence": 0,
+      "reason": "you指向共同分享故事的听众。",
+      "uncertain": false
+    }
+  ],
+  "notes": "个人故事为职业主线，不是附带评论。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

@@ -1,0 +1,120 @@
+1
+00:00:00,000 --> 00:00:02,240
+Hi, everyone. I'm Feyza.
+
+2
+00:00:02,240 --> 00:00:03,680
+As a university student,
+
+3
+00:00:03,680 --> 00:00:05,280
+I noticed that after 6:00
+
+4
+00:00:05,280 --> 00:00:07,320
+P.M. And sometimes
+even earlier,
+
+5
+00:00:07,320 --> 00:00:10,400
+most coffee shops on the
+campuses are closed,
+
+6
+00:00:10,400 --> 00:00:13,760
+but we still need
+some coffee, Macha
+
+7
+00:00:13,760 --> 00:00:15,240
+or a protein shake when
+
+8
+00:00:15,240 --> 00:00:17,400
+you're studying
+in the library.
+
+9
+00:00:17,400 --> 00:00:19,320
+That's why I created After.
+
+10
+00:00:19,320 --> 00:00:23,100
+After is a smart self-service for the students.
+
+11
+00:00:23,200 --> 00:00:24,720
+There are three tabs,
+
+12
+00:00:24,720 --> 00:00:27,240
+coffee, Macha, and
+protein shake.
+
+13
+00:00:27,240 --> 00:00:29,720
+Students simply
+scan a QR code,
+
+14
+00:00:29,720 --> 00:00:31,080
+pay through the After app,
+
+15
+00:00:31,080 --> 00:00:32,520
+and enjoy their drink in
+
+16
+00:00:32,520 --> 00:00:34,720
+seconds in their campuses.
+
+17
+00:00:34,720 --> 00:00:37,240
+They can also choose
+a monthly membership
+
+18
+00:00:37,240 --> 00:00:39,720
+for some special offers.
+
+19
+00:00:39,720 --> 00:00:42,320
+We're starting on
+university campuses,
+
+20
+00:00:42,320 --> 00:00:44,960
+but our vision goes
+far beyond that.
+
+21
+00:00:44,960 --> 00:00:46,720
+After has a potential
+
+22
+00:00:46,720 --> 00:00:49,360
+to become a daily
+habit in the office,
+
+23
+00:00:49,360 --> 00:00:50,920
+gyms, airports,
+
+24
+00:00:50,920 --> 00:00:52,440
+and other busy spaces
+
+25
+00:00:52,440 --> 00:00:55,320
+wherever people
+want coffee.
+
+26
+00:00:55,320 --> 00:00:57,160
+After makes quality drinks
+
+27
+00:00:57,160 --> 00:00:59,880
+available whenever
+people need them.
+

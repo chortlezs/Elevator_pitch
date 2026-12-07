@@ -1,0 +1,26 @@
+{
+  "total_records": 117,
+  "records_with_transcripts": 117,
+  "new_records": 102,
+  "segments": 3933,
+  "caption_types": {
+    "原有核心字幕": 15,
+    "人工字幕": 19,
+    "自动字幕": 52,
+    "本地ASR": 16,
+    "平台字幕，人工/自动未确认": 15
+  },
+  "missing": [],
+  "duplicates": [],
+  "max_seconds": 180,
+  "duration_screened": true,
+  "original_candidate_count": 140,
+  "excluded_count": 5,
+  "pending_count": 18,
+  "scene_counts": {
+    "学术推介": 46,
+    "求职与个人推介": 20,
+    "创业与项目推介": 51
+  },
+  "review_note": "此处纳入表示通过时长、独立来源及字幕可用性初筛，不代表已完成人工内容核验或字幕校听。"
+}

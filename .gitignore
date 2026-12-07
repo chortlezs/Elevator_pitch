@@ -1,0 +1,24 @@
+# Local runtimes, models, downloads and isolated browser tests
+/temp/
+/input/
+/output/
+
+# Prior copies are kept locally; Git tracks changes from this publication onward
+**/历史版本/
+**/__pycache__/
+*.py[cod]
+*.bak
+*.tmp
+*.building
+*.zip
+.DS_Store
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+node_modules/
+.venv/
+venv/

@@ -1,0 +1,294 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=f89Hgj5q_GY",
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.64,
+      "end": 7.12,
+      "text": "Hello, my name is Gil Harrenstat. I am"
+    },
+    {
+      "start": 3.28,
+      "end": 11.519,
+      "text": "uh co-founder and CEO of Crin View. Um I"
+    },
+    {
+      "start": 7.12,
+      "end": 14.559,
+      "text": "have a background in um uh engineering"
+    },
+    {
+      "start": 11.519,
+      "end": 16.4,
+      "text": "and um medical robotics for neurological"
+    },
+    {
+      "start": 14.559,
+      "end": 18.08,
+      "text": "disorders."
+    },
+    {
+      "start": 16.4,
+      "end": 19.68,
+      "text": "Hi, my name is Hobie Maro. I'm also"
+    },
+    {
+      "start": 18.08,
+      "end": 21.6,
+      "text": "co-founder of Cranio View. I have a"
+    },
+    {
+      "start": 19.68,
+      "end": 23.279,
+      "text": "background in critical care medicine as"
+    },
+    {
+      "start": 21.6,
+      "end": 24.4,
+      "text": "well as health policy and management."
+    },
+    {
+      "start": 23.279,
+      "end": 25.76,
+      "text": "And we're here to talk to you today"
+    },
+    {
+      "start": 24.4,
+      "end": 28.56,
+      "text": "about cranio view which is addressing"
+    },
+    {
+      "start": 25.76,
+      "end": 29.92,
+      "text": "elevated intraanial pressure or ICP."
+    },
+    {
+      "start": 28.56,
+      "end": 31.599,
+      "text": "This is associated with significant"
+    },
+    {
+      "start": 29.92,
+      "end": 33.2,
+      "text": "morbidity and mortality and can result"
+    },
+    {
+      "start": 31.599,
+      "end": 35.36,
+      "text": "from traumatic brain injuries, stroke"
+    },
+    {
+      "start": 33.2,
+      "end": 37.28,
+      "text": "and cardiac arrest. There are an"
+    },
+    {
+      "start": 35.36,
+      "end": 39.52,
+      "text": "estimated 3.6 million combined patients"
+    },
+    {
+      "start": 37.28,
+      "end": 41.12,
+      "text": "in the US each year. The current"
+    },
+    {
+      "start": 39.52,
+      "end": 42.96,
+      "text": "standard of care for accurately"
+    },
+    {
+      "start": 41.12,
+      "end": 45.68,
+      "text": "diagnosing and moni monitoring elevated"
+    },
+    {
+      "start": 42.96,
+      "end": 47.039,
+      "text": "ICP is invasive. It requires drilling a"
+    },
+    {
+      "start": 45.68,
+      "end": 49.239,
+      "text": "hole into the skull and can be"
+    },
+    {
+      "start": 47.039,
+      "end": 51.44,
+      "text": "complicated by infections, bleeding, and"
+    },
+    {
+      "start": 49.239,
+      "end": 53.199,
+      "text": "revisions. Cran view is developing a"
+    },
+    {
+      "start": 51.44,
+      "end": 55.12,
+      "text": "lightweight wearable headset with"
+    },
+    {
+      "start": 53.199,
+      "end": 57.52,
+      "text": "ultrasound technology capturing video"
+    },
+    {
+      "start": 55.12,
+      "end": 59.12,
+      "text": "data of the eye and optic nerve. Ocular"
+    },
+    {
+      "start": 57.52,
+      "end": 61.68,
+      "text": "ultrasound is a promising non-invasive"
+    },
+    {
+      "start": 59.12,
+      "end": 62.96,
+      "text": "approach to assessing elevated ICP by"
+    },
+    {
+      "start": 61.68,
+      "end": 65.68,
+      "text": "measuring the optic nerve sheath"
+    },
+    {
+      "start": 62.96,
+      "end": 66.799,
+      "text": "diameter or ONSD. Cranial view is"
+    },
+    {
+      "start": 65.68,
+      "end": 68.32,
+      "text": "leveraging this approach with"
+    },
+    {
+      "start": 66.799,
+      "end": 70.32,
+      "text": "proprietary image processing and machine"
+    },
+    {
+      "start": 68.32,
+      "end": 72.68,
+      "text": "learning techniques for automated ICP"
+    },
+    {
+      "start": 70.32,
+      "end": 75.52,
+      "text": "measurement allowing faster free trial"
+    },
+    {
+      "start": 72.68,
+      "end": 77.36,
+      "text": "intervention. Marshall of cranio view"
+    },
+    {
+      "start": 75.52,
+      "end": 79.36,
+      "text": "would significantly increase the number"
+    },
+    {
+      "start": 77.36,
+      "end": 81.2,
+      "text": "of patients who could receive ICP"
+    },
+    {
+      "start": 79.36,
+      "end": 83.84,
+      "text": "monitoring towards earlier"
+    },
+    {
+      "start": 81.2,
+      "end": 85.759,
+      "text": "identification of elevated ICP or other"
+    },
+    {
+      "start": 83.84,
+      "end": 88.08,
+      "text": "clinical events that require immediate"
+    },
+    {
+      "start": 85.759,
+      "end": 90.08,
+      "text": "intervention. This is expected to"
+    },
+    {
+      "start": 88.08,
+      "end": 91.079,
+      "text": "improve morbidity and mortality outcomes"
+    },
+    {
+      "start": 90.08,
+      "end": 93.92,
+      "text": "for"
+    },
+    {
+      "start": 91.079,
+      "end": 96.479,
+      "text": "patients. For the hospitals, savings"
+    },
+    {
+      "start": 93.92,
+      "end": 98.56,
+      "text": "arise from faster placements of ICP"
+    },
+    {
+      "start": 96.479,
+      "end": 101.759,
+      "text": "monitors, which leads to decreased"
+    },
+    {
+      "start": 98.56,
+      "end": 104.32,
+      "text": "ventilated days, ICU length of stay, and"
+    },
+    {
+      "start": 101.759,
+      "end": 106.88,
+      "text": "hospital length of stay. This continuous"
+    },
+    {
+      "start": 104.32,
+      "end": 109.04,
+      "text": "hands-free monitoring solution with"
+    },
+    {
+      "start": 106.88,
+      "end": 111.119,
+      "text": "trended data provides clinicians with"
+    },
+    {
+      "start": 109.04,
+      "end": 113.68,
+      "text": "the benefits of invasive monitoring"
+    },
+    {
+      "start": 111.119,
+      "end": 115.759,
+      "text": "devices, namely accurate brain pressure"
+    },
+    {
+      "start": 113.68,
+      "end": 119.84,
+      "text": "data, without the inherent risks of"
+    },
+    {
+      "start": 115.759,
+      "end": 119.84,
+      "text": "life-threatening bleeding and infection."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=f89Hgj5q_GY",
+  "caption_type": "自动字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:47.100454+08:00",
+  "source_page": "https://www.youtube.com/watch?v=f89Hgj5q_GY",
+  "video_metadata": {
+    "title": "UC Davis Big Bang! two minute video by CranioView",
+    "author": "Gil Herrnstadt",
+    "lengthSeconds": "119",
+    "videoId": "f89Hgj5q_GY"
+  }
+}

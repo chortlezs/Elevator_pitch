@@ -1,0 +1,2020 @@
+{
+  "video_id": "V17",
+  "audio_sha256": "ecae134b464981e568a5b351d25005690dd5178f4ade40c92769f5586371a094",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.91,
+      "end": 1.47,
+      "word": " Every",
+      "probability": 0.96559
+    },
+    {
+      "start": 1.47,
+      "end": 1.95,
+      "word": " 5",
+      "probability": 0.33035
+    },
+    {
+      "start": 1.95,
+      "end": 2.23,
+      "word": " minutes,",
+      "probability": 0.97408
+    },
+    {
+      "start": 2.59,
+      "end": 2.73,
+      "word": " a",
+      "probability": 0.99741
+    },
+    {
+      "start": 2.73,
+      "end": 2.93,
+      "word": " shoulder",
+      "probability": 0.8522
+    },
+    {
+      "start": 2.93,
+      "end": 3.53,
+      "word": " dystosia",
+      "probability": 0.65213
+    },
+    {
+      "start": 3.53,
+      "end": 3.77,
+      "word": " birth",
+      "probability": 0.97083
+    },
+    {
+      "start": 3.77,
+      "end": 4.33,
+      "word": " occurs",
+      "probability": 0.99058
+    },
+    {
+      "start": 4.33,
+      "end": 4.71,
+      "word": " in",
+      "probability": 0.99804
+    },
+    {
+      "start": 4.71,
+      "end": 4.79,
+      "word": " the",
+      "probability": 0.98636
+    },
+    {
+      "start": 4.79,
+      "end": 4.99,
+      "word": " United",
+      "probability": 0.92327
+    },
+    {
+      "start": 4.99,
+      "end": 5.39,
+      "word": " States.",
+      "probability": 0.99601
+    },
+    {
+      "start": 7.61,
+      "end": 7.91,
+      "word": " Shoulder",
+      "probability": 0.82963
+    },
+    {
+      "start": 7.91,
+      "end": 8.45,
+      "word": " dystosia",
+      "probability": 0.98966
+    },
+    {
+      "start": 8.45,
+      "end": 8.63,
+      "word": " is",
+      "probability": 0.99689
+    },
+    {
+      "start": 8.63,
+      "end": 8.75,
+      "word": " a",
+      "probability": 0.99273
+    },
+    {
+      "start": 8.75,
+      "end": 9.05,
+      "word": " condition",
+      "probability": 0.99793
+    },
+    {
+      "start": 9.05,
+      "end": 9.49,
+      "word": " during",
+      "probability": 0.9956
+    },
+    {
+      "start": 9.49,
+      "end": 9.79,
+      "word": " vaginal",
+      "probability": 0.9877
+    },
+    {
+      "start": 9.79,
+      "end": 10.47,
+      "word": " childbirth,",
+      "probability": 0.97097
+    },
+    {
+      "start": 10.95,
+      "end": 11.09,
+      "word": " where",
+      "probability": 0.97392
+    },
+    {
+      "start": 11.09,
+      "end": 11.21,
+      "word": " the",
+      "probability": 0.99845
+    },
+    {
+      "start": 11.21,
+      "end": 11.63,
+      "word": " infant's",
+      "probability": 0.99161
+    },
+    {
+      "start": 11.63,
+      "end": 11.73,
+      "word": " head",
+      "probability": 0.99903
+    },
+    {
+      "start": 11.73,
+      "end": 11.87,
+      "word": " is",
+      "probability": 0.99864
+    },
+    {
+      "start": 11.87,
+      "end": 12.17,
+      "word": " delivered",
+      "probability": 0.99692
+    },
+    {
+      "start": 12.17,
+      "end": 12.69,
+      "word": " but",
+      "probability": 0.49057
+    },
+    {
+      "start": 12.69,
+      "end": 13.01,
+      "word": " fails",
+      "probability": 0.99633
+    },
+    {
+      "start": 13.01,
+      "end": 13.27,
+      "word": " to",
+      "probability": 0.99813
+    },
+    {
+      "start": 13.27,
+      "end": 13.53,
+      "word": " advance",
+      "probability": 0.99236
+    },
+    {
+      "start": 13.53,
+      "end": 13.97,
+      "word": " due",
+      "probability": 0.99532
+    },
+    {
+      "start": 13.97,
+      "end": 14.17,
+      "word": " to",
+      "probability": 0.9994
+    },
+    {
+      "start": 14.17,
+      "end": 14.29,
+      "word": " an",
+      "probability": 0.29897
+    },
+    {
+      "start": 14.29,
+      "end": 14.67,
+      "word": " impaction",
+      "probability": 0.66178
+    },
+    {
+      "start": 14.67,
+      "end": 14.97,
+      "word": " of",
+      "probability": 0.98711
+    },
+    {
+      "start": 14.97,
+      "end": 15.07,
+      "word": " its",
+      "probability": 0.9337
+    },
+    {
+      "start": 15.07,
+      "end": 15.39,
+      "word": " shoulders",
+      "probability": 0.99053
+    },
+    {
+      "start": 15.39,
+      "end": 15.69,
+      "word": " on",
+      "probability": 0.99551
+    },
+    {
+      "start": 15.69,
+      "end": 15.77,
+      "word": " the",
+      "probability": 0.87784
+    },
+    {
+      "start": 15.77,
+      "end": 16.09,
+      "word": " maternal",
+      "probability": 0.99581
+    },
+    {
+      "start": 16.09,
+      "end": 16.53,
+      "word": " pubic",
+      "probability": 0.99381
+    },
+    {
+      "start": 16.53,
+      "end": 16.75,
+      "word": " bones.",
+      "probability": 0.99553
+    },
+    {
+      "start": 17.71,
+      "end": 17.89,
+      "word": " This",
+      "probability": 0.99717
+    },
+    {
+      "start": 17.89,
+      "end": 18.07,
+      "word": " is",
+      "probability": 0.99637
+    },
+    {
+      "start": 18.07,
+      "end": 18.27,
+      "word": " a",
+      "probability": 0.99353
+    },
+    {
+      "start": 18.27,
+      "end": 18.55,
+      "word": " life",
+      "probability": 0.94096
+    },
+    {
+      "start": 18.55,
+      "end": 19.15,
+      "word": "-threatening",
+      "probability": 0.93122
+    },
+    {
+      "start": 19.15,
+      "end": 19.65,
+      "word": " emergency,",
+      "probability": 0.99855
+    },
+    {
+      "start": 20.29,
+      "end": 20.47,
+      "word": " where",
+      "probability": 0.99859
+    },
+    {
+      "start": 20.47,
+      "end": 20.59,
+      "word": " the",
+      "probability": 0.99219
+    },
+    {
+      "start": 20.59,
+      "end": 20.85,
+      "word": " current",
+      "probability": 0.9967
+    },
+    {
+      "start": 20.85,
+      "end": 21.19,
+      "word": " treatment",
+      "probability": 0.99813
+    },
+    {
+      "start": 21.19,
+      "end": 21.53,
+      "word": " can",
+      "probability": 0.99742
+    },
+    {
+      "start": 21.53,
+      "end": 21.85,
+      "word": " result",
+      "probability": 0.99814
+    },
+    {
+      "start": 21.85,
+      "end": 22.09,
+      "word": " in",
+      "probability": 0.99854
+    },
+    {
+      "start": 22.09,
+      "end": 22.27,
+      "word": " maternal",
+      "probability": 0.99871
+    },
+    {
+      "start": 22.27,
+      "end": 23.25,
+      "word": " postpartum",
+      "probability": 0.95161
+    },
+    {
+      "start": 23.25,
+      "end": 23.71,
+      "word": " hemorrhage,",
+      "probability": 0.99487
+    },
+    {
+      "start": 24.19,
+      "end": 24.65,
+      "word": " neonatal",
+      "probability": 0.95713
+    },
+    {
+      "start": 24.65,
+      "end": 25.01,
+      "word": " fractures,",
+      "probability": 0.99839
+    },
+    {
+      "start": 25.59,
+      "end": 25.83,
+      "word": " and",
+      "probability": 0.99908
+    },
+    {
+      "start": 25.83,
+      "end": 26.27,
+      "word": " routinely",
+      "probability": 0.99909
+    },
+    {
+      "start": 26.27,
+      "end": 26.77,
+      "word": " costs",
+      "probability": 0.75512
+    },
+    {
+      "start": 26.77,
+      "end": 27.05,
+      "word": " the",
+      "probability": 0.99746
+    },
+    {
+      "start": 27.05,
+      "end": 27.23,
+      "word": " medical",
+      "probability": 0.99687
+    },
+    {
+      "start": 27.23,
+      "end": 27.71,
+      "word": " system",
+      "probability": 0.99869
+    },
+    {
+      "start": 27.71,
+      "end": 27.95,
+      "word": " up",
+      "probability": 0.98913
+    },
+    {
+      "start": 27.95,
+      "end": 28.11,
+      "word": " to",
+      "probability": 0.99838
+    },
+    {
+      "start": 28.11,
+      "end": 28.63,
+      "word": " $28",
+      "probability": 0.874
+    },
+    {
+      "start": 28.63,
+      "end": 29.15,
+      "word": " billion",
+      "probability": 0.95762
+    },
+    {
+      "start": 29.15,
+      "end": 30.19,
+      "word": " annually.",
+      "probability": 0.98462
+    },
+    {
+      "start": 31.69,
+      "end": 32.23,
+      "word": " Current",
+      "probability": 0.97482
+    },
+    {
+      "start": 32.23,
+      "end": 32.65,
+      "word": " treatment",
+      "probability": 0.99496
+    },
+    {
+      "start": 32.65,
+      "end": 33.05,
+      "word": " involves",
+      "probability": 0.9951
+    },
+    {
+      "start": 33.05,
+      "end": 33.35,
+      "word": " a",
+      "probability": 0.99718
+    },
+    {
+      "start": 33.35,
+      "end": 33.69,
+      "word": " variety",
+      "probability": 0.99901
+    },
+    {
+      "start": 33.69,
+      "end": 33.95,
+      "word": " of",
+      "probability": 0.99866
+    },
+    {
+      "start": 33.95,
+      "end": 34.11,
+      "word": " hand",
+      "probability": 0.99253
+    },
+    {
+      "start": 34.11,
+      "end": 34.31,
+      "word": " maneuvers,",
+      "probability": 0.9553
+    },
+    {
+      "start": 34.77,
+      "end": 34.89,
+      "word": " which",
+      "probability": 0.9983
+    },
+    {
+      "start": 34.89,
+      "end": 35.05,
+      "word": " are",
+      "probability": 0.99813
+    },
+    {
+      "start": 35.05,
+      "end": 35.29,
+      "word": " highly",
+      "probability": 0.99895
+    },
+    {
+      "start": 35.29,
+      "end": 35.81,
+      "word": " subjective",
+      "probability": 0.99082
+    },
+    {
+      "start": 35.81,
+      "end": 36.15,
+      "word": " and",
+      "probability": 0.98141
+    },
+    {
+      "start": 36.15,
+      "end": 36.41,
+      "word": " dependent",
+      "probability": 0.98693
+    },
+    {
+      "start": 36.41,
+      "end": 36.81,
+      "word": " on",
+      "probability": 0.9959
+    },
+    {
+      "start": 36.81,
+      "end": 37.05,
+      "word": " physician",
+      "probability": 0.98255
+    },
+    {
+      "start": 37.05,
+      "end": 37.51,
+      "word": " skill.",
+      "probability": 0.71857
+    },
+    {
+      "start": 38.29,
+      "end": 38.45,
+      "word": " most",
+      "probability": 0.99559
+    },
+    {
+      "start": 38.45,
+      "end": 38.81,
+      "word": " commonly",
+      "probability": 0.99853
+    },
+    {
+      "start": 38.81,
+      "end": 39.15,
+      "word": " used",
+      "probability": 0.96242
+    },
+    {
+      "start": 39.15,
+      "end": 39.45,
+      "word": " maneuver",
+      "probability": 0.97114
+    },
+    {
+      "start": 39.45,
+      "end": 40.05,
+      "word": " fails",
+      "probability": 0.97764
+    },
+    {
+      "start": 40.05,
+      "end": 40.33,
+      "word": " to",
+      "probability": 0.99926
+    },
+    {
+      "start": 40.33,
+      "end": 40.63,
+      "word": " resolve",
+      "probability": 0.99851
+    },
+    {
+      "start": 40.63,
+      "end": 40.75,
+      "word": " a",
+      "probability": 0.98846
+    },
+    {
+      "start": 40.75,
+      "end": 40.91,
+      "word": " shoulder",
+      "probability": 0.93621
+    },
+    {
+      "start": 40.91,
+      "end": 41.53,
+      "word": " dystosia",
+      "probability": 0.71397
+    },
+    {
+      "start": 41.53,
+      "end": 42.07,
+      "word": " 58",
+      "probability": 0.89679
+    },
+    {
+      "start": 42.07,
+      "end": 42.93,
+      "word": "%",
+      "probability": 0.85561
+    },
+    {
+      "start": 42.93,
+      "end": 43.27,
+      "word": " of",
+      "probability": 0.992
+    },
+    {
+      "start": 43.27,
+      "end": 43.37,
+      "word": " the",
+      "probability": 0.99757
+    },
+    {
+      "start": 43.37,
+      "end": 43.65,
+      "word": " time.",
+      "probability": 0.99978
+    },
+    {
+      "start": 44.55,
+      "end": 44.81,
+      "word": " Our",
+      "probability": 0.99483
+    },
+    {
+      "start": 44.81,
+      "end": 45.07,
+      "word": " customer",
+      "probability": 0.96732
+    },
+    {
+      "start": 45.07,
+      "end": 45.49,
+      "word": " development",
+      "probability": 0.99755
+    },
+    {
+      "start": 45.49,
+      "end": 45.83,
+      "word": " has",
+      "probability": 0.99774
+    },
+    {
+      "start": 45.83,
+      "end": 46.11,
+      "word": " revealed",
+      "probability": 0.99936
+    },
+    {
+      "start": 46.11,
+      "end": 46.33,
+      "word": " that",
+      "probability": 0.99803
+    },
+    {
+      "start": 46.33,
+      "end": 46.57,
+      "word": " over",
+      "probability": 0.9969
+    },
+    {
+      "start": 46.57,
+      "end": 46.95,
+      "word": " 88",
+      "probability": 0.99558
+    },
+    {
+      "start": 46.95,
+      "end": 47.71,
+      "word": "%",
+      "probability": 0.99084
+    },
+    {
+      "start": 47.71,
+      "end": 47.93,
+      "word": " of",
+      "probability": 0.99826
+    },
+    {
+      "start": 47.93,
+      "end": 48.17,
+      "word": " clinicians",
+      "probability": 0.99198
+    },
+    {
+      "start": 48.17,
+      "end": 48.79,
+      "word": " surveyed",
+      "probability": 0.99868
+    },
+    {
+      "start": 48.79,
+      "end": 49.47,
+      "word": " classify",
+      "probability": 0.95894
+    },
+    {
+      "start": 49.47,
+      "end": 49.97,
+      "word": " shoulder",
+      "probability": 0.98671
+    },
+    {
+      "start": 49.97,
+      "end": 50.57,
+      "word": " dystosia",
+      "probability": 0.98682
+    },
+    {
+      "start": 50.57,
+      "end": 50.75,
+      "word": " as",
+      "probability": 0.99761
+    },
+    {
+      "start": 50.75,
+      "end": 50.85,
+      "word": " a",
+      "probability": 0.99348
+    },
+    {
+      "start": 50.85,
+      "end": 51.09,
+      "word": " top",
+      "probability": 0.95748
+    },
+    {
+      "start": 51.09,
+      "end": 51.65,
+      "word": " three",
+      "probability": 0.85679
+    },
+    {
+      "start": 51.65,
+      "end": 51.93,
+      "word": " birth",
+      "probability": 0.84927
+    },
+    {
+      "start": 51.93,
+      "end": 52.45,
+      "word": " emergency.",
+      "probability": 0.97669
+    },
+    {
+      "start": 53.87,
+      "end": 54.47,
+      "word": " Specifically,",
+      "probability": 0.39623
+    },
+    {
+      "start": 54.47,
+      "end": 55.07,
+      "word": " obstetricians",
+      "probability": 0.97264
+    },
+    {
+      "start": 55.07,
+      "end": 55.25,
+      "word": " are",
+      "probability": 0.99528
+    },
+    {
+      "start": 55.25,
+      "end": 55.47,
+      "word": " most",
+      "probability": 0.98512
+    },
+    {
+      "start": 55.47,
+      "end": 55.79,
+      "word": " likely",
+      "probability": 0.99911
+    },
+    {
+      "start": 55.79,
+      "end": 56.05,
+      "word": " to",
+      "probability": 0.99603
+    },
+    {
+      "start": 56.05,
+      "end": 56.19,
+      "word": " need",
+      "probability": 0.99614
+    },
+    {
+      "start": 56.19,
+      "end": 56.51,
+      "word": " intervention",
+      "probability": 0.22678
+    },
+    {
+      "start": 56.51,
+      "end": 57.39,
+      "word": " due",
+      "probability": 0.95423
+    },
+    {
+      "start": 57.39,
+      "end": 57.51,
+      "word": " to",
+      "probability": 0.99864
+    },
+    {
+      "start": 57.51,
+      "end": 57.75,
+      "word": " high",
+      "probability": 0.82017
+    },
+    {
+      "start": 57.75,
+      "end": 58.01,
+      "word": " litigation",
+      "probability": 0.98621
+    },
+    {
+      "start": 58.01,
+      "end": 58.55,
+      "word": " rates",
+      "probability": 0.97493
+    },
+    {
+      "start": 58.55,
+      "end": 58.79,
+      "word": " and",
+      "probability": 0.92018
+    },
+    {
+      "start": 58.79,
+      "end": 58.91,
+      "word": " the",
+      "probability": 0.96993
+    },
+    {
+      "start": 58.91,
+      "end": 59.29,
+      "word": " inability",
+      "probability": 0.99843
+    },
+    {
+      "start": 59.29,
+      "end": 60.03,
+      "word": " to",
+      "probability": 0.99743
+    },
+    {
+      "start": 60.03,
+      "end": 60.29,
+      "word": " easily",
+      "probability": 0.99501
+    },
+    {
+      "start": 60.29,
+      "end": 60.81,
+      "word": " maneuver",
+      "probability": 0.94143
+    },
+    {
+      "start": 60.81,
+      "end": 61.07,
+      "word": " a",
+      "probability": 0.99669
+    },
+    {
+      "start": 61.07,
+      "end": 61.29,
+      "word": " mother",
+      "probability": 0.9934
+    },
+    {
+      "start": 61.29,
+      "end": 61.67,
+      "word": " with",
+      "probability": 0.99437
+    },
+    {
+      "start": 61.67,
+      "end": 61.77,
+      "word": " an",
+      "probability": 0.97563
+    },
+    {
+      "start": 61.77,
+      "end": 62.35,
+      "word": " epidural",
+      "probability": 0.98748
+    },
+    {
+      "start": 62.35,
+      "end": 62.65,
+      "word": " during",
+      "probability": 0.98953
+    },
+    {
+      "start": 62.65,
+      "end": 63.01,
+      "word": " delivery.",
+      "probability": 0.99256
+    },
+    {
+      "start": 64.31,
+      "end": 64.91,
+      "word": " This",
+      "probability": 0.98713
+    },
+    {
+      "start": 64.91,
+      "end": 65.05,
+      "word": " is",
+      "probability": 0.99832
+    },
+    {
+      "start": 65.05,
+      "end": 65.29,
+      "word": " why",
+      "probability": 0.99808
+    },
+    {
+      "start": 65.29,
+      "end": 65.65,
+      "word": " Everest",
+      "probability": 0.4635
+    },
+    {
+      "start": 65.65,
+      "end": 65.97,
+      "word": " Medical",
+      "probability": 0.7862
+    },
+    {
+      "start": 65.97,
+      "end": 66.35,
+      "word": " has",
+      "probability": 0.99403
+    },
+    {
+      "start": 66.35,
+      "end": 66.73,
+      "word": " decided",
+      "probability": 0.99879
+    },
+    {
+      "start": 66.73,
+      "end": 67.07,
+      "word": " to",
+      "probability": 0.99916
+    },
+    {
+      "start": 67.07,
+      "end": 67.33,
+      "word": " take",
+      "probability": 0.99873
+    },
+    {
+      "start": 67.33,
+      "end": 67.49,
+      "word": " a",
+      "probability": 0.99884
+    },
+    {
+      "start": 67.49,
+      "end": 68.01,
+      "word": " preventative",
+      "probability": 0.73839
+    },
+    {
+      "start": 68.01,
+      "end": 68.29,
+      "word": " approach",
+      "probability": 0.99901
+    },
+    {
+      "start": 68.29,
+      "end": 68.59,
+      "word": " to",
+      "probability": 0.99737
+    },
+    {
+      "start": 68.59,
+      "end": 68.71,
+      "word": " health",
+      "probability": 0.42718
+    },
+    {
+      "start": 68.71,
+      "end": 68.99,
+      "word": " care",
+      "probability": 0.9965
+    },
+    {
+      "start": 68.99,
+      "end": 69.25,
+      "word": " and",
+      "probability": 0.97748
+    },
+    {
+      "start": 69.25,
+      "end": 69.49,
+      "word": " provide",
+      "probability": 0.99442
+    },
+    {
+      "start": 69.49,
+      "end": 69.77,
+      "word": " a",
+      "probability": 0.99535
+    },
+    {
+      "start": 69.77,
+      "end": 70.21,
+      "word": " standardized",
+      "probability": 0.95408
+    },
+    {
+      "start": 70.21,
+      "end": 70.73,
+      "word": " solution",
+      "probability": 0.99763
+    },
+    {
+      "start": 70.73,
+      "end": 71.07,
+      "word": " to",
+      "probability": 0.99726
+    },
+    {
+      "start": 71.07,
+      "end": 71.17,
+      "word": " the",
+      "probability": 0.98562
+    },
+    {
+      "start": 71.17,
+      "end": 71.45,
+      "word": " treatment",
+      "probability": 0.99821
+    },
+    {
+      "start": 71.45,
+      "end": 71.73,
+      "word": " of",
+      "probability": 0.99877
+    },
+    {
+      "start": 71.73,
+      "end": 71.87,
+      "word": " shoulder",
+      "probability": 0.95195
+    },
+    {
+      "start": 71.87,
+      "end": 72.53,
+      "word": " dystosia.",
+      "probability": 0.7217
+    },
+    {
+      "start": 72.95,
+      "end": 73.41,
+      "word": " We",
+      "probability": 0.9901
+    },
+    {
+      "start": 73.41,
+      "end": 73.59,
+      "word": " have",
+      "probability": 0.99869
+    },
+    {
+      "start": 73.59,
+      "end": 73.85,
+      "word": " created",
+      "probability": 0.9975
+    },
+    {
+      "start": 73.85,
+      "end": 74.45,
+      "word": " Embrace,",
+      "probability": 0.8434
+    },
+    {
+      "start": 74.99,
+      "end": 75.17,
+      "word": " a",
+      "probability": 0.99722
+    },
+    {
+      "start": 75.17,
+      "end": 75.45,
+      "word": " single",
+      "probability": 0.99901
+    },
+    {
+      "start": 75.45,
+      "end": 75.75,
+      "word": "-use",
+      "probability": 0.73315
+    },
+    {
+      "start": 75.75,
+      "end": 76.09,
+      "word": " device",
+      "probability": 0.997
+    },
+    {
+      "start": 76.09,
+      "end": 76.39,
+      "word": " that",
+      "probability": 0.99725
+    },
+    {
+      "start": 76.39,
+      "end": 76.55,
+      "word": " resolves",
+      "probability": 0.99219
+    },
+    {
+      "start": 76.55,
+      "end": 77.01,
+      "word": " shoulder",
+      "probability": 0.99659
+    },
+    {
+      "start": 77.01,
+      "end": 77.65,
+      "word": " dystosia",
+      "probability": 0.97983
+    },
+    {
+      "start": 77.65,
+      "end": 78.17,
+      "word": " by",
+      "probability": 0.86952
+    },
+    {
+      "start": 78.17,
+      "end": 78.61,
+      "word": " extending",
+      "probability": 0.99638
+    },
+    {
+      "start": 78.61,
+      "end": 78.81,
+      "word": " finding",
+      "probability": 0.04256
+    },
+    {
+      "start": 78.81,
+      "end": 78.99,
+      "word": " the",
+      "probability": 0.97041
+    },
+    {
+      "start": 78.99,
+      "end": 79.17,
+      "word": " reach",
+      "probability": 0.98785
+    },
+    {
+      "start": 79.17,
+      "end": 79.35,
+      "word": " of",
+      "probability": 0.99167
+    },
+    {
+      "start": 79.35,
+      "end": 79.47,
+      "word": " the",
+      "probability": 0.98326
+    },
+    {
+      "start": 79.47,
+      "end": 79.81,
+      "word": " physician",
+      "probability": 0.97534
+    },
+    {
+      "start": 79.81,
+      "end": 80.45,
+      "word": " to",
+      "probability": 0.96384
+    },
+    {
+      "start": 80.45,
+      "end": 80.89,
+      "word": " gently",
+      "probability": 0.98984
+    },
+    {
+      "start": 80.89,
+      "end": 81.37,
+      "word": " swaddle",
+      "probability": 0.91403
+    },
+    {
+      "start": 81.37,
+      "end": 81.51,
+      "word": " the",
+      "probability": 0.99338
+    },
+    {
+      "start": 81.51,
+      "end": 81.77,
+      "word": " baby",
+      "probability": 0.99785
+    },
+    {
+      "start": 81.77,
+      "end": 82.11,
+      "word": " into",
+      "probability": 0.97558
+    },
+    {
+      "start": 82.11,
+      "end": 82.25,
+      "word": " the",
+      "probability": 0.99257
+    },
+    {
+      "start": 82.25,
+      "end": 82.51,
+      "word": " correct",
+      "probability": 0.99536
+    },
+    {
+      "start": 82.51,
+      "end": 82.99,
+      "word": " position",
+      "probability": 0.996
+    },
+    {
+      "start": 82.99,
+      "end": 83.55,
+      "word": " for",
+      "probability": 0.98867
+    },
+    {
+      "start": 83.55,
+      "end": 83.69,
+      "word": " a",
+      "probability": 0.98326
+    },
+    {
+      "start": 83.69,
+      "end": 83.91,
+      "word": " safe",
+      "probability": 0.96136
+    },
+    {
+      "start": 83.91,
+      "end": 84.35,
+      "word": " delivery.",
+      "probability": 0.99856
+    },
+    {
+      "start": 85.41,
+      "end": 85.75,
+      "word": " Since",
+      "probability": 0.9681
+    },
+    {
+      "start": 85.75,
+      "end": 85.99,
+      "word": " shoulder",
+      "probability": 0.65353
+    },
+    {
+      "start": 85.99,
+      "end": 86.55,
+      "word": " dissertia",
+      "probability": 0.46624
+    },
+    {
+      "start": 86.55,
+      "end": 86.69,
+      "word": " is",
+      "probability": 0.99113
+    },
+    {
+      "start": 86.69,
+      "end": 86.79,
+      "word": " an",
+      "probability": 0.81034
+    },
+    {
+      "start": 86.79,
+      "end": 87.07,
+      "word": " unpredictable",
+      "probability": 0.99311
+    },
+    {
+      "start": 87.07,
+      "end": 87.73,
+      "word": " condition,",
+      "probability": 0.99845
+    },
+    {
+      "start": 88.15,
+      "end": 88.23,
+      "word": " we",
+      "probability": 0.99305
+    },
+    {
+      "start": 88.23,
+      "end": 88.35,
+      "word": " at",
+      "probability": 0.94575
+    },
+    {
+      "start": 88.35,
+      "end": 88.59,
+      "word": " Everest",
+      "probability": 0.65421
+    },
+    {
+      "start": 88.59,
+      "end": 88.93,
+      "word": " Medical",
+      "probability": 0.95468
+    },
+    {
+      "start": 88.93,
+      "end": 89.27,
+      "word": " foresee",
+      "probability": 0.90732
+    },
+    {
+      "start": 89.27,
+      "end": 89.57,
+      "word": " a",
+      "probability": 0.99534
+    },
+    {
+      "start": 89.57,
+      "end": 89.83,
+      "word": " future",
+      "probability": 0.99837
+    },
+    {
+      "start": 89.83,
+      "end": 90.15,
+      "word": " in",
+      "probability": 0.98728
+    },
+    {
+      "start": 90.15,
+      "end": 90.29,
+      "word": " which",
+      "probability": 0.99823
+    },
+    {
+      "start": 90.29,
+      "end": 90.55,
+      "word": " every",
+      "probability": 0.99371
+    },
+    {
+      "start": 90.55,
+      "end": 91.07,
+      "word": " obstetric",
+      "probability": 0.87285
+    },
+    {
+      "start": 91.07,
+      "end": 91.35,
+      "word": " hospital",
+      "probability": 0.99674
+    },
+    {
+      "start": 91.35,
+      "end": 91.79,
+      "word": " maintains",
+      "probability": 0.99665
+    },
+    {
+      "start": 91.79,
+      "end": 92.17,
+      "word": " an",
+      "probability": 0.98624
+    },
+    {
+      "start": 92.17,
+      "end": 92.57,
+      "word": " inventory",
+      "probability": 0.99908
+    },
+    {
+      "start": 92.57,
+      "end": 92.97,
+      "word": " of",
+      "probability": 0.99867
+    },
+    {
+      "start": 92.97,
+      "end": 93.33,
+      "word": " embrace,",
+      "probability": 0.9582
+    },
+    {
+      "start": 93.85,
+      "end": 94.09,
+      "word": " ready",
+      "probability": 0.99704
+    },
+    {
+      "start": 94.09,
+      "end": 94.33,
+      "word": " to",
+      "probability": 0.93829
+    },
+    {
+      "start": 94.33,
+      "end": 94.51,
+      "word": " intervene",
+      "probability": 0.89927
+    },
+    {
+      "start": 94.51,
+      "end": 95.07,
+      "word": " when",
+      "probability": 0.98162
+    },
+    {
+      "start": 95.07,
+      "end": 95.37,
+      "word": " needed.",
+      "probability": 0.99851
+    },
+    {
+      "start": 96.09,
+      "end": 96.25,
+      "word": " This",
+      "probability": 0.98355
+    },
+    {
+      "start": 96.25,
+      "end": 96.47,
+      "word": " gives",
+      "probability": 0.99255
+    },
+    {
+      "start": 96.47,
+      "end": 96.71,
+      "word": " us",
+      "probability": 0.99236
+    },
+    {
+      "start": 96.71,
+      "end": 96.93,
+      "word": " a",
+      "probability": 0.97258
+    },
+    {
+      "start": 96.93,
+      "end": 97.13,
+      "word": " $360",
+      "probability": 0.86538
+    },
+    {
+      "start": 97.13,
+      "end": 97.81,
+      "word": " million",
+      "probability": 0.92415
+    },
+    {
+      "start": 97.81,
+      "end": 98.35,
+      "word": " total",
+      "probability": 0.98544
+    },
+    {
+      "start": 98.35,
+      "end": 98.67,
+      "word": " available",
+      "probability": 0.98264
+    },
+    {
+      "start": 98.67,
+      "end": 99.11,
+      "word": " market",
+      "probability": 0.99418
+    },
+    {
+      "start": 99.11,
+      "end": 99.63,
+      "word": " in",
+      "probability": 0.91782
+    },
+    {
+      "start": 99.63,
+      "end": 99.69,
+      "word": " the",
+      "probability": 0.99529
+    },
+    {
+      "start": 99.69,
+      "end": 99.85,
+      "word": " United",
+      "probability": 0.93603
+    },
+    {
+      "start": 99.85,
+      "end": 100.13,
+      "word": " States",
+      "probability": 0.99177
+    },
+    {
+      "start": 100.13,
+      "end": 100.45,
+      "word": " only",
+      "probability": 0.87088
+    },
+    {
+      "start": 100.45,
+      "end": 100.71,
+      "word": " for",
+      "probability": 0.993
+    },
+    {
+      "start": 100.71,
+      "end": 100.83,
+      "word": " a",
+      "probability": 0.99528
+    },
+    {
+      "start": 100.83,
+      "end": 101.19,
+      "word": " single",
+      "probability": 0.99722
+    },
+    {
+      "start": 101.19,
+      "end": 101.47,
+      "word": " use",
+      "probability": 0.64757
+    },
+    {
+      "start": 101.47,
+      "end": 101.83,
+      "word": " device.",
+      "probability": 0.99631
+    },
+    {
+      "start": 102.59,
+      "end": 102.79,
+      "word": " Our",
+      "probability": 0.99485
+    },
+    {
+      "start": 102.79,
+      "end": 103.01,
+      "word": " plan",
+      "probability": 0.9964
+    },
+    {
+      "start": 103.01,
+      "end": 103.23,
+      "word": " is",
+      "probability": 0.99809
+    },
+    {
+      "start": 103.23,
+      "end": 103.35,
+      "word": " to",
+      "probability": 0.99548
+    },
+    {
+      "start": 103.35,
+      "end": 103.53,
+      "word": " first",
+      "probability": 0.99556
+    },
+    {
+      "start": 103.53,
+      "end": 103.93,
+      "word": " target",
+      "probability": 0.99401
+    },
+    {
+      "start": 103.93,
+      "end": 104.13,
+      "word": " key",
+      "probability": 0.97546
+    },
+    {
+      "start": 104.13,
+      "end": 104.37,
+      "word": " opinion",
+      "probability": 0.98661
+    },
+    {
+      "start": 104.37,
+      "end": 104.73,
+      "word": " leaders",
+      "probability": 0.97259
+    },
+    {
+      "start": 104.73,
+      "end": 104.99,
+      "word": " at",
+      "probability": 0.99635
+    },
+    {
+      "start": 104.99,
+      "end": 105.23,
+      "word": " high",
+      "probability": 0.98816
+    },
+    {
+      "start": 105.23,
+      "end": 105.61,
+      "word": " volume",
+      "probability": 0.66681
+    },
+    {
+      "start": 105.61,
+      "end": 106.23,
+      "word": " obstetric",
+      "probability": 0.98422
+    },
+    {
+      "start": 106.23,
+      "end": 106.55,
+      "word": " teaching",
+      "probability": 0.99156
+    },
+    {
+      "start": 106.55,
+      "end": 106.87,
+      "word": " hospitals",
+      "probability": 0.98278
+    },
+    {
+      "start": 106.87,
+      "end": 107.59,
+      "word": " to",
+      "probability": 0.43215
+    },
+    {
+      "start": 107.59,
+      "end": 107.77,
+      "word": " ensure",
+      "probability": 0.98295
+    },
+    {
+      "start": 107.77,
+      "end": 108.07,
+      "word": " proper",
+      "probability": 0.99441
+    },
+    {
+      "start": 108.07,
+      "end": 108.43,
+      "word": " use",
+      "probability": 0.99944
+    },
+    {
+      "start": 108.43,
+      "end": 108.59,
+      "word": " of",
+      "probability": 0.99779
+    },
+    {
+      "start": 108.59,
+      "end": 108.83,
+      "word": " embrace,",
+      "probability": 0.71229
+    },
+    {
+      "start": 109.17,
+      "end": 109.65,
+      "word": " giving",
+      "probability": 0.99566
+    },
+    {
+      "start": 109.65,
+      "end": 110.01,
+      "word": " a",
+      "probability": 0.99391
+    },
+    {
+      "start": 110.01,
+      "end": 110.45,
+      "word": " serviceable",
+      "probability": 0.98536
+    },
+    {
+      "start": 110.45,
+      "end": 110.91,
+      "word": " obtainable",
+      "probability": 0.87166
+    },
+    {
+      "start": 110.91,
+      "end": 111.23,
+      "word": " market",
+      "probability": 0.99502
+    },
+    {
+      "start": 111.23,
+      "end": 111.75,
+      "word": " of",
+      "probability": 0.97042
+    },
+    {
+      "start": 111.75,
+      "end": 112.07,
+      "word": " $30",
+      "probability": 0.89032
+    },
+    {
+      "start": 112.07,
+      "end": 112.25,
+      "word": " million",
+      "probability": 0.96304
+    },
+    {
+      "start": 112.25,
+      "end": 112.93,
+      "word": " within",
+      "probability": 0.98287
+    },
+    {
+      "start": 112.93,
+      "end": 113.15,
+      "word": " our",
+      "probability": 0.9934
+    },
+    {
+      "start": 113.15,
+      "end": 113.37,
+      "word": " first",
+      "probability": 0.99574
+    },
+    {
+      "start": 113.37,
+      "end": 113.69,
+      "word": " few",
+      "probability": 0.99698
+    },
+    {
+      "start": 113.69,
+      "end": 114.03,
+      "word": " years",
+      "probability": 0.99835
+    },
+    {
+      "start": 114.03,
+      "end": 114.33,
+      "word": " on",
+      "probability": 0.99271
+    },
+    {
+      "start": 114.33,
+      "end": 114.51,
+      "word": " the",
+      "probability": 0.99651
+    },
+    {
+      "start": 114.51,
+      "end": 114.81,
+      "word": " market.",
+      "probability": 0.99704
+    },
+    {
+      "start": 115.91,
+      "end": 116.21,
+      "word": " Please",
+      "probability": 0.9951
+    },
+    {
+      "start": 116.21,
+      "end": 116.55,
+      "word": " contact",
+      "probability": 0.99756
+    },
+    {
+      "start": 116.55,
+      "end": 116.93,
+      "word": " us",
+      "probability": 0.99773
+    },
+    {
+      "start": 116.93,
+      "end": 117.13,
+      "word": " if",
+      "probability": 0.98829
+    },
+    {
+      "start": 117.13,
+      "end": 117.29,
+      "word": " you're",
+      "probability": 0.92187
+    },
+    {
+      "start": 117.29,
+      "end": 117.55,
+      "word": " interested",
+      "probability": 0.99885
+    },
+    {
+      "start": 117.55,
+      "end": 117.87,
+      "word": " in",
+      "probability": 0.99755
+    },
+    {
+      "start": 117.87,
+      "end": 118.09,
+      "word": " hearing",
+      "probability": 0.99914
+    },
+    {
+      "start": 118.09,
+      "end": 118.43,
+      "word": " more.",
+      "probability": 0.99909
+    },
+    {
+      "start": 118.81,
+      "end": 119.03,
+      "word": " Together,",
+      "probability": 0.99885
+    },
+    {
+      "start": 119.43,
+      "end": 119.45,
+      "word": " we",
+      "probability": 0.9982
+    },
+    {
+      "start": 119.45,
+      "end": 119.59,
+      "word": " can",
+      "probability": 0.99912
+    },
+    {
+      "start": 119.59,
+      "end": 119.87,
+      "word": " embrace",
+      "probability": 0.99927
+    },
+    {
+      "start": 119.87,
+      "end": 120.15,
+      "word": " the",
+      "probability": 0.99693
+    },
+    {
+      "start": 120.15,
+      "end": 120.35,
+      "word": " future",
+      "probability": 0.99907
+    },
+    {
+      "start": 120.35,
+      "end": 120.63,
+      "word": " of",
+      "probability": 0.98467
+    },
+    {
+      "start": 120.63,
+      "end": 120.79,
+      "word": " shoulder",
+      "probability": 0.92648
+    },
+    {
+      "start": 120.79,
+      "end": 121.25,
+      "word": "-distortion",
+      "probability": 0.37122
+    },
+    {
+      "start": 121.25,
+      "end": 121.71,
+      "word": " treatment.",
+      "probability": 0.92428
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.91,
+      "end": 5.39,
+      "text": " Every 5 minutes, a shoulder dystosia birth occurs in the United States."
+    },
+    {
+      "start": 7.61,
+      "end": 12.17,
+      "text": " Shoulder dystosia is a condition during vaginal childbirth, where the infant's head is delivered"
+    },
+    {
+      "start": 12.17,
+      "end": 16.75,
+      "text": " but fails to advance due to an impaction of its shoulders on the maternal pubic bones."
+    },
+    {
+      "start": 17.71,
+      "end": 22.27,
+      "text": " This is a life-threatening emergency, where the current treatment can result in maternal"
+    },
+    {
+      "start": 22.27,
+      "end": 28.11,
+      "text": " postpartum hemorrhage, neonatal fractures, and routinely costs the medical system up to"
+    },
+    {
+      "start": 28.11,
+      "end": 30.19,
+      "text": " to $28 billion annually."
+    },
+    {
+      "start": 31.69,
+      "end": 36.15,
+      "text": " Current treatment involves a variety of hand maneuvers, which are highly subjective and"
+    },
+    {
+      "start": 36.15,
+      "end": 37.51,
+      "text": " dependent on physician skill."
+    },
+    {
+      "start": 38.29,
+      "end": 43.65,
+      "text": " The most commonly used maneuver fails to resolve a shoulder dystosia 58% of the time."
+    },
+    {
+      "start": 44.55,
+      "end": 49.47,
+      "text": " Our customer development has revealed that over 88% of clinicians surveyed classify"
+    },
+    {
+      "start": 49.47,
+      "end": 52.45,
+      "text": " shoulder dystosia as a top three birth emergency."
+    },
+    {
+      "start": 53.87,
+      "end": 58.01,
+      "text": " Specifically, obstetricians are most likely to need intervention due to high litigation"
+    },
+    {
+      "start": 58.01,
+      "end": 63.01,
+      "text": " rates and the inability to easily maneuver a mother with an epidural during delivery."
+    },
+    {
+      "start": 64.31,
+      "end": 68.99,
+      "text": " This is why Everest Medical has decided to take a preventative approach to health care"
+    },
+    {
+      "start": 68.99,
+      "end": 72.53,
+      "text": " and provide a standardized solution to the treatment of shoulder dystosia."
+    },
+    {
+      "start": 72.95,
+      "end": 78.61,
+      "text": " We have created Embrace, a single-use device that resolves a shoulder dystosia by extending"
+    },
+    {
+      "start": 78.61,
+      "end": 82.99,
+      "text": " finding the reach of the physician to gently swaddle the baby into the correct position"
+    },
+    {
+      "start": 82.99,
+      "end": 84.35,
+      "text": " for a safe delivery."
+    },
+    {
+      "start": 85.41,
+      "end": 89.57,
+      "text": " Since shoulder dissertia is an unpredictable condition, we at Everest Medical foresee a"
+    },
+    {
+      "start": 89.57,
+      "end": 94.33,
+      "text": " future in which every obstetric hospital maintains an inventory of embrace, ready to"
+    },
+    {
+      "start": 94.33,
+      "end": 95.37,
+      "text": " intervene when needed."
+    },
+    {
+      "start": 96.09,
+      "end": 101.19,
+      "text": " This gives us a $360 million total available market in the United States only for a single"
+    },
+    {
+      "start": 101.19,
+      "end": 101.83,
+      "text": " use device."
+    },
+    {
+      "start": 102.59,
+      "end": 106.87,
+      "text": " Our plan is to first target key opinion leaders at high volume obstetric teaching hospitals"
+    },
+    {
+      "start": 106.87,
+      "end": 114.81,
+      "text": " to ensure proper use of embrace, giving a serviceable obtainable market of $30 million within our first few years on the market."
+    },
+    {
+      "start": 115.91,
+      "end": 121.71,
+      "text": " Please contact us if you're interested in hearing more. Together, we can embrace the future of shoulder-distortion treatment."
+    }
+  ],
+  "created_at": "2026-12-07T13:28:57.989905+08:00"
+}

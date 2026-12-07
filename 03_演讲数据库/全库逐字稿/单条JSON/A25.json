@@ -1,0 +1,269 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=iDM78SAwxsk",
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.32,
+      "text": "[Music]"
+    },
+    {
+      "start": 0.64,
+      "end": 5.68,
+      "text": "hey there we're the UT fish Behavior lab"
+    },
+    {
+      "start": 3.32,
+      "end": 7.52,
+      "text": "come run an experiment with us our"
+    },
+    {
+      "start": 5.68,
+      "end": 10.16,
+      "text": "research begins at Bracken Ridgefield"
+    },
+    {
+      "start": 7.52,
+      "end": 12.639,
+      "text": "laboratory where we collect pads an"
+    },
+    {
+      "start": 10.16,
+      "end": 15.48,
+      "text": "invasive species of small livebearing"
+    },
+    {
+      "start": 12.639,
+      "end": 18.16,
+      "text": "freshwater fish often used in Behavioral"
+    },
+    {
+      "start": 15.48,
+      "end": 21.039,
+      "text": "Studies specifically we work gambusa"
+    },
+    {
+      "start": 18.16,
+      "end": 22.84,
+      "text": "ainus or Western mosquito fish these"
+    },
+    {
+      "start": 21.039,
+      "end": 25.279,
+      "text": "fish have likely experienced predation"
+    },
+    {
+      "start": 22.84,
+      "end": 26.16,
+      "text": "in the wild from larger fish and birds"
+    },
+    {
+      "start": 25.279,
+      "end": 28.599,
+      "text": "such as"
+    },
+    {
+      "start": 26.16,
+      "end": 30.0,
+      "text": "herin once collected the fish are"
+    },
+    {
+      "start": 28.599,
+      "end": 31.88,
+      "text": "transported to our temperature"
+    },
+    {
+      "start": 30.0,
+      "end": 34.96,
+      "text": "controlled Fish Room home to several"
+    },
+    {
+      "start": 31.88,
+      "end": 37.64,
+      "text": "species of pads check out these Guppies"
+    },
+    {
+      "start": 34.96,
+      "end": 39.76,
+      "text": "their vibrant colors make them stand out"
+    },
+    {
+      "start": 37.64,
+      "end": 42.0,
+      "text": "we study Predator prey interactions"
+    },
+    {
+      "start": 39.76,
+      "end": 44.2,
+      "text": "using automated Predators a robotic"
+    },
+    {
+      "start": 42.0,
+      "end": 46.76,
+      "text": "herin and novel Falcon programmed with"
+    },
+    {
+      "start": 44.2,
+      "end": 49.239,
+      "text": "Arduino to mimic natural predation"
+    },
+    {
+      "start": 46.76,
+      "end": 51.0,
+      "text": "threats our experiments test whether"
+    },
+    {
+      "start": 49.239,
+      "end": 54.16,
+      "text": "fish can learn to associate the color"
+    },
+    {
+      "start": 51.0,
+      "end": 55.84,
+      "text": "green or red with predation we expose"
+    },
+    {
+      "start": 54.16,
+      "end": 57.92,
+      "text": "them to learning trials in which bird"
+    },
+    {
+      "start": 55.84,
+      "end": 60.519,
+      "text": "heads are activated then assess their"
+    },
+    {
+      "start": 57.92,
+      "end": 62.0,
+      "text": "avoidance behavior in a testing trial"
+    },
+    {
+      "start": 60.519,
+      "end": 63.68,
+      "text": "we examine whether they avoid the"
+    },
+    {
+      "start": 62.0,
+      "end": 67.24,
+      "text": "corresponding color without a predator"
+    },
+    {
+      "start": 63.68,
+      "end": 70.04,
+      "text": "in motion using Cog we score behaviors"
+    },
+    {
+      "start": 67.24,
+      "end": 72.4,
+      "text": "like freezes jumps startles and Predator"
+    },
+    {
+      "start": 70.04,
+      "end": 74.36,
+      "text": "inspections then we compile the data and"
+    },
+    {
+      "start": 72.4,
+      "end": 76.52,
+      "text": "use our studio to generate graphs and"
+    },
+    {
+      "start": 74.36,
+      "end": 78.68,
+      "text": "analyze patterns let's take a look at"
+    },
+    {
+      "start": 76.52,
+      "end": 80.159,
+      "text": "what we found with that each bird"
+    },
+    {
+      "start": 78.68,
+      "end": 82.72,
+      "text": "presentation being the Heron and the"
+    },
+    {
+      "start": 80.159,
+      "end": 85.159,
+      "text": "Falcon elicited different anti-predator"
+    },
+    {
+      "start": 82.72,
+      "end": 87.479,
+      "text": "responses so based on the graph on the"
+    },
+    {
+      "start": 85.159,
+      "end": 90.119,
+      "text": "left you can see this was a trial"
+    },
+    {
+      "start": 87.479,
+      "end": 92.439,
+      "text": "without the Heron present and with the"
+    },
+    {
+      "start": 90.119,
+      "end": 95.159,
+      "text": "present you saw an increase in jumps and"
+    },
+    {
+      "start": 92.439,
+      "end": 96.88,
+      "text": "startles when the Heron was presented"
+    },
+    {
+      "start": 95.159,
+      "end": 99.6,
+      "text": "and then on this graph on the right you"
+    },
+    {
+      "start": 96.88,
+      "end": 103.36,
+      "text": "can see this was comparing the Heron to"
+    },
+    {
+      "start": 99.6,
+      "end": 106.04,
+      "text": "the Falcon trials versus a Noir trial"
+    },
+    {
+      "start": 103.36,
+      "end": 109.28,
+      "text": "and focal fish were significantly slower"
+    },
+    {
+      "start": 106.04,
+      "end": 111.079,
+      "text": "to visit the Falcon Predator versus the"
+    },
+    {
+      "start": 109.28,
+      "end": 112.6,
+      "text": "H after months of hard work we are"
+    },
+    {
+      "start": 111.079,
+      "end": 117.759,
+      "text": "excited to share our findings through"
+    },
+    {
+      "start": 112.6,
+      "end": 117.759,
+      "text": "URF and this video thanks for watching"
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=iDM78SAwxsk",
+  "caption_type": "自动字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:10.290190+08:00",
+  "source_page": "https://www.youtube.com/watch?v=iDM78SAwxsk",
+  "video_metadata": {
+    "title": "Fishy Business: Exploring Anti-Predator Responses in Gambusia affinis Fish",
+    "author": "D. G. Barnett",
+    "lengthSeconds": "119",
+    "videoId": "iDM78SAwxsk"
+  }
+}

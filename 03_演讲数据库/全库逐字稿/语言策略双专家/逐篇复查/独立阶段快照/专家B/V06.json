@@ -1,0 +1,31 @@
+{
+  "id": "V06",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "With your support, we'll expand pilot testing",
+      "occurrence": 0,
+      "reason": "your直接邀请听众支持。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Help us conserve water, cut waste, and make sustainable agriculture more accessible, one balloon at a time.",
+      "occurrence": 0,
+      "reason": "请求听众支持节水农业。",
+      "uncertain": false
+    }
+  ],
+  "notes": "产品一句介绍偏方案陈述，不见术语解释需要，未自动标定义。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "删除重述：前文只给本品成本和售价，传统方案价格为新比较信息，非同一数值改述。"
+    ],
+    "review_note": "重读全文；半价是相对其他方案的新比较，未给传统价格，不能当数量等义重述，删除；支持请求保留。"
+  }
+}

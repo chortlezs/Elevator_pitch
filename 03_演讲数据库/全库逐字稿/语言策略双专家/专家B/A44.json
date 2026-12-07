@@ -1,0 +1,120 @@
+{
+  "id": "A44",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "the backbone of our modern life",
+      "occurrence": 0,
+      "reason": "our将钢铁意义联系共同生活。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Flash forward two centuries",
+      "occurrence": 0,
+      "reason": "引导听众在叙述中向前跳转。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "But did you know the environmental and economic costs of this process?",
+      "occurrence": 0,
+      "reason": "以知识检查引出成本问题。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "But did you know the environmental and economic costs of this process?",
+      "occurrence": 0,
+      "reason": "you直接指观众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "carbon grabs oxygen away from the Ore like a thief",
+      "occurrence": 0,
+      "reason": "用小偷夺取解释碳夺氧。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "our planet",
+      "occurrence": 0,
+      "reason": "our共享地球环境。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "Replace coal with electricity. We call it electrolytic ironmaking",
+      "occurrence": 0,
+      "reason": "先描述再命名电解炼铁。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "imagine we have a tank of molten salt with two rod connected to a power source.",
+      "occurrence": 0,
+      "reason": "要求听众想象装置。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "imagine we have a tank of molten salt with two rod connected to a power source.",
+      "occurrence": 0,
+      "reason": "we让听众共同进入假设装置。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "It works a bit like jumpstarting your car battery.",
+      "occurrence": 0,
+      "reason": "以汽车电池搭电解释电解装置。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "your car battery.",
+      "occurrence": 0,
+      "reason": "your调用听众熟悉物品。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "places that coal has never existed. But electricity does. Like Mars.",
+      "occurrence": 0,
+      "reason": "火星作为无煤但可供电的地点例子。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "our century demands something more.",
+      "occurrence": 0,
+      "reason": "our将研究愿景共享给听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "向观众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

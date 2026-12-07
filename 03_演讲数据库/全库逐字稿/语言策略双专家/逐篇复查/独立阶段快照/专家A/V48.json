@@ -1,0 +1,39 @@
+{
+  "id": "V48",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "commonly consumed foods such as maize and wheat flour",
+      "occurrence": 0,
+      "reason": "以玉米小麦粉例证常用食物。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "These inequalities include expectation by middlemen and lack of a constant market for their produce.",
+      "occurrence": 0,
+      "reason": "以中间商及市场不稳说明不平等，expectation疑exploitation。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "向听众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "删除定义：核心是木薯耐旱和易种的属性卖点，未清楚解释陌生概念所指；cloud错识也不支持硬定义。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

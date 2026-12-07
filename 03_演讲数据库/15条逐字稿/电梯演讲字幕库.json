@@ -1,0 +1,2750 @@
+{
+  "schema": "pitch-transcripts-v1",
+  "videos": {
+    "A01": {
+      "status": "已提取字幕，待人工复核",
+      "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=eahdd3H3Y2A",
+      "language": "en",
+      "segments": [
+        {
+          "start": 1.251,
+          "end": 5.5,
+          "text": "[ MUSIC ]"
+        },
+        {
+          "start": 5.635,
+          "end": 8.0,
+          "text": "160 million tons."
+        },
+        {
+          "start": 8.174,
+          "end": 11.461,
+          "text": "That is how much single use plastics\nwe discard every year."
+        },
+        {
+          "start": 11.494,
+          "end": 14.497,
+          "text": "Out of which only 12% gets recycled."
+        },
+        {
+          "start": 14.581,
+          "end": 18.902,
+          "text": "A staggering 75% reaches the landfills\nand the oceans."
+        },
+        {
+          "start": 18.985,
+          "end": 20.22,
+          "text": "Here's the scary part."
+        },
+        {
+          "start": 20.22,
+          "end": 24.824,
+          "text": "These plastics come back to us in the form\nof microplastics and infiltrate"
+        },
+        {
+          "start": 24.858,
+          "end": 25.975,
+          "text": "our food chain."
+        },
+        {
+          "start": 25.975,
+          "end": 29.579,
+          "text": "What if these plastics can be used\nto form another critical"
+        },
+        {
+          "start": 30.03,
+          "end": 32.749,
+          "text": "to solve\nanother critical mineral challenge?"
+        },
+        {
+          "start": 32.749,
+          "end": 34.701,
+          "text": "How many of us use smartphones?"
+        },
+        {
+          "start": 34.701,
+          "end": 38.822,
+          "text": "Lithium ion batteries powering everyday\ngadgets from smartphones and laptops"
+        },
+        {
+          "start": 38.822,
+          "end": 43.376,
+          "text": "to clean energy alternatives like electric\nvehicles heavily depend on graphite."
+        },
+        {
+          "start": 43.426,
+          "end": 47.263,
+          "text": "The United States currently has no active\ndomestic graphite mines,"
+        },
+        {
+          "start": 47.263,
+          "end": 52.469,
+          "text": "forcing us to rely entirely on imports,\nmaking us the world's largest importer."
+        },
+        {
+          "start": 52.502,
+          "end": 56.139,
+          "text": "Now this is where my research\nmakes a difference."
+        },
+        {
+          "start": 56.189,
+          "end": 60.31,
+          "text": "I upcycle waste plastics into graphite\nusing graphene"
+        },
+        {
+          "start": 60.51,
+          "end": 63.379,
+          "text": "additives for lithium ion batteries."
+        },
+        {
+          "start": 63.379,
+          "end": 67.951,
+          "text": "I mix my waste plastics with the graphene\nadditives and heat them all together."
+        },
+        {
+          "start": 67.984,
+          "end": 73.139,
+          "text": "The graphene additives present help\nguide the carbon atoms from the base"
+        },
+        {
+          "start": 73.139,
+          "end": 78.111,
+          "text": "plastic to form perfect flat sheets\nthat can be stacked on top of one another."
+        },
+        {
+          "start": 78.144,
+          "end": 82.348,
+          "text": "This structure is what makes graphite\nvaluable for batteries."
+        },
+        {
+          "start": 82.382,
+          "end": 86.669,
+          "text": "Unlike other synthetic graphite production\nprocesses that use metal catalysts"
+        },
+        {
+          "start": 86.703,
+          "end": 90.423,
+          "text": "like iron and nickel, my process\nuses graphene additives"
+        },
+        {
+          "start": 90.423,
+          "end": 93.86,
+          "text": "that are structurally similar\nto the final product, graphite itself,"
+        },
+        {
+          "start": 93.86,
+          "end": 97.58,
+          "text": "so no expensive downstream\npurification steps needed."
+        },
+        {
+          "start": 97.781,
+          "end": 101.734,
+          "text": "On the other hand, traditional synthetic\ngraphite starts with petroleum coke,"
+        },
+        {
+          "start": 101.734,
+          "end": 106.055,
+          "text": "which cost $700 per metric ton,\nwhereas my starting material weighs."
+        },
+        {
+          "start": 106.089,
+          "end": 107.824,
+          "text": "Plastic costs nothing."
+        },
+        {
+          "start": 107.824,
+          "end": 112.228,
+          "text": "This isn't just recycling,\nbut upcycling at its finest."
+        },
+        {
+          "start": 112.428,
+          "end": 115.782,
+          "text": "The next time you eat\nor drink from a plastic container,"
+        },
+        {
+          "start": 115.782,
+          "end": 118.785,
+          "text": "remember it's a battery\nwaiting to be built."
+        },
+        {
+          "start": 118.818,
+          "end": 119.686,
+          "text": "Thank you."
+        }
+      ],
+      "video_url": "https://www.youtube.com/watch?v=eahdd3H3Y2A"
+    },
+    "A05": {
+      "status": "已提取字幕，待人工复核",
+      "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=CahKJz40VvM",
+      "language": "en",
+      "segments": [
+        {
+          "start": 2.96,
+          "end": 6.879,
+          "text": "Hi, I'm Michael Barnett and I'm studying"
+        },
+        {
+          "start": 4.72,
+          "end": 9.599,
+          "text": "the effect of weed removal on grapevines"
+        },
+        {
+          "start": 6.879,
+          "end": 11.599,
+          "text": "directed by Dr. O'Brien. We became"
+        },
+        {
+          "start": 9.599,
+          "end": 13.36,
+          "text": "interested in this project after an"
+        },
+        {
+          "start": 11.599,
+          "end": 15.28,
+          "text": "outside researcher told the vineyard"
+        },
+        {
+          "start": 13.36,
+          "end": 17.199,
+          "text": "owners here at Bolton Delaney that they"
+        },
+        {
+          "start": 15.28,
+          "end": 18.64,
+          "text": "needed to be using herbicides. They"
+        },
+        {
+          "start": 17.199,
+          "end": 20.64,
+          "text": "questioned this advice based off of"
+        },
+        {
+          "start": 18.64,
+          "end": 23.76,
+          "text": "their experiences and reached out to the"
+        },
+        {
+          "start": 20.64,
+          "end": 25.6,
+          "text": "university for data. Our goal was to see"
+        },
+        {
+          "start": 23.76,
+          "end": 28.24,
+          "text": "how much weeds influence the internal"
+        },
+        {
+          "start": 25.6,
+          "end": 30.72,
+          "text": "water pressure of grape vines. To test"
+        },
+        {
+          "start": 28.24,
+          "end": 33.2,
+          "text": "this, we randomly selected 40 grape"
+        },
+        {
+          "start": 30.72,
+          "end": 35.68,
+          "text": "vines of the same cultivar. We paired"
+        },
+        {
+          "start": 33.2,
+          "end": 38.239,
+          "text": "each of these with a nearby plant of"
+        },
+        {
+          "start": 35.68,
+          "end": 39.6,
+          "text": "similar size and maturity. We randomly"
+        },
+        {
+          "start": 38.239,
+          "end": 42.64,
+          "text": "selected one of these pairs to have"
+        },
+        {
+          "start": 39.6,
+          "end": 44.879,
+          "text": "weeds removed. After ensuring identical"
+        },
+        {
+          "start": 42.64,
+          "end": 47.12,
+          "text": "irrigation, we returned the next day and"
+        },
+        {
+          "start": 44.879,
+          "end": 48.8,
+          "text": "measured xyllem pressure potential. As"
+        },
+        {
+          "start": 47.12,
+          "end": 50.879,
+          "text": "the vineyard owners expected, we found"
+        },
+        {
+          "start": 48.8,
+          "end": 52.879,
+          "text": "no significant difference between weeded"
+        },
+        {
+          "start": 50.879,
+          "end": 54.8,
+          "text": "and control vines. This aligns with"
+        },
+        {
+          "start": 52.879,
+          "end": 56.8,
+          "text": "previous research showing that while"
+        },
+        {
+          "start": 54.8,
+          "end": 59.28,
+          "text": "weeds do affect younger grape vines,"
+        },
+        {
+          "start": 56.8,
+          "end": 60.879,
+          "text": "they have no impact on more mature ones."
+        },
+        {
+          "start": 59.28,
+          "end": 64.0,
+          "text": "Showing that herbicides are used more"
+        },
+        {
+          "start": 60.879,
+          "end": 64.0,
+          "text": "often than necessary."
+        }
+      ],
+      "video_url": "https://www.youtube.com/watch?v=CahKJz40VvM"
+    },
+    "A51": {
+      "status": "已提取字幕，待人工复核",
+      "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=vlEEDyk4T3M",
+      "language": "en",
+      "segments": [
+        {
+          "start": 2.72,
+          "end": 7.36,
+          "text": "Hi, I'm Breanna Jordan, a senior"
+        },
+        {
+          "start": 4.32,
+          "end": 9.12,
+          "text": "mechanical engineering student at USF."
+        },
+        {
+          "start": 7.36,
+          "end": 10.72,
+          "text": "Every year we produce over 400 million"
+        },
+        {
+          "start": 9.12,
+          "end": 12.44,
+          "text": "tons of plastic waste. [music] I wanted"
+        },
+        {
+          "start": 10.72,
+          "end": 14.0,
+          "text": "to take this global crisis and recycle"
+        },
+        {
+          "start": 12.44,
+          "end": 15.48,
+          "text": "it into a sustainable solution,"
+        },
+        {
+          "start": 14.0,
+          "end": 17.52,
+          "text": "transforming plastic bottles into"
+        },
+        {
+          "start": 15.48,
+          "end": 18.995,
+          "text": "high-quality 3D printing filament. My"
+        },
+        {
+          "start": 17.52,
+          "end": 20.48,
+          "text": "dream began by building a protrusion"
+        },
+        {
+          "start": 18.995,
+          "end": 22.76,
+          "text": "[music] machine from scratch. It's less"
+        },
+        {
+          "start": 20.48,
+          "end": 24.6,
+          "text": "energy intensive, more cost-effective,"
+        },
+        {
+          "start": 22.76,
+          "end": 26.12,
+          "text": "and most importantly accessible, so even"
+        },
+        {
+          "start": 24.6,
+          "end": 27.56,
+          "text": "you could do [music] it at home. My next"
+        },
+        {
+          "start": 26.12,
+          "end": 29.24,
+          "text": "steps included cleaning and slicing the"
+        },
+        {
+          "start": 27.56,
+          "end": 30.84,
+          "text": "bottles into uniform strips. I ran"
+        },
+        {
+          "start": 29.24,
+          "end": 32.68,
+          "text": "optimization experiments to refine the"
+        },
+        {
+          "start": 30.84,
+          "end": 34.2,
+          "text": "production process. After confirming the"
+        },
+        {
+          "start": 32.68,
+          "end": 35.8,
+          "text": "quality under microscopes, I 3D [music]"
+        },
+        {
+          "start": 34.2,
+          "end": 37.56,
+          "text": "printed benchmark samples and conducted"
+        },
+        {
+          "start": 35.8,
+          "end": 39.84,
+          "text": "tensile tests to prove their strength."
+        },
+        {
+          "start": 37.56,
+          "end": 41.72,
+          "text": "The result, my recycled PET achieved a"
+        },
+        {
+          "start": 39.84,
+          "end": 43.885,
+          "text": "tensile strength greater than commercial"
+        },
+        {
+          "start": 41.72,
+          "end": 44.56,
+          "text": "PETG and rivaling the strength of PLA."
+        },
+        {
+          "start": 43.885,
+          "end": 45.96,
+          "text": "[music]"
+        },
+        {
+          "start": 44.56,
+          "end": 48.2,
+          "text": "While I'm still refining the process for"
+        },
+        {
+          "start": 45.96,
+          "end": 49.24,
+          "text": "softer HDPE plastics, this research has"
+        },
+        {
+          "start": 48.2,
+          "end": 50.96,
+          "text": "opened doors I could have never [music]"
+        },
+        {
+          "start": 49.24,
+          "end": 52.44,
+          "text": "dreamed of. I presented at three"
+        },
+        {
+          "start": 50.96,
+          "end": 54.52,
+          "text": "conferences, guest lectured for the"
+        },
+        {
+          "start": 52.44,
+          "end": 56.985,
+          "text": "Honors College, and completed a 61-page"
+        },
+        {
+          "start": 54.52,
+          "end": 58.36,
+          "text": "honors thesis. At USF, we're not just 3D"
+        },
+        {
+          "start": 56.985,
+          "end": 61.48,
+          "text": "[music] printing parts, we're printing a"
+        },
+        {
+          "start": 58.36,
+          "end": 61.48,
+          "text": "sustainable future."
+        }
+      ],
+      "video_url": "https://www.youtube.com/watch?v=vlEEDyk4T3M"
+    },
+    "A54": {
+      "status": "已提取字幕，待人工复核",
+      "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=Y98RmB5uLa0",
+      "language": "en",
+      "segments": [
+        {
+          "start": 1.0,
+          "end": 4.88,
+          "text": "hello everybody my name is Eric Albert"
+        },
+        {
+          "start": 3.12,
+          "end": 6.72,
+          "text": "and I am a freshly minted graduate"
+        },
+        {
+          "start": 4.88,
+          "end": 10.36,
+          "text": "student at Dartmouth where my lab"
+        },
+        {
+          "start": 6.72,
+          "end": 12.799,
+          "text": "studies how cells decide when to grow"
+        },
+        {
+          "start": 10.36,
+          "end": 15.679,
+          "text": "and when to divide so as we all can"
+        },
+        {
+          "start": 12.799,
+          "end": 18.279,
+          "text": "appreciate life begins as a single cell"
+        },
+        {
+          "start": 15.679,
+          "end": 20.48,
+          "text": "that cell grows and divides again and"
+        },
+        {
+          "start": 18.279,
+          "end": 24.599,
+          "text": "again in an orchestrated dance called"
+        },
+        {
+          "start": 20.48,
+          "end": 27.279,
+          "text": "the cell cycle the cellet uh that cell"
+        },
+        {
+          "start": 24.599,
+          "end": 28.96,
+          "text": "becomes a complex multicellular organism"
+        },
+        {
+          "start": 27.279,
+          "end": 31.759,
+          "text": "just like every single person in this"
+        },
+        {
+          "start": 28.96,
+          "end": 34.92,
+          "text": "room and this process is an important"
+        },
+        {
+          "start": 31.759,
+          "end": 37.32,
+          "text": "series of accelerations and breaks the"
+        },
+        {
+          "start": 34.92,
+          "end": 40.039,
+          "text": "gas to go and the brake pedal when it's"
+        },
+        {
+          "start": 37.32,
+          "end": 42.719,
+          "text": "time to stop and decades ago when we"
+        },
+        {
+          "start": 40.039,
+          "end": 45.559,
+          "text": "made tremendous strides in understanding"
+        },
+        {
+          "start": 42.719,
+          "end": 48.559,
+          "text": "the molecules involved in the cell cycle"
+        },
+        {
+          "start": 45.559,
+          "end": 50.199,
+          "text": "new cancer drugs and a deeper"
+        },
+        {
+          "start": 48.559,
+          "end": 53.079,
+          "text": "understanding of our own growth and"
+        },
+        {
+          "start": 50.199,
+          "end": 54.239,
+          "text": "development from children to adulthood"
+        },
+        {
+          "start": 53.079,
+          "end": 56.44,
+          "text": "uh"
+        },
+        {
+          "start": 54.239,
+          "end": 58.519,
+          "text": "followed and while we've made tremendous"
+        },
+        {
+          "start": 56.44,
+          "end": 60.239,
+          "text": "strides since then we are constantly"
+        },
+        {
+          "start": 58.519,
+          "end": 63.039,
+          "text": "learning new things about out"
+        },
+        {
+          "start": 60.239,
+          "end": 66.439,
+          "text": "fundamental processes that govern all"
+        },
+        {
+          "start": 63.039,
+          "end": 68.32,
+          "text": "life and so my lab funded by the NIH"
+        },
+        {
+          "start": 66.439,
+          "end": 70.6,
+          "text": "studies the relationship between"
+        },
+        {
+          "start": 68.32,
+          "end": 73.68,
+          "text": "scaffolds that hold your DNA together"
+        },
+        {
+          "start": 70.6,
+          "end": 75.119,
+          "text": "and protect it proteins called histones"
+        },
+        {
+          "start": 73.68,
+          "end": 78.72,
+          "text": "and these brake"
+        },
+        {
+          "start": 75.119,
+          "end": 81.32,
+          "text": "pedals when the cell grows the scaffold"
+        },
+        {
+          "start": 78.72,
+          "end": 84.04,
+          "text": "holds tight to the DNA and the brake has"
+        },
+        {
+          "start": 81.32,
+          "end": 87.439,
+          "text": "to be on but at some point the cell has"
+        },
+        {
+          "start": 84.04,
+          "end": 89.36,
+          "text": "to decide that the brakes must come off"
+        },
+        {
+          "start": 87.439,
+          "end": 92.52,
+          "text": "and we know that the scaffold plays an"
+        },
+        {
+          "start": 89.36,
+          "end": 95.159,
+          "text": "important but still very puzzling role"
+        },
+        {
+          "start": 92.52,
+          "end": 98.0,
+          "text": "in that decision and the process that"
+        },
+        {
+          "start": 95.159,
+          "end": 100.68,
+          "text": "follows so my work will hopefully help"
+        },
+        {
+          "start": 98.0,
+          "end": 104.159,
+          "text": "us understand these relationships that"
+        },
+        {
+          "start": 100.68,
+          "end": 106.68,
+          "text": "regulate cells and if that is"
+        },
+        {
+          "start": 104.159,
+          "end": 109.159,
+          "text": "disregulated causes diseases like"
+        },
+        {
+          "start": 106.68,
+          "end": 112.159,
+          "text": "cancers thank"
+        },
+        {
+          "start": 109.159,
+          "end": 112.159,
+          "text": "you"
+        }
+      ],
+      "video_url": "https://www.youtube.com/watch?v=Y98RmB5uLa0"
+    },
+    "C04": {
+      "status": "已提取字幕，待人工复核",
+      "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=7BDmE6Xxv4Q",
+      "language": "en",
+      "segments": [
+        {
+          "start": 1.94,
+          "end": 7.259,
+          "text": "and I'm a PhD student at the Earth and"
+        },
+        {
+          "start": 4.98,
+          "end": 10.08,
+          "text": "planetary science department in the"
+        },
+        {
+          "start": 7.259,
+          "end": 12.36,
+          "text": "University of New Mexico I am currently"
+        },
+        {
+          "start": 10.08,
+          "end": 15.299,
+          "text": "looking for an internship position for"
+        },
+        {
+          "start": 12.36,
+          "end": 17.76,
+          "text": "the summer of 2024 and I'm hoping we can"
+        },
+        {
+          "start": 15.299,
+          "end": 20.939,
+          "text": "discuss about this in the future"
+        },
+        {
+          "start": 17.76,
+          "end": 22.98,
+          "text": "the current focus of my research work is"
+        },
+        {
+          "start": 20.939,
+          "end": 25.26,
+          "text": "trying to image the queen Charlotte's"
+        },
+        {
+          "start": 22.98,
+          "end": 26.939,
+          "text": "fault off the coast of Vancouver and"
+        },
+        {
+          "start": 25.26,
+          "end": 29.4,
+          "text": "Southeastern Alaska"
+        },
+        {
+          "start": 26.939,
+          "end": 31.199,
+          "text": "and pursuance to this I boarded the"
+        },
+        {
+          "start": 29.4,
+          "end": 34.26,
+          "text": "research vessel Marcus July said"
+        },
+        {
+          "start": 31.199,
+          "end": 36.5,
+          "text": "operated by Lamor and dorati at"
+        },
+        {
+          "start": 34.26,
+          "end": 39.54,
+          "text": "observatory in Columbia University"
+        },
+        {
+          "start": 36.5,
+          "end": 42.0,
+          "text": "during the space of six weeks aboard the"
+        },
+        {
+          "start": 39.54,
+          "end": 44.82,
+          "text": "Marcus Gill accent we collected an"
+        },
+        {
+          "start": 42.0,
+          "end": 47.16,
+          "text": "entire suit of geophysical data and most"
+        },
+        {
+          "start": 44.82,
+          "end": 49.14,
+          "text": "especially or most specifically we"
+        },
+        {
+          "start": 47.16,
+          "end": 52.32,
+          "text": "collected multi-channel seismic"
+        },
+        {
+          "start": 49.14,
+          "end": 54.66,
+          "text": "reflection data once we descend back to"
+        },
+        {
+          "start": 52.32,
+          "end": 57.0,
+          "text": "the Marcus July said I was taxed with"
+        },
+        {
+          "start": 54.66,
+          "end": 60.66,
+          "text": "coming up with the tailored workflow in"
+        },
+        {
+          "start": 57.0,
+          "end": 63.66,
+          "text": "order to process to analyze present and"
+        },
+        {
+          "start": 60.66,
+          "end": 66.06,
+          "text": "also interpret the data set I came up"
+        },
+        {
+          "start": 63.66,
+          "end": 68.82,
+          "text": "with a workflow that involved common"
+        },
+        {
+          "start": 66.06,
+          "end": 72.9,
+          "text": "seismic Marine processing techniques"
+        },
+        {
+          "start": 68.82,
+          "end": 75.78,
+          "text": "such as Trace editing the bubbling zero"
+        },
+        {
+          "start": 72.9,
+          "end": 78.54,
+          "text": "phasing the ghosting surface related"
+        },
+        {
+          "start": 75.78,
+          "end": 81.0,
+          "text": "multiple attenuation and pre-stack time"
+        },
+        {
+          "start": 78.54,
+          "end": 83.659,
+          "text": "migration I've had the privilege of"
+        },
+        {
+          "start": 81.0,
+          "end": 86.64,
+          "text": "presenting the results of our Expedition"
+        },
+        {
+          "start": 83.659,
+          "end": 90.24,
+          "text": "at different International conferences"
+        },
+        {
+          "start": 86.64,
+          "end": 92.58,
+          "text": "to wide acclaim as a result of this I"
+        },
+        {
+          "start": 90.24,
+          "end": 95.04,
+          "text": "was honored to receive a research"
+        },
+        {
+          "start": 92.58,
+          "end": 97.38,
+          "text": "Excellence award from the office of the"
+        },
+        {
+          "start": 95.04,
+          "end": 99.42,
+          "text": "vice presidents for research here at the"
+        },
+        {
+          "start": 97.38,
+          "end": 102.0,
+          "text": "University of New Mexico and I really"
+        },
+        {
+          "start": 99.42,
+          "end": 104.579,
+          "text": "hope to bring my wealth of experience in"
+        },
+        {
+          "start": 102.0,
+          "end": 107.52,
+          "text": "Marine operations and the processing of"
+        },
+        {
+          "start": 104.579,
+          "end": 110.579,
+          "text": "marine seismic data accompanying also"
+        },
+        {
+          "start": 107.52,
+          "end": 112.259,
+          "text": "its interpretation to your company"
+        },
+        {
+          "start": 110.579,
+          "end": 114.78,
+          "text": "thank you so much for watching this"
+        },
+        {
+          "start": 112.259,
+          "end": 117.18,
+          "text": "video and I hope to see you at the"
+        },
+        {
+          "start": 114.78,
+          "end": 119.899,
+          "text": "Houston geological society's student"
+        },
+        {
+          "start": 117.18,
+          "end": 119.899,
+          "text": "Expo"
+        }
+      ],
+      "video_url": "https://www.youtube.com/watch?v=7BDmE6Xxv4Q"
+    },
+    "C21": {
+      "status": "已提取字幕，待人工复核",
+      "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=gh43P-XoWmg",
+      "language": "en",
+      "segments": [
+        {
+          "start": 0.48,
+          "end": 1.28,
+          "text": "Hey."
+        },
+        {
+          "start": 0.92,
+          "end": 3.24,
+          "text": "Hey."
+        },
+        {
+          "start": 1.28,
+          "end": 5.2,
+          "text": "I'm Arthur, a 23-year-old visual"
+        },
+        {
+          "start": 3.24,
+          "end": 7.36,
+          "text": "designer from Belgium with a passion for"
+        },
+        {
+          "start": 5.2,
+          "end": 8.64,
+          "text": "music, graphic design, and analog"
+        },
+        {
+          "start": 7.36,
+          "end": 10.12,
+          "text": "photography."
+        },
+        {
+          "start": 8.64,
+          "end": 11.28,
+          "text": "I'm proud to say that I just graduated"
+        },
+        {
+          "start": 10.12,
+          "end": 12.68,
+          "text": "to the Luca School of Arts with my"
+        },
+        {
+          "start": 11.28,
+          "end": 13.12,
+          "text": "master in interaction design."
+        },
+        {
+          "start": 12.68,
+          "end": 14.84,
+          "text": "Wow."
+        },
+        {
+          "start": 13.12,
+          "end": 16.48,
+          "text": "During my four years of education, I had"
+        },
+        {
+          "start": 14.84,
+          "end": 18.52,
+          "text": "opportunity to do two different"
+        },
+        {
+          "start": 16.48,
+          "end": 20.08,
+          "text": "internships. My first internship was at"
+        },
+        {
+          "start": 18.52,
+          "end": 22.04,
+          "text": "Fake Records, a record label with a"
+        },
+        {
+          "start": 20.08,
+          "end": 24.32,
+          "text": "focus on local hip-hop. My second"
+        },
+        {
+          "start": 22.04,
+          "end": 25.68,
+          "text": "internship was at Studio Brussel,"
+        },
+        {
+          "start": 24.32,
+          "end": 27.92,
+          "text": "the national radio station with the"
+        },
+        {
+          "start": 25.68,
+          "end": 29.6,
+          "text": "biggest online community in Belgium."
+        },
+        {
+          "start": 27.92,
+          "end": 31.92,
+          "text": "During both my internships, I learned a"
+        },
+        {
+          "start": 29.6,
+          "end": 33.64,
+          "text": "lot about copywriting and social media."
+        },
+        {
+          "start": 31.92,
+          "end": 35.48,
+          "text": "They taught me the importance of the"
+        },
+        {
+          "start": 33.64,
+          "end": 37.6,
+          "text": "right word at the right time. Thanks to"
+        },
+        {
+          "start": 35.48,
+          "end": 39.48,
+          "text": "these internships and my education, I"
+        },
+        {
+          "start": 37.6,
+          "end": 40.72,
+          "text": "acquired a lot of different skills. The"
+        },
+        {
+          "start": 39.48,
+          "end": 41.88,
+          "text": "first one I want to talk about is"
+        },
+        {
+          "start": 40.72,
+          "end": 44.08,
+          "text": "Photoshop."
+        },
+        {
+          "start": 41.88,
+          "end": 46.16,
+          "text": "I love to make artworks for producers,"
+        },
+        {
+          "start": 44.08,
+          "end": 48.6,
+          "text": "collectives, and bands."
+        },
+        {
+          "start": 46.16,
+          "end": 50.84,
+          "text": "Next is Illustrator. I mostly use it to"
+        },
+        {
+          "start": 48.6,
+          "end": 52.96,
+          "text": "make logos and customize fonts. I also"
+        },
+        {
+          "start": 50.84,
+          "end": 55.28,
+          "text": "really like to work with Premiere Pro. I"
+        },
+        {
+          "start": 52.96,
+          "end": 57.6,
+          "text": "edit all my teasers, after-movies, and"
+        },
+        {
+          "start": 55.28,
+          "end": 59.56,
+          "text": "visuals with this software. Last in the"
+        },
+        {
+          "start": 57.6,
+          "end": 61.16,
+          "text": "Creative Cloud family is InDesign. I"
+        },
+        {
+          "start": 59.56,
+          "end": 63.16,
+          "text": "already made different magazines and"
+        },
+        {
+          "start": 61.16,
+          "end": 64.8,
+          "text": "booklets with this software."
+        },
+        {
+          "start": 63.16,
+          "end": 66.6,
+          "text": "I'm currently looking for my first job"
+        },
+        {
+          "start": 64.8,
+          "end": 68.44,
+          "text": "in London, and I strongly believe that"
+        },
+        {
+          "start": 66.6,
+          "end": 69.96,
+          "text": "my range of skills would be a great"
+        },
+        {
+          "start": 68.44,
+          "end": 71.92,
+          "text": "addition to your team."
+        },
+        {
+          "start": 69.96,
+          "end": 74.6,
+          "text": "Thank you very much for your time."
+        },
+        {
+          "start": 71.92,
+          "end": 74.6,
+          "text": "I'm Arthur."
+        },
+        {
+          "start": 76.0,
+          "end": 78.24,
+          "text": "Cut that."
+        }
+      ],
+      "video_url": "https://www.youtube.com/watch?v=gh43P-XoWmg"
+    },
+    "C27": {
+      "status": "已提取字幕，待人工复核",
+      "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=RYvWYIKmE6Q",
+      "language": "en",
+      "segments": [
+        {
+          "start": 1.079,
+          "end": 4.759,
+          "text": "hi my name is Cody and I recently"
+        },
+        {
+          "start": 3.08,
+          "end": 6.279,
+          "text": "graduated from college with a bachelor"
+        },
+        {
+          "start": 4.759,
+          "end": 9.519,
+          "text": "degree in"
+        },
+        {
+          "start": 6.279,
+          "end": 11.84,
+          "text": "communication he is on one hand really"
+        },
+        {
+          "start": 9.519,
+          "end": 15.44,
+          "text": "adventurous and spontaneous pretty cool"
+        },
+        {
+          "start": 11.84,
+          "end": 18.119,
+          "text": "day out but he's also very driven and"
+        },
+        {
+          "start": 15.44,
+          "end": 20.76,
+          "text": "very detail oriented it's not a 5 square"
+        },
+        {
+          "start": 18.119,
+          "end": 23.0,
+          "text": "kilometer beautiful island off the"
+        },
+        {
+          "start": 20.76,
+          "end": 24.68,
+          "text": "Northeast Coast of Australia Cody is one"
+        },
+        {
+          "start": 23.0,
+          "end": 28.119,
+          "text": "of the most energetic and passionate"
+        },
+        {
+          "start": 24.68,
+          "end": 31.519,
+          "text": "people I know but with a little bit of"
+        },
+        {
+          "start": 28.119,
+          "end": 33.6,
+          "text": "creativity Cody serious brings life"
+        },
+        {
+          "start": 31.519,
+          "end": 35.239,
+          "text": "everywhere he goes you can go a long way"
+        },
+        {
+          "start": 33.6,
+          "end": 38.12,
+          "text": "I cannot think of anyone that is better"
+        },
+        {
+          "start": 35.239,
+          "end": 40.76,
+          "text": "for this job than"
+        },
+        {
+          "start": 38.12,
+          "end": 43.2,
+          "text": "Cody for the past couple years I've been"
+        },
+        {
+          "start": 40.76,
+          "end": 46.039,
+          "text": "doing freelance work um taking people's"
+        },
+        {
+          "start": 43.2,
+          "end": 47.84,
+          "text": "engagement photos and doing wedding"
+        },
+        {
+          "start": 46.039,
+          "end": 50.84,
+          "text": "videography I'm not going to go over"
+        },
+        {
+          "start": 47.84,
+          "end": 53.28,
+          "text": "there cuz there's some uh some iri"
+        },
+        {
+          "start": 50.84,
+          "end": 54.64,
+          "text": "jellyfish so I don't we going to steer"
+        },
+        {
+          "start": 53.28,
+          "end": 57.199,
+          "text": "clear and I'm willing to go to Great"
+        },
+        {
+          "start": 54.64,
+          "end": 61.76,
+          "text": "Lengths I can feel ice happening you"
+        },
+        {
+          "start": 57.199,
+          "end": 61.76,
+          "text": "have to see the lion fish sometimes"
+        }
+      ],
+      "video_url": "https://www.youtube.com/watch?v=RYvWYIKmE6Q"
+    },
+    "C34": {
+      "status": "已提取字幕，待人工复核",
+      "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=EvNtCtbtijs",
+      "language": "en",
+      "segments": [
+        {
+          "start": 0.16,
+          "end": 6.64,
+          "text": "this july come with me on an adventure"
+        },
+        {
+          "start": 2.639,
+          "end": 6.64,
+          "text": "of a lifetime to hamilton island"
+        },
+        {
+          "start": 10.32,
+          "end": 14.639,
+          "text": "hi there i'm ryan van duzer and i love"
+        },
+        {
+          "start": 12.48,
+          "end": 17.92,
+          "text": "throwing myself into crazy situations"
+        },
+        {
+          "start": 14.639,
+          "end": 17.92,
+          "text": "like out of airplanes"
+        },
+        {
+          "start": 18.4,
+          "end": 21.84,
+          "text": "and into freezing cold water"
+        },
+        {
+          "start": 22.08,
+          "end": 25.92,
+          "text": "i've traveled the world with my trusty"
+        },
+        {
+          "start": 24.0,
+          "end": 28.08,
+          "text": "video camera making documentaries about"
+        },
+        {
+          "start": 25.92,
+          "end": 30.4,
+          "text": "everything from swedish chocolate balls"
+        },
+        {
+          "start": 28.08,
+          "end": 32.0,
+          "text": "to orphanages in latin america but now"
+        },
+        {
+          "start": 30.4,
+          "end": 34.079,
+          "text": "it's time to document life on the"
+        },
+        {
+          "start": 32.0,
+          "end": 34.64,
+          "text": "stunning great barrier reef and i want"
+        },
+        {
+          "start": 34.079,
+          "end": 37.04,
+          "text": "you"
+        },
+        {
+          "start": 34.64,
+          "end": 39.28,
+          "text": "there with me so let me be your virtual"
+        },
+        {
+          "start": 37.04,
+          "end": 41.68,
+          "text": "tour guide of this precious ecosystem"
+        },
+        {
+          "start": 39.28,
+          "end": 43.2,
+          "text": "i guarantee you'll have tons of fun and"
+        },
+        {
+          "start": 41.68,
+          "end": 44.399,
+          "text": "gain a better appreciation of this"
+        },
+        {
+          "start": 43.2,
+          "end": 46.64,
+          "text": "amazing planet"
+        },
+        {
+          "start": 44.399,
+          "end": 48.879,
+          "text": "most tv shows show people getting voted"
+        },
+        {
+          "start": 46.64,
+          "end": 54.079,
+          "text": "off the island but i want to get voted"
+        },
+        {
+          "start": 48.879,
+          "end": 54.079,
+          "text": "on so please vote for me but most of all"
+        },
+        {
+          "start": 54.32,
+          "end": 59.84,
+          "text": "vote for my mom she's sick of me living"
+        },
+        {
+          "start": 56.719,
+          "end": 59.84,
+          "text": "in her basement"
+        }
+      ],
+      "video_url": "https://www.youtube.com/watch?v=EvNtCtbtijs"
+    },
+    "C22": {
+      "status": "已提取字幕，待人工复核",
+      "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=tQLECv3LJeM",
+      "language": "en",
+      "segments": [
+        {
+          "start": 0.11,
+          "end": 11.519,
+          "text": "[Music]"
+        },
+        {
+          "start": 9.599,
+          "end": 13.44,
+          "text": "hello there welcome to my channel thank"
+        },
+        {
+          "start": 11.519,
+          "end": 16.0,
+          "text": "you so much for watching this video my"
+        },
+        {
+          "start": 13.44,
+          "end": 18.0,
+          "text": "name is marie tobias i am a social media"
+        },
+        {
+          "start": 16.0,
+          "end": 20.48,
+          "text": "manager that is passionate about helping"
+        },
+        {
+          "start": 18.0,
+          "end": 23.119,
+          "text": "busy business owners create and maintain"
+        },
+        {
+          "start": 20.48,
+          "end": 25.439,
+          "text": "an online presence through social media"
+        },
+        {
+          "start": 23.119,
+          "end": 27.68,
+          "text": "i also provide admin support to help"
+        },
+        {
+          "start": 25.439,
+          "end": 30.88,
+          "text": "business owners manage other tasks that"
+        },
+        {
+          "start": 27.68,
+          "end": 33.28,
+          "text": "they no longer have time to do"
+        },
+        {
+          "start": 30.88,
+          "end": 35.36,
+          "text": "i am a creative hardworking and reliable"
+        },
+        {
+          "start": 33.28,
+          "end": 37.36,
+          "text": "professional that is observant of the"
+        },
+        {
+          "start": 35.36,
+          "end": 39.2,
+          "text": "current digital marketing trends to"
+        },
+        {
+          "start": 37.36,
+          "end": 41.68,
+          "text": "provide a substantive and calculated"
+        },
+        {
+          "start": 39.2,
+          "end": 43.2,
+          "text": "approach in formulating a marketing plan"
+        },
+        {
+          "start": 41.68,
+          "end": 45.84,
+          "text": "here are some of the services that i"
+        },
+        {
+          "start": 43.2,
+          "end": 48.719,
+          "text": "offer social media management content"
+        },
+        {
+          "start": 45.84,
+          "end": 50.399,
+          "text": "creation social media marketing"
+        },
+        {
+          "start": 48.719,
+          "end": 53.28,
+          "text": "chatbot creation"
+        },
+        {
+          "start": 50.399,
+          "end": 56.0,
+          "text": "branding community management"
+        },
+        {
+          "start": 53.28,
+          "end": 60.079,
+          "text": "customer support lead generation"
+        },
+        {
+          "start": 56.0,
+          "end": 62.239,
+          "text": "internet research and so much more"
+        },
+        {
+          "start": 60.079,
+          "end": 64.239,
+          "text": "well you as a business owner should"
+        },
+        {
+          "start": 62.239,
+          "end": 66.56,
+          "text": "focus on doing more important roles in"
+        },
+        {
+          "start": 64.239,
+          "end": 68.24,
+          "text": "your business free up some of your time"
+        },
+        {
+          "start": 66.56,
+          "end": 70.32,
+          "text": "and go back to enjoying the life you"
+        },
+        {
+          "start": 68.24,
+          "end": 72.32,
+          "text": "envisioned when you first own it"
+        },
+        {
+          "start": 70.32,
+          "end": 74.479,
+          "text": "send me a vm now and let us work"
+        },
+        {
+          "start": 72.32,
+          "end": 75.92,
+          "text": "together to level up your business you"
+        },
+        {
+          "start": 74.479,
+          "end": 78.4,
+          "text": "can also check out my contact"
+        },
+        {
+          "start": 75.92,
+          "end": 80.08,
+          "text": "information on the comment box below"
+        },
+        {
+          "start": 78.4,
+          "end": 82.08,
+          "text": "well thank you so much for watching and"
+        },
+        {
+          "start": 80.08,
+          "end": 86.28,
+          "text": "i'm looking forward to working with you"
+        },
+        {
+          "start": 82.08,
+          "end": 86.28,
+          "text": "have a great day bye"
+        },
+        {
+          "start": 86.55,
+          "end": 94.479,
+          "text": "[Music]"
+        },
+        {
+          "start": 92.4,
+          "end": 94.479,
+          "text": "you"
+        }
+      ],
+      "video_url": "https://www.youtube.com/watch?v=tQLECv3LJeM"
+    },
+    "V01": {
+      "status": "已提取字幕，待人工复核",
+      "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=I3MrJXYHvFI",
+      "language": "en",
+      "segments": [
+        {
+          "start": 1.68,
+          "end": 6.24,
+          "text": "Hi, I'm Dasha Payne, founder and CEO at"
+        },
+        {
+          "start": 4.319,
+          "end": 8.32,
+          "text": "Cage. We create innovative,"
+        },
+        {
+          "start": 6.24,
+          "end": 12.12,
+          "text": "user-friendly solutions for hair and"
+        },
+        {
+          "start": 8.32,
+          "end": 15.28,
+          "text": "scalp care needs. Um, we make"
+        },
+        {
+          "start": 12.12,
+          "end": 17.359,
+          "text": "care hair hair care easier, faster, and"
+        },
+        {
+          "start": 15.28,
+          "end": 19.439,
+          "text": "more empowering, especially for women"
+        },
+        {
+          "start": 17.359,
+          "end": 22.0,
+          "text": "with curly coarse hair. And the problem"
+        },
+        {
+          "start": 19.439,
+          "end": 24.32,
+          "text": "is that we struggle, like millions of us"
+        },
+        {
+          "start": 22.0,
+          "end": 26.64,
+          "text": "struggle to apply hair oil to our scalp."
+        },
+        {
+          "start": 24.32,
+          "end": 30.08,
+          "text": "It's messy, inconsistent. It's"
+        },
+        {
+          "start": 26.64,
+          "end": 32.44,
+          "text": "frustrating. It's time consuming. Um,"
+        },
+        {
+          "start": 30.08,
+          "end": 35.12,
+          "text": "It's uncomfortable and it's ineffic in"
+        },
+        {
+          "start": 32.44,
+          "end": 37.2,
+          "text": "inefficient. And the solution is the M"
+        },
+        {
+          "start": 35.12,
+          "end": 39.92,
+          "text": "the moisturizing oil comb that I've"
+        },
+        {
+          "start": 37.2,
+          "end": 42.8,
+          "text": "created. Um it's a three in one"
+        },
+        {
+          "start": 39.92,
+          "end": 45.04,
+          "text": "patentable beauty tool that is easy to"
+        },
+        {
+          "start": 42.8,
+          "end": 48.399,
+          "text": "use. You remove the cap, pour the oil"
+        },
+        {
+          "start": 45.04,
+          "end": 50.079,
+          "text": "into the chamber, close the cap, the oil"
+        },
+        {
+          "start": 48.399,
+          "end": 54.399,
+          "text": "comes out the teeth as we comb through"
+        },
+        {
+          "start": 50.079,
+          "end": 59.199,
+          "text": "our hair. This uh is a is a detangler"
+        },
+        {
+          "start": 54.399,
+          "end": 61.199,
+          "text": "massager and a hair oil dispenser. Um,"
+        },
+        {
+          "start": 59.199,
+          "end": 64.559,
+          "text": "and it does all the work for us. It"
+        },
+        {
+          "start": 61.199,
+          "end": 66.159,
+          "text": "parts our hair for us and it simplifies"
+        },
+        {
+          "start": 64.559,
+          "end": 67.92,
+          "text": "the process of applying hair oil"
+        },
+        {
+          "start": 66.159,
+          "end": 69.52,
+          "text": "precisely to the root and scalp while"
+        },
+        {
+          "start": 67.92,
+          "end": 72.0,
+          "text": "delivering a spa-like experience in"
+        },
+        {
+          "start": 69.52,
+          "end": 73.92,
+          "text": "under 30 minutes. We don't have because"
+        },
+        {
+          "start": 72.0,
+          "end": 76.32,
+          "text": "of the mop, we don't have to wipe the"
+        },
+        {
+          "start": 73.92,
+          "end": 79.52,
+          "text": "excessive oil from our forehead anymore."
+        },
+        {
+          "start": 76.32,
+          "end": 82.24,
+          "text": "We're getting 3 days back to do whatever"
+        },
+        {
+          "start": 79.52,
+          "end": 85.28,
+          "text": "and uh the discomfort is reduced"
+        },
+        {
+          "start": 82.24,
+          "end": 86.88,
+          "text": "tremendously because of LA Virgo design."
+        },
+        {
+          "start": 85.28,
+          "end": 88.88,
+          "text": "And that's why we're super excited for"
+        },
+        {
+          "start": 86.88,
+          "end": 91.439,
+          "text": "our initial customer base of"
+        },
+        {
+          "start": 88.88,
+          "end": 94.24,
+          "text": "African-American women with curly coarse"
+        },
+        {
+          "start": 91.439,
+          "end": 96.64,
+          "text": "hair. Even though the mock is made for"
+        },
+        {
+          "start": 94.24,
+          "end": 99.439,
+          "text": "all hair types, anyone that applies hair"
+        },
+        {
+          "start": 96.64,
+          "end": 100.6,
+          "text": "oil to their scalp will benefit from the"
+        },
+        {
+          "start": 99.439,
+          "end": 104.479,
+          "text": "uh mock"
+        },
+        {
+          "start": 100.6,
+          "end": 107.04,
+          "text": "tremendously. Um we're gearing up um for"
+        },
+        {
+          "start": 104.479,
+          "end": 110.32,
+          "text": "our official"
+        },
+        {
+          "start": 107.04,
+          "end": 113.119,
+          "text": "um pre-order campaign. We're finding our"
+        },
+        {
+          "start": 110.32,
+          "end": 115.52,
+          "text": "uh functional prototype and we're just"
+        },
+        {
+          "start": 113.119,
+          "end": 119.36,
+          "text": "getting started. Thank you. Thank you"
+        },
+        {
+          "start": 115.52,
+          "end": 119.36,
+          "text": "for your time and support. Bye."
+        }
+      ],
+      "video_url": "https://www.youtube.com/watch?v=I3MrJXYHvFI"
+    },
+    "V09": {
+      "status": "已提取字幕，待人工复核",
+      "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=rzt_mDLmX0Y",
+      "language": "en",
+      "segments": [
+        {
+          "start": 1.26,
+          "end": 5.6,
+          "text": "all right my name is Gavin Clark"
+        },
+        {
+          "start": 3.54,
+          "end": 5.6,
+          "text": "um"
+        },
+        {
+          "start": 10.86,
+          "end": 14.16,
+          "text": "so did you know that there are over 12"
+        },
+        {
+          "start": 12.66,
+          "end": 15.66,
+          "text": "million votes registered in the United"
+        },
+        {
+          "start": 14.16,
+          "end": 17.279,
+          "text": "States of America and that means that"
+        },
+        {
+          "start": 15.66,
+          "end": 20.22,
+          "text": "over 12 million people have the same"
+        },
+        {
+          "start": 17.279,
+          "end": 21.66,
+          "text": "problem how do I protect my vote"
+        },
+        {
+          "start": 20.22,
+          "end": 23.76,
+          "text": "um there's a lot of solutions out there"
+        },
+        {
+          "start": 21.66,
+          "end": 25.56,
+          "text": "and one of our main ones that we do as a"
+        },
+        {
+          "start": 23.76,
+          "end": 28.019,
+          "text": "country is we have boat covers those are"
+        },
+        {
+          "start": 25.56,
+          "end": 30.539,
+          "text": "susceptible to water filling up and"
+        },
+        {
+          "start": 28.019,
+          "end": 33.059,
+          "text": "destroying the interior of our boats and"
+        },
+        {
+          "start": 30.539,
+          "end": 34.5,
+          "text": "also destroying the cover itself so how"
+        },
+        {
+          "start": 33.059,
+          "end": 36.239,
+          "text": "do we fix and there have been people"
+        },
+        {
+          "start": 34.5,
+          "end": 37.739,
+          "text": "that have come before me and have tried"
+        },
+        {
+          "start": 36.239,
+          "end": 39.48,
+          "text": "to solve this problem as well there's"
+        },
+        {
+          "start": 37.739,
+          "end": 41.399,
+          "text": "pull support which is a single pull that"
+        },
+        {
+          "start": 39.48,
+          "end": 43.2,
+          "text": "goes in the middle of the boat doesn't"
+        },
+        {
+          "start": 41.399,
+          "end": 45.36,
+          "text": "really fix the problem of of the water"
+        },
+        {
+          "start": 43.2,
+          "end": 47.219,
+          "text": "because it'll still sink into the middle"
+        },
+        {
+          "start": 45.36,
+          "end": 50.879,
+          "text": "screw in Brackets which destroy our"
+        },
+        {
+          "start": 47.219,
+          "end": 52.26,
+          "text": "boats and as well as making their own"
+        },
+        {
+          "start": 50.879,
+          "end": 54.42,
+          "text": "nature frames which are hard to deal"
+        },
+        {
+          "start": 52.26,
+          "end": 56.879,
+          "text": "with and take a lot of time so here's my"
+        },
+        {
+          "start": 54.42,
+          "end": 59.039,
+          "text": "solution the self-lifting boat cover"
+        },
+        {
+          "start": 56.879,
+          "end": 61.199,
+          "text": "this is a boat cover that has uniform"
+        },
+        {
+          "start": 59.039,
+          "end": 64.14,
+          "text": "pressure across and it goes up and over"
+        },
+        {
+          "start": 61.199,
+          "end": 66.119,
+          "text": "so that there's no sinking in in the"
+        },
+        {
+          "start": 64.14,
+          "end": 68.64,
+          "text": "boat cover itself it's quick and simple"
+        },
+        {
+          "start": 66.119,
+          "end": 69.9,
+          "text": "to put on taking only a few seconds and"
+        },
+        {
+          "start": 68.64,
+          "end": 72.799,
+          "text": "it's cheaper than your typical boat"
+        },
+        {
+          "start": 69.9,
+          "end": 72.799,
+          "text": "cover thank you"
+        }
+      ],
+      "video_url": "https://www.youtube.com/watch?v=rzt_mDLmX0Y"
+    },
+    "V11": {
+      "status": "已提取字幕，待人工复核",
+      "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=0HKOf3l6350",
+      "language": "en",
+      "segments": [
+        {
+          "start": 2.64,
+          "end": 5.84,
+          "text": "My name is Josh Light and I'm the CEO of"
+        },
+        {
+          "start": 4.2,
+          "end": 8.28,
+          "text": "Cup Ad and we believe that we have the"
+        },
+        {
+          "start": 5.84,
+          "end": 10.04,
+          "text": "most effective form of advertising"
+        },
+        {
+          "start": 8.28,
+          "end": 11.56,
+          "text": "available in the market today. Our"
+        },
+        {
+          "start": 10.04,
+          "end": 13.88,
+          "text": "advertisements are exposed to customers"
+        },
+        {
+          "start": 11.56,
+          "end": 15.28,
+          "text": "for 2,220"
+        },
+        {
+          "start": 13.88,
+          "end": 16.56,
+          "text": "seconds on average. Now, what kind of"
+        },
+        {
+          "start": 15.28,
+          "end": 18.6,
+          "text": "advertising has that kind of exposure"
+        },
+        {
+          "start": 16.56,
+          "end": 20.56,
+          "text": "time? Ladies and gentlemen, we advertise"
+        },
+        {
+          "start": 18.6,
+          "end": 23.04,
+          "text": "on coffee cups. That's right, we put"
+        },
+        {
+          "start": 20.56,
+          "end": 25.0,
+          "text": "your brand in their hand. So, how does"
+        },
+        {
+          "start": 23.04,
+          "end": 27.04,
+          "text": "coffee cup advertising work? Well, we"
+        },
+        {
+          "start": 25.0,
+          "end": 28.44,
+          "text": "got an advertiser, they pay us money, we"
+        },
+        {
+          "start": 27.04,
+          "end": 30.04,
+          "text": "produce paper coffee cups with their"
+        },
+        {
+          "start": 28.44,
+          "end": 32.04,
+          "text": "advertisement or brand on it. Then we"
+        },
+        {
+          "start": 30.04,
+          "end": 33.96,
+          "text": "give these coffee cups to coffee stands"
+        },
+        {
+          "start": 32.04,
+          "end": 35.6,
+          "text": "for free. Now, why does someone want to"
+        },
+        {
+          "start": 33.96,
+          "end": 37.68,
+          "text": "advertise on a coffee cup? Because it"
+        },
+        {
+          "start": 35.6,
+          "end": 39.08,
+          "text": "takes an individual 37 minutes to drink"
+        },
+        {
+          "start": 37.68,
+          "end": 39.96,
+          "text": "a cup of coffee on average. That"
+        },
+        {
+          "start": 39.08,
+          "end": 42.16,
+          "text": "person's going to have to look at the"
+        },
+        {
+          "start": 39.96,
+          "end": 43.96,
+          "text": "cup, drink, look at the cup, drink 20"
+        },
+        {
+          "start": 42.16,
+          "end": 45.16,
+          "text": "times before it's fully consumed. And"
+        },
+        {
+          "start": 43.96,
+          "end": 46.88,
+          "text": "that person's going to move around like"
+        },
+        {
+          "start": 45.16,
+          "end": 48.52,
+          "text": "a mobile billboard exposing that brand"
+        },
+        {
+          "start": 46.88,
+          "end": 50.44,
+          "text": "to at least six different individuals"
+        },
+        {
+          "start": 48.52,
+          "end": 52.2,
+          "text": "before that cup is drank. Why does cup"
+        },
+        {
+          "start": 50.44,
+          "end": 54.04,
+          "text": "What's in it for Cup Ad? We make 13"
+        },
+        {
+          "start": 52.2,
+          "end": 55.48,
+          "text": "cents of profit on every single cup that"
+        },
+        {
+          "start": 54.04,
+          "end": 57.48,
+          "text": "we distribute. And what's in it for the"
+        },
+        {
+          "start": 55.48,
+          "end": 58.72,
+          "text": "coffee stands? Well,"
+        },
+        {
+          "start": 57.48,
+          "end": 60.32,
+          "text": "when most people think about coffee"
+        },
+        {
+          "start": 58.72,
+          "end": 62.04,
+          "text": "stands, they think about Starbucks. But"
+        },
+        {
+          "start": 60.32,
+          "end": 63.28,
+          "text": "what about the 25,000 coffee stands in"
+        },
+        {
+          "start": 62.04,
+          "end": 64.76,
+          "text": "this nation that have plain white cups"
+        },
+        {
+          "start": 63.28,
+          "end": 66.28,
+          "text": "like this? They don't have They don't"
+        },
+        {
+          "start": 64.76,
+          "end": 67.76,
+          "text": "have the economies to scale to put their"
+        },
+        {
+          "start": 66.28,
+          "end": 70.56,
+          "text": "own brand on the cup. So, we give them"
+        },
+        {
+          "start": 67.76,
+          "end": 72.08,
+          "text": "free cups, they save $15,000 a year by"
+        },
+        {
+          "start": 70.56,
+          "end": 73.36,
+          "text": "not buying cups."
+        },
+        {
+          "start": 72.08,
+          "end": 75.2,
+          "text": "They like these savings so much, ladies"
+        },
+        {
+          "start": 73.36,
+          "end": 76.96,
+          "text": "and gentlemen, that approximately 80% of"
+        },
+        {
+          "start": 75.2,
+          "end": 78.28,
+          "text": "the stands that we've con- contacted"
+        },
+        {
+          "start": 76.96,
+          "end": 79.84,
+          "text": "have signed exclusivity agreements to"
+        },
+        {
+          "start": 78.28,
+          "end": 80.88,
+          "text": "distribute our cups. What kind of"
+        },
+        {
+          "start": 79.84,
+          "end": 83.24,
+          "text": "momentum have we started for this"
+        },
+        {
+          "start": 80.88,
+          "end": 84.68,
+          "text": "company? The last month alone, we got 58"
+        },
+        {
+          "start": 83.24,
+          "end": 86.12,
+          "text": "coffee stands in California to sign"
+        },
+        {
+          "start": 84.68,
+          "end": 87.92,
+          "text": "exclusivity agreements with us to"
+        },
+        {
+          "start": 86.12,
+          "end": 90.56,
+          "text": "distribute our cups. If we continue to"
+        },
+        {
+          "start": 87.92,
+          "end": 92.56,
+          "text": "get 58 coffee stands every single month"
+        },
+        {
+          "start": 90.56,
+          "end": 94.48,
+          "text": "for the next 12 months, we will have 700"
+        },
+        {
+          "start": 92.56,
+          "end": 96.6,
+          "text": "coffee stands at the end of the year."
+        },
+        {
+          "start": 94.48,
+          "end": 98.8,
+          "text": "With 700 coffee stands, we can move 8"
+        },
+        {
+          "start": 96.6,
+          "end": 100.8,
+          "text": "million cups a month and at 13 cent"
+        },
+        {
+          "start": 98.8,
+          "end": 102.68,
+          "text": "profit, 8 million cups a month, we're"
+        },
+        {
+          "start": 100.8,
+          "end": 104.16,
+          "text": "making over a million dollars of profit"
+        },
+        {
+          "start": 102.68,
+          "end": 105.56,
+          "text": "every single month. And we've already"
+        },
+        {
+          "start": 104.16,
+          "end": 107.96,
+          "text": "started this, ladies and gentlemen. In"
+        },
+        {
+          "start": 105.56,
+          "end": 109.48,
+          "text": "fact, our first customer, overstock.com,"
+        },
+        {
+          "start": 107.96,
+          "end": 112.44,
+          "text": "will see their cups hit the California"
+        },
+        {
+          "start": 109.48,
+          "end": 114.6,
+          "text": "market in 21 days. Thank you very much."
+        },
+        {
+          "start": 112.44,
+          "end": 114.6,
+          "text": "Woo!"
+        }
+      ],
+      "video_url": "https://www.youtube.com/watch?v=0HKOf3l6350"
+    },
+    "V56": {
+      "status": "已提取字幕，待人工复核",
+      "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=SA5eYjdijvI",
+      "language": "en",
+      "segments": [
+        {
+          "start": 4.5,
+          "end": 9.0,
+          "text": "it was my second week of college and I"
+        },
+        {
+          "start": 6.899,
+          "end": 10.2,
+          "text": "was out of shampoo so I took an uber to"
+        },
+        {
+          "start": 9.0,
+          "end": 11.58,
+          "text": "the nearest Walmart and by the end of"
+        },
+        {
+          "start": 10.2,
+          "end": 13.32,
+          "text": "the day that bottle of shampoo ended up"
+        },
+        {
+          "start": 11.58,
+          "end": 14.61,
+          "text": "costing me a little bit over $20.00"
+        },
+        {
+          "start": 13.32,
+          "end": 18.21,
+          "text": "after you factor in the price of the"
+        },
+        {
+          "start": 14.61,
+          "end": 19.349,
+          "text": "uber I needed college supply imagine the"
+        },
+        {
+          "start": 18.21,
+          "end": 20.699,
+          "text": "fruit of the Month Club but at the"
+        },
+        {
+          "start": 19.349,
+          "end": 23.01,
+          "text": "beginning of every month rather than"
+        },
+        {
+          "start": 20.699,
+          "end": 25.92,
+          "text": "fruit you receive toiletries things like"
+        },
+        {
+          "start": 23.01,
+          "end": 28.17,
+          "text": "shampoo or soap or deodorant in a random"
+        },
+        {
+          "start": 25.92,
+          "end": 29.73,
+          "text": "anonymous sample of 14% of the people"
+        },
+        {
+          "start": 28.17,
+          "end": 32.25,
+          "text": "living in my hall at the University of"
+        },
+        {
+          "start": 29.73,
+          "end": 33.809,
+          "text": "Dayton 42% of people surveyed said that"
+        },
+        {
+          "start": 32.25,
+          "end": 36.03,
+          "text": "they would purchase a subscription to"
+        },
+        {
+          "start": 33.809,
+          "end": 37.44,
+          "text": "college supply if it existed and just"
+        },
+        {
+          "start": 36.03,
+          "end": 38.94,
+          "text": "over 30 percent said that they would at"
+        },
+        {
+          "start": 37.44,
+          "end": 40.98,
+          "text": "least consider it because it would"
+        },
+        {
+          "start": 38.94,
+          "end": 43.32,
+          "text": "increase time decrease stress and"
+        },
+        {
+          "start": 40.98,
+          "end": 46.17,
+          "text": "improve the overall health of every user"
+        },
+        {
+          "start": 43.32,
+          "end": 47.67,
+          "text": "as a current freshman in college I am"
+        },
+        {
+          "start": 46.17,
+          "end": 49.469,
+          "text": "the target demographic for college"
+        },
+        {
+          "start": 47.67,
+          "end": 52.55,
+          "text": "supply and I can tell you that it is"
+        },
+        {
+          "start": 49.469,
+          "end": 55.949,
+          "text": "much needed and an underserved market"
+        },
+        {
+          "start": 52.55,
+          "end": 58.07,
+          "text": "because it's college simplified thank"
+        },
+        {
+          "start": 55.949,
+          "end": 58.07,
+          "text": "you"
+        }
+      ],
+      "video_url": "https://www.youtube.com/watch?v=SA5eYjdijvI"
+    },
+    "V62": {
+      "status": "已提取字幕，待人工复核",
+      "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=r_Dgsf4iiZg",
+      "language": "en",
+      "segments": [
+        {
+          "start": 7.83,
+          "end": 11.92,
+          "text": "Two-thirds of adults think that traveling\nwould be a fun way to make friends,"
+        },
+        {
+          "start": 11.92,
+          "end": 15.719,
+          "text": "yet no major travel provider addresses the\nsocial aspect of travel:"
+        },
+        {
+          "start": 15.719,
+          "end": 19.189,
+          "text": "not Orbitz, not Expedia, not Travelocity."
+        },
+        {
+          "start": 19.189,
+          "end": 22.98,
+          "text": "TravelBlender does. It's like a match.com for friends."
+        },
+        {
+          "start": 22.98,
+          "end": 27.289,
+          "text": "Register online for free, tell us about\nyourself, your ideal travel partners, and"
+        },
+        {
+          "start": 27.289,
+          "end": 28.569,
+          "text": "where you wanna go."
+        },
+        {
+          "start": 28.569,
+          "end": 31.729,
+          "text": "Then, our unique matching software\ngenerates the perfect blend of travel"
+        },
+        {
+          "start": 31.729,
+          "end": 32.58,
+          "text": "partners"
+        },
+        {
+          "start": 32.58,
+          "end": 35.92,
+          "text": "and our travel experts create an unforgettable,\ncustom trip."
+        },
+        {
+          "start": 35.92,
+          "end": 38.69,
+          "text": "Our revenue comes from commissions on trip sales."
+        },
+        {
+          "start": 38.69,
+          "end": 42.58,
+          "text": "Our target is the 68 percent of\nadults, 30 to 44, who go on"
+        },
+        {
+          "start": 42.58,
+          "end": 44.14,
+          "text": "vacation each year,"
+        },
+        {
+          "start": 44.14,
+          "end": 47.28,
+          "text": "those who don't enjoy the bar scene or rec leagues."
+        },
+        {
+          "start": 47.28,
+          "end": 50.97,
+          "text": "They want to meet people doing things\nthey already like, where they already"
+        },
+        {
+          "start": 50.97,
+          "end": 53.07,
+          "text": "spend their time and money."
+        },
+        {
+          "start": 53.07,
+          "end": 56.42,
+          "text": "With a fifty thousand dollar investment,\nTravelBlender can be cash-flow positive"
+        },
+        {
+          "start": 56.42,
+          "end": 58.23,
+          "text": "in sixteen months."
+        },
+        {
+          "start": 58.23,
+          "end": 61.77,
+          "text": "We estimate eighteen fold investor\nreturns by year five."
+        },
+        {
+          "start": 61.77,
+          "end": 64.44,
+          "text": "We're TravelBlender- Make Friends, Go Places!"
+        }
+      ],
+      "video_url": "https://www.youtube.com/watch?v=r_Dgsf4iiZg"
+    },
+    "A47": {
+      "status": "已提取字幕，待人工复核",
+      "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=fFAjrLftdU8",
+      "language": "en",
+      "segments": [
+        {
+          "start": 3.28,
+          "end": 8.519,
+          "text": "my name is Ana deep I am a major in"
+        },
+        {
+          "start": 5.72,
+          "end": 10.2,
+          "text": "dance and a minor reting the purpose of"
+        },
+        {
+          "start": 8.519,
+          "end": 11.88,
+          "text": "my research is to investigate how stage"
+        },
+        {
+          "start": 10.2,
+          "end": 13.44,
+          "text": "lighting can produce captivating visual"
+        },
+        {
+          "start": 11.88,
+          "end": 15.08,
+          "text": "effects and can enhance dance"
+        },
+        {
+          "start": 13.44,
+          "end": 16.52,
+          "text": "choreography I'm using Arts based"
+        },
+        {
+          "start": 15.08,
+          "end": 18.48,
+          "text": "research as my methodology which is"
+        },
+        {
+          "start": 16.52,
+          "end": 20.08,
+          "text": "appropriate for my major as I explore"
+        },
+        {
+          "start": 18.48,
+          "end": 22.359,
+          "text": "working against anticipated norms and"
+        },
+        {
+          "start": 20.08,
+          "end": 23.48,
+          "text": "dance to conduct This research I started"
+        },
+        {
+          "start": 22.359,
+          "end": 25.92,
+          "text": "with various choreographic and"
+        },
+        {
+          "start": 23.48,
+          "end": 27.599,
+          "text": "improvisational Labs weekly rehearsals"
+        },
+        {
+          "start": 25.92,
+          "end": 28.84,
+          "text": "Peri briefing sessions and work in"
+        },
+        {
+          "start": 27.599,
+          "end": 29.96,
+          "text": "progress showings and I'm looking"
+        },
+        {
+          "start": 28.84,
+          "end": 31.679,
+          "text": "forward to presenting it at the student"
+        },
+        {
+          "start": 29.96,
+          "end": 32.92,
+          "text": "student dance concert this fall I am in"
+        },
+        {
+          "start": 31.679,
+          "end": 34.68,
+          "text": "the process of collaborating with a"
+        },
+        {
+          "start": 32.92,
+          "end": 35.96,
+          "text": "lighting designer which will give me"
+        },
+        {
+          "start": 34.68,
+          "end": 37.64,
+          "text": "insight into the technical side of"
+        },
+        {
+          "start": 35.96,
+          "end": 39.96,
+          "text": "lighting design tailored to the Dynamics"
+        },
+        {
+          "start": 37.64,
+          "end": 41.64,
+          "text": "of dance my research is leading me to"
+        },
+        {
+          "start": 39.96,
+          "end": 43.039,
+          "text": "understand that lighting is crucial in"
+        },
+        {
+          "start": 41.64,
+          "end": 45.32,
+          "text": "defining the environment for dance"
+        },
+        {
+          "start": 43.039,
+          "end": 47.68,
+          "text": "manipulating Focus mood and Rhythm to"
+        },
+        {
+          "start": 45.32,
+          "end": 48.92,
+          "text": "reinforce movement intent investigations"
+        },
+        {
+          "start": 47.68,
+          "end": 50.719,
+          "text": "like this are valuable to the dance"
+        },
+        {
+          "start": 48.92,
+          "end": 52.559,
+          "text": "world because they expand how dance can"
+        },
+        {
+          "start": 50.719,
+          "end": 54.079,
+          "text": "be experienced merging lighting"
+        },
+        {
+          "start": 52.559,
+          "end": 56.199,
+          "text": "technology with choreography to create"
+        },
+        {
+          "start": 54.079,
+          "end": 58.199,
+          "text": "immersive and Innovative audience"
+        },
+        {
+          "start": 56.199,
+          "end": 61.199,
+          "text": "experiences thank you for considering my"
+        },
+        {
+          "start": 58.199,
+          "end": 61.199,
+          "text": "research"
+        }
+      ],
+      "video_url": "https://www.youtube.com/watch?v=fFAjrLftdU8"
+    }
+  }
+}

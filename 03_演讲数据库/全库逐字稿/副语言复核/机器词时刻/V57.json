@@ -1,0 +1,1042 @@
+{
+  "video_id": "V57",
+  "audio_sha256": "b5f7910167b2c4b8673ee8caf81cd1889319c699ac1e3fe759f71ca30bba3072",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 3.73,
+      "end": 4.21,
+      "word": " Of",
+      "probability": 0.30775
+    },
+    {
+      "start": 4.21,
+      "end": 4.31,
+      "word": " the",
+      "probability": 0.98908
+    },
+    {
+      "start": 4.31,
+      "end": 4.67,
+      "word": " $46",
+      "probability": 0.82889
+    },
+    {
+      "start": 4.67,
+      "end": 5.47,
+      "word": " billion",
+      "probability": 0.90131
+    },
+    {
+      "start": 5.47,
+      "end": 6.35,
+      "word": " Americans",
+      "probability": 0.25787
+    },
+    {
+      "start": 6.35,
+      "end": 6.85,
+      "word": " spend",
+      "probability": 0.88047
+    },
+    {
+      "start": 6.85,
+      "end": 7.05,
+      "word": " on",
+      "probability": 0.99164
+    },
+    {
+      "start": 7.05,
+      "end": 7.31,
+      "word": " fishing",
+      "probability": 0.94779
+    },
+    {
+      "start": 7.31,
+      "end": 7.83,
+      "word": " equipment",
+      "probability": 0.99635
+    },
+    {
+      "start": 7.83,
+      "end": 8.07,
+      "word": " each",
+      "probability": 0.98663
+    },
+    {
+      "start": 8.07,
+      "end": 8.37,
+      "word": " year,",
+      "probability": 0.99802
+    },
+    {
+      "start": 8.73,
+      "end": 9.05,
+      "word": " 30",
+      "probability": 0.20474
+    },
+    {
+      "start": 9.05,
+      "end": 9.51,
+      "word": " billion",
+      "probability": 0.97494
+    },
+    {
+      "start": 9.51,
+      "end": 9.77,
+      "word": " of",
+      "probability": 0.96507
+    },
+    {
+      "start": 9.77,
+      "end": 9.97,
+      "word": " that",
+      "probability": 0.99062
+    },
+    {
+      "start": 9.97,
+      "end": 10.23,
+      "word": " spent",
+      "probability": 0.50123
+    },
+    {
+      "start": 10.23,
+      "end": 10.43,
+      "word": " on",
+      "probability": 0.9974
+    },
+    {
+      "start": 10.43,
+      "end": 10.73,
+      "word": " fishing",
+      "probability": 0.99664
+    },
+    {
+      "start": 10.73,
+      "end": 11.07,
+      "word": " lures",
+      "probability": 0.84327
+    },
+    {
+      "start": 11.07,
+      "end": 11.33,
+      "word": " alone.",
+      "probability": 0.99466
+    },
+    {
+      "start": 12.01,
+      "end": 12.41,
+      "word": " Wouldn't",
+      "probability": 0.83854
+    },
+    {
+      "start": 12.41,
+      "end": 12.43,
+      "word": " it",
+      "probability": 0.97433
+    },
+    {
+      "start": 12.43,
+      "end": 12.53,
+      "word": " be",
+      "probability": 0.98975
+    },
+    {
+      "start": 12.53,
+      "end": 12.81,
+      "word": " nice",
+      "probability": 0.99489
+    },
+    {
+      "start": 12.81,
+      "end": 13.47,
+      "word": " if",
+      "probability": 0.98691
+    },
+    {
+      "start": 13.47,
+      "end": 13.95,
+      "word": " didn't",
+      "probability": 0.99658
+    },
+    {
+      "start": 13.95,
+      "end": 14.11,
+      "word": " have",
+      "probability": 0.99133
+    },
+    {
+      "start": 14.11,
+      "end": 14.25,
+      "word": " to",
+      "probability": 0.99742
+    },
+    {
+      "start": 14.25,
+      "end": 14.43,
+      "word": " buy",
+      "probability": 0.99629
+    },
+    {
+      "start": 14.43,
+      "end": 14.57,
+      "word": " a",
+      "probability": 0.98976
+    },
+    {
+      "start": 14.57,
+      "end": 14.73,
+      "word": " lure",
+      "probability": 0.46079
+    },
+    {
+      "start": 14.73,
+      "end": 15.01,
+      "word": " for",
+      "probability": 0.99726
+    },
+    {
+      "start": 15.01,
+      "end": 15.47,
+      "word": " every",
+      "probability": 0.98735
+    },
+    {
+      "start": 15.47,
+      "end": 15.85,
+      "word": " type",
+      "probability": 0.98945
+    },
+    {
+      "start": 15.85,
+      "end": 16.03,
+      "word": " of",
+      "probability": 0.99819
+    },
+    {
+      "start": 16.03,
+      "end": 16.27,
+      "word": " fish",
+      "probability": 0.9984
+    },
+    {
+      "start": 16.27,
+      "end": 16.43,
+      "word": " they",
+      "probability": 0.98021
+    },
+    {
+      "start": 16.43,
+      "end": 16.59,
+      "word": " want",
+      "probability": 0.66384
+    },
+    {
+      "start": 16.59,
+      "end": 16.67,
+      "word": " to",
+      "probability": 0.99022
+    },
+    {
+      "start": 16.67,
+      "end": 16.87,
+      "word": " catch?",
+      "probability": 0.99921
+    },
+    {
+      "start": 17.47,
+      "end": 17.95,
+      "word": " Our",
+      "probability": 0.99551
+    },
+    {
+      "start": 17.95,
+      "end": 18.25,
+      "word": " goal",
+      "probability": 0.99971
+    },
+    {
+      "start": 18.25,
+      "end": 18.43,
+      "word": " is",
+      "probability": 0.99797
+    },
+    {
+      "start": 18.43,
+      "end": 18.57,
+      "word": " to",
+      "probability": 0.9974
+    },
+    {
+      "start": 18.57,
+      "end": 19.39,
+      "word": " revolutionize",
+      "probability": 0.99223
+    },
+    {
+      "start": 19.39,
+      "end": 19.59,
+      "word": " the",
+      "probability": 0.99868
+    },
+    {
+      "start": 19.59,
+      "end": 19.97,
+      "word": " economics",
+      "probability": 0.74655
+    },
+    {
+      "start": 19.97,
+      "end": 20.27,
+      "word": " of",
+      "probability": 0.9987
+    },
+    {
+      "start": 20.27,
+      "end": 20.55,
+      "word": " fishing",
+      "probability": 0.99743
+    },
+    {
+      "start": 20.55,
+      "end": 20.91,
+      "word": " in",
+      "probability": 0.98405
+    },
+    {
+      "start": 20.91,
+      "end": 21.21,
+      "word": " favor",
+      "probability": 0.98156
+    },
+    {
+      "start": 21.21,
+      "end": 21.57,
+      "word": " of",
+      "probability": 0.99849
+    },
+    {
+      "start": 21.57,
+      "end": 21.67,
+      "word": " the",
+      "probability": 0.87646
+    },
+    {
+      "start": 21.67,
+      "end": 22.05,
+      "word": " customer",
+      "probability": 0.99303
+    },
+    {
+      "start": 22.05,
+      "end": 22.67,
+      "word": " through",
+      "probability": 0.67793
+    },
+    {
+      "start": 22.67,
+      "end": 22.85,
+      "word": " the",
+      "probability": 0.99712
+    },
+    {
+      "start": 22.85,
+      "end": 23.19,
+      "word": " introduction",
+      "probability": 0.99814
+    },
+    {
+      "start": 23.19,
+      "end": 23.87,
+      "word": " of",
+      "probability": 0.99749
+    },
+    {
+      "start": 23.87,
+      "end": 24.01,
+      "word": " the",
+      "probability": 0.9884
+    },
+    {
+      "start": 24.01,
+      "end": 24.57,
+      "word": " Shakenbait,",
+      "probability": 0.52664
+    },
+    {
+      "start": 24.87,
+      "end": 25.13,
+      "word": " a",
+      "probability": 0.99696
+    },
+    {
+      "start": 25.13,
+      "end": 25.45,
+      "word": " universal",
+      "probability": 0.99422
+    },
+    {
+      "start": 25.45,
+      "end": 25.91,
+      "word": " lure",
+      "probability": 0.90353
+    },
+    {
+      "start": 25.91,
+      "end": 26.17,
+      "word": " that",
+      "probability": 0.99813
+    },
+    {
+      "start": 26.17,
+      "end": 26.55,
+      "word": " replaces",
+      "probability": 0.99686
+    },
+    {
+      "start": 26.55,
+      "end": 27.31,
+      "word": " hundreds",
+      "probability": 0.99356
+    },
+    {
+      "start": 27.31,
+      "end": 27.63,
+      "word": " of",
+      "probability": 0.99886
+    },
+    {
+      "start": 27.63,
+      "end": 27.91,
+      "word": " manually",
+      "probability": 0.8192
+    },
+    {
+      "start": 27.91,
+      "end": 28.35,
+      "word": "-trolled",
+      "probability": 0.70357
+    },
+    {
+      "start": 28.35,
+      "end": 28.73,
+      "word": " lures.",
+      "probability": 0.97593
+    },
+    {
+      "start": 28.73,
+      "end": 29.47,
+      "word": " With",
+      "probability": 0.41406
+    },
+    {
+      "start": 29.47,
+      "end": 29.59,
+      "word": " a",
+      "probability": 0.96046
+    },
+    {
+      "start": 29.59,
+      "end": 29.89,
+      "word": " combination",
+      "probability": 0.93486
+    },
+    {
+      "start": 29.89,
+      "end": 30.55,
+      "word": " of",
+      "probability": 0.99638
+    },
+    {
+      "start": 30.55,
+      "end": 30.67,
+      "word": " its",
+      "probability": 0.76891
+    },
+    {
+      "start": 30.67,
+      "end": 31.23,
+      "word": " vibrating",
+      "probability": 0.98974
+    },
+    {
+      "start": 31.23,
+      "end": 31.45,
+      "word": " DC",
+      "probability": 0.96322
+    },
+    {
+      "start": 31.45,
+      "end": 31.95,
+      "word": " motor",
+      "probability": 0.97095
+    },
+    {
+      "start": 31.95,
+      "end": 32.29,
+      "word": " and",
+      "probability": 0.87904
+    },
+    {
+      "start": 32.29,
+      "end": 32.51,
+      "word": " unique",
+      "probability": 0.98566
+    },
+    {
+      "start": 32.51,
+      "end": 32.91,
+      "word": " coloring,",
+      "probability": 0.91147
+    },
+    {
+      "start": 33.33,
+      "end": 33.53,
+      "word": " it",
+      "probability": 0.9813
+    },
+    {
+      "start": 33.53,
+      "end": 33.65,
+      "word": " is",
+      "probability": 0.98145
+    },
+    {
+      "start": 33.65,
+      "end": 33.97,
+      "word": " proven",
+      "probability": 0.99492
+    },
+    {
+      "start": 33.97,
+      "end": 34.31,
+      "word": " to",
+      "probability": 0.99711
+    },
+    {
+      "start": 34.31,
+      "end": 34.75,
+      "word": " imitate",
+      "probability": 0.96717
+    },
+    {
+      "start": 34.75,
+      "end": 34.89,
+      "word": " a",
+      "probability": 0.99004
+    },
+    {
+      "start": 34.89,
+      "end": 35.23,
+      "word": " struggling",
+      "probability": 0.9928
+    },
+    {
+      "start": 35.23,
+      "end": 35.59,
+      "word": " freshwater",
+      "probability": 0.81736
+    },
+    {
+      "start": 35.59,
+      "end": 36.27,
+      "word": " fish,",
+      "probability": 0.99346
+    },
+    {
+      "start": 36.65,
+      "end": 36.87,
+      "word": " leading",
+      "probability": 0.68321
+    },
+    {
+      "start": 36.87,
+      "end": 37.05,
+      "word": " to",
+      "probability": 0.94569
+    },
+    {
+      "start": 37.05,
+      "end": 37.31,
+      "word": " happy",
+      "probability": 0.98017
+    },
+    {
+      "start": 37.31,
+      "end": 37.71,
+      "word": " times",
+      "probability": 0.98695
+    },
+    {
+      "start": 37.71,
+      "end": 37.99,
+      "word": " and",
+      "probability": 0.93728
+    },
+    {
+      "start": 37.99,
+      "end": 38.37,
+      "word": " cost",
+      "probability": 0.99247
+    },
+    {
+      "start": 38.37,
+      "end": 38.75,
+      "word": "-effective",
+      "probability": 0.70074
+    },
+    {
+      "start": 38.75,
+      "end": 39.21,
+      "word": " fishing.",
+      "probability": 0.99003
+    },
+    {
+      "start": 39.99,
+      "end": 40.59,
+      "word": " Initially",
+      "probability": 0.98753
+    },
+    {
+      "start": 40.59,
+      "end": 40.79,
+      "word": " we",
+      "probability": 0.30098
+    },
+    {
+      "start": 40.79,
+      "end": 40.91,
+      "word": " will",
+      "probability": 0.9817
+    },
+    {
+      "start": 40.91,
+      "end": 41.19,
+      "word": " market",
+      "probability": 0.9178
+    },
+    {
+      "start": 41.19,
+      "end": 41.35,
+      "word": " at",
+      "probability": 0.88257
+    },
+    {
+      "start": 41.35,
+      "end": 41.57,
+      "word": " trade",
+      "probability": 0.97692
+    },
+    {
+      "start": 41.57,
+      "end": 41.91,
+      "word": " shows,",
+      "probability": 0.99503
+    },
+    {
+      "start": 42.21,
+      "end": 42.29,
+      "word": " and",
+      "probability": 0.99512
+    },
+    {
+      "start": 42.29,
+      "end": 42.51,
+      "word": " plans",
+      "probability": 0.9779
+    },
+    {
+      "start": 42.51,
+      "end": 42.77,
+      "word": " are",
+      "probability": 0.97086
+    },
+    {
+      "start": 42.77,
+      "end": 42.87,
+      "word": " in",
+      "probability": 0.96707
+    },
+    {
+      "start": 42.87,
+      "end": 42.95,
+      "word": " the",
+      "probability": 0.9921
+    },
+    {
+      "start": 42.95,
+      "end": 43.15,
+      "word": " works",
+      "probability": 0.99409
+    },
+    {
+      "start": 43.15,
+      "end": 43.41,
+      "word": " to",
+      "probability": 0.99501
+    },
+    {
+      "start": 43.41,
+      "end": 43.81,
+      "word": " introduce",
+      "probability": 0.98004
+    },
+    {
+      "start": 43.81,
+      "end": 43.99,
+      "word": " it",
+      "probability": 0.97149
+    },
+    {
+      "start": 43.99,
+      "end": 44.15,
+      "word": " to",
+      "probability": 0.98785
+    },
+    {
+      "start": 44.15,
+      "end": 44.37,
+      "word": " retail",
+      "probability": 0.99444
+    },
+    {
+      "start": 44.37,
+      "end": 44.83,
+      "word": " chains",
+      "probability": 0.98358
+    },
+    {
+      "start": 44.83,
+      "end": 45.13,
+      "word": " such",
+      "probability": 0.63419
+    },
+    {
+      "start": 45.13,
+      "end": 45.33,
+      "word": " as",
+      "probability": 0.99665
+    },
+    {
+      "start": 45.33,
+      "end": 45.63,
+      "word": " Gander",
+      "probability": 0.93456
+    },
+    {
+      "start": 45.63,
+      "end": 45.95,
+      "word": " Mountain",
+      "probability": 0.9859
+    },
+    {
+      "start": 45.95,
+      "end": 46.29,
+      "word": " and",
+      "probability": 0.96661
+    },
+    {
+      "start": 46.29,
+      "end": 46.49,
+      "word": " Field",
+      "probability": 0.97156
+    },
+    {
+      "start": 46.49,
+      "end": 46.65,
+      "word": " and",
+      "probability": 0.35079
+    },
+    {
+      "start": 46.65,
+      "end": 46.89,
+      "word": " Stream.",
+      "probability": 0.93318
+    },
+    {
+      "start": 47.43,
+      "end": 47.79,
+      "word": " We",
+      "probability": 0.99587
+    },
+    {
+      "start": 47.79,
+      "end": 47.95,
+      "word": " seek",
+      "probability": 0.93548
+    },
+    {
+      "start": 47.95,
+      "end": 48.11,
+      "word": " a",
+      "probability": 0.98543
+    },
+    {
+      "start": 48.11,
+      "end": 48.45,
+      "word": " $50",
+      "probability": 0.97302
+    },
+    {
+      "start": 48.45,
+      "end": 48.95,
+      "word": ",000",
+      "probability": 0.99088
+    },
+    {
+      "start": 48.95,
+      "end": 49.67,
+      "word": " investment",
+      "probability": 0.98728
+    },
+    {
+      "start": 49.67,
+      "end": 50.19,
+      "word": " for",
+      "probability": 0.9919
+    },
+    {
+      "start": 50.19,
+      "end": 50.49,
+      "word": " production",
+      "probability": 0.99481
+    },
+    {
+      "start": 50.49,
+      "end": 50.75,
+      "word": " and",
+      "probability": 0.97691
+    },
+    {
+      "start": 50.75,
+      "end": 51.07,
+      "word": " marketing,",
+      "probability": 0.99795
+    },
+    {
+      "start": 51.65,
+      "end": 51.73,
+      "word": " and",
+      "probability": 0.99885
+    },
+    {
+      "start": 51.73,
+      "end": 52.01,
+      "word": " investors",
+      "probability": 0.99732
+    },
+    {
+      "start": 52.01,
+      "end": 52.39,
+      "word": " can",
+      "probability": 0.99869
+    },
+    {
+      "start": 52.39,
+      "end": 52.69,
+      "word": " expect",
+      "probability": 0.99878
+    },
+    {
+      "start": 52.69,
+      "end": 53.01,
+      "word": " a",
+      "probability": 0.99446
+    },
+    {
+      "start": 53.01,
+      "end": 53.17,
+      "word": " two",
+      "probability": 0.41906
+    },
+    {
+      "start": 53.17,
+      "end": 53.31,
+      "word": "-x",
+      "probability": 0.66056
+    },
+    {
+      "start": 53.31,
+      "end": 53.61,
+      "word": " return",
+      "probability": 0.98785
+    },
+    {
+      "start": 53.61,
+      "end": 53.89,
+      "word": " in",
+      "probability": 0.99566
+    },
+    {
+      "start": 53.89,
+      "end": 54.11,
+      "word": " three",
+      "probability": 0.98159
+    },
+    {
+      "start": 54.11,
+      "end": 54.45,
+      "word": " years.",
+      "probability": 0.9989
+    },
+    {
+      "start": 54.45,
+      "end": 55.63,
+      "word": " Why",
+      "probability": 0.29133
+    },
+    {
+      "start": 55.63,
+      "end": 55.81,
+      "word": " go",
+      "probability": 0.9861
+    },
+    {
+      "start": 55.81,
+      "end": 56.05,
+      "word": " fishing",
+      "probability": 0.99931
+    },
+    {
+      "start": 56.05,
+      "end": 56.41,
+      "word": " for",
+      "probability": 0.99578
+    },
+    {
+      "start": 56.41,
+      "end": 56.83,
+      "word": " lures",
+      "probability": 0.85698
+    },
+    {
+      "start": 56.83,
+      "end": 57.39,
+      "word": " when",
+      "probability": 0.86519
+    },
+    {
+      "start": 57.39,
+      "end": 57.69,
+      "word": " you",
+      "probability": 0.96534
+    },
+    {
+      "start": 57.69,
+      "end": 57.91,
+      "word": " could",
+      "probability": 0.90104
+    },
+    {
+      "start": 57.91,
+      "end": 58.09,
+      "word": " go",
+      "probability": 0.99588
+    },
+    {
+      "start": 58.09,
+      "end": 58.45,
+      "word": " fishing",
+      "probability": 0.99959
+    },
+    {
+      "start": 58.45,
+      "end": 58.93,
+      "word": " with",
+      "probability": 0.99104
+    },
+    {
+      "start": 58.93,
+      "end": 59.05,
+      "word": " a",
+      "probability": 0.97957
+    },
+    {
+      "start": 59.05,
+      "end": 59.27,
+      "word": " shaken",
+      "probability": 0.35554
+    },
+    {
+      "start": 59.27,
+      "end": 59.59,
+      "word": " bait?",
+      "probability": 0.86311
+    }
+  ],
+  "segments": [
+    {
+      "start": 3.73,
+      "end": 10.23,
+      "text": " Of the $46 billion Americans spend on fishing equipment each year, 30 billion of that spent"
+    },
+    {
+      "start": 10.23,
+      "end": 11.33,
+      "text": " on fishing lures alone."
+    },
+    {
+      "start": 12.01,
+      "end": 16.43,
+      "text": " Wouldn't it be nice if fishermen didn't have to buy a lure for every type of fish they"
+    },
+    {
+      "start": 16.43,
+      "end": 16.87,
+      "text": " want to catch?"
+    },
+    {
+      "start": 17.47,
+      "end": 22.67,
+      "text": " Our goal is to revolutionize the economics of fishing in favor of the customer through"
+    },
+    {
+      "start": 22.67,
+      "end": 28.35,
+      "text": " the introduction of the Shakenbait, a universal lure that replaces hundreds of manually-trolled"
+    },
+    {
+      "start": 28.35,
+      "end": 28.73,
+      "text": " lures."
+    },
+    {
+      "start": 28.73,
+      "end": 34.75,
+      "text": " With a combination of its vibrating DC motor and unique coloring, it is proven to imitate"
+    },
+    {
+      "start": 34.75,
+      "end": 39.21,
+      "text": " a struggling freshwater fish, leading to happy times and cost-effective fishing."
+    },
+    {
+      "start": 39.99,
+      "end": 44.37,
+      "text": " Initially we will market at trade shows, and plans are in the works to introduce it to retail"
+    },
+    {
+      "start": 44.37,
+      "end": 46.89,
+      "text": " chains such as Gander Mountain and Field and Stream."
+    },
+    {
+      "start": 47.43,
+      "end": 53.01,
+      "text": " We seek a $50,000 investment for production and marketing, and investors can expect a"
+    },
+    {
+      "start": 53.01,
+      "end": 54.45,
+      "text": " two-x return in three years."
+    },
+    {
+      "start": 54.45,
+      "end": 59.59,
+      "text": " Why go fishing for lures when you could go fishing with a shaken bait?"
+    }
+  ],
+  "created_at": "2026-12-07T13:30:14.415142+08:00"
+}

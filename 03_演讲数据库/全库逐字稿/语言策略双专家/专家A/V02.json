@@ -1,0 +1,112 @@
+{
+  "id": "V02",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "let's face it",
+      "occurrence": 0,
+      "reason": "邀请听众正视学生经济处境。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "let's face it",
+      "occurrence": 0,
+      "reason": "let us共同纳入接受论点。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "诉诸共享知识",
+      "quote": "call students are broke and practically invisible in the gig economy.",
+      "occurrence": 0,
+      "reason": "与let us face it相连，把学生困境呈现为共同可承认事实，call疑college。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Imagine if there was a platform where student barbers, nail techs, photographers, really anybody with a talent could showcase their work and offer their services to the peers around them right at their campus.",
+      "occurrence": 0,
+      "reason": "要求听众想象平台场景。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "student barbers, nail techs, photographers, really anybody with a talent",
+      "occurrence": 0,
+      "reason": "以几种学生技能说明目标创作者群体。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "trying to find local help on Tik Tok or Instagram is like searching for a needle in a haststack.",
+      "occurrence": 0,
+      "reason": "用大海捞针说明平台寻找本地服务困难。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "service discovery feel as effortless as scrolling through your favorite social media feed.",
+      "occurrence": 0,
+      "reason": "以熟悉社媒滚动解释发现服务体验。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "your favorite social media feed.",
+      "occurrence": 0,
+      "reason": "your指向听众熟悉的使用体验。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "With Buzz, you're not just booking clients. You're building your brand.",
+      "occurrence": 0,
+      "reason": "you/your将利益指向学生用户听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "It's more than just finding a service. It's about discovering creativity on campus and turning inspiration into action.",
+      "occurrence": 0,
+      "reason": "将服务发现阐释为发现创意和行动的意义。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "showcase your skills, find what you need, and support your campus community.",
+      "occurrence": 0,
+      "reason": "your/you指向听众校园服务需求。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Together, let's redefine side hustle culture.",
+      "occurrence": 0,
+      "reason": "邀请听众共同改变兼职文化。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Together, let's redefine side hustle culture.",
+      "occurrence": 0,
+      "reason": "let us把听众纳入共同倡议。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

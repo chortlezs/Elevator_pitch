@@ -1,0 +1,64 @@
+{
+  "id": "A30",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "but how far can water really take you",
+      "occurrence": 0,
+      "reason": "承接片中个人故事，是否对当前听众而非引用角色话语需原声/镜头区分。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "but how far can water really take you",
+      "occurrence": 0,
+      "reason": "承接片中个人故事，是否对当前听众而非引用角色话语需原声/镜头区分。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we are currently living in a mental health crisis",
+      "occurrence": 0,
+      "reason": "we将听众纳入共同心理健康情境。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "the counseling and Mental Health Center or cmhc here at UT",
+      "occurrence": 0,
+      "reason": "给出中心名称与缩写。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "the workshops include Su Suicide Prevention trainings",
+      "occurrence": 0,
+      "reason": "以自杀预防培训说明工作坊。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "cultural competency being able to feel understood being able to feel heard",
+      "occurrence": 0,
+      "reason": "引自专家话语且为通俗释义，是否计当前讲者阐释需核角色边界。",
+      "uncertain": true
+    }
+  ],
+  "notes": "父亲饮水祈祷话语属于引述，非当前讲者对听众指令；核心家庭故事不算附带评论。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "保留候选并标不确定：承接片中个人故事，可能是讲者对当前听众反问，也可能仍为引用角色话语，需原声/镜头区分。",
+      "保留候选并标不确定：引自专家话语且为通俗释义，是否计当前讲者阐释需核角色边界。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

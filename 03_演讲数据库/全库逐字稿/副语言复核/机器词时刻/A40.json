@@ -1,0 +1,1596 @@
+{
+  "video_id": "A40",
+  "audio_sha256": "b8ea38d745e2f686687b5be1c657dfc12f10e1755a24c88dbd0f052f656ecc29",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.24,
+      "end": 0.74,
+      "word": " This",
+      "probability": 0.82778
+    },
+    {
+      "start": 0.74,
+      "end": 1.34,
+      "word": " is",
+      "probability": 0.98187
+    },
+    {
+      "start": 1.34,
+      "end": 1.48,
+      "word": " a",
+      "probability": 0.99386
+    },
+    {
+      "start": 1.48,
+      "end": 1.64,
+      "word": " worm,",
+      "probability": 0.9816
+    },
+    {
+      "start": 2.06,
+      "end": 2.88,
+      "word": " and",
+      "probability": 0.99111
+    },
+    {
+      "start": 2.88,
+      "end": 3.18,
+      "word": " these",
+      "probability": 0.98963
+    },
+    {
+      "start": 3.18,
+      "end": 3.66,
+      "word": " are",
+      "probability": 0.99628
+    },
+    {
+      "start": 3.66,
+      "end": 3.9,
+      "word": " worms",
+      "probability": 0.99636
+    },
+    {
+      "start": 3.9,
+      "end": 4.1,
+      "word": " that",
+      "probability": 0.99499
+    },
+    {
+      "start": 4.1,
+      "end": 4.22,
+      "word": " have",
+      "probability": 0.9568
+    },
+    {
+      "start": 4.22,
+      "end": 4.36,
+      "word": " been",
+      "probability": 0.9985
+    },
+    {
+      "start": 4.36,
+      "end": 4.64,
+      "word": " genetically",
+      "probability": 0.9984
+    },
+    {
+      "start": 4.64,
+      "end": 5.1,
+      "word": " edited",
+      "probability": 0.97424
+    },
+    {
+      "start": 5.1,
+      "end": 5.36,
+      "word": " to",
+      "probability": 0.99765
+    },
+    {
+      "start": 5.36,
+      "end": 5.58,
+      "word": " glow.",
+      "probability": 0.95309
+    },
+    {
+      "start": 6.42,
+      "end": 6.7,
+      "word": " How",
+      "probability": 0.96342
+    },
+    {
+      "start": 6.7,
+      "end": 6.86,
+      "word": " is",
+      "probability": 0.99202
+    },
+    {
+      "start": 6.86,
+      "end": 6.96,
+      "word": " this",
+      "probability": 0.99823
+    },
+    {
+      "start": 6.96,
+      "end": 7.18,
+      "word": " possible,",
+      "probability": 0.9988
+    },
+    {
+      "start": 7.48,
+      "end": 7.56,
+      "word": " you",
+      "probability": 0.99531
+    },
+    {
+      "start": 7.56,
+      "end": 7.86,
+      "word": " ask?",
+      "probability": 0.96893
+    },
+    {
+      "start": 8.54,
+      "end": 8.64,
+      "word": " Through",
+      "probability": 0.69122
+    },
+    {
+      "start": 8.64,
+      "end": 9.08,
+      "word": " CRISPR",
+      "probability": 0.97306
+    },
+    {
+      "start": 9.08,
+      "end": 9.68,
+      "word": "-Cas9",
+      "probability": 0.86228
+    },
+    {
+      "start": 9.68,
+      "end": 9.9,
+      "word": " gene",
+      "probability": 0.97773
+    },
+    {
+      "start": 9.9,
+      "end": 10.3,
+      "word": " editing.",
+      "probability": 0.9858
+    },
+    {
+      "start": 11.2,
+      "end": 11.88,
+      "word": " CRISPR",
+      "probability": 0.99789
+    },
+    {
+      "start": 11.88,
+      "end": 12.44,
+      "word": "-Cas9",
+      "probability": 0.98567
+    },
+    {
+      "start": 12.44,
+      "end": 12.68,
+      "word": " is",
+      "probability": 0.99393
+    },
+    {
+      "start": 12.68,
+      "end": 12.78,
+      "word": " a",
+      "probability": 0.99656
+    },
+    {
+      "start": 12.78,
+      "end": 13.06,
+      "word": " powerful",
+      "probability": 0.99847
+    },
+    {
+      "start": 13.06,
+      "end": 13.42,
+      "word": " genome",
+      "probability": 0.96856
+    },
+    {
+      "start": 13.42,
+      "end": 13.82,
+      "word": " editing",
+      "probability": 0.82264
+    },
+    {
+      "start": 13.82,
+      "end": 14.24,
+      "word": " tool",
+      "probability": 0.99963
+    },
+    {
+      "start": 14.24,
+      "end": 14.7,
+      "word": " that",
+      "probability": 0.98745
+    },
+    {
+      "start": 14.7,
+      "end": 14.9,
+      "word": " allows",
+      "probability": 0.9991
+    },
+    {
+      "start": 14.9,
+      "end": 15.32,
+      "word": " precise",
+      "probability": 0.99874
+    },
+    {
+      "start": 15.32,
+      "end": 15.66,
+      "word": " modifications",
+      "probability": 0.9956
+    },
+    {
+      "start": 15.66,
+      "end": 16.4,
+      "word": " to",
+      "probability": 0.99914
+    },
+    {
+      "start": 16.4,
+      "end": 16.6,
+      "word": " DNA.",
+      "probability": 0.99725
+    },
+    {
+      "start": 17.64,
+      "end": 18.08,
+      "word": " Think",
+      "probability": 0.99545
+    },
+    {
+      "start": 18.08,
+      "end": 18.26,
+      "word": " of",
+      "probability": 0.99908
+    },
+    {
+      "start": 18.26,
+      "end": 18.34,
+      "word": " it",
+      "probability": 0.99866
+    },
+    {
+      "start": 18.34,
+      "end": 18.5,
+      "word": " as",
+      "probability": 0.99903
+    },
+    {
+      "start": 18.5,
+      "end": 18.8,
+      "word": " molecular",
+      "probability": 0.96312
+    },
+    {
+      "start": 18.8,
+      "end": 19.42,
+      "word": " scissors",
+      "probability": 0.97937
+    },
+    {
+      "start": 19.42,
+      "end": 19.78,
+      "word": " guided",
+      "probability": 0.83112
+    },
+    {
+      "start": 19.78,
+      "end": 20.06,
+      "word": " by",
+      "probability": 0.99922
+    },
+    {
+      "start": 20.06,
+      "end": 20.18,
+      "word": " a",
+      "probability": 0.99124
+    },
+    {
+      "start": 20.18,
+      "end": 20.34,
+      "word": " GPS",
+      "probability": 0.98437
+    },
+    {
+      "start": 20.34,
+      "end": 21.02,
+      "word": " system,",
+      "probability": 0.9948
+    },
+    {
+      "start": 21.34,
+      "end": 21.76,
+      "word": " enabling",
+      "probability": 0.99884
+    },
+    {
+      "start": 21.76,
+      "end": 22.22,
+      "word": " targeted",
+      "probability": 0.99562
+    },
+    {
+      "start": 22.22,
+      "end": 22.56,
+      "word": " cuts",
+      "probability": 0.9968
+    },
+    {
+      "start": 22.56,
+      "end": 22.9,
+      "word": " at",
+      "probability": 0.99746
+    },
+    {
+      "start": 22.9,
+      "end": 23.24,
+      "word": " specific",
+      "probability": 0.99724
+    },
+    {
+      "start": 23.24,
+      "end": 23.62,
+      "word": " genetic",
+      "probability": 0.9968
+    },
+    {
+      "start": 23.62,
+      "end": 24.16,
+      "word": " locations.",
+      "probability": 0.99748
+    },
+    {
+      "start": 25.14,
+      "end": 25.7,
+      "word": " C.",
+      "probability": 0.27884
+    },
+    {
+      "start": 26.0,
+      "end": 26.3,
+      "word": " elegans",
+      "probability": 0.72881
+    },
+    {
+      "start": 26.3,
+      "end": 26.42,
+      "word": " is",
+      "probability": 0.96539
+    },
+    {
+      "start": 26.42,
+      "end": 26.54,
+      "word": " an",
+      "probability": 0.98524
+    },
+    {
+      "start": 26.54,
+      "end": 26.86,
+      "word": " excellent",
+      "probability": 0.99595
+    },
+    {
+      "start": 26.86,
+      "end": 27.14,
+      "word": " model",
+      "probability": 0.99554
+    },
+    {
+      "start": 27.14,
+      "end": 27.58,
+      "word": " organism",
+      "probability": 0.99743
+    },
+    {
+      "start": 27.58,
+      "end": 27.98,
+      "word": " due",
+      "probability": 0.98513
+    },
+    {
+      "start": 27.98,
+      "end": 28.06,
+      "word": " to",
+      "probability": 0.99327
+    },
+    {
+      "start": 28.06,
+      "end": 28.28,
+      "word": " its",
+      "probability": 0.96994
+    },
+    {
+      "start": 28.28,
+      "end": 28.48,
+      "word": " well",
+      "probability": 0.99515
+    },
+    {
+      "start": 28.48,
+      "end": 29.12,
+      "word": "-characterized",
+      "probability": 0.93182
+    },
+    {
+      "start": 29.12,
+      "end": 29.4,
+      "word": " genome",
+      "probability": 0.98426
+    },
+    {
+      "start": 29.4,
+      "end": 30.06,
+      "word": " and",
+      "probability": 0.96424
+    },
+    {
+      "start": 30.06,
+      "end": 30.34,
+      "word": " ease",
+      "probability": 0.99123
+    },
+    {
+      "start": 30.34,
+      "end": 30.52,
+      "word": " of",
+      "probability": 0.99794
+    },
+    {
+      "start": 30.52,
+      "end": 30.76,
+      "word": " genetic",
+      "probability": 0.99931
+    },
+    {
+      "start": 30.76,
+      "end": 31.22,
+      "word": " engineering.",
+      "probability": 0.99933
+    },
+    {
+      "start": 32.54,
+      "end": 33.1,
+      "word": " We",
+      "probability": 0.99301
+    },
+    {
+      "start": 33.1,
+      "end": 33.24,
+      "word": " can",
+      "probability": 0.9982
+    },
+    {
+      "start": 33.24,
+      "end": 33.4,
+      "word": " use",
+      "probability": 0.99847
+    },
+    {
+      "start": 33.4,
+      "end": 33.82,
+      "word": " CRISPR",
+      "probability": 0.9853
+    },
+    {
+      "start": 33.82,
+      "end": 34.3,
+      "word": "-Cas9",
+      "probability": 0.88887
+    },
+    {
+      "start": 34.3,
+      "end": 34.56,
+      "word": " to",
+      "probability": 0.98369
+    },
+    {
+      "start": 34.56,
+      "end": 34.7,
+      "word": " add",
+      "probability": 0.99531
+    },
+    {
+      "start": 34.7,
+      "end": 34.94,
+      "word": " fluorescent",
+      "probability": 0.9954
+    },
+    {
+      "start": 34.94,
+      "end": 35.36,
+      "word": " markers",
+      "probability": 0.99003
+    },
+    {
+      "start": 35.36,
+      "end": 35.68,
+      "word": " to",
+      "probability": 0.999
+    },
+    {
+      "start": 35.68,
+      "end": 35.88,
+      "word": " genes,",
+      "probability": 0.99284
+    },
+    {
+      "start": 36.28,
+      "end": 36.76,
+      "word": " allowing",
+      "probability": 0.99907
+    },
+    {
+      "start": 36.76,
+      "end": 37.02,
+      "word": " us",
+      "probability": 0.99821
+    },
+    {
+      "start": 37.02,
+      "end": 37.14,
+      "word": " to",
+      "probability": 0.99934
+    },
+    {
+      "start": 37.14,
+      "end": 37.42,
+      "word": " observe",
+      "probability": 0.99852
+    },
+    {
+      "start": 37.42,
+      "end": 37.74,
+      "word": " protein",
+      "probability": 0.99902
+    },
+    {
+      "start": 37.74,
+      "end": 38.1,
+      "word": " expression",
+      "probability": 0.99369
+    },
+    {
+      "start": 38.1,
+      "end": 38.56,
+      "word": " in",
+      "probability": 0.84029
+    },
+    {
+      "start": 38.56,
+      "end": 38.76,
+      "word": " live",
+      "probability": 0.99644
+    },
+    {
+      "start": 38.76,
+      "end": 39.04,
+      "word": " worms",
+      "probability": 0.91337
+    },
+    {
+      "start": 39.04,
+      "end": 39.5,
+      "word": " to",
+      "probability": 0.96346
+    },
+    {
+      "start": 39.5,
+      "end": 39.62,
+      "word": " help",
+      "probability": 0.99914
+    },
+    {
+      "start": 39.62,
+      "end": 39.78,
+      "word": " us",
+      "probability": 0.99795
+    },
+    {
+      "start": 39.78,
+      "end": 40.2,
+      "word": " understand",
+      "probability": 0.99376
+    },
+    {
+      "start": 40.2,
+      "end": 40.38,
+      "word": " a",
+      "probability": 0.96995
+    },
+    {
+      "start": 40.38,
+      "end": 40.7,
+      "word": " gene's",
+      "probability": 0.99283
+    },
+    {
+      "start": 40.7,
+      "end": 40.92,
+      "word": " biological",
+      "probability": 0.99877
+    },
+    {
+      "start": 40.92,
+      "end": 41.52,
+      "word": " role.",
+      "probability": 0.99238
+    },
+    {
+      "start": 42.74,
+      "end": 43.3,
+      "word": " To",
+      "probability": 0.99677
+    },
+    {
+      "start": 43.3,
+      "end": 43.46,
+      "word": " achieve",
+      "probability": 0.9997
+    },
+    {
+      "start": 43.46,
+      "end": 43.86,
+      "word": " this,",
+      "probability": 0.99872
+    },
+    {
+      "start": 44.12,
+      "end": 44.24,
+      "word": " we",
+      "probability": 0.99916
+    },
+    {
+      "start": 44.24,
+      "end": 44.44,
+      "word": " design",
+      "probability": 0.5563
+    },
+    {
+      "start": 44.44,
+      "end": 44.72,
+      "word": " a",
+      "probability": 0.99885
+    },
+    {
+      "start": 44.72,
+      "end": 45.02,
+      "word": " guide",
+      "probability": 0.97295
+    },
+    {
+      "start": 45.02,
+      "end": 45.24,
+      "word": " RNA",
+      "probability": 0.98416
+    },
+    {
+      "start": 45.24,
+      "end": 45.62,
+      "word": " that",
+      "probability": 0.99646
+    },
+    {
+      "start": 45.62,
+      "end": 45.86,
+      "word": " directs",
+      "probability": 0.99833
+    },
+    {
+      "start": 45.86,
+      "end": 46.08,
+      "word": " the",
+      "probability": 0.99744
+    },
+    {
+      "start": 46.08,
+      "end": 46.52,
+      "word": " Cas9",
+      "probability": 0.70532
+    },
+    {
+      "start": 46.52,
+      "end": 46.82,
+      "word": " enzyme",
+      "probability": 0.96833
+    },
+    {
+      "start": 46.82,
+      "end": 47.56,
+      "word": " to",
+      "probability": 0.99503
+    },
+    {
+      "start": 47.56,
+      "end": 47.74,
+      "word": " cut",
+      "probability": 0.99802
+    },
+    {
+      "start": 47.74,
+      "end": 47.88,
+      "word": " a",
+      "probability": 0.99802
+    },
+    {
+      "start": 47.88,
+      "end": 48.12,
+      "word": " specific",
+      "probability": 0.9995
+    },
+    {
+      "start": 48.12,
+      "end": 48.7,
+      "word": " location",
+      "probability": 0.99797
+    },
+    {
+      "start": 48.7,
+      "end": 49.04,
+      "word": " in",
+      "probability": 0.99818
+    },
+    {
+      "start": 49.04,
+      "end": 49.1,
+      "word": " the",
+      "probability": 0.99557
+    },
+    {
+      "start": 49.1,
+      "end": 49.42,
+      "word": " worm's",
+      "probability": 0.71516
+    },
+    {
+      "start": 49.42,
+      "end": 49.6,
+      "word": " genome.",
+      "probability": 0.99825
+    },
+    {
+      "start": 49.6,
+      "end": 50.64,
+      "word": " We",
+      "probability": 0.57295
+    },
+    {
+      "start": 50.64,
+      "end": 50.84,
+      "word": " also",
+      "probability": 0.98459
+    },
+    {
+      "start": 50.84,
+      "end": 51.22,
+      "word": " design",
+      "probability": 0.56308
+    },
+    {
+      "start": 51.22,
+      "end": 51.46,
+      "word": " a",
+      "probability": 0.9932
+    },
+    {
+      "start": 51.46,
+      "end": 51.98,
+      "word": " homologous",
+      "probability": 0.97848
+    },
+    {
+      "start": 51.98,
+      "end": 52.12,
+      "word": " repair",
+      "probability": 0.97613
+    },
+    {
+      "start": 52.12,
+      "end": 52.68,
+      "word": " template",
+      "probability": 0.99776
+    },
+    {
+      "start": 52.68,
+      "end": 53.12,
+      "word": " containing",
+      "probability": 0.92866
+    },
+    {
+      "start": 53.12,
+      "end": 53.3,
+      "word": " a",
+      "probability": 0.93693
+    },
+    {
+      "start": 53.3,
+      "end": 53.56,
+      "word": " fluorescent",
+      "probability": 0.9873
+    },
+    {
+      "start": 53.56,
+      "end": 54.08,
+      "word": " protein",
+      "probability": 0.99544
+    },
+    {
+      "start": 54.08,
+      "end": 54.62,
+      "word": " like",
+      "probability": 0.57464
+    },
+    {
+      "start": 54.62,
+      "end": 55.04,
+      "word": " GFP",
+      "probability": 0.9779
+    },
+    {
+      "start": 55.04,
+      "end": 55.78,
+      "word": " embedded",
+      "probability": 0.73241
+    },
+    {
+      "start": 55.78,
+      "end": 56.3,
+      "word": " within",
+      "probability": 0.98891
+    },
+    {
+      "start": 56.3,
+      "end": 56.48,
+      "word": " the",
+      "probability": 0.99643
+    },
+    {
+      "start": 56.48,
+      "end": 56.62,
+      "word": " gene",
+      "probability": 0.98647
+    },
+    {
+      "start": 56.62,
+      "end": 57.04,
+      "word": " sequence.",
+      "probability": 0.94672
+    },
+    {
+      "start": 57.78,
+      "end": 58.42,
+      "word": " These",
+      "probability": 0.99517
+    },
+    {
+      "start": 58.42,
+      "end": 58.66,
+      "word": " two",
+      "probability": 0.98158
+    },
+    {
+      "start": 58.66,
+      "end": 58.98,
+      "word": " components",
+      "probability": 0.99865
+    },
+    {
+      "start": 58.98,
+      "end": 59.32,
+      "word": " are",
+      "probability": 0.99941
+    },
+    {
+      "start": 59.32,
+      "end": 59.64,
+      "word": " injected",
+      "probability": 0.99772
+    },
+    {
+      "start": 59.64,
+      "end": 59.98,
+      "word": " into",
+      "probability": 0.994
+    },
+    {
+      "start": 59.98,
+      "end": 60.12,
+      "word": " the",
+      "probability": 0.99692
+    },
+    {
+      "start": 60.12,
+      "end": 60.44,
+      "word": " worm's",
+      "probability": 0.7329
+    },
+    {
+      "start": 60.44,
+      "end": 60.84,
+      "word": " gonad,",
+      "probability": 0.84573
+    },
+    {
+      "start": 61.06,
+      "end": 61.18,
+      "word": " where",
+      "probability": 0.95966
+    },
+    {
+      "start": 61.18,
+      "end": 61.28,
+      "word": " the",
+      "probability": 0.98867
+    },
+    {
+      "start": 61.28,
+      "end": 61.56,
+      "word": " worm's",
+      "probability": 0.8277
+    },
+    {
+      "start": 61.56,
+      "end": 61.78,
+      "word": " natural",
+      "probability": 0.99564
+    },
+    {
+      "start": 61.78,
+      "end": 62.24,
+      "word": " repair",
+      "probability": 0.99603
+    },
+    {
+      "start": 62.24,
+      "end": 62.72,
+      "word": " mechanisms",
+      "probability": 0.96355
+    },
+    {
+      "start": 62.72,
+      "end": 63.28,
+      "word": " incorporate",
+      "probability": 0.99483
+    },
+    {
+      "start": 63.28,
+      "end": 63.7,
+      "word": " the",
+      "probability": 0.99363
+    },
+    {
+      "start": 63.7,
+      "end": 63.94,
+      "word": " modified",
+      "probability": 0.99657
+    },
+    {
+      "start": 63.94,
+      "end": 64.54,
+      "word": " sequence",
+      "probability": 0.99155
+    },
+    {
+      "start": 64.54,
+      "end": 64.98,
+      "word": " into",
+      "probability": 0.99507
+    },
+    {
+      "start": 64.98,
+      "end": 65.2,
+      "word": " its",
+      "probability": 0.96173
+    },
+    {
+      "start": 65.2,
+      "end": 65.56,
+      "word": " gamete",
+      "probability": 0.76711
+    },
+    {
+      "start": 65.56,
+      "end": 65.84,
+      "word": " genome.",
+      "probability": 0.91274
+    },
+    {
+      "start": 66.82,
+      "end": 67.24,
+      "word": " This",
+      "probability": 0.99577
+    },
+    {
+      "start": 67.24,
+      "end": 67.56,
+      "word": " process",
+      "probability": 0.99912
+    },
+    {
+      "start": 67.56,
+      "end": 68.12,
+      "word": " generates",
+      "probability": 0.99897
+    },
+    {
+      "start": 68.12,
+      "end": 68.98,
+      "word": " transgenic",
+      "probability": 0.98785
+    },
+    {
+      "start": 68.98,
+      "end": 69.28,
+      "word": " embryos",
+      "probability": 0.97124
+    },
+    {
+      "start": 69.28,
+      "end": 69.74,
+      "word": " which",
+      "probability": 0.52075
+    },
+    {
+      "start": 69.74,
+      "end": 69.86,
+      "word": " are",
+      "probability": 0.99259
+    },
+    {
+      "start": 69.86,
+      "end": 70.14,
+      "word": " selected",
+      "probability": 0.99905
+    },
+    {
+      "start": 70.14,
+      "end": 70.48,
+      "word": " for",
+      "probability": 0.99693
+    },
+    {
+      "start": 70.48,
+      "end": 70.78,
+      "word": " using",
+      "probability": 0.95683
+    },
+    {
+      "start": 70.78,
+      "end": 71.04,
+      "word": " markers",
+      "probability": 0.99922
+    },
+    {
+      "start": 71.04,
+      "end": 71.44,
+      "word": " such",
+      "probability": 0.96651
+    },
+    {
+      "start": 71.44,
+      "end": 71.7,
+      "word": " as",
+      "probability": 0.99645
+    },
+    {
+      "start": 71.7,
+      "end": 71.8,
+      "word": " a",
+      "probability": 0.97137
+    },
+    {
+      "start": 71.8,
+      "end": 72.04,
+      "word": " roller",
+      "probability": 0.95739
+    },
+    {
+      "start": 72.04,
+      "end": 72.38,
+      "word": " phenotype",
+      "probability": 0.89316
+    },
+    {
+      "start": 72.38,
+      "end": 73.04,
+      "word": " and",
+      "probability": 0.96353
+    },
+    {
+      "start": 73.04,
+      "end": 73.76,
+      "word": " hygromycin",
+      "probability": 0.73152
+    },
+    {
+      "start": 73.76,
+      "end": 74.02,
+      "word": " resistance.",
+      "probability": 0.9902
+    },
+    {
+      "start": 74.9,
+      "end": 75.64,
+      "word": " Once",
+      "probability": 0.49955
+    },
+    {
+      "start": 75.64,
+      "end": 75.8,
+      "word": " these",
+      "probability": 0.94126
+    },
+    {
+      "start": 75.8,
+      "end": 76.0,
+      "word": " embryos",
+      "probability": 0.99551
+    },
+    {
+      "start": 76.0,
+      "end": 76.54,
+      "word": " develop,",
+      "probability": 0.99316
+    },
+    {
+      "start": 76.94,
+      "end": 77.1,
+      "word": " we",
+      "probability": 0.9979
+    },
+    {
+      "start": 77.1,
+      "end": 77.22,
+      "word": " can",
+      "probability": 0.99815
+    },
+    {
+      "start": 77.22,
+      "end": 77.66,
+      "word": " visualize",
+      "probability": 0.96566
+    },
+    {
+      "start": 77.66,
+      "end": 77.98,
+      "word": " the",
+      "probability": 0.99798
+    },
+    {
+      "start": 77.98,
+      "end": 78.28,
+      "word": " localized",
+      "probability": 0.96951
+    },
+    {
+      "start": 78.28,
+      "end": 78.88,
+      "word": " expression",
+      "probability": 0.99272
+    },
+    {
+      "start": 78.88,
+      "end": 79.24,
+      "word": " of",
+      "probability": 0.99826
+    },
+    {
+      "start": 79.24,
+      "end": 79.34,
+      "word": " our",
+      "probability": 0.99459
+    },
+    {
+      "start": 79.34,
+      "end": 79.74,
+      "word": " protein",
+      "probability": 0.99435
+    },
+    {
+      "start": 79.74,
+      "end": 80.16,
+      "word": " using",
+      "probability": 0.97042
+    },
+    {
+      "start": 80.16,
+      "end": 80.4,
+      "word": " fluorescent",
+      "probability": 0.98435
+    },
+    {
+      "start": 80.4,
+      "end": 81.32,
+      "word": " microscopy.",
+      "probability": 0.99771
+    },
+    {
+      "start": 82.2,
+      "end": 82.58,
+      "word": " In",
+      "probability": 0.9918
+    },
+    {
+      "start": 82.58,
+      "end": 82.68,
+      "word": " the",
+      "probability": 0.98437
+    },
+    {
+      "start": 82.68,
+      "end": 83.32,
+      "word": " Serenidgenic",
+      "probability": 0.55563
+    },
+    {
+      "start": 83.32,
+      "end": 83.62,
+      "word": " lab,",
+      "probability": 0.75593
+    },
+    {
+      "start": 83.82,
+      "end": 84.04,
+      "word": " I",
+      "probability": 0.99905
+    },
+    {
+      "start": 84.04,
+      "end": 84.14,
+      "word": " am",
+      "probability": 0.89293
+    },
+    {
+      "start": 84.14,
+      "end": 84.34,
+      "word": " using",
+      "probability": 0.99946
+    },
+    {
+      "start": 84.34,
+      "end": 84.54,
+      "word": " this",
+      "probability": 0.99793
+    },
+    {
+      "start": 84.54,
+      "end": 84.84,
+      "word": " process",
+      "probability": 0.99467
+    },
+    {
+      "start": 84.84,
+      "end": 85.16,
+      "word": " to",
+      "probability": 0.99869
+    },
+    {
+      "start": 85.16,
+      "end": 85.84,
+      "word": " endogenously",
+      "probability": 0.89673
+    },
+    {
+      "start": 85.84,
+      "end": 86.2,
+      "word": " tag",
+      "probability": 0.92396
+    },
+    {
+      "start": 86.2,
+      "end": 86.42,
+      "word": " the",
+      "probability": 0.98085
+    },
+    {
+      "start": 86.42,
+      "end": 87.08,
+      "word": " MCA1",
+      "probability": 0.90541
+    },
+    {
+      "start": 87.08,
+      "end": 87.28,
+      "word": " gene,",
+      "probability": 0.99821
+    },
+    {
+      "start": 88.06,
+      "end": 88.12,
+      "word": " which",
+      "probability": 0.9989
+    },
+    {
+      "start": 88.12,
+      "end": 88.44,
+      "word": " encodes",
+      "probability": 0.97527
+    },
+    {
+      "start": 88.44,
+      "end": 88.62,
+      "word": " a",
+      "probability": 0.939
+    },
+    {
+      "start": 88.62,
+      "end": 88.9,
+      "word": " calcium",
+      "probability": 0.92834
+    },
+    {
+      "start": 88.9,
+      "end": 89.86,
+      "word": " ACPase",
+      "probability": 0.63801
+    },
+    {
+      "start": 89.86,
+      "end": 90.26,
+      "word": " essential",
+      "probability": 0.96697
+    },
+    {
+      "start": 90.26,
+      "end": 90.7,
+      "word": " for",
+      "probability": 0.99328
+    },
+    {
+      "start": 90.7,
+      "end": 91.04,
+      "word": " maintaining",
+      "probability": 0.99834
+    },
+    {
+      "start": 91.04,
+      "end": 91.44,
+      "word": " calcium",
+      "probability": 0.98578
+    },
+    {
+      "start": 91.44,
+      "end": 92.68,
+      "word": " ionomeostasis",
+      "probability": 0.75848
+    },
+    {
+      "start": 92.68,
+      "end": 93.48,
+      "word": " and",
+      "probability": 0.88251
+    },
+    {
+      "start": 93.48,
+      "end": 93.88,
+      "word": " activating",
+      "probability": 0.99694
+    },
+    {
+      "start": 93.88,
+      "end": 94.26,
+      "word": " cellular",
+      "probability": 0.99256
+    },
+    {
+      "start": 94.26,
+      "end": 94.72,
+      "word": " secretion.",
+      "probability": 0.99027
+    },
+    {
+      "start": 95.54,
+      "end": 96.18,
+      "word": " This",
+      "probability": 0.99684
+    },
+    {
+      "start": 96.18,
+      "end": 96.7,
+      "word": " transgenic",
+      "probability": 0.9488
+    },
+    {
+      "start": 96.7,
+      "end": 96.96,
+      "word": " worm",
+      "probability": 0.95315
+    },
+    {
+      "start": 96.96,
+      "end": 97.22,
+      "word": " line",
+      "probability": 0.8443
+    },
+    {
+      "start": 97.22,
+      "end": 97.44,
+      "word": " will",
+      "probability": 0.99774
+    },
+    {
+      "start": 97.44,
+      "end": 97.6,
+      "word": " help",
+      "probability": 0.99894
+    },
+    {
+      "start": 97.6,
+      "end": 97.76,
+      "word": " us",
+      "probability": 0.99829
+    },
+    {
+      "start": 97.76,
+      "end": 98.06,
+      "word": " understand",
+      "probability": 0.99596
+    },
+    {
+      "start": 98.06,
+      "end": 98.52,
+      "word": " how",
+      "probability": 0.99611
+    },
+    {
+      "start": 98.52,
+      "end": 99.26,
+      "word": " MCA1",
+      "probability": 0.99555
+    },
+    {
+      "start": 99.26,
+      "end": 99.68,
+      "word": " regulates",
+      "probability": 0.99446
+    },
+    {
+      "start": 99.68,
+      "end": 100.22,
+      "word": " organism",
+      "probability": 0.99752
+    },
+    {
+      "start": 100.22,
+      "end": 100.64,
+      "word": "-wide",
+      "probability": 0.97017
+    },
+    {
+      "start": 100.64,
+      "end": 100.84,
+      "word": " growth",
+      "probability": 0.99391
+    },
+    {
+      "start": 100.84,
+      "end": 101.36,
+      "word": " coordination",
+      "probability": 0.99464
+    },
+    {
+      "start": 101.36,
+      "end": 101.92,
+      "word": " under",
+      "probability": 0.99665
+    },
+    {
+      "start": 101.92,
+      "end": 102.24,
+      "word": " stress.",
+      "probability": 0.98155
+    },
+    {
+      "start": 102.24,
+      "end": 102.46,
+      "word": " Yes.",
+      "probability": 0.10016
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.24,
+      "end": 5.58,
+      "text": " This is a worm, and these are worms that have been genetically edited to glow."
+    },
+    {
+      "start": 6.42,
+      "end": 7.86,
+      "text": " How is this possible, you ask?"
+    },
+    {
+      "start": 8.54,
+      "end": 10.3,
+      "text": " Through CRISPR-Cas9 gene editing."
+    },
+    {
+      "start": 11.2,
+      "end": 16.6,
+      "text": " CRISPR-Cas9 is a powerful genome editing tool that allows precise modifications to DNA."
+    },
+    {
+      "start": 17.64,
+      "end": 21.02,
+      "text": " Think of it as molecular scissors guided by a GPS system,"
+    },
+    {
+      "start": 21.34,
+      "end": 24.16,
+      "text": " enabling targeted cuts at specific genetic locations."
+    },
+    {
+      "start": 25.14,
+      "end": 31.22,
+      "text": " C. elegans is an excellent model organism due to its well-characterized genome and ease of genetic engineering."
+    },
+    {
+      "start": 32.54,
+      "end": 35.88,
+      "text": " We can use CRISPR-Cas9 to add fluorescent markers to genes,"
+    },
+    {
+      "start": 36.28,
+      "end": 41.52,
+      "text": " allowing us to observe protein expression in live worms to help us understand a gene's biological role."
+    },
+    {
+      "start": 42.74,
+      "end": 49.6,
+      "text": " To achieve this, we design a guide RNA that directs the Cas9 enzyme to cut a specific location in the worm's genome."
+    },
+    {
+      "start": 49.6,
+      "end": 57.04,
+      "text": " We also design a homologous repair template containing a fluorescent protein like GFP embedded within the gene sequence."
+    },
+    {
+      "start": 57.78,
+      "end": 65.84,
+      "text": " These two components are injected into the worm's gonad, where the worm's natural repair mechanisms incorporate the modified sequence into its gamete genome."
+    },
+    {
+      "start": 66.82,
+      "end": 74.02,
+      "text": " This process generates transgenic embryos which are selected for using markers such as a roller phenotype and hygromycin resistance."
+    },
+    {
+      "start": 74.9,
+      "end": 81.32,
+      "text": " Once these embryos develop, we can visualize the localized expression of our protein using fluorescent microscopy."
+    },
+    {
+      "start": 82.2,
+      "end": 87.28,
+      "text": " In the Serenidgenic lab, I am using this process to endogenously tag the MCA1 gene,"
+    },
+    {
+      "start": 88.06,
+      "end": 94.72,
+      "text": " which encodes a calcium ACPase essential for maintaining calcium ionomeostasis and activating cellular secretion."
+    },
+    {
+      "start": 95.54,
+      "end": 102.24,
+      "text": " This transgenic worm line will help us understand how MCA1 regulates organism-wide growth coordination under stress."
+    },
+    {
+      "start": 102.24,
+      "end": 102.46,
+      "text": " Yes."
+    }
+  ],
+  "created_at": "2026-12-07T13:25:41.450024+08:00"
+}

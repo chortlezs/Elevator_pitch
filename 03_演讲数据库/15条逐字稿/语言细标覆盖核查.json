@@ -1,0 +1,698 @@
+{
+  "scope": "逐条阅读全部525段。时间为原字幕覆盖范围，末端截至可播放时长；字符偏移仅用于原文定位。研究者按交流功能选取短语，标签存在不等于阶段有效。",
+  "offsets": "从原始 segments[].text 计数，首尾偏移均为0基，左闭右开；跨段在 quote 中以一个空格连接。cueId 从001计；firstSegment 从0计。",
+  "videos": {
+    "A01": {
+      "cueCount": 33,
+      "codedCues": 28,
+      "annotationCount": 17,
+      "counts": {
+        "Hook": 7,
+        "Line": 4,
+        "Sinker": 6
+      },
+      "unmarkedCues": [
+        {
+          "cueId": "A01:001",
+          "segmentIndex": 0,
+          "text": "[ MUSIC ]",
+          "reason": "音乐提示"
+        },
+        {
+          "cueId": "A01:006",
+          "segmentIndex": 5,
+          "text": "Here's the scary part.",
+          "reason": "过渡提示，引出后文后果"
+        },
+        {
+          "cueId": "A01:011",
+          "segmentIndex": 10,
+          "text": "How many of us use smartphones?",
+          "reason": "举手式设问，未提出项目机会或邀请后续对话"
+        },
+        {
+          "cueId": "A01:016",
+          "segmentIndex": 15,
+          "text": "Now this is where my research\nmakes a difference.",
+          "reason": "转入结果的提示语，缺少具体价值陈述"
+        },
+        {
+          "cueId": "A01:033",
+          "segmentIndex": 32,
+          "text": "Thank you.",
+          "reason": "致谢"
+        }
+      ],
+      "withinCueRemainder": "带标注的字幕可能只选中半句。其余用于衔接、引语限定或包含相邻语义时不自动赋予同一标签。"
+    },
+    "A05": {
+      "cueCount": 28,
+      "codedCues": 27,
+      "annotationCount": 12,
+      "counts": {
+        "Intro": 2,
+        "Hook": 3,
+        "Line": 4,
+        "Sinker": 3
+      },
+      "unmarkedCues": [
+        {
+          "cueId": "A05:004",
+          "segmentIndex": 3,
+          "text": "interested in this project after an",
+          "reason": "缘起叙述的连接成分；具体对除草剂的争议已在相邻短语标出"
+        }
+      ],
+      "withinCueRemainder": "带标注的字幕可能只选中半句。其余用于衔接、引语限定或包含相邻语义时不自动赋予同一标签。"
+    },
+    "A51": {
+      "cueCount": 33,
+      "codedCues": 30,
+      "annotationCount": 13,
+      "counts": {
+        "Intro": 1,
+        "Hook": 1,
+        "Line": 6,
+        "Sinker": 5
+      },
+      "unmarkedCues": [
+        {
+          "cueId": "A51:005",
+          "segmentIndex": 4,
+          "text": "to take this global crisis and recycle",
+          "reason": "概括性可持续愿望，后续具体材料转化已经标出"
+        },
+        {
+          "cueId": "A51:006",
+          "segmentIndex": 5,
+          "text": "it into a sustainable solution,",
+          "reason": "概括性可持续愿望，后续具体材料转化已经标出"
+        },
+        {
+          "cueId": "A51:024",
+          "segmentIndex": 23,
+          "text": "[music]",
+          "reason": "音乐提示"
+        }
+      ],
+      "withinCueRemainder": "带标注的字幕可能只选中半句。其余用于衔接、引语限定或包含相邻语义时不自动赋予同一标签。"
+    },
+    "A54": {
+      "cueCount": 43,
+      "codedCues": 39,
+      "annotationCount": 9,
+      "counts": {
+        "Intro": 1,
+        "Hook": 5,
+        "Sinker": 2,
+        "Line": 1
+      },
+      "unmarkedCues": [
+        {
+          "cueId": "A54:023",
+          "segmentIndex": 22,
+          "text": "strides since then we are constantly",
+          "reason": "关于持续学习的概括性过渡，未给出新的具体问题"
+        },
+        {
+          "cueId": "A54:024",
+          "segmentIndex": 23,
+          "text": "learning new things about out",
+          "reason": "关于持续学习的概括性过渡，未给出新的具体问题"
+        },
+        {
+          "cueId": "A54:025",
+          "segmentIndex": 24,
+          "text": "fundamental processes that govern all",
+          "reason": "关于持续学习的概括性过渡，未给出新的具体问题"
+        },
+        {
+          "cueId": "A54:043",
+          "segmentIndex": 42,
+          "text": "you",
+          "reason": "致谢句尾"
+        }
+      ],
+      "withinCueRemainder": "带标注的字幕可能只选中半句。其余用于衔接、引语限定或包含相邻语义时不自动赋予同一标签。"
+    },
+    "C04": {
+      "cueCount": 45,
+      "codedCues": 39,
+      "annotationCount": 11,
+      "counts": {
+        "Intro": 2,
+        "Ask": 1,
+        "Line": 6,
+        "Sinker": 2
+      },
+      "unmarkedCues": [
+        {
+          "cueId": "C04:013",
+          "segmentIndex": 12,
+          "text": "operated by Lamor and dorati at",
+          "reason": "船舶运营方补充信息，专名识别不稳，未独立编码"
+        },
+        {
+          "cueId": "C04:014",
+          "segmentIndex": 13,
+          "text": "observatory in Columbia University",
+          "reason": "船舶运营方补充信息，专名识别不稳，未独立编码"
+        },
+        {
+          "cueId": "C04:042",
+          "segmentIndex": 41,
+          "text": "thank you so much for watching this",
+          "reason": "致谢"
+        },
+        {
+          "cueId": "C04:043",
+          "segmentIndex": 42,
+          "text": "video and I hope to see you at the",
+          "reason": "希望在博览会见面，但未明确请求回应，保留为可能的弱邀约，未重复计 Ask"
+        },
+        {
+          "cueId": "C04:044",
+          "segmentIndex": 43,
+          "text": "Houston geological society's student",
+          "reason": "希望在博览会见面，但未明确请求回应，保留为可能的弱邀约，未重复计 Ask"
+        },
+        {
+          "cueId": "C04:045",
+          "segmentIndex": 44,
+          "text": "Expo",
+          "reason": "希望在博览会见面，但未明确请求回应，保留为可能的弱邀约，未重复计 Ask"
+        }
+      ],
+      "withinCueRemainder": "带标注的字幕可能只选中半句。其余用于衔接、引语限定或包含相邻语义时不自动赋予同一标签。"
+    },
+    "C21": {
+      "cueCount": 43,
+      "codedCues": 32,
+      "annotationCount": 13,
+      "counts": {
+        "Intro": 6,
+        "Sinker": 3,
+        "Line": 4
+      },
+      "unmarkedCues": [
+        {
+          "cueId": "C21:001",
+          "segmentIndex": 0,
+          "text": "Hey.",
+          "reason": "招呼"
+        },
+        {
+          "cueId": "C21:002",
+          "segmentIndex": 1,
+          "text": "Hey.",
+          "reason": "招呼"
+        },
+        {
+          "cueId": "C21:010",
+          "segmentIndex": 9,
+          "text": "Wow.",
+          "reason": "感叹"
+        },
+        {
+          "cueId": "C21:011",
+          "segmentIndex": 10,
+          "text": "During my four years of education, I had",
+          "reason": "两项实习经历的总引，后续已逐一定位"
+        },
+        {
+          "cueId": "C21:012",
+          "segmentIndex": 11,
+          "text": "opportunity to do two different",
+          "reason": "两项实习经历的总引，后续已逐一定位"
+        },
+        {
+          "cueId": "C21:023",
+          "segmentIndex": 22,
+          "text": "these internships and my education, I",
+          "reason": "由经历转入技能列表；软件名本身没有表明如何使用"
+        },
+        {
+          "cueId": "C21:024",
+          "segmentIndex": 23,
+          "text": "acquired a lot of different skills. The",
+          "reason": "由经历转入技能列表；软件名本身没有表明如何使用"
+        },
+        {
+          "cueId": "C21:025",
+          "segmentIndex": 24,
+          "text": "first one I want to talk about is",
+          "reason": "由经历转入技能列表；软件名本身没有表明如何使用"
+        },
+        {
+          "cueId": "C21:026",
+          "segmentIndex": 25,
+          "text": "Photoshop.",
+          "reason": "由经历转入技能列表；软件名本身没有表明如何使用"
+        },
+        {
+          "cueId": "C21:041",
+          "segmentIndex": 40,
+          "text": "Thank you very much for your time.",
+          "reason": "致谢"
+        },
+        {
+          "cueId": "C21:043",
+          "segmentIndex": 42,
+          "text": "Cut that.",
+          "reason": "剪辑口令"
+        }
+      ],
+      "withinCueRemainder": "带标注的字幕可能只选中半句。其余用于衔接、引语限定或包含相邻语义时不自动赋予同一标签。"
+    },
+    "C27": {
+      "cueCount": 24,
+      "codedCues": 10,
+      "annotationCount": 3,
+      "counts": {
+        "Intro": 1,
+        "Sinker": 1,
+        "Line": 1
+      },
+      "unmarkedCues": [
+        {
+          "cueId": "C27:005",
+          "segmentIndex": 4,
+          "text": "adventurous and spontaneous pretty cool",
+          "reason": "称赞性格的第三方证言与场景描述剪接，功能或主体难以可靠拆分"
+        },
+        {
+          "cueId": "C27:006",
+          "segmentIndex": 5,
+          "text": "day out but he's also very driven and",
+          "reason": "称赞性格的第三方证言与场景描述剪接，功能或主体难以可靠拆分"
+        },
+        {
+          "cueId": "C27:007",
+          "segmentIndex": 6,
+          "text": "very detail oriented it's not a 5 square",
+          "reason": "称赞性格的第三方证言与场景描述剪接，功能或主体难以可靠拆分"
+        },
+        {
+          "cueId": "C27:008",
+          "segmentIndex": 7,
+          "text": "kilometer beautiful island off the",
+          "reason": "地理说明与第三方证言转场，归属不稳"
+        },
+        {
+          "cueId": "C27:009",
+          "segmentIndex": 8,
+          "text": "Northeast Coast of Australia Cody is one",
+          "reason": "地理说明与第三方证言转场，归属不稳"
+        },
+        {
+          "cueId": "C27:010",
+          "segmentIndex": 9,
+          "text": "of the most energetic and passionate",
+          "reason": "第三方赞语与旁白交错，未视为候选人自述能力"
+        },
+        {
+          "cueId": "C27:011",
+          "segmentIndex": 10,
+          "text": "people I know but with a little bit of",
+          "reason": "第三方赞语与旁白交错，未视为候选人自述能力"
+        },
+        {
+          "cueId": "C27:012",
+          "segmentIndex": 11,
+          "text": "creativity Cody serious brings life",
+          "reason": "第三方赞语与旁白交错，未视为候选人自述能力"
+        },
+        {
+          "cueId": "C27:013",
+          "segmentIndex": 12,
+          "text": "everywhere he goes you can go a long way",
+          "reason": "第三方赞语与旁白交错，未视为候选人自述能力"
+        },
+        {
+          "cueId": "C27:020",
+          "segmentIndex": 19,
+          "text": "there cuz there's some uh some iri",
+          "reason": "活动现场对白与自述交剪，部分词识别不稳，暂缓归入职业结构"
+        },
+        {
+          "cueId": "C27:021",
+          "segmentIndex": 20,
+          "text": "jellyfish so I don't we going to steer",
+          "reason": "活动现场对白与自述交剪，部分词识别不稳，暂缓归入职业结构"
+        },
+        {
+          "cueId": "C27:022",
+          "segmentIndex": 21,
+          "text": "clear and I'm willing to go to Great",
+          "reason": "活动现场对白与自述交剪，部分词识别不稳，暂缓归入职业结构"
+        },
+        {
+          "cueId": "C27:023",
+          "segmentIndex": 22,
+          "text": "Lengths I can feel ice happening you",
+          "reason": "活动现场对白与自述交剪，部分词识别不稳，暂缓归入职业结构"
+        },
+        {
+          "cueId": "C27:024",
+          "segmentIndex": 23,
+          "text": "have to see the lion fish sometimes",
+          "reason": "活动现场对白与自述交剪，部分词识别不稳，暂缓归入职业结构"
+        }
+      ],
+      "withinCueRemainder": "带标注的字幕可能只选中半句。其余用于衔接、引语限定或包含相邻语义时不自动赋予同一标签。"
+    },
+    "C34": {
+      "cueCount": 23,
+      "codedCues": 19,
+      "annotationCount": 7,
+      "counts": {
+        "Ask": 3,
+        "Intro": 1,
+        "Line": 2,
+        "Sinker": 1
+      },
+      "unmarkedCues": [
+        {
+          "cueId": "C34:019",
+          "segmentIndex": 18,
+          "text": "most tv shows show people getting voted",
+          "reason": "投票请求前的电视节目类比，主请求另标"
+        },
+        {
+          "cueId": "C34:020",
+          "segmentIndex": 19,
+          "text": "off the island but i want to get voted",
+          "reason": "投票请求前的电视节目类比，主请求另标"
+        },
+        {
+          "cueId": "C34:022",
+          "segmentIndex": 21,
+          "text": "vote for my mom she's sick of me living",
+          "reason": "围绕母亲的投票玩笑，未作为第二个独立请求"
+        },
+        {
+          "cueId": "C34:023",
+          "segmentIndex": 22,
+          "text": "in her basement",
+          "reason": "围绕母亲的投票玩笑，未作为第二个独立请求"
+        }
+      ],
+      "withinCueRemainder": "带标注的字幕可能只选中半句。其余用于衔接、引语限定或包含相邻语义时不自动赋予同一标签。"
+    },
+    "C22": {
+      "cueCount": 36,
+      "codedCues": 28,
+      "annotationCount": 10,
+      "counts": {
+        "Intro": 3,
+        "Line": 3,
+        "Sinker": 2,
+        "Ask": 2
+      },
+      "unmarkedCues": [
+        {
+          "cueId": "C22:001",
+          "segmentIndex": 0,
+          "text": "[Music]",
+          "reason": "音乐提示"
+        },
+        {
+          "cueId": "C22:002",
+          "segmentIndex": 1,
+          "text": "hello there welcome to my channel thank",
+          "reason": "招呼和礼貌用语"
+        },
+        {
+          "cueId": "C22:023",
+          "segmentIndex": 22,
+          "text": "well you as a business owner should",
+          "reason": "引出下一句以经营者为主语的收益陈述"
+        },
+        {
+          "cueId": "C22:032",
+          "segmentIndex": 31,
+          "text": "well thank you so much for watching and",
+          "reason": "感谢、期待和道别，前文已给出明确联系请求"
+        },
+        {
+          "cueId": "C22:033",
+          "segmentIndex": 32,
+          "text": "i'm looking forward to working with you",
+          "reason": "感谢、期待和道别，前文已给出明确联系请求"
+        },
+        {
+          "cueId": "C22:034",
+          "segmentIndex": 33,
+          "text": "have a great day bye",
+          "reason": "感谢、期待和道别，前文已给出明确联系请求"
+        },
+        {
+          "cueId": "C22:035",
+          "segmentIndex": 34,
+          "text": "[Music]",
+          "reason": "音乐及孤立尾词"
+        },
+        {
+          "cueId": "C22:036",
+          "segmentIndex": 35,
+          "text": "you",
+          "reason": "音乐及孤立尾词"
+        }
+      ],
+      "withinCueRemainder": "带标注的字幕可能只选中半句。其余用于衔接、引语限定或包含相邻语义时不自动赋予同一标签。"
+    },
+    "V01": {
+      "cueCount": 45,
+      "codedCues": 39,
+      "annotationCount": 16,
+      "counts": {
+        "Intro": 2,
+        "Sinker": 7,
+        "Hook": 2,
+        "Line": 5
+      },
+      "unmarkedCues": [
+        {
+          "cueId": "V01:016",
+          "segmentIndex": 15,
+          "text": "patentable beauty tool that is easy to",
+          "reason": "产品属性补充，专利状态及易用主张未经验证，机制与收益已分别定位"
+        },
+        {
+          "cueId": "V01:022",
+          "segmentIndex": 21,
+          "text": "and it does all the work for us. It",
+          "reason": "泛称帮忙做完工作，后续有具体收益"
+        },
+        {
+          "cueId": "V01:033",
+          "segmentIndex": 32,
+          "text": "And that's why we're super excited for",
+          "reason": "承接语，目标客群在后续短语"
+        },
+        {
+          "cueId": "V01:043",
+          "segmentIndex": 42,
+          "text": "uh functional prototype and we're just",
+          "reason": "原型阶段的ASR残句，所做动作不明"
+        },
+        {
+          "cueId": "V01:044",
+          "segmentIndex": 43,
+          "text": "getting started. Thank you. Thank you",
+          "reason": "项目起步的泛称和致谢"
+        },
+        {
+          "cueId": "V01:045",
+          "segmentIndex": 44,
+          "text": "for your time and support. Bye.",
+          "reason": "项目起步的泛称和致谢"
+        }
+      ],
+      "withinCueRemainder": "带标注的字幕可能只选中半句。其余用于衔接、引语限定或包含相邻语义时不自动赋予同一标签。"
+    },
+    "V09": {
+      "cueCount": 32,
+      "codedCues": 26,
+      "annotationCount": 11,
+      "counts": {
+        "Intro": 1,
+        "Hook": 5,
+        "Line": 2,
+        "Sinker": 3
+      },
+      "unmarkedCues": [
+        {
+          "cueId": "V09:002",
+          "segmentIndex": 1,
+          "text": "um",
+          "reason": "填充音"
+        },
+        {
+          "cueId": "V09:008",
+          "segmentIndex": 7,
+          "text": "um there's a lot of solutions out there",
+          "reason": "引出已有方案的过渡句"
+        },
+        {
+          "cueId": "V09:009",
+          "segmentIndex": 8,
+          "text": "and one of our main ones that we do as a",
+          "reason": "引出已有方案的过渡句"
+        },
+        {
+          "cueId": "V09:014",
+          "segmentIndex": 13,
+          "text": "do we fix and there have been people",
+          "reason": "铺垫此前方案的尝试，具体限制已逐个标出"
+        },
+        {
+          "cueId": "V09:015",
+          "segmentIndex": 14,
+          "text": "that have come before me and have tried",
+          "reason": "铺垫此前方案的尝试，具体限制已逐个标出"
+        },
+        {
+          "cueId": "V09:016",
+          "segmentIndex": 15,
+          "text": "to solve this problem as well there's",
+          "reason": "铺垫此前方案的尝试，具体限制已逐个标出"
+        }
+      ],
+      "withinCueRemainder": "带标注的字幕可能只选中半句。其余用于衔接、引语限定或包含相邻语义时不自动赋予同一标签。"
+    },
+    "V11": {
+      "cueCount": 63,
+      "codedCues": 55,
+      "annotationCount": 17,
+      "counts": {
+        "Intro": 1,
+        "Sinker": 10,
+        "Hook": 2,
+        "Line": 4
+      },
+      "unmarkedCues": [
+        {
+          "cueId": "V11:012",
+          "segmentIndex": 11,
+          "text": "coffee cup advertising work? Well, we",
+          "reason": "引入商业模式的自问，机制答案另标"
+        },
+        {
+          "cueId": "V11:031",
+          "segmentIndex": 30,
+          "text": "coffee stands? Well,",
+          "reason": "引入小咖啡摊所处市场的铺垫，缺口在下句"
+        },
+        {
+          "cueId": "V11:032",
+          "segmentIndex": 31,
+          "text": "when most people think about coffee",
+          "reason": "引入小咖啡摊所处市场的铺垫，缺口在下句"
+        },
+        {
+          "cueId": "V11:033",
+          "segmentIndex": 32,
+          "text": "stands, they think about Starbucks. But",
+          "reason": "引入小咖啡摊所处市场的铺垫，缺口在下句"
+        },
+        {
+          "cueId": "V11:041",
+          "segmentIndex": 40,
+          "text": "They like these savings so much, ladies",
+          "reason": "引入签约比例的过渡"
+        },
+        {
+          "cueId": "V11:046",
+          "segmentIndex": 45,
+          "text": "momentum have we started for this",
+          "reason": "引入近期业务进展的自问"
+        },
+        {
+          "cueId": "V11:059",
+          "segmentIndex": 58,
+          "text": "started this, ladies and gentlemen. In",
+          "reason": "承接下文首个商业客户的提示语"
+        },
+        {
+          "cueId": "V11:063",
+          "segmentIndex": 62,
+          "text": "Woo!",
+          "reason": "欢呼"
+        }
+      ],
+      "withinCueRemainder": "带标注的字幕可能只选中半句。其余用于衔接、引语限定或包含相邻语义时不自动赋予同一标签。"
+    },
+    "V56": {
+      "cueCount": 26,
+      "codedCues": 24,
+      "annotationCount": 9,
+      "counts": {
+        "Hook": 3,
+        "Line": 2,
+        "Sinker": 3,
+        "Intro": 1
+      },
+      "unmarkedCues": [
+        {
+          "cueId": "V56:025",
+          "segmentIndex": 24,
+          "text": "because it's college simplified thank",
+          "reason": "收尾口号及致谢；具体价值已在前文陈述"
+        },
+        {
+          "cueId": "V56:026",
+          "segmentIndex": 25,
+          "text": "you",
+          "reason": "收尾口号及致谢；具体价值已在前文陈述"
+        }
+      ],
+      "withinCueRemainder": "带标注的字幕可能只选中半句。其余用于衔接、引语限定或包含相邻语义时不自动赋予同一标签。"
+    },
+    "V62": {
+      "cueCount": 19,
+      "codedCues": 19,
+      "annotationCount": 11,
+      "counts": {
+        "Hook": 4,
+        "Line": 4,
+        "Sinker": 2,
+        "Intro": 1
+      },
+      "unmarkedCues": [],
+      "withinCueRemainder": "带标注的字幕可能只选中半句。其余用于衔接、引语限定或包含相邻语义时不自动赋予同一标签。"
+    },
+    "A47": {
+      "cueCount": 32,
+      "codedCues": 29,
+      "annotationCount": 9,
+      "counts": {
+        "Intro": 1,
+        "Hook": 1,
+        "Line": 4,
+        "Sinker": 3
+      },
+      "unmarkedCues": [
+        {
+          "cueId": "A47:008",
+          "segmentIndex": 7,
+          "text": "appropriate for my major as I explore",
+          "reason": "方法适合专业的解释，ASR语序不稳，未单列新功能"
+        },
+        {
+          "cueId": "A47:009",
+          "segmentIndex": 8,
+          "text": "working against anticipated norms and",
+          "reason": "方法适合专业的解释，ASR语序不稳，未单列新功能"
+        },
+        {
+          "cueId": "A47:032",
+          "segmentIndex": 31,
+          "text": "research",
+          "reason": "致谢的句尾"
+        }
+      ],
+      "withinCueRemainder": "带标注的字幕可能只选中半句。其余用于衔接、引语限定或包含相邻语义时不自动赋予同一标签。"
+    }
+  }
+}

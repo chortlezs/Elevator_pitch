@@ -1,0 +1,124 @@
+{
+  "id": "A01",
+  "title": "Upcycling PET plastic waste: A graphenic additive templated approach to synthetic graphite",
+  "doi": "10.1016/j.diamond.2026.113559",
+  "url": "https://doi.org/10.1016/j.diamond.2026.113559",
+  "author": "Shakshi Sekar",
+  "coauthor": "Randy Vander Wal",
+  "talkTitle": "The Missing Link: Plastic Waste to Graphite",
+  "talkUrl": "https://www.youtube.com/watch?v=eahdd3H3Y2A",
+  "sourceUrl": "https://www.mri.psu.edu/news/videos/series/2026-ppg-millennium-cafe-elevator-pitch-winners-playlist/1st-place-winner",
+  "captionSource": "数据集 A01 · YouTube 英文人工字幕，合并相邻字幕至句末，保留原字幕措辞。",
+  "relationship": "讲者为论文第一作者。演讲介绍废塑料制石墨的研究方向；论文具体研究 PET 和石墨烯类添加剂。",
+  "rows": [
+    {
+      "text": "160 million tons.",
+      "start": 5.635,
+      "end": 8.0
+    },
+    {
+      "text": "That is how much single use plastics we discard every year.",
+      "start": 8.174,
+      "end": 11.461
+    },
+    {
+      "text": "Out of which only 12% gets recycled.",
+      "start": 11.494,
+      "end": 14.497
+    },
+    {
+      "text": "A staggering 75% reaches the landfills and the oceans.",
+      "start": 14.581,
+      "end": 18.902
+    },
+    {
+      "text": "Here's the scary part.",
+      "start": 18.985,
+      "end": 20.22
+    },
+    {
+      "text": "These plastics come back to us in the form of microplastics and infiltrate our food chain.",
+      "start": 20.22,
+      "end": 25.975
+    },
+    {
+      "text": "What if these plastics can be used to form another critical to solve another critical mineral challenge?",
+      "start": 25.975,
+      "end": 32.749
+    },
+    {
+      "text": "How many of us use smartphones?",
+      "start": 32.749,
+      "end": 34.701
+    },
+    {
+      "text": "Lithium ion batteries powering everyday gadgets from smartphones and laptops to clean energy alternatives like electric vehicles heavily depend on graphite.",
+      "start": 34.701,
+      "end": 43.376
+    },
+    {
+      "text": "The United States currently has no active domestic graphite mines, forcing us to rely entirely on imports, making us the world's largest importer.",
+      "start": 43.426,
+      "end": 52.469
+    },
+    {
+      "text": "Now this is where my research makes a difference.",
+      "start": 52.502,
+      "end": 56.139
+    },
+    {
+      "text": "I upcycle waste plastics into graphite using graphene additives for lithium ion batteries.",
+      "start": 56.189,
+      "end": 63.379
+    },
+    {
+      "text": "I mix my waste plastics with the graphene additives and heat them all together.",
+      "start": 63.379,
+      "end": 67.951
+    },
+    {
+      "text": "The graphene additives present help guide the carbon atoms from the base plastic to form perfect flat sheets that can be stacked on top of one another.",
+      "start": 67.984,
+      "end": 78.111
+    },
+    {
+      "text": "This structure is what makes graphite valuable for batteries.",
+      "start": 78.144,
+      "end": 82.348
+    },
+    {
+      "text": "Unlike other synthetic graphite production processes that use metal catalysts like iron and nickel, my process uses graphene additives that are structurally similar to the final product, graphite itself, so no expensive downstream purification steps needed.",
+      "start": 82.382,
+      "end": 97.58
+    },
+    {
+      "text": "On the other hand, traditional synthetic graphite starts with petroleum coke, which cost $700 per metric ton, whereas my starting material weighs.",
+      "start": 97.781,
+      "end": 106.055
+    },
+    {
+      "text": "Plastic costs nothing.",
+      "start": 106.089,
+      "end": 107.824
+    },
+    {
+      "text": "This isn't just recycling, but upcycling at its finest.",
+      "start": 107.824,
+      "end": 112.22800000000001
+    },
+    {
+      "text": "The next time you eat or drink from a plastic container, remember it's a battery waiting to be built.",
+      "start": 112.428,
+      "end": 118.785
+    },
+    {
+      "text": "Thank you.",
+      "start": 118.818,
+      "end": 119.686
+    }
+  ],
+  "preprintUrl": "https://doi.org/10.2139/ssrn.6168514",
+  "repositoryUrl": "https://par.nsf.gov/biblio/10695141",
+  "pdfAvailability": "NSF 公共存档标注全文将于 2027-04-01 开放。",
+  "posterUrl": "https://www.eme.psu.edu/sites/eme/files/documents/Poster%20Contest%202025/Shakshi_Sekar_Poster.pdf"
+}

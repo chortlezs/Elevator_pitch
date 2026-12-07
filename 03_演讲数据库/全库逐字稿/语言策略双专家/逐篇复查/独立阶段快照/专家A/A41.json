@@ -1,0 +1,39 @@
+{
+  "id": "A41",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "but how",
+      "occurrence": 0,
+      "reason": "用简短设问衔接发现过程。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "the Alvin a Cree deep sea research submersible",
+      "occurrence": 0,
+      "reason": "用同位描述解释Alvin，Cree疑crewed错识。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "now I'll show you the behind",
+      "occurrence": 0,
+      "reason": "you直接指向观看实验过程的听众，字幕不完整。",
+      "uncertain": true
+    }
+  ],
+  "notes": "I have an important mission for you等属视频内角色交流，不作为当前讲者对听众资源；字幕缺漏较多。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "删除附带评论：该短语引出实验工作场景，本身可能推进方法展示，且角色/字幕缺失，不能仅因口语化当旁语。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

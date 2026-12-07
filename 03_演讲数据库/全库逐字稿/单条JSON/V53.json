@@ -1,0 +1,73 @@
+{
+  "status": "本地自动转写，待人工逐字校听",
+  "source": "公开可访问音轨 / faster-whisper small 本地转写 · https://www.youtube.com/watch?v=-IMtjYdxjmQ",
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.94,
+      "end": 14.43,
+      "text": "I am Isaac Kedou from Ghana, a medical practitioner, CEO of Metabindle Health Center, Shalom Naturals"
+    },
+    {
+      "start": 14.43,
+      "end": 17.27,
+      "text": "and Adunaymar.com."
+    },
+    {
+      "start": 17.27,
+      "end": 20.63,
+      "text": "Micronutrient deficiency and malnutrition in general is a major challenge around the"
+    },
+    {
+      "start": 20.63,
+      "end": 27.75,
+      "text": "globe, but Africa being the most affected, which Ghana, my country, is not an exception."
+    },
+    {
+      "start": 27.75,
+      "end": 33.63,
+      "text": "With the current stage of COVID-19 research by Veliangiri and others, 2020 shows that"
+    },
+    {
+      "start": 33.63,
+      "end": 40.11,
+      "text": "Many people who had serious forms of COVID-19 were related to poor immunity, which is also linked"
+    },
+    {
+      "start": 40.11,
+      "end": 47.47,
+      "text": "with micronutrient deficiency. I therefore called or proposed to health authorities in Ghana and"
+    },
+    {
+      "start": 47.47,
+      "end": 54.27,
+      "text": "other places needed, pharmacy shops, grocery stores, natural health stores, and clinical"
+    },
+    {
+      "start": 54.27,
+      "end": 60.51,
+      "text": "dieticians to embrace the idea of the Obasema concept and enriching food or fortifying them"
+    },
+    {
+      "start": 60.51,
+      "end": 66.11,
+      "text": "with the needed micronutrients in curbing this immune system disorders and helping fight COVID-19."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=-IMtjYdxjmQ",
+  "caption_type": "本地ASR",
+  "review_status": "未逐字校听；不得当作已校对字幕",
+  "timing": "模型句段时间（非词级；未经强制对齐）",
+  "retrieved_at": "2026-12-07T11:53:56.881950+08:00",
+  "video_metadata": {
+    "title": "Elevator Pitch Contest | Pandemic-Proof Innovations | Metabaino | Issac Adu",
+    "author": "Sight and Life",
+    "duration": 70,
+    "id": "-IMtjYdxjmQ"
+  },
+  "transcription_scope": {
+    "start": 0,
+    "end": 69.7991875,
+    "description": "完整公开视频音轨"
+  }
+}

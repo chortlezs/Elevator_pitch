@@ -1,0 +1,48 @@
+{
+  "id": "A36",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you guys know how it is like mental health isn't a thing for us",
+      "occurrence": 0,
+      "reason": "you guys直接面向观众；片段身份需核。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "诉诸共享知识",
+      "quote": "you guys know how it is like mental health isn't a thing for us",
+      "occurrence": 0,
+      "reason": "know how诉诸群体共同经验；若为引入片段需区分说话者。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "SP spqr or suicide Behavior questionnaire",
+      "occurrence": 0,
+      "reason": "缩写与量表名互释，原字幕疑错。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "that means that colleges need to rethink how they approach mental health support",
+      "occurrence": 0,
+      "reason": "把组间风险差异转述为支持策略意义。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "if we keep grouping all Asian subgroups together we'll keep missing critical differences",
+      "occurrence": 0,
+      "reason": "we可能对包括听众的研究与教育共同体发言。",
+      "uncertain": true
+    }
+  ],
+  "notes": "开头Dr Ryan问题属于引用角色，未算当前参与提问；明确团队研究we排除。"
+}

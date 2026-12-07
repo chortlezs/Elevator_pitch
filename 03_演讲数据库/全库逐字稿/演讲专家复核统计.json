@@ -1,0 +1,19 @@
+{
+  "reviewed_videos": 117,
+  "reviewed_annotations": 701,
+  "videos_with_changes": 57,
+  "changes": 82,
+  "actions": {
+    "remove": 51,
+    "relabel": 15,
+    "revise": 15,
+    "add": 1
+  },
+  "explanations": 335,
+  "unexplained_ranges": 0,
+  "method": {
+    "role": "演讲内容专家AI",
+    "method": "独立于初标的演讲内容专家AI角色逐条阅读全文并看初标，属非盲文本复核；中途限流由同角色agent接续。主agent补衔接/标点解释并核对口径。未回听原声或回看视频，不是人类专家评定，不计算评定者间信度。",
+    "scope": "117条/701处语言初标全部复核；专家agent顺序分批接续判读，主agent做范围和口径交叉核验。"
+  }
+}

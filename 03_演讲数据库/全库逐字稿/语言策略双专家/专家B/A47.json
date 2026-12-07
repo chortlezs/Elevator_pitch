@@ -1,0 +1,16 @@
+{
+  "id": "A47",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "thank you for considering my research",
+      "occurrence": 0,
+      "reason": "you指观看者。",
+      "uncertain": false
+    }
+  ],
+  "notes": "likethis为对本研究的回指，不是举例提示；全文方法直述。"
+}

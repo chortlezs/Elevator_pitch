@@ -1,0 +1,1927 @@
+{
+  "video_id": "C26",
+  "audio_sha256": "58f2233d94c3727543847289222bca72a221c0d6a45c0ae8b206bdcf1d6fb616",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.44,
+      "word": " Hi,",
+      "probability": 0.93559
+    },
+    {
+      "start": 0.98,
+      "end": 1.22,
+      "word": " I",
+      "probability": 0.97353
+    },
+    {
+      "start": 1.22,
+      "end": 1.42,
+      "word": " am",
+      "probability": 0.76086
+    },
+    {
+      "start": 1.42,
+      "end": 1.76,
+      "word": " Shafira",
+      "probability": 0.75374
+    },
+    {
+      "start": 1.76,
+      "end": 2.12,
+      "word": " Atasha.",
+      "probability": 0.66849
+    },
+    {
+      "start": 2.84,
+      "end": 3.12,
+      "word": " This",
+      "probability": 0.9748
+    },
+    {
+      "start": 3.12,
+      "end": 3.36,
+      "word": " is",
+      "probability": 0.99385
+    },
+    {
+      "start": 3.36,
+      "end": 3.64,
+      "word": " my",
+      "probability": 0.99139
+    },
+    {
+      "start": 3.64,
+      "end": 4.16,
+      "word": " video",
+      "probability": 0.66974
+    },
+    {
+      "start": 4.16,
+      "end": 4.62,
+      "word": " resume.",
+      "probability": 0.99901
+    },
+    {
+      "start": 19.3,
+      "end": 19.64,
+      "word": " Greetings",
+      "probability": 0.7996
+    },
+    {
+      "start": 19.64,
+      "end": 19.96,
+      "word": " future",
+      "probability": 0.66857
+    },
+    {
+      "start": 19.96,
+      "end": 20.4,
+      "word": " employer.",
+      "probability": 0.49029
+    },
+    {
+      "start": 20.98,
+      "end": 21.14,
+      "word": " My",
+      "probability": 0.94791
+    },
+    {
+      "start": 21.14,
+      "end": 21.4,
+      "word": " name",
+      "probability": 0.99066
+    },
+    {
+      "start": 21.4,
+      "end": 21.62,
+      "word": " is",
+      "probability": 0.99281
+    },
+    {
+      "start": 21.62,
+      "end": 22.04,
+      "word": " Shafira",
+      "probability": 0.98207
+    },
+    {
+      "start": 22.04,
+      "end": 22.6,
+      "word": " Atasha",
+      "probability": 0.9894
+    },
+    {
+      "start": 22.6,
+      "end": 23.02,
+      "word": " with",
+      "probability": 0.59402
+    },
+    {
+      "start": 23.02,
+      "end": 23.16,
+      "word": " the",
+      "probability": 0.29647
+    },
+    {
+      "start": 23.16,
+      "end": 23.36,
+      "word": " Samsung",
+      "probability": 0.29591
+    },
+    {
+      "start": 23.36,
+      "end": 23.84,
+      "word": " Amé.",
+      "probability": 0.26821
+    },
+    {
+      "start": 24.38,
+      "end": 24.52,
+      "word": " I'm",
+      "probability": 0.78275
+    },
+    {
+      "start": 24.52,
+      "end": 24.68,
+      "word": " 23",
+      "probability": 0.24874
+    },
+    {
+      "start": 24.68,
+      "end": 25.1,
+      "word": " years",
+      "probability": 0.95663
+    },
+    {
+      "start": 25.1,
+      "end": 25.44,
+      "word": " old",
+      "probability": 0.97908
+    },
+    {
+      "start": 25.44,
+      "end": 25.88,
+      "word": " and",
+      "probability": 0.70606
+    },
+    {
+      "start": 25.88,
+      "end": 26.16,
+      "word": " currently",
+      "probability": 0.99396
+    },
+    {
+      "start": 26.16,
+      "end": 26.9,
+      "word": " I'm",
+      "probability": 0.83091
+    },
+    {
+      "start": 26.9,
+      "end": 27.0,
+      "word": " in",
+      "probability": 0.99268
+    },
+    {
+      "start": 27.0,
+      "end": 27.12,
+      "word": " my",
+      "probability": 0.99631
+    },
+    {
+      "start": 27.12,
+      "end": 27.28,
+      "word": " final",
+      "probability": 0.94362
+    },
+    {
+      "start": 27.28,
+      "end": 27.9,
+      "word": " semester",
+      "probability": 0.99563
+    },
+    {
+      "start": 27.9,
+      "end": 28.72,
+      "word": " doing",
+      "probability": 0.86929
+    },
+    {
+      "start": 28.72,
+      "end": 29.12,
+      "word": " my",
+      "probability": 0.97579
+    },
+    {
+      "start": 29.12,
+      "end": 29.46,
+      "word": " degree",
+      "probability": 0.99595
+    },
+    {
+      "start": 29.46,
+      "end": 29.74,
+      "word": " in",
+      "probability": 0.99769
+    },
+    {
+      "start": 29.74,
+      "end": 30.16,
+      "word": " electrical",
+      "probability": 0.62568
+    },
+    {
+      "start": 30.16,
+      "end": 30.72,
+      "word": " engineering",
+      "probability": 0.99892
+    },
+    {
+      "start": 30.72,
+      "end": 31.26,
+      "word": " at",
+      "probability": 0.91802
+    },
+    {
+      "start": 31.26,
+      "end": 31.82,
+      "word": " university,",
+      "probability": 0.52298
+    },
+    {
+      "start": 32.52,
+      "end": 32.86,
+      "word": " and",
+      "probability": 0.32172
+    },
+    {
+      "start": 32.86,
+      "end": 33.2,
+      "word": " major",
+      "probability": 0.77236
+    },
+    {
+      "start": 33.2,
+      "end": 33.8,
+      "word": " beauty",
+      "probability": 0.16103
+    },
+    {
+      "start": 33.8,
+      "end": 34.1,
+      "word": " and",
+      "probability": 0.9049
+    },
+    {
+      "start": 34.1,
+      "end": 34.54,
+      "word": " scudine.",
+      "probability": 0.45376
+    },
+    {
+      "start": 35.18,
+      "end": 35.42,
+      "word": " If",
+      "probability": 0.97399
+    },
+    {
+      "start": 35.42,
+      "end": 35.58,
+      "word": " I",
+      "probability": 0.98854
+    },
+    {
+      "start": 35.58,
+      "end": 35.74,
+      "word": " had",
+      "probability": 0.96667
+    },
+    {
+      "start": 35.74,
+      "end": 35.92,
+      "word": " to",
+      "probability": 0.9974
+    },
+    {
+      "start": 35.92,
+      "end": 36.16,
+      "word": " describe",
+      "probability": 0.99668
+    },
+    {
+      "start": 36.16,
+      "end": 36.62,
+      "word": " myself",
+      "probability": 0.99946
+    },
+    {
+      "start": 36.62,
+      "end": 36.86,
+      "word": " in",
+      "probability": 0.98232
+    },
+    {
+      "start": 36.86,
+      "end": 37.06,
+      "word": " three",
+      "probability": 0.43038
+    },
+    {
+      "start": 37.06,
+      "end": 37.4,
+      "word": " words,",
+      "probability": 0.96329
+    },
+    {
+      "start": 37.94,
+      "end": 38.16,
+      "word": " it'd",
+      "probability": 0.75687
+    },
+    {
+      "start": 38.16,
+      "end": 38.3,
+      "word": " be",
+      "probability": 0.99808
+    },
+    {
+      "start": 38.3,
+      "end": 38.92,
+      "word": " creative,",
+      "probability": 0.96314
+    },
+    {
+      "start": 39.84,
+      "end": 39.86,
+      "word": " personal",
+      "probability": 0.1503
+    },
+    {
+      "start": 39.86,
+      "end": 40.84,
+      "word": " and",
+      "probability": 0.78271
+    },
+    {
+      "start": 40.84,
+      "end": 41.18,
+      "word": " versatile.",
+      "probability": 0.99207
+    },
+    {
+      "start": 41.18,
+      "end": 42.34,
+      "word": " I've",
+      "probability": 0.57746
+    },
+    {
+      "start": 42.34,
+      "end": 42.44,
+      "word": " done",
+      "probability": 0.40002
+    },
+    {
+      "start": 42.44,
+      "end": 42.72,
+      "word": " so",
+      "probability": 0.98085
+    },
+    {
+      "start": 42.72,
+      "end": 42.94,
+      "word": " many",
+      "probability": 0.99473
+    },
+    {
+      "start": 42.94,
+      "end": 43.26,
+      "word": " programs",
+      "probability": 0.75477
+    },
+    {
+      "start": 43.26,
+      "end": 43.9,
+      "word": " from",
+      "probability": 0.96497
+    },
+    {
+      "start": 43.9,
+      "end": 44.36,
+      "word": " sports,",
+      "probability": 0.52132
+    },
+    {
+      "start": 44.94,
+      "end": 45.32,
+      "word": " volunteering,",
+      "probability": 0.98389
+    },
+    {
+      "start": 46.0,
+      "end": 46.34,
+      "word": " professional",
+      "probability": 0.9709
+    },
+    {
+      "start": 46.34,
+      "end": 46.78,
+      "word": " course,",
+      "probability": 0.54424
+    },
+    {
+      "start": 47.22,
+      "end": 47.44,
+      "word": " multi",
+      "probability": 0.40926
+    },
+    {
+      "start": 47.44,
+      "end": 47.72,
+      "word": "-media,",
+      "probability": 0.93119
+    },
+    {
+      "start": 48.34,
+      "end": 48.46,
+      "word": " even",
+      "probability": 0.97817
+    },
+    {
+      "start": 48.46,
+      "end": 48.66,
+      "word": " a",
+      "probability": 0.98084
+    },
+    {
+      "start": 48.66,
+      "end": 48.98,
+      "word": " technical",
+      "probability": 0.98819
+    },
+    {
+      "start": 48.98,
+      "end": 49.52,
+      "word": " professional",
+      "probability": 0.97713
+    },
+    {
+      "start": 49.52,
+      "end": 50.32,
+      "word": " organization",
+      "probability": 0.86954
+    },
+    {
+      "start": 50.32,
+      "end": 51.16,
+      "word": " and",
+      "probability": 0.51998
+    },
+    {
+      "start": 51.16,
+      "end": 51.32,
+      "word": " many",
+      "probability": 0.97623
+    },
+    {
+      "start": 51.32,
+      "end": 51.66,
+      "word": " more.",
+      "probability": 0.99717
+    },
+    {
+      "start": 52.84,
+      "end": 53.5,
+      "word": " Even",
+      "probability": 0.91022
+    },
+    {
+      "start": 53.5,
+      "end": 53.7,
+      "word": " though",
+      "probability": 0.9819
+    },
+    {
+      "start": 53.7,
+      "end": 53.86,
+      "word": " I'm",
+      "probability": 0.90352
+    },
+    {
+      "start": 53.86,
+      "end": 53.96,
+      "word": " in",
+      "probability": 0.97409
+    },
+    {
+      "start": 53.96,
+      "end": 54.16,
+      "word": " my",
+      "probability": 0.98657
+    },
+    {
+      "start": 54.16,
+      "end": 54.36,
+      "word": " early",
+      "probability": 0.99577
+    },
+    {
+      "start": 54.36,
+      "end": 55.02,
+      "word": " 20s,",
+      "probability": 0.56821
+    },
+    {
+      "start": 55.22,
+      "end": 55.34,
+      "word": " I",
+      "probability": 0.99654
+    },
+    {
+      "start": 55.34,
+      "end": 55.62,
+      "word": " have",
+      "probability": 0.96129
+    },
+    {
+      "start": 55.62,
+      "end": 55.96,
+      "word": " few",
+      "probability": 0.97343
+    },
+    {
+      "start": 55.96,
+      "end": 56.36,
+      "word": " working",
+      "probability": 0.99432
+    },
+    {
+      "start": 56.36,
+      "end": 56.66,
+      "word": " experiences",
+      "probability": 0.96157
+    },
+    {
+      "start": 56.66,
+      "end": 57.48,
+      "word": " that",
+      "probability": 0.99163
+    },
+    {
+      "start": 57.48,
+      "end": 57.76,
+      "word": " help",
+      "probability": 0.73185
+    },
+    {
+      "start": 57.76,
+      "end": 58.04,
+      "word": " me",
+      "probability": 0.982
+    },
+    {
+      "start": 58.04,
+      "end": 58.56,
+      "word": " to",
+      "probability": 0.99267
+    },
+    {
+      "start": 58.56,
+      "end": 58.84,
+      "word": " explore",
+      "probability": 0.98459
+    },
+    {
+      "start": 58.84,
+      "end": 59.38,
+      "word": " myself",
+      "probability": 0.99187
+    },
+    {
+      "start": 59.38,
+      "end": 60.2,
+      "word": " and",
+      "probability": 0.98513
+    },
+    {
+      "start": 60.2,
+      "end": 60.4,
+      "word": " my",
+      "probability": 0.99522
+    },
+    {
+      "start": 60.4,
+      "end": 60.68,
+      "word": " passion.",
+      "probability": 0.89242
+    },
+    {
+      "start": 61.34,
+      "end": 61.56,
+      "word": " In",
+      "probability": 0.97162
+    },
+    {
+      "start": 61.56,
+      "end": 62.32,
+      "word": " 2019,",
+      "probability": 0.95518
+    },
+    {
+      "start": 62.32,
+      "end": 62.82,
+      "word": " I",
+      "probability": 0.9981
+    },
+    {
+      "start": 62.82,
+      "end": 63.02,
+      "word": " work",
+      "probability": 0.52501
+    },
+    {
+      "start": 63.02,
+      "end": 63.28,
+      "word": " at",
+      "probability": 0.98981
+    },
+    {
+      "start": 63.28,
+      "end": 63.52,
+      "word": " an",
+      "probability": 0.42786
+    },
+    {
+      "start": 63.52,
+      "end": 63.84,
+      "word": " organization",
+      "probability": 0.09169
+    },
+    {
+      "start": 63.84,
+      "end": 64.26,
+      "word": " abroad",
+      "probability": 0.1658
+    },
+    {
+      "start": 64.26,
+      "end": 64.58,
+      "word": " at",
+      "probability": 0.51985
+    },
+    {
+      "start": 64.58,
+      "end": 65.26,
+      "word": " TMB",
+      "probability": 0.5851
+    },
+    {
+      "start": 65.26,
+      "end": 65.66,
+      "word": " as",
+      "probability": 0.88237
+    },
+    {
+      "start": 65.66,
+      "end": 66.08,
+      "word": " internship",
+      "probability": 0.32082
+    },
+    {
+      "start": 66.08,
+      "end": 66.52,
+      "word": " training",
+      "probability": 0.91436
+    },
+    {
+      "start": 66.52,
+      "end": 67.14,
+      "word": " for",
+      "probability": 0.98759
+    },
+    {
+      "start": 67.14,
+      "end": 67.4,
+      "word": " 3",
+      "probability": 0.49059
+    },
+    {
+      "start": 67.4,
+      "end": 67.68,
+      "word": " months.",
+      "probability": 0.97838
+    },
+    {
+      "start": 67.68,
+      "end": 68.7,
+      "word": " I",
+      "probability": 0.82954
+    },
+    {
+      "start": 68.7,
+      "end": 68.9,
+      "word": " also",
+      "probability": 0.95261
+    },
+    {
+      "start": 68.9,
+      "end": 69.34,
+      "word": " work",
+      "probability": 0.8617
+    },
+    {
+      "start": 69.34,
+      "end": 69.7,
+      "word": " as",
+      "probability": 0.96947
+    },
+    {
+      "start": 69.7,
+      "end": 70.04,
+      "word": " a",
+      "probability": 0.96919
+    },
+    {
+      "start": 70.04,
+      "end": 70.22,
+      "word": " part",
+      "probability": 0.71213
+    },
+    {
+      "start": 70.22,
+      "end": 70.5,
+      "word": "-time",
+      "probability": 0.93639
+    },
+    {
+      "start": 70.5,
+      "end": 70.74,
+      "word": " event",
+      "probability": 0.89348
+    },
+    {
+      "start": 70.74,
+      "end": 71.04,
+      "word": " coordinator",
+      "probability": 0.84802
+    },
+    {
+      "start": 71.04,
+      "end": 71.7,
+      "word": " and",
+      "probability": 0.87676
+    },
+    {
+      "start": 71.7,
+      "end": 71.98,
+      "word": " social",
+      "probability": 0.968
+    },
+    {
+      "start": 71.98,
+      "end": 72.4,
+      "word": " media",
+      "probability": 0.99462
+    },
+    {
+      "start": 72.4,
+      "end": 72.78,
+      "word": " admin",
+      "probability": 0.92715
+    },
+    {
+      "start": 72.78,
+      "end": 73.28,
+      "word": " for",
+      "probability": 0.98126
+    },
+    {
+      "start": 73.28,
+      "end": 73.46,
+      "word": " an",
+      "probability": 0.99214
+    },
+    {
+      "start": 73.46,
+      "end": 73.72,
+      "word": " event",
+      "probability": 0.96727
+    },
+    {
+      "start": 73.72,
+      "end": 74.1,
+      "word": " company",
+      "probability": 0.99593
+    },
+    {
+      "start": 74.1,
+      "end": 74.54,
+      "word": " called",
+      "probability": 0.97475
+    },
+    {
+      "start": 74.54,
+      "end": 74.98,
+      "word": " One",
+      "probability": 0.50569
+    },
+    {
+      "start": 74.98,
+      "end": 75.48,
+      "word": " Clawman.",
+      "probability": 0.43621
+    },
+    {
+      "start": 76.0,
+      "end": 76.3,
+      "word": " And",
+      "probability": 0.84739
+    },
+    {
+      "start": 76.3,
+      "end": 76.48,
+      "word": " back",
+      "probability": 0.95945
+    },
+    {
+      "start": 76.48,
+      "end": 76.68,
+      "word": " in",
+      "probability": 0.91525
+    },
+    {
+      "start": 76.68,
+      "end": 77.38,
+      "word": " 2018,",
+      "probability": 0.99583
+    },
+    {
+      "start": 77.38,
+      "end": 77.94,
+      "word": " I",
+      "probability": 0.99013
+    },
+    {
+      "start": 77.94,
+      "end": 78.12,
+      "word": " was",
+      "probability": 0.99371
+    },
+    {
+      "start": 78.12,
+      "end": 78.28,
+      "word": " a",
+      "probability": 0.97768
+    },
+    {
+      "start": 78.28,
+      "end": 78.62,
+      "word": " temporary",
+      "probability": 0.99793
+    },
+    {
+      "start": 78.62,
+      "end": 79.14,
+      "word": " teacher",
+      "probability": 0.99305
+    },
+    {
+      "start": 79.14,
+      "end": 79.5,
+      "word": " at",
+      "probability": 0.9917
+    },
+    {
+      "start": 79.5,
+      "end": 79.66,
+      "word": " a",
+      "probability": 0.88517
+    },
+    {
+      "start": 79.66,
+      "end": 79.98,
+      "word": " primary",
+      "probability": 0.99955
+    },
+    {
+      "start": 79.98,
+      "end": 80.52,
+      "word": " school",
+      "probability": 0.9986
+    },
+    {
+      "start": 80.52,
+      "end": 81.02,
+      "word": " and",
+      "probability": 0.56642
+    },
+    {
+      "start": 81.02,
+      "end": 81.2,
+      "word": " from",
+      "probability": 0.98498
+    },
+    {
+      "start": 81.2,
+      "end": 81.52,
+      "word": " here,",
+      "probability": 0.99845
+    },
+    {
+      "start": 81.86,
+      "end": 82.06,
+      "word": " I",
+      "probability": 0.996
+    },
+    {
+      "start": 82.06,
+      "end": 82.36,
+      "word": " finally",
+      "probability": 0.49259
+    },
+    {
+      "start": 82.36,
+      "end": 82.72,
+      "word": " discovered",
+      "probability": 0.80497
+    },
+    {
+      "start": 82.72,
+      "end": 83.26,
+      "word": " myself",
+      "probability": 0.999
+    },
+    {
+      "start": 83.26,
+      "end": 83.6,
+      "word": " as",
+      "probability": 0.99576
+    },
+    {
+      "start": 83.6,
+      "end": 83.78,
+      "word": " a",
+      "probability": 0.9766
+    },
+    {
+      "start": 83.78,
+      "end": 84.08,
+      "word": " mentally",
+      "probability": 0.97246
+    },
+    {
+      "start": 84.08,
+      "end": 84.5,
+      "word": " strong",
+      "probability": 0.91685
+    },
+    {
+      "start": 84.5,
+      "end": 85.16,
+      "word": " and",
+      "probability": 0.98194
+    },
+    {
+      "start": 85.16,
+      "end": 85.56,
+      "word": " confident",
+      "probability": 0.98794
+    },
+    {
+      "start": 85.56,
+      "end": 86.1,
+      "word": " person.",
+      "probability": 0.99051
+    },
+    {
+      "start": 86.44,
+      "end": 86.56,
+      "word": " I",
+      "probability": 0.99211
+    },
+    {
+      "start": 86.56,
+      "end": 86.76,
+      "word": " am",
+      "probability": 0.87695
+    },
+    {
+      "start": 86.76,
+      "end": 86.94,
+      "word": " also",
+      "probability": 0.99072
+    },
+    {
+      "start": 86.94,
+      "end": 87.2,
+      "word": " capable",
+      "probability": 0.9951
+    },
+    {
+      "start": 87.2,
+      "end": 87.68,
+      "word": " of",
+      "probability": 0.99797
+    },
+    {
+      "start": 87.68,
+      "end": 88.14,
+      "word": " using",
+      "probability": 0.99932
+    },
+    {
+      "start": 88.14,
+      "end": 88.92,
+      "word": " homo",
+      "probability": 0.35656
+    },
+    {
+      "start": 88.92,
+      "end": 89.14,
+      "word": "-green,",
+      "probability": 0.63927
+    },
+    {
+      "start": 89.78,
+      "end": 89.82,
+      "word": " Arduino,",
+      "probability": 0.84111
+    },
+    {
+      "start": 90.84,
+      "end": 91.1,
+      "word": " MATLAB,",
+      "probability": 0.66824
+    },
+    {
+      "start": 92.0,
+      "end": 92.64,
+      "word": " offices",
+      "probability": 0.8235
+    },
+    {
+      "start": 92.64,
+      "end": 93.62,
+      "word": " and",
+      "probability": 0.62119
+    },
+    {
+      "start": 93.62,
+      "end": 94.1,
+      "word": " DaVinci",
+      "probability": 0.71318
+    },
+    {
+      "start": 94.1,
+      "end": 94.54,
+      "word": " Resolve",
+      "probability": 0.9176
+    },
+    {
+      "start": 94.54,
+      "end": 95.16,
+      "word": " software.",
+      "probability": 0.9507
+    },
+    {
+      "start": 95.16,
+      "end": 96.4,
+      "word": " Few",
+      "probability": 0.56748
+    },
+    {
+      "start": 96.4,
+      "end": 96.74,
+      "word": " projects",
+      "probability": 0.95428
+    },
+    {
+      "start": 96.74,
+      "end": 97.0,
+      "word": " that",
+      "probability": 0.59294
+    },
+    {
+      "start": 97.0,
+      "end": 97.08,
+      "word": " I",
+      "probability": 0.98126
+    },
+    {
+      "start": 97.08,
+      "end": 97.3,
+      "word": " involved",
+      "probability": 0.51403
+    },
+    {
+      "start": 97.3,
+      "end": 97.6,
+      "word": " in",
+      "probability": 0.97856
+    },
+    {
+      "start": 97.6,
+      "end": 97.78,
+      "word": " my",
+      "probability": 0.90786
+    },
+    {
+      "start": 97.78,
+      "end": 98.14,
+      "word": " university",
+      "probability": 0.79785
+    },
+    {
+      "start": 98.14,
+      "end": 98.82,
+      "word": " days",
+      "probability": 0.94393
+    },
+    {
+      "start": 98.82,
+      "end": 99.12,
+      "word": " was",
+      "probability": 0.88663
+    },
+    {
+      "start": 99.12,
+      "end": 99.38,
+      "word": " my",
+      "probability": 0.98548
+    },
+    {
+      "start": 99.38,
+      "end": 99.64,
+      "word": " own",
+      "probability": 0.89396
+    },
+    {
+      "start": 99.64,
+      "end": 99.86,
+      "word": " final",
+      "probability": 0.80695
+    },
+    {
+      "start": 99.86,
+      "end": 100.14,
+      "word": " year",
+      "probability": 0.8463
+    },
+    {
+      "start": 100.14,
+      "end": 100.42,
+      "word": " project",
+      "probability": 0.98627
+    },
+    {
+      "start": 100.42,
+      "end": 101.0,
+      "word": " title",
+      "probability": 0.90035
+    },
+    {
+      "start": 101.0,
+      "end": 101.62,
+      "word": " for",
+      "probability": 0.56771
+    },
+    {
+      "start": 101.62,
+      "end": 101.78,
+      "word": " the",
+      "probability": 0.85024
+    },
+    {
+      "start": 101.78,
+      "end": 102.04,
+      "word": " voltage",
+      "probability": 0.63589
+    },
+    {
+      "start": 102.04,
+      "end": 102.44,
+      "word": " sizing",
+      "probability": 0.98883
+    },
+    {
+      "start": 102.44,
+      "end": 102.92,
+      "word": " for",
+      "probability": 0.98679
+    },
+    {
+      "start": 102.92,
+      "end": 103.2,
+      "word": " commercial",
+      "probability": 0.9378
+    },
+    {
+      "start": 103.2,
+      "end": 103.68,
+      "word": " area",
+      "probability": 0.30621
+    },
+    {
+      "start": 103.68,
+      "end": 104.02,
+      "word": " by",
+      "probability": 0.94951
+    },
+    {
+      "start": 104.02,
+      "end": 104.48,
+      "word": " considering",
+      "probability": 0.9946
+    },
+    {
+      "start": 104.48,
+      "end": 104.92,
+      "word": " new",
+      "probability": 0.96912
+    },
+    {
+      "start": 104.92,
+      "end": 105.58,
+      "word": " NEM",
+      "probability": 0.5266
+    },
+    {
+      "start": 105.58,
+      "end": 105.94,
+      "word": " scheme.",
+      "probability": 0.81937
+    },
+    {
+      "start": 106.94,
+      "end": 107.2,
+      "word": " In",
+      "probability": 0.95444
+    },
+    {
+      "start": 107.2,
+      "end": 108.04,
+      "word": " 2019,",
+      "probability": 0.98343
+    },
+    {
+      "start": 108.06,
+      "end": 108.54,
+      "word": " I",
+      "probability": 0.98899
+    },
+    {
+      "start": 108.54,
+      "end": 108.82,
+      "word": " involved",
+      "probability": 0.78921
+    },
+    {
+      "start": 108.82,
+      "end": 109.18,
+      "word": " in",
+      "probability": 0.96366
+    },
+    {
+      "start": 109.18,
+      "end": 109.28,
+      "word": " a",
+      "probability": 0.983
+    },
+    {
+      "start": 109.28,
+      "end": 109.44,
+      "word": " group",
+      "probability": 0.97719
+    },
+    {
+      "start": 109.44,
+      "end": 109.78,
+      "word": " project",
+      "probability": 0.98857
+    },
+    {
+      "start": 109.78,
+      "end": 110.22,
+      "word": " called",
+      "probability": 0.99506
+    },
+    {
+      "start": 110.22,
+      "end": 111.02,
+      "word": " Keycat",
+      "probability": 0.32097
+    },
+    {
+      "start": 111.02,
+      "end": 111.76,
+      "word": " Dispenser",
+      "probability": 0.41537
+    },
+    {
+      "start": 111.76,
+      "end": 112.32,
+      "word": " at",
+      "probability": 0.93899
+    },
+    {
+      "start": 112.32,
+      "end": 112.74,
+      "word": " Shibara",
+      "probability": 0.48801
+    },
+    {
+      "start": 112.74,
+      "end": 113.04,
+      "word": " Institute",
+      "probability": 0.99322
+    },
+    {
+      "start": 113.04,
+      "end": 113.48,
+      "word": " of",
+      "probability": 0.98196
+    },
+    {
+      "start": 113.48,
+      "end": 113.76,
+      "word": " Technology,",
+      "probability": 0.98752
+    },
+    {
+      "start": 114.7,
+      "end": 114.72,
+      "word": " the",
+      "probability": 0.78889
+    },
+    {
+      "start": 114.72,
+      "end": 115.16,
+      "word": " Kyoji",
+      "probability": 0.30979
+    },
+    {
+      "start": 115.16,
+      "end": 115.36,
+      "word": " Pan.",
+      "probability": 0.24046
+    },
+    {
+      "start": 115.36,
+      "end": 116.46,
+      "word": " I",
+      "probability": 0.79267
+    },
+    {
+      "start": 116.46,
+      "end": 116.64,
+      "word": " also",
+      "probability": 0.77133
+    },
+    {
+      "start": 116.64,
+      "end": 117.0,
+      "word": " involved",
+      "probability": 0.73534
+    },
+    {
+      "start": 117.0,
+      "end": 117.38,
+      "word": " in",
+      "probability": 0.94189
+    },
+    {
+      "start": 117.38,
+      "end": 117.46,
+      "word": " a",
+      "probability": 0.98563
+    },
+    {
+      "start": 117.46,
+      "end": 117.68,
+      "word": " group",
+      "probability": 0.99114
+    },
+    {
+      "start": 117.68,
+      "end": 118.1,
+      "word": " project",
+      "probability": 0.99353
+    },
+    {
+      "start": 118.1,
+      "end": 118.46,
+      "word": " called",
+      "probability": 0.9887
+    },
+    {
+      "start": 118.46,
+      "end": 118.96,
+      "word": " Senior",
+      "probability": 0.40238
+    },
+    {
+      "start": 118.96,
+      "end": 119.38,
+      "word": " One,",
+      "probability": 0.24069
+    },
+    {
+      "start": 119.4,
+      "end": 119.76,
+      "word": " a",
+      "probability": 0.96635
+    },
+    {
+      "start": 119.76,
+      "end": 120.08,
+      "word": " smart",
+      "probability": 0.75321
+    },
+    {
+      "start": 120.08,
+      "end": 120.28,
+      "word": " hockey",
+      "probability": 0.17976
+    },
+    {
+      "start": 120.28,
+      "end": 120.72,
+      "word": " stick",
+      "probability": 0.83788
+    },
+    {
+      "start": 120.72,
+      "end": 121.0,
+      "word": " for",
+      "probability": 0.9891
+    },
+    {
+      "start": 121.0,
+      "end": 121.28,
+      "word": " elderly,",
+      "probability": 0.82966
+    },
+    {
+      "start": 122.12,
+      "end": 122.2,
+      "word": " and",
+      "probability": 0.96765
+    },
+    {
+      "start": 122.2,
+      "end": 122.42,
+      "word": " we",
+      "probability": 0.99061
+    },
+    {
+      "start": 122.42,
+      "end": 122.78,
+      "word": " actually",
+      "probability": 0.93507
+    },
+    {
+      "start": 122.78,
+      "end": 123.12,
+      "word": " won",
+      "probability": 0.90486
+    },
+    {
+      "start": 123.12,
+      "end": 123.36,
+      "word": " the",
+      "probability": 0.9508
+    },
+    {
+      "start": 123.36,
+      "end": 123.64,
+      "word": " Team",
+      "probability": 0.75661
+    },
+    {
+      "start": 123.64,
+      "end": 123.98,
+      "word": " Award",
+      "probability": 0.65602
+    },
+    {
+      "start": 123.98,
+      "end": 124.42,
+      "word": " for",
+      "probability": 0.99363
+    },
+    {
+      "start": 124.42,
+      "end": 124.76,
+      "word": " Health",
+      "probability": 0.48429
+    },
+    {
+      "start": 124.76,
+      "end": 125.02,
+      "word": " and",
+      "probability": 0.82602
+    },
+    {
+      "start": 125.02,
+      "end": 125.64,
+      "word": " Wellbeing",
+      "probability": 0.87234
+    },
+    {
+      "start": 125.64,
+      "end": 125.94,
+      "word": " Team.",
+      "probability": 0.78564
+    },
+    {
+      "start": 126.6,
+      "end": 126.72,
+      "word": " My",
+      "probability": 0.98795
+    },
+    {
+      "start": 126.72,
+      "end": 127.0,
+      "word": " goals",
+      "probability": 0.94217
+    },
+    {
+      "start": 127.0,
+      "end": 127.8,
+      "word": " are",
+      "probability": 0.68853
+    },
+    {
+      "start": 127.8,
+      "end": 128.16,
+      "word": " to",
+      "probability": 0.28397
+    },
+    {
+      "start": 128.16,
+      "end": 128.34,
+      "word": " genuinely",
+      "probability": 0.15442
+    },
+    {
+      "start": 128.34,
+      "end": 128.64,
+      "word": " want",
+      "probability": 0.60177
+    },
+    {
+      "start": 128.64,
+      "end": 128.76,
+      "word": " to",
+      "probability": 0.99157
+    },
+    {
+      "start": 128.76,
+      "end": 128.9,
+      "word": " be",
+      "probability": 0.98638
+    },
+    {
+      "start": 128.9,
+      "end": 129.22,
+      "word": " happy",
+      "probability": 0.9819
+    },
+    {
+      "start": 129.22,
+      "end": 129.6,
+      "word": " and",
+      "probability": 0.93092
+    },
+    {
+      "start": 129.6,
+      "end": 129.84,
+      "word": " make",
+      "probability": 0.88289
+    },
+    {
+      "start": 129.84,
+      "end": 130.06,
+      "word": " my",
+      "probability": 0.98143
+    },
+    {
+      "start": 130.06,
+      "end": 130.32,
+      "word": " one",
+      "probability": 0.92287
+    },
+    {
+      "start": 130.32,
+      "end": 130.48,
+      "word": " and",
+      "probability": 0.97147
+    },
+    {
+      "start": 130.48,
+      "end": 130.78,
+      "word": " only",
+      "probability": 0.99524
+    },
+    {
+      "start": 130.78,
+      "end": 130.98,
+      "word": " mother",
+      "probability": 0.82811
+    },
+    {
+      "start": 130.98,
+      "end": 131.28,
+      "word": " proud.",
+      "probability": 0.6522
+    },
+    {
+      "start": 131.72,
+      "end": 131.74,
+      "word": " And",
+      "probability": 0.94349
+    },
+    {
+      "start": 131.74,
+      "end": 131.9,
+      "word": " of",
+      "probability": 0.89103
+    },
+    {
+      "start": 131.9,
+      "end": 132.1,
+      "word": " course,",
+      "probability": 0.96075
+    },
+    {
+      "start": 132.7,
+      "end": 132.8,
+      "word": " travel",
+      "probability": 0.38695
+    },
+    {
+      "start": 132.8,
+      "end": 133.1,
+      "word": " the",
+      "probability": 0.90101
+    },
+    {
+      "start": 133.1,
+      "end": 133.44,
+      "word": " world,",
+      "probability": 0.99842
+    },
+    {
+      "start": 133.92,
+      "end": 134.08,
+      "word": " the",
+      "probability": 0.71851
+    },
+    {
+      "start": 134.08,
+      "end": 134.32,
+      "word": " things",
+      "probability": 0.99531
+    },
+    {
+      "start": 134.32,
+      "end": 134.84,
+      "word": " and",
+      "probability": 0.66396
+    },
+    {
+      "start": 134.84,
+      "end": 135.02,
+      "word": " their",
+      "probability": 0.80812
+    },
+    {
+      "start": 135.02,
+      "end": 135.28,
+      "word": " culture.",
+      "probability": 0.99644
+    },
+    {
+      "start": 136.16,
+      "end": 136.2,
+      "word": " So",
+      "probability": 0.953
+    },
+    {
+      "start": 136.2,
+      "end": 136.34,
+      "word": " do",
+      "probability": 0.81688
+    },
+    {
+      "start": 136.34,
+      "end": 136.54,
+      "word": " I",
+      "probability": 0.96368
+    },
+    {
+      "start": 136.54,
+      "end": 136.8,
+      "word": " have",
+      "probability": 0.98895
+    },
+    {
+      "start": 136.8,
+      "end": 137.04,
+      "word": " for",
+      "probability": 0.44485
+    },
+    {
+      "start": 137.04,
+      "end": 137.14,
+      "word": " a",
+      "probability": 0.13407
+    },
+    {
+      "start": 137.14,
+      "end": 137.38,
+      "word": " take?",
+      "probability": 0.27339
+    },
+    {
+      "start": 138.12,
+      "end": 138.34,
+      "word": " Check",
+      "probability": 0.98501
+    },
+    {
+      "start": 138.34,
+      "end": 138.56,
+      "word": " out",
+      "probability": 0.98771
+    },
+    {
+      "start": 138.56,
+      "end": 138.72,
+      "word": " my",
+      "probability": 0.94496
+    },
+    {
+      "start": 138.72,
+      "end": 139.1,
+      "word": " portfolio",
+      "probability": 0.91967
+    },
+    {
+      "start": 139.1,
+      "end": 140.1,
+      "word": " and",
+      "probability": 0.81047
+    },
+    {
+      "start": 140.1,
+      "end": 140.42,
+      "word": " contact",
+      "probability": 0.99688
+    },
+    {
+      "start": 140.42,
+      "end": 140.74,
+      "word": " me",
+      "probability": 0.97669
+    },
+    {
+      "start": 140.74,
+      "end": 141.14,
+      "word": " through",
+      "probability": 0.93058
+    },
+    {
+      "start": 141.14,
+      "end": 141.34,
+      "word": " my",
+      "probability": 0.99133
+    },
+    {
+      "start": 141.34,
+      "end": 141.54,
+      "word": " email.",
+      "probability": 0.93667
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.62,
+      "text": " Hi, I am Shafira Atasha. This is my video resume."
+    },
+    {
+      "start": 19.3,
+      "end": 23.84,
+      "text": " Greetings future employer. My name is Shafira Atasha with the Samsung Amé."
+    },
+    {
+      "start": 24.38,
+      "end": 30.72,
+      "text": " I'm 23 years old and currently I'm in my final semester doing my degree in electrical engineering"
+    },
+    {
+      "start": 30.72,
+      "end": 34.54,
+      "text": " at university, technology and major beauty and scudine."
+    },
+    {
+      "start": 35.18,
+      "end": 41.18,
+      "text": " If I had to describe myself in three words, it'd be creative, personal and versatile."
+    },
+    {
+      "start": 41.18,
+      "end": 48.98,
+      "text": " I've done so many programs from sports, volunteering, professional course, multi-media, even a technical"
+    },
+    {
+      "start": 48.98,
+      "end": 51.66,
+      "text": " professional organization and many more."
+    },
+    {
+      "start": 52.84,
+      "end": 60.68,
+      "text": " Even though I'm in my early 20s, I have few working experiences that help me to explore myself and my passion."
+    },
+    {
+      "start": 61.34,
+      "end": 67.68,
+      "text": " In 2019, I work at an organization abroad at TMB as internship training for 3 months."
+    },
+    {
+      "start": 67.68,
+      "end": 74.1,
+      "text": " I also work as a part-time event coordinator and social media admin for an event company"
+    },
+    {
+      "start": 74.1,
+      "end": 75.48,
+      "text": " called One Clawman."
+    },
+    {
+      "start": 76.0,
+      "end": 82.36,
+      "text": " And back in 2018, I was a temporary teacher at a primary school and from here, I finally"
+    },
+    {
+      "start": 82.36,
+      "end": 86.1,
+      "text": " discovered myself as a mentally strong and confident person."
+    },
+    {
+      "start": 86.44,
+      "end": 94.54,
+      "text": " I am also capable of using homo-green, Arduino, MATLAB, Microsoft offices and DaVinci Resolve"
+    },
+    {
+      "start": 94.54,
+      "end": 95.16,
+      "text": " software."
+    },
+    {
+      "start": 95.16,
+      "end": 105.94,
+      "text": " Few projects that I involved in my university days was my own final year project title for the voltage sizing for commercial area by considering new NEM scheme."
+    },
+    {
+      "start": 106.94,
+      "end": 115.36,
+      "text": " In 2019, I involved in a group project called Keycat Dispenser at Shibara Institute of Technology, the Kyoji Pan."
+    },
+    {
+      "start": 115.36,
+      "end": 121.28,
+      "text": " I also involved in a group project called Senior One, a smart hockey stick for elderly,"
+    },
+    {
+      "start": 122.12,
+      "end": 125.94,
+      "text": " and we actually won the Team Award for Health and Wellbeing Team."
+    },
+    {
+      "start": 126.6,
+      "end": 131.28,
+      "text": " My goals are to genuinely want to be happy and make my one and only mother proud."
+    },
+    {
+      "start": 131.72,
+      "end": 135.28,
+      "text": " And of course, travel the world, learn the things and their culture."
+    },
+    {
+      "start": 136.16,
+      "end": 137.38,
+      "text": " So do I have for a take?"
+    },
+    {
+      "start": 138.12,
+      "end": 141.54,
+      "text": " Check out my portfolio and contact me through my email."
+    }
+  ],
+  "created_at": "2026-12-07T13:27:31.364583+08:00"
+}

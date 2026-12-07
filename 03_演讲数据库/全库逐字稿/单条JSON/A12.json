@@ -1,0 +1,104 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=GQeGmJZw9dY",
+  "language": "fr-CA",
+  "segments": [
+    {
+      "start": 10.76,
+      "end": 14.56,
+      "text": "En 2016, le Canada a légalisé \nl’aide médicale à mourir."
+    },
+    {
+      "start": 14.56,
+      "end": 18.08,
+      "text": "Depuis, plusieurs dizaines de milliers \nde Canadiens y ont eu recours."
+    },
+    {
+      "start": 18.08,
+      "end": 21.36,
+      "text": "Mais derrière ces chiffres, il reste \ndes demandes qui sont refusées."
+    },
+    {
+      "start": 21.36,
+      "end": 24.0,
+      "text": "Ces refus soulèvent beaucoup \nde questions, mais surtout,"
+    },
+    {
+      "start": 24.0,
+      "end": 28.72,
+      "text": "on en parle très peu. Les rapports officiels \nne disent presque rien sur ces cas."
+    },
+    {
+      "start": 28.72,
+      "end": 31.4,
+      "text": "Dans la première partie de mon \nprojet, j’ai analysé les données"
+    },
+    {
+      "start": 31.4,
+      "end": 35.64,
+      "text": "d’une enquête nationale auprès de médecins.\nParmi les personnes ayant demandé de hâter"
+    },
+    {
+      "start": 35.64,
+      "end": 39.28,
+      "text": "leur mort, mon objectif est de comparer les \ndifférences entre celles pour lesquelles le"
+    },
+    {
+      "start": 39.28,
+      "end": 43.96,
+      "text": "médecin a administré une médication à cette fin \net celles pour lesquelles il ne l’a pas fait."
+    },
+    {
+      "start": 43.96,
+      "end": 45.6,
+      "text": "Résultat :\nLes femmes voient"
+    },
+    {
+      "start": 45.6,
+      "end": 49.04,
+      "text": "plus souvent leur demande acceptée.\nEn revanche, la présence de symptômes"
+    },
+    {
+      "start": 49.04,
+      "end": 52.08,
+      "text": "psychologiques ou cognitifs \nrend le refus plus probable."
+    },
+    {
+      "start": 52.08,
+      "end": 55.56,
+      "text": "Et du côté des médecins, il semblerait \nque ceux en plein milieu de carrière,"
+    },
+    {
+      "start": 55.56,
+      "end": 60.24,
+      "text": "donc âgés entre 46 et 55 ans, soient \nmoins ouverts à accorder la demande."
+    },
+    {
+      "start": 60.24,
+      "end": 61.92,
+      "text": "Ces résultats mettent en lumière un angle"
+    },
+    {
+      "start": 61.92,
+      "end": 65.32,
+      "text": "mort : que vivent les personnes \ndont la demande est refusée ?"
+    },
+    {
+      "start": 65.32,
+      "end": 69.4,
+      "text": "C’est exactement ce que j’étudierai dans \nla deuxième partie de mon projet doctoral."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=GQeGmJZw9dY",
+  "caption_type": "人工字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:06.450870+08:00",
+  "source_page": "https://www.youtube.com/watch?v=GQeGmJZw9dY",
+  "video_metadata": {
+    "title": "Ce que révèlent les refus d’aide médicale à mourir - Alexandra Beaudin",
+    "author": "uOGRADflix Concours-Competition",
+    "lengthSeconds": "70",
+    "videoId": "GQeGmJZw9dY"
+  }
+}

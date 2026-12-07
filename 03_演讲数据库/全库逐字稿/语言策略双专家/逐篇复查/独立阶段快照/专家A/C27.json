@@ -1,0 +1,29 @@
+{
+  "id": "C27",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "you have to see the lion fish sometimes",
+      "occurrence": 0,
+      "reason": "表面上邀请观看狮子鱼，可能是视频内部对同伴说话，需画面/音频。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you have to see the lion fish sometimes",
+      "occurrence": 0,
+      "reason": "you指向不明确，需核实是否当前观看者。",
+      "uncertain": true
+    }
+  ],
+  "notes": "剪辑含第三方证言和出游对话；you can go a long way与后句均可能对同伴，不以确定标注掩盖说话者不明。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

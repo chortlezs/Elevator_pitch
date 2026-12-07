@@ -1,0 +1,40 @@
+{
+  "id": "C21",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "Fake Records, a record label with a focus on local hip-hop.",
+      "occurrence": 0,
+      "reason": "同位解释实习机构。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "Studio Brussel, the national radio station with the biggest online community in Belgium.",
+      "occurrence": 0,
+      "reason": "同位解释实习机构。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "a great addition to your team.",
+      "occurrence": 0,
+      "reason": "your将个人贡献指向雇主。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you very much for your time.",
+      "occurrence": 0,
+      "reason": "直接感谢听众。",
+      "uncertain": false
+    }
+  ],
+  "notes": "末尾Cut that可能对拍摄人员说，不当对观众的指令；主线技能示范不逐个硬标举例。"
+}

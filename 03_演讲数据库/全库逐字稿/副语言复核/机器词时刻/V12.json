@@ -1,0 +1,1005 @@
+{
+  "video_id": "V12",
+  "audio_sha256": "37e6103a3d75e75c9cb74b670c469d7bb1dad2c9a1ab2e683828ed5b0619e6b5",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 3.63,
+      "end": 4.13,
+      "word": " It's",
+      "probability": 0.76275
+    },
+    {
+      "start": 4.13,
+      "end": 4.19,
+      "word": " a",
+      "probability": 0.94075
+    },
+    {
+      "start": 4.19,
+      "end": 4.39,
+      "word": " cold",
+      "probability": 0.83031
+    },
+    {
+      "start": 4.39,
+      "end": 4.61,
+      "word": " night",
+      "probability": 0.99098
+    },
+    {
+      "start": 4.61,
+      "end": 4.73,
+      "word": " and",
+      "probability": 0.11088
+    },
+    {
+      "start": 4.73,
+      "end": 4.87,
+      "word": " you're",
+      "probability": 0.9492
+    },
+    {
+      "start": 4.87,
+      "end": 4.95,
+      "word": " at",
+      "probability": 0.97386
+    },
+    {
+      "start": 4.95,
+      "end": 5.09,
+      "word": " your",
+      "probability": 0.98545
+    },
+    {
+      "start": 5.09,
+      "end": 5.43,
+      "word": " son's",
+      "probability": 0.94039
+    },
+    {
+      "start": 5.43,
+      "end": 5.57,
+      "word": " football",
+      "probability": 0.99078
+    },
+    {
+      "start": 5.57,
+      "end": 5.95,
+      "word": " game",
+      "probability": 0.99634
+    },
+    {
+      "start": 5.95,
+      "end": 6.45,
+      "word": " after",
+      "probability": 0.41096
+    },
+    {
+      "start": 6.45,
+      "end": 6.57,
+      "word": " the",
+      "probability": 0.99476
+    },
+    {
+      "start": 6.57,
+      "end": 6.77,
+      "word": " first",
+      "probability": 0.99059
+    },
+    {
+      "start": 6.77,
+      "end": 6.99,
+      "word": " quarter",
+      "probability": 0.99457
+    },
+    {
+      "start": 6.99,
+      "end": 7.15,
+      "word": " you",
+      "probability": 0.58208
+    },
+    {
+      "start": 7.15,
+      "end": 7.35,
+      "word": " realize",
+      "probability": 0.93988
+    },
+    {
+      "start": 7.35,
+      "end": 7.57,
+      "word": " these",
+      "probability": 0.89865
+    },
+    {
+      "start": 7.57,
+      "end": 7.93,
+      "word": " bleachers",
+      "probability": 0.9828
+    },
+    {
+      "start": 7.93,
+      "end": 8.09,
+      "word": " are",
+      "probability": 0.97131
+    },
+    {
+      "start": 8.09,
+      "end": 8.37,
+      "word": " so",
+      "probability": 0.92946
+    },
+    {
+      "start": 8.37,
+      "end": 8.71,
+      "word": " cold",
+      "probability": 0.97979
+    },
+    {
+      "start": 8.71,
+      "end": 9.01,
+      "word": " My",
+      "probability": 0.61398
+    },
+    {
+      "start": 9.01,
+      "end": 9.35,
+      "word": " butt",
+      "probability": 0.98609
+    },
+    {
+      "start": 9.35,
+      "end": 9.55,
+      "word": " is",
+      "probability": 0.99645
+    },
+    {
+      "start": 9.55,
+      "end": 9.81,
+      "word": " numb.",
+      "probability": 0.99067
+    },
+    {
+      "start": 10.07,
+      "end": 10.35,
+      "word": " I",
+      "probability": 0.99835
+    },
+    {
+      "start": 10.35,
+      "end": 10.47,
+      "word": " have",
+      "probability": 0.98457
+    },
+    {
+      "start": 10.47,
+      "end": 10.53,
+      "word": " the",
+      "probability": 0.99816
+    },
+    {
+      "start": 10.53,
+      "end": 10.73,
+      "word": " perfect",
+      "probability": 0.99873
+    },
+    {
+      "start": 10.73,
+      "end": 11.09,
+      "word": " solution",
+      "probability": 0.99807
+    },
+    {
+      "start": 11.09,
+      "end": 11.41,
+      "word": " the",
+      "probability": 0.82846
+    },
+    {
+      "start": 11.41,
+      "end": 11.55,
+      "word": " hot",
+      "probability": 0.95582
+    },
+    {
+      "start": 11.55,
+      "end": 11.77,
+      "word": " seat",
+      "probability": 0.96616
+    },
+    {
+      "start": 11.77,
+      "end": 12.23,
+      "word": " the",
+      "probability": 0.53534
+    },
+    {
+      "start": 12.23,
+      "end": 12.35,
+      "word": " hot",
+      "probability": 0.93145
+    },
+    {
+      "start": 12.35,
+      "end": 12.53,
+      "word": " seat",
+      "probability": 0.98576
+    },
+    {
+      "start": 12.53,
+      "end": 12.65,
+      "word": " is",
+      "probability": 0.98748
+    },
+    {
+      "start": 12.65,
+      "end": 12.75,
+      "word": " a",
+      "probability": 0.98856
+    },
+    {
+      "start": 12.75,
+      "end": 12.97,
+      "word": " cushion",
+      "probability": 0.83576
+    },
+    {
+      "start": 12.97,
+      "end": 13.31,
+      "word": " stadium",
+      "probability": 0.70362
+    },
+    {
+      "start": 13.31,
+      "end": 13.63,
+      "word": " seat",
+      "probability": 0.98016
+    },
+    {
+      "start": 13.63,
+      "end": 13.79,
+      "word": " with",
+      "probability": 0.9749
+    },
+    {
+      "start": 13.79,
+      "end": 13.87,
+      "word": " the",
+      "probability": 0.71974
+    },
+    {
+      "start": 13.87,
+      "end": 14.09,
+      "word": " heated",
+      "probability": 0.98653
+    },
+    {
+      "start": 14.09,
+      "end": 14.37,
+      "word": " base",
+      "probability": 0.92642
+    },
+    {
+      "start": 14.37,
+      "end": 14.71,
+      "word": " and",
+      "probability": 0.98333
+    },
+    {
+      "start": 14.71,
+      "end": 15.01,
+      "word": " back",
+      "probability": 0.98255
+    },
+    {
+      "start": 15.01,
+      "end": 15.43,
+      "word": " Now",
+      "probability": 0.24883
+    },
+    {
+      "start": 15.43,
+      "end": 15.57,
+      "word": " there",
+      "probability": 0.92615
+    },
+    {
+      "start": 15.57,
+      "end": 15.73,
+      "word": " are",
+      "probability": 0.99846
+    },
+    {
+      "start": 15.73,
+      "end": 15.97,
+      "word": " cushion",
+      "probability": 0.82345
+    },
+    {
+      "start": 15.97,
+      "end": 16.43,
+      "word": " stadium",
+      "probability": 0.73226
+    },
+    {
+      "start": 16.43,
+      "end": 16.61,
+      "word": " seats",
+      "probability": 0.99599
+    },
+    {
+      "start": 16.61,
+      "end": 16.89,
+      "word": " available",
+      "probability": 0.99921
+    },
+    {
+      "start": 16.89,
+      "end": 17.43,
+      "word": " that",
+      "probability": 0.89711
+    },
+    {
+      "start": 17.43,
+      "end": 17.63,
+      "word": " aren't",
+      "probability": 0.99698
+    },
+    {
+      "start": 17.63,
+      "end": 17.81,
+      "word": " heated",
+      "probability": 0.96859
+    },
+    {
+      "start": 17.81,
+      "end": 18.27,
+      "word": " and",
+      "probability": 0.8573
+    },
+    {
+      "start": 18.27,
+      "end": 18.51,
+      "word": " heated",
+      "probability": 0.78559
+    },
+    {
+      "start": 18.51,
+      "end": 18.75,
+      "word": " stadium",
+      "probability": 0.95783
+    },
+    {
+      "start": 18.75,
+      "end": 19.01,
+      "word": " pads",
+      "probability": 0.31817
+    },
+    {
+      "start": 19.01,
+      "end": 19.25,
+      "word": " that",
+      "probability": 0.96618
+    },
+    {
+      "start": 19.25,
+      "end": 19.61,
+      "word": " don't",
+      "probability": 0.99859
+    },
+    {
+      "start": 19.61,
+      "end": 19.79,
+      "word": " offer",
+      "probability": 0.99938
+    },
+    {
+      "start": 19.79,
+      "end": 20.03,
+      "word": " back",
+      "probability": 0.98251
+    },
+    {
+      "start": 20.03,
+      "end": 20.29,
+      "word": " support",
+      "probability": 0.99646
+    },
+    {
+      "start": 20.29,
+      "end": 20.79,
+      "word": " The",
+      "probability": 0.42593
+    },
+    {
+      "start": 20.79,
+      "end": 20.93,
+      "word": " hot",
+      "probability": 0.88841
+    },
+    {
+      "start": 20.93,
+      "end": 21.09,
+      "word": " seat",
+      "probability": 0.99066
+    },
+    {
+      "start": 21.09,
+      "end": 21.33,
+      "word": " combines",
+      "probability": 0.99118
+    },
+    {
+      "start": 21.33,
+      "end": 21.57,
+      "word": " these",
+      "probability": 0.98962
+    },
+    {
+      "start": 21.57,
+      "end": 21.75,
+      "word": " two",
+      "probability": 0.989
+    },
+    {
+      "start": 21.75,
+      "end": 21.97,
+      "word": " elements",
+      "probability": 0.99108
+    },
+    {
+      "start": 21.97,
+      "end": 22.31,
+      "word": " providing",
+      "probability": 0.99093
+    },
+    {
+      "start": 22.31,
+      "end": 22.55,
+      "word": " a",
+      "probability": 0.97039
+    },
+    {
+      "start": 22.55,
+      "end": 22.77,
+      "word": " portable",
+      "probability": 0.99908
+    },
+    {
+      "start": 22.77,
+      "end": 23.43,
+      "word": " cushion",
+      "probability": 0.8794
+    },
+    {
+      "start": 23.43,
+      "end": 24.03,
+      "word": " heated",
+      "probability": 0.79962
+    },
+    {
+      "start": 24.03,
+      "end": 24.27,
+      "word": " stadium",
+      "probability": 0.95554
+    },
+    {
+      "start": 24.27,
+      "end": 24.55,
+      "word": " seat",
+      "probability": 0.98782
+    },
+    {
+      "start": 24.55,
+      "end": 24.75,
+      "word": " with",
+      "probability": 0.99621
+    },
+    {
+      "start": 24.75,
+      "end": 24.93,
+      "word": " a",
+      "probability": 0.80313
+    },
+    {
+      "start": 24.93,
+      "end": 25.15,
+      "word": " USB",
+      "probability": 0.87645
+    },
+    {
+      "start": 25.15,
+      "end": 25.49,
+      "word": " port",
+      "probability": 0.99387
+    },
+    {
+      "start": 25.49,
+      "end": 25.65,
+      "word": " to",
+      "probability": 0.99828
+    },
+    {
+      "start": 25.65,
+      "end": 25.87,
+      "word": " charge",
+      "probability": 0.99888
+    },
+    {
+      "start": 25.87,
+      "end": 26.01,
+      "word": " your",
+      "probability": 0.71116
+    },
+    {
+      "start": 26.01,
+      "end": 26.19,
+      "word": " mobile",
+      "probability": 0.99744
+    },
+    {
+      "start": 26.19,
+      "end": 26.49,
+      "word": " device",
+      "probability": 0.99914
+    },
+    {
+      "start": 26.49,
+      "end": 27.13,
+      "word": " According",
+      "probability": 0.39054
+    },
+    {
+      "start": 27.13,
+      "end": 27.31,
+      "word": " to",
+      "probability": 0.98272
+    },
+    {
+      "start": 27.31,
+      "end": 27.43,
+      "word": " world",
+      "probability": 0.94763
+    },
+    {
+      "start": 27.43,
+      "end": 27.61,
+      "word": " stadiums",
+      "probability": 0.64424
+    },
+    {
+      "start": 27.61,
+      "end": 28.01,
+      "word": ".com.",
+      "probability": 0.73523
+    },
+    {
+      "start": 28.23,
+      "end": 28.25,
+      "word": " There",
+      "probability": 0.88187
+    },
+    {
+      "start": 28.25,
+      "end": 28.33,
+      "word": " are",
+      "probability": 0.99258
+    },
+    {
+      "start": 28.33,
+      "end": 28.51,
+      "word": " over",
+      "probability": 0.99911
+    },
+    {
+      "start": 28.51,
+      "end": 28.97,
+      "word": " 73",
+      "probability": 0.94965
+    },
+    {
+      "start": 28.97,
+      "end": 29.71,
+      "word": " million",
+      "probability": 0.90575
+    },
+    {
+      "start": 29.71,
+      "end": 30.13,
+      "word": " outdoor",
+      "probability": 0.97216
+    },
+    {
+      "start": 30.13,
+      "end": 30.55,
+      "word": " stadium",
+      "probability": 0.91422
+    },
+    {
+      "start": 30.55,
+      "end": 30.77,
+      "word": " seats",
+      "probability": 0.99904
+    },
+    {
+      "start": 30.77,
+      "end": 30.95,
+      "word": " in",
+      "probability": 0.99485
+    },
+    {
+      "start": 30.95,
+      "end": 31.13,
+      "word": " America",
+      "probability": 0.98397
+    },
+    {
+      "start": 31.13,
+      "end": 31.53,
+      "word": " alone",
+      "probability": 0.99761
+    },
+    {
+      "start": 31.53,
+      "end": 32.33,
+      "word": " I'll",
+      "probability": 0.7513
+    },
+    {
+      "start": 32.33,
+      "end": 32.45,
+      "word": " use",
+      "probability": 0.99367
+    },
+    {
+      "start": 32.45,
+      "end": 32.57,
+      "word": " the",
+      "probability": 0.99135
+    },
+    {
+      "start": 32.57,
+      "end": 32.79,
+      "word": " internet,",
+      "probability": 0.70941
+    },
+    {
+      "start": 33.13,
+      "end": 33.15,
+      "word": " my",
+      "probability": 0.96825
+    },
+    {
+      "start": 33.15,
+      "end": 33.43,
+      "word": " personal",
+      "probability": 0.98298
+    },
+    {
+      "start": 33.43,
+      "end": 33.65,
+      "word": " NFL",
+      "probability": 0.93082
+    },
+    {
+      "start": 33.65,
+      "end": 34.11,
+      "word": " connections,",
+      "probability": 0.94145
+    },
+    {
+      "start": 34.47,
+      "end": 34.55,
+      "word": " and",
+      "probability": 0.99539
+    },
+    {
+      "start": 34.55,
+      "end": 35.15,
+      "word": " amateur",
+      "probability": 0.73084
+    },
+    {
+      "start": 35.15,
+      "end": 35.49,
+      "word": " booster",
+      "probability": 0.91069
+    },
+    {
+      "start": 35.49,
+      "end": 35.87,
+      "word": " club",
+      "probability": 0.99062
+    },
+    {
+      "start": 35.87,
+      "end": 36.23,
+      "word": " organizations",
+      "probability": 0.95232
+    },
+    {
+      "start": 36.23,
+      "end": 36.63,
+      "word": " to",
+      "probability": 0.96466
+    },
+    {
+      "start": 36.63,
+      "end": 36.81,
+      "word": " sell",
+      "probability": 0.98563
+    },
+    {
+      "start": 36.81,
+      "end": 37.09,
+      "word": " 2",
+      "probability": 0.57411
+    },
+    {
+      "start": 37.09,
+      "end": 37.43,
+      "word": ",000",
+      "probability": 0.99211
+    },
+    {
+      "start": 37.43,
+      "end": 37.65,
+      "word": " units",
+      "probability": 0.99237
+    },
+    {
+      "start": 37.65,
+      "end": 38.15,
+      "word": " by",
+      "probability": 0.93588
+    },
+    {
+      "start": 38.15,
+      "end": 38.37,
+      "word": " year",
+      "probability": 0.82725
+    },
+    {
+      "start": 38.37,
+      "end": 38.63,
+      "word": " 3",
+      "probability": 0.64127
+    },
+    {
+      "start": 38.63,
+      "end": 38.93,
+      "word": " resulting",
+      "probability": 0.71434
+    },
+    {
+      "start": 38.93,
+      "end": 39.23,
+      "word": " in",
+      "probability": 0.99582
+    },
+    {
+      "start": 39.23,
+      "end": 39.71,
+      "word": " $120",
+      "probability": 0.86026
+    },
+    {
+      "start": 39.71,
+      "end": 40.39,
+      "word": ",000",
+      "probability": 0.99342
+    },
+    {
+      "start": 40.39,
+      "end": 40.71,
+      "word": " in",
+      "probability": 0.98722
+    },
+    {
+      "start": 40.71,
+      "end": 40.89,
+      "word": " sales.",
+      "probability": 0.99826
+    },
+    {
+      "start": 41.49,
+      "end": 41.59,
+      "word": " need",
+      "probability": 0.99419
+    },
+    {
+      "start": 41.59,
+      "end": 42.25,
+      "word": " 19k",
+      "probability": 0.52703
+    },
+    {
+      "start": 42.25,
+      "end": 42.45,
+      "word": " for",
+      "probability": 0.99651
+    },
+    {
+      "start": 42.45,
+      "end": 42.77,
+      "word": " development,",
+      "probability": 0.98005
+    },
+    {
+      "start": 42.97,
+      "end": 43.25,
+      "word": " manufacturing,",
+      "probability": 0.99931
+    },
+    {
+      "start": 43.63,
+      "end": 43.67,
+      "word": " and",
+      "probability": 0.96965
+    },
+    {
+      "start": 43.67,
+      "end": 43.97,
+      "word": " marketing.",
+      "probability": 0.99763
+    },
+    {
+      "start": 44.37,
+      "end": 44.49,
+      "word": " Investors",
+      "probability": 0.62369
+    },
+    {
+      "start": 44.49,
+      "end": 44.71,
+      "word": " can",
+      "probability": 0.99511
+    },
+    {
+      "start": 44.71,
+      "end": 44.89,
+      "word": " expect",
+      "probability": 0.91538
+    },
+    {
+      "start": 44.89,
+      "end": 45.05,
+      "word": " a",
+      "probability": 0.92174
+    },
+    {
+      "start": 45.05,
+      "end": 45.31,
+      "word": " 3x",
+      "probability": 0.84136
+    },
+    {
+      "start": 45.31,
+      "end": 45.59,
+      "word": " return",
+      "probability": 0.98411
+    },
+    {
+      "start": 45.59,
+      "end": 46.09,
+      "word": " by",
+      "probability": 0.94002
+    },
+    {
+      "start": 46.09,
+      "end": 46.29,
+      "word": " year",
+      "probability": 0.98257
+    },
+    {
+      "start": 46.29,
+      "end": 46.61,
+      "word": " 3.",
+      "probability": 0.89763
+    },
+    {
+      "start": 47.11,
+      "end": 47.33,
+      "word": " Don't",
+      "probability": 0.98923
+    },
+    {
+      "start": 47.33,
+      "end": 47.53,
+      "word": " let",
+      "probability": 0.9941
+    },
+    {
+      "start": 47.53,
+      "end": 48.07,
+      "word": " frostbite",
+      "probability": 0.78671
+    },
+    {
+      "start": 48.07,
+      "end": 48.39,
+      "word": " your",
+      "probability": 0.99034
+    },
+    {
+      "start": 48.39,
+      "end": 48.79,
+      "word": " buns.",
+      "probability": 0.96119
+    },
+    {
+      "start": 49.35,
+      "end": 49.41,
+      "word": " Get",
+      "probability": 0.98382
+    },
+    {
+      "start": 49.41,
+      "end": 49.55,
+      "word": " the",
+      "probability": 0.9853
+    },
+    {
+      "start": 49.55,
+      "end": 49.67,
+      "word": " hot",
+      "probability": 0.94922
+    },
+    {
+      "start": 49.67,
+      "end": 49.89,
+      "word": " seat.",
+      "probability": 0.95367
+    }
+  ],
+  "segments": [
+    {
+      "start": 3.63,
+      "end": 8.71,
+      "text": " It's a cold night and you're at your son's football game after the first quarter you realize these bleachers are so cold"
+    },
+    {
+      "start": 8.71,
+      "end": 15.01,
+      "text": " My butt is numb. I have the perfect solution the hot seat the hot seat is a cushion stadium seat with the heated base and back"
+    },
+    {
+      "start": 15.01,
+      "end": 20.29,
+      "text": " Now there are cushion stadium seats available that aren't heated and heated stadium pads that don't offer back support"
+    },
+    {
+      "start": 20.29,
+      "end": 26.49,
+      "text": " The hot seat combines these two elements providing a portable cushion heated stadium seat with a USB port to charge your mobile device"
+    },
+    {
+      "start": 26.49,
+      "end": 31.53,
+      "text": " According to world stadiums.com. There are over 73 million outdoor stadium seats in America alone"
+    },
+    {
+      "start": 31.53,
+      "end": 35.87,
+      "text": " I'll use the internet, my personal NFL connections, and amateur booster club"
+    },
+    {
+      "start": 35.87,
+      "end": 41.59,
+      "text": " organizations to sell 2,000 units by year 3 resulting in $120,000 in sales. I need"
+    },
+    {
+      "start": 41.59,
+      "end": 45.59,
+      "text": " 19k for development, manufacturing, and marketing. Investors can expect a 3x return"
+    },
+    {
+      "start": 45.59,
+      "end": 49.89,
+      "text": " by year 3. Don't let frostbite your buns. Get the hot seat."
+    }
+  ],
+  "created_at": "2026-12-07T13:28:48.459834+08:00"
+}

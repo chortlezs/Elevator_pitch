@@ -1,0 +1,23 @@
+{
+  "id": "V54",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "This way we provide a wider variety of fresher ingredients more affordably and more conveniently.",
+      "occurrence": 0,
+      "reason": "将供应方式概括为更鲜/便宜/便利，含收益新信息，重述边界需复核。",
+      "uncertain": true
+    }
+  ],
+  "notes": "主要为创业方案和亲历问题，不将所有经历当附带评论或举例。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "修订重述：将供应方式概括为更鲜/便宜/便利，含收益新信息，重述边界需复核。"
+    ],
+    "review_note": "重读全文；This way归纳前述供应方式的收益，仍可重述，但成本和便利也可能新结论，标不确定。"
+  }
+}

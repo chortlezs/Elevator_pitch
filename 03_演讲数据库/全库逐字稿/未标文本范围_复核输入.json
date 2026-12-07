@@ -1,0 +1,6067 @@
+{
+  "A01": [
+    {
+      "segment": 0,
+      "startOffset": 0,
+      "endOffset": 9,
+      "text": "[ MUSIC ]",
+      "start": 1.251,
+      "end": 5.5
+    },
+    {
+      "segment": 5,
+      "startOffset": 0,
+      "endOffset": 22,
+      "text": "Here's the scary part.",
+      "start": 18.985,
+      "end": 20.22
+    },
+    {
+      "segment": 10,
+      "startOffset": 0,
+      "endOffset": 31,
+      "text": "How many of us use smartphones?",
+      "start": 32.749,
+      "end": 34.701
+    },
+    {
+      "segment": 15,
+      "startOffset": 0,
+      "endOffset": 49,
+      "text": "Now this is where my research\nmakes a difference.",
+      "start": 52.502,
+      "end": 56.139
+    },
+    {
+      "segment": 27,
+      "startOffset": 32,
+      "endOffset": 68,
+      "text": "whereas my starting material weighs.",
+      "start": 101.734,
+      "end": 106.055
+    },
+    {
+      "segment": 32,
+      "startOffset": 0,
+      "endOffset": 10,
+      "text": "Thank you.",
+      "start": 118.818,
+      "end": 119.686
+    }
+  ],
+  "A05": [
+    {
+      "segment": 0,
+      "startOffset": 0,
+      "endOffset": 3,
+      "text": "Hi,",
+      "start": 2.96,
+      "end": 6.879
+    },
+    {
+      "segment": 0,
+      "startOffset": 24,
+      "endOffset": 27,
+      "text": "and",
+      "start": 2.96,
+      "end": 6.879
+    },
+    {
+      "segment": 2,
+      "startOffset": 25,
+      "endOffset": 34,
+      "text": "We became",
+      "start": 6.879,
+      "end": 11.599
+    },
+    {
+      "segment": 3,
+      "startOffset": 0,
+      "endOffset": 35,
+      "text": "interested in this project after an",
+      "start": 9.599,
+      "end": 13.36
+    },
+    {
+      "segment": 11,
+      "startOffset": 31,
+      "endOffset": 38,
+      "text": "To test",
+      "start": 25.6,
+      "end": 30.72
+    },
+    {
+      "segment": 12,
+      "startOffset": 0,
+      "endOffset": 5,
+      "text": "this,",
+      "start": 28.24,
+      "end": 33.2
+    },
+    {
+      "segment": 19,
+      "startOffset": 36,
+      "endOffset": 38,
+      "text": "As",
+      "start": 44.879,
+      "end": 48.8
+    },
+    {
+      "segment": 20,
+      "startOffset": 0,
+      "endOffset": 29,
+      "text": "the vineyard owners expected,",
+      "start": 47.12,
+      "end": 50.879
+    },
+    {
+      "segment": 22,
+      "startOffset": 19,
+      "endOffset": 35,
+      "text": "This aligns with",
+      "start": 50.879,
+      "end": 54.8
+    },
+    {
+      "segment": 23,
+      "startOffset": 0,
+      "endOffset": 30,
+      "text": "previous research showing that",
+      "start": 52.879,
+      "end": 56.8
+    }
+  ],
+  "A51": [
+    {
+      "segment": 0,
+      "startOffset": 0,
+      "endOffset": 3,
+      "text": "Hi,",
+      "start": 2.72,
+      "end": 7.36
+    },
+    {
+      "segment": 3,
+      "startOffset": 23,
+      "endOffset": 39,
+      "text": "[music] I wanted",
+      "start": 9.12,
+      "end": 12.44
+    },
+    {
+      "segment": 4,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "to take this global crisis and recycle",
+      "start": 10.72,
+      "end": 14.0
+    },
+    {
+      "segment": 5,
+      "startOffset": 0,
+      "endOffset": 31,
+      "text": "it into a sustainable solution,",
+      "start": 12.44,
+      "end": 15.48
+    },
+    {
+      "segment": 7,
+      "startOffset": 35,
+      "endOffset": 37,
+      "text": "My",
+      "start": 15.48,
+      "end": 18.995
+    },
+    {
+      "segment": 8,
+      "startOffset": 0,
+      "endOffset": 14,
+      "text": "dream began by",
+      "start": 17.52,
+      "end": 20.48
+    },
+    {
+      "segment": 12,
+      "startOffset": 33,
+      "endOffset": 40,
+      "text": "My next",
+      "start": 24.6,
+      "end": 27.56
+    },
+    {
+      "segment": 13,
+      "startOffset": 0,
+      "endOffset": 14,
+      "text": "steps included",
+      "start": 26.12,
+      "end": 29.24
+    },
+    {
+      "segment": 20,
+      "startOffset": 0,
+      "endOffset": 11,
+      "text": "The result,",
+      "start": 37.56,
+      "end": 41.72
+    },
+    {
+      "segment": 23,
+      "startOffset": 0,
+      "endOffset": 7,
+      "text": "[music]",
+      "start": 43.885,
+      "end": 45.96
+    },
+    {
+      "segment": 24,
+      "startOffset": 0,
+      "endOffset": 5,
+      "text": "While",
+      "start": 44.56,
+      "end": 48.2
+    }
+  ],
+  "A54": [
+    {
+      "segment": 0,
+      "startOffset": 0,
+      "endOffset": 15,
+      "text": "hello everybody",
+      "start": 1.0,
+      "end": 4.88
+    },
+    {
+      "segment": 4,
+      "startOffset": 19,
+      "endOffset": 35,
+      "text": "so as we all can",
+      "start": 10.36,
+      "end": 15.679
+    },
+    {
+      "segment": 5,
+      "startOffset": 0,
+      "endOffset": 10,
+      "text": "appreciate",
+      "start": 12.799,
+      "end": 18.279
+    },
+    {
+      "segment": 11,
+      "startOffset": 5,
+      "endOffset": 8,
+      "text": "and",
+      "start": 28.96,
+      "end": 34.92
+    },
+    {
+      "segment": 14,
+      "startOffset": 13,
+      "endOffset": 16,
+      "text": "and",
+      "start": 37.32,
+      "end": 42.719
+    },
+    {
+      "segment": 21,
+      "startOffset": 9,
+      "endOffset": 40,
+      "text": "and while we've made tremendous",
+      "start": 54.239,
+      "end": 58.519
+    },
+    {
+      "segment": 22,
+      "startOffset": 0,
+      "endOffset": 36,
+      "text": "strides since then we are constantly",
+      "start": 56.44,
+      "end": 60.239
+    },
+    {
+      "segment": 23,
+      "startOffset": 0,
+      "endOffset": 29,
+      "text": "learning new things about out",
+      "start": 58.519,
+      "end": 63.039
+    },
+    {
+      "segment": 24,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "fundamental processes that govern all",
+      "start": 60.239,
+      "end": 66.439
+    },
+    {
+      "segment": 25,
+      "startOffset": 0,
+      "endOffset": 11,
+      "text": "life and so",
+      "start": 63.039,
+      "end": 68.32
+    },
+    {
+      "segment": 34,
+      "startOffset": 0,
+      "endOffset": 16,
+      "text": "and we know that",
+      "start": 87.439,
+      "end": 92.52
+    },
+    {
+      "segment": 37,
+      "startOffset": 8,
+      "endOffset": 10,
+      "text": "so",
+      "start": 95.159,
+      "end": 100.68
+    },
+    {
+      "segment": 41,
+      "startOffset": 8,
+      "endOffset": 13,
+      "text": "thank",
+      "start": 106.68,
+      "end": 112.159
+    },
+    {
+      "segment": 42,
+      "startOffset": 0,
+      "endOffset": 3,
+      "text": "you",
+      "start": 109.159,
+      "end": 112.159
+    }
+  ],
+  "C04": [
+    {
+      "segment": 0,
+      "startOffset": 0,
+      "endOffset": 3,
+      "text": "and",
+      "start": 1.94,
+      "end": 7.259
+    },
+    {
+      "segment": 10,
+      "startOffset": 0,
+      "endOffset": 21,
+      "text": "and pursuance to this",
+      "start": 26.939,
+      "end": 31.199
+    },
+    {
+      "segment": 11,
+      "startOffset": 16,
+      "endOffset": 32,
+      "text": "Marcus July said",
+      "start": 29.4,
+      "end": 34.26
+    },
+    {
+      "segment": 12,
+      "startOffset": 0,
+      "endOffset": 31,
+      "text": "operated by Lamor and dorati at",
+      "start": 31.199,
+      "end": 36.5
+    },
+    {
+      "segment": 13,
+      "startOffset": 0,
+      "endOffset": 34,
+      "text": "observatory in Columbia University",
+      "start": 34.26,
+      "end": 39.54
+    },
+    {
+      "segment": 16,
+      "startOffset": 32,
+      "endOffset": 40,
+      "text": "and most",
+      "start": 42.0,
+      "end": 47.16
+    },
+    {
+      "segment": 17,
+      "startOffset": 0,
+      "endOffset": 31,
+      "text": "especially or most specifically",
+      "start": 44.82,
+      "end": 49.14
+    },
+    {
+      "segment": 19,
+      "startOffset": 16,
+      "endOffset": 39,
+      "text": "once we descend back to",
+      "start": 49.14,
+      "end": 54.66
+    },
+    {
+      "segment": 20,
+      "startOffset": 0,
+      "endOffset": 20,
+      "text": "the Marcus July said",
+      "start": 52.32,
+      "end": 57.0
+    },
+    {
+      "segment": 32,
+      "startOffset": 0,
+      "endOffset": 15,
+      "text": "to wide acclaim",
+      "start": 86.64,
+      "end": 92.58
+    },
+    {
+      "segment": 36,
+      "startOffset": 25,
+      "endOffset": 28,
+      "text": "and",
+      "start": 97.38,
+      "end": 102.0
+    },
+    {
+      "segment": 41,
+      "startOffset": 0,
+      "endOffset": 35,
+      "text": "thank you so much for watching this",
+      "start": 110.579,
+      "end": 114.78
+    },
+    {
+      "segment": 42,
+      "startOffset": 0,
+      "endOffset": 34,
+      "text": "video and I hope to see you at the",
+      "start": 112.259,
+      "end": 117.18
+    },
+    {
+      "segment": 43,
+      "startOffset": 0,
+      "endOffset": 36,
+      "text": "Houston geological society's student",
+      "start": 114.78,
+      "end": 119.899
+    },
+    {
+      "segment": 44,
+      "startOffset": 0,
+      "endOffset": 4,
+      "text": "Expo",
+      "start": 117.18,
+      "end": 119.899
+    }
+  ],
+  "C21": [
+    {
+      "segment": 0,
+      "startOffset": 0,
+      "endOffset": 4,
+      "text": "Hey.",
+      "start": 0.48,
+      "end": 1.28
+    },
+    {
+      "segment": 1,
+      "startOffset": 0,
+      "endOffset": 4,
+      "text": "Hey.",
+      "start": 0.92,
+      "end": 3.24
+    },
+    {
+      "segment": 6,
+      "startOffset": 0,
+      "endOffset": 21,
+      "text": "I'm proud to say that",
+      "start": 8.64,
+      "end": 11.28
+    },
+    {
+      "segment": 9,
+      "startOffset": 0,
+      "endOffset": 4,
+      "text": "Wow.",
+      "start": 12.68,
+      "end": 14.84
+    },
+    {
+      "segment": 10,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "During my four years of education, I had",
+      "start": 13.12,
+      "end": 16.48
+    },
+    {
+      "segment": 11,
+      "startOffset": 0,
+      "endOffset": 31,
+      "text": "opportunity to do two different",
+      "start": 14.84,
+      "end": 18.52
+    },
+    {
+      "segment": 12,
+      "startOffset": 0,
+      "endOffset": 12,
+      "text": "internships.",
+      "start": 16.48,
+      "end": 20.08
+    },
+    {
+      "segment": 21,
+      "startOffset": 30,
+      "endOffset": 39,
+      "text": "Thanks to",
+      "start": 33.64,
+      "end": 37.6
+    },
+    {
+      "segment": 22,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "these internships and my education, I",
+      "start": 35.48,
+      "end": 39.48
+    },
+    {
+      "segment": 23,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "acquired a lot of different skills. The",
+      "start": 37.6,
+      "end": 40.72
+    },
+    {
+      "segment": 24,
+      "startOffset": 0,
+      "endOffset": 33,
+      "text": "first one I want to talk about is",
+      "start": 39.48,
+      "end": 41.88
+    },
+    {
+      "segment": 25,
+      "startOffset": 0,
+      "endOffset": 10,
+      "text": "Photoshop.",
+      "start": 40.72,
+      "end": 44.08
+    },
+    {
+      "segment": 28,
+      "startOffset": 0,
+      "endOffset": 20,
+      "text": "Next is Illustrator.",
+      "start": 46.16,
+      "end": 50.84
+    },
+    {
+      "segment": 29,
+      "startOffset": 32,
+      "endOffset": 38,
+      "text": "I also",
+      "start": 48.6,
+      "end": 52.96
+    },
+    {
+      "segment": 30,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "really like to work with Premiere Pro.",
+      "start": 50.84,
+      "end": 55.28
+    },
+    {
+      "segment": 32,
+      "startOffset": 28,
+      "endOffset": 39,
+      "text": "Last in the",
+      "start": 55.28,
+      "end": 59.56
+    },
+    {
+      "segment": 33,
+      "startOffset": 0,
+      "endOffset": 34,
+      "text": "Creative Cloud family is InDesign.",
+      "start": 57.6,
+      "end": 61.16
+    },
+    {
+      "segment": 37,
+      "startOffset": 11,
+      "endOffset": 14,
+      "text": "and",
+      "start": 64.8,
+      "end": 68.44
+    },
+    {
+      "segment": 40,
+      "startOffset": 0,
+      "endOffset": 34,
+      "text": "Thank you very much for your time.",
+      "start": 69.96,
+      "end": 74.6
+    },
+    {
+      "segment": 42,
+      "startOffset": 0,
+      "endOffset": 9,
+      "text": "Cut that.",
+      "start": 76.0,
+      "end": 78.24
+    }
+  ],
+  "C27": [
+    {
+      "segment": 0,
+      "startOffset": 0,
+      "endOffset": 2,
+      "text": "hi",
+      "start": 1.079,
+      "end": 4.759
+    },
+    {
+      "segment": 3,
+      "startOffset": 14,
+      "endOffset": 38,
+      "text": "he is on one hand really",
+      "start": 6.279,
+      "end": 11.84
+    },
+    {
+      "segment": 4,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "adventurous and spontaneous pretty cool",
+      "start": 9.519,
+      "end": 15.44
+    },
+    {
+      "segment": 5,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "day out but he's also very driven and",
+      "start": 11.84,
+      "end": 18.119
+    },
+    {
+      "segment": 6,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "very detail oriented it's not a 5 square",
+      "start": 15.44,
+      "end": 20.76
+    },
+    {
+      "segment": 7,
+      "startOffset": 0,
+      "endOffset": 34,
+      "text": "kilometer beautiful island off the",
+      "start": 18.119,
+      "end": 23.0
+    },
+    {
+      "segment": 8,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "Northeast Coast of Australia Cody is one",
+      "start": 20.76,
+      "end": 24.68
+    },
+    {
+      "segment": 9,
+      "startOffset": 0,
+      "endOffset": 36,
+      "text": "of the most energetic and passionate",
+      "start": 23.0,
+      "end": 28.119
+    },
+    {
+      "segment": 10,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "people I know but with a little bit of",
+      "start": 24.68,
+      "end": 31.519
+    },
+    {
+      "segment": 11,
+      "startOffset": 0,
+      "endOffset": 35,
+      "text": "creativity Cody serious brings life",
+      "start": 28.119,
+      "end": 33.6
+    },
+    {
+      "segment": 12,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "everywhere he goes you can go a long way",
+      "start": 31.519,
+      "end": 35.239
+    },
+    {
+      "segment": 18,
+      "startOffset": 12,
+      "endOffset": 36,
+      "text": "I'm not going to go over",
+      "start": 46.039,
+      "end": 50.84
+    },
+    {
+      "segment": 19,
+      "startOffset": 0,
+      "endOffset": 34,
+      "text": "there cuz there's some uh some iri",
+      "start": 47.84,
+      "end": 53.28
+    },
+    {
+      "segment": 20,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "jellyfish so I don't we going to steer",
+      "start": 50.84,
+      "end": 54.64
+    },
+    {
+      "segment": 21,
+      "startOffset": 0,
+      "endOffset": 36,
+      "text": "clear and I'm willing to go to Great",
+      "start": 53.28,
+      "end": 57.199
+    },
+    {
+      "segment": 22,
+      "startOffset": 0,
+      "endOffset": 36,
+      "text": "Lengths I can feel ice happening you",
+      "start": 54.64,
+      "end": 61.76
+    },
+    {
+      "segment": 23,
+      "startOffset": 0,
+      "endOffset": 35,
+      "text": "have to see the lion fish sometimes",
+      "start": 57.199,
+      "end": 61.76
+    }
+  ],
+  "C34": [
+    {
+      "segment": 0,
+      "startOffset": 0,
+      "endOffset": 9,
+      "text": "this july",
+      "start": 0.16,
+      "end": 6.64
+    },
+    {
+      "segment": 2,
+      "startOffset": 0,
+      "endOffset": 8,
+      "text": "hi there",
+      "start": 10.32,
+      "end": 14.639
+    },
+    {
+      "segment": 11,
+      "startOffset": 28,
+      "endOffset": 31,
+      "text": "and",
+      "start": 32.0,
+      "end": 34.64
+    },
+    {
+      "segment": 18,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "most tv shows show people getting voted",
+      "start": 44.399,
+      "end": 48.879
+    },
+    {
+      "segment": 19,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "off the island but i want to get voted",
+      "start": 46.64,
+      "end": 54.079
+    },
+    {
+      "segment": 20,
+      "startOffset": 0,
+      "endOffset": 5,
+      "text": "on so",
+      "start": 48.879,
+      "end": 54.079
+    },
+    {
+      "segment": 20,
+      "startOffset": 25,
+      "endOffset": 40,
+      "text": "but most of all",
+      "start": 48.879,
+      "end": 54.079
+    },
+    {
+      "segment": 21,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "vote for my mom she's sick of me living",
+      "start": 54.32,
+      "end": 59.84
+    },
+    {
+      "segment": 22,
+      "startOffset": 0,
+      "endOffset": 15,
+      "text": "in her basement",
+      "start": 56.719,
+      "end": 59.84
+    }
+  ],
+  "C22": [
+    {
+      "segment": 0,
+      "startOffset": 0,
+      "endOffset": 7,
+      "text": "[Music]",
+      "start": 0.11,
+      "end": 11.519
+    },
+    {
+      "segment": 1,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "hello there welcome to my channel thank",
+      "start": 9.599,
+      "end": 13.44
+    },
+    {
+      "segment": 2,
+      "startOffset": 0,
+      "endOffset": 35,
+      "text": "you so much for watching this video",
+      "start": 11.519,
+      "end": 16.0
+    },
+    {
+      "segment": 4,
+      "startOffset": 8,
+      "endOffset": 15,
+      "text": "that is",
+      "start": 16.0,
+      "end": 20.48
+    },
+    {
+      "segment": 12,
+      "startOffset": 33,
+      "endOffset": 35,
+      "text": "to",
+      "start": 35.36,
+      "end": 39.2
+    },
+    {
+      "segment": 22,
+      "startOffset": 0,
+      "endOffset": 35,
+      "text": "well you as a business owner should",
+      "start": 60.079,
+      "end": 64.239
+    },
+    {
+      "segment": 31,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "well thank you so much for watching and",
+      "start": 78.4,
+      "end": 82.08
+    },
+    {
+      "segment": 32,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "i'm looking forward to working with you",
+      "start": 80.08,
+      "end": 86.28
+    },
+    {
+      "segment": 33,
+      "startOffset": 0,
+      "endOffset": 20,
+      "text": "have a great day bye",
+      "start": 82.08,
+      "end": 86.28
+    },
+    {
+      "segment": 34,
+      "startOffset": 0,
+      "endOffset": 7,
+      "text": "[Music]",
+      "start": 86.55,
+      "end": 94.479
+    },
+    {
+      "segment": 35,
+      "startOffset": 0,
+      "endOffset": 3,
+      "text": "you",
+      "start": 92.4,
+      "end": 94.479
+    }
+  ],
+  "V01": [
+    {
+      "segment": 0,
+      "startOffset": 0,
+      "endOffset": 3,
+      "text": "Hi,",
+      "start": 1.68,
+      "end": 6.24
+    },
+    {
+      "segment": 3,
+      "startOffset": 18,
+      "endOffset": 29,
+      "text": "Um, we make",
+      "start": 8.32,
+      "end": 15.28
+    },
+    {
+      "segment": 4,
+      "startOffset": 0,
+      "endOffset": 9,
+      "text": "care hair",
+      "start": 12.12,
+      "end": 17.359
+    },
+    {
+      "segment": 12,
+      "startOffset": 13,
+      "endOffset": 38,
+      "text": "And the solution is the M",
+      "start": 32.44,
+      "end": 37.2
+    },
+    {
+      "segment": 14,
+      "startOffset": 9,
+      "endOffset": 31,
+      "text": "Um it's a three in one",
+      "start": 37.2,
+      "end": 42.8
+    },
+    {
+      "segment": 15,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "patentable beauty tool that is easy to",
+      "start": 39.92,
+      "end": 45.04
+    },
+    {
+      "segment": 16,
+      "startOffset": 0,
+      "endOffset": 4,
+      "text": "use.",
+      "start": 42.8,
+      "end": 48.399
+    },
+    {
+      "segment": 19,
+      "startOffset": 10,
+      "endOffset": 25,
+      "text": "This uh is a is",
+      "start": 50.079,
+      "end": 59.199
+    },
+    {
+      "segment": 20,
+      "startOffset": 35,
+      "endOffset": 38,
+      "text": "Um,",
+      "start": 54.399,
+      "end": 61.199
+    },
+    {
+      "segment": 21,
+      "startOffset": 0,
+      "endOffset": 35,
+      "text": "and it does all the work for us. It",
+      "start": 59.199,
+      "end": 64.559
+    },
+    {
+      "segment": 22,
+      "startOffset": 0,
+      "endOffset": 25,
+      "text": "parts our hair for us and",
+      "start": 61.199,
+      "end": 66.159
+    },
+    {
+      "segment": 24,
+      "startOffset": 32,
+      "endOffset": 37,
+      "text": "while",
+      "start": 66.159,
+      "end": 69.52
+    },
+    {
+      "segment": 26,
+      "startOffset": 18,
+      "endOffset": 39,
+      "text": "We don't have because",
+      "start": 69.52,
+      "end": 73.92
+    },
+    {
+      "segment": 27,
+      "startOffset": 0,
+      "endOffset": 11,
+      "text": "of the mop,",
+      "start": 72.0,
+      "end": 76.32
+    },
+    {
+      "segment": 30,
+      "startOffset": 0,
+      "endOffset": 6,
+      "text": "and uh",
+      "start": 79.52,
+      "end": 85.28
+    },
+    {
+      "segment": 31,
+      "startOffset": 13,
+      "endOffset": 40,
+      "text": "because of LA Virgo design.",
+      "start": 82.24,
+      "end": 86.88
+    },
+    {
+      "segment": 32,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "And that's why we're super excited for",
+      "start": 85.28,
+      "end": 88.88
+    },
+    {
+      "segment": 39,
+      "startOffset": 14,
+      "endOffset": 16,
+      "text": "Um",
+      "start": 100.6,
+      "end": 107.04
+    },
+    {
+      "segment": 41,
+      "startOffset": 23,
+      "endOffset": 40,
+      "text": "We're finding our",
+      "start": 107.04,
+      "end": 113.119
+    },
+    {
+      "segment": 42,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "uh functional prototype and we're just",
+      "start": 110.32,
+      "end": 115.52
+    },
+    {
+      "segment": 43,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "getting started. Thank you. Thank you",
+      "start": 113.119,
+      "end": 119.36
+    },
+    {
+      "segment": 44,
+      "startOffset": 0,
+      "endOffset": 31,
+      "text": "for your time and support. Bye.",
+      "start": 115.52,
+      "end": 119.36
+    }
+  ],
+  "V09": [
+    {
+      "segment": 0,
+      "startOffset": 0,
+      "endOffset": 9,
+      "text": "all right",
+      "start": 1.26,
+      "end": 5.6
+    },
+    {
+      "segment": 1,
+      "startOffset": 0,
+      "endOffset": 2,
+      "text": "um",
+      "start": 3.54,
+      "end": 5.6
+    },
+    {
+      "segment": 2,
+      "startOffset": 0,
+      "endOffset": 2,
+      "text": "so",
+      "start": 10.86,
+      "end": 14.16
+    },
+    {
+      "segment": 7,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "um there's a lot of solutions out there",
+      "start": 20.22,
+      "end": 23.76
+    },
+    {
+      "segment": 8,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "and one of our main ones that we do as a",
+      "start": 21.66,
+      "end": 25.56
+    },
+    {
+      "segment": 9,
+      "startOffset": 0,
+      "endOffset": 30,
+      "text": "country is we have boat covers",
+      "start": 23.76,
+      "end": 28.019
+    },
+    {
+      "segment": 12,
+      "startOffset": 33,
+      "endOffset": 39,
+      "text": "so how",
+      "start": 30.539,
+      "end": 34.5
+    },
+    {
+      "segment": 13,
+      "startOffset": 0,
+      "endOffset": 36,
+      "text": "do we fix and there have been people",
+      "start": 33.059,
+      "end": 36.239
+    },
+    {
+      "segment": 14,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "that have come before me and have tried",
+      "start": 34.5,
+      "end": 37.739
+    },
+    {
+      "segment": 15,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "to solve this problem as well there's",
+      "start": 36.239,
+      "end": 39.48
+    },
+    {
+      "segment": 21,
+      "startOffset": 6,
+      "endOffset": 20,
+      "text": "and as well as",
+      "start": 47.219,
+      "end": 52.26
+    },
+    {
+      "segment": 23,
+      "startOffset": 28,
+      "endOffset": 40,
+      "text": "so here's my",
+      "start": 52.26,
+      "end": 56.879
+    },
+    {
+      "segment": 24,
+      "startOffset": 0,
+      "endOffset": 8,
+      "text": "solution",
+      "start": 54.42,
+      "end": 59.039
+    },
+    {
+      "segment": 29,
+      "startOffset": 36,
+      "endOffset": 39,
+      "text": "and",
+      "start": 66.119,
+      "end": 69.9
+    },
+    {
+      "segment": 31,
+      "startOffset": 6,
+      "endOffset": 15,
+      "text": "thank you",
+      "start": 69.9,
+      "end": 72.799
+    }
+  ],
+  "V11": [
+    {
+      "segment": 1,
+      "startOffset": 7,
+      "endOffset": 10,
+      "text": "and",
+      "start": 4.2,
+      "end": 8.28
+    },
+    {
+      "segment": 8,
+      "startOffset": 6,
+      "endOffset": 27,
+      "text": "Ladies and gentlemen,",
+      "start": 16.56,
+      "end": 20.56
+    },
+    {
+      "segment": 9,
+      "startOffset": 16,
+      "endOffset": 29,
+      "text": "That's right,",
+      "start": 18.6,
+      "end": 23.04
+    },
+    {
+      "segment": 10,
+      "startOffset": 26,
+      "endOffset": 38,
+      "text": "So, how does",
+      "start": 20.56,
+      "end": 25.0
+    },
+    {
+      "segment": 11,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "coffee cup advertising work? Well, we",
+      "start": 23.04,
+      "end": 27.04
+    },
+    {
+      "segment": 12,
+      "startOffset": 0,
+      "endOffset": 3,
+      "text": "got",
+      "start": 25.0,
+      "end": 28.44
+    },
+    {
+      "segment": 16,
+      "startOffset": 10,
+      "endOffset": 39,
+      "text": "Now, why does someone want to",
+      "start": 32.04,
+      "end": 35.6
+    },
+    {
+      "segment": 17,
+      "startOffset": 0,
+      "endOffset": 26,
+      "text": "advertise on a coffee cup?",
+      "start": 33.96,
+      "end": 37.68
+    },
+    {
+      "segment": 22,
+      "startOffset": 34,
+      "endOffset": 37,
+      "text": "And",
+      "start": 42.16,
+      "end": 45.16
+    },
+    {
+      "segment": 26,
+      "startOffset": 26,
+      "endOffset": 38,
+      "text": "Why does cup",
+      "start": 48.52,
+      "end": 52.2
+    },
+    {
+      "segment": 27,
+      "startOffset": 0,
+      "endOffset": 24,
+      "text": "What's in it for Cup Ad?",
+      "start": 50.44,
+      "end": 54.04
+    },
+    {
+      "segment": 29,
+      "startOffset": 15,
+      "endOffset": 39,
+      "text": "And what's in it for the",
+      "start": 54.04,
+      "end": 57.48
+    },
+    {
+      "segment": 30,
+      "startOffset": 0,
+      "endOffset": 20,
+      "text": "coffee stands? Well,",
+      "start": 55.48,
+      "end": 58.72
+    },
+    {
+      "segment": 31,
+      "startOffset": 0,
+      "endOffset": 35,
+      "text": "when most people think about coffee",
+      "start": 57.48,
+      "end": 60.32
+    },
+    {
+      "segment": 32,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "stands, they think about Starbucks. But",
+      "start": 58.72,
+      "end": 62.04
+    },
+    {
+      "segment": 37,
+      "startOffset": 22,
+      "endOffset": 25,
+      "text": "So,",
+      "start": 66.28,
+      "end": 70.56
+    },
+    {
+      "segment": 40,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "They like these savings so much, ladies",
+      "start": 72.08,
+      "end": 75.2
+    },
+    {
+      "segment": 41,
+      "startOffset": 0,
+      "endOffset": 19,
+      "text": "and gentlemen, that",
+      "start": 73.36,
+      "end": 76.96
+    },
+    {
+      "segment": 44,
+      "startOffset": 21,
+      "endOffset": 33,
+      "text": "What kind of",
+      "start": 78.28,
+      "end": 80.88
+    },
+    {
+      "segment": 45,
+      "startOffset": 0,
+      "endOffset": 33,
+      "text": "momentum have we started for this",
+      "start": 79.84,
+      "end": 83.24
+    },
+    {
+      "segment": 46,
+      "startOffset": 0,
+      "endOffset": 8,
+      "text": "company?",
+      "start": 80.88,
+      "end": 84.68
+    },
+    {
+      "segment": 57,
+      "startOffset": 20,
+      "endOffset": 37,
+      "text": "And we've already",
+      "start": 102.68,
+      "end": 105.56
+    },
+    {
+      "segment": 58,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "started this, ladies and gentlemen. In",
+      "start": 104.16,
+      "end": 107.96
+    },
+    {
+      "segment": 59,
+      "startOffset": 0,
+      "endOffset": 5,
+      "text": "fact,",
+      "start": 105.56,
+      "end": 109.48
+    },
+    {
+      "segment": 61,
+      "startOffset": 19,
+      "endOffset": 39,
+      "text": "Thank you very much.",
+      "start": 109.48,
+      "end": 114.6
+    },
+    {
+      "segment": 62,
+      "startOffset": 0,
+      "endOffset": 4,
+      "text": "Woo!",
+      "start": 112.44,
+      "end": 114.6
+    }
+  ],
+  "V56": [
+    {
+      "segment": 2,
+      "startOffset": 20,
+      "endOffset": 23,
+      "text": "and",
+      "start": 9.0,
+      "end": 11.58
+    },
+    {
+      "segment": 6,
+      "startOffset": 5,
+      "endOffset": 28,
+      "text": "I needed college supply",
+      "start": 14.61,
+      "end": 19.349
+    },
+    {
+      "segment": 15,
+      "startOffset": 29,
+      "endOffset": 32,
+      "text": "and",
+      "start": 33.809,
+      "end": 37.44
+    },
+    {
+      "segment": 22,
+      "startOffset": 7,
+      "endOffset": 30,
+      "text": "and I can tell you that",
+      "start": 47.67,
+      "end": 52.55
+    },
+    {
+      "segment": 24,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "because it's college simplified thank",
+      "start": 52.55,
+      "end": 58.07
+    },
+    {
+      "segment": 25,
+      "startOffset": 0,
+      "endOffset": 3,
+      "text": "you",
+      "start": 55.949,
+      "end": 58.07
+    }
+  ],
+  "V62": [
+    {
+      "segment": 18,
+      "startOffset": 19,
+      "endOffset": 45,
+      "text": "- Make Friends, Go Places!",
+      "start": 61.77,
+      "end": 64.44
+    }
+  ],
+  "A47": [
+    {
+      "segment": 6,
+      "startOffset": 27,
+      "endOffset": 35,
+      "text": "which is",
+      "start": 15.08,
+      "end": 18.48
+    },
+    {
+      "segment": 7,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "appropriate for my major as I explore",
+      "start": 16.52,
+      "end": 20.08
+    },
+    {
+      "segment": 8,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "working against anticipated norms and",
+      "start": 18.48,
+      "end": 22.359
+    },
+    {
+      "segment": 9,
+      "startOffset": 0,
+      "endOffset": 30,
+      "text": "dance to conduct This research",
+      "start": 20.08,
+      "end": 23.48
+    },
+    {
+      "segment": 13,
+      "startOffset": 18,
+      "endOffset": 21,
+      "text": "and",
+      "start": 27.599,
+      "end": 29.96
+    },
+    {
+      "segment": 24,
+      "startOffset": 26,
+      "endOffset": 40,
+      "text": "investigations",
+      "start": 45.32,
+      "end": 48.92
+    },
+    {
+      "segment": 25,
+      "startOffset": 0,
+      "endOffset": 9,
+      "text": "like this",
+      "start": 47.68,
+      "end": 50.719
+    },
+    {
+      "segment": 30,
+      "startOffset": 12,
+      "endOffset": 40,
+      "text": "thank you for considering my",
+      "start": 56.199,
+      "end": 61.199
+    },
+    {
+      "segment": 31,
+      "startOffset": 0,
+      "endOffset": 8,
+      "text": "research",
+      "start": 58.199,
+      "end": 61.199
+    }
+  ],
+  "A02": [
+    {
+      "segment": 0,
+      "startOffset": 0,
+      "endOffset": 9,
+      "text": "[ MUSIC ]",
+      "start": 1.711,
+      "end": 5.716
+    },
+    {
+      "segment": 10,
+      "startOffset": 32,
+      "endOffset": 33,
+      "text": ",",
+      "start": 32.732,
+      "end": 36.569
+    },
+    {
+      "segment": 15,
+      "startOffset": 0,
+      "endOffset": 77,
+      "text": "This process is reliant on one key\nlinchpin...bacteria, which take the plants",
+      "start": 47.213,
+      "end": 52.886
+    },
+    {
+      "segment": 16,
+      "startOffset": 0,
+      "endOffset": 63,
+      "text": "and convert them into compounds,\nwhich we use to make the fuel.",
+      "start": 52.886,
+      "end": 56.056
+    },
+    {
+      "segment": 31,
+      "startOffset": 0,
+      "endOffset": 18,
+      "text": "Without them, we'd",
+      "start": 102.368,
+      "end": 103.253
+    },
+    {
+      "segment": 32,
+      "startOffset": 0,
+      "endOffset": 76,
+      "text": "be trying to speak a foreign language\nwith little more than trial and error.",
+      "start": 103.253,
+      "end": 106.523
+    },
+    {
+      "segment": 36,
+      "startOffset": 0,
+      "endOffset": 10,
+      "text": "Thank you.",
+      "start": 116.449,
+      "end": 117.183
+    },
+    {
+      "segment": 37,
+      "startOffset": 0,
+      "endOffset": 12,
+      "text": "[ CLAPPING ]",
+      "start": 117.257,
+      "end": 119.655
+    },
+    {
+      "segment": 38,
+      "startOffset": 0,
+      "endOffset": 9,
+      "text": "[ MUSIC ]",
+      "start": 119.655,
+      "end": 126.199
+    }
+  ],
+  "A03": [
+    {
+      "segment": 0,
+      "startOffset": 0,
+      "endOffset": 9,
+      "text": "[ MUSIC ]",
+      "start": 0.001,
+      "end": 4.262
+    },
+    {
+      "segment": 1,
+      "startOffset": 0,
+      "endOffset": 30,
+      "text": "So we all love cookies, right?",
+      "start": 4.337,
+      "end": 6.489
+    },
+    {
+      "segment": 2,
+      "startOffset": 0,
+      "endOffset": 63,
+      "text": "But the only kind we almost always reject\nare the digital ones.",
+      "start": 6.489,
+      "end": 10.61
+    },
+    {
+      "segment": 6,
+      "startOffset": 0,
+      "endOffset": 46,
+      "text": "Essentially,\nthe devices that convert natural,",
+      "start": 20.253,
+      "end": 23.339
+    },
+    {
+      "segment": 7,
+      "startOffset": 0,
+      "endOffset": 54,
+      "text": "unpredictable chaos\ninto zeros, random zeros and ones.",
+      "start": 23.339,
+      "end": 27.01
+    },
+    {
+      "segment": 29,
+      "startOffset": 0,
+      "endOffset": 45,
+      "text": "And as you can see,\nit's extremely nonlinear.",
+      "start": 94.811,
+      "end": 97.697
+    },
+    {
+      "segment": 34,
+      "startOffset": 0,
+      "endOffset": 10,
+      "text": "Thank you.",
+      "start": 113.78,
+      "end": 114.514
+    },
+    {
+      "segment": 35,
+      "startOffset": 0,
+      "endOffset": 9,
+      "text": "[ MUSIC ]",
+      "start": 114.72,
+      "end": 122.233
+    }
+  ],
+  "A04": [
+    {
+      "segment": 0,
+      "startOffset": 0,
+      "endOffset": 9,
+      "text": "[ MUSIC ]",
+      "start": 0.001,
+      "end": 4.636
+    },
+    {
+      "segment": 1,
+      "startOffset": 0,
+      "endOffset": 34,
+      "text": "Have you ever heard of Permafrost?",
+      "start": 4.954,
+      "end": 7.04
+    },
+    {
+      "segment": 2,
+      "startOffset": 0,
+      "endOffset": 48,
+      "text": "You might have,\nbut living here in Pennsylvania,",
+      "start": 7.04,
+      "end": 9.642
+    },
+    {
+      "segment": 3,
+      "startOffset": 0,
+      "endOffset": 60,
+      "text": "it probably doesn't feel like something\nthat matters to you.",
+      "start": 9.642,
+      "end": 12.595
+    },
+    {
+      "segment": 4,
+      "startOffset": 0,
+      "endOffset": 32,
+      "text": "But actually it does. Permafrost",
+      "start": 12.595,
+      "end": 15.115
+    },
+    {
+      "segment": 5,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "is the frozen ground beneath the Arctic?",
+      "start": 15.115,
+      "end": 17.467
+    },
+    {
+      "segment": 6,
+      "startOffset": 0,
+      "endOffset": 41,
+      "text": "Now, let's think about this for a moment.",
+      "start": 17.467,
+      "end": 19.636
+    },
+    {
+      "segment": 9,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "You might ask me, how is that possible?",
+      "start": 25.592,
+      "end": 27.961
+    },
+    {
+      "segment": 10,
+      "startOffset": 0,
+      "endOffset": 71,
+      "text": "Well, to find the answer, we have to\ntravel to the coldest part of art.",
+      "start": 27.961,
+      "end": 32.232
+    },
+    {
+      "segment": 11,
+      "startOffset": 0,
+      "endOffset": 43,
+      "text": "Places\nlike Siberia, Alaska and the Arctic,",
+      "start": 32.282,
+      "end": 35.468
+    },
+    {
+      "segment": 12,
+      "startOffset": 0,
+      "endOffset": 49,
+      "text": "which you could call the true home\nof Permafrost.",
+      "start": 35.518,
+      "end": 38.438
+    },
+    {
+      "segment": 26,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "And that's where my research comes in.",
+      "start": 80.68,
+      "end": 83.666
+    },
+    {
+      "segment": 34,
+      "startOffset": 0,
+      "endOffset": 10,
+      "text": "Thank you.",
+      "start": 108.558,
+      "end": 109.564
+    },
+    {
+      "segment": 35,
+      "startOffset": 0,
+      "endOffset": 12,
+      "text": "[ APPLAUSE ]",
+      "start": 109.706,
+      "end": 111.53
+    },
+    {
+      "segment": 36,
+      "startOffset": 0,
+      "endOffset": 9,
+      "text": "[ MUSIC ]",
+      "start": 111.53,
+      "end": 116.95
+    }
+  ],
+  "A07": [],
+  "A08": [
+    {
+      "segment": 0,
+      "startOffset": 23,
+      "endOffset": 40,
+      "text": "and this semester",
+      "start": 4.88,
+      "end": 8.32
+    },
+    {
+      "segment": 1,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "I'll be doing a research project focused",
+      "start": 6.72,
+      "end": 10.32
+    },
+    {
+      "segment": 2,
+      "startOffset": 0,
+      "endOffset": 34,
+      "text": "on doing vegetation surveys in and",
+      "start": 8.32,
+      "end": 12.559
+    },
+    {
+      "segment": 3,
+      "startOffset": 0,
+      "endOffset": 36,
+      "text": "around the area affected by the flat",
+      "start": 10.32,
+      "end": 15.679
+    },
+    {
+      "segment": 4,
+      "startOffset": 0,
+      "endOffset": 13,
+      "text": "fire of 2021.",
+      "start": 12.559,
+      "end": 17.76
+    }
+  ],
+  "A09": [
+    {
+      "segment": 27,
+      "startOffset": 35,
+      "endOffset": 40,
+      "text": "Thank",
+      "start": 58.48,
+      "end": 63.6
+    },
+    {
+      "segment": 28,
+      "startOffset": 0,
+      "endOffset": 32,
+      "text": "you for considering my research.",
+      "start": 60.399,
+      "end": 63.6
+    }
+  ],
+  "A10": [
+    {
+      "segment": 0,
+      "startOffset": 0,
+      "endOffset": 33,
+      "text": "Rebuilding habits Relieving pain.",
+      "start": 14.64,
+      "end": 18.96
+    },
+    {
+      "segment": 4,
+      "startOffset": 49,
+      "endOffset": 95,
+      "text": "We help people regain control over their daily",
+      "start": 32.96,
+      "end": 38.88
+    },
+    {
+      "segment": 5,
+      "startOffset": 0,
+      "endOffset": 65,
+      "text": "routinesWe help people regain control over their \ndaily routines,",
+      "start": 38.88,
+      "end": 41.2
+    }
+  ],
+  "A11": [],
+  "A12": [],
+  "A13": [
+    {
+      "segment": 14,
+      "startOffset": 0,
+      "endOffset": 10,
+      "text": "Thank you.",
+      "start": 64.4,
+      "end": 65.2
+    }
+  ],
+  "A14": [],
+  "A15": [],
+  "A16": [],
+  "A23": [
+    {
+      "segment": 0,
+      "startOffset": 0,
+      "endOffset": 7,
+      "text": "[Music]",
+      "start": 0.39,
+      "end": 3.28
+    },
+    {
+      "segment": 31,
+      "startOffset": 14,
+      "endOffset": 40,
+      "text": "we focus on the pvx trrain",
+      "start": 69.64,
+      "end": 74.119
+    },
+    {
+      "segment": 32,
+      "startOffset": 0,
+      "endOffset": 29,
+      "text": "because it has a high genetic",
+      "start": 72.88,
+      "end": 76.68
+    },
+    {
+      "segment": 33,
+      "startOffset": 0,
+      "endOffset": 35,
+      "text": "variability and dormant liver stage",
+      "start": 74.119,
+      "end": 79.32
+    },
+    {
+      "segment": 34,
+      "startOffset": 0,
+      "endOffset": 36,
+      "text": "allowing fatal symptoms to resurface",
+      "start": 76.68,
+      "end": 81.84
+    },
+    {
+      "segment": 35,
+      "startOffset": 0,
+      "endOffset": 12,
+      "text": "unexpectedly",
+      "start": 79.32,
+      "end": 84.159
+    }
+  ],
+  "A24": [
+    {
+      "segment": 10,
+      "startOffset": 54,
+      "endOffset": 80,
+      "text": "Why this population? Well,",
+      "start": 50.96,
+      "end": 56.56
+    },
+    {
+      "segment": 23,
+      "startOffset": 58,
+      "endOffset": 81,
+      "text": "Thank you for watching!",
+      "start": 113.2,
+      "end": 118.48
+    }
+  ],
+  "A25": [
+    {
+      "segment": 0,
+      "startOffset": 0,
+      "endOffset": 7,
+      "text": "[Music]",
+      "start": 0.0,
+      "end": 3.32
+    },
+    {
+      "segment": 2,
+      "startOffset": 0,
+      "endOffset": 34,
+      "text": "come run an experiment with us our",
+      "start": 3.32,
+      "end": 7.52
+    },
+    {
+      "segment": 33,
+      "startOffset": 17,
+      "endOffset": 37,
+      "text": "let's take a look at",
+      "start": 74.36,
+      "end": 78.68
+    },
+    {
+      "segment": 47,
+      "startOffset": 2,
+      "endOffset": 34,
+      "text": "after months of hard work we are",
+      "start": 109.28,
+      "end": 112.6
+    },
+    {
+      "segment": 48,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "excited to share our findings through",
+      "start": 111.079,
+      "end": 117.759
+    },
+    {
+      "segment": 49,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "URF and this video thanks for watching",
+      "start": 112.6,
+      "end": 117.759
+    }
+  ],
+  "A26": [
+    {
+      "segment": 2,
+      "startOffset": 16,
+      "endOffset": 38,
+      "text": "and today I'm going to",
+      "start": 4.24,
+      "end": 8.08
+    },
+    {
+      "segment": 3,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "talk about one of my most personal and",
+      "start": 5.96,
+      "end": 10.559
+    },
+    {
+      "segment": 4,
+      "startOffset": 0,
+      "endOffset": 24,
+      "text": "longlasting projects and",
+      "start": 8.08,
+      "end": 12.679
+    },
+    {
+      "segment": 39,
+      "startOffset": 8,
+      "endOffset": 36,
+      "text": "and this set is not complete",
+      "start": 100.079,
+      "end": 104.68
+    },
+    {
+      "segment": 40,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "because we're missing the the spine so",
+      "start": 102.96,
+      "end": 106.92
+    },
+    {
+      "segment": 41,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "far I only have the first verb the atlas",
+      "start": 104.68,
+      "end": 109.159
+    },
+    {
+      "segment": 42,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "also known as C1 which is the bone that",
+      "start": 106.92,
+      "end": 112.079
+    },
+    {
+      "segment": 43,
+      "startOffset": 0,
+      "endOffset": 25,
+      "text": "connects the skull to the",
+      "start": 109.159,
+      "end": 117.04
+    },
+    {
+      "segment": 44,
+      "startOffset": 0,
+      "endOffset": 34,
+      "text": "spine thank you for your attention",
+      "start": 112.079,
+      "end": 117.04
+    }
+  ],
+  "A28": [
+    {
+      "segment": 22,
+      "startOffset": 0,
+      "endOffset": 34,
+      "text": "how do we test if a drug work that",
+      "start": 58.12,
+      "end": 61.96
+    },
+    {
+      "segment": 23,
+      "startOffset": 0,
+      "endOffset": 14,
+      "text": "against cancer",
+      "start": 60.0,
+      "end": 63.96
+    }
+  ],
+  "A29": [
+    {
+      "segment": 20,
+      "startOffset": 6,
+      "endOffset": 40,
+      "text": "this isn't just a salamander story",
+      "start": 42.52,
+      "end": 47.079
+    },
+    {
+      "segment": 21,
+      "startOffset": 0,
+      "endOffset": 36,
+      "text": "it's a window into the resilience of",
+      "start": 45.16,
+      "end": 49.079
+    },
+    {
+      "segment": 22,
+      "startOffset": 0,
+      "endOffset": 35,
+      "text": "Life how it evolves to overcome the",
+      "start": 47.079,
+      "end": 51.559
+    },
+    {
+      "segment": 23,
+      "startOffset": 0,
+      "endOffset": 24,
+      "text": "challenges of an extreme",
+      "start": 49.079,
+      "end": 54.079
+    },
+    {
+      "segment": 24,
+      "startOffset": 0,
+      "endOffset": 11,
+      "text": "environment",
+      "start": 51.559,
+      "end": 55.96
+    },
+    {
+      "segment": 38,
+      "startOffset": 22,
+      "endOffset": 37,
+      "text": "we thank Dr Tom",
+      "start": 82.96,
+      "end": 88.0
+    },
+    {
+      "segment": 39,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "devit peer mentors and UT's Computing",
+      "start": 85.64,
+      "end": 91.119
+    },
+    {
+      "segment": 40,
+      "startOffset": 0,
+      "endOffset": 32,
+      "text": "facility staff on their guidance",
+      "start": 88.0,
+      "end": 93.119
+    }
+  ],
+  "A30": [
+    {
+      "segment": 0,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "mental health isn't a thing for us one",
+      "start": 0.44,
+      "end": 6.6
+    },
+    {
+      "segment": 1,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "time I told my dad I was feeling sad and",
+      "start": 3.159,
+      "end": 9.679
+    },
+    {
+      "segment": 2,
+      "startOffset": 0,
+      "endOffset": 27,
+      "text": "he was like drink water and",
+      "start": 6.6,
+      "end": 12.559
+    },
+    {
+      "segment": 3,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "pray but how far can water really take",
+      "start": 9.679,
+      "end": 15.12
+    },
+    {
+      "segment": 4,
+      "startOffset": 0,
+      "endOffset": 3,
+      "text": "you",
+      "start": 12.559,
+      "end": 17.359
+    },
+    {
+      "segment": 17,
+      "startOffset": 11,
+      "endOffset": 35,
+      "text": "we began our work at the",
+      "start": 40.84,
+      "end": 44.28
+    },
+    {
+      "segment": 18,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "counseling and Mental Health Center or",
+      "start": 42.76,
+      "end": 47.36
+    },
+    {
+      "segment": 19,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "cmhc here at UT cmhc provides individual",
+      "start": 44.28,
+      "end": 49.079
+    },
+    {
+      "segment": 20,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "counseling support groups and workshops",
+      "start": 47.36,
+      "end": 51.44
+    },
+    {
+      "segment": 21,
+      "startOffset": 0,
+      "endOffset": 36,
+      "text": "to students the workshops include Su",
+      "start": 49.079,
+      "end": 53.199
+    },
+    {
+      "segment": 22,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "Suicide Prevention trainings which teach",
+      "start": 51.44,
+      "end": 54.84
+    },
+    {
+      "segment": 23,
+      "startOffset": 0,
+      "endOffset": 33,
+      "text": "students how to identify signs of",
+      "start": 53.199,
+      "end": 56.52
+    },
+    {
+      "segment": 24,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "suicidal ideations and peers and where",
+      "start": 54.84,
+      "end": 58.399
+    },
+    {
+      "segment": 25,
+      "startOffset": 0,
+      "endOffset": 14,
+      "text": "to go for help",
+      "start": 56.52,
+      "end": 59.96
+    },
+    {
+      "segment": 50,
+      "startOffset": 26,
+      "endOffset": 38,
+      "text": "our research",
+      "start": 98.759,
+      "end": 102.439
+    },
+    {
+      "segment": 51,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "highlights the effectiveness of tailored",
+      "start": 100.799,
+      "end": 104.04
+    },
+    {
+      "segment": 52,
+      "startOffset": 0,
+      "endOffset": 6,
+      "text": "models",
+      "start": 102.439,
+      "end": 106.04
+    }
+  ],
+  "A31": [
+    {
+      "segment": 53,
+      "startOffset": 36,
+      "endOffset": 40,
+      "text": "with",
+      "start": 103.64,
+      "end": 107.88
+    }
+  ],
+  "A32": [
+    {
+      "segment": 13,
+      "startOffset": 0,
+      "endOffset": 88,
+      "text": "So the beauty of the Home to Texas research component is that students from all over the",
+      "start": 60.31,
+      "end": 66.47
+    },
+    {
+      "segment": 14,
+      "startOffset": 0,
+      "endOffset": 82,
+      "text": "state of Texas are engaged in the same research activities with different faculty.",
+      "start": 66.47,
+      "end": 73.99
+    },
+    {
+      "segment": 15,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "They are very effective data collectors.",
+      "start": 73.99,
+      "end": 77.37
+    },
+    {
+      "segment": 21,
+      "startOffset": 0,
+      "endOffset": 74,
+      "text": "The AIDS, that was my high school year and so that's the one you remember.",
+      "start": 99.03,
+      "end": 104.75
+    }
+  ],
+  "A33": [
+    {
+      "segment": 0,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "you know I just wanted to tell you that",
+      "start": 0.16,
+      "end": 5.56
+    },
+    {
+      "segment": 1,
+      "startOffset": 0,
+      "endOffset": 10,
+      "text": "changed my",
+      "start": 2.96,
+      "end": 5.56
+    },
+    {
+      "segment": 2,
+      "startOffset": 0,
+      "endOffset": 4,
+      "text": "life",
+      "start": 10.44,
+      "end": 14.679
+    },
+    {
+      "segment": 44,
+      "startOffset": 21,
+      "endOffset": 35,
+      "text": "see plants can",
+      "start": 105.04,
+      "end": 111.68
+    },
+    {
+      "segment": 45,
+      "startOffset": 0,
+      "endOffset": 12,
+      "text": "change lives",
+      "start": 108.28,
+      "end": 111.68
+    }
+  ],
+  "A34": [
+    {
+      "segment": 5,
+      "startOffset": 34,
+      "endOffset": 36,
+      "text": "we",
+      "start": 11.799,
+      "end": 15.24
+    },
+    {
+      "segment": 6,
+      "startOffset": 0,
+      "endOffset": 31,
+      "text": "seek to explore questions about",
+      "start": 13.719,
+      "end": 16.96
+    },
+    {
+      "segment": 7,
+      "startOffset": 0,
+      "endOffset": 32,
+      "text": "historical society psychological",
+      "start": 15.24,
+      "end": 18.76
+    },
+    {
+      "segment": 8,
+      "startOffset": 0,
+      "endOffset": 36,
+      "text": "perspectives by analyzing their text",
+      "start": 16.96,
+      "end": 20.48
+    },
+    {
+      "segment": 9,
+      "startOffset": 0,
+      "endOffset": 32,
+      "text": "through computational methods in",
+      "start": 18.76,
+      "end": 22.039
+    },
+    {
+      "segment": 15,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "modern day we often ask people to fill",
+      "start": 29.32,
+      "end": 32.88
+    },
+    {
+      "segment": 16,
+      "startOffset": 0,
+      "endOffset": 35,
+      "text": "out psychological questionnaires to",
+      "start": 31.0,
+      "end": 34.32
+    },
+    {
+      "segment": 17,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "understand human behavior you might have",
+      "start": 32.88,
+      "end": 35.76
+    },
+    {
+      "segment": 18,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "seen something like this if you've taken",
+      "start": 34.32,
+      "end": 37.76
+    },
+    {
+      "segment": 19,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "a personality type test or maybe even as",
+      "start": 35.76,
+      "end": 39.2
+    },
+    {
+      "segment": 20,
+      "startOffset": 0,
+      "endOffset": 24,
+      "text": "part of a work interview",
+      "start": 37.76,
+      "end": 41.079
+    }
+  ],
+  "A35": [],
+  "A36": [
+    {
+      "segment": 0,
+      "startOffset": 0,
+      "endOffset": 2,
+      "text": "Dr",
+      "start": 1.16,
+      "end": 6.6
+    }
+  ],
+  "A38": [
+    {
+      "segment": 46,
+      "startOffset": 17,
+      "endOffset": 36,
+      "text": "thanks for watching",
+      "start": 102.72,
+      "end": 107.759
+    }
+  ],
+  "A39": [
+    {
+      "segment": 10,
+      "startOffset": 8,
+      "endOffset": 34,
+      "text": "that's where able comes in",
+      "start": 26.359,
+      "end": 32.719
+    },
+    {
+      "segment": 14,
+      "startOffset": 20,
+      "endOffset": 34,
+      "text": "inspired by my",
+      "start": 36.96,
+      "end": 40.719
+    },
+    {
+      "segment": 15,
+      "startOffset": 0,
+      "endOffset": 32,
+      "text": "sister a wheelchair user and the",
+      "start": 38.68,
+      "end": 43.6
+    },
+    {
+      "segment": 16,
+      "startOffset": 0,
+      "endOffset": 35,
+      "text": "limitations of traditional map apps",
+      "start": 40.719,
+      "end": 45.719
+    },
+    {
+      "segment": 25,
+      "startOffset": 14,
+      "endOffset": 39,
+      "text": "is through real immersive",
+      "start": 65.199,
+      "end": 70.32
+    },
+    {
+      "segment": 26,
+      "startOffset": 0,
+      "endOffset": 7,
+      "text": "visuals",
+      "start": 67.88,
+      "end": 73.799
+    },
+    {
+      "segment": 33,
+      "startOffset": 3,
+      "endOffset": 7,
+      "text": "a in",
+      "start": 85.84,
+      "end": 95.98
+    },
+    {
+      "segment": 34,
+      "startOffset": 0,
+      "endOffset": 7,
+      "text": "[Music]",
+      "start": 89.98,
+      "end": 95.98
+    }
+  ],
+  "A40": [
+    {
+      "segment": 9,
+      "startOffset": 10,
+      "endOffset": 36,
+      "text": "C Elegance is an excellent",
+      "start": 24.4,
+      "end": 28.32
+    },
+    {
+      "segment": 10,
+      "startOffset": 0,
+      "endOffset": 25,
+      "text": "model organism due to its",
+      "start": 26.96,
+      "end": 30.48
+    },
+    {
+      "segment": 11,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "well-characterized genome and ease of",
+      "start": 28.32,
+      "end": 31.92
+    },
+    {
+      "segment": 12,
+      "startOffset": 0,
+      "endOffset": 7,
+      "text": "genetic",
+      "start": 30.48,
+      "end": 34.48
+    },
+    {
+      "segment": 13,
+      "startOffset": 0,
+      "endOffset": 11,
+      "text": "engineering",
+      "start": 31.92,
+      "end": 36.44
+    }
+  ],
+  "A41": [
+    {
+      "segment": 17,
+      "startOffset": 0,
+      "endOffset": 7,
+      "text": "[Music]",
+      "start": 39.47,
+      "end": 44.189
+    },
+    {
+      "segment": 18,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "analysis I have an important mission for",
+      "start": 44.28,
+      "end": 48.98
+    },
+    {
+      "segment": 19,
+      "startOffset": 0,
+      "endOffset": 27,
+      "text": "you I want you to uncover a",
+      "start": 46.879,
+      "end": 51.68
+    },
+    {
+      "segment": 20,
+      "startOffset": 0,
+      "endOffset": 7,
+      "text": "[Music]",
+      "start": 48.98,
+      "end": 55.44
+    },
+    {
+      "segment": 21,
+      "startOffset": 0,
+      "endOffset": 14,
+      "text": "your we are on",
+      "start": 51.68,
+      "end": 55.44
+    },
+    {
+      "segment": 22,
+      "startOffset": 0,
+      "endOffset": 36,
+      "text": "it and now and now I'll show you the",
+      "start": 55.64,
+      "end": 61.239
+    },
+    {
+      "segment": 23,
+      "startOffset": 0,
+      "endOffset": 6,
+      "text": "behind",
+      "start": 58.239,
+      "end": 61.239
+    }
+  ],
+  "A43": [
+    {
+      "segment": 8,
+      "startOffset": 8,
+      "endOffset": 39,
+      "text": "I chose to get involved in this",
+      "start": 20.4,
+      "end": 24.279
+    },
+    {
+      "segment": 9,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "because of my skills in computational",
+      "start": 22.68,
+      "end": 26.439
+    },
+    {
+      "segment": 10,
+      "startOffset": 0,
+      "endOffset": 30,
+      "text": "engineering and my passion for",
+      "start": 24.279,
+      "end": 28.84
+    },
+    {
+      "segment": 11,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "oncology cancer research is an ongoing",
+      "start": 26.439,
+      "end": 30.599
+    },
+    {
+      "segment": 12,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "Mission and I want to be a part of that",
+      "start": 28.84,
+      "end": 32.8
+    },
+    {
+      "segment": 13,
+      "startOffset": 0,
+      "endOffset": 36,
+      "text": "by making groundbreaking progress in",
+      "start": 30.599,
+      "end": 34.239
+    },
+    {
+      "segment": 14,
+      "startOffset": 0,
+      "endOffset": 22,
+      "text": "this vast field of the",
+      "start": 32.8,
+      "end": 36.44
+    },
+    {
+      "segment": 15,
+      "startOffset": 0,
+      "endOffset": 7,
+      "text": "unknown",
+      "start": 34.239,
+      "end": 38.2
+    },
+    {
+      "segment": 50,
+      "startOffset": 6,
+      "endOffset": 29,
+      "text": "thank you for your time",
+      "start": 105.399,
+      "end": 110.0
+    }
+  ],
+  "A44": [
+    {
+      "segment": 0,
+      "startOffset": 0,
+      "endOffset": 9,
+      "text": "[ MUSIC ]",
+      "start": 0.001,
+      "end": 4.214
+    },
+    {
+      "segment": 35,
+      "startOffset": 0,
+      "endOffset": 21,
+      "text": "The iron is the same.",
+      "start": 129.846,
+      "end": 131.131
+    },
+    {
+      "segment": 36,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "But our century demands something more.",
+      "start": 131.131,
+      "end": 133.533
+    },
+    {
+      "segment": 37,
+      "startOffset": 0,
+      "endOffset": 10,
+      "text": "Thank you.",
+      "start": 133.533,
+      "end": 134.501
+    },
+    {
+      "segment": 38,
+      "startOffset": 0,
+      "endOffset": 12,
+      "text": "[ CLAPPING ]",
+      "start": 134.659,
+      "end": 136.4
+    },
+    {
+      "segment": 39,
+      "startOffset": 0,
+      "endOffset": 9,
+      "text": "[ MUSIC ]",
+      "start": 136.59,
+      "end": 141.541
+    }
+  ],
+  "A45": [
+    {
+      "segment": 0,
+      "startOffset": 0,
+      "endOffset": 9,
+      "text": "[ MUSIC ]",
+      "start": 0.001,
+      "end": 4.268
+    },
+    {
+      "segment": 1,
+      "startOffset": 0,
+      "endOffset": 16,
+      "text": "Take a moment...",
+      "start": 4.371,
+      "end": 5.055
+    },
+    {
+      "segment": 2,
+      "startOffset": 0,
+      "endOffset": 55,
+      "text": "and think about the last plastic bottle\nyou threw away.",
+      "start": 5.055,
+      "end": 8.058
+    },
+    {
+      "segment": 17,
+      "startOffset": 0,
+      "endOffset": 67,
+      "text": "By the way, PET is the most common\nplastic used in beverage models.",
+      "start": 57.006,
+      "end": 61.01
+    },
+    {
+      "segment": 18,
+      "startOffset": 0,
+      "endOffset": 81,
+      "text": "When people hear about chemical recycling,\nthey might think about harsh chemicals",
+      "start": 61.411,
+      "end": 64.898
+    },
+    {
+      "segment": 19,
+      "startOffset": 0,
+      "endOffset": 18,
+      "text": "or toxic solvents.",
+      "start": 64.898,
+      "end": 65.815
+    },
+    {
+      "segment": 36,
+      "startOffset": 0,
+      "endOffset": 10,
+      "text": "Thank you.",
+      "start": 116.589,
+      "end": 117.226
+    },
+    {
+      "segment": 37,
+      "startOffset": 0,
+      "endOffset": 12,
+      "text": "[ APPLAUSE ]",
+      "start": 117.226,
+      "end": 118.624
+    },
+    {
+      "segment": 38,
+      "startOffset": 0,
+      "endOffset": 9,
+      "text": "[ MUSIC ]",
+      "start": 118.624,
+      "end": 124.753
+    }
+  ],
+  "A46": [
+    {
+      "segment": 8,
+      "startOffset": 0,
+      "endOffset": 32,
+      "text": "There's a way to plug that leak.",
+      "start": 50.44,
+      "end": 52.84
+    },
+    {
+      "segment": 9,
+      "startOffset": 0,
+      "endOffset": 28,
+      "text": "It's called silicon carbide.",
+      "start": 52.84,
+      "end": 54.64
+    },
+    {
+      "segment": 10,
+      "startOffset": 0,
+      "endOffset": 66,
+      "text": "It's silicon stuff or sibling, which is which gets less limelight,",
+      "start": 54.64,
+      "end": 59.84
+    },
+    {
+      "segment": 11,
+      "startOffset": 0,
+      "endOffset": 60,
+      "text": "But it's built for the heat and high voltage and high power.",
+      "start": 59.84,
+      "end": 64.84
+    },
+    {
+      "segment": 12,
+      "startOffset": 0,
+      "endOffset": 31,
+      "text": "It's a billion dollar industry.",
+      "start": 64.84,
+      "end": 66.4
+    },
+    {
+      "segment": 34,
+      "startOffset": 0,
+      "endOffset": 44,
+      "text": "So this recipe, it's like a grandmas recipe.",
+      "start": 136.14,
+      "end": 139.58
+    },
+    {
+      "segment": 35,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "It's been there since the 1950s, 60s.",
+      "start": 139.58,
+      "end": 142.22
+    },
+    {
+      "segment": 42,
+      "startOffset": 0,
+      "endOffset": 19,
+      "text": "That's all from me.",
+      "start": 160.54,
+      "end": 161.5
+    },
+    {
+      "segment": 43,
+      "startOffset": 0,
+      "endOffset": 24,
+      "text": "Thank you for listening.",
+      "start": 161.5,
+      "end": 163.54
+    }
+  ],
+  "A48": [
+    {
+      "segment": 3,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "um here at Utah Tech there's a lot of",
+      "start": 7.879,
+      "end": 11.24
+    },
+    {
+      "segment": 4,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "opportunities for Innovative exploration",
+      "start": 9.32,
+      "end": 13.08
+    },
+    {
+      "segment": 5,
+      "startOffset": 0,
+      "endOffset": 36,
+      "text": "within the sciences and aligned with",
+      "start": 11.24,
+      "end": 14.719
+    },
+    {
+      "segment": 6,
+      "startOffset": 0,
+      "endOffset": 14,
+      "text": "this principle",
+      "start": 13.08,
+      "end": 16.56
+    },
+    {
+      "segment": 13,
+      "startOffset": 0,
+      "endOffset": 29,
+      "text": "a lot of these compounds have",
+      "start": 25.88,
+      "end": 28.84
+    },
+    {
+      "segment": 14,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "therapeutic effects like as an analgesic",
+      "start": 26.84,
+      "end": 31.359
+    },
+    {
+      "segment": 15,
+      "startOffset": 0,
+      "endOffset": 34,
+      "text": "anti-inflammatory anti-anxiety and",
+      "start": 28.84,
+      "end": 33.16
+    },
+    {
+      "segment": 19,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "compound is amphilic and non-toxic which",
+      "start": 37.12,
+      "end": 41.32
+    },
+    {
+      "segment": 20,
+      "startOffset": 0,
+      "endOffset": 36,
+      "text": "makes it a great asset for a transal",
+      "start": 39.16,
+      "end": 43.44
+    },
+    {
+      "segment": 21,
+      "startOffset": 0,
+      "endOffset": 17,
+      "text": "delivery compound",
+      "start": 41.32,
+      "end": 45.28
+    }
+  ],
+  "A49": [
+    {
+      "segment": 5,
+      "startOffset": 17,
+      "endOffset": 37,
+      "text": "which I'm excited to",
+      "start": 12.799,
+      "end": 16.56
+    },
+    {
+      "segment": 6,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "show at the student dance concert this",
+      "start": 14.719,
+      "end": 19.16
+    },
+    {
+      "segment": 7,
+      "startOffset": 0,
+      "endOffset": 4,
+      "text": "fall",
+      "start": 16.56,
+      "end": 21.199
+    },
+    {
+      "segment": 25,
+      "startOffset": 26,
+      "endOffset": 35,
+      "text": "thank you",
+      "start": 55.64,
+      "end": 60.8
+    }
+  ],
+  "A50": [
+    {
+      "segment": 0,
+      "startOffset": 0,
+      "endOffset": 36,
+      "text": "you chose bats because bats are just",
+      "start": 7.72,
+      "end": 11.679
+    },
+    {
+      "segment": 1,
+      "startOffset": 0,
+      "endOffset": 36,
+      "text": "super interesting they're all around",
+      "start": 9.719,
+      "end": 13.639
+    },
+    {
+      "segment": 2,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "southern Utah and they're just really",
+      "start": 11.679,
+      "end": 15.4
+    },
+    {
+      "segment": 3,
+      "startOffset": 0,
+      "endOffset": 21,
+      "text": "cool little creatures",
+      "start": 13.639,
+      "end": 17.88
+    }
+  ],
+  "A52": [
+    {
+      "segment": 31,
+      "startOffset": 27,
+      "endOffset": 37,
+      "text": "Thank you.",
+      "start": 56.28,
+      "end": 60.32
+    }
+  ],
+  "A53": [
+    {
+      "segment": 22,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "[music] Developed with MIT collaborators",
+      "start": 42.575,
+      "end": 47.08
+    }
+  ],
+  "A55": [
+    {
+      "segment": 19,
+      "startOffset": 7,
+      "endOffset": 16,
+      "text": "thank you",
+      "start": 53.52,
+      "end": 57.199
+    }
+  ],
+  "A56": [
+    {
+      "segment": 48,
+      "startOffset": 0,
+      "endOffset": 9,
+      "text": "thank you",
+      "start": 107.439,
+      "end": 110.079
+    }
+  ],
+  "C01": [
+    {
+      "segment": 3,
+      "startOffset": 0,
+      "endOffset": 65,
+      "text": "Over that time, I've learned a few important things about myself.",
+      "start": 16.81,
+      "end": 19.45
+    }
+  ],
+  "C02": [
+    {
+      "segment": 7,
+      "startOffset": 12,
+      "endOffset": 39,
+      "text": "My passions are making art,",
+      "start": 18.0,
+      "end": 23.3
+    },
+    {
+      "segment": 8,
+      "startOffset": 0,
+      "endOffset": 8,
+      "text": "editing,",
+      "start": 25.4,
+      "end": 28.1
+    },
+    {
+      "segment": 9,
+      "startOffset": 0,
+      "endOffset": 12,
+      "text": "and dancing.",
+      "start": 30.5,
+      "end": 33.7
+    },
+    {
+      "segment": 14,
+      "startOffset": 0,
+      "endOffset": 19,
+      "text": "I am an optimistic,",
+      "start": 46.7,
+      "end": 51.9
+    },
+    {
+      "segment": 15,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "passionate, hardworking, creative, and",
+      "start": 48.6,
+      "end": 53.8
+    },
+    {
+      "segment": 16,
+      "startOffset": 0,
+      "endOffset": 15,
+      "text": "well-organized.",
+      "start": 51.9,
+      "end": 55.4
+    },
+    {
+      "segment": 27,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "I am willing to do my best and learn new",
+      "start": 77.4,
+      "end": 82.1
+    },
+    {
+      "segment": 28,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "things so that I could be truly globally",
+      "start": 79.5,
+      "end": 83.4
+    },
+    {
+      "segment": 29,
+      "startOffset": 0,
+      "endOffset": 12,
+      "text": "competitive.",
+      "start": 82.1,
+      "end": 85.1
+    },
+    {
+      "segment": 32,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "Thank you for lending your time watching",
+      "start": 86.5,
+      "end": 91.3
+    },
+    {
+      "segment": 33,
+      "startOffset": 0,
+      "endOffset": 16,
+      "text": "my video resume.",
+      "start": 88.2,
+      "end": 91.3
+    }
+  ],
+  "C03": [
+    {
+      "segment": 6,
+      "startOffset": 0,
+      "endOffset": 64,
+      "text": "Living in rural Wisconsin is unlike any experience known to man.",
+      "start": 37.64,
+      "end": 41.42
+    },
+    {
+      "segment": 7,
+      "startOffset": 0,
+      "endOffset": 118,
+      "text": "Whether they are rising with the roosters to start morning chores or moonlighting to cap off a bountiful fall harvest,",
+      "start": 42.08,
+      "end": 48.7
+    },
+    {
+      "segment": 8,
+      "startOffset": 0,
+      "endOffset": 59,
+      "text": "the farmer can always find another challenge awaiting them.",
+      "start": 49.26,
+      "end": 51.92
+    },
+    {
+      "segment": 9,
+      "startOffset": 0,
+      "endOffset": 106,
+      "text": "The times exhausted outdoors cultivate a gratitude and admiration for Mother Nature's magnificent marbles.",
+      "start": 51.92,
+      "end": 59.3
+    },
+    {
+      "segment": 10,
+      "startOffset": 0,
+      "endOffset": 121,
+      "text": "Throughout my life, a reunion at the countryside brings with it a sense of nostalgia and yearning for childhood memories.",
+      "start": 59.88,
+      "end": 66.14
+    },
+    {
+      "segment": 11,
+      "startOffset": 0,
+      "endOffset": 133,
+      "text": "It reminds me of crisp autumn mornings spent milking cows and warm summer nights spent over a roaring campfire laughing with friends.",
+      "start": 66.64,
+      "end": 74.68
+    }
+  ],
+  "C08": [
+    {
+      "segment": 0,
+      "startOffset": 0,
+      "endOffset": 20,
+      "text": "这一跳,跳出我的舒适圈,跳出不凡的二十岁",
+      "start": 0.82,
+      "end": 8.06
+    },
+    {
+      "segment": 4,
+      "startOffset": 0,
+      "endOffset": 12,
+      "text": "满满的经验目前持续转写中",
+      "start": 24.27,
+      "end": 27.23
+    },
+    {
+      "segment": 5,
+      "startOffset": 0,
+      "endOffset": 16,
+      "text": "今天要和大家分享的两个方向分别是",
+      "start": 27.23,
+      "end": 31.05
+    },
+    {
+      "segment": 6,
+      "startOffset": 0,
+      "endOffset": 15,
+      "text": "我拍摄过的故事还有工作经验分享",
+      "start": 31.05,
+      "end": 34.51
+    },
+    {
+      "segment": 7,
+      "startOffset": 0,
+      "endOffset": 11,
+      "text": "每一个人都是独立的故事",
+      "start": 34.51,
+      "end": 38.53
+    },
+    {
+      "segment": 8,
+      "startOffset": 0,
+      "endOffset": 9,
+      "text": "构图和调色都决定着",
+      "start": 38.53,
+      "end": 41.39
+    },
+    {
+      "segment": 9,
+      "startOffset": 0,
+      "endOffset": 13,
+      "text": "能不能将故事说得完整、真切",
+      "start": 41.39,
+      "end": 45.07
+    },
+    {
+      "segment": 24,
+      "startOffset": 0,
+      "endOffset": 8,
+      "text": "在广告专案管理中",
+      "start": 76.89,
+      "end": 79.17
+    },
+    {
+      "segment": 25,
+      "startOffset": 0,
+      "endOffset": 6,
+      "text": "比较著名的是",
+      "start": 79.17,
+      "end": 80.45
+    },
+    {
+      "segment": 26,
+      "startOffset": 0,
+      "endOffset": 12,
+      "text": "巴菲特防华鞋的40秒广告",
+      "start": 80.45,
+      "end": 83.11
+    },
+    {
+      "segment": 27,
+      "startOffset": 0,
+      "endOffset": 10,
+      "text": "以及王霞峻老师协领的",
+      "start": 83.11,
+      "end": 85.13
+    },
+    {
+      "segment": 28,
+      "startOffset": 0,
+      "endOffset": 6,
+      "text": "八方星期团队",
+      "start": 85.13,
+      "end": 86.35
+    },
+    {
+      "segment": 36,
+      "startOffset": 0,
+      "endOffset": 11,
+      "text": "我喜欢斜杠的原因是因为",
+      "start": 101.43,
+      "end": 108.4
+    },
+    {
+      "segment": 37,
+      "startOffset": 0,
+      "endOffset": 10,
+      "text": "我认为固定的工作模式",
+      "start": 108.4,
+      "end": 111.62
+    },
+    {
+      "segment": 38,
+      "startOffset": 0,
+      "endOffset": 9,
+      "text": "对我来说都是太撕板",
+      "start": 111.62,
+      "end": 114.16
+    },
+    {
+      "segment": 39,
+      "startOffset": 0,
+      "endOffset": 4,
+      "text": "太无趣的",
+      "start": 114.16,
+      "end": 115.7
+    },
+    {
+      "segment": 40,
+      "startOffset": 0,
+      "endOffset": 8,
+      "text": "我喜欢斜杠的样子",
+      "start": 115.7,
+      "end": 118.36
+    },
+    {
+      "segment": 41,
+      "startOffset": 0,
+      "endOffset": 10,
+      "text": "它是每天有不同的考题",
+      "start": 118.36,
+      "end": 120.94
+    },
+    {
+      "segment": 42,
+      "startOffset": 0,
+      "endOffset": 5,
+      "text": "不同的难关",
+      "start": 120.94,
+      "end": 121.92
+    },
+    {
+      "segment": 43,
+      "startOffset": 0,
+      "endOffset": 16,
+      "text": "那它的工作上面会比较机器符符一点",
+      "start": 121.92,
+      "end": 126.26
+    },
+    {
+      "segment": 44,
+      "startOffset": 0,
+      "endOffset": 16,
+      "text": "但是我觉得对我来说它是具有挑战性",
+      "start": 126.26,
+      "end": 129.48
+    },
+    {
+      "segment": 45,
+      "startOffset": 0,
+      "endOffset": 8,
+      "text": "然后有冒险的感觉",
+      "start": 129.48,
+      "end": 131.42
+    },
+    {
+      "segment": 46,
+      "startOffset": 0,
+      "endOffset": 12,
+      "text": "所以我非常喜欢血缸的样子",
+      "start": 131.42,
+      "end": 133.6
+    },
+    {
+      "segment": 47,
+      "startOffset": 0,
+      "endOffset": 10,
+      "text": "因为它可以使我就是去",
+      "start": 133.6,
+      "end": 135.48
+    },
+    {
+      "segment": 48,
+      "startOffset": 0,
+      "endOffset": 9,
+      "text": "接触更多我想要了解",
+      "start": 135.48,
+      "end": 138.72
+    },
+    {
+      "segment": 49,
+      "startOffset": 0,
+      "endOffset": 8,
+      "text": "然后我喜欢的事物",
+      "start": 138.72,
+      "end": 140.34
+    },
+    {
+      "segment": 50,
+      "startOffset": 0,
+      "endOffset": 10,
+      "text": "那我找工作的依据的话",
+      "start": 140.34,
+      "end": 143.84
+    },
+    {
+      "segment": 51,
+      "startOffset": 0,
+      "endOffset": 9,
+      "text": "就是以我喜好的方向",
+      "start": 143.84,
+      "end": 146.02
+    },
+    {
+      "segment": 52,
+      "startOffset": 0,
+      "endOffset": 15,
+      "text": "比如说摄影跟善与人沟通的这两块",
+      "start": 146.02,
+      "end": 149.32
+    },
+    {
+      "segment": 53,
+      "startOffset": 0,
+      "endOffset": 13,
+      "text": "然后再加上符合我时间的部分",
+      "start": 149.32,
+      "end": 152.2
+    },
+    {
+      "segment": 54,
+      "startOffset": 0,
+      "endOffset": 14,
+      "text": "下去延伸做寻找我的工作的部分",
+      "start": 152.2,
+      "end": 154.64
+    },
+    {
+      "segment": 60,
+      "startOffset": 0,
+      "endOffset": 9,
+      "text": "谢谢看到这边的你们",
+      "start": 170.35,
+      "end": 171.65
+    },
+    {
+      "segment": 61,
+      "startOffset": 0,
+      "endOffset": 12,
+      "text": "我是Bonnie 赖文慧",
+      "start": 171.65,
+      "end": 173.19
+    },
+    {
+      "segment": 64,
+      "startOffset": 0,
+      "endOffset": 2,
+      "text": "拜拜",
+      "start": 178.47,
+      "end": 179.03
+    }
+  ],
+  "C09": [
+    {
+      "segment": 7,
+      "startOffset": 0,
+      "endOffset": 11,
+      "text": "接下来是我的讲狀及证书",
+      "start": 46.33,
+      "end": 52.2
+    },
+    {
+      "segment": 8,
+      "startOffset": 0,
+      "endOffset": 7,
+      "text": "是我的自我介绍",
+      "start": 52.2,
+      "end": 66.38
+    },
+    {
+      "segment": 9,
+      "startOffset": 0,
+      "endOffset": 2,
+      "text": "谢谢",
+      "start": 66.38,
+      "end": 66.98
+    }
+  ],
+  "C15": [
+    {
+      "segment": 0,
+      "startOffset": 0,
+      "endOffset": 18,
+      "text": "when you're ready.",
+      "start": 0.08,
+      "end": 4.04
+    },
+    {
+      "segment": 1,
+      "startOffset": 0,
+      "endOffset": 5,
+      "text": "Okay.",
+      "start": 1.04,
+      "end": 4.04
+    },
+    {
+      "segment": 2,
+      "startOffset": 0,
+      "endOffset": 22,
+      "text": "Okay. Thank you. Good.",
+      "start": 4.88,
+      "end": 10.8
+    },
+    {
+      "segment": 3,
+      "startOffset": 0,
+      "endOffset": 20,
+      "text": "One second. I wasn't",
+      "start": 7.44,
+      "end": 13.8
+    },
+    {
+      "segment": 4,
+      "startOffset": 0,
+      "endOffset": 6,
+      "text": "sorry.",
+      "start": 10.8,
+      "end": 13.8
+    },
+    {
+      "segment": 5,
+      "startOffset": 0,
+      "endOffset": 14,
+      "text": "Now I'm ready.",
+      "start": 15.519,
+      "end": 18.96
+    },
+    {
+      "segment": 6,
+      "startOffset": 0,
+      "endOffset": 10,
+      "text": "Thumbs up.",
+      "start": 16.88,
+      "end": 21.439
+    },
+    {
+      "segment": 22,
+      "startOffset": 0,
+      "endOffset": 2,
+      "text": "Um",
+      "start": 59.92,
+      "end": 62.92
+    },
+    {
+      "segment": 27,
+      "startOffset": 8,
+      "endOffset": 36,
+      "text": "So, I'm really pursuing a uh",
+      "start": 71.119,
+      "end": 77.36
+    },
+    {
+      "segment": 28,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "career in medical communications with a",
+      "start": 74.479,
+      "end": 80.08
+    },
+    {
+      "segment": 29,
+      "startOffset": 0,
+      "endOffset": 34,
+      "text": "uh medical uh mental health policy",
+      "start": 77.36,
+      "end": 82.479
+    },
+    {
+      "segment": 30,
+      "startOffset": 0,
+      "endOffset": 6,
+      "text": "focus.",
+      "start": 80.08,
+      "end": 84.479
+    },
+    {
+      "segment": 44,
+      "startOffset": 8,
+      "endOffset": 38,
+      "text": "And uh thank you for your time",
+      "start": 113.68,
+      "end": 118.35
+    },
+    {
+      "segment": 46,
+      "startOffset": 0,
+      "endOffset": 10,
+      "text": "[Applause]",
+      "start": 118.35,
+      "end": 122.319
+    }
+  ],
+  "C24": [
+    {
+      "segment": 0,
+      "startOffset": 0,
+      "endOffset": 7,
+      "text": "foreign",
+      "start": 0.299,
+      "end": 2.48
+    },
+    {
+      "segment": 9,
+      "startOffset": 0,
+      "endOffset": 7,
+      "text": "foreign",
+      "start": 35.04,
+      "end": 37.76
+    },
+    {
+      "segment": 10,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "ER and I know how to handle deadlines",
+      "start": 43.7,
+      "end": 48.26
+    },
+    {
+      "segment": 11,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "okay enough about this I think but the",
+      "start": 54.059,
+      "end": 58.26
+    },
+    {
+      "segment": 12,
+      "startOffset": 0,
+      "endOffset": 36,
+      "text": "real question is what can I bring to",
+      "start": 56.579,
+      "end": 60.539
+    },
+    {
+      "segment": 13,
+      "startOffset": 0,
+      "endOffset": 12,
+      "text": "your company",
+      "start": 58.26,
+      "end": 62.16
+    },
+    {
+      "segment": 14,
+      "startOffset": 0,
+      "endOffset": 29,
+      "text": "and hugely enthusiastic about",
+      "start": 60.539,
+      "end": 64.799
+    },
+    {
+      "segment": 15,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "photography videography video editing",
+      "start": 62.16,
+      "end": 67.38
+    },
+    {
+      "segment": 16,
+      "startOffset": 0,
+      "endOffset": 23,
+      "text": "and I'm a quick learner",
+      "start": 64.799,
+      "end": 70.02
+    },
+    {
+      "segment": 26,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "okay so that's all about me I want to",
+      "start": 87.42,
+      "end": 91.439
+    },
+    {
+      "segment": 27,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "tell you that I'm so excited about this",
+      "start": 89.46,
+      "end": 93.479
+    },
+    {
+      "segment": 28,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "opportunity and I want to show you why",
+      "start": 91.439,
+      "end": 97.46
+    },
+    {
+      "segment": 29,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "my last employee called me indispensable",
+      "start": 93.479,
+      "end": 97.46
+    }
+  ],
+  "C25": [
+    {
+      "segment": 0,
+      "startOffset": 0,
+      "endOffset": 7,
+      "text": "[Music]",
+      "start": 1.47,
+      "end": 16.84
+    },
+    {
+      "segment": 1,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "what if you only had two minutes to tell",
+      "start": 14.519,
+      "end": 19.68
+    },
+    {
+      "segment": 2,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "your story to let someone into your life",
+      "start": 16.84,
+      "end": 21.88
+    },
+    {
+      "segment": 3,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "just briefly enough so they could see",
+      "start": 19.68,
+      "end": 24.0
+    },
+    {
+      "segment": 4,
+      "startOffset": 0,
+      "endOffset": 34,
+      "text": "where you're coming from and where",
+      "start": 21.88,
+      "end": 28.08
+    },
+    {
+      "segment": 5,
+      "startOffset": 0,
+      "endOffset": 35,
+      "text": "you're going well here goes nothing",
+      "start": 24.0,
+      "end": 30.8
+    },
+    {
+      "segment": 19,
+      "startOffset": 0,
+      "endOffset": 7,
+      "text": "[Music]",
+      "start": 60.83,
+      "end": 71.0
+    },
+    {
+      "segment": 20,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "what started out as the means of getting",
+      "start": 69.28,
+      "end": 73.64
+    },
+    {
+      "segment": 21,
+      "startOffset": 0,
+      "endOffset": 36,
+      "text": "sponsored turned into a passion that",
+      "start": 71.0,
+      "end": 75.96
+    },
+    {
+      "segment": 22,
+      "startOffset": 0,
+      "endOffset": 36,
+      "text": "allowed me to continue my creativity",
+      "start": 73.64,
+      "end": 78.45
+    },
+    {
+      "segment": 23,
+      "startOffset": 0,
+      "endOffset": 24,
+      "text": "even after hanging up my",
+      "start": 75.96,
+      "end": 81.079
+    },
+    {
+      "segment": 24,
+      "startOffset": 0,
+      "endOffset": 7,
+      "text": "[Music]",
+      "start": 78.45,
+      "end": 83.4
+    },
+    {
+      "segment": 33,
+      "startOffset": 11,
+      "endOffset": 39,
+      "text": "so here I am today making my",
+      "start": 101.56,
+      "end": 107.479
+    },
+    {
+      "segment": 34,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "way out to Denver Colorado to fulfill my",
+      "start": 104.68,
+      "end": 110.159
+    },
+    {
+      "segment": 35,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "dream of eventually buying some land and",
+      "start": 107.479,
+      "end": 112.92
+    },
+    {
+      "segment": 36,
+      "startOffset": 0,
+      "endOffset": 35,
+      "text": "building a tiny house it may not be",
+      "start": 110.159,
+      "end": 116.079
+    },
+    {
+      "segment": 37,
+      "startOffset": 0,
+      "endOffset": 28,
+      "text": "average but this is my story",
+      "start": 112.92,
+      "end": 120.0
+    },
+    {
+      "segment": 39,
+      "startOffset": 0,
+      "endOffset": 7,
+      "text": "[Music]",
+      "start": 120.09,
+      "end": 152.17
+    },
+    {
+      "segment": 40,
+      "startOffset": 0,
+      "endOffset": 2,
+      "text": "oh",
+      "start": 150.04,
+      "end": 162.499
+    },
+    {
+      "segment": 41,
+      "startOffset": 0,
+      "endOffset": 7,
+      "text": "[Music]",
+      "start": 152.17,
+      "end": 162.499
+    }
+  ],
+  "C26": [
+    {
+      "segment": 10,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "I've done so many programs from spots",
+      "start": 41.46,
+      "end": 46.89
+    },
+    {
+      "segment": 11,
+      "startOffset": 0,
+      "endOffset": 31,
+      "text": "volunteering professional costs",
+      "start": 44.57,
+      "end": 49.8
+    },
+    {
+      "segment": 12,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "multimedia even a technical professional",
+      "start": 46.89,
+      "end": 53.64
+    },
+    {
+      "segment": 13,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "organization and many more even though I",
+      "start": 49.8,
+      "end": 55.949
+    },
+    {
+      "segment": 14,
+      "startOffset": 0,
+      "endOffset": 34,
+      "text": "am in my early twenties I have few",
+      "start": 53.64,
+      "end": 58.53
+    },
+    {
+      "segment": 15,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "working experiences that helped me to",
+      "start": 55.949,
+      "end": 62.609
+    },
+    {
+      "segment": 16,
+      "startOffset": 0,
+      "endOffset": 29,
+      "text": "explore myself and my passion",
+      "start": 58.53,
+      "end": 65.25
+    },
+    {
+      "segment": 23,
+      "startOffset": 17,
+      "endOffset": 40,
+      "text": "and from here I finally",
+      "start": 79.38,
+      "end": 84.659
+    },
+    {
+      "segment": 24,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "discover myself as a mentally strong and",
+      "start": 82.259,
+      "end": 87.63
+    },
+    {
+      "segment": 25,
+      "startOffset": 0,
+      "endOffset": 16,
+      "text": "confident person",
+      "start": 84.659,
+      "end": 89.31
+    },
+    {
+      "segment": 39,
+      "startOffset": 27,
+      "endOffset": 39,
+      "text": "my goals for",
+      "start": 124.409,
+      "end": 130.229
+    },
+    {
+      "segment": 40,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "agilely wanna be happy and make my one",
+      "start": 127.35,
+      "end": 132.959
+    },
+    {
+      "segment": 41,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "and only mother problem and of course",
+      "start": 130.229,
+      "end": 136.349
+    },
+    {
+      "segment": 42,
+      "startOffset": 0,
+      "endOffset": 36,
+      "text": "many things and Deaf culture so do I",
+      "start": 132.959,
+      "end": 139.23
+    },
+    {
+      "segment": 43,
+      "startOffset": 0,
+      "endOffset": 16,
+      "text": "have for it tips",
+      "start": 136.349,
+      "end": 142.55
+    },
+    {
+      "segment": 45,
+      "startOffset": 0,
+      "endOffset": 7,
+      "text": "[Music]",
+      "start": 142.55,
+      "end": 147.36
+    }
+  ],
+  "C28": [
+    {
+      "segment": 4,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "however it's time for a change from the",
+      "start": 8.12,
+      "end": 11.96
+    },
+    {
+      "segment": 13,
+      "startOffset": 4,
+      "endOffset": 29,
+      "text": "Australia let's do this s",
+      "start": 27.16,
+      "end": 32.32
+    }
+  ],
+  "C29": [
+    {
+      "segment": 1,
+      "startOffset": 29,
+      "endOffset": 36,
+      "text": "snow is",
+      "start": 4.72,
+      "end": 8.679
+    },
+    {
+      "segment": 2,
+      "startOffset": 0,
+      "endOffset": 36,
+      "text": "deep here folks so excuse wobbling I",
+      "start": 6.64,
+      "end": 10.2
+    },
+    {
+      "segment": 3,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "wasn't really sure what job I'd do so I",
+      "start": 8.679,
+      "end": 12.28
+    },
+    {
+      "segment": 16,
+      "startOffset": 15,
+      "endOffset": 38,
+      "text": "the Great barer Reef is",
+      "start": 40.559,
+      "end": 43.879
+    },
+    {
+      "segment": 17,
+      "startOffset": 0,
+      "endOffset": 34,
+      "text": "located off the Northeast Coast of",
+      "start": 42.36,
+      "end": 45.44
+    },
+    {
+      "segment": 18,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "Queensland Australia it's composed of",
+      "start": 43.879,
+      "end": 47.44
+    },
+    {
+      "segment": 19,
+      "startOffset": 0,
+      "endOffset": 16,
+      "text": "over 900 islands",
+      "start": 45.44,
+      "end": 49.28
+    },
+    {
+      "segment": 24,
+      "startOffset": 8,
+      "endOffset": 40,
+      "text": "thank you for your consideration",
+      "start": 55.719,
+      "end": 58.879
+    },
+    {
+      "segment": 25,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "and I hope to see you on Hamilton Allen",
+      "start": 57.44,
+      "end": 61.879
+    },
+    {
+      "segment": 26,
+      "startOffset": 0,
+      "endOffset": 4,
+      "text": "soon",
+      "start": 58.879,
+      "end": 61.879
+    }
+  ],
+  "C30": [
+    {
+      "segment": 2,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "start with some questions. Josh, tell us",
+      "start": 3.919,
+      "end": 8.08
+    },
+    {
+      "segment": 3,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "about your first few days on the island.",
+      "start": 6.16,
+      "end": 9.44
+    },
+    {
+      "segment": 4,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "They've been a real whirlwind. I've been",
+      "start": 8.08,
+      "end": 12.0
+    },
+    {
+      "segment": 5,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "stung by a box jellyfish and a dingo ate",
+      "start": 9.44,
+      "end": 14.559
+    },
+    {
+      "segment": 6,
+      "startOffset": 0,
+      "endOffset": 16,
+      "text": "my baby carrots.",
+      "start": 12.0,
+      "end": 16.32
+    },
+    {
+      "segment": 7,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "What did Tourism Queensland pick you for",
+      "start": 14.559,
+      "end": 18.0
+    },
+    {
+      "segment": 8,
+      "startOffset": 0,
+      "endOffset": 31,
+      "text": "this job? Well, like some other",
+      "start": 16.32,
+      "end": 20.08
+    }
+  ],
+  "C31": [
+    {
+      "segment": 4,
+      "startOffset": 9,
+      "endOffset": 37,
+      "text": "I know the importance of the",
+      "start": 8.559,
+      "end": 12.759
+    },
+    {
+      "segment": 5,
+      "startOffset": 0,
+      "endOffset": 33,
+      "text": "Great barer Reef as an ecological",
+      "start": 10.92,
+      "end": 14.599
+    },
+    {
+      "segment": 6,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "miracle and part of a tourism industry",
+      "start": 12.759,
+      "end": 17.439
+    },
+    {
+      "segment": 7,
+      "startOffset": 0,
+      "endOffset": 33,
+      "text": "from The 1975 gbr MPA to the four",
+      "start": 14.599,
+      "end": 20.32
+    },
+    {
+      "segment": 8,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "criteria fit to become a wh a volunteer",
+      "start": 17.439,
+      "end": 21.88
+    },
+    {
+      "segment": 9,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "in South America building bathrooms for",
+      "start": 20.32,
+      "end": 24.119
+    },
+    {
+      "segment": 10,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "families a bunge jump water out at scuo",
+      "start": 21.88,
+      "end": 25.64
+    },
+    {
+      "segment": 11,
+      "startOffset": 0,
+      "endOffset": 18,
+      "text": "served all extreme",
+      "start": 24.119,
+      "end": 27.08
+    },
+    {
+      "segment": 22,
+      "startOffset": 0,
+      "endOffset": 36,
+      "text": "through hi there thanks for watching",
+      "start": 44.239,
+      "end": 48.079
+    },
+    {
+      "segment": 23,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "before wrapping up i' just like to say",
+      "start": 46.68,
+      "end": 49.52
+    },
+    {
+      "segment": 24,
+      "startOffset": 0,
+      "endOffset": 35,
+      "text": "that I've lived on both of Canada's",
+      "start": 48.079,
+      "end": 51.84
+    },
+    {
+      "segment": 25,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "coast and I've come to truly love and",
+      "start": 49.52,
+      "end": 53.68
+    },
+    {
+      "segment": 26,
+      "startOffset": 0,
+      "endOffset": 16,
+      "text": "admire the ocean",
+      "start": 51.84,
+      "end": 55.0
+    },
+    {
+      "segment": 29,
+      "startOffset": 24,
+      "endOffset": 39,
+      "text": "thanks for your",
+      "start": 56.64,
+      "end": 61.28
+    },
+    {
+      "segment": 30,
+      "startOffset": 0,
+      "endOffset": 13,
+      "text": "consideration",
+      "start": 58.28,
+      "end": 61.28
+    }
+  ],
+  "C32": [
+    {
+      "segment": 3,
+      "startOffset": 34,
+      "endOffset": 37,
+      "text": "and",
+      "start": 6.96,
+      "end": 11.2
+    },
+    {
+      "segment": 4,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "nope I'm not a spy variety and passion",
+      "start": 8.719,
+      "end": 13.2
+    },
+    {
+      "segment": 5,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "are what fuel my way so when opportunity",
+      "start": 11.2,
+      "end": 16.0
+    },
+    {
+      "segment": 6,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "and timing line up I'm on my way I play",
+      "start": 13.2,
+      "end": 17.52
+    },
+    {
+      "segment": 7,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "many different roles and activities and",
+      "start": 16.0,
+      "end": 18.96
+    },
+    {
+      "segment": 8,
+      "startOffset": 0,
+      "endOffset": 36,
+      "text": "that's how I train and maintain both",
+      "start": 17.52,
+      "end": 21.16
+    },
+    {
+      "segment": 9,
+      "startOffset": 0,
+      "endOffset": 8,
+      "text": "body and",
+      "start": 18.96,
+      "end": 23.439
+    },
+    {
+      "segment": 10,
+      "startOffset": 0,
+      "endOffset": 36,
+      "text": "mind so turns out I have a couple of",
+      "start": 21.16,
+      "end": 24.96
+    },
+    {
+      "segment": 11,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "things in common with his mesmerizing",
+      "start": 23.439,
+      "end": 27.439
+    },
+    {
+      "segment": 12,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "under the Great Barrier Reef diverse and",
+      "start": 24.96,
+      "end": 29.4
+    },
+    {
+      "segment": 13,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "complex except I'm not as old and huge",
+      "start": 27.439,
+      "end": 32.0
+    },
+    {
+      "segment": 14,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "and able to be seen from out of space",
+      "start": 29.4,
+      "end": 34.04
+    },
+    {
+      "segment": 15,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "unless there's thousands of creatures",
+      "start": 32.0,
+      "end": 35.559
+    },
+    {
+      "segment": 16,
+      "startOffset": 0,
+      "endOffset": 36,
+      "text": "and Hidden Treasures to discover but",
+      "start": 34.04,
+      "end": 37.399
+    },
+    {
+      "segment": 17,
+      "startOffset": 0,
+      "endOffset": 35,
+      "text": "caution is required so please don't",
+      "start": 35.559,
+      "end": 39.879
+    },
+    {
+      "segment": 18,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "touch we must respect and protect nature",
+      "start": 37.399,
+      "end": 41.6
+    },
+    {
+      "segment": 19,
+      "startOffset": 0,
+      "endOffset": 34,
+      "text": "from Human disregard and let's not",
+      "start": 39.879,
+      "end": 43.2
+    },
+    {
+      "segment": 20,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "forget that living the local culture is",
+      "start": 41.6,
+      "end": 45.16
+    },
+    {
+      "segment": 21,
+      "startOffset": 0,
+      "endOffset": 14,
+      "text": "a must as well",
+      "start": 43.2,
+      "end": 47.0
+    }
+  ],
+  "C33": [
+    {
+      "segment": 0,
+      "startOffset": 0,
+      "endOffset": 7,
+      "text": "[Music]",
+      "start": 0.28,
+      "end": 2.839
+    },
+    {
+      "segment": 19,
+      "startOffset": 14,
+      "endOffset": 34,
+      "text": "Welcome to the Great",
+      "start": 38.879,
+      "end": 42.0
+    },
+    {
+      "segment": 20,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "Barrier Reef. Acclaimed as one of the",
+      "start": 40.64,
+      "end": 43.28
+    },
+    {
+      "segment": 21,
+      "startOffset": 0,
+      "endOffset": 36,
+      "text": "seven wonders of the world, the reef",
+      "start": 42.0,
+      "end": 45.84
+    },
+    {
+      "segment": 22,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "stretches over 2,000 km and is brimming",
+      "start": 43.28,
+      "end": 48.079
+    },
+    {
+      "segment": 23,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "with all kinds of marine wildlife. Ever",
+      "start": 45.84,
+      "end": 49.92
+    },
+    {
+      "segment": 24,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "since I was a little toddler, still in",
+      "start": 48.079,
+      "end": 51.36
+    },
+    {
+      "segment": 25,
+      "startOffset": 0,
+      "endOffset": 33,
+      "text": "diapers, I've dreamed of going to",
+      "start": 49.92,
+      "end": 53.68
+    },
+    {
+      "segment": 26,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "Australia, even being a kangaroo. Come",
+      "start": 51.36,
+      "end": 55.68
+    },
+    {
+      "segment": 27,
+      "startOffset": 0,
+      "endOffset": 27,
+      "text": "to daddy. Hop on over here.",
+      "start": 53.68,
+      "end": 57.44
+    }
+  ],
+  "V02": [
+    {
+      "segment": 4,
+      "startOffset": 30,
+      "endOffset": 40,
+      "text": "Imagine if",
+      "start": 7.68,
+      "end": 11.44
+    },
+    {
+      "segment": 5,
+      "startOffset": 0,
+      "endOffset": 34,
+      "text": "there was a platform where student",
+      "start": 10.0,
+      "end": 13.28
+    },
+    {
+      "segment": 6,
+      "startOffset": 0,
+      "endOffset": 35,
+      "text": "barbers, nail techs, photographers,",
+      "start": 11.44,
+      "end": 15.679
+    },
+    {
+      "segment": 7,
+      "startOffset": 0,
+      "endOffset": 34,
+      "text": "really anybody with a talent could",
+      "start": 13.28,
+      "end": 17.359
+    },
+    {
+      "segment": 8,
+      "startOffset": 0,
+      "endOffset": 35,
+      "text": "showcase their work and offer their",
+      "start": 15.679,
+      "end": 19.279
+    },
+    {
+      "segment": 9,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "services to the peers around them right",
+      "start": 17.359,
+      "end": 22.4
+    },
+    {
+      "segment": 10,
+      "startOffset": 0,
+      "endOffset": 16,
+      "text": "at their campus.",
+      "start": 19.279,
+      "end": 26.0
+    },
+    {
+      "segment": 11,
+      "startOffset": 32,
+      "endOffset": 35,
+      "text": "And",
+      "start": 22.4,
+      "end": 28.4
+    },
+    {
+      "segment": 12,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "we're not just launching an app. We're",
+      "start": 26.0,
+      "end": 30.64
+    },
+    {
+      "segment": 13,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "starting a movement to empower student",
+      "start": 28.4,
+      "end": 33.2
+    },
+    {
+      "segment": 14,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "creators and build stronger communities.",
+      "start": 30.64,
+      "end": 35.68
+    },
+    {
+      "segment": 15,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "Buzz is not just another gig platform.",
+      "start": 33.2,
+      "end": 38.0
+    },
+    {
+      "segment": 16,
+      "startOffset": 0,
+      "endOffset": 34,
+      "text": "It's a revolutionary student first",
+      "start": 35.68,
+      "end": 40.16
+    },
+    {
+      "segment": 17,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "marketplace designed to empower students",
+      "start": 38.0,
+      "end": 42.0
+    },
+    {
+      "segment": 18,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "to monetize their talents, connect with",
+      "start": 40.16,
+      "end": 44.719
+    },
+    {
+      "segment": 19,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "peers, and confidently access services.",
+      "start": 42.0,
+      "end": 46.879
+    },
+    {
+      "segment": 31,
+      "startOffset": 17,
+      "endOffset": 37,
+      "text": "Buzz is exclusive to",
+      "start": 69.68,
+      "end": 74.32
+    },
+    {
+      "segment": 32,
+      "startOffset": 0,
+      "endOffset": 35,
+      "text": "students, ensuring a safer and more",
+      "start": 72.159,
+      "end": 76.479
+    },
+    {
+      "segment": 33,
+      "startOffset": 0,
+      "endOffset": 20,
+      "text": "tailored experience.",
+      "start": 74.32,
+      "end": 78.32
+    },
+    {
+      "segment": 53,
+      "startOffset": 0,
+      "endOffset": 36,
+      "text": "Together, let's redefine side hustle",
+      "start": 114.56,
+      "end": 119.799
+    },
+    {
+      "segment": 54,
+      "startOffset": 0,
+      "endOffset": 8,
+      "text": "culture.",
+      "start": 116.799,
+      "end": 119.799
+    }
+  ],
+  "V03": [
+    {
+      "segment": 10,
+      "startOffset": 8,
+      "endOffset": 38,
+      "text": "Deeptx is here to change that.",
+      "start": 22.68,
+      "end": 28.64
+    },
+    {
+      "segment": 28,
+      "startOffset": 10,
+      "endOffset": 40,
+      "text": "So firstly, who is Deeptx for?",
+      "start": 68.159,
+      "end": 75.2
+    },
+    {
+      "segment": 29,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "So Deeptx is basically built for health",
+      "start": 72.0,
+      "end": 78.08
+    },
+    {
+      "segment": 30,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "care professional to accelerate their",
+      "start": 75.2,
+      "end": 80.2
+    },
+    {
+      "segment": 31,
+      "startOffset": 0,
+      "endOffset": 25,
+      "text": "decision making speed for",
+      "start": 78.08,
+      "end": 83.56
+    },
+    {
+      "segment": 32,
+      "startOffset": 0,
+      "endOffset": 10,
+      "text": "diagnosis.",
+      "start": 80.2,
+      "end": 86.159
+    },
+    {
+      "segment": 51,
+      "startOffset": 8,
+      "endOffset": 26,
+      "text": "Thank you so much.",
+      "start": 132.36,
+      "end": 136.92
+    }
+  ],
+  "V04": [
+    {
+      "segment": 6,
+      "startOffset": 26,
+      "endOffset": 39,
+      "text": "That's why we",
+      "start": 18.64,
+      "end": 23.84
+    },
+    {
+      "segment": 7,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "built Headshot X, and here is what it",
+      "start": 21.119,
+      "end": 25.439
+    },
+    {
+      "segment": 8,
+      "startOffset": 0,
+      "endOffset": 5,
+      "text": "does.",
+      "start": 23.84,
+      "end": 27.84
+    },
+    {
+      "segment": 18,
+      "startOffset": 26,
+      "endOffset": 37,
+      "text": "Now, why is",
+      "start": 45.52,
+      "end": 52.079
+    },
+    {
+      "segment": 19,
+      "startOffset": 0,
+      "endOffset": 31,
+      "text": "this important? Let's find out.",
+      "start": 48.16,
+      "end": 54.96
+    },
+    {
+      "segment": 41,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "This is headshot X. Protecting athletes",
+      "start": 106.0,
+      "end": 113.079
+    },
+    {
+      "segment": 42,
+      "startOffset": 0,
+      "endOffset": 20,
+      "text": "one round at a time.",
+      "start": 109.04,
+      "end": 113.079
+    }
+  ],
+  "V05": [
+    {
+      "segment": 38,
+      "startOffset": 29,
+      "endOffset": 36,
+      "text": "we have",
+      "start": 75.36,
+      "end": 79.439
+    },
+    {
+      "segment": 39,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "identified four beneficiaries. Our first",
+      "start": 77.36,
+      "end": 81.2
+    },
+    {
+      "segment": 40,
+      "startOffset": 0,
+      "endOffset": 36,
+      "text": "beneficiary is made waste management",
+      "start": 79.439,
+      "end": 83.28
+    },
+    {
+      "segment": 41,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "facilities. Our second beneficiary is",
+      "start": 81.2,
+      "end": 85.2
+    },
+    {
+      "segment": 42,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "local and state governments. Our third",
+      "start": 83.28,
+      "end": 87.119
+    },
+    {
+      "segment": 43,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "beneficiary is schools and universities",
+      "start": 85.2,
+      "end": 88.799
+    },
+    {
+      "segment": 44,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "where the system will be implemented.",
+      "start": 87.119,
+      "end": 90.24
+    },
+    {
+      "segment": 45,
+      "startOffset": 0,
+      "endOffset": 29,
+      "text": "And our fourth beneficiary is",
+      "start": 88.799,
+      "end": 92.96
+    },
+    {
+      "segment": 46,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "commercialized spaces such as malls. Our",
+      "start": 90.24,
+      "end": 95.52
+    }
+  ],
+  "V06": [
+    {
+      "segment": 43,
+      "startOffset": 31,
+      "endOffset": 40,
+      "text": "And we're",
+      "start": 87.92,
+      "end": 93.119
+    }
+  ],
+  "V07": [
+    {
+      "segment": 18,
+      "startOffset": 24,
+      "endOffset": 40,
+      "text": "After graduating",
+      "start": 44.399,
+      "end": 49.36
+    },
+    {
+      "segment": 19,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "high school, I didn't attend college. I",
+      "start": 47.36,
+      "end": 50.719
+    },
+    {
+      "segment": 20,
+      "startOffset": 0,
+      "endOffset": 33,
+      "text": "went straight into the workforce,",
+      "start": 49.36,
+      "end": 53.12
+    },
+    {
+      "segment": 21,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "working toward becoming a mechanic. If I",
+      "start": 50.719,
+      "end": 54.879
+    },
+    {
+      "segment": 22,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "had a program like this, it could have",
+      "start": 53.12,
+      "end": 56.84
+    },
+    {
+      "segment": 23,
+      "startOffset": 0,
+      "endOffset": 24,
+      "text": "accelerated my career by",
+      "start": 54.879,
+      "end": 59.44
+    },
+    {
+      "segment": 24,
+      "startOffset": 0,
+      "endOffset": 6,
+      "text": "years.",
+      "start": 56.84,
+      "end": 61.52
+    },
+    {
+      "segment": 27,
+      "startOffset": 23,
+      "endOffset": 37,
+      "text": "Our program is",
+      "start": 63.76,
+      "end": 69.2
+    },
+    {
+      "segment": 28,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "designed for underserved individuals,",
+      "start": 66.799,
+      "end": 70.96
+    },
+    {
+      "segment": 29,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "people who have been overlooked by the",
+      "start": 69.2,
+      "end": 74.0
+    },
+    {
+      "segment": 30,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "traditional education systems, veterans,",
+      "start": 70.96,
+      "end": 76.72
+    },
+    {
+      "segment": 31,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "young adults, justice involved folks.",
+      "start": 74.0,
+      "end": 78.96
+    },
+    {
+      "segment": 32,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "We're creating opportunities one student",
+      "start": 76.72,
+      "end": 81.6
+    },
+    {
+      "segment": 33,
+      "startOffset": 0,
+      "endOffset": 10,
+      "text": "at a time.",
+      "start": 78.96,
+      "end": 83.759
+    },
+    {
+      "segment": 35,
+      "startOffset": 36,
+      "endOffset": 39,
+      "text": "The",
+      "start": 83.759,
+      "end": 87.84
+    },
+    {
+      "segment": 36,
+      "startOffset": 0,
+      "endOffset": 35,
+      "text": "Rev Academy is more than a training",
+      "start": 86.08,
+      "end": 90.24
+    },
+    {
+      "segment": 37,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "program. It's a movement. Let's unlock",
+      "start": 87.84,
+      "end": 92.72
+    },
+    {
+      "segment": 38,
+      "startOffset": 0,
+      "endOffset": 19,
+      "text": "potential together.",
+      "start": 90.24,
+      "end": 94.96
+    },
+    {
+      "segment": 45,
+      "startOffset": 0,
+      "endOffset": 34,
+      "text": "Rev Academy, we're not just fixing",
+      "start": 105.36,
+      "end": 111.68
+    },
+    {
+      "segment": 46,
+      "startOffset": 0,
+      "endOffset": 36,
+      "text": "motorcycles. We're building futures.",
+      "start": 107.24,
+      "end": 111.68
+    }
+  ],
+  "V08": [
+    {
+      "segment": 1,
+      "startOffset": 30,
+      "endOffset": 33,
+      "text": "Our",
+      "start": 2.56,
+      "end": 5.92
+    },
+    {
+      "segment": 2,
+      "startOffset": 0,
+      "endOffset": 35,
+      "text": "mission is to revolutionize the way",
+      "start": 4.48,
+      "end": 7.68
+    },
+    {
+      "segment": 3,
+      "startOffset": 0,
+      "endOffset": 38,
+      "text": "veterary students learn, practice, and",
+      "start": 5.92,
+      "end": 9.519
+    },
+    {
+      "segment": 4,
+      "startOffset": 0,
+      "endOffset": 21,
+      "text": "excel in their field.",
+      "start": 7.68,
+      "end": 11.44
+    }
+  ],
+  "V10": [
+    {
+      "segment": 0,
+      "startOffset": 0,
+      "endOffset": 16,
+      "text": "hello my name is",
+      "start": 1.02,
+      "end": 4.34
+    },
+    {
+      "segment": 24,
+      "startOffset": 0,
+      "endOffset": 26,
+      "text": "it's not that's a big idea",
+      "start": 69.0,
+      "end": 72.38
+    }
+  ],
+  "V12": [
+    {
+      "segment": 20,
+      "startOffset": 0,
+      "endOffset": 31,
+      "text": "Don't let frost bite your buns.",
+      "start": 46.88,
+      "end": 49.34
+    }
+  ],
+  "V16": [],
+  "V17": [],
+  "V18": [
+    {
+      "segment": 40,
+      "startOffset": 17,
+      "endOffset": 37,
+      "text": "With the mobile cup,",
+      "start": 92.64,
+      "end": 96.72
+    },
+    {
+      "segment": 41,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "we're helping patients feel right the",
+      "start": 95.119,
+      "end": 98.88
+    },
+    {
+      "segment": 42,
+      "startOffset": 0,
+      "endOffset": 5,
+      "text": "first",
+      "start": 96.72,
+      "end": 98.88
+    }
+  ],
+  "V19": [
+    {
+      "segment": 1,
+      "startOffset": 6,
+      "endOffset": 37,
+      "text": "Now, I'm going to take a random",
+      "start": 3.12,
+      "end": 7.12
+    },
+    {
+      "segment": 2,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "guess and say that you probably don't",
+      "start": 5.2,
+      "end": 9.36
+    },
+    {
+      "segment": 3,
+      "startOffset": 0,
+      "endOffset": 35,
+      "text": "spend that much time daily thinking",
+      "start": 7.12,
+      "end": 12.0
+    },
+    {
+      "segment": 4,
+      "startOffset": 0,
+      "endOffset": 27,
+      "text": "about the health of cattle.",
+      "start": 9.36,
+      "end": 13.679
+    }
+  ],
+  "V20": [
+    {
+      "segment": 35,
+      "startOffset": 26,
+      "endOffset": 40,
+      "text": "The investment",
+      "start": 86.439,
+      "end": 92.0
+    },
+    {
+      "segment": 36,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "provides the opportunity to fuel that",
+      "start": 89.92,
+      "end": 94.24
+    },
+    {
+      "segment": 37,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "growth by allocating funds from pilot",
+      "start": 92.0,
+      "end": 96.119
+    },
+    {
+      "segment": 38,
+      "startOffset": 0,
+      "endOffset": 29,
+      "text": "testing to product and market",
+      "start": 94.24,
+      "end": 98.24
+    },
+    {
+      "segment": 39,
+      "startOffset": 0,
+      "endOffset": 34,
+      "text": "development, capitalized on rising",
+      "start": 96.119,
+      "end": 99.92
+    },
+    {
+      "segment": 40,
+      "startOffset": 0,
+      "endOffset": 31,
+      "text": "demand for healthy snacks and a",
+      "start": 98.24,
+      "end": 101.24
+    },
+    {
+      "segment": 41,
+      "startOffset": 0,
+      "endOffset": 9,
+      "text": "projected",
+      "start": 99.92,
+      "end": 105.36
+    },
+    {
+      "segment": 42,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "$313,000 Filipino snack market by 2029.",
+      "start": 101.24,
+      "end": 107.64
+    },
+    {
+      "segment": 45,
+      "startOffset": 38,
+      "endOffset": 39,
+      "text": "I",
+      "start": 110.2,
+      "end": 116.0
+    },
+    {
+      "segment": 46,
+      "startOffset": 0,
+      "endOffset": 34,
+      "text": "from the philippines hum fellow at",
+      "start": 113.92,
+      "end": 120.84
+    },
+    {
+      "segment": 47,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "Davis. Thank you very much. Salamat po.",
+      "start": 116.0,
+      "end": 120.84
+    }
+  ],
+  "V21": [
+    {
+      "segment": 0,
+      "startOffset": 0,
+      "endOffset": 7,
+      "text": "[Music]",
+      "start": 0.08,
+      "end": 2.72
+    },
+    {
+      "segment": 37,
+      "startOffset": 24,
+      "endOffset": 38,
+      "text": "we're building",
+      "start": 80.92,
+      "end": 85.36
+    },
+    {
+      "segment": 38,
+      "startOffset": 0,
+      "endOffset": 29,
+      "text": "the new standard in antibbody",
+      "start": 83.68,
+      "end": 87.119
+    },
+    {
+      "segment": 39,
+      "startOffset": 0,
+      "endOffset": 30,
+      "text": "purification to power the next",
+      "start": 85.36,
+      "end": 89.24
+    },
+    {
+      "segment": 40,
+      "startOffset": 0,
+      "endOffset": 35,
+      "text": "generation of biootherrapeutics and",
+      "start": 87.119,
+      "end": 91.84
+    },
+    {
+      "segment": 41,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "diagnostics. Together, we're redefining",
+      "start": 89.24,
+      "end": 94.479
+    },
+    {
+      "segment": 42,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "the future of antibbody purification,",
+      "start": 91.84,
+      "end": 96.479
+    },
+    {
+      "segment": 43,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "one light triggered breakthrough at a",
+      "start": 94.479,
+      "end": 97.2
+    },
+    {
+      "segment": 44,
+      "startOffset": 0,
+      "endOffset": 5,
+      "text": "time.",
+      "start": 96.479,
+      "end": 99.76
+    },
+    {
+      "segment": 45,
+      "startOffset": 0,
+      "endOffset": 7,
+      "text": "[Music]",
+      "start": 97.2,
+      "end": 99.76
+    }
+  ],
+  "V22": [
+    {
+      "segment": 18,
+      "startOffset": 15,
+      "endOffset": 38,
+      "text": "So that's where we come",
+      "start": 36.719,
+      "end": 40.879
+    },
+    {
+      "segment": 19,
+      "startOffset": 0,
+      "endOffset": 6,
+      "text": "along.",
+      "start": 38.64,
+      "end": 42.8
+    },
+    {
+      "segment": 44,
+      "startOffset": 30,
+      "endOffset": 39,
+      "text": "So, thank",
+      "start": 90.799,
+      "end": 95.68
+    },
+    {
+      "segment": 45,
+      "startOffset": 0,
+      "endOffset": 29,
+      "text": "you so much for your time and",
+      "start": 93.68,
+      "end": 97.759
+    },
+    {
+      "segment": 47,
+      "startOffset": 10,
+      "endOffset": 20,
+      "text": "Thank you.",
+      "start": 97.759,
+      "end": 100.88
+    }
+  ],
+  "V23": [
+    {
+      "segment": 44,
+      "startOffset": 35,
+      "endOffset": 37,
+      "text": "At",
+      "start": 110.24,
+      "end": 114.399
+    },
+    {
+      "segment": 45,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "the Makebox, we believe in inspiring the",
+      "start": 112.24,
+      "end": 116.72
+    },
+    {
+      "segment": 46,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "next generation of innovators. With one",
+      "start": 114.399,
+      "end": 118.079
+    },
+    {
+      "segment": 47,
+      "startOffset": 0,
+      "endOffset": 26,
+      "text": "makebox, there are endless",
+      "start": 116.72,
+      "end": 121.079
+    },
+    {
+      "segment": 48,
+      "startOffset": 0,
+      "endOffset": 14,
+      "text": "possibilities.",
+      "start": 118.079,
+      "end": 121.079
+    }
+  ],
+  "V24": [
+    {
+      "segment": 21,
+      "startOffset": 20,
+      "endOffset": 27,
+      "text": "Vibe is",
+      "start": 58.879,
+      "end": 64.519
+    },
+    {
+      "segment": 22,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "performance-based and designed to scale",
+      "start": 61.559,
+      "end": 67.92
+    },
+    {
+      "segment": 23,
+      "startOffset": 0,
+      "endOffset": 6,
+      "text": "model.",
+      "start": 64.519,
+      "end": 70.08
+    },
+    {
+      "segment": 39,
+      "startOffset": 10,
+      "endOffset": 40,
+      "text": "With VIP, shoppers help brands",
+      "start": 108.159,
+      "end": 115.439
+    },
+    {
+      "segment": 40,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "grow. No big ad spend, just real people",
+      "start": 111.36,
+      "end": 118.24
+    },
+    {
+      "segment": 41,
+      "startOffset": 0,
+      "endOffset": 34,
+      "text": "sharing what they love. Let's make",
+      "start": 115.439,
+      "end": 121.2
+    },
+    {
+      "segment": 42,
+      "startOffset": 0,
+      "endOffset": 14,
+      "text": "growth simple.",
+      "start": 118.24,
+      "end": 121.2
+    }
+  ],
+  "V33": [
+    {
+      "segment": 17,
+      "startOffset": 0,
+      "endOffset": 31,
+      "text": "But this is only the beginning.",
+      "start": 29.52,
+      "end": 31.2
+    },
+    {
+      "segment": 18,
+      "startOffset": 0,
+      "endOffset": 44,
+      "text": "Imagine a world where simply buying grocery,",
+      "start": 31.2,
+      "end": 33.76
+    },
+    {
+      "segment": 19,
+      "startOffset": 0,
+      "endOffset": 43,
+      "text": "shopping online or completing challenges in",
+      "start": 33.76,
+      "end": 35.92
+    },
+    {
+      "segment": 20,
+      "startOffset": 0,
+      "endOffset": 34,
+      "text": "your favourite games automatically",
+      "start": 35.92,
+      "end": 37.52
+    },
+    {
+      "segment": 21,
+      "startOffset": 0,
+      "endOffset": 44,
+      "text": "generates funding for causes you care about.",
+      "start": 37.52,
+      "end": 39.65
+    }
+  ],
+  "V34": [
+    {
+      "segment": 23,
+      "startOffset": 28,
+      "endOffset": 38,
+      "text": "Thank you.",
+      "start": 57.96,
+      "end": 61.44
+    }
+  ],
+  "V35": [],
+  "V36": [
+    {
+      "segment": 17,
+      "startOffset": 0,
+      "endOffset": 22,
+      "text": "This business is built",
+      "start": 37.27,
+      "end": 38.87
+    },
+    {
+      "segment": 18,
+      "startOffset": 0,
+      "endOffset": 24,
+      "text": "on real life experience.",
+      "start": 38.87,
+      "end": 40.15
+    }
+  ],
+  "V37": [
+    {
+      "segment": 29,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "I lived this problem. Now I'm working",
+      "start": 54.32,
+      "end": 56.6
+    },
+    {
+      "segment": 30,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "towards helping the future generation",
+      "start": 56.6,
+      "end": 58.2
+    },
+    {
+      "segment": 31,
+      "startOffset": 0,
+      "endOffset": 29,
+      "text": "to never experience it again.",
+      "start": 58.2,
+      "end": 59.52
+    },
+    {
+      "segment": 32,
+      "startOffset": 0,
+      "endOffset": 10,
+      "text": "Thank you.",
+      "start": 59.52,
+      "end": 61.0
+    }
+  ],
+  "V38": [],
+  "V39": [
+    {
+      "segment": 26,
+      "startOffset": 0,
+      "endOffset": 25,
+      "text": "and that's what I believe",
+      "start": 55.63,
+      "end": 56.99
+    },
+    {
+      "segment": 27,
+      "startOffset": 0,
+      "endOffset": 27,
+      "text": "is the future of education.",
+      "start": 56.99,
+      "end": 59.15
+    }
+  ],
+  "V40": [
+    {
+      "segment": 31,
+      "startOffset": 26,
+      "endOffset": 36,
+      "text": "Thank you.",
+      "start": 54.32,
+      "end": 57.16
+    }
+  ],
+  "V41": [
+    {
+      "segment": 31,
+      "startOffset": 0,
+      "endOffset": 23,
+      "text": "Work for safe story for",
+      "start": 56.48,
+      "end": 58.2
+    },
+    {
+      "segment": 32,
+      "startOffset": 0,
+      "endOffset": 32,
+      "text": "every child deserves to be safe.",
+      "start": 58.2,
+      "end": 61.12
+    }
+  ],
+  "V42": [
+    {
+      "segment": 6,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "Nandos fill the entire brand identity",
+      "start": 14.35,
+      "end": 16.95
+    },
+    {
+      "segment": 7,
+      "startOffset": 0,
+      "endOffset": 43,
+      "text": "through original art from emerging artists.",
+      "start": 16.95,
+      "end": 19.31
+    },
+    {
+      "segment": 24,
+      "startOffset": 0,
+      "endOffset": 42,
+      "text": "This is all our collective art. Thank you.",
+      "start": 48.75,
+      "end": 53.03
+    }
+  ],
+  "V43": [
+    {
+      "segment": 32,
+      "startOffset": 20,
+      "endOffset": 30,
+      "text": "Thank you.",
+      "start": 57.45,
+      "end": 60.25
+    }
+  ],
+  "V44": [
+    {
+      "segment": 10,
+      "startOffset": 0,
+      "endOffset": 20,
+      "text": "The future of travel",
+      "start": 19.72,
+      "end": 21.0
+    },
+    {
+      "segment": 11,
+      "startOffset": 0,
+      "endOffset": 25,
+      "text": "isn't seeing more places,",
+      "start": 21.0,
+      "end": 22.48
+    },
+    {
+      "segment": 12,
+      "startOffset": 0,
+      "endOffset": 37,
+      "text": "it's experiencing places more deeply.",
+      "start": 22.48,
+      "end": 25.155
+    },
+    {
+      "segment": 24,
+      "startOffset": 20,
+      "endOffset": 23,
+      "text": "and",
+      "start": 45.95,
+      "end": 47.07
+    },
+    {
+      "segment": 33,
+      "startOffset": 21,
+      "endOffset": 31,
+      "text": "Thank you.",
+      "start": 63.71,
+      "end": 66.83
+    }
+  ],
+  "V45": [
+    {
+      "segment": 26,
+      "startOffset": 0,
+      "endOffset": 10,
+      "text": "Thank you.",
+      "start": 56.06,
+      "end": 57.9
+    }
+  ],
+  "V46": [],
+  "V47": [],
+  "V48": [
+    {
+      "segment": 11,
+      "startOffset": 28,
+      "endOffset": 38,
+      "text": "Thank you.",
+      "start": 74.13,
+      "end": 76.69
+    }
+  ],
+  "V49": [
+    {
+      "segment": 4,
+      "startOffset": 0,
+      "endOffset": 43,
+      "text": "Most of our children are frontline workers.",
+      "start": 37.6,
+      "end": 40.6
+    },
+    {
+      "segment": 5,
+      "startOffset": 0,
+      "endOffset": 114,
+      "text": "Microwave macronutrients are a great source of inluminescent bulletproof against the pandemic in this China times.",
+      "start": 40.6,
+      "end": 47.6
+    },
+    {
+      "segment": 6,
+      "startOffset": 0,
+      "endOffset": 83,
+      "text": "Greenbasket makes you stay home most with your fruits and vegetables to use safely,",
+      "start": 47.6,
+      "end": 53.6
+    },
+    {
+      "segment": 7,
+      "startOffset": 0,
+      "endOffset": 102,
+      "text": "but by a hassle, without a hassle, and in order to time your nutritional at the quietest of your home.",
+      "start": 53.6,
+      "end": 60.6
+    },
+    {
+      "segment": 8,
+      "startOffset": 72,
+      "endOffset": 82,
+      "text": "Thank you.",
+      "start": 60.6,
+      "end": 67.6
+    }
+  ],
+  "V50": [
+    {
+      "segment": 11,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "The beautiful thing is that most of them",
+      "start": 52.96,
+      "end": 54.52
+    },
+    {
+      "segment": 12,
+      "startOffset": 0,
+      "endOffset": 26,
+      "text": "have simple mobile phones.",
+      "start": 54.52,
+      "end": 57.6
+    },
+    {
+      "segment": 20,
+      "startOffset": 0,
+      "endOffset": 10,
+      "text": "Thank you.",
+      "start": 73.96,
+      "end": 74.8
+    }
+  ],
+  "V51": [
+    {
+      "segment": 10,
+      "startOffset": 0,
+      "endOffset": 10,
+      "text": "Thank you.",
+      "start": 74.15,
+      "end": 75.15
+    }
+  ],
+  "V52": [],
+  "V53": [],
+  "V54": [],
+  "V55": [],
+  "V57": [
+    {
+      "segment": 20,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "Why go fishing for lures when you could",
+      "start": 55.49,
+      "end": 57.717
+    },
+    {
+      "segment": 21,
+      "startOffset": 0,
+      "endOffset": 31,
+      "text": "go fishing with a Shake-N-Bait.",
+      "start": 57.717,
+      "end": 59.983
+    }
+  ],
+  "V58": [
+    {
+      "segment": 9,
+      "startOffset": 85,
+      "endOffset": 87,
+      "text": "So",
+      "start": 50.59,
+      "end": 56.019
+    },
+    {
+      "segment": 10,
+      "startOffset": 0,
+      "endOffset": 88,
+      "text": "who's ready to get a grip on getting rich?\nSlap Wraps, an instant equal grip. Thank you.",
+      "start": 56.019,
+      "end": 61.899
+    }
+  ],
+  "V59": [
+    {
+      "segment": 24,
+      "startOffset": 0,
+      "endOffset": 36,
+      "text": "Career Lead, helping students choose",
+      "start": 58.71,
+      "end": 60.64
+    },
+    {
+      "segment": 25,
+      "startOffset": 0,
+      "endOffset": 24,
+      "text": "so that they can't lose.",
+      "start": 60.64,
+      "end": 62.133
+    }
+  ],
+  "V60": [
+    {
+      "segment": 26,
+      "startOffset": 0,
+      "endOffset": 50,
+      "text": "It's not every day someone\ninnovates the bathroom.",
+      "start": 58.04,
+      "end": 60.634
+    },
+    {
+      "segment": 27,
+      "startOffset": 0,
+      "endOffset": 9,
+      "text": "Sink 2.0.",
+      "start": 60.634,
+      "end": 61.467
+    }
+  ],
+  "V63": [
+    {
+      "segment": 0,
+      "startOffset": 0,
+      "endOffset": 41,
+      "text": "- Let's face it, sometimes men just don't",
+      "start": 4.35,
+      "end": 6.6
+    },
+    {
+      "segment": 1,
+      "startOffset": 0,
+      "endOffset": 33,
+      "text": "understand women and that's okay.",
+      "start": 6.6,
+      "end": 8.27
+    },
+    {
+      "segment": 2,
+      "startOffset": 0,
+      "endOffset": 39,
+      "text": "We don't expect you to\nall the time but",
+      "start": 8.27,
+      "end": 10.67
+    },
+    {
+      "segment": 20,
+      "startOffset": 15,
+      "endOffset": 49,
+      "text": "we're\ndesigning for women and it's",
+      "start": 58.89,
+      "end": 62.43
+    },
+    {
+      "segment": 21,
+      "startOffset": 0,
+      "endOffset": 40,
+      "text": "because well, women like technology too.",
+      "start": 62.43,
+      "end": 64.833
+    }
+  ]
+}

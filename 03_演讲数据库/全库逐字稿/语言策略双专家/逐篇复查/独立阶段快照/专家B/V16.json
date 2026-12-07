@@ -1,0 +1,45 @@
+{
+  "id": "V16",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we're here to talk to you today",
+      "occurrence": 0,
+      "reason": "you直接面对听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "elevated intraanial pressure or ICP",
+      "occurrence": 0,
+      "reason": "全称与缩写互释。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "Ocular ultrasound is a promising non-invasive approach to assessing elevated ICP by measuring the optic nerve sheath diameter or ONSD.",
+      "occurrence": 0,
+      "reason": "解释眼部超声测量和ONSD缩写。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "the benefits of invasive monitoring devices, namely accurate brain pressure data",
+      "occurrence": 0,
+      "reason": "具体解释侵入监测的收益。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "重读全文；ICP和ONSD缩写定义成立，namely是含义限定；临床用户不等于实际赛场受众，不擅标同行。"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "V42",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Your walls are working against you",
+      "occurrence": 0,
+      "reason": "your/you指向店主听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "The ones that you spend 67% for.",
+      "occurrence": 0,
+      "reason": "you指向获客支出的店主，句意不完整。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "Nandos fill the entire brand identity through original art from emerging artists.",
+      "occurrence": 0,
+      "reason": "以Nandos说明艺术构建品牌的现有模式。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Scan it, need the artists, buy directly.",
+      "occurrence": 0,
+      "reason": "处在QR购买流程示例中，可能只是模拟客户操作而非要求当前竞赛听众行动；兼字幕错识。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Your walls become the most talked about thing in the room.",
+      "occurrence": 0,
+      "reason": "your联系店主利益。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "zero effort from your side.",
+      "occurrence": 0,
+      "reason": "your指向店主听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "向听众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": "字幕开头及场景词严重不清，未推造完整原句。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "保留候选并标不确定：处在QR购买流程示例中，可能只是模拟客户操作而非要求当前竞赛听众行动；兼字幕错识。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "V42：与B对照本篇全文后，保留观众指称、举例、指令；相关原句与当前听众或被解释内容的关系可辨。其中2处原不确定继续待核。",
+    "changes": []
+  }
+}

@@ -1,0 +1,1013 @@
+{
+  "video_id": "A53",
+  "audio_sha256": "d9a04564a2bc85ecfb361d25ea95d1a61242fefe2257ea5a097e9b275a88c217",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.22,
+      "word": " I",
+      "probability": 0.74589
+    },
+    {
+      "start": 0.22,
+      "end": 0.32,
+      "word": " am",
+      "probability": 0.70556
+    },
+    {
+      "start": 0.32,
+      "end": 0.52,
+      "word": " Alim,",
+      "probability": 0.56216
+    },
+    {
+      "start": 0.82,
+      "end": 1.02,
+      "word": " an",
+      "probability": 0.92023
+    },
+    {
+      "start": 1.02,
+      "end": 1.22,
+      "word": " engineering",
+      "probability": 0.48605
+    },
+    {
+      "start": 1.22,
+      "end": 1.6,
+      "word": " student",
+      "probability": 0.99663
+    },
+    {
+      "start": 1.6,
+      "end": 1.76,
+      "word": " at",
+      "probability": 0.99063
+    },
+    {
+      "start": 1.76,
+      "end": 2.14,
+      "word": " USF.",
+      "probability": 0.62843
+    },
+    {
+      "start": 2.4,
+      "end": 2.5,
+      "word": " of",
+      "probability": 0.99652
+    },
+    {
+      "start": 2.5,
+      "end": 2.58,
+      "word": " the",
+      "probability": 0.99534
+    },
+    {
+      "start": 2.58,
+      "end": 2.78,
+      "word": " hardest",
+      "probability": 0.99605
+    },
+    {
+      "start": 2.78,
+      "end": 3.2,
+      "word": " problems",
+      "probability": 0.98927
+    },
+    {
+      "start": 3.2,
+      "end": 3.42,
+      "word": " in",
+      "probability": 0.87621
+    },
+    {
+      "start": 3.42,
+      "end": 3.58,
+      "word": " clean",
+      "probability": 0.92282
+    },
+    {
+      "start": 3.58,
+      "end": 3.94,
+      "word": " energy",
+      "probability": 0.99587
+    },
+    {
+      "start": 3.94,
+      "end": 4.28,
+      "word": " is",
+      "probability": 0.96532
+    },
+    {
+      "start": 4.28,
+      "end": 4.62,
+      "word": " every",
+      "probability": 0.55859
+    },
+    {
+      "start": 4.62,
+      "end": 4.92,
+      "word": " drop",
+      "probability": 0.86065
+    },
+    {
+      "start": 4.92,
+      "end": 5.12,
+      "word": " of",
+      "probability": 0.94236
+    },
+    {
+      "start": 5.12,
+      "end": 5.3,
+      "word": " fuel",
+      "probability": 0.99736
+    },
+    {
+      "start": 5.3,
+      "end": 5.52,
+      "word": " we",
+      "probability": 0.69128
+    },
+    {
+      "start": 5.52,
+      "end": 5.82,
+      "word": " burn",
+      "probability": 0.89294
+    },
+    {
+      "start": 5.82,
+      "end": 6.34,
+      "word": " releases",
+      "probability": 0.99245
+    },
+    {
+      "start": 6.34,
+      "end": 6.62,
+      "word": " carbon.",
+      "probability": 0.98105
+    },
+    {
+      "start": 6.96,
+      "end": 7.08,
+      "word": " what",
+      "probability": 0.95267
+    },
+    {
+      "start": 7.08,
+      "end": 7.18,
+      "word": " if",
+      "probability": 0.99117
+    },
+    {
+      "start": 7.18,
+      "end": 7.36,
+      "word": " some",
+      "probability": 0.98384
+    },
+    {
+      "start": 7.36,
+      "end": 7.48,
+      "word": " of",
+      "probability": 0.99086
+    },
+    {
+      "start": 7.48,
+      "end": 7.6,
+      "word": " that",
+      "probability": 0.95676
+    },
+    {
+      "start": 7.6,
+      "end": 7.9,
+      "word": " carbon",
+      "probability": 0.99644
+    },
+    {
+      "start": 7.9,
+      "end": 8.1,
+      "word": " is",
+      "probability": 0.99133
+    },
+    {
+      "start": 8.1,
+      "end": 8.42,
+      "word": " actually",
+      "probability": 0.97812
+    },
+    {
+      "start": 8.42,
+      "end": 8.74,
+      "word": " renewable",
+      "probability": 0.9797
+    },
+    {
+      "start": 8.74,
+      "end": 9.3,
+      "word": " and",
+      "probability": 0.70677
+    },
+    {
+      "start": 9.3,
+      "end": 9.42,
+      "word": " we",
+      "probability": 0.99514
+    },
+    {
+      "start": 9.42,
+      "end": 9.56,
+      "word": " just",
+      "probability": 0.94062
+    },
+    {
+      "start": 9.56,
+      "end": 9.96,
+      "word": " can't",
+      "probability": 0.92828
+    },
+    {
+      "start": 9.96,
+      "end": 10.16,
+      "word": " measure",
+      "probability": 0.99596
+    },
+    {
+      "start": 10.16,
+      "end": 10.4,
+      "word": " it?",
+      "probability": 0.99476
+    },
+    {
+      "start": 10.68,
+      "end": 10.9,
+      "word": " Inside",
+      "probability": 0.93142
+    },
+    {
+      "start": 10.9,
+      "end": 11.06,
+      "word": " a",
+      "probability": 0.8153
+    },
+    {
+      "start": 11.06,
+      "end": 11.66,
+      "word": " refinery's",
+      "probability": 0.48968
+    },
+    {
+      "start": 11.66,
+      "end": 11.86,
+      "word": " fluid",
+      "probability": 0.9975
+    },
+    {
+      "start": 11.86,
+      "end": 12.58,
+      "word": " catalytic",
+      "probability": 0.96865
+    },
+    {
+      "start": 12.58,
+      "end": 12.74,
+      "word": " cracking",
+      "probability": 0.90408
+    },
+    {
+      "start": 12.74,
+      "end": 13.22,
+      "word": " unit,",
+      "probability": 0.90206
+    },
+    {
+      "start": 13.36,
+      "end": 13.8,
+      "word": " biobased",
+      "probability": 0.74342
+    },
+    {
+      "start": 13.8,
+      "end": 14.3,
+      "word": " feedstocks",
+      "probability": 0.91685
+    },
+    {
+      "start": 14.3,
+      "end": 14.56,
+      "word": " are",
+      "probability": 0.99454
+    },
+    {
+      "start": 14.56,
+      "end": 14.82,
+      "word": " blended",
+      "probability": 0.99872
+    },
+    {
+      "start": 14.82,
+      "end": 15.16,
+      "word": " with",
+      "probability": 0.99748
+    },
+    {
+      "start": 15.16,
+      "end": 15.38,
+      "word": " fossil",
+      "probability": 0.99597
+    },
+    {
+      "start": 15.38,
+      "end": 15.86,
+      "word": " fuels.",
+      "probability": 0.99665
+    },
+    {
+      "start": 16.14,
+      "end": 16.44,
+      "word": " tracking",
+      "probability": 0.80252
+    },
+    {
+      "start": 16.44,
+      "end": 16.78,
+      "word": " renewable",
+      "probability": 0.94524
+    },
+    {
+      "start": 16.78,
+      "end": 17.4,
+      "word": " carbon",
+      "probability": 0.99311
+    },
+    {
+      "start": 17.4,
+      "end": 17.96,
+      "word": " requires",
+      "probability": 0.99451
+    },
+    {
+      "start": 17.96,
+      "end": 18.54,
+      "word": " costly",
+      "probability": 0.86695
+    },
+    {
+      "start": 18.54,
+      "end": 19.14,
+      "word": " radiocarbon",
+      "probability": 0.60717
+    },
+    {
+      "start": 19.14,
+      "end": 19.58,
+      "word": " testing",
+      "probability": 0.99603
+    },
+    {
+      "start": 19.58,
+      "end": 20.08,
+      "word": " and",
+      "probability": 0.58093
+    },
+    {
+      "start": 20.08,
+      "end": 20.26,
+      "word": " it's",
+      "probability": 0.95259
+    },
+    {
+      "start": 20.26,
+      "end": 20.4,
+      "word": " never",
+      "probability": 0.97508
+    },
+    {
+      "start": 20.4,
+      "end": 20.68,
+      "word": " real",
+      "probability": 0.96276
+    },
+    {
+      "start": 20.68,
+      "end": 20.94,
+      "word": " time.",
+      "probability": 0.80791
+    },
+    {
+      "start": 21.34,
+      "end": 21.44,
+      "word": " So",
+      "probability": 0.98345
+    },
+    {
+      "start": 21.44,
+      "end": 21.66,
+      "word": " we",
+      "probability": 0.88106
+    },
+    {
+      "start": 21.66,
+      "end": 21.9,
+      "word": " built",
+      "probability": 0.7298
+    },
+    {
+      "start": 21.9,
+      "end": 22.14,
+      "word": " an",
+      "probability": 0.97782
+    },
+    {
+      "start": 22.14,
+      "end": 22.72,
+      "word": " explainable",
+      "probability": 0.96097
+    },
+    {
+      "start": 22.72,
+      "end": 22.98,
+      "word": " AI",
+      "probability": 0.74997
+    },
+    {
+      "start": 22.98,
+      "end": 23.42,
+      "word": " soft",
+      "probability": 0.49365
+    },
+    {
+      "start": 23.42,
+      "end": 23.8,
+      "word": " sensor",
+      "probability": 0.99373
+    },
+    {
+      "start": 23.8,
+      "end": 24.1,
+      "word": " that",
+      "probability": 0.93828
+    },
+    {
+      "start": 24.1,
+      "end": 24.6,
+      "word": " predicts",
+      "probability": 0.99465
+    },
+    {
+      "start": 24.6,
+      "end": 25.06,
+      "word": " renewable",
+      "probability": 0.97896
+    },
+    {
+      "start": 25.06,
+      "end": 25.7,
+      "word": " carbon",
+      "probability": 0.9959
+    },
+    {
+      "start": 25.7,
+      "end": 26.08,
+      "word": " directly",
+      "probability": 0.99256
+    },
+    {
+      "start": 26.08,
+      "end": 26.66,
+      "word": " from",
+      "probability": 0.99914
+    },
+    {
+      "start": 26.66,
+      "end": 26.82,
+      "word": " refinery",
+      "probability": 0.90363
+    },
+    {
+      "start": 26.82,
+      "end": 27.46,
+      "word": " data.",
+      "probability": 0.99539
+    },
+    {
+      "start": 27.78,
+      "end": 27.9,
+      "word": " Using",
+      "probability": 0.98383
+    },
+    {
+      "start": 27.9,
+      "end": 28.1,
+      "word": " decision",
+      "probability": 0.78546
+    },
+    {
+      "start": 28.1,
+      "end": 28.38,
+      "word": " tree",
+      "probability": 0.62343
+    },
+    {
+      "start": 28.38,
+      "end": 29.0,
+      "word": " segmentation",
+      "probability": 0.99512
+    },
+    {
+      "start": 29.0,
+      "end": 29.32,
+      "word": " and",
+      "probability": 0.65557
+    },
+    {
+      "start": 29.32,
+      "end": 29.68,
+      "word": " robust",
+      "probability": 0.44087
+    },
+    {
+      "start": 29.68,
+      "end": 29.94,
+      "word": " regression,",
+      "probability": 0.98702
+    },
+    {
+      "start": 30.52,
+      "end": 30.64,
+      "word": " the",
+      "probability": 0.9952
+    },
+    {
+      "start": 30.64,
+      "end": 30.88,
+      "word": " model",
+      "probability": 0.99206
+    },
+    {
+      "start": 30.88,
+      "end": 31.5,
+      "word": " adapts",
+      "probability": 0.83959
+    },
+    {
+      "start": 31.5,
+      "end": 31.6,
+      "word": " to",
+      "probability": 0.99643
+    },
+    {
+      "start": 31.6,
+      "end": 31.94,
+      "word": " changing",
+      "probability": 0.99006
+    },
+    {
+      "start": 31.94,
+      "end": 32.2,
+      "word": " operating",
+      "probability": 0.29596
+    },
+    {
+      "start": 32.2,
+      "end": 32.74,
+      "word": " conditions,",
+      "probability": 0.9957
+    },
+    {
+      "start": 33.24,
+      "end": 33.56,
+      "word": " instead",
+      "probability": 0.99572
+    },
+    {
+      "start": 33.56,
+      "end": 33.74,
+      "word": " of",
+      "probability": 0.98323
+    },
+    {
+      "start": 33.74,
+      "end": 34.0,
+      "word": " relying",
+      "probability": 0.99854
+    },
+    {
+      "start": 34.0,
+      "end": 34.34,
+      "word": " on",
+      "probability": 0.99776
+    },
+    {
+      "start": 34.34,
+      "end": 34.42,
+      "word": " a",
+      "probability": 0.98941
+    },
+    {
+      "start": 34.42,
+      "end": 34.64,
+      "word": " single",
+      "probability": 0.99805
+    },
+    {
+      "start": 34.64,
+      "end": 35.02,
+      "word": " pattern.",
+      "probability": 0.99347
+    },
+    {
+      "start": 35.3,
+      "end": 35.58,
+      "word": " Trained",
+      "probability": 0.8901
+    },
+    {
+      "start": 35.58,
+      "end": 35.8,
+      "word": " on",
+      "probability": 0.9941
+    },
+    {
+      "start": 35.8,
+      "end": 36.06,
+      "word": " 16",
+      "probability": 0.94355
+    },
+    {
+      "start": 36.06,
+      "end": 36.72,
+      "word": ",000",
+      "probability": 0.90891
+    },
+    {
+      "start": 36.72,
+      "end": 37.0,
+      "word": " hours",
+      "probability": 0.98787
+    },
+    {
+      "start": 37.0,
+      "end": 37.2,
+      "word": " of",
+      "probability": 0.99708
+    },
+    {
+      "start": 37.2,
+      "end": 37.44,
+      "word": " commercial",
+      "probability": 0.99866
+    },
+    {
+      "start": 37.44,
+      "end": 37.88,
+      "word": " data,",
+      "probability": 0.99863
+    },
+    {
+      "start": 38.16,
+      "end": 38.36,
+      "word": " the",
+      "probability": 0.99456
+    },
+    {
+      "start": 38.36,
+      "end": 38.66,
+      "word": " model",
+      "probability": 0.99736
+    },
+    {
+      "start": 38.66,
+      "end": 38.96,
+      "word": " achieved",
+      "probability": 0.99045
+    },
+    {
+      "start": 38.96,
+      "end": 39.44,
+      "word": " N0",
+      "probability": 0.60577
+    },
+    {
+      "start": 39.44,
+      "end": 40.4,
+      "word": ".92r",
+      "probability": 0.68937
+    },
+    {
+      "start": 40.4,
+      "end": 40.66,
+      "word": " square",
+      "probability": 0.26372
+    },
+    {
+      "start": 40.66,
+      "end": 41.32,
+      "word": " matching",
+      "probability": 0.68631
+    },
+    {
+      "start": 41.32,
+      "end": 41.68,
+      "word": " real",
+      "probability": 0.94832
+    },
+    {
+      "start": 41.68,
+      "end": 42.0,
+      "word": " sea",
+      "probability": 0.33141
+    },
+    {
+      "start": 42.0,
+      "end": 42.18,
+      "word": " working",
+      "probability": 0.65435
+    },
+    {
+      "start": 42.18,
+      "end": 42.76,
+      "word": " experiments.",
+      "probability": 0.99138
+    },
+    {
+      "start": 43.2,
+      "end": 43.72,
+      "word": " Developed",
+      "probability": 0.98794
+    },
+    {
+      "start": 43.72,
+      "end": 43.82,
+      "word": " with",
+      "probability": 0.98373
+    },
+    {
+      "start": 43.82,
+      "end": 44.18,
+      "word": " MIT",
+      "probability": 0.82825
+    },
+    {
+      "start": 44.18,
+      "end": 44.68,
+      "word": " collaborators",
+      "probability": 0.98641
+    },
+    {
+      "start": 44.68,
+      "end": 45.26,
+      "word": " and",
+      "probability": 0.98245
+    },
+    {
+      "start": 45.26,
+      "end": 45.56,
+      "word": " presented",
+      "probability": 0.98913
+    },
+    {
+      "start": 45.56,
+      "end": 45.84,
+      "word": " at",
+      "probability": 0.77739
+    },
+    {
+      "start": 45.84,
+      "end": 46.22,
+      "word": " Informs,",
+      "probability": 0.70468
+    },
+    {
+      "start": 46.72,
+      "end": 46.86,
+      "word": " this",
+      "probability": 0.99049
+    },
+    {
+      "start": 46.86,
+      "end": 47.1,
+      "word": " work",
+      "probability": 0.90289
+    },
+    {
+      "start": 47.1,
+      "end": 47.4,
+      "word": " shows",
+      "probability": 0.99292
+    },
+    {
+      "start": 47.4,
+      "end": 47.68,
+      "word": " that",
+      "probability": 0.99422
+    },
+    {
+      "start": 47.68,
+      "end": 47.92,
+      "word": " if",
+      "probability": 0.90493
+    },
+    {
+      "start": 47.92,
+      "end": 48.06,
+      "word": " we",
+      "probability": 0.99495
+    },
+    {
+      "start": 48.06,
+      "end": 48.4,
+      "word": " measure",
+      "probability": 0.95517
+    },
+    {
+      "start": 48.4,
+      "end": 48.86,
+      "word": " renewable",
+      "probability": 0.98128
+    },
+    {
+      "start": 48.86,
+      "end": 49.34,
+      "word": " carbon",
+      "probability": 0.99457
+    },
+    {
+      "start": 49.34,
+      "end": 49.6,
+      "word": " in",
+      "probability": 0.99411
+    },
+    {
+      "start": 49.6,
+      "end": 49.76,
+      "word": " real",
+      "probability": 0.99818
+    },
+    {
+      "start": 49.76,
+      "end": 50.16,
+      "word": " time,",
+      "probability": 0.82947
+    },
+    {
+      "start": 50.58,
+      "end": 50.64,
+      "word": " we",
+      "probability": 0.99333
+    },
+    {
+      "start": 50.64,
+      "end": 50.8,
+      "word": " can",
+      "probability": 0.94049
+    },
+    {
+      "start": 50.8,
+      "end": 51.04,
+      "word": " transform",
+      "probability": 0.99604
+    },
+    {
+      "start": 51.04,
+      "end": 51.5,
+      "word": " one",
+      "probability": 0.99081
+    },
+    {
+      "start": 51.5,
+      "end": 51.64,
+      "word": " of",
+      "probability": 0.9937
+    },
+    {
+      "start": 51.64,
+      "end": 51.76,
+      "word": " the",
+      "probability": 0.9934
+    },
+    {
+      "start": 51.76,
+      "end": 52.12,
+      "word": " world's",
+      "probability": 0.98802
+    },
+    {
+      "start": 52.12,
+      "end": 52.6,
+      "word": " largest",
+      "probability": 0.99798
+    },
+    {
+      "start": 52.6,
+      "end": 53.16,
+      "word": " industries",
+      "probability": 0.99511
+    },
+    {
+      "start": 53.16,
+      "end": 53.56,
+      "word": " into",
+      "probability": 0.87638
+    },
+    {
+      "start": 53.56,
+      "end": 53.9,
+      "word": " part",
+      "probability": 0.67249
+    },
+    {
+      "start": 53.9,
+      "end": 54.08,
+      "word": " of",
+      "probability": 0.9983
+    },
+    {
+      "start": 54.08,
+      "end": 54.18,
+      "word": " the",
+      "probability": 0.96703
+    },
+    {
+      "start": 54.18,
+      "end": 54.38,
+      "word": " climate",
+      "probability": 0.95449
+    },
+    {
+      "start": 54.38,
+      "end": 54.78,
+      "word": " solution.",
+      "probability": 0.99184
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.28,
+      "text": " I am Alim, an engineering student at USF. One of the hardest problems in clean energy is"
+    },
+    {
+      "start": 4.28,
+      "end": 8.42,
+      "text": " every drop of fuel we burn releases carbon. But what if some of that carbon is actually"
+    },
+    {
+      "start": 8.42,
+      "end": 13.22,
+      "text": " renewable and we just can't measure it? Inside a refinery's fluid catalytic cracking unit,"
+    },
+    {
+      "start": 13.36,
+      "end": 17.96,
+      "text": " biobased feedstocks are blended with fossil fuels. But tracking renewable carbon requires"
+    },
+    {
+      "start": 17.96,
+      "end": 23.8,
+      "text": " costly radiocarbon testing and it's never real time. So we built an explainable AI soft sensor"
+    },
+    {
+      "start": 23.8,
+      "end": 29.0,
+      "text": " that predicts renewable carbon directly from refinery data. Using decision tree segmentation"
+    },
+    {
+      "start": 29.0,
+      "end": 34.0,
+      "text": " and robust regression, the model adapts to changing operating conditions, instead of relying"
+    },
+    {
+      "start": 34.0,
+      "end": 35.02,
+      "text": " on a single pattern."
+    },
+    {
+      "start": 35.3,
+      "end": 41.32,
+      "text": " Trained on 16,000 hours of commercial data, the model achieved N0.92r square matching"
+    },
+    {
+      "start": 41.32,
+      "end": 42.76,
+      "text": " real sea working experiments."
+    },
+    {
+      "start": 43.2,
+      "end": 48.4,
+      "text": " Developed with MIT collaborators and presented at Informs, this work shows that if we measure"
+    },
+    {
+      "start": 48.4,
+      "end": 53.56,
+      "text": " renewable carbon in real time, we can transform one of the world's largest industries into"
+    },
+    {
+      "start": 53.56,
+      "end": 54.78,
+      "text": " part of the climate solution."
+    }
+  ],
+  "created_at": "2026-12-07T13:26:27.757856+08:00"
+}

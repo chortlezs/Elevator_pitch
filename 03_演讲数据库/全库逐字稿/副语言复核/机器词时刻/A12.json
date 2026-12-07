@@ -1,0 +1,1303 @@
+{
+  "video_id": "A12",
+  "audio_sha256": "bc029a21b1692006af2dbf3d40aa3210f3d6f68c7cdf7aa36e2659dc0ad0ed32",
+  "model": "base",
+  "language": "fr",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 10.38,
+      "end": 10.78,
+      "word": " En",
+      "probability": 0.83448
+    },
+    {
+      "start": 10.78,
+      "end": 11.34,
+      "word": " 2016,",
+      "probability": 0.97866
+    },
+    {
+      "start": 11.72,
+      "end": 11.76,
+      "word": " le",
+      "probability": 0.99188
+    },
+    {
+      "start": 11.76,
+      "end": 12.04,
+      "word": " Canada",
+      "probability": 0.99399
+    },
+    {
+      "start": 12.04,
+      "end": 12.42,
+      "word": " a",
+      "probability": 0.99178
+    },
+    {
+      "start": 12.42,
+      "end": 12.56,
+      "word": " l",
+      "probability": 0.51045
+    },
+    {
+      "start": 12.56,
+      "end": 12.92,
+      "word": "'égalisé",
+      "probability": 0.95475
+    },
+    {
+      "start": 12.92,
+      "end": 13.16,
+      "word": " l",
+      "probability": 0.78007
+    },
+    {
+      "start": 13.16,
+      "end": 13.66,
+      "word": " médicale",
+      "probability": 0.87216
+    },
+    {
+      "start": 13.66,
+      "end": 13.7,
+      "word": " à",
+      "probability": 0.95882
+    },
+    {
+      "start": 13.7,
+      "end": 13.98,
+      "word": " mourir.",
+      "probability": 0.98917
+    },
+    {
+      "start": 14.52,
+      "end": 14.82,
+      "word": " Depuis,",
+      "probability": 0.99406
+    },
+    {
+      "start": 15.36,
+      "end": 15.72,
+      "word": " dizaines",
+      "probability": 0.96378
+    },
+    {
+      "start": 15.72,
+      "end": 15.88,
+      "word": " de",
+      "probability": 0.98708
+    },
+    {
+      "start": 15.88,
+      "end": 16.14,
+      "word": " milliers",
+      "probability": 0.9735
+    },
+    {
+      "start": 16.14,
+      "end": 16.28,
+      "word": " de",
+      "probability": 0.9912
+    },
+    {
+      "start": 16.28,
+      "end": 16.74,
+      "word": " canadiens",
+      "probability": 0.81645
+    },
+    {
+      "start": 16.74,
+      "end": 16.96,
+      "word": " y",
+      "probability": 0.85391
+    },
+    {
+      "start": 16.96,
+      "end": 17.0,
+      "word": " ont",
+      "probability": 0.9607
+    },
+    {
+      "start": 17.0,
+      "end": 17.18,
+      "word": " eu",
+      "probability": 0.80893
+    },
+    {
+      "start": 17.18,
+      "end": 17.56,
+      "word": " recours.",
+      "probability": 0.95805
+    },
+    {
+      "start": 18.02,
+      "end": 18.1,
+      "word": " Mais",
+      "probability": 0.94555
+    },
+    {
+      "start": 18.1,
+      "end": 18.36,
+      "word": " derrière",
+      "probability": 0.99487
+    },
+    {
+      "start": 18.36,
+      "end": 18.62,
+      "word": " ces",
+      "probability": 0.92731
+    },
+    {
+      "start": 18.62,
+      "end": 19.02,
+      "word": " chiffres,",
+      "probability": 0.99127
+    },
+    {
+      "start": 19.22,
+      "end": 19.34,
+      "word": " il",
+      "probability": 0.89913
+    },
+    {
+      "start": 19.34,
+      "end": 19.54,
+      "word": " reste",
+      "probability": 0.98139
+    },
+    {
+      "start": 19.54,
+      "end": 19.74,
+      "word": " des",
+      "probability": 0.99882
+    },
+    {
+      "start": 19.74,
+      "end": 20.14,
+      "word": " demandes",
+      "probability": 0.98592
+    },
+    {
+      "start": 20.14,
+      "end": 20.24,
+      "word": " qui",
+      "probability": 0.94927
+    },
+    {
+      "start": 20.24,
+      "end": 20.44,
+      "word": " sont",
+      "probability": 0.97292
+    },
+    {
+      "start": 20.44,
+      "end": 20.88,
+      "word": " refusées.",
+      "probability": 0.93927
+    },
+    {
+      "start": 21.24,
+      "end": 21.48,
+      "word": " Ces",
+      "probability": 0.91701
+    },
+    {
+      "start": 21.48,
+      "end": 21.78,
+      "word": " refus",
+      "probability": 0.97902
+    },
+    {
+      "start": 21.78,
+      "end": 21.92,
+      "word": " se",
+      "probability": 0.3168
+    },
+    {
+      "start": 21.92,
+      "end": 22.06,
+      "word": " soulèvent",
+      "probability": 0.59152
+    },
+    {
+      "start": 22.06,
+      "end": 22.36,
+      "word": " beaucoup",
+      "probability": 0.99185
+    },
+    {
+      "start": 22.36,
+      "end": 22.52,
+      "word": " de",
+      "probability": 0.99397
+    },
+    {
+      "start": 22.52,
+      "end": 22.9,
+      "word": " questions,",
+      "probability": 0.89689
+    },
+    {
+      "start": 23.2,
+      "end": 23.3,
+      "word": " mais",
+      "probability": 0.98893
+    },
+    {
+      "start": 23.3,
+      "end": 23.7,
+      "word": " surtout,",
+      "probability": 0.95813
+    },
+    {
+      "start": 24.0,
+      "end": 24.1,
+      "word": " on",
+      "probability": 0.98756
+    },
+    {
+      "start": 24.1,
+      "end": 24.22,
+      "word": " en",
+      "probability": 0.98905
+    },
+    {
+      "start": 24.22,
+      "end": 24.4,
+      "word": " parle",
+      "probability": 0.97513
+    },
+    {
+      "start": 24.4,
+      "end": 24.68,
+      "word": " très",
+      "probability": 0.99239
+    },
+    {
+      "start": 24.68,
+      "end": 24.86,
+      "word": " peu.",
+      "probability": 0.99699
+    },
+    {
+      "start": 25.54,
+      "end": 25.72,
+      "word": " Les",
+      "probability": 0.94991
+    },
+    {
+      "start": 25.72,
+      "end": 25.98,
+      "word": " rapports",
+      "probability": 0.90335
+    },
+    {
+      "start": 25.98,
+      "end": 26.48,
+      "word": " officiels",
+      "probability": 0.95847
+    },
+    {
+      "start": 26.48,
+      "end": 26.64,
+      "word": " ne",
+      "probability": 0.99414
+    },
+    {
+      "start": 26.64,
+      "end": 26.8,
+      "word": " disent",
+      "probability": 0.99753
+    },
+    {
+      "start": 26.8,
+      "end": 27.22,
+      "word": " presque",
+      "probability": 0.97769
+    },
+    {
+      "start": 27.22,
+      "end": 27.46,
+      "word": " rien",
+      "probability": 0.99792
+    },
+    {
+      "start": 27.46,
+      "end": 27.64,
+      "word": " sur",
+      "probability": 0.99093
+    },
+    {
+      "start": 27.64,
+      "end": 27.78,
+      "word": " ces",
+      "probability": 0.89409
+    },
+    {
+      "start": 27.78,
+      "end": 27.94,
+      "word": " cas.",
+      "probability": 0.99543
+    },
+    {
+      "start": 28.7,
+      "end": 28.8,
+      "word": " Dans",
+      "probability": 0.97616
+    },
+    {
+      "start": 28.8,
+      "end": 28.94,
+      "word": " la",
+      "probability": 0.994
+    },
+    {
+      "start": 28.94,
+      "end": 29.16,
+      "word": " première",
+      "probability": 0.98277
+    },
+    {
+      "start": 29.16,
+      "end": 29.5,
+      "word": " partie",
+      "probability": 0.99839
+    },
+    {
+      "start": 29.5,
+      "end": 29.62,
+      "word": " de",
+      "probability": 0.9974
+    },
+    {
+      "start": 29.62,
+      "end": 29.74,
+      "word": " mon",
+      "probability": 0.9974
+    },
+    {
+      "start": 29.74,
+      "end": 30.08,
+      "word": " projet,",
+      "probability": 0.9983
+    },
+    {
+      "start": 30.42,
+      "end": 30.44,
+      "word": " j",
+      "probability": 0.98032
+    },
+    {
+      "start": 30.44,
+      "end": 30.5,
+      "word": "'ai",
+      "probability": 0.99748
+    },
+    {
+      "start": 30.5,
+      "end": 30.94,
+      "word": " analysé",
+      "probability": 0.95624
+    },
+    {
+      "start": 30.94,
+      "end": 31.06,
+      "word": " les",
+      "probability": 0.98547
+    },
+    {
+      "start": 31.06,
+      "end": 31.26,
+      "word": " données",
+      "probability": 0.99036
+    },
+    {
+      "start": 31.26,
+      "end": 31.44,
+      "word": " d",
+      "probability": 0.82174
+    },
+    {
+      "start": 31.44,
+      "end": 31.52,
+      "word": "'une",
+      "probability": 0.99655
+    },
+    {
+      "start": 31.52,
+      "end": 31.82,
+      "word": " enquête",
+      "probability": 0.98897
+    },
+    {
+      "start": 31.82,
+      "end": 32.24,
+      "word": " nationale",
+      "probability": 0.97525
+    },
+    {
+      "start": 32.24,
+      "end": 32.62,
+      "word": " auprès",
+      "probability": 0.95223
+    },
+    {
+      "start": 32.62,
+      "end": 32.74,
+      "word": " de",
+      "probability": 0.98816
+    },
+    {
+      "start": 32.74,
+      "end": 33.06,
+      "word": " médecins.",
+      "probability": 0.91943
+    },
+    {
+      "start": 33.8,
+      "end": 34.04,
+      "word": " Parmi",
+      "probability": 0.94284
+    },
+    {
+      "start": 34.04,
+      "end": 34.16,
+      "word": " les",
+      "probability": 0.99463
+    },
+    {
+      "start": 34.16,
+      "end": 34.46,
+      "word": " personnes",
+      "probability": 0.99818
+    },
+    {
+      "start": 34.46,
+      "end": 34.82,
+      "word": " ayant",
+      "probability": 0.9746
+    },
+    {
+      "start": 34.82,
+      "end": 35.08,
+      "word": " demandé",
+      "probability": 0.9435
+    },
+    {
+      "start": 35.08,
+      "end": 35.32,
+      "word": " de",
+      "probability": 0.9922
+    },
+    {
+      "start": 35.32,
+      "end": 35.54,
+      "word": " hater",
+      "probability": 0.42586
+    },
+    {
+      "start": 35.54,
+      "end": 35.72,
+      "word": " leurs",
+      "probability": 0.65926
+    },
+    {
+      "start": 35.72,
+      "end": 36.02,
+      "word": " morts,",
+      "probability": 0.9322
+    },
+    {
+      "start": 36.4,
+      "end": 36.46,
+      "word": " mon",
+      "probability": 0.99402
+    },
+    {
+      "start": 36.46,
+      "end": 36.92,
+      "word": " objectif",
+      "probability": 0.9941
+    },
+    {
+      "start": 36.92,
+      "end": 37.0,
+      "word": " est",
+      "probability": 0.97951
+    },
+    {
+      "start": 37.0,
+      "end": 37.1,
+      "word": " de",
+      "probability": 0.99737
+    },
+    {
+      "start": 37.1,
+      "end": 37.46,
+      "word": " comparer",
+      "probability": 0.9902
+    },
+    {
+      "start": 37.46,
+      "end": 37.58,
+      "word": " les",
+      "probability": 0.98976
+    },
+    {
+      "start": 37.58,
+      "end": 38.0,
+      "word": " différences",
+      "probability": 0.97679
+    },
+    {
+      "start": 38.0,
+      "end": 38.26,
+      "word": " entre",
+      "probability": 0.9954
+    },
+    {
+      "start": 38.26,
+      "end": 38.6,
+      "word": " celles",
+      "probability": 0.96962
+    },
+    {
+      "start": 38.6,
+      "end": 38.72,
+      "word": " pour",
+      "probability": 0.98391
+    },
+    {
+      "start": 38.72,
+      "end": 39.04,
+      "word": " lesquelles",
+      "probability": 0.96595
+    },
+    {
+      "start": 39.04,
+      "end": 39.2,
+      "word": " le",
+      "probability": 0.72002
+    },
+    {
+      "start": 39.2,
+      "end": 39.52,
+      "word": " médecin",
+      "probability": 0.97953
+    },
+    {
+      "start": 39.52,
+      "end": 39.68,
+      "word": " a",
+      "probability": 0.40917
+    },
+    {
+      "start": 39.68,
+      "end": 40.24,
+      "word": " administré",
+      "probability": 0.84646
+    },
+    {
+      "start": 40.24,
+      "end": 40.4,
+      "word": " une",
+      "probability": 0.99816
+    },
+    {
+      "start": 40.4,
+      "end": 40.7,
+      "word": " médication",
+      "probability": 0.9263
+    },
+    {
+      "start": 40.7,
+      "end": 40.94,
+      "word": " à",
+      "probability": 0.95896
+    },
+    {
+      "start": 40.94,
+      "end": 41.12,
+      "word": " cette",
+      "probability": 0.98298
+    },
+    {
+      "start": 41.12,
+      "end": 41.3,
+      "word": " fin",
+      "probability": 0.79633
+    },
+    {
+      "start": 41.3,
+      "end": 41.74,
+      "word": " et",
+      "probability": 0.47864
+    },
+    {
+      "start": 41.74,
+      "end": 41.96,
+      "word": " celle",
+      "probability": 0.94577
+    },
+    {
+      "start": 41.96,
+      "end": 42.14,
+      "word": " pour",
+      "probability": 0.99009
+    },
+    {
+      "start": 42.14,
+      "end": 42.48,
+      "word": " lesquelles",
+      "probability": 0.85582
+    },
+    {
+      "start": 42.48,
+      "end": 42.68,
+      "word": " il",
+      "probability": 0.9382
+    },
+    {
+      "start": 42.68,
+      "end": 42.8,
+      "word": " ne",
+      "probability": 0.98596
+    },
+    {
+      "start": 42.8,
+      "end": 42.92,
+      "word": " l",
+      "probability": 0.76961
+    },
+    {
+      "start": 42.92,
+      "end": 43.04,
+      "word": " pas",
+      "probability": 0.9976
+    },
+    {
+      "start": 43.04,
+      "end": 43.24,
+      "word": " fait.",
+      "probability": 0.99261
+    },
+    {
+      "start": 43.92,
+      "end": 44.36,
+      "word": " Résultat,",
+      "probability": 0.79434
+    },
+    {
+      "start": 44.82,
+      "end": 45.02,
+      "word": " les",
+      "probability": 0.98598
+    },
+    {
+      "start": 45.02,
+      "end": 45.24,
+      "word": " femmes",
+      "probability": 0.9972
+    },
+    {
+      "start": 45.24,
+      "end": 45.44,
+      "word": " voient",
+      "probability": 0.84973
+    },
+    {
+      "start": 45.44,
+      "end": 45.66,
+      "word": " plus",
+      "probability": 0.55995
+    },
+    {
+      "start": 45.66,
+      "end": 45.92,
+      "word": " souvent",
+      "probability": 0.99787
+    },
+    {
+      "start": 45.92,
+      "end": 46.08,
+      "word": " leur",
+      "probability": 0.76014
+    },
+    {
+      "start": 46.08,
+      "end": 46.34,
+      "word": " demande",
+      "probability": 0.95844
+    },
+    {
+      "start": 46.34,
+      "end": 46.48,
+      "word": " à",
+      "probability": 0.47082
+    },
+    {
+      "start": 46.48,
+      "end": 46.84,
+      "word": " accepter.",
+      "probability": 0.89052
+    },
+    {
+      "start": 47.3,
+      "end": 47.44,
+      "word": " En",
+      "probability": 0.99549
+    },
+    {
+      "start": 47.44,
+      "end": 47.82,
+      "word": " revanche,",
+      "probability": 0.997
+    },
+    {
+      "start": 48.08,
+      "end": 48.18,
+      "word": " la",
+      "probability": 0.98416
+    },
+    {
+      "start": 48.18,
+      "end": 48.44,
+      "word": " présence",
+      "probability": 0.99158
+    },
+    {
+      "start": 48.44,
+      "end": 48.6,
+      "word": " de",
+      "probability": 0.99749
+    },
+    {
+      "start": 48.6,
+      "end": 48.92,
+      "word": " symptômes",
+      "probability": 0.91086
+    },
+    {
+      "start": 48.92,
+      "end": 49.58,
+      "word": " psychologiques",
+      "probability": 0.9801
+    },
+    {
+      "start": 49.58,
+      "end": 49.76,
+      "word": " ou",
+      "probability": 0.97041
+    },
+    {
+      "start": 49.76,
+      "end": 50.32,
+      "word": " cognitifs",
+      "probability": 0.91574
+    },
+    {
+      "start": 50.32,
+      "end": 50.6,
+      "word": " rend",
+      "probability": 0.95021
+    },
+    {
+      "start": 50.6,
+      "end": 50.72,
+      "word": " le",
+      "probability": 0.68148
+    },
+    {
+      "start": 50.72,
+      "end": 50.98,
+      "word": " refus",
+      "probability": 0.90562
+    },
+    {
+      "start": 50.98,
+      "end": 51.16,
+      "word": " plus",
+      "probability": 0.84613
+    },
+    {
+      "start": 51.16,
+      "end": 51.54,
+      "word": " probable.",
+      "probability": 0.99382
+    },
+    {
+      "start": 52.08,
+      "end": 52.16,
+      "word": " Et",
+      "probability": 0.98546
+    },
+    {
+      "start": 52.16,
+      "end": 52.26,
+      "word": " du",
+      "probability": 0.92243
+    },
+    {
+      "start": 52.26,
+      "end": 52.46,
+      "word": " côté",
+      "probability": 0.99455
+    },
+    {
+      "start": 52.46,
+      "end": 52.6,
+      "word": " des",
+      "probability": 0.99317
+    },
+    {
+      "start": 52.6,
+      "end": 52.98,
+      "word": " médecins,",
+      "probability": 0.86503
+    },
+    {
+      "start": 53.24,
+      "end": 53.36,
+      "word": " il",
+      "probability": 0.96359
+    },
+    {
+      "start": 53.36,
+      "end": 53.76,
+      "word": " semblerait",
+      "probability": 0.96561
+    },
+    {
+      "start": 53.76,
+      "end": 53.9,
+      "word": " que",
+      "probability": 0.99541
+    },
+    {
+      "start": 53.9,
+      "end": 54.1,
+      "word": " ceux",
+      "probability": 0.78334
+    },
+    {
+      "start": 54.1,
+      "end": 54.24,
+      "word": " en",
+      "probability": 0.99583
+    },
+    {
+      "start": 54.24,
+      "end": 54.4,
+      "word": " plein",
+      "probability": 0.99296
+    },
+    {
+      "start": 54.4,
+      "end": 54.64,
+      "word": " milieu",
+      "probability": 0.99915
+    },
+    {
+      "start": 54.64,
+      "end": 54.78,
+      "word": " de",
+      "probability": 0.99671
+    },
+    {
+      "start": 54.78,
+      "end": 55.2,
+      "word": " carrière,",
+      "probability": 0.92586
+    },
+    {
+      "start": 55.44,
+      "end": 55.72,
+      "word": " donc",
+      "probability": 0.98001
+    },
+    {
+      "start": 55.72,
+      "end": 56.1,
+      "word": " âgés",
+      "probability": 0.83318
+    },
+    {
+      "start": 56.1,
+      "end": 56.32,
+      "word": " entre",
+      "probability": 0.98243
+    },
+    {
+      "start": 56.32,
+      "end": 56.78,
+      "word": " 46",
+      "probability": 0.98226
+    },
+    {
+      "start": 56.78,
+      "end": 56.96,
+      "word": " et",
+      "probability": 0.99242
+    },
+    {
+      "start": 56.96,
+      "end": 57.16,
+      "word": " 55",
+      "probability": 0.99017
+    },
+    {
+      "start": 57.16,
+      "end": 57.62,
+      "word": " ans,",
+      "probability": 0.98502
+    },
+    {
+      "start": 57.96,
+      "end": 58.1,
+      "word": " soin",
+      "probability": 0.77983
+    },
+    {
+      "start": 58.1,
+      "end": 58.14,
+      "word": " de",
+      "probability": 0.20748
+    },
+    {
+      "start": 58.14,
+      "end": 58.28,
+      "word": " moins",
+      "probability": 0.97542
+    },
+    {
+      "start": 58.28,
+      "end": 58.56,
+      "word": " ouvert",
+      "probability": 0.74351
+    },
+    {
+      "start": 58.56,
+      "end": 58.76,
+      "word": " à",
+      "probability": 0.89875
+    },
+    {
+      "start": 58.76,
+      "end": 59.04,
+      "word": " accorder",
+      "probability": 0.90107
+    },
+    {
+      "start": 59.04,
+      "end": 59.18,
+      "word": " la",
+      "probability": 0.99095
+    },
+    {
+      "start": 59.18,
+      "end": 59.5,
+      "word": " demande.",
+      "probability": 0.99533
+    },
+    {
+      "start": 60.06,
+      "end": 60.36,
+      "word": " Ces",
+      "probability": 0.94431
+    },
+    {
+      "start": 60.36,
+      "end": 60.76,
+      "word": " résultats",
+      "probability": 0.98718
+    },
+    {
+      "start": 60.76,
+      "end": 61.02,
+      "word": " mettent",
+      "probability": 0.99539
+    },
+    {
+      "start": 61.02,
+      "end": 61.14,
+      "word": " en",
+      "probability": 0.94403
+    },
+    {
+      "start": 61.14,
+      "end": 61.38,
+      "word": " lumière",
+      "probability": 0.9878
+    },
+    {
+      "start": 61.38,
+      "end": 61.56,
+      "word": " un",
+      "probability": 0.99923
+    },
+    {
+      "start": 61.56,
+      "end": 61.76,
+      "word": " angle",
+      "probability": 0.60757
+    },
+    {
+      "start": 61.76,
+      "end": 62.08,
+      "word": " mort,",
+      "probability": 0.94284
+    },
+    {
+      "start": 62.48,
+      "end": 62.58,
+      "word": " que",
+      "probability": 0.975
+    },
+    {
+      "start": 62.58,
+      "end": 62.84,
+      "word": " vivent",
+      "probability": 0.79402
+    },
+    {
+      "start": 62.84,
+      "end": 62.96,
+      "word": " les",
+      "probability": 0.99537
+    },
+    {
+      "start": 62.96,
+      "end": 63.26,
+      "word": " personnes",
+      "probability": 0.99746
+    },
+    {
+      "start": 63.26,
+      "end": 63.46,
+      "word": " dont",
+      "probability": 0.99305
+    },
+    {
+      "start": 63.46,
+      "end": 63.58,
+      "word": " la",
+      "probability": 0.99325
+    },
+    {
+      "start": 63.58,
+      "end": 63.8,
+      "word": " demande",
+      "probability": 0.89588
+    },
+    {
+      "start": 63.8,
+      "end": 63.98,
+      "word": " est",
+      "probability": 0.99086
+    },
+    {
+      "start": 63.98,
+      "end": 64.46,
+      "word": " refusée.",
+      "probability": 0.90705
+    },
+    {
+      "start": 65.14,
+      "end": 65.32,
+      "word": " C",
+      "probability": 0.98993
+    },
+    {
+      "start": 65.32,
+      "end": 65.36,
+      "word": "'est",
+      "probability": 0.9904
+    },
+    {
+      "start": 65.36,
+      "end": 65.74,
+      "word": " exactement",
+      "probability": 0.98391
+    },
+    {
+      "start": 65.74,
+      "end": 65.98,
+      "word": " ce",
+      "probability": 0.99832
+    },
+    {
+      "start": 65.98,
+      "end": 66.1,
+      "word": " que",
+      "probability": 0.99756
+    },
+    {
+      "start": 66.1,
+      "end": 66.22,
+      "word": " j",
+      "probability": 0.99439
+    },
+    {
+      "start": 66.22,
+      "end": 66.62,
+      "word": "'étudierais",
+      "probability": 0.86942
+    },
+    {
+      "start": 66.62,
+      "end": 66.72,
+      "word": " dans",
+      "probability": 0.99751
+    },
+    {
+      "start": 66.72,
+      "end": 66.84,
+      "word": " la",
+      "probability": 0.99184
+    },
+    {
+      "start": 66.84,
+      "end": 67.08,
+      "word": " deuxième",
+      "probability": 0.94966
+    },
+    {
+      "start": 67.08,
+      "end": 67.36,
+      "word": " partie",
+      "probability": 0.99555
+    },
+    {
+      "start": 67.36,
+      "end": 67.52,
+      "word": " de",
+      "probability": 0.99815
+    },
+    {
+      "start": 67.52,
+      "end": 67.62,
+      "word": " mon",
+      "probability": 0.99616
+    },
+    {
+      "start": 67.62,
+      "end": 67.92,
+      "word": " projet",
+      "probability": 0.99849
+    },
+    {
+      "start": 67.92,
+      "end": 68.04,
+      "word": " d",
+      "probability": 0.4507
+    },
+    {
+      "start": 68.04,
+      "end": 68.3,
+      "word": "'octoral.",
+      "probability": 0.83426
+    },
+    {
+      "start": 68.3,
+      "end": 69.04,
+      "word": " Allez",
+      "probability": 0.01665
+    },
+    {
+      "start": 69.04,
+      "end": 69.98,
+      "word": " !",
+      "probability": 0.26177
+    }
+  ],
+  "segments": [
+    {
+      "start": 10.38,
+      "end": 13.98,
+      "text": " En 2016, le Canada a l'égalisé l'aide médicale à mourir."
+    },
+    {
+      "start": 14.52,
+      "end": 17.56,
+      "text": " Depuis, plusieurs dizaines de milliers de canadiens y ont eu recours."
+    },
+    {
+      "start": 18.02,
+      "end": 20.88,
+      "text": " Mais derrière ces chiffres, il reste des demandes qui sont refusées."
+    },
+    {
+      "start": 21.24,
+      "end": 24.86,
+      "text": " Ces refus se soulèvent beaucoup de questions, mais surtout, on en parle très peu."
+    },
+    {
+      "start": 25.54,
+      "end": 27.94,
+      "text": " Les rapports officiels ne disent presque rien sur ces cas."
+    },
+    {
+      "start": 28.7,
+      "end": 32.24,
+      "text": " Dans la première partie de mon projet, j'ai analysé les données d'une enquête nationale"
+    },
+    {
+      "start": 32.24,
+      "end": 33.06,
+      "text": " auprès de médecins."
+    },
+    {
+      "start": 33.8,
+      "end": 36.02,
+      "text": " Parmi les personnes ayant demandé de hater leurs morts,"
+    },
+    {
+      "start": 36.4,
+      "end": 39.04,
+      "text": " mon objectif est de comparer les différences entre celles pour lesquelles"
+    },
+    {
+      "start": 39.04,
+      "end": 43.24,
+      "text": " le médecin a administré une médication à cette fin et celle pour lesquelles il ne l'a pas fait."
+    },
+    {
+      "start": 43.92,
+      "end": 47.82,
+      "text": " Résultat, les femmes voient plus souvent leur demande à accepter. En revanche,"
+    },
+    {
+      "start": 48.08,
+      "end": 51.54,
+      "text": " la présence de symptômes psychologiques ou cognitifs rend le refus plus probable."
+    },
+    {
+      "start": 52.08,
+      "end": 55.2,
+      "text": " Et du côté des médecins, il semblerait que ceux en plein milieu de carrière,"
+    },
+    {
+      "start": 55.44,
+      "end": 59.5,
+      "text": " donc âgés entre 46 et 55 ans, soin de moins ouvert à accorder la demande."
+    },
+    {
+      "start": 60.06,
+      "end": 64.46,
+      "text": " Ces résultats mettent en lumière un angle mort, que vivent les personnes dont la demande est refusée."
+    },
+    {
+      "start": 65.14,
+      "end": 68.3,
+      "text": " C'est exactement ce que j'étudierais dans la deuxième partie de mon projet d'octoral."
+    },
+    {
+      "start": 68.3,
+      "end": 69.98,
+      "text": " Allez !"
+    }
+  ],
+  "created_at": "2026-12-07T13:23:38.518226+08:00"
+}

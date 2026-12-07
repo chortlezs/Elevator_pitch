@@ -1,0 +1,64 @@
+{
+  "id": "V49",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we have all been on a self-loathing journey that has caused several people to lose their lives, left many disadvantaged and others restricted.",
+      "occurrence": 0,
+      "reason": "we all将听众纳入疫情共同经历，关键词错识。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "the most vulnerable, including women and children.",
+      "occurrence": 0,
+      "reason": "用妇女儿童说明脆弱人群。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Greenbasket makes you stay home most with your fruits and vegetables",
+      "occurrence": 0,
+      "reason": "you/your面向潜在用户，句意严重错识。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "stay home, stay safe, and let us take the risk.",
+      "occurrence": 0,
+      "reason": "邀请听众留家并由平台承担配送风险。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "向听众致谢。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "with your fruits and vegetables",
+      "occurrence": 0,
+      "reason": "your把配送内容联系观看者，字幕上下文不清需核。",
+      "uncertain": true
+    }
+  ],
+  "notes": "逐字稿错识密集；缓存发布描述明确Traza Geospatials正在开发Green Basket，机构与产品名称并非冲突。仅保留可辨功能，内容仍待校听。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "纠正旧备注：Traza Geospatials与Green Basket是机构/产品关系，非品牌冲突。",
+      "补记同一配送描述中your的原文范围，保留不确定。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

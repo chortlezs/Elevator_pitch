@@ -1,0 +1,3714 @@
+{
+  "video_id": "C08",
+  "audio_sha256": "8eb6cc570cca5808d2a43dae367a0e7ea9a1b35159d751c3be15d5e5d74182b0",
+  "model": "base",
+  "language": "zh",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.82,
+      "end": 1.38,
+      "word": "這一",
+      "probability": 0.26487
+    },
+    {
+      "start": 1.38,
+      "end": 1.76,
+      "word": "跳",
+      "probability": 0.4498
+    },
+    {
+      "start": 2.6,
+      "end": 3.04,
+      "word": "跳",
+      "probability": 0.90379
+    },
+    {
+      "start": 3.04,
+      "end": 3.28,
+      "word": "出",
+      "probability": 0.98639
+    },
+    {
+      "start": 3.28,
+      "end": 3.56,
+      "word": "我的",
+      "probability": 0.99286
+    },
+    {
+      "start": 3.56,
+      "end": 3.78,
+      "word": "說",
+      "probability": 0.70905
+    },
+    {
+      "start": 3.78,
+      "end": 3.98,
+      "word": "實",
+      "probability": 0.43446
+    },
+    {
+      "start": 3.98,
+      "end": 4.36,
+      "word": "圈",
+      "probability": 0.83407
+    },
+    {
+      "start": 5.56,
+      "end": 6.0,
+      "word": "跳",
+      "probability": 0.9765
+    },
+    {
+      "start": 6.0,
+      "end": 6.32,
+      "word": "出",
+      "probability": 0.99615
+    },
+    {
+      "start": 6.32,
+      "end": 6.96,
+      "word": "不",
+      "probability": 0.77854
+    },
+    {
+      "start": 6.96,
+      "end": 7.18,
+      "word": "反",
+      "probability": 0.62806
+    },
+    {
+      "start": 7.18,
+      "end": 7.38,
+      "word": "的",
+      "probability": 0.82291
+    },
+    {
+      "start": 7.38,
+      "end": 7.52,
+      "word": "兒",
+      "probability": 0.33696
+    },
+    {
+      "start": 7.52,
+      "end": 7.68,
+      "word": "子",
+      "probability": 0.87692
+    },
+    {
+      "start": 7.68,
+      "end": 8.02,
+      "word": "歲",
+      "probability": 0.28986
+    },
+    {
+      "start": 15.01,
+      "end": 15.45,
+      "word": "我想",
+      "probability": 0.31158
+    },
+    {
+      "start": 15.45,
+      "end": 15.59,
+      "word": "要",
+      "probability": 0.43362
+    },
+    {
+      "start": 15.59,
+      "end": 15.75,
+      "word": "認",
+      "probability": 0.60576
+    },
+    {
+      "start": 15.75,
+      "end": 15.85,
+      "word": "真",
+      "probability": 0.42938
+    },
+    {
+      "start": 15.85,
+      "end": 16.23,
+      "word": "的是",
+      "probability": 0.86391
+    },
+    {
+      "start": 16.23,
+      "end": 16.47,
+      "word": "即",
+      "probability": 0.24812
+    },
+    {
+      "start": 16.47,
+      "end": 16.71,
+      "word": "時",
+      "probability": 0.85754
+    },
+    {
+      "start": 16.71,
+      "end": 16.99,
+      "word": "攝",
+      "probability": 0.60147
+    },
+    {
+      "start": 16.99,
+      "end": 17.15,
+      "word": "影",
+      "probability": 0.99715
+    },
+    {
+      "start": 17.15,
+      "end": 17.45,
+      "word": "師",
+      "probability": 0.99748
+    },
+    {
+      "start": 18.67,
+      "end": 19.11,
+      "word": "你好",
+      "probability": 0.86587
+    },
+    {
+      "start": 19.11,
+      "end": 19.55,
+      "word": " 我是",
+      "probability": 0.35723
+    },
+    {
+      "start": 19.55,
+      "end": 19.69,
+      "word": "賴",
+      "probability": 0.94441
+    },
+    {
+      "start": 19.69,
+      "end": 19.83,
+      "word": "文",
+      "probability": 0.54482
+    },
+    {
+      "start": 19.83,
+      "end": 20.01,
+      "word": "輝",
+      "probability": 0.63482
+    },
+    {
+      "start": 20.01,
+      "end": 20.81,
+      "word": "目前",
+      "probability": 0.89342
+    },
+    {
+      "start": 20.81,
+      "end": 20.99,
+      "word": "就",
+      "probability": 0.96074
+    },
+    {
+      "start": 20.99,
+      "end": 21.17,
+      "word": "奪",
+      "probability": 0.5835
+    },
+    {
+      "start": 21.17,
+      "end": 21.35,
+      "word": "國",
+      "probability": 0.96509
+    },
+    {
+      "start": 21.35,
+      "end": 21.43,
+      "word": "立",
+      "probability": 0.53427
+    },
+    {
+      "start": 21.43,
+      "end": 21.61,
+      "word": "臺",
+      "probability": 0.62719
+    },
+    {
+      "start": 21.61,
+      "end": 21.73,
+      "word": "中",
+      "probability": 0.68016
+    },
+    {
+      "start": 21.73,
+      "end": 21.99,
+      "word": "科",
+      "probability": 0.99372
+    },
+    {
+      "start": 21.99,
+      "end": 22.13,
+      "word": "技",
+      "probability": 0.99167
+    },
+    {
+      "start": 22.13,
+      "end": 22.31,
+      "word": "大",
+      "probability": 0.99522
+    },
+    {
+      "start": 22.31,
+      "end": 22.55,
+      "word": "學",
+      "probability": 0.98761
+    },
+    {
+      "start": 22.55,
+      "end": 22.83,
+      "word": "上",
+      "probability": 0.33311
+    },
+    {
+      "start": 22.83,
+      "end": 22.99,
+      "word": "夜",
+      "probability": 0.4652
+    },
+    {
+      "start": 22.99,
+      "end": 23.17,
+      "word": "設",
+      "probability": 0.74249
+    },
+    {
+      "start": 23.17,
+      "end": 23.35,
+      "word": "計",
+      "probability": 0.99572
+    },
+    {
+      "start": 23.35,
+      "end": 23.55,
+      "word": "系",
+      "probability": 0.97953
+    },
+    {
+      "start": 23.55,
+      "end": 23.77,
+      "word": "二",
+      "probability": 0.74937
+    },
+    {
+      "start": 23.77,
+      "end": 23.93,
+      "word": "年",
+      "probability": 0.98612
+    },
+    {
+      "start": 23.93,
+      "end": 24.25,
+      "word": "級",
+      "probability": 0.94335
+    },
+    {
+      "start": 24.25,
+      "end": 25.03,
+      "word": "滿",
+      "probability": 0.0983
+    },
+    {
+      "start": 25.03,
+      "end": 25.11,
+      "word": "滿",
+      "probability": 0.95705
+    },
+    {
+      "start": 25.11,
+      "end": 25.23,
+      "word": "的",
+      "probability": 0.86828
+    },
+    {
+      "start": 25.23,
+      "end": 25.37,
+      "word": "經",
+      "probability": 0.98431
+    },
+    {
+      "start": 25.37,
+      "end": 25.53,
+      "word": "驗",
+      "probability": 0.99882
+    },
+    {
+      "start": 25.53,
+      "end": 25.77,
+      "word": "不",
+      "probability": 0.25203
+    },
+    {
+      "start": 25.77,
+      "end": 25.95,
+      "word": "前",
+      "probability": 0.78915
+    },
+    {
+      "start": 25.95,
+      "end": 26.17,
+      "word": "持",
+      "probability": 0.58538
+    },
+    {
+      "start": 26.17,
+      "end": 26.51,
+      "word": "續",
+      "probability": 0.99859
+    },
+    {
+      "start": 26.51,
+      "end": 26.69,
+      "word": "轉",
+      "probability": 0.86735
+    },
+    {
+      "start": 26.69,
+      "end": 26.93,
+      "word": "協",
+      "probability": 0.6957
+    },
+    {
+      "start": 26.93,
+      "end": 27.21,
+      "word": "中",
+      "probability": 0.94071
+    },
+    {
+      "start": 28.07,
+      "end": 28.51,
+      "word": "盡",
+      "probability": 0.42972
+    },
+    {
+      "start": 28.51,
+      "end": 28.69,
+      "word": "量",
+      "probability": 0.99724
+    },
+    {
+      "start": 28.69,
+      "end": 28.87,
+      "word": "和",
+      "probability": 0.95503
+    },
+    {
+      "start": 28.87,
+      "end": 29.13,
+      "word": "大家",
+      "probability": 0.98464
+    },
+    {
+      "start": 29.13,
+      "end": 29.45,
+      "word": "分享",
+      "probability": 0.99957
+    },
+    {
+      "start": 29.45,
+      "end": 29.63,
+      "word": "的",
+      "probability": 0.97882
+    },
+    {
+      "start": 29.63,
+      "end": 29.85,
+      "word": "兩個",
+      "probability": 0.84241
+    },
+    {
+      "start": 29.85,
+      "end": 30.09,
+      "word": "方",
+      "probability": 0.94852
+    },
+    {
+      "start": 30.09,
+      "end": 30.25,
+      "word": "向",
+      "probability": 0.97817
+    },
+    {
+      "start": 30.25,
+      "end": 30.51,
+      "word": "分",
+      "probability": 0.98462
+    },
+    {
+      "start": 30.51,
+      "end": 30.63,
+      "word": "別",
+      "probability": 0.98152
+    },
+    {
+      "start": 30.63,
+      "end": 31.13,
+      "word": "是",
+      "probability": 0.97931
+    },
+    {
+      "start": 31.13,
+      "end": 31.67,
+      "word": "我們",
+      "probability": 0.91908
+    },
+    {
+      "start": 31.67,
+      "end": 31.83,
+      "word": "拍",
+      "probability": 0.43301
+    },
+    {
+      "start": 31.83,
+      "end": 31.93,
+      "word": "攝",
+      "probability": 0.94196
+    },
+    {
+      "start": 31.93,
+      "end": 32.09,
+      "word": "過",
+      "probability": 0.97182
+    },
+    {
+      "start": 32.09,
+      "end": 32.21,
+      "word": "的",
+      "probability": 0.99428
+    },
+    {
+      "start": 32.21,
+      "end": 32.37,
+      "word": "故",
+      "probability": 0.93038
+    },
+    {
+      "start": 32.37,
+      "end": 32.59,
+      "word": "事",
+      "probability": 0.99958
+    },
+    {
+      "start": 32.59,
+      "end": 32.97,
+      "word": "還有",
+      "probability": 0.84949
+    },
+    {
+      "start": 32.97,
+      "end": 33.65,
+      "word": "工作",
+      "probability": 0.975
+    },
+    {
+      "start": 33.65,
+      "end": 33.91,
+      "word": "經",
+      "probability": 0.9667
+    },
+    {
+      "start": 33.91,
+      "end": 34.01,
+      "word": "驗",
+      "probability": 0.99943
+    },
+    {
+      "start": 34.01,
+      "end": 34.43,
+      "word": "分享",
+      "probability": 0.99163
+    },
+    {
+      "start": 35.79,
+      "end": 36.27,
+      "word": "每",
+      "probability": 0.71602
+    },
+    {
+      "start": 36.27,
+      "end": 36.53,
+      "word": "一個",
+      "probability": 0.91555
+    },
+    {
+      "start": 36.53,
+      "end": 36.81,
+      "word": "人",
+      "probability": 0.99868
+    },
+    {
+      "start": 36.81,
+      "end": 37.23,
+      "word": "都是",
+      "probability": 0.92355
+    },
+    {
+      "start": 37.23,
+      "end": 37.47,
+      "word": "獨",
+      "probability": 0.91929
+    },
+    {
+      "start": 37.47,
+      "end": 37.63,
+      "word": "立",
+      "probability": 0.97146
+    },
+    {
+      "start": 37.63,
+      "end": 37.79,
+      "word": "的",
+      "probability": 0.98022
+    },
+    {
+      "start": 37.79,
+      "end": 38.11,
+      "word": "故",
+      "probability": 0.99017
+    },
+    {
+      "start": 38.11,
+      "end": 38.47,
+      "word": "事",
+      "probability": 0.99817
+    },
+    {
+      "start": 38.47,
+      "end": 39.35,
+      "word": "構",
+      "probability": 0.25895
+    },
+    {
+      "start": 39.35,
+      "end": 39.63,
+      "word": "圖",
+      "probability": 0.98378
+    },
+    {
+      "start": 39.63,
+      "end": 39.89,
+      "word": "和",
+      "probability": 0.91149
+    },
+    {
+      "start": 39.89,
+      "end": 40.13,
+      "word": "調",
+      "probability": 0.74728
+    },
+    {
+      "start": 40.13,
+      "end": 40.39,
+      "word": "色",
+      "probability": 0.91769
+    },
+    {
+      "start": 40.39,
+      "end": 40.67,
+      "word": "都",
+      "probability": 0.9657
+    },
+    {
+      "start": 40.67,
+      "end": 40.87,
+      "word": "決",
+      "probability": 0.97559
+    },
+    {
+      "start": 40.87,
+      "end": 41.03,
+      "word": "定",
+      "probability": 0.99931
+    },
+    {
+      "start": 41.03,
+      "end": 41.37,
+      "word": "著",
+      "probability": 0.75066
+    },
+    {
+      "start": 41.37,
+      "end": 41.57,
+      "word": "能",
+      "probability": 0.67034
+    },
+    {
+      "start": 41.57,
+      "end": 41.87,
+      "word": "不能",
+      "probability": 0.99883
+    },
+    {
+      "start": 41.87,
+      "end": 42.21,
+      "word": "將",
+      "probability": 0.54974
+    },
+    {
+      "start": 42.21,
+      "end": 42.49,
+      "word": "故",
+      "probability": 0.99959
+    },
+    {
+      "start": 42.49,
+      "end": 42.69,
+      "word": "事",
+      "probability": 0.99943
+    },
+    {
+      "start": 42.69,
+      "end": 43.01,
+      "word": "說",
+      "probability": 0.92827
+    },
+    {
+      "start": 43.01,
+      "end": 43.21,
+      "word": "的",
+      "probability": 0.67205
+    },
+    {
+      "start": 43.21,
+      "end": 43.49,
+      "word": "完",
+      "probability": 0.94881
+    },
+    {
+      "start": 43.49,
+      "end": 43.81,
+      "word": "整",
+      "probability": 0.97206
+    },
+    {
+      "start": 44.43,
+      "end": 44.67,
+      "word": "整",
+      "probability": 0.64254
+    },
+    {
+      "start": 44.67,
+      "end": 45.03,
+      "word": "切",
+      "probability": 0.48864
+    },
+    {
+      "start": 45.03,
+      "end": 45.99,
+      "word": "目前",
+      "probability": 0.90759
+    },
+    {
+      "start": 45.99,
+      "end": 46.23,
+      "word": "的",
+      "probability": 0.64018
+    },
+    {
+      "start": 46.23,
+      "end": 46.33,
+      "word": "這",
+      "probability": 0.46674
+    },
+    {
+      "start": 46.33,
+      "end": 46.49,
+      "word": "集",
+      "probability": 0.14755
+    },
+    {
+      "start": 46.49,
+      "end": 46.71,
+      "word": "工作",
+      "probability": 0.97137
+    },
+    {
+      "start": 46.71,
+      "end": 47.13,
+      "word": "是",
+      "probability": 0.97832
+    },
+    {
+      "start": 47.13,
+      "end": 47.25,
+      "word": "與",
+      "probability": 0.18431
+    },
+    {
+      "start": 47.25,
+      "end": 47.39,
+      "word": "家",
+      "probability": 0.91498
+    },
+    {
+      "start": 47.39,
+      "end": 47.57,
+      "word": "會",
+      "probability": 0.76638
+    },
+    {
+      "start": 47.57,
+      "end": 47.71,
+      "word": "館",
+      "probability": 0.72836
+    },
+    {
+      "start": 47.71,
+      "end": 47.87,
+      "word": "的",
+      "probability": 0.97807
+    },
+    {
+      "start": 47.87,
+      "end": 48.05,
+      "word": "行",
+      "probability": 0.963
+    },
+    {
+      "start": 48.05,
+      "end": 48.19,
+      "word": "政",
+      "probability": 0.91083
+    },
+    {
+      "start": 48.19,
+      "end": 48.41,
+      "word": "客",
+      "probability": 0.74618
+    },
+    {
+      "start": 48.41,
+      "end": 48.71,
+      "word": "服",
+      "probability": 0.84063
+    },
+    {
+      "start": 48.71,
+      "end": 49.65,
+      "word": "主",
+      "probability": 0.8955
+    },
+    {
+      "start": 49.65,
+      "end": 49.77,
+      "word": "要",
+      "probability": 0.99552
+    },
+    {
+      "start": 49.77,
+      "end": 49.91,
+      "word": "的",
+      "probability": 0.92845
+    },
+    {
+      "start": 49.91,
+      "end": 50.17,
+      "word": "工作",
+      "probability": 0.93498
+    },
+    {
+      "start": 50.17,
+      "end": 50.39,
+      "word": "內",
+      "probability": 0.98488
+    },
+    {
+      "start": 50.39,
+      "end": 50.53,
+      "word": "容",
+      "probability": 0.99861
+    },
+    {
+      "start": 50.53,
+      "end": 50.93,
+      "word": "是",
+      "probability": 0.97251
+    },
+    {
+      "start": 50.93,
+      "end": 51.51,
+      "word": "介",
+      "probability": 0.99298
+    },
+    {
+      "start": 51.51,
+      "end": 51.63,
+      "word": "紹",
+      "probability": 0.99795
+    },
+    {
+      "start": 51.63,
+      "end": 51.87,
+      "word": "課",
+      "probability": 0.90559
+    },
+    {
+      "start": 51.87,
+      "end": 52.21,
+      "word": "程",
+      "probability": 0.99582
+    },
+    {
+      "start": 52.21,
+      "end": 52.75,
+      "word": "解",
+      "probability": 0.60143
+    },
+    {
+      "start": 52.75,
+      "end": 52.87,
+      "word": "決",
+      "probability": 0.9809
+    },
+    {
+      "start": 52.87,
+      "end": 53.25,
+      "word": "雖",
+      "probability": 0.36295
+    },
+    {
+      "start": 53.25,
+      "end": 53.41,
+      "word": "然",
+      "probability": 0.97441
+    },
+    {
+      "start": 53.41,
+      "end": 53.55,
+      "word": "的",
+      "probability": 0.73468
+    },
+    {
+      "start": 53.55,
+      "end": 53.65,
+      "word": "一",
+      "probability": 0.42886
+    },
+    {
+      "start": 53.65,
+      "end": 53.77,
+      "word": "年",
+      "probability": 0.82469
+    },
+    {
+      "start": 53.77,
+      "end": 54.01,
+      "word": "雜",
+      "probability": 0.83221
+    },
+    {
+      "start": 54.01,
+      "end": 54.27,
+      "word": "證",
+      "probability": 0.69702
+    },
+    {
+      "start": 54.27,
+      "end": 54.99,
+      "word": "以及",
+      "probability": 0.88478
+    },
+    {
+      "start": 54.99,
+      "end": 55.37,
+      "word": "處",
+      "probability": 0.90486
+    },
+    {
+      "start": 55.37,
+      "end": 55.47,
+      "word": "理",
+      "probability": 0.97985
+    },
+    {
+      "start": 55.47,
+      "end": 55.65,
+      "word": "課",
+      "probability": 0.59214
+    },
+    {
+      "start": 55.65,
+      "end": 55.89,
+      "word": "室",
+      "probability": 0.6571
+    },
+    {
+      "start": 56.97,
+      "end": 57.45,
+      "word": "下",
+      "probability": 0.6651
+    },
+    {
+      "start": 57.45,
+      "end": 57.57,
+      "word": "方",
+      "probability": 0.93036
+    },
+    {
+      "start": 57.57,
+      "end": 57.69,
+      "word": "的",
+      "probability": 0.96992
+    },
+    {
+      "start": 57.69,
+      "end": 57.85,
+      "word": "照",
+      "probability": 0.97513
+    },
+    {
+      "start": 57.85,
+      "end": 58.03,
+      "word": "片",
+      "probability": 0.99984
+    },
+    {
+      "start": 58.03,
+      "end": 58.21,
+      "word": "呢",
+      "probability": 0.37173
+    },
+    {
+      "start": 58.21,
+      "end": 58.67,
+      "word": "就是",
+      "probability": 0.83873
+    },
+    {
+      "start": 58.67,
+      "end": 59.51,
+      "word": "關",
+      "probability": 0.90527
+    },
+    {
+      "start": 59.51,
+      "end": 59.67,
+      "word": "於",
+      "probability": 0.99496
+    },
+    {
+      "start": 59.67,
+      "end": 59.95,
+      "word": "我們的",
+      "probability": 0.79681
+    },
+    {
+      "start": 59.95,
+      "end": 60.19,
+      "word": "與",
+      "probability": 0.97821
+    },
+    {
+      "start": 60.19,
+      "end": 60.33,
+      "word": "家",
+      "probability": 0.99899
+    },
+    {
+      "start": 60.33,
+      "end": 60.49,
+      "word": "會",
+      "probability": 0.99632
+    },
+    {
+      "start": 60.49,
+      "end": 60.69,
+      "word": "館",
+      "probability": 0.99874
+    },
+    {
+      "start": 60.69,
+      "end": 60.83,
+      "word": "的",
+      "probability": 0.99551
+    },
+    {
+      "start": 60.83,
+      "end": 61.01,
+      "word": "照",
+      "probability": 0.99491
+    },
+    {
+      "start": 61.01,
+      "end": 61.31,
+      "word": "片",
+      "probability": 0.9998
+    },
+    {
+      "start": 61.31,
+      "end": 61.93,
+      "word": "還有",
+      "probability": 0.70745
+    },
+    {
+      "start": 61.93,
+      "end": 62.27,
+      "word": "我",
+      "probability": 0.8522
+    },
+    {
+      "start": 62.27,
+      "end": 62.55,
+      "word": "處",
+      "probability": 0.47027
+    },
+    {
+      "start": 62.55,
+      "end": 62.67,
+      "word": "理",
+      "probability": 0.9929
+    },
+    {
+      "start": 62.67,
+      "end": 62.95,
+      "word": "特",
+      "probability": 0.79588
+    },
+    {
+      "start": 62.95,
+      "end": 63.19,
+      "word": "殊",
+      "probability": 0.81097
+    },
+    {
+      "start": 63.19,
+      "end": 63.73,
+      "word": "雖",
+      "probability": 0.42849
+    },
+    {
+      "start": 63.73,
+      "end": 63.83,
+      "word": "然",
+      "probability": 0.99918
+    },
+    {
+      "start": 63.83,
+      "end": 63.99,
+      "word": "給",
+      "probability": 0.96182
+    },
+    {
+      "start": 63.99,
+      "end": 64.25,
+      "word": "我的",
+      "probability": 0.97845
+    },
+    {
+      "start": 64.25,
+      "end": 64.51,
+      "word": "飛",
+      "probability": 0.08543
+    },
+    {
+      "start": 64.51,
+      "end": 64.69,
+      "word": "板",
+      "probability": 0.18868
+    },
+    {
+      "start": 65.85,
+      "end": 66.33,
+      "word": "之前",
+      "probability": 0.74848
+    },
+    {
+      "start": 66.33,
+      "end": 66.59,
+      "word": "我是",
+      "probability": 0.94967
+    },
+    {
+      "start": 66.59,
+      "end": 66.75,
+      "word": "馬",
+      "probability": 0.9327
+    },
+    {
+      "start": 66.75,
+      "end": 66.85,
+      "word": "路",
+      "probability": 0.86479
+    },
+    {
+      "start": 66.85,
+      "end": 67.01,
+      "word": "考",
+      "probability": 0.82622
+    },
+    {
+      "start": 67.01,
+      "end": 67.21,
+      "word": "團",
+      "probability": 0.9697
+    },
+    {
+      "start": 67.21,
+      "end": 67.35,
+      "word": "隊",
+      "probability": 0.34697
+    },
+    {
+      "start": 67.35,
+      "end": 67.57,
+      "word": "上",
+      "probability": 0.46742
+    },
+    {
+      "start": 67.57,
+      "end": 67.75,
+      "word": "癮",
+      "probability": 0.55098
+    },
+    {
+      "start": 67.75,
+      "end": 67.89,
+      "word": "的",
+      "probability": 0.98964
+    },
+    {
+      "start": 67.89,
+      "end": 68.09,
+      "word": "管",
+      "probability": 0.45996
+    },
+    {
+      "start": 68.09,
+      "end": 68.19,
+      "word": "理",
+      "probability": 0.99916
+    },
+    {
+      "start": 68.19,
+      "end": 68.37,
+      "word": "上",
+      "probability": 0.44269
+    },
+    {
+      "start": 68.37,
+      "end": 68.55,
+      "word": "癮",
+      "probability": 0.99337
+    },
+    {
+      "start": 68.55,
+      "end": 68.77,
+      "word": "師",
+      "probability": 0.94509
+    },
+    {
+      "start": 68.77,
+      "end": 69.23,
+      "word": "也是",
+      "probability": 0.78797
+    },
+    {
+      "start": 69.23,
+      "end": 69.53,
+      "word": "團",
+      "probability": 0.9934
+    },
+    {
+      "start": 69.53,
+      "end": 69.69,
+      "word": "隊",
+      "probability": 0.99981
+    },
+    {
+      "start": 69.69,
+      "end": 69.87,
+      "word": "的",
+      "probability": 0.9827
+    },
+    {
+      "start": 69.87,
+      "end": 70.09,
+      "word": "核",
+      "probability": 0.98195
+    },
+    {
+      "start": 70.09,
+      "end": 70.27,
+      "word": "心",
+      "probability": 0.99714
+    },
+    {
+      "start": 70.27,
+      "end": 71.09,
+      "word": "工作",
+      "probability": 0.91368
+    },
+    {
+      "start": 71.09,
+      "end": 71.29,
+      "word": "內",
+      "probability": 0.99088
+    },
+    {
+      "start": 71.29,
+      "end": 71.45,
+      "word": "容",
+      "probability": 0.9991
+    },
+    {
+      "start": 71.45,
+      "end": 71.81,
+      "word": "有",
+      "probability": 0.87403
+    },
+    {
+      "start": 71.81,
+      "end": 72.63,
+      "word": "秋",
+      "probability": 0.56382
+    },
+    {
+      "start": 72.63,
+      "end": 72.99,
+      "word": "圖",
+      "probability": 0.73483
+    },
+    {
+      "start": 73.55,
+      "end": 73.91,
+      "word": "像",
+      "probability": 0.45183
+    },
+    {
+      "start": 73.91,
+      "end": 74.15,
+      "word": "本",
+      "probability": 0.64088
+    },
+    {
+      "start": 74.15,
+      "end": 74.39,
+      "word": "篇",
+      "probability": 0.66642
+    },
+    {
+      "start": 74.39,
+      "end": 75.07,
+      "word": "牌",
+      "probability": 0.76922
+    },
+    {
+      "start": 75.07,
+      "end": 75.79,
+      "word": "廣",
+      "probability": 0.77759
+    },
+    {
+      "start": 75.79,
+      "end": 75.95,
+      "word": "告",
+      "probability": 0.99962
+    },
+    {
+      "start": 75.95,
+      "end": 76.21,
+      "word": "專",
+      "probability": 0.9956
+    },
+    {
+      "start": 76.21,
+      "end": 76.35,
+      "word": "案",
+      "probability": 0.98864
+    },
+    {
+      "start": 76.35,
+      "end": 76.57,
+      "word": "管",
+      "probability": 0.98019
+    },
+    {
+      "start": 76.57,
+      "end": 76.83,
+      "word": "理",
+      "probability": 0.99791
+    },
+    {
+      "start": 76.83,
+      "end": 77.63,
+      "word": "在",
+      "probability": 0.88763
+    },
+    {
+      "start": 77.63,
+      "end": 77.93,
+      "word": "廣",
+      "probability": 0.99895
+    },
+    {
+      "start": 77.93,
+      "end": 78.11,
+      "word": "告",
+      "probability": 0.99999
+    },
+    {
+      "start": 78.11,
+      "end": 78.37,
+      "word": "專",
+      "probability": 0.99808
+    },
+    {
+      "start": 78.37,
+      "end": 78.49,
+      "word": "案",
+      "probability": 0.99978
+    },
+    {
+      "start": 78.49,
+      "end": 78.69,
+      "word": "管",
+      "probability": 0.99646
+    },
+    {
+      "start": 78.69,
+      "end": 78.83,
+      "word": "理",
+      "probability": 0.99976
+    },
+    {
+      "start": 78.83,
+      "end": 79.11,
+      "word": "中",
+      "probability": 0.99735
+    },
+    {
+      "start": 79.11,
+      "end": 79.45,
+      "word": "比較",
+      "probability": 0.99714
+    },
+    {
+      "start": 79.45,
+      "end": 79.75,
+      "word": "著",
+      "probability": 0.96381
+    },
+    {
+      "start": 79.75,
+      "end": 79.91,
+      "word": "名",
+      "probability": 0.99756
+    },
+    {
+      "start": 79.91,
+      "end": 80.47,
+      "word": "的是",
+      "probability": 0.90638
+    },
+    {
+      "start": 80.47,
+      "end": 80.77,
+      "word": "把",
+      "probability": 0.3913
+    },
+    {
+      "start": 80.77,
+      "end": 81.01,
+      "word": "非",
+      "probability": 0.38722
+    },
+    {
+      "start": 81.01,
+      "end": 81.21,
+      "word": "特",
+      "probability": 0.98017
+    },
+    {
+      "start": 81.21,
+      "end": 81.45,
+      "word": "防",
+      "probability": 0.46474
+    },
+    {
+      "start": 81.45,
+      "end": 81.61,
+      "word": "滑",
+      "probability": 0.64524
+    },
+    {
+      "start": 81.61,
+      "end": 81.85,
+      "word": "鞋",
+      "probability": 0.79287
+    },
+    {
+      "start": 81.85,
+      "end": 82.01,
+      "word": "的",
+      "probability": 0.96094
+    },
+    {
+      "start": 82.01,
+      "end": 82.37,
+      "word": "40",
+      "probability": 0.81736
+    },
+    {
+      "start": 82.37,
+      "end": 82.57,
+      "word": "秒",
+      "probability": 0.94619
+    },
+    {
+      "start": 82.57,
+      "end": 82.83,
+      "word": "廣",
+      "probability": 0.99787
+    },
+    {
+      "start": 82.83,
+      "end": 83.05,
+      "word": "告",
+      "probability": 0.99999
+    },
+    {
+      "start": 83.05,
+      "end": 83.47,
+      "word": "以及",
+      "probability": 0.97878
+    },
+    {
+      "start": 83.47,
+      "end": 83.85,
+      "word": "王",
+      "probability": 0.16857
+    },
+    {
+      "start": 83.85,
+      "end": 84.03,
+      "word": "夏",
+      "probability": 0.32406
+    },
+    {
+      "start": 84.03,
+      "end": 84.19,
+      "word": "春",
+      "probability": 0.08883
+    },
+    {
+      "start": 84.19,
+      "end": 84.51,
+      "word": "老師",
+      "probability": 0.96845
+    },
+    {
+      "start": 84.51,
+      "end": 84.79,
+      "word": "協",
+      "probability": 0.75697
+    },
+    {
+      "start": 84.79,
+      "end": 84.91,
+      "word": "力",
+      "probability": 0.33069
+    },
+    {
+      "start": 84.91,
+      "end": 85.13,
+      "word": "的",
+      "probability": 0.98896
+    },
+    {
+      "start": 85.13,
+      "end": 85.27,
+      "word": "八",
+      "probability": 0.30767
+    },
+    {
+      "start": 85.27,
+      "end": 85.43,
+      "word": "方",
+      "probability": 0.97693
+    },
+    {
+      "start": 85.43,
+      "end": 85.63,
+      "word": "星",
+      "probability": 0.88001
+    },
+    {
+      "start": 85.63,
+      "end": 85.79,
+      "word": "期",
+      "probability": 0.63932
+    },
+    {
+      "start": 85.79,
+      "end": 86.07,
+      "word": "團",
+      "probability": 0.99439
+    },
+    {
+      "start": 86.07,
+      "end": 86.43,
+      "word": "隊",
+      "probability": 0.99988
+    },
+    {
+      "start": 86.43,
+      "end": 87.05,
+      "word": "另外",
+      "probability": 0.98342
+    },
+    {
+      "start": 87.05,
+      "end": 87.59,
+      "word": "還有",
+      "probability": 0.99641
+    },
+    {
+      "start": 87.59,
+      "end": 87.87,
+      "word": "社",
+      "probability": 0.86994
+    },
+    {
+      "start": 87.87,
+      "end": 88.03,
+      "word": "群",
+      "probability": 0.99717
+    },
+    {
+      "start": 88.03,
+      "end": 88.27,
+      "word": "玩",
+      "probability": 0.7232
+    },
+    {
+      "start": 88.27,
+      "end": 88.39,
+      "word": "案",
+      "probability": 0.80747
+    },
+    {
+      "start": 88.39,
+      "end": 88.65,
+      "word": "經",
+      "probability": 0.83422
+    },
+    {
+      "start": 88.65,
+      "end": 88.97,
+      "word": "營",
+      "probability": 0.98946
+    },
+    {
+      "start": 88.97,
+      "end": 89.55,
+      "word": "以及",
+      "probability": 0.99259
+    },
+    {
+      "start": 89.55,
+      "end": 89.85,
+      "word": "業",
+      "probability": 0.67521
+    },
+    {
+      "start": 89.85,
+      "end": 90.03,
+      "word": "務",
+      "probability": 0.9957
+    },
+    {
+      "start": 90.03,
+      "end": 90.25,
+      "word": "行",
+      "probability": 0.90609
+    },
+    {
+      "start": 90.25,
+      "end": 90.51,
+      "word": "銷",
+      "probability": 0.9593
+    },
+    {
+      "start": 91.67,
+      "end": 92.11,
+      "word": "如果",
+      "probability": 0.71734
+    },
+    {
+      "start": 92.11,
+      "end": 92.29,
+      "word": "有",
+      "probability": 0.98008
+    },
+    {
+      "start": 92.29,
+      "end": 92.43,
+      "word": "空",
+      "probability": 0.96224
+    },
+    {
+      "start": 92.43,
+      "end": 92.71,
+      "word": "的話",
+      "probability": 0.95366
+    },
+    {
+      "start": 92.71,
+      "end": 92.89,
+      "word": "也",
+      "probability": 0.80475
+    },
+    {
+      "start": 92.89,
+      "end": 93.05,
+      "word": "會",
+      "probability": 0.98671
+    },
+    {
+      "start": 93.05,
+      "end": 93.21,
+      "word": "建",
+      "probability": 0.37023
+    },
+    {
+      "start": 93.21,
+      "end": 93.33,
+      "word": "議",
+      "probability": 0.89018
+    },
+    {
+      "start": 93.33,
+      "end": 93.61,
+      "word": "引",
+      "probability": 0.17377
+    },
+    {
+      "start": 93.61,
+      "end": 93.75,
+      "word": "向",
+      "probability": 0.6332
+    },
+    {
+      "start": 93.75,
+      "end": 93.99,
+      "word": "簡",
+      "probability": 0.66986
+    },
+    {
+      "start": 93.99,
+      "end": 94.05,
+      "word": "潔",
+      "probability": 0.83357
+    },
+    {
+      "start": 94.05,
+      "end": 94.21,
+      "word": "的",
+      "probability": 0.79438
+    },
+    {
+      "start": 94.21,
+      "end": 94.37,
+      "word": "小",
+      "probability": 0.96392
+    },
+    {
+      "start": 94.37,
+      "end": 94.53,
+      "word": "案",
+      "probability": 0.94588
+    },
+    {
+      "start": 94.53,
+      "end": 94.83,
+      "word": "子",
+      "probability": 0.99844
+    },
+    {
+      "start": 94.83,
+      "end": 95.19,
+      "word": "日",
+      "probability": 0.70595
+    },
+    {
+      "start": 95.19,
+      "end": 95.39,
+      "word": "前",
+      "probability": 0.96529
+    },
+    {
+      "start": 95.39,
+      "end": 95.57,
+      "word": "有",
+      "probability": 0.92475
+    },
+    {
+      "start": 95.57,
+      "end": 95.77,
+      "word": "受",
+      "probability": 0.87776
+    },
+    {
+      "start": 95.77,
+      "end": 95.95,
+      "word": "邀",
+      "probability": 0.79967
+    },
+    {
+      "start": 95.95,
+      "end": 96.17,
+      "word": "到",
+      "probability": 0.9657
+    },
+    {
+      "start": 96.17,
+      "end": 96.35,
+      "word": "華",
+      "probability": 0.79679
+    },
+    {
+      "start": 96.35,
+      "end": 96.51,
+      "word": "泛",
+      "probability": 0.6427
+    },
+    {
+      "start": 96.51,
+      "end": 96.73,
+      "word": "大",
+      "probability": 0.99802
+    },
+    {
+      "start": 96.73,
+      "end": 96.89,
+      "word": "學",
+      "probability": 0.99809
+    },
+    {
+      "start": 96.89,
+      "end": 97.05,
+      "word": "的",
+      "probability": 0.95501
+    },
+    {
+      "start": 97.05,
+      "end": 97.19,
+      "word": "線",
+      "probability": 0.64636
+    },
+    {
+      "start": 97.19,
+      "end": 97.39,
+      "word": "上",
+      "probability": 0.99219
+    },
+    {
+      "start": 97.39,
+      "end": 97.59,
+      "word": "講",
+      "probability": 0.86358
+    },
+    {
+      "start": 97.59,
+      "end": 97.83,
+      "word": "座",
+      "probability": 0.93233
+    },
+    {
+      "start": 97.83,
+      "end": 98.23,
+      "word": "會",
+      "probability": 0.12775
+    },
+    {
+      "start": 98.23,
+      "end": 98.39,
+      "word": "同",
+      "probability": 0.70897
+    },
+    {
+      "start": 98.39,
+      "end": 98.55,
+      "word": "學",
+      "probability": 0.97397
+    },
+    {
+      "start": 98.55,
+      "end": 98.77,
+      "word": "解",
+      "probability": 0.12638
+    },
+    {
+      "start": 98.77,
+      "end": 99.01,
+      "word": "說",
+      "probability": 0.81926
+    },
+    {
+      "start": 99.01,
+      "end": 99.19,
+      "word": "用",
+      "probability": 0.99403
+    },
+    {
+      "start": 99.19,
+      "end": 99.35,
+      "word": "手",
+      "probability": 0.99148
+    },
+    {
+      "start": 99.35,
+      "end": 99.47,
+      "word": "機",
+      "probability": 0.99324
+    },
+    {
+      "start": 99.47,
+      "end": 99.65,
+      "word": "拍",
+      "probability": 0.93055
+    },
+    {
+      "start": 99.65,
+      "end": 99.89,
+      "word": "片",
+      "probability": 0.9841
+    },
+    {
+      "start": 99.89,
+      "end": 100.09,
+      "word": "用",
+      "probability": 0.8237
+    },
+    {
+      "start": 100.09,
+      "end": 100.27,
+      "word": "電",
+      "probability": 0.90356
+    },
+    {
+      "start": 100.27,
+      "end": 100.43,
+      "word": "腦",
+      "probability": 0.9685
+    },
+    {
+      "start": 100.43,
+      "end": 100.61,
+      "word": "剪",
+      "probability": 0.84348
+    },
+    {
+      "start": 100.61,
+      "end": 100.79,
+      "word": "片",
+      "probability": 0.98501
+    },
+    {
+      "start": 100.79,
+      "end": 100.97,
+      "word": "的",
+      "probability": 0.9591
+    },
+    {
+      "start": 100.97,
+      "end": 101.13,
+      "word": "概",
+      "probability": 0.91844
+    },
+    {
+      "start": 101.13,
+      "end": 101.39,
+      "word": "念",
+      "probability": 0.99997
+    },
+    {
+      "start": 105.72,
+      "end": 106.16,
+      "word": "我",
+      "probability": 0.78628
+    },
+    {
+      "start": 106.16,
+      "end": 106.6,
+      "word": "喜歡",
+      "probability": 0.98201
+    },
+    {
+      "start": 106.6,
+      "end": 107.2,
+      "word": "誰",
+      "probability": 0.40037
+    },
+    {
+      "start": 107.2,
+      "end": 107.32,
+      "word": "剛",
+      "probability": 0.81727
+    },
+    {
+      "start": 107.32,
+      "end": 107.48,
+      "word": "有",
+      "probability": 0.42676
+    },
+    {
+      "start": 107.48,
+      "end": 107.66,
+      "word": "原因",
+      "probability": 0.8402
+    },
+    {
+      "start": 107.66,
+      "end": 107.92,
+      "word": "是",
+      "probability": 0.98346
+    },
+    {
+      "start": 107.92,
+      "end": 108.3,
+      "word": "因為",
+      "probability": 0.98563
+    },
+    {
+      "start": 108.3,
+      "end": 108.9,
+      "word": "我",
+      "probability": 0.94204
+    },
+    {
+      "start": 108.9,
+      "end": 109.26,
+      "word": "認為",
+      "probability": 0.99694
+    },
+    {
+      "start": 109.26,
+      "end": 109.7,
+      "word": "固",
+      "probability": 0.63136
+    },
+    {
+      "start": 109.7,
+      "end": 109.9,
+      "word": "定",
+      "probability": 0.99983
+    },
+    {
+      "start": 109.9,
+      "end": 110.4,
+      "word": "的",
+      "probability": 0.98676
+    },
+    {
+      "start": 110.4,
+      "end": 110.98,
+      "word": "工作",
+      "probability": 0.95422
+    },
+    {
+      "start": 110.98,
+      "end": 111.24,
+      "word": "模",
+      "probability": 0.99741
+    },
+    {
+      "start": 111.24,
+      "end": 111.58,
+      "word": "式",
+      "probability": 0.99835
+    },
+    {
+      "start": 111.58,
+      "end": 112.0,
+      "word": "對",
+      "probability": 0.92534
+    },
+    {
+      "start": 112.0,
+      "end": 112.14,
+      "word": "我",
+      "probability": 0.98797
+    },
+    {
+      "start": 112.14,
+      "end": 112.44,
+      "word": "來說",
+      "probability": 0.99823
+    },
+    {
+      "start": 112.44,
+      "end": 113.1,
+      "word": "都是",
+      "probability": 0.6487
+    },
+    {
+      "start": 113.1,
+      "end": 113.4,
+      "word": "太",
+      "probability": 0.40253
+    },
+    {
+      "start": 113.4,
+      "end": 113.84,
+      "word": "私",
+      "probability": 0.3751
+    },
+    {
+      "start": 113.84,
+      "end": 114.1,
+      "word": "版",
+      "probability": 0.25644
+    },
+    {
+      "start": 114.1,
+      "end": 114.82,
+      "word": "太",
+      "probability": 0.74182
+    },
+    {
+      "start": 114.82,
+      "end": 115.1,
+      "word": "無",
+      "probability": 0.42185
+    },
+    {
+      "start": 115.1,
+      "end": 115.36,
+      "word": "趣",
+      "probability": 0.97683
+    },
+    {
+      "start": 115.36,
+      "end": 115.7,
+      "word": "的",
+      "probability": 0.82497
+    },
+    {
+      "start": 115.7,
+      "end": 116.34,
+      "word": "我",
+      "probability": 0.7516
+    },
+    {
+      "start": 116.34,
+      "end": 116.66,
+      "word": "喜歡",
+      "probability": 0.99516
+    },
+    {
+      "start": 116.66,
+      "end": 117.24,
+      "word": "誰",
+      "probability": 0.97592
+    },
+    {
+      "start": 117.24,
+      "end": 117.42,
+      "word": "樣",
+      "probability": 0.37405
+    },
+    {
+      "start": 117.42,
+      "end": 117.76,
+      "word": "的",
+      "probability": 0.94616
+    },
+    {
+      "start": 117.76,
+      "end": 117.96,
+      "word": "樣",
+      "probability": 0.98961
+    },
+    {
+      "start": 117.96,
+      "end": 118.34,
+      "word": "子",
+      "probability": 0.99968
+    },
+    {
+      "start": 118.34,
+      "end": 118.78,
+      "word": "它",
+      "probability": 0.40303
+    },
+    {
+      "start": 118.78,
+      "end": 119.08,
+      "word": "是",
+      "probability": 0.98604
+    },
+    {
+      "start": 119.08,
+      "end": 119.34,
+      "word": "每",
+      "probability": 0.99697
+    },
+    {
+      "start": 119.34,
+      "end": 119.56,
+      "word": "天",
+      "probability": 0.99606
+    },
+    {
+      "start": 119.56,
+      "end": 119.8,
+      "word": "有",
+      "probability": 0.9902
+    },
+    {
+      "start": 119.8,
+      "end": 120.1,
+      "word": "不同",
+      "probability": 0.99959
+    },
+    {
+      "start": 120.1,
+      "end": 120.42,
+      "word": "的",
+      "probability": 0.99162
+    },
+    {
+      "start": 120.42,
+      "end": 120.64,
+      "word": "考",
+      "probability": 0.80577
+    },
+    {
+      "start": 120.64,
+      "end": 120.92,
+      "word": "題",
+      "probability": 0.80773
+    },
+    {
+      "start": 120.92,
+      "end": 121.2,
+      "word": "不同",
+      "probability": 0.94916
+    },
+    {
+      "start": 121.2,
+      "end": 121.42,
+      "word": "的",
+      "probability": 0.97987
+    },
+    {
+      "start": 121.42,
+      "end": 121.56,
+      "word": "乃",
+      "probability": 0.7876
+    },
+    {
+      "start": 121.56,
+      "end": 121.8,
+      "word": "光",
+      "probability": 0.38592
+    },
+    {
+      "start": 121.8,
+      "end": 122.44,
+      "word": "那",
+      "probability": 0.0296
+    },
+    {
+      "start": 122.44,
+      "end": 123.32,
+      "word": "它的",
+      "probability": 0.07459
+    },
+    {
+      "start": 123.32,
+      "end": 123.74,
+      "word": "工作",
+      "probability": 0.96046
+    },
+    {
+      "start": 123.74,
+      "end": 124.16,
+      "word": "上面",
+      "probability": 0.93453
+    },
+    {
+      "start": 124.16,
+      "end": 124.68,
+      "word": "會",
+      "probability": 0.91704
+    },
+    {
+      "start": 124.68,
+      "end": 125.12,
+      "word": "比較",
+      "probability": 0.98567
+    },
+    {
+      "start": 125.12,
+      "end": 125.32,
+      "word": "吃",
+      "probability": 0.1268
+    },
+    {
+      "start": 125.32,
+      "end": 125.42,
+      "word": "起",
+      "probability": 0.30207
+    },
+    {
+      "start": 125.42,
+      "end": 125.62,
+      "word": "伏",
+      "probability": 0.93324
+    },
+    {
+      "start": 125.62,
+      "end": 125.8,
+      "word": "伏",
+      "probability": 0.95289
+    },
+    {
+      "start": 125.8,
+      "end": 126.18,
+      "word": "一點",
+      "probability": 0.97333
+    },
+    {
+      "start": 126.18,
+      "end": 126.8,
+      "word": "但是",
+      "probability": 0.91895
+    },
+    {
+      "start": 126.8,
+      "end": 127.22,
+      "word": "我覺得",
+      "probability": 0.9705
+    },
+    {
+      "start": 127.22,
+      "end": 127.42,
+      "word": "都",
+      "probability": 0.53063
+    },
+    {
+      "start": 127.42,
+      "end": 127.66,
+      "word": "來說",
+      "probability": 0.87165
+    },
+    {
+      "start": 127.66,
+      "end": 127.98,
+      "word": "它",
+      "probability": 0.76649
+    },
+    {
+      "start": 127.98,
+      "end": 128.2,
+      "word": "是",
+      "probability": 0.96094
+    },
+    {
+      "start": 128.2,
+      "end": 128.54,
+      "word": "具",
+      "probability": 0.59638
+    },
+    {
+      "start": 128.54,
+      "end": 128.66,
+      "word": "有",
+      "probability": 0.83435
+    },
+    {
+      "start": 128.66,
+      "end": 128.92,
+      "word": "挑",
+      "probability": 0.38169
+    },
+    {
+      "start": 128.92,
+      "end": 129.1,
+      "word": "戰",
+      "probability": 0.95271
+    },
+    {
+      "start": 129.1,
+      "end": 129.4,
+      "word": "性",
+      "probability": 0.93328
+    },
+    {
+      "start": 129.4,
+      "end": 130.22,
+      "word": "然後",
+      "probability": 0.75464
+    },
+    {
+      "start": 130.22,
+      "end": 130.4,
+      "word": "有",
+      "probability": 0.95463
+    },
+    {
+      "start": 130.4,
+      "end": 130.58,
+      "word": "貌",
+      "probability": 0.61264
+    },
+    {
+      "start": 130.58,
+      "end": 130.78,
+      "word": "生",
+      "probability": 0.86056
+    },
+    {
+      "start": 130.78,
+      "end": 130.92,
+      "word": "的",
+      "probability": 0.98455
+    },
+    {
+      "start": 130.92,
+      "end": 131.34,
+      "word": "感覺",
+      "probability": 0.99342
+    },
+    {
+      "start": 131.34,
+      "end": 131.9,
+      "word": "所以",
+      "probability": 0.80094
+    },
+    {
+      "start": 131.9,
+      "end": 132.0,
+      "word": "我",
+      "probability": 0.80244
+    },
+    {
+      "start": 132.0,
+      "end": 132.2,
+      "word": "非常",
+      "probability": 0.77473
+    },
+    {
+      "start": 132.2,
+      "end": 132.58,
+      "word": "喜歡",
+      "probability": 0.58989
+    },
+    {
+      "start": 132.58,
+      "end": 132.9,
+      "word": "洗",
+      "probability": 0.3842
+    },
+    {
+      "start": 132.9,
+      "end": 132.98,
+      "word": "澡",
+      "probability": 0.69257
+    },
+    {
+      "start": 132.98,
+      "end": 133.12,
+      "word": "的",
+      "probability": 0.64032
+    },
+    {
+      "start": 133.12,
+      "end": 133.22,
+      "word": "樣",
+      "probability": 0.99479
+    },
+    {
+      "start": 133.22,
+      "end": 133.54,
+      "word": "子",
+      "probability": 0.99973
+    },
+    {
+      "start": 133.54,
+      "end": 133.94,
+      "word": "因為",
+      "probability": 0.93295
+    },
+    {
+      "start": 133.94,
+      "end": 134.1,
+      "word": "它",
+      "probability": 0.88786
+    },
+    {
+      "start": 134.1,
+      "end": 134.34,
+      "word": "可以",
+      "probability": 0.95683
+    },
+    {
+      "start": 134.34,
+      "end": 134.62,
+      "word": "說",
+      "probability": 0.924
+    },
+    {
+      "start": 134.62,
+      "end": 135.06,
+      "word": "就是",
+      "probability": 0.26286
+    },
+    {
+      "start": 135.06,
+      "end": 135.64,
+      "word": "去",
+      "probability": 0.94052
+    },
+    {
+      "start": 135.64,
+      "end": 136.52,
+      "word": "結",
+      "probability": 0.84704
+    },
+    {
+      "start": 136.52,
+      "end": 136.64,
+      "word": "束",
+      "probability": 0.99891
+    },
+    {
+      "start": 136.64,
+      "end": 136.84,
+      "word": "更",
+      "probability": 0.88535
+    },
+    {
+      "start": 136.84,
+      "end": 137.12,
+      "word": "多",
+      "probability": 0.9995
+    },
+    {
+      "start": 137.12,
+      "end": 137.76,
+      "word": "我想",
+      "probability": 0.96224
+    },
+    {
+      "start": 137.76,
+      "end": 138.1,
+      "word": "要",
+      "probability": 0.89674
+    },
+    {
+      "start": 138.1,
+      "end": 138.38,
+      "word": "了",
+      "probability": 0.80021
+    },
+    {
+      "start": 138.38,
+      "end": 138.68,
+      "word": "解",
+      "probability": 0.99954
+    },
+    {
+      "start": 138.68,
+      "end": 139.02,
+      "word": "然後",
+      "probability": 0.86009
+    },
+    {
+      "start": 139.02,
+      "end": 139.2,
+      "word": "我",
+      "probability": 0.9772
+    },
+    {
+      "start": 139.2,
+      "end": 139.6,
+      "word": "喜歡",
+      "probability": 0.99654
+    },
+    {
+      "start": 139.6,
+      "end": 139.8,
+      "word": "的",
+      "probability": 0.94029
+    },
+    {
+      "start": 139.8,
+      "end": 140.06,
+      "word": "事",
+      "probability": 0.90555
+    },
+    {
+      "start": 140.06,
+      "end": 140.38,
+      "word": "物",
+      "probability": 0.81014
+    },
+    {
+      "start": 140.38,
+      "end": 141.0,
+      "word": "那",
+      "probability": 0.95205
+    },
+    {
+      "start": 141.0,
+      "end": 141.42,
+      "word": "我",
+      "probability": 0.98626
+    },
+    {
+      "start": 141.42,
+      "end": 141.66,
+      "word": "找",
+      "probability": 0.98992
+    },
+    {
+      "start": 141.66,
+      "end": 142.06,
+      "word": "工作",
+      "probability": 0.69939
+    },
+    {
+      "start": 142.06,
+      "end": 142.4,
+      "word": "的",
+      "probability": 0.99465
+    },
+    {
+      "start": 142.4,
+      "end": 143.46,
+      "word": "一",
+      "probability": 0.67154
+    },
+    {
+      "start": 143.46,
+      "end": 143.62,
+      "word": "句",
+      "probability": 0.99354
+    },
+    {
+      "start": 143.62,
+      "end": 143.84,
+      "word": "的話",
+      "probability": 0.78997
+    },
+    {
+      "start": 143.84,
+      "end": 144.14,
+      "word": "就是",
+      "probability": 0.97168
+    },
+    {
+      "start": 144.14,
+      "end": 144.42,
+      "word": "以",
+      "probability": 0.94997
+    },
+    {
+      "start": 144.42,
+      "end": 144.58,
+      "word": "我",
+      "probability": 0.92009
+    },
+    {
+      "start": 144.58,
+      "end": 144.9,
+      "word": "洗",
+      "probability": 0.84335
+    },
+    {
+      "start": 144.9,
+      "end": 145.1,
+      "word": "澡",
+      "probability": 0.8443
+    },
+    {
+      "start": 145.1,
+      "end": 145.34,
+      "word": "的",
+      "probability": 0.96468
+    },
+    {
+      "start": 145.34,
+      "end": 145.68,
+      "word": "方",
+      "probability": 0.99716
+    },
+    {
+      "start": 145.68,
+      "end": 145.92,
+      "word": "向",
+      "probability": 0.99702
+    },
+    {
+      "start": 145.92,
+      "end": 146.4,
+      "word": "比如",
+      "probability": 0.6118
+    },
+    {
+      "start": 146.4,
+      "end": 146.64,
+      "word": "說",
+      "probability": 0.99482
+    },
+    {
+      "start": 146.64,
+      "end": 146.9,
+      "word": "攝",
+      "probability": 0.86685
+    },
+    {
+      "start": 146.9,
+      "end": 147.1,
+      "word": "影",
+      "probability": 0.99819
+    },
+    {
+      "start": 147.1,
+      "end": 147.44,
+      "word": "跟",
+      "probability": 0.59334
+    },
+    {
+      "start": 147.44,
+      "end": 147.76,
+      "word": "上",
+      "probability": 0.96691
+    },
+    {
+      "start": 147.76,
+      "end": 147.96,
+      "word": "雨",
+      "probability": 0.31856
+    },
+    {
+      "start": 147.96,
+      "end": 148.12,
+      "word": "的",
+      "probability": 0.46702
+    },
+    {
+      "start": 148.12,
+      "end": 148.32,
+      "word": "溝",
+      "probability": 0.89304
+    },
+    {
+      "start": 148.32,
+      "end": 148.5,
+      "word": "通",
+      "probability": 0.99896
+    },
+    {
+      "start": 148.5,
+      "end": 148.7,
+      "word": "的",
+      "probability": 0.95698
+    },
+    {
+      "start": 148.7,
+      "end": 148.86,
+      "word": "這",
+      "probability": 0.97532
+    },
+    {
+      "start": 148.86,
+      "end": 148.98,
+      "word": "兩",
+      "probability": 0.91913
+    },
+    {
+      "start": 148.98,
+      "end": 149.26,
+      "word": "塊",
+      "probability": 0.97461
+    },
+    {
+      "start": 149.26,
+      "end": 149.92,
+      "word": "然後",
+      "probability": 0.68637
+    },
+    {
+      "start": 149.92,
+      "end": 150.12,
+      "word": "再",
+      "probability": 0.70692
+    },
+    {
+      "start": 150.12,
+      "end": 150.3,
+      "word": "加",
+      "probability": 0.98326
+    },
+    {
+      "start": 150.3,
+      "end": 150.72,
+      "word": "上",
+      "probability": 0.99954
+    },
+    {
+      "start": 150.72,
+      "end": 151.16,
+      "word": "符",
+      "probability": 0.50576
+    },
+    {
+      "start": 151.16,
+      "end": 151.28,
+      "word": "合",
+      "probability": 0.99809
+    },
+    {
+      "start": 151.28,
+      "end": 151.46,
+      "word": "我",
+      "probability": 0.94527
+    },
+    {
+      "start": 151.46,
+      "end": 151.76,
+      "word": "時間",
+      "probability": 0.95815
+    },
+    {
+      "start": 151.76,
+      "end": 151.96,
+      "word": "的",
+      "probability": 0.64303
+    },
+    {
+      "start": 151.96,
+      "end": 152.2,
+      "word": "部分",
+      "probability": 0.98266
+    },
+    {
+      "start": 152.2,
+      "end": 152.52,
+      "word": "下去",
+      "probability": 0.90863
+    },
+    {
+      "start": 152.52,
+      "end": 152.76,
+      "word": "延",
+      "probability": 0.83527
+    },
+    {
+      "start": 152.76,
+      "end": 152.94,
+      "word": "伸",
+      "probability": 0.90692
+    },
+    {
+      "start": 152.94,
+      "end": 153.16,
+      "word": "做",
+      "probability": 0.59372
+    },
+    {
+      "start": 153.16,
+      "end": 153.44,
+      "word": "尋",
+      "probability": 0.91626
+    },
+    {
+      "start": 153.44,
+      "end": 153.64,
+      "word": "找",
+      "probability": 0.99936
+    },
+    {
+      "start": 153.64,
+      "end": 153.84,
+      "word": "我的",
+      "probability": 0.81511
+    },
+    {
+      "start": 153.84,
+      "end": 154.22,
+      "word": "工作",
+      "probability": 0.99334
+    },
+    {
+      "start": 154.22,
+      "end": 154.82,
+      "word": "部分",
+      "probability": 0.43917
+    },
+    {
+      "start": 154.82,
+      "end": 155.34,
+      "word": "在",
+      "probability": 0.96295
+    },
+    {
+      "start": 157.01,
+      "end": 157.23,
+      "word": "拍",
+      "probability": 0.99789
+    },
+    {
+      "start": 157.23,
+      "end": 157.39,
+      "word": "攝",
+      "probability": 0.99073
+    },
+    {
+      "start": 157.39,
+      "end": 157.61,
+      "word": "中",
+      "probability": 0.92283
+    },
+    {
+      "start": 157.61,
+      "end": 157.93,
+      "word": "我的",
+      "probability": 0.96946
+    },
+    {
+      "start": 157.93,
+      "end": 158.11,
+      "word": "感",
+      "probability": 0.80821
+    },
+    {
+      "start": 158.11,
+      "end": 158.31,
+      "word": "性",
+      "probability": 0.61762
+    },
+    {
+      "start": 158.31,
+      "end": 158.57,
+      "word": "是",
+      "probability": 0.99454
+    },
+    {
+      "start": 158.57,
+      "end": 158.97,
+      "word": "非常",
+      "probability": 0.99062
+    },
+    {
+      "start": 158.97,
+      "end": 159.25,
+      "word": "充",
+      "probability": 0.78678
+    },
+    {
+      "start": 159.25,
+      "end": 159.41,
+      "word": "沛",
+      "probability": 0.71845
+    },
+    {
+      "start": 159.41,
+      "end": 159.75,
+      "word": "的",
+      "probability": 0.99525
+    },
+    {
+      "start": 159.75,
+      "end": 160.25,
+      "word": "在",
+      "probability": 0.95383
+    },
+    {
+      "start": 160.25,
+      "end": 160.43,
+      "word": "專",
+      "probability": 0.98332
+    },
+    {
+      "start": 160.43,
+      "end": 160.53,
+      "word": "業",
+      "probability": 0.18528
+    },
+    {
+      "start": 160.53,
+      "end": 160.67,
+      "word": "管",
+      "probability": 0.39453
+    },
+    {
+      "start": 160.67,
+      "end": 160.83,
+      "word": "理",
+      "probability": 0.99976
+    },
+    {
+      "start": 160.83,
+      "end": 160.99,
+      "word": "中",
+      "probability": 0.9949
+    },
+    {
+      "start": 160.99,
+      "end": 161.27,
+      "word": "我的",
+      "probability": 0.99289
+    },
+    {
+      "start": 161.27,
+      "end": 161.43,
+      "word": "理",
+      "probability": 0.92545
+    },
+    {
+      "start": 161.43,
+      "end": 161.63,
+      "word": "性",
+      "probability": 0.99675
+    },
+    {
+      "start": 161.63,
+      "end": 161.85,
+      "word": "是",
+      "probability": 0.9939
+    },
+    {
+      "start": 161.85,
+      "end": 162.19,
+      "word": "非常",
+      "probability": 0.99252
+    },
+    {
+      "start": 162.19,
+      "end": 162.41,
+      "word": "穩",
+      "probability": 0.98712
+    },
+    {
+      "start": 162.41,
+      "end": 162.59,
+      "word": "定",
+      "probability": 0.99975
+    },
+    {
+      "start": 162.59,
+      "end": 162.87,
+      "word": "的",
+      "probability": 0.99944
+    },
+    {
+      "start": 162.87,
+      "end": 163.33,
+      "word": "我",
+      "probability": 0.66608
+    },
+    {
+      "start": 163.33,
+      "end": 163.47,
+      "word": "現在",
+      "probability": 0.46285
+    },
+    {
+      "start": 163.47,
+      "end": 163.87,
+      "word": "在",
+      "probability": 0.911
+    },
+    {
+      "start": 163.87,
+      "end": 164.23,
+      "word": "感謝",
+      "probability": 0.8498
+    },
+    {
+      "start": 164.23,
+      "end": 164.49,
+      "word": "於",
+      "probability": 0.54183
+    },
+    {
+      "start": 164.49,
+      "end": 164.65,
+      "word": "理",
+      "probability": 0.99557
+    },
+    {
+      "start": 164.65,
+      "end": 164.85,
+      "word": "性",
+      "probability": 0.99858
+    },
+    {
+      "start": 164.85,
+      "end": 165.09,
+      "word": "及",
+      "probability": 0.85826
+    },
+    {
+      "start": 165.09,
+      "end": 165.27,
+      "word": "於",
+      "probability": 0.38528
+    },
+    {
+      "start": 165.27,
+      "end": 165.39,
+      "word": "醫",
+      "probability": 0.74477
+    },
+    {
+      "start": 165.39,
+      "end": 165.47,
+      "word": "生",
+      "probability": 0.99841
+    },
+    {
+      "start": 165.47,
+      "end": 165.97,
+      "word": "的時候",
+      "probability": 0.95948
+    },
+    {
+      "start": 165.97,
+      "end": 166.31,
+      "word": "在",
+      "probability": 0.93547
+    },
+    {
+      "start": 166.31,
+      "end": 166.53,
+      "word": "面",
+      "probability": 0.75804
+    },
+    {
+      "start": 166.53,
+      "end": 166.71,
+      "word": "對",
+      "probability": 0.99716
+    },
+    {
+      "start": 166.71,
+      "end": 166.99,
+      "word": "不同",
+      "probability": 0.99868
+    },
+    {
+      "start": 166.99,
+      "end": 167.25,
+      "word": "的",
+      "probability": 0.9831
+    },
+    {
+      "start": 167.25,
+      "end": 167.45,
+      "word": "拍",
+      "probability": 0.98801
+    },
+    {
+      "start": 167.45,
+      "end": 167.59,
+      "word": "攝",
+      "probability": 0.99654
+    },
+    {
+      "start": 167.59,
+      "end": 167.91,
+      "word": "情況",
+      "probability": 0.9622
+    },
+    {
+      "start": 167.91,
+      "end": 168.27,
+      "word": "下",
+      "probability": 0.9994
+    },
+    {
+      "start": 168.27,
+      "end": 168.57,
+      "word": "能",
+      "probability": 0.98276
+    },
+    {
+      "start": 168.57,
+      "end": 168.75,
+      "word": "夠",
+      "probability": 0.99041
+    },
+    {
+      "start": 168.75,
+      "end": 168.95,
+      "word": "有",
+      "probability": 0.98998
+    },
+    {
+      "start": 168.95,
+      "end": 169.17,
+      "word": "更",
+      "probability": 0.99534
+    },
+    {
+      "start": 169.17,
+      "end": 169.37,
+      "word": "多",
+      "probability": 0.99964
+    },
+    {
+      "start": 169.37,
+      "end": 169.55,
+      "word": "的",
+      "probability": 0.97924
+    },
+    {
+      "start": 169.55,
+      "end": 169.65,
+      "word": "應",
+      "probability": 0.96285
+    },
+    {
+      "start": 169.65,
+      "end": 169.79,
+      "word": "對",
+      "probability": 0.97737
+    },
+    {
+      "start": 169.79,
+      "end": 170.01,
+      "word": "方",
+      "probability": 0.99734
+    },
+    {
+      "start": 170.01,
+      "end": 170.29,
+      "word": "式",
+      "probability": 0.99838
+    },
+    {
+      "start": 170.29,
+      "end": 170.71,
+      "word": "謝謝",
+      "probability": 0.93972
+    },
+    {
+      "start": 170.71,
+      "end": 170.89,
+      "word": "大家",
+      "probability": 0.36035
+    },
+    {
+      "start": 170.89,
+      "end": 171.19,
+      "word": "這邊",
+      "probability": 0.91967
+    },
+    {
+      "start": 171.19,
+      "end": 171.33,
+      "word": "的",
+      "probability": 0.98199
+    },
+    {
+      "start": 171.33,
+      "end": 171.55,
+      "word": "你們",
+      "probability": 0.9843
+    },
+    {
+      "start": 171.55,
+      "end": 172.03,
+      "word": "我是",
+      "probability": 0.82517
+    },
+    {
+      "start": 172.03,
+      "end": 172.21,
+      "word": "B",
+      "probability": 0.67568
+    },
+    {
+      "start": 172.21,
+      "end": 172.35,
+      "word": "oni",
+      "probability": 0.34894
+    },
+    {
+      "start": 172.35,
+      "end": 172.69,
+      "word": "來",
+      "probability": 0.57978
+    },
+    {
+      "start": 172.69,
+      "end": 172.93,
+      "word": "文",
+      "probability": 0.46169
+    },
+    {
+      "start": 172.93,
+      "end": 173.11,
+      "word": "快",
+      "probability": 0.10328
+    },
+    {
+      "start": 173.11,
+      "end": 173.83,
+      "word": "這",
+      "probability": 0.27717
+    },
+    {
+      "start": 173.83,
+      "end": 173.89,
+      "word": "就是",
+      "probability": 0.14896
+    },
+    {
+      "start": 173.89,
+      "end": 174.03,
+      "word": "我的",
+      "probability": 0.96555
+    },
+    {
+      "start": 174.03,
+      "end": 174.13,
+      "word": "這",
+      "probability": 0.57648
+    },
+    {
+      "start": 174.13,
+      "end": 174.19,
+      "word": "段",
+      "probability": 0.29103
+    },
+    {
+      "start": 174.19,
+      "end": 174.41,
+      "word": "話",
+      "probability": 0.92878
+    },
+    {
+      "start": 174.97,
+      "end": 175.15,
+      "word": "瞄",
+      "probability": 0.31411
+    },
+    {
+      "start": 175.15,
+      "end": 175.93,
+      "word": "雖",
+      "probability": 0.68856
+    },
+    {
+      "start": 175.93,
+      "end": 175.99,
+      "word": "然",
+      "probability": 0.99862
+    },
+    {
+      "start": 175.99,
+      "end": 176.11,
+      "word": "未",
+      "probability": 0.9755
+    },
+    {
+      "start": 176.11,
+      "end": 176.23,
+      "word": "來",
+      "probability": 0.98668
+    },
+    {
+      "start": 176.23,
+      "end": 176.37,
+      "word": "也",
+      "probability": 0.87491
+    },
+    {
+      "start": 176.37,
+      "end": 176.65,
+      "word": "機會",
+      "probability": 0.64412
+    },
+    {
+      "start": 176.65,
+      "end": 176.91,
+      "word": "可以",
+      "probability": 0.82117
+    },
+    {
+      "start": 176.91,
+      "end": 177.13,
+      "word": "和",
+      "probability": 0.41827
+    },
+    {
+      "start": 177.13,
+      "end": 177.45,
+      "word": "各位",
+      "probability": 0.99787
+    },
+    {
+      "start": 177.45,
+      "end": 177.71,
+      "word": "共",
+      "probability": 0.97768
+    },
+    {
+      "start": 177.71,
+      "end": 177.91,
+      "word": "同",
+      "probability": 0.99317
+    },
+    {
+      "start": 177.91,
+      "end": 178.15,
+      "word": "創",
+      "probability": 0.56416
+    },
+    {
+      "start": 178.15,
+      "end": 178.37,
+      "word": "作",
+      "probability": 0.97621
+    },
+    {
+      "start": 178.37,
+      "end": 178.93,
+      "word": "掰掰",
+      "probability": 0.30526
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.82,
+      "end": 1.76,
+      "text": "這一跳"
+    },
+    {
+      "start": 2.6,
+      "end": 4.36,
+      "text": "跳出我的說實圈"
+    },
+    {
+      "start": 5.56,
+      "end": 8.02,
+      "text": "跳出不反的兒子歲"
+    },
+    {
+      "start": 15.01,
+      "end": 17.45,
+      "text": "我想要認真的是即時攝影師"
+    },
+    {
+      "start": 18.67,
+      "end": 20.01,
+      "text": "你好 我是賴文輝"
+    },
+    {
+      "start": 20.01,
+      "end": 22.55,
+      "text": "目前就奪國立臺中科技大學"
+    },
+    {
+      "start": 22.55,
+      "end": 24.25,
+      "text": "上夜設計系二年級"
+    },
+    {
+      "start": 24.25,
+      "end": 27.21,
+      "text": "滿滿的經驗不前持續轉協中"
+    },
+    {
+      "start": 28.07,
+      "end": 31.13,
+      "text": "盡量和大家分享的兩個方向分別是"
+    },
+    {
+      "start": 31.13,
+      "end": 34.43,
+      "text": "我們拍攝過的故事還有工作經驗分享"
+    },
+    {
+      "start": 35.79,
+      "end": 38.47,
+      "text": "每一個人都是獨立的故事"
+    },
+    {
+      "start": 38.47,
+      "end": 41.37,
+      "text": "構圖和調色都決定著"
+    },
+    {
+      "start": 41.37,
+      "end": 43.81,
+      "text": "能不能將故事說的完整"
+    },
+    {
+      "start": 44.43,
+      "end": 45.03,
+      "text": "整切"
+    },
+    {
+      "start": 45.03,
+      "end": 48.71,
+      "text": "目前的這集工作是與家會館的行政客服"
+    },
+    {
+      "start": 48.71,
+      "end": 52.21,
+      "text": "主要的工作內容是介紹課程"
+    },
+    {
+      "start": 52.21,
+      "end": 54.27,
+      "text": "解決雖然的一年雜證"
+    },
+    {
+      "start": 54.27,
+      "end": 55.89,
+      "text": "以及處理課室"
+    },
+    {
+      "start": 56.97,
+      "end": 58.21,
+      "text": "下方的照片呢"
+    },
+    {
+      "start": 58.21,
+      "end": 61.31,
+      "text": "就是關於我們的與家會館的照片"
+    },
+    {
+      "start": 61.31,
+      "end": 63.19,
+      "text": "還有我處理特殊"
+    },
+    {
+      "start": 63.19,
+      "end": 64.69,
+      "text": "雖然給我的飛板"
+    },
+    {
+      "start": 65.85,
+      "end": 67.89,
+      "text": "之前我是馬路考團隊上癮的"
+    },
+    {
+      "start": 67.89,
+      "end": 68.77,
+      "text": "管理上癮師"
+    },
+    {
+      "start": 68.77,
+      "end": 70.27,
+      "text": "也是團隊的核心"
+    },
+    {
+      "start": 70.27,
+      "end": 71.81,
+      "text": "工作內容有"
+    },
+    {
+      "start": 71.81,
+      "end": 72.99,
+      "text": "秋圖"
+    },
+    {
+      "start": 73.55,
+      "end": 75.07,
+      "text": "像本篇牌"
+    },
+    {
+      "start": 75.07,
+      "end": 76.83,
+      "text": "廣告專案管理"
+    },
+    {
+      "start": 76.83,
+      "end": 79.11,
+      "text": "在廣告專案管理中"
+    },
+    {
+      "start": 79.11,
+      "end": 80.47,
+      "text": "比較著名的是"
+    },
+    {
+      "start": 80.47,
+      "end": 83.05,
+      "text": "把非特防滑鞋的40秒廣告"
+    },
+    {
+      "start": 83.05,
+      "end": 84.51,
+      "text": "以及王夏春老師"
+    },
+    {
+      "start": 84.51,
+      "end": 86.43,
+      "text": "協力的八方星期團隊"
+    },
+    {
+      "start": 86.43,
+      "end": 88.97,
+      "text": "另外還有社群玩案經營"
+    },
+    {
+      "start": 88.97,
+      "end": 90.51,
+      "text": "以及業務行銷"
+    },
+    {
+      "start": 91.67,
+      "end": 94.83,
+      "text": "如果有空的話也會建議引向簡潔的小案子"
+    },
+    {
+      "start": 94.83,
+      "end": 97.83,
+      "text": "日前有受邀到華泛大學的線上講座"
+    },
+    {
+      "start": 97.83,
+      "end": 101.39,
+      "text": "會同學解說用手機拍片用電腦剪片的概念"
+    },
+    {
+      "start": 105.72,
+      "end": 108.3,
+      "text": "我喜歡誰剛有原因是因為"
+    },
+    {
+      "start": 108.3,
+      "end": 111.58,
+      "text": "我認為固定的工作模式"
+    },
+    {
+      "start": 111.58,
+      "end": 114.1,
+      "text": "對我來說都是太私版"
+    },
+    {
+      "start": 114.1,
+      "end": 115.7,
+      "text": "太無趣的"
+    },
+    {
+      "start": 115.7,
+      "end": 118.34,
+      "text": "我喜歡誰樣的樣子"
+    },
+    {
+      "start": 118.34,
+      "end": 120.92,
+      "text": "它是每天有不同的考題"
+    },
+    {
+      "start": 120.92,
+      "end": 121.8,
+      "text": "不同的乃光"
+    },
+    {
+      "start": 121.8,
+      "end": 126.18,
+      "text": "那它的工作上面會比較吃起伏伏一點"
+    },
+    {
+      "start": 126.18,
+      "end": 129.4,
+      "text": "但是我覺得都來說它是具有挑戰性"
+    },
+    {
+      "start": 129.4,
+      "end": 131.34,
+      "text": "然後有貌生的感覺"
+    },
+    {
+      "start": 131.34,
+      "end": 133.54,
+      "text": "所以我非常喜歡洗澡的樣子"
+    },
+    {
+      "start": 133.54,
+      "end": 138.68,
+      "text": "因為它可以說就是去結束更多我想要了解"
+    },
+    {
+      "start": 138.68,
+      "end": 140.38,
+      "text": "然後我喜歡的事物"
+    },
+    {
+      "start": 140.38,
+      "end": 145.92,
+      "text": "那我找工作的一句的話就是以我洗澡的方向"
+    },
+    {
+      "start": 145.92,
+      "end": 149.26,
+      "text": "比如說攝影跟上雨的溝通的這兩塊"
+    },
+    {
+      "start": 149.26,
+      "end": 152.2,
+      "text": "然後再加上符合我時間的部分"
+    },
+    {
+      "start": 152.2,
+      "end": 154.82,
+      "text": "下去延伸做尋找我的工作部分"
+    },
+    {
+      "start": 154.82,
+      "end": 159.75,
+      "text": "在拍攝中我的感性是非常充沛的"
+    },
+    {
+      "start": 159.75,
+      "end": 162.87,
+      "text": "在專業管理中我的理性是非常穩定的"
+    },
+    {
+      "start": 162.87,
+      "end": 165.97,
+      "text": "我現在在感謝於理性及於醫生的時候"
+    },
+    {
+      "start": 165.97,
+      "end": 168.27,
+      "text": "在面對不同的拍攝情況下"
+    },
+    {
+      "start": 168.27,
+      "end": 170.29,
+      "text": "能夠有更多的應對方式"
+    },
+    {
+      "start": 170.29,
+      "end": 171.55,
+      "text": "謝謝大家這邊的你們"
+    },
+    {
+      "start": 171.55,
+      "end": 173.11,
+      "text": "我是Boni來文快"
+    },
+    {
+      "start": 173.11,
+      "end": 175.15,
+      "text": "這就是我的這段話 舉瞄"
+    },
+    {
+      "start": 175.15,
+      "end": 178.37,
+      "text": "雖然未來也機會可以和各位共同創作"
+    },
+    {
+      "start": 178.37,
+      "end": 178.93,
+      "text": "掰掰"
+    }
+  ],
+  "created_at": "2026-12-07T13:26:59.600169+08:00"
+}

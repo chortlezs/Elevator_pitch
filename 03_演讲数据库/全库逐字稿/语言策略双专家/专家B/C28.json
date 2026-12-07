@@ -1,0 +1,32 @@
+{
+  "id": "C28",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "附带评论",
+      "quote": "have some pretty serious ambition to be a baby penguin supervisor at SeaWorld when I grow up",
+      "occurrence": 0,
+      "reason": "成年求职者插入长大当企鹅主管玩笑。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Australia let's do this",
+      "occurrence": 0,
+      "reason": "呼告澳大利亚招聘受众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "let's do this",
+      "occurrence": 0,
+      "reason": "邀请共同行动。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

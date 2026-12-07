@@ -1,0 +1,37 @@
+{
+  "id": "C26",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "greetings future employer",
+      "occurrence": 0,
+      "reason": "直接称呼未来雇主。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "I've done so many programs from spots volunteering professional costs multimedia even a technical professional organization and many more",
+      "occurrence": 0,
+      "reason": "以多种活动说明参与项目范围，ASR错识较多。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "check out my portfolio and contact me through my email",
+      "occurrence": 0,
+      "reason": "邀请听众查看作品集并联系。",
+      "uncertain": false
+    }
+  ],
+  "notes": "项目、技能清单不全部视为阐释举例；年龄矛盾保留字幕。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

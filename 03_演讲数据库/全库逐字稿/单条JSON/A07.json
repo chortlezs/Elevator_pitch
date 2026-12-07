@@ -1,0 +1,139 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=j4_rMeR_l90",
+  "language": "en",
+  "segments": [
+    {
+      "start": 5.839,
+      "end": 10.08,
+      "text": "The landscape around the river changes"
+    },
+    {
+      "start": 7.6,
+      "end": 12.4,
+      "text": "quite a bit as you move downstream. It"
+    },
+    {
+      "start": 10.08,
+      "end": 14.48,
+      "text": "starts at high elevation up on Cedar"
+    },
+    {
+      "start": 12.4,
+      "end": 16.88,
+      "text": "Mountain, moves through Zion National"
+    },
+    {
+      "start": 14.48,
+      "end": 19.199,
+      "text": "Park and some smaller rural areas before"
+    },
+    {
+      "start": 16.88,
+      "end": 21.6,
+      "text": "it reaches St. George, which is much"
+    },
+    {
+      "start": 19.199,
+      "end": 24.08,
+      "text": "lower elevation and higher development"
+    },
+    {
+      "start": 21.6,
+      "end": 27.119,
+      "text": "compared to up at the top. I'm looking"
+    },
+    {
+      "start": 24.08,
+      "end": 29.599,
+      "text": "at bird activity along this gradient to"
+    },
+    {
+      "start": 27.119,
+      "end": 31.599,
+      "text": "see if there are changes in species"
+    },
+    {
+      "start": 29.599,
+      "end": 33.84,
+      "text": "composition and richness between"
+    },
+    {
+      "start": 31.599,
+      "end": 34.239,
+      "text": "upstream, midstream, and downstream"
+    },
+    {
+      "start": 33.84,
+      "end": 36.16,
+      "text": "sites."
+    },
+    {
+      "start": 34.239,
+      "end": 39.12,
+      "text": ">> I have five sites along the river from"
+    },
+    {
+      "start": 36.16,
+      "end": 41.76,
+      "text": "St. George to Springo. At each site, I"
+    },
+    {
+      "start": 39.12,
+      "end": 44.719,
+      "text": "conduct 10 minute surveys visually and"
+    },
+    {
+      "start": 41.76,
+      "end": 47.52,
+      "text": "by sound using the Merlin app. Then I"
+    },
+    {
+      "start": 44.719,
+      "end": 49.84,
+      "text": "use ArcGIS Pro to calculate landscape"
+    },
+    {
+      "start": 47.52,
+      "end": 52.239,
+      "text": "variables such as the area of developed"
+    },
+    {
+      "start": 49.84,
+      "end": 54.64,
+      "text": "land within a set distance around each"
+    },
+    {
+      "start": 52.239,
+      "end": 57.12,
+      "text": "site and see how that relates to bird"
+    },
+    {
+      "start": 54.64,
+      "end": 59.359,
+      "text": "activity. I expect there to be lower"
+    },
+    {
+      "start": 57.12,
+      "end": 62.879,
+      "text": "richness at developed sites and to see"
+    },
+    {
+      "start": 59.359,
+      "end": 62.879,
+      "text": "more urban adapted birds."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=j4_rMeR_l90",
+  "caption_type": "自动字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:03.543922+08:00",
+  "source_page": "https://www.youtube.com/watch?v=j4_rMeR_l90",
+  "video_metadata": {
+    "title": "Sandra Black",
+    "author": "Utah Tech University Research Office",
+    "lengthSeconds": "61",
+    "videoId": "j4_rMeR_l90"
+  }
+}

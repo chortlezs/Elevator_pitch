@@ -1,0 +1,63 @@
+{
+  "id": "C04",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "I'm hoping we can discuss about this in the future",
+      "occurrence": 0,
+      "reason": "we指演讲者与潜在雇主。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "common seismic Marine processing techniques such as Trace editing the bubbling zero phasing the ghosting surface related multiple attenuation and pre-stack time migration",
+      "occurrence": 0,
+      "reason": "具体技术阐释常用海洋地震处理方法。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "to your company",
+      "occurrence": 0,
+      "reason": "your指向雇主听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "thank you so much for watching this video",
+      "occurrence": 0,
+      "reason": "向当前观看者致谢。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "I hope to see you at the Houston geological society's student Expo",
+      "occurrence": 0,
+      "reason": "you邀请未来交流。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "I'm hoping we can discuss about this in the future",
+      "occurrence": 0,
+      "reason": "间接表达希望听众后续讨论，属于请求的边界形式。",
+      "uncertain": true
+    }
+  ],
+  "notes": "we can discuss表达希望而非明确指令，保守只标指称。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "增补指令：间接表达希望听众后续讨论，属于请求的边界形式。"
+    ],
+    "review_note": "重读全文；we can discuss为双方交流，补温和讨论邀请指令候选，团队采集we排除，保留技术举例。"
+  }
+}

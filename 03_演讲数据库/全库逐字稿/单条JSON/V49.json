@@ -1,0 +1,68 @@
+{
+  "status": "本地自动转写，待人工逐字校听",
+  "source": "公开可访问音轨 / faster-whisper small 本地转写 · https://www.youtube.com/watch?v=rwL-IhfpjJE",
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.34,
+      "end": 22.6,
+      "text": "My name is Khaled Mawkudu Bati, I'm a G-special engineer and a G-special Interpreter Programme."
+    },
+    {
+      "start": 22.6,
+      "end": 28.6,
+      "text": "For the last 19 hours, we have all been on a self-loathing journey that has caused several people to lose their lives,"
+    },
+    {
+      "start": 28.6,
+      "end": 32.6,
+      "text": "left many disadvantaged and others restricted."
+    },
+    {
+      "start": 32.6,
+      "end": 37.6,
+      "text": "The poor especially are the most vulnerable, including women and children."
+    },
+    {
+      "start": 37.6,
+      "end": 40.6,
+      "text": "Most of our children are frontline workers."
+    },
+    {
+      "start": 40.6,
+      "end": 47.6,
+      "text": "Microwave macronutrients are a great source of inluminescent bulletproof against the pandemic in this China times."
+    },
+    {
+      "start": 47.6,
+      "end": 53.6,
+      "text": "Greenbasket makes you stay home most with your fruits and vegetables to use safely,"
+    },
+    {
+      "start": 53.6,
+      "end": 60.6,
+      "text": "but by a hassle, without a hassle, and in order to time your nutritional at the quietest of your home."
+    },
+    {
+      "start": 60.6,
+      "end": 67.6,
+      "text": "At Greenbasket, we say, stay home, stay safe, and let us take the risk. Thank you."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=rwL-IhfpjJE",
+  "caption_type": "本地ASR",
+  "review_status": "未逐字校听；不得当作已校对字幕",
+  "timing": "模型句段时间（非词级；未经强制对齐）",
+  "retrieved_at": "2026-12-07T11:53:51.056331+08:00",
+  "video_metadata": {
+    "title": "Elevator Pitch Contest | Pandemic-Proof Innovations | Traza Geospatials | Caleb Mawuko",
+    "author": "Sight and Life",
+    "duration": 76,
+    "id": "rwL-IhfpjJE"
+  },
+  "transcription_scope": {
+    "start": 0,
+    "end": 75.6970625,
+    "description": "完整公开视频音轨"
+  }
+}

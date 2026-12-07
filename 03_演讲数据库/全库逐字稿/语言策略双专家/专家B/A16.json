@@ -1,0 +1,16 @@
+{
+  "id": "A16",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "a constructed wetland, a biofilter system using plants, soil, and microorganisms.",
+      "occurrence": 0,
+      "reason": "解释人工湿地为生物过滤系统。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

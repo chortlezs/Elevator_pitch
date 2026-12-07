@@ -1,0 +1,1348 @@
+{
+  "video_id": "V39",
+  "audio_sha256": "74e491015c206ee6cbed767f55dbfe25c928fdcb770e46d08165281f817398cf",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.08,
+      "end": 0.54,
+      "word": " Go",
+      "probability": 0.35286
+    },
+    {
+      "start": 0.54,
+      "end": 0.7,
+      "word": " ahead",
+      "probability": 0.98539
+    },
+    {
+      "start": 1.98,
+      "end": 2.5,
+      "word": " Hello,",
+      "probability": 0.13998
+    },
+    {
+      "start": 2.7,
+      "end": 2.78,
+      "word": " my",
+      "probability": 0.9879
+    },
+    {
+      "start": 2.78,
+      "end": 2.94,
+      "word": " name",
+      "probability": 0.99495
+    },
+    {
+      "start": 2.94,
+      "end": 3.08,
+      "word": " is",
+      "probability": 0.77877
+    },
+    {
+      "start": 3.08,
+      "end": 3.2,
+      "word": " Danish.",
+      "probability": 0.58171
+    },
+    {
+      "start": 3.88,
+      "end": 3.98,
+      "word": " I'm",
+      "probability": 0.95767
+    },
+    {
+      "start": 3.98,
+      "end": 4.14,
+      "word": " the",
+      "probability": 0.9961
+    },
+    {
+      "start": 4.14,
+      "end": 4.66,
+      "word": " founder",
+      "probability": 0.98476
+    },
+    {
+      "start": 4.66,
+      "end": 5.12,
+      "word": " of",
+      "probability": 0.99877
+    },
+    {
+      "start": 5.12,
+      "end": 5.42,
+      "word": " Sigma",
+      "probability": 0.87099
+    },
+    {
+      "start": 5.42,
+      "end": 5.82,
+      "word": " classes",
+      "probability": 0.53755
+    },
+    {
+      "start": 5.82,
+      "end": 6.4,
+      "word": " and",
+      "probability": 0.7165
+    },
+    {
+      "start": 7.48,
+      "end": 8.0,
+      "word": " the",
+      "probability": 0.61248
+    },
+    {
+      "start": 8.0,
+      "end": 8.28,
+      "word": " problem",
+      "probability": 0.99414
+    },
+    {
+      "start": 8.28,
+      "end": 8.6,
+      "word": " I'm",
+      "probability": 0.92796
+    },
+    {
+      "start": 8.6,
+      "end": 9.0,
+      "word": " solving",
+      "probability": 0.99639
+    },
+    {
+      "start": 9.0,
+      "end": 9.52,
+      "word": " is",
+      "probability": 0.9521
+    },
+    {
+      "start": 10.1,
+      "end": 10.62,
+      "word": " Like",
+      "probability": 0.15543
+    },
+    {
+      "start": 10.62,
+      "end": 11.06,
+      "word": " my",
+      "probability": 0.98104
+    },
+    {
+      "start": 11.06,
+      "end": 11.4,
+      "word": " personal",
+      "probability": 0.97155
+    },
+    {
+      "start": 11.4,
+      "end": 11.74,
+      "word": " unique",
+      "probability": 0.23479
+    },
+    {
+      "start": 11.74,
+      "end": 12.32,
+      "word": " experience.",
+      "probability": 0.99165
+    },
+    {
+      "start": 12.66,
+      "end": 12.8,
+      "word": " So",
+      "probability": 0.94408
+    },
+    {
+      "start": 12.8,
+      "end": 13.02,
+      "word": " my",
+      "probability": 0.97333
+    },
+    {
+      "start": 13.02,
+      "end": 13.32,
+      "word": " professor",
+      "probability": 0.9385
+    },
+    {
+      "start": 13.32,
+      "end": 13.64,
+      "word": " gave",
+      "probability": 0.98658
+    },
+    {
+      "start": 13.64,
+      "end": 13.82,
+      "word": " me",
+      "probability": 0.99901
+    },
+    {
+      "start": 13.82,
+      "end": 13.88,
+      "word": " a",
+      "probability": 0.99498
+    },
+    {
+      "start": 13.88,
+      "end": 14.18,
+      "word": " dissolution",
+      "probability": 0.78265
+    },
+    {
+      "start": 14.18,
+      "end": 14.62,
+      "word": " test",
+      "probability": 0.96205
+    },
+    {
+      "start": 14.62,
+      "end": 15.3,
+      "word": " He",
+      "probability": 0.56786
+    },
+    {
+      "start": 15.3,
+      "end": 15.5,
+      "word": " only",
+      "probability": 0.99796
+    },
+    {
+      "start": 15.5,
+      "end": 15.9,
+      "word": " provided",
+      "probability": 0.99521
+    },
+    {
+      "start": 15.9,
+      "end": 16.36,
+      "word": " me",
+      "probability": 0.9496
+    },
+    {
+      "start": 16.36,
+      "end": 16.7,
+      "word": " like",
+      "probability": 0.89557
+    },
+    {
+      "start": 16.7,
+      "end": 16.84,
+      "word": " a",
+      "probability": 0.86163
+    },
+    {
+      "start": 16.84,
+      "end": 17.04,
+      "word": " PDF.",
+      "probability": 0.7945
+    },
+    {
+      "start": 17.44,
+      "end": 17.56,
+      "word": " So",
+      "probability": 0.99636
+    },
+    {
+      "start": 17.56,
+      "end": 17.8,
+      "word": " I",
+      "probability": 0.7826
+    },
+    {
+      "start": 17.8,
+      "end": 18.08,
+      "word": " went",
+      "probability": 0.97052
+    },
+    {
+      "start": 18.08,
+      "end": 18.9,
+      "word": " to",
+      "probability": 0.94826
+    },
+    {
+      "start": 18.9,
+      "end": 19.08,
+      "word": " light",
+      "probability": 0.2821
+    },
+    {
+      "start": 19.08,
+      "end": 19.28,
+      "word": " chat",
+      "probability": 0.42294
+    },
+    {
+      "start": 19.28,
+      "end": 19.5,
+      "word": " to",
+      "probability": 0.09584
+    },
+    {
+      "start": 19.5,
+      "end": 19.66,
+      "word": " PD",
+      "probability": 0.55041
+    },
+    {
+      "start": 19.66,
+      "end": 20.0,
+      "word": " He",
+      "probability": 0.41812
+    },
+    {
+      "start": 20.0,
+      "end": 20.16,
+      "word": " gave",
+      "probability": 0.98978
+    },
+    {
+      "start": 20.16,
+      "end": 20.32,
+      "word": " me",
+      "probability": 0.99103
+    },
+    {
+      "start": 20.32,
+      "end": 20.44,
+      "word": " the",
+      "probability": 0.85623
+    },
+    {
+      "start": 20.44,
+      "end": 20.7,
+      "word": " summary",
+      "probability": 0.9887
+    },
+    {
+      "start": 20.7,
+      "end": 20.98,
+      "word": " for",
+      "probability": 0.85415
+    },
+    {
+      "start": 20.98,
+      "end": 21.18,
+      "word": " it.",
+      "probability": 0.47915
+    },
+    {
+      "start": 21.42,
+      "end": 21.74,
+      "word": " I",
+      "probability": 0.92303
+    },
+    {
+      "start": 21.74,
+      "end": 21.9,
+      "word": " was",
+      "probability": 0.97293
+    },
+    {
+      "start": 21.9,
+      "end": 22.16,
+      "word": " happy",
+      "probability": 0.92703
+    },
+    {
+      "start": 22.16,
+      "end": 22.46,
+      "word": " with",
+      "probability": 0.99755
+    },
+    {
+      "start": 22.46,
+      "end": 22.72,
+      "word": " summary.",
+      "probability": 0.92607
+    },
+    {
+      "start": 23.06,
+      "end": 23.26,
+      "word": " wanted",
+      "probability": 0.987
+    },
+    {
+      "start": 23.26,
+      "end": 23.52,
+      "word": " something",
+      "probability": 0.99896
+    },
+    {
+      "start": 23.52,
+      "end": 23.84,
+      "word": " more",
+      "probability": 0.91605
+    },
+    {
+      "start": 23.84,
+      "end": 24.14,
+      "word": " visual",
+      "probability": 0.79315
+    },
+    {
+      "start": 24.14,
+      "end": 24.4,
+      "word": " out",
+      "probability": 0.79513
+    },
+    {
+      "start": 24.4,
+      "end": 24.52,
+      "word": " of",
+      "probability": 0.95104
+    },
+    {
+      "start": 24.52,
+      "end": 24.76,
+      "word": " it",
+      "probability": 0.87377
+    },
+    {
+      "start": 24.76,
+      "end": 25.26,
+      "word": " So",
+      "probability": 0.6888
+    },
+    {
+      "start": 25.26,
+      "end": 25.36,
+      "word": " I",
+      "probability": 0.78921
+    },
+    {
+      "start": 25.36,
+      "end": 25.56,
+      "word": " asked",
+      "probability": 0.9834
+    },
+    {
+      "start": 25.56,
+      "end": 25.7,
+      "word": " him",
+      "probability": 0.97998
+    },
+    {
+      "start": 25.7,
+      "end": 25.84,
+      "word": " for",
+      "probability": 0.99936
+    },
+    {
+      "start": 25.84,
+      "end": 25.92,
+      "word": " a",
+      "probability": 0.94703
+    },
+    {
+      "start": 25.92,
+      "end": 26.16,
+      "word": " video",
+      "probability": 0.99285
+    },
+    {
+      "start": 26.16,
+      "end": 26.46,
+      "word": " links.",
+      "probability": 0.51941
+    },
+    {
+      "start": 26.76,
+      "end": 26.78,
+      "word": " He",
+      "probability": 0.97616
+    },
+    {
+      "start": 26.78,
+      "end": 26.98,
+      "word": " provided",
+      "probability": 0.99661
+    },
+    {
+      "start": 26.98,
+      "end": 27.4,
+      "word": " me",
+      "probability": 0.9811
+    },
+    {
+      "start": 27.4,
+      "end": 27.52,
+      "word": " a",
+      "probability": 0.75325
+    },
+    {
+      "start": 27.52,
+      "end": 27.68,
+      "word": " YouTube",
+      "probability": 0.67004
+    },
+    {
+      "start": 27.68,
+      "end": 28.06,
+      "word": " video,",
+      "probability": 0.99101
+    },
+    {
+      "start": 28.34,
+      "end": 28.4,
+      "word": " but",
+      "probability": 0.99883
+    },
+    {
+      "start": 28.4,
+      "end": 28.54,
+      "word": " that",
+      "probability": 0.89135
+    },
+    {
+      "start": 28.54,
+      "end": 28.7,
+      "word": " was",
+      "probability": 0.99722
+    },
+    {
+      "start": 28.7,
+      "end": 28.94,
+      "word": " 10",
+      "probability": 0.78468
+    },
+    {
+      "start": 28.94,
+      "end": 29.18,
+      "word": " years",
+      "probability": 0.99806
+    },
+    {
+      "start": 29.18,
+      "end": 29.58,
+      "word": " old",
+      "probability": 0.99772
+    },
+    {
+      "start": 30.08,
+      "end": 30.38,
+      "word": " and",
+      "probability": 0.5259
+    },
+    {
+      "start": 30.38,
+      "end": 30.5,
+      "word": " the",
+      "probability": 0.95948
+    },
+    {
+      "start": 30.5,
+      "end": 30.82,
+      "word": " professor",
+      "probability": 0.93103
+    },
+    {
+      "start": 30.82,
+      "end": 31.18,
+      "word": " was",
+      "probability": 0.98584
+    },
+    {
+      "start": 31.18,
+      "end": 31.48,
+      "word": " speaking",
+      "probability": 0.98854
+    },
+    {
+      "start": 31.48,
+      "end": 31.74,
+      "word": " in",
+      "probability": 0.97328
+    },
+    {
+      "start": 31.74,
+      "end": 31.98,
+      "word": " some",
+      "probability": 0.99371
+    },
+    {
+      "start": 31.98,
+      "end": 32.24,
+      "word": " Czech",
+      "probability": 0.9931
+    },
+    {
+      "start": 32.24,
+      "end": 32.64,
+      "word": " Republic",
+      "probability": 0.98437
+    },
+    {
+      "start": 32.64,
+      "end": 33.04,
+      "word": " language,",
+      "probability": 0.99219
+    },
+    {
+      "start": 33.88,
+      "end": 34.02,
+      "word": " so",
+      "probability": 0.94624
+    },
+    {
+      "start": 34.02,
+      "end": 34.12,
+      "word": " I",
+      "probability": 0.95605
+    },
+    {
+      "start": 34.12,
+      "end": 34.28,
+      "word": " was",
+      "probability": 0.99642
+    },
+    {
+      "start": 34.28,
+      "end": 34.48,
+      "word": " like,",
+      "probability": 0.94719
+    },
+    {
+      "start": 34.68,
+      "end": 34.72,
+      "word": " this",
+      "probability": 0.26212
+    },
+    {
+      "start": 34.72,
+      "end": 34.9,
+      "word": " not",
+      "probability": 0.99401
+    },
+    {
+      "start": 34.9,
+      "end": 35.0,
+      "word": " going",
+      "probability": 0.65224
+    },
+    {
+      "start": 35.0,
+      "end": 35.08,
+      "word": " to",
+      "probability": 0.99853
+    },
+    {
+      "start": 35.08,
+      "end": 35.3,
+      "word": " work,",
+      "probability": 0.99718
+    },
+    {
+      "start": 35.52,
+      "end": 35.74,
+      "word": " so",
+      "probability": 0.88488
+    },
+    {
+      "start": 35.74,
+      "end": 36.36,
+      "word": " I",
+      "probability": 0.8848
+    },
+    {
+      "start": 36.36,
+      "end": 36.48,
+      "word": " was",
+      "probability": 0.99782
+    },
+    {
+      "start": 36.48,
+      "end": 36.68,
+      "word": " like,",
+      "probability": 0.996
+    },
+    {
+      "start": 37.0,
+      "end": 37.12,
+      "word": " why",
+      "probability": 0.79591
+    },
+    {
+      "start": 37.12,
+      "end": 37.3,
+      "word": " does",
+      "probability": 0.76579
+    },
+    {
+      "start": 37.3,
+      "end": 37.46,
+      "word": " no",
+      "probability": 0.81192
+    },
+    {
+      "start": 37.46,
+      "end": 37.64,
+      "word": " AI",
+      "probability": 0.97858
+    },
+    {
+      "start": 37.64,
+      "end": 37.96,
+      "word": " for",
+      "probability": 0.95284
+    },
+    {
+      "start": 37.96,
+      "end": 38.14,
+      "word": " it?",
+      "probability": 0.99371
+    },
+    {
+      "start": 38.64,
+      "end": 39.1,
+      "word": " So",
+      "probability": 0.82355
+    },
+    {
+      "start": 39.1,
+      "end": 39.76,
+      "word": " we",
+      "probability": 0.68024
+    },
+    {
+      "start": 39.76,
+      "end": 39.82,
+      "word": " are",
+      "probability": 0.87975
+    },
+    {
+      "start": 39.82,
+      "end": 40.02,
+      "word": " building",
+      "probability": 0.99582
+    },
+    {
+      "start": 40.02,
+      "end": 40.2,
+      "word": " a",
+      "probability": 0.9754
+    },
+    {
+      "start": 40.2,
+      "end": 40.58,
+      "word": " platform",
+      "probability": 0.9975
+    },
+    {
+      "start": 40.58,
+      "end": 40.96,
+      "word": " where",
+      "probability": 0.90865
+    },
+    {
+      "start": 40.96,
+      "end": 41.06,
+      "word": " you",
+      "probability": 0.99161
+    },
+    {
+      "start": 41.06,
+      "end": 41.18,
+      "word": " can",
+      "probability": 0.99684
+    },
+    {
+      "start": 41.18,
+      "end": 41.48,
+      "word": " click",
+      "probability": 0.99178
+    },
+    {
+      "start": 41.48,
+      "end": 41.98,
+      "word": " pictures",
+      "probability": 0.9846
+    },
+    {
+      "start": 41.98,
+      "end": 42.4,
+      "word": " of",
+      "probability": 0.94601
+    },
+    {
+      "start": 42.4,
+      "end": 42.84,
+      "word": " anything",
+      "probability": 0.98793
+    },
+    {
+      "start": 42.84,
+      "end": 43.2,
+      "word": " which",
+      "probability": 0.90992
+    },
+    {
+      "start": 43.2,
+      "end": 43.34,
+      "word": " is",
+      "probability": 0.9936
+    },
+    {
+      "start": 43.34,
+      "end": 43.62,
+      "word": " around",
+      "probability": 0.98931
+    },
+    {
+      "start": 43.62,
+      "end": 44.16,
+      "word": " you,",
+      "probability": 0.99788
+    },
+    {
+      "start": 44.72,
+      "end": 45.08,
+      "word": " and",
+      "probability": 0.90122
+    },
+    {
+      "start": 45.08,
+      "end": 45.7,
+      "word": " like,",
+      "probability": 0.7393
+    },
+    {
+      "start": 46.14,
+      "end": 46.4,
+      "word": " it",
+      "probability": 0.985
+    },
+    {
+      "start": 46.4,
+      "end": 46.56,
+      "word": " will",
+      "probability": 0.99206
+    },
+    {
+      "start": 46.56,
+      "end": 46.9,
+      "word": " tell",
+      "probability": 0.99678
+    },
+    {
+      "start": 46.9,
+      "end": 47.12,
+      "word": " you",
+      "probability": 0.99758
+    },
+    {
+      "start": 47.12,
+      "end": 47.36,
+      "word": " what",
+      "probability": 0.98284
+    },
+    {
+      "start": 47.36,
+      "end": 47.54,
+      "word": " the",
+      "probability": 0.97244
+    },
+    {
+      "start": 47.54,
+      "end": 47.7,
+      "word": " thing",
+      "probability": 0.99323
+    },
+    {
+      "start": 47.7,
+      "end": 47.92,
+      "word": " is,",
+      "probability": 0.99933
+    },
+    {
+      "start": 48.52,
+      "end": 48.92,
+      "word": " how",
+      "probability": 0.99509
+    },
+    {
+      "start": 48.92,
+      "end": 49.1,
+      "word": " you",
+      "probability": 0.98998
+    },
+    {
+      "start": 49.1,
+      "end": 49.22,
+      "word": " can",
+      "probability": 0.99707
+    },
+    {
+      "start": 49.22,
+      "end": 49.42,
+      "word": " make",
+      "probability": 0.9986
+    },
+    {
+      "start": 49.42,
+      "end": 49.62,
+      "word": " that",
+      "probability": 0.88435
+    },
+    {
+      "start": 49.62,
+      "end": 49.86,
+      "word": " thing",
+      "probability": 0.87131
+    },
+    {
+      "start": 49.86,
+      "end": 50.12,
+      "word": " from",
+      "probability": 0.7513
+    },
+    {
+      "start": 50.12,
+      "end": 50.42,
+      "word": " scratch,",
+      "probability": 0.99868
+    },
+    {
+      "start": 50.42,
+      "end": 51.38,
+      "word": " and",
+      "probability": 0.25053
+    },
+    {
+      "start": 51.38,
+      "end": 51.48,
+      "word": " if",
+      "probability": 0.84832
+    },
+    {
+      "start": 51.48,
+      "end": 51.64,
+      "word": " this",
+      "probability": 0.98426
+    },
+    {
+      "start": 51.64,
+      "end": 51.9,
+      "word": " thing",
+      "probability": 0.98677
+    },
+    {
+      "start": 51.9,
+      "end": 52.06,
+      "word": " is",
+      "probability": 0.97677
+    },
+    {
+      "start": 52.06,
+      "end": 52.2,
+      "word": " not",
+      "probability": 0.98614
+    },
+    {
+      "start": 52.2,
+      "end": 52.6,
+      "word": " working",
+      "probability": 0.99487
+    },
+    {
+      "start": 52.6,
+      "end": 52.86,
+      "word": " how",
+      "probability": 0.53167
+    },
+    {
+      "start": 52.86,
+      "end": 53.0,
+      "word": " you",
+      "probability": 0.92182
+    },
+    {
+      "start": 53.0,
+      "end": 53.1,
+      "word": " can",
+      "probability": 0.99351
+    },
+    {
+      "start": 53.1,
+      "end": 53.36,
+      "word": " fix",
+      "probability": 0.99881
+    },
+    {
+      "start": 53.36,
+      "end": 53.56,
+      "word": " it",
+      "probability": 0.99446
+    },
+    {
+      "start": 53.56,
+      "end": 54.4,
+      "word": " and",
+      "probability": 0.50933
+    },
+    {
+      "start": 54.4,
+      "end": 54.56,
+      "word": " that",
+      "probability": 0.89699
+    },
+    {
+      "start": 54.56,
+      "end": 54.8,
+      "word": " too",
+      "probability": 0.77936
+    },
+    {
+      "start": 54.8,
+      "end": 55.16,
+      "word": " visually",
+      "probability": 0.99725
+    },
+    {
+      "start": 55.16,
+      "end": 55.88,
+      "word": " and",
+      "probability": 0.8011
+    },
+    {
+      "start": 55.88,
+      "end": 56.2,
+      "word": " that's",
+      "probability": 0.89546
+    },
+    {
+      "start": 56.2,
+      "end": 56.52,
+      "word": " what",
+      "probability": 0.4756
+    },
+    {
+      "start": 56.52,
+      "end": 56.62,
+      "word": " I",
+      "probability": 0.91698
+    },
+    {
+      "start": 56.62,
+      "end": 56.86,
+      "word": " believe",
+      "probability": 0.9945
+    },
+    {
+      "start": 56.86,
+      "end": 57.1,
+      "word": " is",
+      "probability": 0.97736
+    },
+    {
+      "start": 57.1,
+      "end": 57.38,
+      "word": " the",
+      "probability": 0.967
+    },
+    {
+      "start": 57.38,
+      "end": 57.78,
+      "word": " future",
+      "probability": 0.99487
+    },
+    {
+      "start": 57.78,
+      "end": 58.06,
+      "word": " of",
+      "probability": 0.98776
+    },
+    {
+      "start": 58.06,
+      "end": 58.5,
+      "word": " education",
+      "probability": 0.99282
+    },
+    {
+      "start": 58.5,
+      "end": 59.82,
+      "word": " and",
+      "probability": 0.57817
+    },
+    {
+      "start": 59.82,
+      "end": 59.98,
+      "word": " we're",
+      "probability": 0.62494
+    },
+    {
+      "start": 59.98,
+      "end": 60.28,
+      "word": " entering",
+      "probability": 0.99855
+    },
+    {
+      "start": 60.28,
+      "end": 60.56,
+      "word": " this",
+      "probability": 0.99634
+    },
+    {
+      "start": 60.56,
+      "end": 61.06,
+      "word": " market",
+      "probability": 0.99735
+    },
+    {
+      "start": 61.06,
+      "end": 61.44,
+      "word": " through",
+      "probability": 0.78673
+    },
+    {
+      "start": 61.44,
+      "end": 61.8,
+      "word": " affordable",
+      "probability": 0.97353
+    },
+    {
+      "start": 61.8,
+      "end": 62.34,
+      "word": " tuition",
+      "probability": 0.99623
+    },
+    {
+      "start": 62.34,
+      "end": 63.04,
+      "word": " so",
+      "probability": 0.90196
+    },
+    {
+      "start": 63.04,
+      "end": 63.16,
+      "word": " we",
+      "probability": 0.90468
+    },
+    {
+      "start": 63.16,
+      "end": 63.3,
+      "word": " can",
+      "probability": 0.99888
+    },
+    {
+      "start": 63.3,
+      "end": 63.64,
+      "word": " build",
+      "probability": 0.99633
+    },
+    {
+      "start": 63.64,
+      "end": 63.96,
+      "word": " trust",
+      "probability": 0.73247
+    },
+    {
+      "start": 63.96,
+      "end": 64.44,
+      "word": " and",
+      "probability": 0.95017
+    },
+    {
+      "start": 64.44,
+      "end": 64.58,
+      "word": " the",
+      "probability": 0.57585
+    },
+    {
+      "start": 64.58,
+      "end": 64.76,
+      "word": " ground",
+      "probability": 0.95808
+    },
+    {
+      "start": 64.76,
+      "end": 65.2,
+      "word": " network",
+      "probability": 0.98873
+    },
+    {
+      "start": 65.2,
+      "end": 65.56,
+      "word": " of",
+      "probability": 0.99232
+    },
+    {
+      "start": 65.56,
+      "end": 65.82,
+      "word": " paying",
+      "probability": 0.99131
+    },
+    {
+      "start": 65.82,
+      "end": 66.44,
+      "word": " students",
+      "probability": 0.99675
+    },
+    {
+      "start": 66.44,
+      "end": 67.88,
+      "word": " and",
+      "probability": 0.92292
+    },
+    {
+      "start": 67.88,
+      "end": 68.62,
+      "word": " our",
+      "probability": 0.35196
+    },
+    {
+      "start": 68.62,
+      "end": 69.0,
+      "word": " ask",
+      "probability": 0.60291
+    },
+    {
+      "start": 69.0,
+      "end": 69.12,
+      "word": " is",
+      "probability": 0.96938
+    },
+    {
+      "start": 69.12,
+      "end": 69.3,
+      "word": " for",
+      "probability": 0.93137
+    },
+    {
+      "start": 69.3,
+      "end": 69.54,
+      "word": " 25",
+      "probability": 0.67599
+    },
+    {
+      "start": 69.54,
+      "end": 70.04,
+      "word": ",000",
+      "probability": 0.9024
+    },
+    {
+      "start": 70.04,
+      "end": 70.32,
+      "word": " pounds",
+      "probability": 0.93856
+    },
+    {
+      "start": 70.32,
+      "end": 71.1,
+      "word": " for",
+      "probability": 0.97359
+    },
+    {
+      "start": 71.1,
+      "end": 71.36,
+      "word": " 10",
+      "probability": 0.66471
+    },
+    {
+      "start": 71.36,
+      "end": 71.64,
+      "word": "%",
+      "probability": 0.84976
+    },
+    {
+      "start": 71.64,
+      "end": 71.96,
+      "word": " and",
+      "probability": 0.08145
+    },
+    {
+      "start": 71.96,
+      "end": 72.1,
+      "word": " in",
+      "probability": 0.8539
+    },
+    {
+      "start": 72.1,
+      "end": 72.18,
+      "word": " our",
+      "probability": 0.96638
+    },
+    {
+      "start": 72.18,
+      "end": 72.52,
+      "word": " company.",
+      "probability": 0.99405
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 0.7,
+      "text": " Go ahead"
+    },
+    {
+      "start": 1.98,
+      "end": 6.4,
+      "text": " Hello, my name is Danish. I'm the founder of Sigma classes and"
+    },
+    {
+      "start": 7.48,
+      "end": 9.52,
+      "text": " the problem I'm solving is"
+    },
+    {
+      "start": 10.1,
+      "end": 14.62,
+      "text": " Like my personal unique experience. So my professor gave me a dissolution test"
+    },
+    {
+      "start": 14.62,
+      "end": 19.66,
+      "text": " He only provided me like a PDF. So I went to light chat to PD"
+    },
+    {
+      "start": 19.66,
+      "end": 24.76,
+      "text": " He gave me the summary for it. I was happy with summary. I wanted something more visual out of it"
+    },
+    {
+      "start": 24.76,
+      "end": 29.58,
+      "text": " So I asked him for a video links. He provided me a YouTube video, but that was 10 years old"
+    },
+    {
+      "start": 30.08,
+      "end": 38.14,
+      "text": " and the professor was speaking in some Czech Republic language, so I was like, this is not going to work, so I was like, why does no AI for it?"
+    },
+    {
+      "start": 38.64,
+      "end": 50.42,
+      "text": " So we are building a platform where you can click pictures of anything which is around you, and like, it will tell you what the thing is, how you can make that thing from scratch,"
+    },
+    {
+      "start": 50.42,
+      "end": 55.88,
+      "text": " and if this thing is not working how you can fix it and that too visually and"
+    },
+    {
+      "start": 55.88,
+      "end": 61.06,
+      "text": " that's what I believe is the future of education and we're entering this market"
+    },
+    {
+      "start": 61.06,
+      "end": 65.56,
+      "text": " through affordable tuition so we can build trust and the ground network of"
+    },
+    {
+      "start": 65.56,
+      "end": 71.64,
+      "text": " paying students and our ask is for 25,000 pounds for 10%"
+    },
+    {
+      "start": 71.64,
+      "end": 72.52,
+      "text": " and equity in our company."
+    }
+  ],
+  "created_at": "2026-12-07T13:30:36.587923+08:00"
+}

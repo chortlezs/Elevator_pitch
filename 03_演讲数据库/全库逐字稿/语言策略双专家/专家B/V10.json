@@ -1,0 +1,80 @@
+{
+  "id": "V10",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "what are Chronicles",
+      "occurrence": 0,
+      "reason": "设问引出慢性伤口定义，Chronicles疑错识。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "these homes can happen anywhere in your body and they don't heal",
+      "occurrence": 0,
+      "reason": "解释慢性伤口不愈合特征，homes疑wounds。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "your body",
+      "occurrence": 0,
+      "reason": "your关联听众身体。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "it could be post-surgical it could be from a cut or it could be as simple as a blister from your shoe",
+      "occurrence": 0,
+      "reason": "举例伤口来源。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "your shoe",
+      "occurrence": 0,
+      "reason": "your将水泡场景联系听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "meaning they just put a nice Band-Aid on it",
+      "occurrence": 0,
+      "reason": "通俗概括清洁用药包扎的现有护理。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "what if you can monitor these needs with a smart wound patch",
+      "occurrence": 0,
+      "reason": "假设问句引出方案。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "what if you can monitor these needs with a smart wound patch",
+      "occurrence": 0,
+      "reason": "you让听众代入监测者。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "your body",
+      "occurrence": 1,
+      "reason": "your将生物标记联系听众。",
+      "uncertain": false
+    }
+  ],
+  "notes": "homes/Chronicles/womb等多处错识，定义关系仍可辨但待原声核。"
+}

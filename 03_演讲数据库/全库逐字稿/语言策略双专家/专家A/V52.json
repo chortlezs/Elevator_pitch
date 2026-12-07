@@ -1,0 +1,32 @@
+{
+  "id": "V52",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "You may wonder what Parkas is.",
+      "occurrence": 0,
+      "reason": "直接预判听众疑问。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "You may wonder what Parkas is.",
+      "occurrence": 0,
+      "reason": "以间接问句代听众提出概念问题。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "This is a movable clinic that is designed to deliver health care services and to dust it for alternative beneficiaries.",
+      "occurrence": 0,
+      "reason": "回答Parkas所指的移动诊所，后段错识。",
+      "uncertain": true
+    }
+  ],
+  "notes": "字幕医疗服务、目标人群等错识严重，定义解释只据可辨部分。"
+}

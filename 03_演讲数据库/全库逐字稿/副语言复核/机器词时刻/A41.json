@@ -1,0 +1,1486 @@
+{
+  "video_id": "A41",
+  "audio_sha256": "dfc2b99297ea431ae94a2adb786f094c54ee8425fee6e5add72521290cec6003",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.18,
+      "word": " In",
+      "probability": 0.13351
+    },
+    {
+      "start": 0.18,
+      "end": 0.26,
+      "word": " the",
+      "probability": 0.97709
+    },
+    {
+      "start": 0.26,
+      "end": 0.48,
+      "word": " darkest",
+      "probability": 0.99052
+    },
+    {
+      "start": 0.48,
+      "end": 1.12,
+      "word": " crevices",
+      "probability": 0.98133
+    },
+    {
+      "start": 1.12,
+      "end": 1.3,
+      "word": " of",
+      "probability": 0.99473
+    },
+    {
+      "start": 1.3,
+      "end": 1.42,
+      "word": " the",
+      "probability": 0.99059
+    },
+    {
+      "start": 1.42,
+      "end": 1.64,
+      "word": " deepest",
+      "probability": 0.99439
+    },
+    {
+      "start": 1.64,
+      "end": 1.94,
+      "word": " part",
+      "probability": 0.98863
+    },
+    {
+      "start": 1.94,
+      "end": 2.1,
+      "word": " of",
+      "probability": 0.99621
+    },
+    {
+      "start": 2.1,
+      "end": 2.16,
+      "word": " the",
+      "probability": 0.99308
+    },
+    {
+      "start": 2.16,
+      "end": 2.44,
+      "word": " ocean,",
+      "probability": 0.99111
+    },
+    {
+      "start": 2.84,
+      "end": 2.9,
+      "word": " there",
+      "probability": 0.8012
+    },
+    {
+      "start": 2.9,
+      "end": 3.08,
+      "word": " is",
+      "probability": 0.64731
+    },
+    {
+      "start": 3.08,
+      "end": 3.44,
+      "word": " mysterious",
+      "probability": 0.96213
+    },
+    {
+      "start": 3.44,
+      "end": 3.92,
+      "word": " world",
+      "probability": 0.36707
+    },
+    {
+      "start": 3.92,
+      "end": 4.06,
+      "word": " and",
+      "probability": 0.2721
+    },
+    {
+      "start": 4.06,
+      "end": 4.4,
+      "word": " diversity",
+      "probability": 0.99811
+    },
+    {
+      "start": 4.4,
+      "end": 5.02,
+      "word": " yet",
+      "probability": 0.95589
+    },
+    {
+      "start": 5.02,
+      "end": 5.24,
+      "word": " to",
+      "probability": 0.99574
+    },
+    {
+      "start": 5.24,
+      "end": 5.34,
+      "word": " be",
+      "probability": 0.99855
+    },
+    {
+      "start": 5.34,
+      "end": 5.62,
+      "word": " discovered.",
+      "probability": 0.99857
+    },
+    {
+      "start": 6.24,
+      "end": 6.36,
+      "word": " Until",
+      "probability": 0.86892
+    },
+    {
+      "start": 6.36,
+      "end": 7.46,
+      "word": " now.",
+      "probability": 0.9961
+    },
+    {
+      "start": 7.96,
+      "end": 8.28,
+      "word": " Loki",
+      "probability": 0.89461
+    },
+    {
+      "start": 8.28,
+      "end": 8.38,
+      "word": " or",
+      "probability": 0.5598
+    },
+    {
+      "start": 8.38,
+      "end": 8.74,
+      "word": " Kyoto",
+      "probability": 0.94577
+    },
+    {
+      "start": 8.74,
+      "end": 9.02,
+      "word": " were",
+      "probability": 0.97785
+    },
+    {
+      "start": 9.02,
+      "end": 9.24,
+      "word": " first",
+      "probability": 0.99794
+    },
+    {
+      "start": 9.24,
+      "end": 9.48,
+      "word": " identified",
+      "probability": 0.99895
+    },
+    {
+      "start": 9.48,
+      "end": 9.96,
+      "word": " in",
+      "probability": 0.98575
+    },
+    {
+      "start": 9.96,
+      "end": 10.06,
+      "word": " a",
+      "probability": 0.9827
+    },
+    {
+      "start": 10.06,
+      "end": 10.22,
+      "word": " vit",
+      "probability": 0.2271
+    },
+    {
+      "start": 10.22,
+      "end": 10.3,
+      "word": " we",
+      "probability": 0.98662
+    },
+    {
+      "start": 10.3,
+      "end": 10.52,
+      "word": " call",
+      "probability": 0.95978
+    },
+    {
+      "start": 10.52,
+      "end": 11.06,
+      "word": " Loki's",
+      "probability": 0.86255
+    },
+    {
+      "start": 11.06,
+      "end": 11.26,
+      "word": " Castle.",
+      "probability": 0.45376
+    },
+    {
+      "start": 11.96,
+      "end": 12.0,
+      "word": " Its",
+      "probability": 0.72599
+    },
+    {
+      "start": 12.0,
+      "end": 12.32,
+      "word": " discovery",
+      "probability": 0.99611
+    },
+    {
+      "start": 12.32,
+      "end": 12.66,
+      "word": " paved",
+      "probability": 0.98465
+    },
+    {
+      "start": 12.66,
+      "end": 12.84,
+      "word": " the",
+      "probability": 0.99541
+    },
+    {
+      "start": 12.84,
+      "end": 12.98,
+      "word": " way",
+      "probability": 0.99838
+    },
+    {
+      "start": 12.98,
+      "end": 13.16,
+      "word": " for",
+      "probability": 0.99297
+    },
+    {
+      "start": 13.16,
+      "end": 13.26,
+      "word": " the",
+      "probability": 0.98927
+    },
+    {
+      "start": 13.26,
+      "end": 13.68,
+      "word": " identification",
+      "probability": 0.99776
+    },
+    {
+      "start": 13.68,
+      "end": 14.1,
+      "word": " of",
+      "probability": 0.99889
+    },
+    {
+      "start": 14.1,
+      "end": 14.3,
+      "word": " related",
+      "probability": 0.97549
+    },
+    {
+      "start": 14.3,
+      "end": 14.82,
+      "word": " novel",
+      "probability": 0.98796
+    },
+    {
+      "start": 14.82,
+      "end": 15.4,
+      "word": " lineages",
+      "probability": 0.91536
+    },
+    {
+      "start": 15.4,
+      "end": 15.76,
+      "word": " called",
+      "probability": 0.90677
+    },
+    {
+      "start": 15.76,
+      "end": 16.0,
+      "word": " Asgard",
+      "probability": 0.93782
+    },
+    {
+      "start": 16.0,
+      "end": 16.64,
+      "word": " Arcaya.",
+      "probability": 0.22781
+    },
+    {
+      "start": 17.56,
+      "end": 17.9,
+      "word": " But",
+      "probability": 0.94938
+    },
+    {
+      "start": 17.9,
+      "end": 18.16,
+      "word": " how?",
+      "probability": 0.97214
+    },
+    {
+      "start": 19.3,
+      "end": 19.68,
+      "word": " Enter",
+      "probability": 0.94781
+    },
+    {
+      "start": 19.68,
+      "end": 19.84,
+      "word": " the",
+      "probability": 0.98864
+    },
+    {
+      "start": 19.84,
+      "end": 20.14,
+      "word": " oven,",
+      "probability": 0.21816
+    },
+    {
+      "start": 20.52,
+      "end": 20.6,
+      "word": " a",
+      "probability": 0.8934
+    },
+    {
+      "start": 20.6,
+      "end": 20.82,
+      "word": " crude",
+      "probability": 0.64841
+    },
+    {
+      "start": 20.82,
+      "end": 21.04,
+      "word": " deep",
+      "probability": 0.86375
+    },
+    {
+      "start": 21.04,
+      "end": 21.26,
+      "word": " sea",
+      "probability": 0.81095
+    },
+    {
+      "start": 21.26,
+      "end": 21.66,
+      "word": " research",
+      "probability": 0.96717
+    },
+    {
+      "start": 21.66,
+      "end": 22.26,
+      "word": " immersible",
+      "probability": 0.79763
+    },
+    {
+      "start": 22.26,
+      "end": 22.54,
+      "word": " that",
+      "probability": 0.96493
+    },
+    {
+      "start": 22.54,
+      "end": 22.66,
+      "word": " has",
+      "probability": 0.94597
+    },
+    {
+      "start": 22.66,
+      "end": 22.96,
+      "word": " allowed",
+      "probability": 0.99563
+    },
+    {
+      "start": 22.96,
+      "end": 23.1,
+      "word": " us",
+      "probability": 0.99915
+    },
+    {
+      "start": 23.1,
+      "end": 23.28,
+      "word": " to",
+      "probability": 0.97866
+    },
+    {
+      "start": 23.28,
+      "end": 23.46,
+      "word": " gather",
+      "probability": 0.99632
+    },
+    {
+      "start": 23.46,
+      "end": 23.92,
+      "word": " genetic",
+      "probability": 0.99836
+    },
+    {
+      "start": 23.92,
+      "end": 24.22,
+      "word": " data",
+      "probability": 0.99922
+    },
+    {
+      "start": 24.22,
+      "end": 24.54,
+      "word": " on",
+      "probability": 0.99821
+    },
+    {
+      "start": 24.54,
+      "end": 24.86,
+      "word": " novel",
+      "probability": 0.99919
+    },
+    {
+      "start": 24.86,
+      "end": 25.3,
+      "word": " organisms",
+      "probability": 0.99396
+    },
+    {
+      "start": 25.3,
+      "end": 25.8,
+      "word": " living",
+      "probability": 0.98739
+    },
+    {
+      "start": 25.8,
+      "end": 26.0,
+      "word": " in",
+      "probability": 0.99781
+    },
+    {
+      "start": 26.0,
+      "end": 27.1,
+      "word": " hydrothermometes.",
+      "probability": 0.58787
+    },
+    {
+      "start": 27.1,
+      "end": 27.7,
+      "word": " These",
+      "probability": 0.78901
+    },
+    {
+      "start": 27.7,
+      "end": 28.04,
+      "word": " regions",
+      "probability": 0.99764
+    },
+    {
+      "start": 28.04,
+      "end": 28.3,
+      "word": " are",
+      "probability": 0.99662
+    },
+    {
+      "start": 28.3,
+      "end": 28.5,
+      "word": " rich",
+      "probability": 0.92465
+    },
+    {
+      "start": 28.5,
+      "end": 28.7,
+      "word": " with",
+      "probability": 0.99698
+    },
+    {
+      "start": 28.7,
+      "end": 29.06,
+      "word": " nutrients,",
+      "probability": 0.98544
+    },
+    {
+      "start": 29.18,
+      "end": 29.72,
+      "word": " which",
+      "probability": 0.99328
+    },
+    {
+      "start": 29.72,
+      "end": 29.96,
+      "word": " permit",
+      "probability": 0.86567
+    },
+    {
+      "start": 29.96,
+      "end": 30.32,
+      "word": " life",
+      "probability": 0.9935
+    },
+    {
+      "start": 30.32,
+      "end": 30.56,
+      "word": " to",
+      "probability": 0.99455
+    },
+    {
+      "start": 30.56,
+      "end": 30.8,
+      "word": " survive",
+      "probability": 0.99668
+    },
+    {
+      "start": 30.8,
+      "end": 31.14,
+      "word": " without",
+      "probability": 0.99429
+    },
+    {
+      "start": 31.14,
+      "end": 31.64,
+      "word": " sunlight",
+      "probability": 0.99891
+    },
+    {
+      "start": 31.64,
+      "end": 31.84,
+      "word": " via",
+      "probability": 0.88837
+    },
+    {
+      "start": 31.84,
+      "end": 32.48,
+      "word": " chemosynthesis.",
+      "probability": 0.78203
+    },
+    {
+      "start": 33.38,
+      "end": 33.58,
+      "word": " All",
+      "probability": 0.99009
+    },
+    {
+      "start": 33.58,
+      "end": 33.82,
+      "word": " that's",
+      "probability": 0.96012
+    },
+    {
+      "start": 33.82,
+      "end": 33.98,
+      "word": " left",
+      "probability": 0.99878
+    },
+    {
+      "start": 33.98,
+      "end": 34.46,
+      "word": " is",
+      "probability": 0.96999
+    },
+    {
+      "start": 34.46,
+      "end": 34.6,
+      "word": " shipping",
+      "probability": 0.99242
+    },
+    {
+      "start": 34.6,
+      "end": 34.82,
+      "word": " the",
+      "probability": 0.98705
+    },
+    {
+      "start": 34.82,
+      "end": 35.14,
+      "word": " samples",
+      "probability": 0.96865
+    },
+    {
+      "start": 35.14,
+      "end": 35.36,
+      "word": " off",
+      "probability": 0.75229
+    },
+    {
+      "start": 35.36,
+      "end": 35.54,
+      "word": " for",
+      "probability": 0.49485
+    },
+    {
+      "start": 35.54,
+      "end": 35.82,
+      "word": " analysis.",
+      "probability": 0.68418
+    },
+    {
+      "start": 46.2,
+      "end": 46.68,
+      "word": " Mission",
+      "probability": 0.0591
+    },
+    {
+      "start": 46.68,
+      "end": 46.92,
+      "word": " for",
+      "probability": 0.49287
+    },
+    {
+      "start": 46.92,
+      "end": 47.06,
+      "word": " you.",
+      "probability": 0.84502
+    },
+    {
+      "start": 47.44,
+      "end": 47.5,
+      "word": " I",
+      "probability": 0.98444
+    },
+    {
+      "start": 47.5,
+      "end": 47.66,
+      "word": " want",
+      "probability": 0.99682
+    },
+    {
+      "start": 47.66,
+      "end": 47.84,
+      "word": " you",
+      "probability": 0.99717
+    },
+    {
+      "start": 47.84,
+      "end": 47.98,
+      "word": " to",
+      "probability": 0.99542
+    },
+    {
+      "start": 47.98,
+      "end": 48.42,
+      "word": " uncover",
+      "probability": 0.99633
+    },
+    {
+      "start": 48.42,
+      "end": 48.72,
+      "word": " how",
+      "probability": 0.22733
+    },
+    {
+      "start": 48.72,
+      "end": 48.84,
+      "word": " they",
+      "probability": 0.27939
+    },
+    {
+      "start": 48.84,
+      "end": 49.04,
+      "word": " work.",
+      "probability": 0.88846
+    },
+    {
+      "start": 52.5,
+      "end": 52.98,
+      "word": " We're",
+      "probability": 0.76419
+    },
+    {
+      "start": 52.98,
+      "end": 53.28,
+      "word": " on",
+      "probability": 0.80624
+    },
+    {
+      "start": 53.28,
+      "end": 53.66,
+      "word": " it.",
+      "probability": 0.99036
+    },
+    {
+      "start": 56.59,
+      "end": 56.79,
+      "word": " And",
+      "probability": 0.92592
+    },
+    {
+      "start": 56.79,
+      "end": 56.99,
+      "word": " now",
+      "probability": 0.93755
+    },
+    {
+      "start": 56.99,
+      "end": 57.25,
+      "word": " I'll",
+      "probability": 0.73316
+    },
+    {
+      "start": 57.25,
+      "end": 58.03,
+      "word": " show",
+      "probability": 0.9611
+    },
+    {
+      "start": 58.03,
+      "end": 58.13,
+      "word": " you",
+      "probability": 0.99565
+    },
+    {
+      "start": 58.13,
+      "end": 58.29,
+      "word": " the",
+      "probability": 0.69298
+    },
+    {
+      "start": 58.29,
+      "end": 58.49,
+      "word": " behind.",
+      "probability": 0.98248
+    },
+    {
+      "start": 58.95,
+      "end": 59.15,
+      "word": " This",
+      "probability": 0.88439
+    },
+    {
+      "start": 64.37,
+      "end": 64.47,
+      "word": " is",
+      "probability": 0.98552
+    },
+    {
+      "start": 64.47,
+      "end": 64.63,
+      "word": " the",
+      "probability": 0.86389
+    },
+    {
+      "start": 64.63,
+      "end": 64.79,
+      "word": " first",
+      "probability": 0.98506
+    },
+    {
+      "start": 64.79,
+      "end": 65.09,
+      "word": " second",
+      "probability": 0.63062
+    },
+    {
+      "start": 65.09,
+      "end": 65.25,
+      "word": " or",
+      "probability": 0.43845
+    },
+    {
+      "start": 65.25,
+      "end": 65.39,
+      "word": " what",
+      "probability": 0.60926
+    },
+    {
+      "start": 65.39,
+      "end": 65.57,
+      "word": " that",
+      "probability": 0.26065
+    },
+    {
+      "start": 65.57,
+      "end": 65.91,
+      "word": " causes.",
+      "probability": 0.33525
+    },
+    {
+      "start": 66.33,
+      "end": 66.39,
+      "word": " Here,",
+      "probability": 0.67672
+    },
+    {
+      "start": 66.51,
+      "end": 66.61,
+      "word": " down",
+      "probability": 0.18497
+    },
+    {
+      "start": 66.61,
+      "end": 66.75,
+      "word": " in",
+      "probability": 0.83207
+    },
+    {
+      "start": 66.75,
+      "end": 66.85,
+      "word": " the",
+      "probability": 0.86982
+    },
+    {
+      "start": 66.85,
+      "end": 66.97,
+      "word": " student",
+      "probability": 0.09073
+    },
+    {
+      "start": 66.97,
+      "end": 67.41,
+      "word": " DNA",
+      "probability": 0.98328
+    },
+    {
+      "start": 67.41,
+      "end": 67.69,
+      "word": " with",
+      "probability": 0.50815
+    },
+    {
+      "start": 67.69,
+      "end": 67.91,
+      "word": " chapter",
+      "probability": 0.20974
+    },
+    {
+      "start": 67.91,
+      "end": 68.31,
+      "word": " that",
+      "probability": 0.7096
+    },
+    {
+      "start": 68.31,
+      "end": 68.55,
+      "word": " isolates",
+      "probability": 0.65037
+    },
+    {
+      "start": 68.55,
+      "end": 68.93,
+      "word": " all",
+      "probability": 0.58009
+    },
+    {
+      "start": 68.93,
+      "end": 69.05,
+      "word": " of",
+      "probability": 0.71054
+    },
+    {
+      "start": 69.05,
+      "end": 69.13,
+      "word": " our",
+      "probability": 0.97596
+    },
+    {
+      "start": 69.13,
+      "end": 69.33,
+      "word": " DNA",
+      "probability": 0.9901
+    },
+    {
+      "start": 69.33,
+      "end": 69.79,
+      "word": " for",
+      "probability": 0.86384
+    },
+    {
+      "start": 69.79,
+      "end": 70.07,
+      "word": " wet",
+      "probability": 0.71308
+    },
+    {
+      "start": 70.07,
+      "end": 70.21,
+      "word": " blood",
+      "probability": 0.30202
+    },
+    {
+      "start": 70.21,
+      "end": 70.51,
+      "word": " samples.",
+      "probability": 0.96883
+    },
+    {
+      "start": 73.13,
+      "end": 73.41,
+      "word": " Once",
+      "probability": 0.99184
+    },
+    {
+      "start": 73.41,
+      "end": 73.55,
+      "word": " the",
+      "probability": 0.81575
+    },
+    {
+      "start": 73.55,
+      "end": 73.71,
+      "word": " DNA",
+      "probability": 0.98788
+    },
+    {
+      "start": 73.71,
+      "end": 73.93,
+      "word": " is",
+      "probability": 0.90055
+    },
+    {
+      "start": 73.93,
+      "end": 74.37,
+      "word": " extracted,",
+      "probability": 0.99947
+    },
+    {
+      "start": 74.89,
+      "end": 74.93,
+      "word": " then",
+      "probability": 0.98843
+    },
+    {
+      "start": 74.93,
+      "end": 75.13,
+      "word": " it's",
+      "probability": 0.98091
+    },
+    {
+      "start": 75.13,
+      "end": 75.27,
+      "word": " ready",
+      "probability": 0.99963
+    },
+    {
+      "start": 75.27,
+      "end": 75.51,
+      "word": " for",
+      "probability": 0.99807
+    },
+    {
+      "start": 75.51,
+      "end": 75.73,
+      "word": " sequencing.",
+      "probability": 0.99947
+    },
+    {
+      "start": 75.73,
+      "end": 76.13,
+      "word": " sequencing.",
+      "probability": 0.00643
+    },
+    {
+      "start": 79.93,
+      "end": 80.49,
+      "word": " After",
+      "probability": 0.81892
+    },
+    {
+      "start": 80.49,
+      "end": 80.69,
+      "word": " sequencing,",
+      "probability": 0.98442
+    },
+    {
+      "start": 81.19,
+      "end": 81.27,
+      "word": " the",
+      "probability": 0.94928
+    },
+    {
+      "start": 81.27,
+      "end": 81.49,
+      "word": " genomes",
+      "probability": 0.90669
+    },
+    {
+      "start": 81.49,
+      "end": 81.83,
+      "word": " are",
+      "probability": 0.99031
+    },
+    {
+      "start": 81.83,
+      "end": 82.03,
+      "word": " ready",
+      "probability": 0.99471
+    },
+    {
+      "start": 82.03,
+      "end": 82.21,
+      "word": " to",
+      "probability": 0.99471
+    },
+    {
+      "start": 82.21,
+      "end": 82.33,
+      "word": " be",
+      "probability": 0.99259
+    },
+    {
+      "start": 82.33,
+      "end": 82.65,
+      "word": " reconstructed.",
+      "probability": 0.98684
+    },
+    {
+      "start": 83.75,
+      "end": 83.91,
+      "word": " typical",
+      "probability": 0.99628
+    },
+    {
+      "start": 83.91,
+      "end": 84.19,
+      "word": " day",
+      "probability": 0.99177
+    },
+    {
+      "start": 84.19,
+      "end": 84.33,
+      "word": " in",
+      "probability": 0.98224
+    },
+    {
+      "start": 84.33,
+      "end": 84.41,
+      "word": " the",
+      "probability": 0.98465
+    },
+    {
+      "start": 84.41,
+      "end": 84.59,
+      "word": " office",
+      "probability": 0.99542
+    },
+    {
+      "start": 84.59,
+      "end": 84.91,
+      "word": " is",
+      "probability": 0.64909
+    },
+    {
+      "start": 84.91,
+      "end": 85.03,
+      "word": " a",
+      "probability": 0.50821
+    },
+    {
+      "start": 85.03,
+      "end": 85.19,
+      "word": " lot",
+      "probability": 0.95974
+    },
+    {
+      "start": 85.19,
+      "end": 85.31,
+      "word": " more",
+      "probability": 0.54025
+    },
+    {
+      "start": 85.31,
+      "end": 85.55,
+      "word": " things.",
+      "probability": 0.19733
+    },
+    {
+      "start": 90.62,
+      "end": 91.04,
+      "word": " Yeah,",
+      "probability": 0.36326
+    },
+    {
+      "start": 91.2,
+      "end": 91.28,
+      "word": " either",
+      "probability": 0.70397
+    },
+    {
+      "start": 91.28,
+      "end": 91.58,
+      "word": " way.",
+      "probability": 0.96491
+    },
+    {
+      "start": 92.38,
+      "end": 92.84,
+      "word": " That's",
+      "probability": 0.68811
+    },
+    {
+      "start": 92.84,
+      "end": 92.92,
+      "word": " how",
+      "probability": 0.51012
+    },
+    {
+      "start": 92.92,
+      "end": 92.98,
+      "word": " it",
+      "probability": 0.25111
+    },
+    {
+      "start": 93.08,
+      "end": 93.44,
+      "word": " Metagenomic",
+      "probability": 0.55157
+    },
+    {
+      "start": 93.44,
+      "end": 93.76,
+      "word": " sequencing",
+      "probability": 0.9944
+    },
+    {
+      "start": 93.76,
+      "end": 94.22,
+      "word": " has",
+      "probability": 0.99517
+    },
+    {
+      "start": 94.22,
+      "end": 94.46,
+      "word": " allowed",
+      "probability": 0.79717
+    },
+    {
+      "start": 94.46,
+      "end": 94.7,
+      "word": " for",
+      "probability": 0.98609
+    },
+    {
+      "start": 94.7,
+      "end": 94.78,
+      "word": " the",
+      "probability": 0.98224
+    },
+    {
+      "start": 94.78,
+      "end": 95.24,
+      "word": " discovery",
+      "probability": 0.99947
+    },
+    {
+      "start": 95.24,
+      "end": 95.48,
+      "word": " of",
+      "probability": 0.99843
+    },
+    {
+      "start": 95.48,
+      "end": 95.76,
+      "word": " Asgard",
+      "probability": 0.6526
+    },
+    {
+      "start": 95.76,
+      "end": 96.02,
+      "word": " or",
+      "probability": 0.57758
+    },
+    {
+      "start": 96.02,
+      "end": 96.22,
+      "word": " kale",
+      "probability": 0.22068
+    },
+    {
+      "start": 96.22,
+      "end": 96.54,
+      "word": " groups",
+      "probability": 0.99673
+    },
+    {
+      "start": 96.54,
+      "end": 96.86,
+      "word": " known",
+      "probability": 0.89841
+    },
+    {
+      "start": 96.86,
+      "end": 97.08,
+      "word": " to",
+      "probability": 0.99951
+    },
+    {
+      "start": 97.08,
+      "end": 97.28,
+      "word": " contain",
+      "probability": 0.99853
+    },
+    {
+      "start": 97.28,
+      "end": 97.82,
+      "word": " several",
+      "probability": 0.99763
+    },
+    {
+      "start": 97.82,
+      "end": 98.46,
+      "word": " eukaryotic",
+      "probability": 0.90542
+    },
+    {
+      "start": 98.46,
+      "end": 98.8,
+      "word": " signature",
+      "probability": 0.98405
+    },
+    {
+      "start": 98.8,
+      "end": 99.28,
+      "word": " proteins.",
+      "probability": 0.99731
+    },
+    {
+      "start": 100.1,
+      "end": 100.2,
+      "word": " This",
+      "probability": 0.98751
+    },
+    {
+      "start": 100.2,
+      "end": 100.52,
+      "word": " suggests",
+      "probability": 0.99598
+    },
+    {
+      "start": 100.52,
+      "end": 100.82,
+      "word": " that",
+      "probability": 0.99386
+    },
+    {
+      "start": 100.82,
+      "end": 101.36,
+      "word": " eukaryotes",
+      "probability": 0.99503
+    },
+    {
+      "start": 101.36,
+      "end": 101.58,
+      "word": " evolve",
+      "probability": 0.4494
+    },
+    {
+      "start": 101.58,
+      "end": 101.92,
+      "word": " from",
+      "probability": 0.99601
+    },
+    {
+      "start": 101.92,
+      "end": 102.02,
+      "word": " an",
+      "probability": 0.9886
+    },
+    {
+      "start": 102.02,
+      "end": 102.44,
+      "word": " archal",
+      "probability": 0.34609
+    },
+    {
+      "start": 102.44,
+      "end": 103.14,
+      "word": " ancestor,",
+      "probability": 0.99217
+    },
+    {
+      "start": 103.4,
+      "end": 103.66,
+      "word": " modifying",
+      "probability": 0.99318
+    },
+    {
+      "start": 103.66,
+      "end": 104.02,
+      "word": " our",
+      "probability": 0.88902
+    },
+    {
+      "start": 104.02,
+      "end": 104.3,
+      "word": " previous",
+      "probability": 0.99528
+    },
+    {
+      "start": 104.3,
+      "end": 104.88,
+      "word": " understanding",
+      "probability": 0.99637
+    },
+    {
+      "start": 104.88,
+      "end": 105.46,
+      "word": " of",
+      "probability": 0.99711
+    },
+    {
+      "start": 105.46,
+      "end": 105.62,
+      "word": " the",
+      "probability": 0.99659
+    },
+    {
+      "start": 105.62,
+      "end": 105.92,
+      "word": " universal",
+      "probability": 0.86258
+    },
+    {
+      "start": 105.92,
+      "end": 106.3,
+      "word": " tree",
+      "probability": 0.95359
+    },
+    {
+      "start": 106.3,
+      "end": 106.5,
+      "word": " of",
+      "probability": 0.99866
+    },
+    {
+      "start": 106.5,
+      "end": 106.66,
+      "word": " life.",
+      "probability": 0.96865
+    },
+    {
+      "start": 106.66,
+      "end": 107.38,
+      "word": " You",
+      "probability": 0.00783
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.44,
+      "text": " In the darkest crevices of the deepest part of the ocean,"
+    },
+    {
+      "start": 2.84,
+      "end": 5.62,
+      "text": " there is mysterious world and diversity yet to be discovered."
+    },
+    {
+      "start": 6.24,
+      "end": 7.46,
+      "text": " Until now."
+    },
+    {
+      "start": 7.96,
+      "end": 11.26,
+      "text": " Loki or Kyoto were first identified in a vit we call Loki's Castle."
+    },
+    {
+      "start": 11.96,
+      "end": 15.4,
+      "text": " Its discovery paved the way for the identification of related novel lineages"
+    },
+    {
+      "start": 15.4,
+      "end": 16.64,
+      "text": " called Asgard Arcaya."
+    },
+    {
+      "start": 17.56,
+      "end": 18.16,
+      "text": " But how?"
+    },
+    {
+      "start": 19.3,
+      "end": 23.1,
+      "text": " Enter the oven, a crude deep sea research immersible that has allowed us"
+    },
+    {
+      "start": 23.1,
+      "end": 27.1,
+      "text": " to gather genetic data on novel organisms living in hydrothermometes."
+    },
+    {
+      "start": 27.1,
+      "end": 32.48,
+      "text": " These regions are rich with nutrients, which permit life to survive without sunlight via chemosynthesis."
+    },
+    {
+      "start": 33.38,
+      "end": 35.82,
+      "text": " All that's left is shipping the samples off for analysis."
+    },
+    {
+      "start": 46.2,
+      "end": 49.04,
+      "text": " Mission for you. I want you to uncover how they work."
+    },
+    {
+      "start": 52.5,
+      "end": 58.49,
+      "text": " We're on it. And now I'll show you the behind."
+    },
+    {
+      "start": 58.95,
+      "end": 65.91,
+      "text": " This is the first second or what that causes."
+    },
+    {
+      "start": 66.33,
+      "end": 70.51,
+      "text": " Here, down in the student DNA with a chapter that isolates all of our DNA for wet blood samples."
+    },
+    {
+      "start": 73.13,
+      "end": 75.73,
+      "text": " Once the DNA is extracted, then it's ready for sequencing."
+    },
+    {
+      "start": 75.73,
+      "end": 76.13,
+      "text": " sequencing."
+    },
+    {
+      "start": 79.93,
+      "end": 82.65,
+      "text": " After sequencing, the genomes are ready to be reconstructed."
+    },
+    {
+      "start": 83.75,
+      "end": 85.55,
+      "text": " A typical day in the office is a lot more things."
+    },
+    {
+      "start": 90.62,
+      "end": 91.58,
+      "text": " Yeah, either way."
+    },
+    {
+      "start": 92.38,
+      "end": 92.98,
+      "text": " That's how it works."
+    },
+    {
+      "start": 93.08,
+      "end": 97.08,
+      "text": " Metagenomic sequencing has allowed for the discovery of Asgard or kale groups known to"
+    },
+    {
+      "start": 97.08,
+      "end": 99.28,
+      "text": " contain several eukaryotic signature proteins."
+    },
+    {
+      "start": 100.1,
+      "end": 104.3,
+      "text": " This suggests that eukaryotes evolve from an archal ancestor, modifying our previous"
+    },
+    {
+      "start": 104.3,
+      "end": 106.66,
+      "text": " understanding of the universal tree of life."
+    },
+    {
+      "start": 106.66,
+      "end": 107.38,
+      "text": " You"
+    }
+  ],
+  "created_at": "2026-12-07T13:25:45.784423+08:00"
+}

@@ -1,0 +1,174 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=sJhoIzhGnkE",
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.28,
+      "end": 2.839,
+      "text": "[Music]"
+    },
+    {
+      "start": 5.44,
+      "end": 8.639,
+      "text": "What's up y'all? My name's Andrew Sean."
+    },
+    {
+      "start": 7.359,
+      "end": 10.32,
+      "text": "I'm here in the beautiful city of"
+    },
+    {
+      "start": 8.639,
+      "end": 12.32,
+      "text": "Austin, Texas, and I'm here to tell you"
+    },
+    {
+      "start": 10.32,
+      "end": 14.16,
+      "text": "why I'm the best man for the best job in"
+    },
+    {
+      "start": 12.32,
+      "end": 15.759,
+      "text": "the world. As a sales adviser, my job"
+    },
+    {
+      "start": 14.16,
+      "end": 17.76,
+      "text": "and livelihood depend on my being able"
+    },
+    {
+      "start": 15.759,
+      "end": 19.6,
+      "text": "to talk and communicate with people. I'm"
+    },
+    {
+      "start": 17.76,
+      "end": 21.279,
+      "text": "also a student working my way through"
+    },
+    {
+      "start": 19.6,
+      "end": 22.96,
+      "text": "college toward a degree in business."
+    },
+    {
+      "start": 21.279,
+      "end": 25.439,
+      "text": "I've also graduated two years at a"
+    },
+    {
+      "start": 22.96,
+      "end": 27.359,
+      "text": "leadership training program. All right."
+    },
+    {
+      "start": 25.439,
+      "end": 28.96,
+      "text": "I'm super adventurous and athletic. I"
+    },
+    {
+      "start": 27.359,
+      "end": 31.279,
+      "text": "love all kinds of sports from football"
+    },
+    {
+      "start": 28.96,
+      "end": 32.96,
+      "text": "to volleyball and soccer. And depending"
+    },
+    {
+      "start": 31.279,
+      "end": 34.96,
+      "text": "on the time of year, I'm either on the"
+    },
+    {
+      "start": 32.96,
+      "end": 36.559,
+      "text": "mountain snowboarding or on the lake"
+    },
+    {
+      "start": 34.96,
+      "end": 38.879,
+      "text": "wakeboarding. And for all you single"
+    },
+    {
+      "start": 36.559,
+      "end": 40.64,
+      "text": "ladies out there, I even love long walks"
+    },
+    {
+      "start": 38.879,
+      "end": 42.0,
+      "text": "on the beach. Welcome to the Great"
+    },
+    {
+      "start": 40.64,
+      "end": 43.28,
+      "text": "Barrier Reef. Acclaimed as one of the"
+    },
+    {
+      "start": 42.0,
+      "end": 45.84,
+      "text": "seven wonders of the world, the reef"
+    },
+    {
+      "start": 43.28,
+      "end": 48.079,
+      "text": "stretches over 2,000 km and is brimming"
+    },
+    {
+      "start": 45.84,
+      "end": 49.92,
+      "text": "with all kinds of marine wildlife. Ever"
+    },
+    {
+      "start": 48.079,
+      "end": 51.36,
+      "text": "since I was a little toddler, still in"
+    },
+    {
+      "start": 49.92,
+      "end": 53.68,
+      "text": "diapers, I've dreamed of going to"
+    },
+    {
+      "start": 51.36,
+      "end": 55.68,
+      "text": "Australia, even being a kangaroo. Come"
+    },
+    {
+      "start": 53.68,
+      "end": 57.44,
+      "text": "to daddy. Hop on over here. So, choose"
+    },
+    {
+      "start": 55.68,
+      "end": 58.64,
+      "text": "me, Andrew Sema, for island caretaker,"
+    },
+    {
+      "start": 57.44,
+      "end": 62.16,
+      "text": "and I'll see you on the beautiful"
+    },
+    {
+      "start": 58.64,
+      "end": 62.16,
+      "text": "beaches of Hamilton Island."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=sJhoIzhGnkE",
+  "caption_type": "自动字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:39.982212+08:00",
+  "source_page": "https://www.youtube.com/watch?v=sJhoIzhGnkE",
+  "video_metadata": {
+    "title": "Andrew, United States (131281)",
+    "author": "Best Job in the World 11, Queensland, Australia",
+    "lengthSeconds": "61",
+    "videoId": "sJhoIzhGnkE"
+  }
+}

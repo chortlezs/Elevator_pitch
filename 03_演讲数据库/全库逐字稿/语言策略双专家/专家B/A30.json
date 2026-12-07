@@ -1,0 +1,48 @@
+{
+  "id": "A30",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "but how far can water really take you",
+      "occurrence": 0,
+      "reason": "对父亲喝水建议提出修辞问句。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "but how far can water really take you",
+      "occurrence": 0,
+      "reason": "泛指you向听众展开。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we are currently living in a mental health crisis",
+      "occurrence": 0,
+      "reason": "we将危机描述为共同处境。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "counseling and Mental Health Center or cmhc",
+      "occurrence": 0,
+      "reason": "全称解释缩写。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "the workshops include Su Suicide Prevention trainings",
+      "occurrence": 0,
+      "reason": "以预防自杀培训说明工作坊。",
+      "uncertain": false
+    }
+  ],
+  "notes": "父亲话语是引用，未编码为讲者对当前听众的指令；结尾专家引语亦保留引用属性。"
+}

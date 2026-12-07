@@ -1,0 +1,72 @@
+{
+  "id": "A40",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "how is this possible you ask",
+      "occurrence": 0,
+      "reason": "替听众发问以引出基因编辑解释。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you ask",
+      "occurrence": 0,
+      "reason": "明确呈现听众的假想提问。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "crisper cast 9 is a powerful genome editing tool that allows precise modifications to DNA",
+      "occurrence": 0,
+      "reason": "解释CRISPR Cas9工具；保留错识名称。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "think of it as molecular scissors Guided by a GPS system",
+      "occurrence": 0,
+      "reason": "引导听众按剪刀与导航想象机制。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "molecular scissors Guided by a GPS system enabling targeted cuts at specific genetic locations",
+      "occurrence": 0,
+      "reason": "用导航剪刀解释定位切割机制。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "a fluorescent protein like gfp",
+      "occurrence": 0,
+      "reason": "以GFP举例荧光蛋白。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "markers such as a roller phenotype and hygromycin resistance",
+      "occurrence": 0,
+      "reason": "以表型和抗性举例筛选标记。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "the mca1 gene which encodes a calcium atpa essential for maintaining calcium ion homeostasis and activating cellular secretion",
+      "occurrence": 0,
+      "reason": "解释目标基因的编码作用，术语需核。",
+      "uncertain": true
+    }
+  ],
+  "notes": "we/us多为研究操作共同体而非明确听众，不机械归入指称。"
+}

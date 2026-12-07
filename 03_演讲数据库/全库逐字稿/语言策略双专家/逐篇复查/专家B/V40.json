@@ -1,0 +1,25 @@
+{
+  "id": "V40",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "面向观众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": "茶包特征为产品创新内容而非对陌生术语释义；并列价值不强作重述。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "重读全文；not just tea是口号价值延伸，不是充分解释性重述；仅致谢明确听众指称。"
+  },
+  "cross_review": {
+    "note": "重读全文；not just tea是口号价值延伸，不是充分解释性重述；仅致谢明确听众指称。 交叉查看A本稿全部意见后，本稿未发现需要采纳的额外标签或范围修改。 当前保留观众指称；0处仍待确认。",
+    "changes": []
+  }
+}

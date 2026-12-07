@@ -1,0 +1,204 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=ynfagi6JF9I",
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.001,
+      "end": 4.636,
+      "text": "[ MUSIC ]"
+    },
+    {
+      "start": 4.954,
+      "end": 7.04,
+      "text": "Have you ever heard of Permafrost?"
+    },
+    {
+      "start": 7.04,
+      "end": 9.642,
+      "text": "You might have,\nbut living here in Pennsylvania,"
+    },
+    {
+      "start": 9.642,
+      "end": 12.595,
+      "text": "it probably doesn't feel like something\nthat matters to you."
+    },
+    {
+      "start": 12.595,
+      "end": 15.115,
+      "text": "But actually it does. Permafrost"
+    },
+    {
+      "start": 15.115,
+      "end": 17.467,
+      "text": "is the frozen ground beneath the Arctic?"
+    },
+    {
+      "start": 17.467,
+      "end": 19.636,
+      "text": "Now, let's think about this for a moment."
+    },
+    {
+      "start": 19.636,
+      "end": 21.554,
+      "text": "What if I told you that Permafrost"
+    },
+    {
+      "start": 21.554,
+      "end": 25.442,
+      "text": "could affect all of us,\neven right here in central Pennsylvania?"
+    },
+    {
+      "start": 25.592,
+      "end": 27.961,
+      "text": "You might ask me, how is that possible?"
+    },
+    {
+      "start": 27.961,
+      "end": 32.232,
+      "text": "Well, to find the answer, we have to\ntravel to the coldest part of art."
+    },
+    {
+      "start": 32.282,
+      "end": 35.468,
+      "text": "Places\nlike Siberia, Alaska and the Arctic,"
+    },
+    {
+      "start": 35.518,
+      "end": 38.438,
+      "text": "which you could call the true home\nof Permafrost."
+    },
+    {
+      "start": 38.438,
+      "end": 43.109,
+      "text": "These regions are now warming four times\nfaster than the rest of the world."
+    },
+    {
+      "start": 43.193,
+      "end": 45.078,
+      "text": "That's enough to start the thaw."
+    },
+    {
+      "start": 45.078,
+      "end": 48.681,
+      "text": "And this is definitely something\nwe should be concerned about, because"
+    },
+    {
+      "start": 49.082,
+      "end": 52.068,
+      "text": "Permafrost first holds about 1500 billion\ntons of carbon."
+    },
+    {
+      "start": 52.068,
+      "end": 53.002,
+      "text": "When it does"
+    },
+    {
+      "start": 53.002,
+      "end": 57.073,
+      "text": "this, trapped carbon is released\nas greenhouse gases, which is speed up warming."
+    },
+    {
+      "start": 57.073,
+      "end": 60.91,
+      "text": "And as you can see, it becomes a loop\nthat keeps feeding itself."
+    },
+    {
+      "start": 60.91,
+      "end": 64.597,
+      "text": "So it's really important to understand\nwhat's happening inside permafrost."
+    },
+    {
+      "start": 64.597,
+      "end": 68.518,
+      "text": "But the big question is\nhow can we predict permafrost thaw."
+    },
+    {
+      "start": 68.952,
+      "end": 72.155,
+      "text": "Scientists use satellites\nto monitor permafrost by sending"
+    },
+    {
+      "start": 72.188,
+      "end": 75.909,
+      "text": "electromagnetic signals to the ground\nand analyzing the reflecting data."
+    },
+    {
+      "start": 76.109,
+      "end": 79.162,
+      "text": "But these techniques often struggle\nto see beneath the surface"
+    },
+    {
+      "start": 79.195,
+      "end": 80.68,
+      "text": "why the change truly begins."
+    },
+    {
+      "start": 80.68,
+      "end": 83.666,
+      "text": "And that's where my research comes in."
+    },
+    {
+      "start": 83.917,
+      "end": 86.87,
+      "text": "At Penn State,\nwe look at permafrost as a material,"
+    },
+    {
+      "start": 86.87,
+      "end": 91.357,
+      "text": "something that can be studied, measured\nand understood at a fundamental level."
+    },
+    {
+      "start": 91.474,
+      "end": 95.478,
+      "text": "In our lab, we send the same signals\nthrough permafrost"
+    },
+    {
+      "start": 95.478,
+      "end": 98.798,
+      "text": "that satellites use\nand by measuring permafrost properties."
+    },
+    {
+      "start": 98.832,
+      "end": 102.669,
+      "text": "Our goal is to help satellites\ndetect the earliest warning signs of thaw"
+    },
+    {
+      "start": 102.719,
+      "end": 103.87,
+      "text": "Before it is too late."
+    },
+    {
+      "start": 103.87,
+      "end": 108.508,
+      "text": "And who knows, maybe it can save our\nentire planet for the future generation."
+    },
+    {
+      "start": 108.558,
+      "end": 109.564,
+      "text": "Thank you."
+    },
+    {
+      "start": 109.706,
+      "end": 111.53,
+      "text": "[ APPLAUSE ]"
+    },
+    {
+      "start": 111.53,
+      "end": 116.95,
+      "text": "[ MUSIC ]"
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=ynfagi6JF9I",
+  "caption_type": "人工字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:01.612645+08:00",
+  "source_page": "https://www.youtube.com/watch?v=ynfagi6JF9I",
+  "video_metadata": {
+    "title": "Consolation Prize Winner / MD Mashfiqur Rahman / 2026 PPG Pitch Competition",
+    "author": "Penn State MRI",
+    "lengthSeconds": "117",
+    "videoId": "ynfagi6JF9I"
+  }
+}

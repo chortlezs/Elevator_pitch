@@ -1,0 +1,83 @@
+{
+  "id": "A40",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "how is this possible you ask",
+      "occurrence": 0,
+      "reason": "模拟听众发问引出基因编辑。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "how is this possible you ask",
+      "occurrence": 0,
+      "reason": "you将问题归给当前听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "crisper cast 9 is a powerful genome editing tool that allows precise modifications to DNA",
+      "occurrence": 0,
+      "reason": "解释CRISPR工具，保留错识。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "think of it as molecular scissors Guided by a GPS system",
+      "occurrence": 0,
+      "reason": "要求听众以剪刀与导航理解工具。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "molecular scissors Guided by a GPS system enabling targeted cuts at specific genetic locations",
+      "occurrence": 0,
+      "reason": "用剪刀/GPS解释定点切割。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "a fluorescent protein like gfp",
+      "occurrence": 0,
+      "reason": "以GFP说明荧光蛋白。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "markers such as a roller phenotype and hygromycin resistance",
+      "occurrence": 0,
+      "reason": "列举筛选标记。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "the mca1 gene which encodes a calcium atpa essential for maintaining calcium ion homeostasis and activating cellular secretion",
+      "occurrence": 0,
+      "reason": "对mca1给编码与功能释义，atpa等专名需校听。",
+      "uncertain": true
+    }
+  ],
+  "notes": "we为研究操作/同行泛指，不将全部标为听众。科学名词多错识待校听。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "增补定义：对mca1给编码与功能释义，atpa等专名需校听。"
+    ],
+    "review_note": "重读全文；保留工具定义/剪刀GPS类比/标记实例；补mca1基因功能的术语解释但错识待听。"
+  },
+  "cross_review": {
+    "note": "重读全文；保留工具定义/剪刀GPS类比/标记实例；补mca1基因功能的术语解释但错识待听。 交叉查看A本稿全部意见后，本稿未发现需要采纳的额外标签或范围修改。 当前保留举例、定义、指令、提问、类比、观众指称；1处仍待确认。",
+    "changes": []
+  }
+}

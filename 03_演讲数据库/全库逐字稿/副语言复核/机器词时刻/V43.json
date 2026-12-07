@@ -1,0 +1,1039 @@
+{
+  "video_id": "V43",
+  "audio_sha256": "e5247ed546932aefaa6402986e8d85e5cb6b667d2f141315e0db8173f3b781b8",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.14,
+      "word": " Hi,",
+      "probability": 0.37976
+    },
+    {
+      "start": 0.22,
+      "end": 0.26,
+      "word": " my",
+      "probability": 0.93275
+    },
+    {
+      "start": 0.26,
+      "end": 0.36,
+      "word": " name",
+      "probability": 0.93275
+    },
+    {
+      "start": 0.36,
+      "end": 0.48,
+      "word": " is",
+      "probability": 0.85907
+    },
+    {
+      "start": 0.48,
+      "end": 0.84,
+      "word": " Akemita.",
+      "probability": 0.4926
+    },
+    {
+      "start": 0.94,
+      "end": 1.06,
+      "word": " I'm",
+      "probability": 0.6995
+    },
+    {
+      "start": 1.06,
+      "end": 1.24,
+      "word": " founded",
+      "probability": 0.54483
+    },
+    {
+      "start": 1.24,
+      "end": 1.4,
+      "word": " by",
+      "probability": 0.6503
+    },
+    {
+      "start": 1.4,
+      "end": 1.84,
+      "word": " Tia",
+      "probability": 0.14852
+    },
+    {
+      "start": 1.84,
+      "end": 2.18,
+      "word": " Sushis,",
+      "probability": 0.26048
+    },
+    {
+      "start": 2.4,
+      "end": 2.86,
+      "word": " building",
+      "probability": 0.57181
+    },
+    {
+      "start": 2.86,
+      "end": 3.14,
+      "word": " brand",
+      "probability": 0.77744
+    },
+    {
+      "start": 3.14,
+      "end": 3.32,
+      "word": " we",
+      "probability": 0.69267
+    },
+    {
+      "start": 3.32,
+      "end": 3.54,
+      "word": " specialize",
+      "probability": 0.68261
+    },
+    {
+      "start": 3.54,
+      "end": 3.82,
+      "word": " in",
+      "probability": 0.98768
+    },
+    {
+      "start": 3.82,
+      "end": 4.04,
+      "word": " creating",
+      "probability": 0.8698
+    },
+    {
+      "start": 4.04,
+      "end": 4.64,
+      "word": " these",
+      "probability": 0.3373
+    },
+    {
+      "start": 4.64,
+      "end": 4.82,
+      "word": " book",
+      "probability": 0.83712
+    },
+    {
+      "start": 4.82,
+      "end": 5.16,
+      "word": " pieces",
+      "probability": 0.96821
+    },
+    {
+      "start": 5.16,
+      "end": 5.5,
+      "word": " for",
+      "probability": 0.96804
+    },
+    {
+      "start": 5.5,
+      "end": 5.82,
+      "word": " everywhere.",
+      "probability": 0.94148
+    },
+    {
+      "start": 6.62,
+      "end": 6.76,
+      "word": " business",
+      "probability": 0.95235
+    },
+    {
+      "start": 6.76,
+      "end": 7.02,
+      "word": " helps",
+      "probability": 0.33063
+    },
+    {
+      "start": 7.02,
+      "end": 7.18,
+      "word": " to",
+      "probability": 0.87831
+    },
+    {
+      "start": 7.18,
+      "end": 7.28,
+      "word": " measure",
+      "probability": 0.68891
+    },
+    {
+      "start": 7.28,
+      "end": 7.56,
+      "word": " problems,",
+      "probability": 0.97413
+    },
+    {
+      "start": 7.8,
+      "end": 7.94,
+      "word": " my",
+      "probability": 0.60811
+    },
+    {
+      "start": 7.94,
+      "end": 8.08,
+      "word": " one",
+      "probability": 0.6241
+    },
+    {
+      "start": 8.08,
+      "end": 8.48,
+      "word": " is",
+      "probability": 0.98419
+    },
+    {
+      "start": 8.48,
+      "end": 9.04,
+      "word": " unemployment",
+      "probability": 0.93558
+    },
+    {
+      "start": 9.04,
+      "end": 9.7,
+      "word": " among",
+      "probability": 0.83809
+    },
+    {
+      "start": 9.7,
+      "end": 9.9,
+      "word": " you",
+      "probability": 0.27639
+    },
+    {
+      "start": 9.9,
+      "end": 10.08,
+      "word": " time",
+      "probability": 0.08809
+    },
+    {
+      "start": 10.08,
+      "end": 10.26,
+      "word": " young",
+      "probability": 0.39683
+    },
+    {
+      "start": 10.26,
+      "end": 10.5,
+      "word": " adults",
+      "probability": 0.83292
+    },
+    {
+      "start": 10.5,
+      "end": 11.64,
+      "word": " who",
+      "probability": 0.8623
+    },
+    {
+      "start": 11.64,
+      "end": 12.0,
+      "word": " have",
+      "probability": 0.9795
+    },
+    {
+      "start": 12.0,
+      "end": 12.18,
+      "word": " no",
+      "probability": 0.97903
+    },
+    {
+      "start": 12.18,
+      "end": 12.42,
+      "word": " viable",
+      "probability": 0.8768
+    },
+    {
+      "start": 12.42,
+      "end": 13.24,
+      "word": " skills",
+      "probability": 0.99148
+    },
+    {
+      "start": 13.24,
+      "end": 14.04,
+      "word": " or",
+      "probability": 0.96317
+    },
+    {
+      "start": 14.04,
+      "end": 14.24,
+      "word": " income",
+      "probability": 0.78151
+    },
+    {
+      "start": 14.24,
+      "end": 14.56,
+      "word": " opportunities.",
+      "probability": 0.95944
+    },
+    {
+      "start": 14.92,
+      "end": 15.18,
+      "word": " I've",
+      "probability": 0.4836
+    },
+    {
+      "start": 15.18,
+      "end": 15.74,
+      "word": " cars",
+      "probability": 0.46352
+    },
+    {
+      "start": 15.74,
+      "end": 15.94,
+      "word": " nine",
+      "probability": 0.15356
+    },
+    {
+      "start": 15.94,
+      "end": 16.12,
+      "word": " to",
+      "probability": 0.98682
+    },
+    {
+      "start": 16.12,
+      "end": 16.3,
+      "word": " five",
+      "probability": 0.99787
+    },
+    {
+      "start": 16.3,
+      "end": 16.54,
+      "word": " jobs",
+      "probability": 0.99783
+    },
+    {
+      "start": 16.54,
+      "end": 17.38,
+      "word": " and",
+      "probability": 0.37244
+    },
+    {
+      "start": 17.38,
+      "end": 17.58,
+      "word": " on",
+      "probability": 0.95656
+    },
+    {
+      "start": 17.58,
+      "end": 17.72,
+      "word": " the",
+      "probability": 0.99929
+    },
+    {
+      "start": 17.72,
+      "end": 17.9,
+      "word": " long",
+      "probability": 0.8545
+    },
+    {
+      "start": 17.9,
+      "end": 18.08,
+      "word": " run",
+      "probability": 0.98806
+    },
+    {
+      "start": 18.08,
+      "end": 18.24,
+      "word": " they",
+      "probability": 0.62111
+    },
+    {
+      "start": 18.24,
+      "end": 18.58,
+      "word": " become",
+      "probability": 0.94547
+    },
+    {
+      "start": 18.58,
+      "end": 18.94,
+      "word": " dependent",
+      "probability": 0.98358
+    },
+    {
+      "start": 18.94,
+      "end": 19.2,
+      "word": " on",
+      "probability": 0.97331
+    },
+    {
+      "start": 19.2,
+      "end": 19.44,
+      "word": " people",
+      "probability": 0.99865
+    },
+    {
+      "start": 19.44,
+      "end": 20.0,
+      "word": " frustrated",
+      "probability": 0.99447
+    },
+    {
+      "start": 20.0,
+      "end": 21.16,
+      "word": " thereby",
+      "probability": 0.54969
+    },
+    {
+      "start": 21.16,
+      "end": 21.56,
+      "word": " leading",
+      "probability": 0.99492
+    },
+    {
+      "start": 21.56,
+      "end": 21.8,
+      "word": " to",
+      "probability": 0.9861
+    },
+    {
+      "start": 21.8,
+      "end": 22.42,
+      "word": " incrementing",
+      "probability": 0.73532
+    },
+    {
+      "start": 22.42,
+      "end": 22.6,
+      "word": " poverty",
+      "probability": 0.98941
+    },
+    {
+      "start": 22.6,
+      "end": 23.52,
+      "word": " and",
+      "probability": 0.982
+    },
+    {
+      "start": 23.52,
+      "end": 23.7,
+      "word": " crime",
+      "probability": 0.27388
+    },
+    {
+      "start": 23.7,
+      "end": 23.96,
+      "word": "-reading",
+      "probability": 0.31311
+    },
+    {
+      "start": 23.96,
+      "end": 24.22,
+      "word": " community.",
+      "probability": 0.73338
+    },
+    {
+      "start": 24.98,
+      "end": 25.02,
+      "word": " All",
+      "probability": 0.83259
+    },
+    {
+      "start": 25.02,
+      "end": 25.18,
+      "word": " my",
+      "probability": 0.98973
+    },
+    {
+      "start": 25.18,
+      "end": 25.42,
+      "word": " business",
+      "probability": 0.895
+    },
+    {
+      "start": 25.42,
+      "end": 25.66,
+      "word": " are",
+      "probability": 0.54758
+    },
+    {
+      "start": 25.66,
+      "end": 25.9,
+      "word": " trained",
+      "probability": 0.49639
+    },
+    {
+      "start": 25.9,
+      "end": 26.36,
+      "word": " people",
+      "probability": 0.99561
+    },
+    {
+      "start": 26.36,
+      "end": 26.86,
+      "word": " to",
+      "probability": 0.89063
+    },
+    {
+      "start": 26.86,
+      "end": 27.08,
+      "word": " help",
+      "probability": 0.99873
+    },
+    {
+      "start": 27.08,
+      "end": 27.26,
+      "word": " them",
+      "probability": 0.90376
+    },
+    {
+      "start": 27.26,
+      "end": 27.44,
+      "word": " to",
+      "probability": 0.46813
+    },
+    {
+      "start": 27.44,
+      "end": 27.54,
+      "word": " be",
+      "probability": 0.95365
+    },
+    {
+      "start": 27.54,
+      "end": 27.8,
+      "word": " self",
+      "probability": 0.99252
+    },
+    {
+      "start": 27.8,
+      "end": 28.22,
+      "word": "-applied",
+      "probability": 0.71154
+    },
+    {
+      "start": 28.22,
+      "end": 28.4,
+      "word": " at",
+      "probability": 0.50432
+    },
+    {
+      "start": 28.4,
+      "end": 28.5,
+      "word": " the",
+      "probability": 0.55786
+    },
+    {
+      "start": 28.5,
+      "end": 28.68,
+      "word": " site",
+      "probability": 0.28618
+    },
+    {
+      "start": 28.68,
+      "end": 28.98,
+      "word": " any",
+      "probability": 0.70533
+    },
+    {
+      "start": 28.98,
+      "end": 29.16,
+      "word": " on",
+      "probability": 0.78159
+    },
+    {
+      "start": 29.16,
+      "end": 29.3,
+      "word": " their",
+      "probability": 0.9491
+    },
+    {
+      "start": 29.3,
+      "end": 29.52,
+      "word": " own",
+      "probability": 0.99828
+    },
+    {
+      "start": 29.52,
+      "end": 29.76,
+      "word": " terms,",
+      "probability": 0.95441
+    },
+    {
+      "start": 29.9,
+      "end": 30.08,
+      "word": " no",
+      "probability": 0.89485
+    },
+    {
+      "start": 30.08,
+      "end": 30.34,
+      "word": " 95",
+      "probability": 0.49546
+    },
+    {
+      "start": 30.34,
+      "end": 30.66,
+      "word": " required.",
+      "probability": 0.87154
+    },
+    {
+      "start": 31.24,
+      "end": 31.3,
+      "word": " The",
+      "probability": 0.95799
+    },
+    {
+      "start": 31.3,
+      "end": 31.46,
+      "word": " second",
+      "probability": 0.99167
+    },
+    {
+      "start": 31.46,
+      "end": 31.76,
+      "word": " problem",
+      "probability": 0.9965
+    },
+    {
+      "start": 31.76,
+      "end": 32.0,
+      "word": " my",
+      "probability": 0.711
+    },
+    {
+      "start": 32.0,
+      "end": 32.42,
+      "word": " business",
+      "probability": 0.98548
+    },
+    {
+      "start": 32.42,
+      "end": 32.76,
+      "word": " solves",
+      "probability": 0.84281
+    },
+    {
+      "start": 32.76,
+      "end": 33.1,
+      "word": " is",
+      "probability": 0.95057
+    },
+    {
+      "start": 33.1,
+      "end": 33.26,
+      "word": " the",
+      "probability": 0.9278
+    },
+    {
+      "start": 33.26,
+      "end": 33.4,
+      "word": " mass",
+      "probability": 0.94344
+    },
+    {
+      "start": 33.4,
+      "end": 33.76,
+      "word": "-produced",
+      "probability": 0.63554
+    },
+    {
+      "start": 33.76,
+      "end": 34.46,
+      "word": " fashion",
+      "probability": 0.81462
+    },
+    {
+      "start": 34.46,
+      "end": 34.76,
+      "word": " jury",
+      "probability": 0.15987
+    },
+    {
+      "start": 34.76,
+      "end": 35.08,
+      "word": " items",
+      "probability": 0.99182
+    },
+    {
+      "start": 35.08,
+      "end": 35.4,
+      "word": " in",
+      "probability": 0.98011
+    },
+    {
+      "start": 35.4,
+      "end": 35.52,
+      "word": " the",
+      "probability": 0.99381
+    },
+    {
+      "start": 35.52,
+      "end": 35.84,
+      "word": " market.",
+      "probability": 0.99161
+    },
+    {
+      "start": 36.32,
+      "end": 36.56,
+      "word": " Most",
+      "probability": 0.97568
+    },
+    {
+      "start": 36.56,
+      "end": 36.72,
+      "word": " whereas",
+      "probability": 0.28176
+    },
+    {
+      "start": 36.72,
+      "end": 36.88,
+      "word": " I",
+      "probability": 0.87789
+    },
+    {
+      "start": 36.88,
+      "end": 37.06,
+      "word": " left",
+      "probability": 0.95515
+    },
+    {
+      "start": 37.06,
+      "end": 37.44,
+      "word": " settling",
+      "probability": 0.84014
+    },
+    {
+      "start": 37.44,
+      "end": 37.8,
+      "word": " for",
+      "probability": 0.99462
+    },
+    {
+      "start": 37.8,
+      "end": 38.2,
+      "word": " generic",
+      "probability": 0.97699
+    },
+    {
+      "start": 38.2,
+      "end": 38.74,
+      "word": " produced",
+      "probability": 0.53805
+    },
+    {
+      "start": 38.74,
+      "end": 39.54,
+      "word": " pieces",
+      "probability": 0.97068
+    },
+    {
+      "start": 39.54,
+      "end": 39.72,
+      "word": " that",
+      "probability": 0.97458
+    },
+    {
+      "start": 39.72,
+      "end": 40.02,
+      "word": " barely",
+      "probability": 0.94841
+    },
+    {
+      "start": 40.02,
+      "end": 40.28,
+      "word": " reflect",
+      "probability": 0.99288
+    },
+    {
+      "start": 40.28,
+      "end": 40.52,
+      "word": " their",
+      "probability": 0.94094
+    },
+    {
+      "start": 40.52,
+      "end": 40.74,
+      "word": " fashion",
+      "probability": 0.99523
+    },
+    {
+      "start": 40.74,
+      "end": 41.22,
+      "word": " sense",
+      "probability": 0.44987
+    },
+    {
+      "start": 41.22,
+      "end": 41.72,
+      "word": " and",
+      "probability": 0.93744
+    },
+    {
+      "start": 41.72,
+      "end": 41.86,
+      "word": " their",
+      "probability": 0.93937
+    },
+    {
+      "start": 41.86,
+      "end": 42.16,
+      "word": " style.",
+      "probability": 0.98869
+    },
+    {
+      "start": 42.82,
+      "end": 43.42,
+      "word": " However,",
+      "probability": 0.98727
+    },
+    {
+      "start": 43.6,
+      "end": 43.7,
+      "word": " my",
+      "probability": 0.77515
+    },
+    {
+      "start": 43.7,
+      "end": 43.96,
+      "word": " business",
+      "probability": 0.99403
+    },
+    {
+      "start": 43.96,
+      "end": 44.52,
+      "word": " creates",
+      "probability": 0.48368
+    },
+    {
+      "start": 44.52,
+      "end": 45.32,
+      "word": " personalized",
+      "probability": 0.94017
+    },
+    {
+      "start": 45.32,
+      "end": 45.68,
+      "word": " baseball",
+      "probability": 0.15399
+    },
+    {
+      "start": 45.68,
+      "end": 46.34,
+      "word": " pieces",
+      "probability": 0.99627
+    },
+    {
+      "start": 46.34,
+      "end": 46.88,
+      "word": " according",
+      "probability": 0.9229
+    },
+    {
+      "start": 46.88,
+      "end": 47.14,
+      "word": " to",
+      "probability": 0.99778
+    },
+    {
+      "start": 47.14,
+      "end": 47.38,
+      "word": " each",
+      "probability": 0.97942
+    },
+    {
+      "start": 47.38,
+      "end": 47.7,
+      "word": " whereas",
+      "probability": 0.90818
+    },
+    {
+      "start": 47.7,
+      "end": 48.4,
+      "word": " fashion",
+      "probability": 0.98295
+    },
+    {
+      "start": 48.4,
+      "end": 48.66,
+      "word": " society",
+      "probability": 0.08744
+    },
+    {
+      "start": 48.66,
+      "end": 49.04,
+      "word": " uniqueness.",
+      "probability": 0.58575
+    },
+    {
+      "start": 49.86,
+      "end": 50.16,
+      "word": " So",
+      "probability": 0.96286
+    },
+    {
+      "start": 50.16,
+      "end": 50.32,
+      "word": " we",
+      "probability": 0.85759
+    },
+    {
+      "start": 50.32,
+      "end": 50.4,
+      "word": " are",
+      "probability": 0.95542
+    },
+    {
+      "start": 50.4,
+      "end": 50.74,
+      "word": " not",
+      "probability": 0.99705
+    },
+    {
+      "start": 50.74,
+      "end": 51.06,
+      "word": " just",
+      "probability": 0.9983
+    },
+    {
+      "start": 51.06,
+      "end": 51.42,
+      "word": " creating",
+      "probability": 0.9948
+    },
+    {
+      "start": 51.42,
+      "end": 51.66,
+      "word": " jury",
+      "probability": 0.53048
+    },
+    {
+      "start": 51.66,
+      "end": 52.3,
+      "word": " work,",
+      "probability": 0.42549
+    },
+    {
+      "start": 52.6,
+      "end": 52.96,
+      "word": " creating",
+      "probability": 0.98987
+    },
+    {
+      "start": 52.96,
+      "end": 53.8,
+      "word": " livelihoods,",
+      "probability": 0.68766
+    },
+    {
+      "start": 53.8,
+      "end": 54.52,
+      "word": " personality",
+      "probability": 0.73255
+    },
+    {
+      "start": 54.52,
+      "end": 55.8,
+      "word": " and",
+      "probability": 0.80734
+    },
+    {
+      "start": 55.8,
+      "end": 56.44,
+      "word": " income",
+      "probability": 0.98612
+    },
+    {
+      "start": 56.44,
+      "end": 57.0,
+      "word": " opportunities",
+      "probability": 0.99518
+    },
+    {
+      "start": 57.0,
+      "end": 58.04,
+      "word": " won't",
+      "probability": 0.89462
+    },
+    {
+      "start": 58.04,
+      "end": 58.12,
+      "word": " be",
+      "probability": 0.99883
+    },
+    {
+      "start": 58.12,
+      "end": 58.24,
+      "word": " that",
+      "probability": 0.895
+    },
+    {
+      "start": 58.24,
+      "end": 58.36,
+      "word": " a",
+      "probability": 0.24619
+    },
+    {
+      "start": 58.36,
+      "end": 58.6,
+      "word": " time.",
+      "probability": 0.96916
+    },
+    {
+      "start": 58.84,
+      "end": 58.9,
+      "word": " Thank",
+      "probability": 0.9838
+    },
+    {
+      "start": 58.9,
+      "end": 59.2,
+      "word": " you.",
+      "probability": 0.98973
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.04,
+      "text": " Hi, my name is Akemita. I'm founded by Tia Sushis, a building brand we specialize in creating"
+    },
+    {
+      "start": 4.04,
+      "end": 9.04,
+      "text": " these book pieces for everywhere. My business helps to measure problems, but my one is unemployment"
+    },
+    {
+      "start": 9.04,
+      "end": 15.74,
+      "text": " among you time young adults who have no viable skills or income opportunities. I've had cars"
+    },
+    {
+      "start": 15.74,
+      "end": 21.8,
+      "text": " nine to five jobs and on the long run they become dependent on people frustrated thereby leading to"
+    },
+    {
+      "start": 21.8,
+      "end": 27.26,
+      "text": " incrementing poverty and crime-reading community. All my business are trained people to help them"
+    },
+    {
+      "start": 27.26,
+      "end": 31.76,
+      "text": " to be self-applied at the site any on their own terms, no 95 required. The second problem"
+    },
+    {
+      "start": 31.76,
+      "end": 37.06,
+      "text": " my business solves is the mass-produced fashion jury items in the market. Most whereas I left"
+    },
+    {
+      "start": 37.06,
+      "end": 42.16,
+      "text": " settling for generic produced pieces that barely reflect their fashion sense and their style."
+    },
+    {
+      "start": 42.82,
+      "end": 47.7,
+      "text": " However, my business creates personalized baseball pieces according to each whereas"
+    },
+    {
+      "start": 47.7,
+      "end": 53.8,
+      "text": " fashion society uniqueness. So we are not just creating jury work, creating livelihoods,"
+    },
+    {
+      "start": 53.8,
+      "end": 59.2,
+      "text": " personality and income opportunities won't be that a time. Thank you."
+    }
+  ],
+  "created_at": "2026-12-07T13:30:47.143353+08:00"
+}

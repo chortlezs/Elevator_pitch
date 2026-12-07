@@ -1,0 +1,35 @@
+{
+  "id": "A10",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "high impact challenges like Chronic Low Back Pain",
+      "occurrence": 0,
+      "reason": "以慢性腰痛说明高影响挑战。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "digital Triggers to Remind Enhances to Motivate and Regulators to Sustain Progress",
+      "occurrence": 0,
+      "reason": "以提醒/激励/维持说明三种机制名称，但Enhances疑为错识。",
+      "uncertain": true
+    }
+  ],
+  "notes": "字幕含连续重复一句，不将其当重述；our/we均为研究团队。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "增补定义：以提醒/激励/维持说明三种机制名称，但Enhances疑为错识。"
+    ],
+    "review_note": "重读全文；保留腰痛实例，增加对Triggers/Enhances/Regulators功能释义候选，字幕重复不计重述。"
+  },
+  "cross_review": {
+    "note": "重读全文；保留腰痛实例，增加对Triggers/Enhances/Regulators功能释义候选，字幕重复不计重述。 交叉查看A本稿全部意见后，本稿未发现需要采纳的额外标签或范围修改。 当前保留举例、定义；1处仍待确认。",
+    "changes": []
+  }
+}

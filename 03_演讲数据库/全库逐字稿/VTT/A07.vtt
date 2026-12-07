@@ -1,0 +1,73 @@
+WEBVTT
+
+00:00:05.839 --> 00:00:10.080
+The landscape around the river changes
+
+00:00:07.600 --> 00:00:12.400
+quite a bit as you move downstream. It
+
+00:00:10.080 --> 00:00:14.480
+starts at high elevation up on Cedar
+
+00:00:12.400 --> 00:00:16.880
+Mountain, moves through Zion National
+
+00:00:14.480 --> 00:00:19.199
+Park and some smaller rural areas before
+
+00:00:16.880 --> 00:00:21.600
+it reaches St. George, which is much
+
+00:00:19.199 --> 00:00:24.080
+lower elevation and higher development
+
+00:00:21.600 --> 00:00:27.119
+compared to up at the top. I'm looking
+
+00:00:24.080 --> 00:00:29.599
+at bird activity along this gradient to
+
+00:00:27.119 --> 00:00:31.599
+see if there are changes in species
+
+00:00:29.599 --> 00:00:33.840
+composition and richness between
+
+00:00:31.599 --> 00:00:34.239
+upstream, midstream, and downstream
+
+00:00:33.840 --> 00:00:36.160
+sites.
+
+00:00:34.239 --> 00:00:39.120
+>> I have five sites along the river from
+
+00:00:36.160 --> 00:00:41.760
+St. George to Springo. At each site, I
+
+00:00:39.120 --> 00:00:44.719
+conduct 10 minute surveys visually and
+
+00:00:41.760 --> 00:00:47.520
+by sound using the Merlin app. Then I
+
+00:00:44.719 --> 00:00:49.840
+use ArcGIS Pro to calculate landscape
+
+00:00:47.520 --> 00:00:52.239
+variables such as the area of developed
+
+00:00:49.840 --> 00:00:54.640
+land within a set distance around each
+
+00:00:52.239 --> 00:00:57.120
+site and see how that relates to bird
+
+00:00:54.640 --> 00:00:59.359
+activity. I expect there to be lower
+
+00:00:57.120 --> 00:01:02.879
+richness at developed sites and to see
+
+00:00:59.359 --> 00:01:02.879
+more urban adapted birds.

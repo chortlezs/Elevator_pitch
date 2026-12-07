@@ -1,0 +1,40 @@
+{
+  "id": "V50",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "small older farmers such as myself",
+      "occurrence": 0,
+      "reason": "用自己作为小农实例。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "They often stay in rural areas that are isolated which means they don't have access to internet to get information to post up productivity.",
+      "occurrence": 0,
+      "reason": "把地理隔绝转述为无法获取线上生产信息的实际含义。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "support us.",
+      "occurrence": 0,
+      "reason": "直接请求听众支持。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "向听众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

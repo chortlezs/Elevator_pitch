@@ -1,0 +1,329 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=x1L_lxSBPtM",
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.16,
+      "end": 3.679,
+      "text": "hi my name is j win and my research"
+    },
+    {
+      "start": 2.12,
+      "end": 6.279,
+      "text": "stream is focused on human AI"
+    },
+    {
+      "start": 3.679,
+      "end": 8.2,
+      "text": "interactions in VR AI is becoming more"
+    },
+    {
+      "start": 6.279,
+      "end": 10.12,
+      "text": "common in daily life from chat boxes to"
+    },
+    {
+      "start": 8.2,
+      "end": 12.44,
+      "text": "Virtual assistance and now even in VR"
+    },
+    {
+      "start": 10.12,
+      "end": 14.0,
+      "text": "environments past research shows that"
+    },
+    {
+      "start": 12.44,
+      "end": 16.48,
+      "text": "humans tend to communicate better with"
+    },
+    {
+      "start": 14.0,
+      "end": 18.68,
+      "text": "other humans than with AI because they"
+    },
+    {
+      "start": 16.48,
+      "end": 20.68,
+      "text": "display a higher Social presence the"
+    },
+    {
+      "start": 18.68,
+      "end": 22.32,
+      "text": "feeling of being together and this high"
+    },
+    {
+      "start": 20.68,
+      "end": 24.56,
+      "text": "level social presence is widely"
+    },
+    {
+      "start": 22.32,
+      "end": 26.96,
+      "text": "recognized as a key factor in enhancing"
+    },
+    {
+      "start": 24.56,
+      "end": 28.56,
+      "text": "Communications outcome however most of"
+    },
+    {
+      "start": 26.96,
+      "end": 31.439,
+      "text": "this research was conducted in a 2d"
+    },
+    {
+      "start": 28.56,
+      "end": 33.28,
+      "text": "setting and my pi team wondered could AI"
+    },
+    {
+      "start": 31.439,
+      "end": 35.239,
+      "text": "feel more socially present in VR where"
+    },
+    {
+      "start": 33.28,
+      "end": 37.04,
+      "text": "it can look and behave more like a human"
+    },
+    {
+      "start": 35.239,
+      "end": 38.399,
+      "text": "to explore this we investigated how"
+    },
+    {
+      "start": 37.04,
+      "end": 41.039,
+      "text": "social presence differ when people"
+    },
+    {
+      "start": 38.399,
+      "end": 43.48,
+      "text": "interact with an AI agent versus a human"
+    },
+    {
+      "start": 41.039,
+      "end": 45.48,
+      "text": "agent in VR we also examined how social"
+    },
+    {
+      "start": 43.48,
+      "end": 47.28,
+      "text": "presence affects user experiences such"
+    },
+    {
+      "start": 45.48,
+      "end": 49.44,
+      "text": "as agent likeability so how much they"
+    },
+    {
+      "start": 47.28,
+      "end": 51.559,
+      "text": "like the agent user satisfaction and"
+    },
+    {
+      "start": 49.44,
+      "end": 53.96,
+      "text": "media enjoyment AK their enjoyment of"
+    },
+    {
+      "start": 51.559,
+      "end": 55.28,
+      "text": "just using VR to test this we conduct an"
+    },
+    {
+      "start": 53.96,
+      "end": 57.12,
+      "text": "in between subjects experiment with"
+    },
+    {
+      "start": 55.28,
+      "end": 59.039,
+      "text": "three groups human agent AI agent and"
+    },
+    {
+      "start": 57.12,
+      "end": 61.16,
+      "text": "alone or the control condition"
+    },
+    {
+      "start": 59.039,
+      "end": 62.84,
+      "text": "participants were a Quest 3 VR headset"
+    },
+    {
+      "start": 61.16,
+      "end": 65.0,
+      "text": "and enter a world in VR chat called"
+    },
+    {
+      "start": 62.84,
+      "end": 66.56,
+      "text": "Lucky Strike bowling after a preest and"
+    },
+    {
+      "start": 65.0,
+      "end": 68.28,
+      "text": "10 minutes training they Bowl three"
+    },
+    {
+      "start": 66.56,
+      "end": 70.479,
+      "text": "rounds while either a playing with a"
+    },
+    {
+      "start": 68.28,
+      "end": 72.64,
+      "text": "human controlled Avatar B playing with"
+    },
+    {
+      "start": 70.479,
+      "end": 74.92,
+      "text": "an AI controlled Avatar or C playing the"
+    },
+    {
+      "start": 72.64,
+      "end": 77.08,
+      "text": "alone mode no interactions were allowed"
+    },
+    {
+      "start": 74.92,
+      "end": 79.08,
+      "text": "only Avatar movements afterwards"
+    },
+    {
+      "start": 77.08,
+      "end": 81.159,
+      "text": "participants completed a post test"
+    },
+    {
+      "start": 79.08,
+      "end": 82.6,
+      "text": "measuring various variables the results"
+    },
+    {
+      "start": 81.159,
+      "end": 84.0,
+      "text": "suggests that participants experien a"
+    },
+    {
+      "start": 82.6,
+      "end": 85.84,
+      "text": "higher level of social presence with a"
+    },
+    {
+      "start": 84.0,
+      "end": 87.759,
+      "text": "human agent compared to an AI agent or"
+    },
+    {
+      "start": 85.84,
+      "end": 89.119,
+      "text": "the loone condition however there was no"
+    },
+    {
+      "start": 87.759,
+      "end": 90.96,
+      "text": "significant difference in perceived"
+    },
+    {
+      "start": 89.119,
+      "end": 92.799,
+      "text": "social presence between the AI agent or"
+    },
+    {
+      "start": 90.96,
+      "end": 94.32,
+      "text": "the loan condition indicating that"
+    },
+    {
+      "start": 92.799,
+      "end": 96.52,
+      "text": "participants did not perceive AI as"
+    },
+    {
+      "start": 94.32,
+      "end": 98.28,
+      "text": "socially present the impact of social"
+    },
+    {
+      "start": 96.52,
+      "end": 100.28,
+      "text": "presence on interactions outcome"
+    },
+    {
+      "start": 98.28,
+      "end": 101.64,
+      "text": "remained robust in the VR environment a"
+    },
+    {
+      "start": 100.28,
+      "end": 103.64,
+      "text": "higher Social presence was linked to"
+    },
+    {
+      "start": 101.64,
+      "end": 106.119,
+      "text": "Greater user satisfaction the agents"
+    },
+    {
+      "start": 103.64,
+      "end": 107.88,
+      "text": "liability and their media enjoyment with"
+    },
+    {
+      "start": 106.119,
+      "end": 109.56,
+      "text": "the rapid advancements of VR technology"
+    },
+    {
+      "start": 107.88,
+      "end": 111.159,
+      "text": "and the growing consumer Market these"
+    },
+    {
+      "start": 109.56,
+      "end": 113.759,
+      "text": "findings serve as a foundation for"
+    },
+    {
+      "start": 111.159,
+      "end": 115.32,
+      "text": "future research on AI in VR and help us"
+    },
+    {
+      "start": 113.759,
+      "end": 117.24,
+      "text": "understand how AI agents can be designed"
+    },
+    {
+      "start": 115.32,
+      "end": 118.759,
+      "text": "to feel more socially present this has"
+    },
+    {
+      "start": 117.24,
+      "end": 121.84,
+      "text": "important applications in areas like"
+    },
+    {
+      "start": 118.759,
+      "end": 121.84,
+      "text": "education and Healthcare"
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=x1L_lxSBPtM",
+  "caption_type": "自动字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:14.303167+08:00",
+  "source_page": "https://www.youtube.com/watch?v=x1L_lxSBPtM",
+  "video_metadata": {
+    "title": "Human-AI Interactions in Virtual Reality [Research Showdown]",
+    "author": "Gia Han Nguyen",
+    "lengthSeconds": "120",
+    "videoId": "x1L_lxSBPtM"
+  }
+}

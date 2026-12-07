@@ -1,0 +1,48 @@
+{
+  "id": "C29",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "folks",
+      "occurrence": 0,
+      "reason": "直呼听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "附带评论",
+      "quote": "snow is deep here folks so excuse wobbling",
+      "occurrence": 0,
+      "reason": "暂离求职主线解释画面晃动并与听众搭话。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "excuse wobbling",
+      "occurrence": 0,
+      "reason": "请求听众包容拍摄晃动。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "thank you for your consideration",
+      "occurrence": 0,
+      "reason": "直接感谢听众考虑。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "I hope to see you on Hamilton Allen soon",
+      "occurrence": 0,
+      "reason": "you指向将见面的评选/观看者。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

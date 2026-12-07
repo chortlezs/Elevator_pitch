@@ -1,0 +1,71 @@
+{
+  "id": "A39",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "ever tried finding an accessible entrance",
+      "occurrence": 0,
+      "reason": "开场省略主语设问听众经历。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "附带评论",
+      "quote": "yeah good luck",
+      "occurrence": 0,
+      "reason": "good luck带讽刺亲近语气，但同时推进问题描述，是否旁语须原声核实。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Google Maps and Apple Maps will take you somewhere but rarely to the right spot",
+      "occurrence": 0,
+      "reason": "you使听众代入导航用户。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "the entrance feels less like a doorway and more like a hidden level in a video game tucked away and impossible to find",
+      "occurrence": 0,
+      "reason": "用游戏隐藏关卡解释无障碍入口难找。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "accessibility isn't one size fits all a ramp might work for one person but be impossible for another",
+      "occurrence": 0,
+      "reason": "以坡道说明无障碍需求差异。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "it doesn't just guide you to an accessible entrance it helps you see it",
+      "occurrence": 0,
+      "reason": "you联系听众对真实视觉导航的理解。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "修订附带评论：good luck带讽刺亲近语气，但同时推进问题描述，是否旁语须原声核实。"
+    ],
+    "review_note": "重读全文；讽刺good luck是在主线内强调找入口困难，关系旁语功能不足，保留不确定而非确定旁语。"
+  },
+  "cross_review": {
+    "note": "重读全文；讽刺good luck是在主线内强调找入口困难，关系旁语功能不足，保留不确定而非确定旁语。 交叉查看A本稿全部意见后，按原文调整了3项范围/功能/不确定说明。 当前保留举例、提问、类比、观众指称、附带评论；1处仍待确认。",
+    "changes": [
+      "同标签完整分句范围统一：观众指称",
+      "同标签完整分句范围统一：类比",
+      "同标签完整分句范围统一：举例"
+    ]
+  }
+}

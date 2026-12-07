@@ -1,0 +1,786 @@
+{
+  "A02": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=75aX76TbPd4",
+    "segment_count": 39,
+    "checked_at": "2026-12-07T11:44:01.589113+08:00"
+  },
+  "A04": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=ynfagi6JF9I",
+    "segment_count": 37,
+    "checked_at": "2026-12-07T11:44:01.615224+08:00"
+  },
+  "A03": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=D1eAelbEMew",
+    "segment_count": 36,
+    "checked_at": "2026-12-07T11:44:01.675781+08:00"
+  },
+  "A08": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=xYgopyrbd60",
+    "segment_count": 19,
+    "checked_at": "2026-12-07T11:44:03.343273+08:00"
+  },
+  "A07": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=j4_rMeR_l90",
+    "segment_count": 24,
+    "checked_at": "2026-12-07T11:44:03.545744+08:00"
+  },
+  "A06": {
+    "status": "未取得",
+    "error": "VideoUnplayable: Could not retrieve a transcript for the video https://www.youtube.com/watch?v=qi7xCmGbOIw! This is most likely caused by:\n\nThe video is unplayable for the following reason: It was removed following a copyright removal request by Free To Use (https://freetouse.com/faq#why-have-i-received-a-copyright-strike)",
+    "video_url": "https://www.youtube.com/watch?v=qi7xCmGbOIw",
+    "checked_at": "2026-12-07T11:44:03.811367+08:00"
+  },
+  "A09": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=lNI7wK-8848",
+    "segment_count": 29,
+    "checked_at": "2026-12-07T11:44:05.045194+08:00"
+  },
+  "A11": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=AeDbasr24C8",
+    "segment_count": 15,
+    "checked_at": "2026-12-07T11:44:05.491331+08:00"
+  },
+  "A10": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=oC2XU_Rbgtk",
+    "segment_count": 9,
+    "checked_at": "2026-12-07T11:44:06.066576+08:00"
+  },
+  "A12": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=GQeGmJZw9dY",
+    "segment_count": 17,
+    "checked_at": "2026-12-07T11:44:06.452667+08:00"
+  },
+  "A13": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=dOU-k2NODYc",
+    "segment_count": 15,
+    "checked_at": "2026-12-07T11:44:07.232611+08:00"
+  },
+  "A14": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=4-JpHVt4kaw",
+    "segment_count": 18,
+    "checked_at": "2026-12-07T11:44:07.976984+08:00"
+  },
+  "A15": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=fAT4ZIPObXY",
+    "segment_count": 14,
+    "checked_at": "2026-12-07T11:44:08.153950+08:00"
+  },
+  "A16": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=P2Cs9whjDeY",
+    "segment_count": 12,
+    "checked_at": "2026-12-07T11:44:08.797335+08:00"
+  },
+  "A23": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=lhg1mnEBZZQ",
+    "segment_count": 54,
+    "checked_at": "2026-12-07T11:44:09.851758+08:00"
+  },
+  "A24": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=3lvIZCCCEPA",
+    "segment_count": 24,
+    "checked_at": "2026-12-07T11:44:09.886199+08:00"
+  },
+  "A25": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=iDM78SAwxsk",
+    "segment_count": 50,
+    "checked_at": "2026-12-07T11:44:10.292600+08:00"
+  },
+  "A27": {
+    "status": "未取得",
+    "error": "VideoUnplayable: Could not retrieve a transcript for the video https://www.youtube.com/watch?v=LWguuP0b0Lw! This is most likely caused by:\n\nThe video is unplayable for the following reason: This video is private\n\nAdditional Details:\n - If the owner of this video has granted you access, please \n - sign in\n - .",
+    "video_url": "https://www.youtube.com/watch?v=LWguuP0b0Lw",
+    "checked_at": "2026-12-07T11:44:11.153011+08:00"
+  },
+  "A26": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=bVrlR7kx3vc",
+    "segment_count": 45,
+    "checked_at": "2026-12-07T11:44:11.329810+08:00"
+  },
+  "A28": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=DXAW44wyMfE",
+    "segment_count": 45,
+    "checked_at": "2026-12-07T11:44:12.137648+08:00"
+  },
+  "A30": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=GyIhh5YQLSc",
+    "segment_count": 61,
+    "checked_at": "2026-12-07T11:44:13.135463+08:00"
+  },
+  "A29": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=v_nfTREEHo0",
+    "segment_count": 54,
+    "checked_at": "2026-12-07T11:44:13.229310+08:00"
+  },
+  "A31": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=x1L_lxSBPtM",
+    "segment_count": 62,
+    "checked_at": "2026-12-07T11:44:14.305696+08:00"
+  },
+  "A32": {
+    "status": "未取得",
+    "error": "IpBlocked: Could not retrieve a transcript for the video https://www.youtube.com/watch?v=JzdhTAXX1-c! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception",
+    "video_url": "https://www.youtube.com/watch?v=JzdhTAXX1-c",
+    "checked_at": "2026-12-07T11:47:02.503221+08:00"
+  },
+  "A33": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=OQbbcLArptA",
+    "segment_count": 46,
+    "checked_at": "2026-12-07T11:44:15.060166+08:00"
+  },
+  "A34": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=3gOj0-Px5Iw",
+    "segment_count": 66,
+    "checked_at": "2026-12-07T11:44:15.953919+08:00"
+  },
+  "A35": {
+    "status": "未取得",
+    "error": "TranscriptsDisabled: Could not retrieve a transcript for the video https://www.youtube.com/watch?v=E-qNLwdZaso! This is most likely caused by:\n\nSubtitles are disabled for this video",
+    "video_url": "https://www.youtube.com/watch?v=E-qNLwdZaso",
+    "checked_at": "2026-12-07T11:44:16.476694+08:00"
+  },
+  "A36": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=QrzrMXyLvLs",
+    "segment_count": 57,
+    "checked_at": "2026-12-07T11:44:16.737638+08:00"
+  },
+  "A37": {
+    "status": "未取得",
+    "error": "VideoUnplayable: Could not retrieve a transcript for the video https://www.youtube.com/watch?v=9P9QmGF9DWs! This is most likely caused by:\n\nThe video is unplayable for the following reason: This video is private\n\nAdditional Details:\n - If the owner of this video has granted you access, please \n - sign in\n - .",
+    "video_url": "https://www.youtube.com/watch?v=9P9QmGF9DWs",
+    "checked_at": "2026-12-07T11:44:16.833906+08:00"
+  },
+  "A39": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=c4EZtyHzxxA",
+    "segment_count": 35,
+    "checked_at": "2026-12-07T11:44:18.860809+08:00"
+  },
+  "A40": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=ygv-_kx4AoQ",
+    "segment_count": 45,
+    "checked_at": "2026-12-07T11:44:19.015808+08:00"
+  },
+  "A38": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=KsxgNKjKg_o",
+    "segment_count": 47,
+    "checked_at": "2026-12-07T11:44:19.025090+08:00"
+  },
+  "A41": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=MfAzg70IRvs",
+    "segment_count": 42,
+    "checked_at": "2026-12-07T11:44:20.533685+08:00"
+  },
+  "A42": {
+    "status": "未取得",
+    "error": "VideoUnavailable: Could not retrieve a transcript for the video https://www.youtube.com/watch?v=OMVTF6rrjvM! This is most likely caused by:\n\nThe video is no longer available",
+    "video_url": "https://www.youtube.com/watch?v=OMVTF6rrjvM",
+    "checked_at": "2026-12-07T11:44:21.090534+08:00"
+  },
+  "A43": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=UM1MRJrBjXA",
+    "segment_count": 51,
+    "checked_at": "2026-12-07T11:44:22.359712+08:00"
+  },
+  "A45": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=nzlPNlVb59U",
+    "segment_count": 39,
+    "checked_at": "2026-12-07T11:44:23.035302+08:00"
+  },
+  "A44": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=cpSJ9EYK0SY",
+    "segment_count": 40,
+    "checked_at": "2026-12-07T11:44:23.506463+08:00"
+  },
+  "A46": {
+    "status": "未取得",
+    "error": "IpBlocked: Could not retrieve a transcript for the video https://www.youtube.com/watch?v=-D_ka3z2vYg! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception",
+    "video_url": "https://www.youtube.com/watch?v=-D_ka3z2vYg",
+    "checked_at": "2026-12-07T11:47:11.386288+08:00"
+  },
+  "A48": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=o6i60dOiEA4",
+    "segment_count": 32,
+    "checked_at": "2026-12-07T11:44:24.603896+08:00"
+  },
+  "A49": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=5KUz0p6RDTk",
+    "segment_count": 26,
+    "checked_at": "2026-12-07T11:44:25.222434+08:00"
+  },
+  "A50": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=uA0pok5FXbM",
+    "segment_count": 22,
+    "checked_at": "2026-12-07T11:44:25.823099+08:00"
+  },
+  "A52": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=8YbA7sr3qZ0",
+    "segment_count": 32,
+    "checked_at": "2026-12-07T11:44:26.402793+08:00"
+  },
+  "A53": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=ATwJoHIQdqI",
+    "segment_count": 29,
+    "checked_at": "2026-12-07T11:44:27.718672+08:00"
+  },
+  "A56": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=1MOuVllTlc0",
+    "segment_count": 49,
+    "checked_at": "2026-12-07T11:44:28.343857+08:00"
+  },
+  "A55": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=SIjtko3uZbk",
+    "segment_count": 20,
+    "checked_at": "2026-12-07T11:44:29.410817+08:00"
+  },
+  "C01": {
+    "status": "未取得",
+    "error": "IpBlocked: Could not retrieve a transcript for the video https://www.youtube.com/watch?v=XrQaUD1B9Xc! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception",
+    "video_url": "https://www.youtube.com/watch?v=XrQaUD1B9Xc",
+    "checked_at": "2026-12-07T11:47:20.575455+08:00"
+  },
+  "C02": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=d-pHWe1S-KQ",
+    "segment_count": 34,
+    "checked_at": "2026-12-07T11:44:29.889618+08:00"
+  },
+  "C03": {
+    "status": "未取得",
+    "error": "TranscriptsDisabled: Could not retrieve a transcript for the video https://www.youtube.com/watch?v=jxdqiI7qJgQ! This is most likely caused by:\n\nSubtitles are disabled for this video",
+    "video_url": "https://www.youtube.com/watch?v=jxdqiI7qJgQ",
+    "checked_at": "2026-12-07T11:44:30.928106+08:00"
+  },
+  "C12": {
+    "status": "待解析来源页",
+    "error": "候选记录没有已核实的独立 YouTube ID",
+    "checked_at": "2026-12-07T11:44:30.934419+08:00"
+  },
+  "C13": {
+    "status": "待解析来源页",
+    "error": "候选记录没有已核实的独立 YouTube ID",
+    "checked_at": "2026-12-07T11:44:30.938446+08:00"
+  },
+  "C08": {
+    "status": "未取得",
+    "error": "TranscriptsDisabled: Could not retrieve a transcript for the video https://www.youtube.com/watch?v=ExbXmrBdyMU! This is most likely caused by:\n\nSubtitles are disabled for this video",
+    "video_url": "https://www.youtube.com/watch?v=ExbXmrBdyMU",
+    "checked_at": "2026-12-07T11:44:31.319047+08:00"
+  },
+  "C09": {
+    "status": "未取得",
+    "error": "TranscriptsDisabled: Could not retrieve a transcript for the video https://www.youtube.com/watch?v=jt-FaHMV3JM! This is most likely caused by:\n\nSubtitles are disabled for this video",
+    "video_url": "https://www.youtube.com/watch?v=jt-FaHMV3JM",
+    "checked_at": "2026-12-07T11:44:31.476606+08:00"
+  },
+  "C17": {
+    "status": "待解析来源页",
+    "error": "候选记录没有已核实的独立 YouTube ID",
+    "checked_at": "2026-12-07T11:44:31.480342+08:00"
+  },
+  "C18": {
+    "status": "待解析来源页",
+    "error": "候选记录没有已核实的独立 YouTube ID",
+    "checked_at": "2026-12-07T11:44:31.483614+08:00"
+  },
+  "C19": {
+    "status": "待解析来源页",
+    "error": "候选记录没有已核实的独立 YouTube ID",
+    "checked_at": "2026-12-07T11:44:31.485908+08:00"
+  },
+  "C15": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=oILz0tffovU",
+    "segment_count": 47,
+    "checked_at": "2026-12-07T11:44:32.100908+08:00"
+  },
+  "C20": {
+    "status": "未取得",
+    "error": "IpBlocked: Could not retrieve a transcript for the video https://www.youtube.com/watch?v=o3Bjd81NmXc! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception",
+    "video_url": "https://www.youtube.com/watch?v=o3Bjd81NmXc",
+    "checked_at": "2026-12-07T11:47:23.257679+08:00"
+  },
+  "C23": {
+    "status": "未取得",
+    "error": "VideoUnplayable: Could not retrieve a transcript for the video https://www.youtube.com/watch?v=IXoMDwh4Cq8! This is most likely caused by:\n\nThe video is unplayable for the following reason: This video is no longer available due to a privacy claim by a third party",
+    "video_url": "https://www.youtube.com/watch?v=IXoMDwh4Cq8",
+    "checked_at": "2026-12-07T11:44:33.271875+08:00"
+  },
+  "C16": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=2k9SCwOUK0Q",
+    "segment_count": 117,
+    "checked_at": "2026-12-07T11:44:33.391524+08:00"
+  },
+  "C25": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=XcTFRd9wT9k",
+    "segment_count": 42,
+    "checked_at": "2026-12-07T11:44:35.109498+08:00"
+  },
+  "C26": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=NRAVRCVaEPw",
+    "segment_count": 46,
+    "checked_at": "2026-12-07T11:44:35.452574+08:00"
+  },
+  "C24": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=O72ZvmbbwN4",
+    "segment_count": 30,
+    "checked_at": "2026-12-07T11:44:35.465179+08:00"
+  },
+  "C28": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=Vnb3MRqF1Vk",
+    "segment_count": 14,
+    "checked_at": "2026-12-07T11:44:37.209702+08:00"
+  },
+  "C30": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=xx-KF5L443w",
+    "segment_count": 30,
+    "checked_at": "2026-12-07T11:44:37.389249+08:00"
+  },
+  "C29": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=K7jNhuzrn6c",
+    "segment_count": 27,
+    "checked_at": "2026-12-07T11:44:38.137941+08:00"
+  },
+  "C31": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=UJs7OPN_oKE",
+    "segment_count": 31,
+    "checked_at": "2026-12-07T11:44:39.215885+08:00"
+  },
+  "C32": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=fMeJebKi5Jc",
+    "segment_count": 29,
+    "checked_at": "2026-12-07T11:44:39.289994+08:00"
+  },
+  "C33": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=sJhoIzhGnkE",
+    "segment_count": 31,
+    "checked_at": "2026-12-07T11:44:39.984065+08:00"
+  },
+  "V02": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=iwwAsp05LnU",
+    "segment_count": 55,
+    "checked_at": "2026-12-07T11:44:41.652874+08:00"
+  },
+  "V03": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=Z0SYbiYacPU",
+    "segment_count": 52,
+    "checked_at": "2026-12-07T11:44:41.857797+08:00"
+  },
+  "V04": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=RPo9e0yctK0",
+    "segment_count": 43,
+    "checked_at": "2026-12-07T11:44:42.310611+08:00"
+  },
+  "V06": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=Kvt7415eYyQ",
+    "segment_count": 56,
+    "checked_at": "2026-12-07T11:44:43.417006+08:00"
+  },
+  "V05": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=zmFrx75A75U",
+    "segment_count": 58,
+    "checked_at": "2026-12-07T11:44:43.446414+08:00"
+  },
+  "V07": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=VB5F8iiaY3g",
+    "segment_count": 47,
+    "checked_at": "2026-12-07T11:44:44.435666+08:00"
+  },
+  "V10": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=JpLO2xa4UpU",
+    "segment_count": 25,
+    "checked_at": "2026-12-07T11:44:45.078969+08:00"
+  },
+  "V08": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=GkWDVjfesBw",
+    "segment_count": 68,
+    "checked_at": "2026-12-07T11:44:45.703786+08:00"
+  },
+  "V14": {
+    "status": "来源冲突待核对",
+    "error": "与另一候选共用视频 ID，但作品题名不同；不自动复用字幕",
+    "checked_at": "2026-12-07T11:44:45.707158+08:00"
+  },
+  "V12": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=2sE5UXVIkz0",
+    "segment_count": 22,
+    "checked_at": "2026-12-07T11:44:46.091748+08:00"
+  },
+  "V16": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=f89Hgj5q_GY",
+    "segment_count": 55,
+    "checked_at": "2026-12-07T11:44:47.102571+08:00"
+  },
+  "V13": {
+    "status": "未取得",
+    "error": "TranscriptsDisabled: Could not retrieve a transcript for the video https://www.youtube.com/watch?v=swyqg5RumNk! This is most likely caused by:\n\nSubtitles are disabled for this video",
+    "video_url": "https://www.youtube.com/watch?v=swyqg5RumNk",
+    "checked_at": "2026-12-07T11:44:47.251451+08:00"
+  },
+  "V17": {
+    "status": "未取得",
+    "error": "IpBlocked: Could not retrieve a transcript for the video https://www.youtube.com/watch?v=cf6pSK3HxqI! This is most likely caused by:\n\nYouTube is blocking requests from your IP. This usually is due to one of the following reasons:\n- You have done too many requests and your IP has been blocked by YouTube\n- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.\n\nWays to work around this are explained in the \"Working around IP bans\" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception",
+    "video_url": "https://www.youtube.com/watch?v=cf6pSK3HxqI",
+    "checked_at": "2026-12-07T11:47:25.636860+08:00"
+  },
+  "V19": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=iW9SKcza27Y",
+    "segment_count": 55,
+    "checked_at": "2026-12-07T11:44:48.940972+08:00"
+  },
+  "V18": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=YJNuSaURrwg",
+    "segment_count": 43,
+    "checked_at": "2026-12-07T11:44:49.399121+08:00"
+  },
+  "V21": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=1xQG1ydthQ8",
+    "segment_count": 46,
+    "checked_at": "2026-12-07T11:44:50.554685+08:00"
+  },
+  "V20": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=wJWpgTMDELM",
+    "segment_count": 48,
+    "checked_at": "2026-12-07T11:44:50.768466+08:00"
+  },
+  "V22": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=Hc80ppT02TI",
+    "segment_count": 48,
+    "checked_at": "2026-12-07T11:44:50.817180+08:00"
+  },
+  "V25": {
+    "status": "待解析来源页",
+    "error": "候选记录没有已核实的独立 YouTube ID",
+    "checked_at": "2026-12-07T11:44:50.821053+08:00"
+  },
+  "V26": {
+    "status": "待解析来源页",
+    "error": "候选记录没有已核实的独立 YouTube ID",
+    "checked_at": "2026-12-07T11:44:50.825578+08:00"
+  },
+  "V27": {
+    "status": "待解析来源页",
+    "error": "候选记录没有已核实的独立 YouTube ID",
+    "checked_at": "2026-12-07T11:44:50.829094+08:00"
+  },
+  "V28": {
+    "status": "待解析来源页",
+    "error": "候选记录没有已核实的独立 YouTube ID",
+    "checked_at": "2026-12-07T11:44:50.832615+08:00"
+  },
+  "V29": {
+    "status": "待解析来源页",
+    "error": "候选记录没有已核实的独立 YouTube ID",
+    "checked_at": "2026-12-07T11:44:50.836261+08:00"
+  },
+  "V30": {
+    "status": "待解析来源页",
+    "error": "候选记录没有已核实的独立 YouTube ID",
+    "checked_at": "2026-12-07T11:44:50.840125+08:00"
+  },
+  "V31": {
+    "status": "待解析来源页",
+    "error": "候选记录没有已核实的独立 YouTube ID",
+    "checked_at": "2026-12-07T11:44:50.844247+08:00"
+  },
+  "V32": {
+    "status": "待解析来源页",
+    "error": "候选记录没有已核实的独立 YouTube ID",
+    "checked_at": "2026-12-07T11:44:50.847529+08:00"
+  },
+  "V33": {
+    "status": "待解析来源页",
+    "error": "候选记录没有已核实的独立 YouTube ID",
+    "checked_at": "2026-12-07T11:44:50.851496+08:00"
+  },
+  "V34": {
+    "status": "待解析来源页",
+    "error": "候选记录没有已核实的独立 YouTube ID",
+    "checked_at": "2026-12-07T11:44:50.855088+08:00"
+  },
+  "V35": {
+    "status": "待解析来源页",
+    "error": "候选记录没有已核实的独立 YouTube ID",
+    "checked_at": "2026-12-07T11:44:50.858873+08:00"
+  },
+  "V36": {
+    "status": "待解析来源页",
+    "error": "候选记录没有已核实的独立 YouTube ID",
+    "checked_at": "2026-12-07T11:44:50.861852+08:00"
+  },
+  "V37": {
+    "status": "待解析来源页",
+    "error": "候选记录没有已核实的独立 YouTube ID",
+    "checked_at": "2026-12-07T11:44:50.865453+08:00"
+  },
+  "V38": {
+    "status": "待解析来源页",
+    "error": "候选记录没有已核实的独立 YouTube ID",
+    "checked_at": "2026-12-07T11:44:50.868254+08:00"
+  },
+  "V39": {
+    "status": "待解析来源页",
+    "error": "候选记录没有已核实的独立 YouTube ID",
+    "checked_at": "2026-12-07T11:44:50.871475+08:00"
+  },
+  "V40": {
+    "status": "待解析来源页",
+    "error": "候选记录没有已核实的独立 YouTube ID",
+    "checked_at": "2026-12-07T11:44:50.875008+08:00"
+  },
+  "V41": {
+    "status": "待解析来源页",
+    "error": "候选记录没有已核实的独立 YouTube ID",
+    "checked_at": "2026-12-07T11:44:50.879531+08:00"
+  },
+  "V42": {
+    "status": "待解析来源页",
+    "error": "候选记录没有已核实的独立 YouTube ID",
+    "checked_at": "2026-12-07T11:44:50.883321+08:00"
+  },
+  "V43": {
+    "status": "待解析来源页",
+    "error": "候选记录没有已核实的独立 YouTube ID",
+    "checked_at": "2026-12-07T11:44:50.886041+08:00"
+  },
+  "V44": {
+    "status": "待解析来源页",
+    "error": "候选记录没有已核实的独立 YouTube ID",
+    "checked_at": "2026-12-07T11:44:50.890178+08:00"
+  },
+  "V45": {
+    "status": "待解析来源页",
+    "error": "候选记录没有已核实的独立 YouTube ID",
+    "checked_at": "2026-12-07T11:44:50.893383+08:00"
+  },
+  "V46": {
+    "status": "待解析来源页",
+    "error": "候选记录没有已核实的独立 YouTube ID",
+    "checked_at": "2026-12-07T11:44:50.896569+08:00"
+  },
+  "V47": {
+    "status": "待解析来源页",
+    "error": "候选记录没有已核实的独立 YouTube ID",
+    "checked_at": "2026-12-07T11:44:50.900050+08:00"
+  },
+  "V48": {
+    "status": "待解析来源页",
+    "error": "候选记录没有已核实的独立 YouTube ID",
+    "checked_at": "2026-12-07T11:44:50.902850+08:00"
+  },
+  "V49": {
+    "status": "待解析来源页",
+    "error": "候选记录没有已核实的独立 YouTube ID",
+    "checked_at": "2026-12-07T11:44:50.905805+08:00"
+  },
+  "V50": {
+    "status": "待解析来源页",
+    "error": "候选记录没有已核实的独立 YouTube ID",
+    "checked_at": "2026-12-07T11:44:50.909399+08:00"
+  },
+  "V51": {
+    "status": "待解析来源页",
+    "error": "候选记录没有已核实的独立 YouTube ID",
+    "checked_at": "2026-12-07T11:44:50.912119+08:00"
+  },
+  "V52": {
+    "status": "待解析来源页",
+    "error": "候选记录没有已核实的独立 YouTube ID",
+    "checked_at": "2026-12-07T11:44:50.915863+08:00"
+  },
+  "V53": {
+    "status": "待解析来源页",
+    "error": "候选记录没有已核实的独立 YouTube ID",
+    "checked_at": "2026-12-07T11:44:50.918575+08:00"
+  },
+  "V54": {
+    "status": "待解析来源页",
+    "error": "候选记录没有已核实的独立 YouTube ID",
+    "checked_at": "2026-12-07T11:44:50.921308+08:00"
+  },
+  "V55": {
+    "status": "待解析来源页",
+    "error": "候选记录没有已核实的独立 YouTube ID",
+    "checked_at": "2026-12-07T11:44:50.924718+08:00"
+  },
+  "V23": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=KHF_8rM082c",
+    "segment_count": 49,
+    "checked_at": "2026-12-07T11:44:52.127101+08:00"
+  },
+  "V57": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=3xn88qYx0OQ",
+    "segment_count": 22,
+    "checked_at": "2026-12-07T11:44:52.267187+08:00"
+  },
+  "V24": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=4A-sml0uHUg",
+    "segment_count": 43,
+    "checked_at": "2026-12-07T11:44:52.601355+08:00"
+  },
+  "V59": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=rqll96RqX7s",
+    "segment_count": 26,
+    "checked_at": "2026-12-07T11:44:53.898272+08:00"
+  },
+  "V61": {
+    "status": "来源冲突待核对",
+    "error": "与另一候选共用视频 ID，但作品题名不同；不自动复用字幕",
+    "checked_at": "2026-12-07T11:44:53.903019+08:00"
+  },
+  "V60": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=YbyBZfbhyOI",
+    "segment_count": 28,
+    "checked_at": "2026-12-07T11:44:54.563569+08:00"
+  },
+  "V58": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=YKHg1wOsZx0",
+    "segment_count": 11,
+    "checked_at": "2026-12-07T11:44:55.019560+08:00"
+  },
+  "V63": {
+    "status": "已获取",
+    "error": "",
+    "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=dqIEE-g_-Uc",
+    "segment_count": 22,
+    "checked_at": "2026-12-07T11:44:56.510174+08:00"
+  }
+}

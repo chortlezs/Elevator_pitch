@@ -1,0 +1,27 @@
+{
+  "id": "A08",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "My research will help us know if current methods of receding after a fire are adequate",
+      "occurrence": 0,
+      "reason": "us可能指研究/管理共同体，亦可能纳入听众，无法从文本唯一确定。",
+      "uncertain": true
+    }
+  ],
+  "notes": "研究方法和意义直述；us可指研究共同体，缺乏明确听众包容线索，保守不标。receding疑为reseed相关错识。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "增补观众指称：us可能指研究/管理共同体，亦可能纳入听众，无法从文本唯一确定。"
+    ],
+    "review_note": "重读全文；us可能纳入受众而不只团队，单列不确定；无明确举例、定义或指令。"
+  },
+  "cross_review": {
+    "note": "重读全文；us可能纳入受众而不只团队，单列不确定；无明确举例、定义或指令。 交叉查看A本稿全部意见后，本稿未发现需要采纳的额外标签或范围修改。 当前保留观众指称；1处仍待确认。",
+    "changes": []
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "A55",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "hello everyone",
+      "occurrence": 0,
+      "reason": "称呼听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "诉诸共享知识",
+      "quote": "as we all know a major problem with the disease cancer is when cells do not follow the rules and end up at a wrong destinations in our body",
+      "occurrence": 0,
+      "reason": "as we all know将癌症细胞失序呈现为共同知识。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "as we all know a major problem with the disease cancer is when cells do not follow the rules and end up at a wrong destinations in our body",
+      "occurrence": 0,
+      "reason": "we/our将听众纳入知识与身体经验。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "cancer cells behave badly by not following these rules",
+      "occurrence": 0,
+      "reason": "以不守规则解释癌细胞迁移异常，拟人类比边界待核。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "thank you",
+      "occurrence": 0,
+      "reason": "向听众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

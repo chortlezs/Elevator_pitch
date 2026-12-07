@@ -1,0 +1,1005 @@
+{
+  "video_id": "V50",
+  "audio_sha256": "a9d6b3643cbb21308a773f9c631a8df79d71d3b8c5a6de0c3e88d0b944828fa1",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 19.28,
+      "end": 19.98,
+      "word": " as",
+      "probability": 0.13288
+    },
+    {
+      "start": 19.98,
+      "end": 20.12,
+      "word": " well",
+      "probability": 0.93131
+    },
+    {
+      "start": 20.12,
+      "end": 20.36,
+      "word": " as",
+      "probability": 0.99454
+    },
+    {
+      "start": 20.36,
+      "end": 20.46,
+      "word": " a",
+      "probability": 0.6381
+    },
+    {
+      "start": 20.46,
+      "end": 20.64,
+      "word": " team",
+      "probability": 0.89782
+    },
+    {
+      "start": 20.64,
+      "end": 20.82,
+      "word": " leader",
+      "probability": 0.9508
+    },
+    {
+      "start": 20.82,
+      "end": 21.34,
+      "word": " of",
+      "probability": 0.18812
+    },
+    {
+      "start": 21.34,
+      "end": 21.6,
+      "word": " server.",
+      "probability": 0.2525
+    },
+    {
+      "start": 22.56,
+      "end": 23.12,
+      "word": " There",
+      "probability": 0.95647
+    },
+    {
+      "start": 23.12,
+      "end": 23.3,
+      "word": " are",
+      "probability": 0.97776
+    },
+    {
+      "start": 23.3,
+      "end": 23.54,
+      "word": " about",
+      "probability": 0.92066
+    },
+    {
+      "start": 23.54,
+      "end": 24.16,
+      "word": " three",
+      "probability": 0.51661
+    },
+    {
+      "start": 24.16,
+      "end": 24.4,
+      "word": " million",
+      "probability": 0.93481
+    },
+    {
+      "start": 24.4,
+      "end": 24.78,
+      "word": " small",
+      "probability": 0.96454
+    },
+    {
+      "start": 24.78,
+      "end": 25.1,
+      "word": "-scale",
+      "probability": 0.81267
+    },
+    {
+      "start": 25.1,
+      "end": 26.22,
+      "word": " funds",
+      "probability": 0.30216
+    },
+    {
+      "start": 26.22,
+      "end": 26.7,
+      "word": " across",
+      "probability": 0.97726
+    },
+    {
+      "start": 26.7,
+      "end": 27.26,
+      "word": " Africa",
+      "probability": 0.97946
+    },
+    {
+      "start": 27.26,
+      "end": 28.18,
+      "word": " with",
+      "probability": 0.60639
+    },
+    {
+      "start": 28.18,
+      "end": 28.72,
+      "word": " small",
+      "probability": 0.95084
+    },
+    {
+      "start": 28.72,
+      "end": 28.96,
+      "word": " older",
+      "probability": 0.10136
+    },
+    {
+      "start": 28.96,
+      "end": 29.26,
+      "word": " farmers,",
+      "probability": 0.7508
+    },
+    {
+      "start": 29.54,
+      "end": 29.58,
+      "word": " such",
+      "probability": 0.94804
+    },
+    {
+      "start": 29.58,
+      "end": 29.72,
+      "word": " as",
+      "probability": 0.99873
+    },
+    {
+      "start": 29.72,
+      "end": 30.16,
+      "word": " myself,",
+      "probability": 0.98348
+    },
+    {
+      "start": 30.38,
+      "end": 30.62,
+      "word": " working",
+      "probability": 0.94843
+    },
+    {
+      "start": 30.62,
+      "end": 30.8,
+      "word": " on",
+      "probability": 0.93368
+    },
+    {
+      "start": 30.8,
+      "end": 30.98,
+      "word": " these",
+      "probability": 0.84782
+    },
+    {
+      "start": 30.98,
+      "end": 31.22,
+      "word": " funds.",
+      "probability": 0.92799
+    },
+    {
+      "start": 31.66,
+      "end": 31.86,
+      "word": " It's",
+      "probability": 0.66305
+    },
+    {
+      "start": 31.86,
+      "end": 32.0,
+      "word": " about",
+      "probability": 0.99457
+    },
+    {
+      "start": 32.0,
+      "end": 32.34,
+      "word": " 70",
+      "probability": 0.89204
+    },
+    {
+      "start": 32.34,
+      "end": 32.72,
+      "word": "%",
+      "probability": 0.8029
+    },
+    {
+      "start": 32.72,
+      "end": 33.08,
+      "word": " of",
+      "probability": 0.98812
+    },
+    {
+      "start": 33.08,
+      "end": 33.22,
+      "word": " the",
+      "probability": 0.98452
+    },
+    {
+      "start": 33.22,
+      "end": 33.5,
+      "word": " food",
+      "probability": 0.98248
+    },
+    {
+      "start": 33.5,
+      "end": 34.24,
+      "word": " consumed",
+      "probability": 0.98796
+    },
+    {
+      "start": 34.24,
+      "end": 34.66,
+      "word": " on",
+      "probability": 0.90174
+    },
+    {
+      "start": 34.66,
+      "end": 34.78,
+      "word": " the",
+      "probability": 0.9863
+    },
+    {
+      "start": 34.78,
+      "end": 35.16,
+      "word": " continent.",
+      "probability": 0.99425
+    },
+    {
+      "start": 35.92,
+      "end": 36.36,
+      "word": " Ironically,",
+      "probability": 0.4402
+    },
+    {
+      "start": 36.88,
+      "end": 36.98,
+      "word": " most",
+      "probability": 0.37185
+    },
+    {
+      "start": 36.98,
+      "end": 37.14,
+      "word": " of",
+      "probability": 0.98507
+    },
+    {
+      "start": 37.14,
+      "end": 37.32,
+      "word": " these",
+      "probability": 0.97987
+    },
+    {
+      "start": 37.32,
+      "end": 37.5,
+      "word": " farmers",
+      "probability": 0.95898
+    },
+    {
+      "start": 37.5,
+      "end": 37.78,
+      "word": " are",
+      "probability": 0.23029
+    },
+    {
+      "start": 37.78,
+      "end": 37.88,
+      "word": " their",
+      "probability": 0.49777
+    },
+    {
+      "start": 37.88,
+      "end": 38.18,
+      "word": " families,",
+      "probability": 0.56984
+    },
+    {
+      "start": 38.42,
+      "end": 38.58,
+      "word": " who",
+      "probability": 0.79754
+    },
+    {
+      "start": 38.58,
+      "end": 38.74,
+      "word": " are",
+      "probability": 0.27843
+    },
+    {
+      "start": 38.74,
+      "end": 38.8,
+      "word": " good",
+      "probability": 0.32584
+    },
+    {
+      "start": 38.8,
+      "end": 38.82,
+      "word": " and",
+      "probability": 0.51515
+    },
+    {
+      "start": 38.82,
+      "end": 39.5,
+      "word": " hungry,",
+      "probability": 0.9331
+    },
+    {
+      "start": 40.16,
+      "end": 40.36,
+      "word": " most",
+      "probability": 0.78177
+    },
+    {
+      "start": 40.36,
+      "end": 40.56,
+      "word": " of",
+      "probability": 0.61708
+    },
+    {
+      "start": 40.56,
+      "end": 40.62,
+      "word": " them",
+      "probability": 0.36272
+    },
+    {
+      "start": 40.62,
+      "end": 40.68,
+      "word": " will",
+      "probability": 0.27819
+    },
+    {
+      "start": 40.68,
+      "end": 41.08,
+      "word": " support",
+      "probability": 0.7103
+    },
+    {
+      "start": 41.08,
+      "end": 41.28,
+      "word": " rich",
+      "probability": 0.4663
+    },
+    {
+      "start": 41.28,
+      "end": 41.62,
+      "word": " and",
+      "probability": 0.77037
+    },
+    {
+      "start": 41.62,
+      "end": 41.78,
+      "word": " the",
+      "probability": 0.07944
+    },
+    {
+      "start": 41.78,
+      "end": 42.06,
+      "word": " poorest.",
+      "probability": 0.66467
+    },
+    {
+      "start": 42.74,
+      "end": 42.94,
+      "word": " They",
+      "probability": 0.98451
+    },
+    {
+      "start": 42.94,
+      "end": 43.12,
+      "word": " often",
+      "probability": 0.52304
+    },
+    {
+      "start": 43.12,
+      "end": 43.94,
+      "word": " stay",
+      "probability": 0.97578
+    },
+    {
+      "start": 43.94,
+      "end": 44.34,
+      "word": " in",
+      "probability": 0.99301
+    },
+    {
+      "start": 44.34,
+      "end": 44.76,
+      "word": " rural",
+      "probability": 0.83403
+    },
+    {
+      "start": 44.76,
+      "end": 45.08,
+      "word": " areas",
+      "probability": 0.99907
+    },
+    {
+      "start": 45.08,
+      "end": 45.44,
+      "word": " that",
+      "probability": 0.94593
+    },
+    {
+      "start": 45.44,
+      "end": 45.64,
+      "word": " are",
+      "probability": 0.70494
+    },
+    {
+      "start": 45.64,
+      "end": 45.98,
+      "word": " selected,",
+      "probability": 0.47265
+    },
+    {
+      "start": 45.98,
+      "end": 46.04,
+      "word": " we",
+      "probability": 0.09006
+    },
+    {
+      "start": 46.04,
+      "end": 46.22,
+      "word": " can",
+      "probability": 0.1001
+    },
+    {
+      "start": 46.22,
+      "end": 46.8,
+      "word": " use",
+      "probability": 0.12359
+    },
+    {
+      "start": 46.8,
+      "end": 46.92,
+      "word": " it",
+      "probability": 0.79996
+    },
+    {
+      "start": 46.92,
+      "end": 47.08,
+      "word": " on",
+      "probability": 0.80499
+    },
+    {
+      "start": 47.08,
+      "end": 47.26,
+      "word": " have",
+      "probability": 0.11894
+    },
+    {
+      "start": 47.26,
+      "end": 47.6,
+      "word": " access",
+      "probability": 0.75546
+    },
+    {
+      "start": 47.6,
+      "end": 47.86,
+      "word": " to",
+      "probability": 0.97859
+    },
+    {
+      "start": 47.86,
+      "end": 48.02,
+      "word": " internet",
+      "probability": 0.70052
+    },
+    {
+      "start": 48.02,
+      "end": 48.58,
+      "word": " to",
+      "probability": 0.66458
+    },
+    {
+      "start": 48.58,
+      "end": 48.76,
+      "word": " get",
+      "probability": 0.98788
+    },
+    {
+      "start": 48.76,
+      "end": 49.18,
+      "word": " information",
+      "probability": 0.97903
+    },
+    {
+      "start": 49.18,
+      "end": 49.62,
+      "word": " to",
+      "probability": 0.81072
+    },
+    {
+      "start": 49.62,
+      "end": 49.78,
+      "word": " build",
+      "probability": 0.25187
+    },
+    {
+      "start": 49.78,
+      "end": 50.08,
+      "word": " stuff",
+      "probability": 0.70702
+    },
+    {
+      "start": 50.08,
+      "end": 51.26,
+      "word": " for",
+      "probability": 0.44154
+    },
+    {
+      "start": 51.26,
+      "end": 51.4,
+      "word": " the",
+      "probability": 0.37491
+    },
+    {
+      "start": 51.4,
+      "end": 51.84,
+      "word": " activity.",
+      "probability": 0.8695
+    },
+    {
+      "start": 52.72,
+      "end": 53.04,
+      "word": " The",
+      "probability": 0.97807
+    },
+    {
+      "start": 53.04,
+      "end": 53.34,
+      "word": " beautiful",
+      "probability": 0.97369
+    },
+    {
+      "start": 53.34,
+      "end": 53.64,
+      "word": " thing",
+      "probability": 0.97878
+    },
+    {
+      "start": 53.64,
+      "end": 53.86,
+      "word": " is",
+      "probability": 0.94993
+    },
+    {
+      "start": 53.86,
+      "end": 53.96,
+      "word": " that",
+      "probability": 0.84251
+    },
+    {
+      "start": 53.96,
+      "end": 54.08,
+      "word": " most",
+      "probability": 0.83581
+    },
+    {
+      "start": 54.08,
+      "end": 54.26,
+      "word": " of",
+      "probability": 0.95918
+    },
+    {
+      "start": 54.26,
+      "end": 54.38,
+      "word": " them",
+      "probability": 0.93127
+    },
+    {
+      "start": 54.38,
+      "end": 54.6,
+      "word": " have",
+      "probability": 0.9667
+    },
+    {
+      "start": 54.6,
+      "end": 55.16,
+      "word": " simple",
+      "probability": 0.98965
+    },
+    {
+      "start": 55.16,
+      "end": 55.98,
+      "word": " mobile",
+      "probability": 0.97829
+    },
+    {
+      "start": 55.98,
+      "end": 56.64,
+      "word": " phones.",
+      "probability": 0.95202
+    },
+    {
+      "start": 57.4,
+      "end": 57.68,
+      "word": " This",
+      "probability": 0.97803
+    },
+    {
+      "start": 57.68,
+      "end": 57.78,
+      "word": " is",
+      "probability": 0.99596
+    },
+    {
+      "start": 57.78,
+      "end": 58.02,
+      "word": " why",
+      "probability": 0.9581
+    },
+    {
+      "start": 58.02,
+      "end": 58.2,
+      "word": " at",
+      "probability": 0.76217
+    },
+    {
+      "start": 58.2,
+      "end": 58.4,
+      "word": " Act",
+      "probability": 0.06312
+    },
+    {
+      "start": 58.4,
+      "end": 58.7,
+      "word": " Summer",
+      "probability": 0.15354
+    },
+    {
+      "start": 58.7,
+      "end": 59.18,
+      "word": " we",
+      "probability": 0.57366
+    },
+    {
+      "start": 59.18,
+      "end": 59.26,
+      "word": " are",
+      "probability": 0.46221
+    },
+    {
+      "start": 59.26,
+      "end": 59.44,
+      "word": " deploying",
+      "probability": 0.76012
+    },
+    {
+      "start": 59.44,
+      "end": 59.94,
+      "word": " a",
+      "probability": 0.16505
+    },
+    {
+      "start": 59.94,
+      "end": 60.22,
+      "word": " peer",
+      "probability": 0.68691
+    },
+    {
+      "start": 60.22,
+      "end": 60.44,
+      "word": "-to",
+      "probability": 0.80392
+    },
+    {
+      "start": 60.44,
+      "end": 60.7,
+      "word": "-peer",
+      "probability": 0.99919
+    },
+    {
+      "start": 60.7,
+      "end": 61.62,
+      "word": " monthly",
+      "probability": 0.30764
+    },
+    {
+      "start": 61.62,
+      "end": 62.0,
+      "word": " sharing",
+      "probability": 0.91653
+    },
+    {
+      "start": 62.0,
+      "end": 62.48,
+      "word": " platform",
+      "probability": 0.99432
+    },
+    {
+      "start": 62.48,
+      "end": 63.18,
+      "word": " and",
+      "probability": 0.49564
+    },
+    {
+      "start": 63.18,
+      "end": 63.32,
+      "word": " that",
+      "probability": 0.07776
+    },
+    {
+      "start": 63.32,
+      "end": 63.44,
+      "word": " will",
+      "probability": 0.42715
+    },
+    {
+      "start": 63.44,
+      "end": 63.66,
+      "word": " come",
+      "probability": 0.20371
+    },
+    {
+      "start": 63.66,
+      "end": 63.88,
+      "word": " as",
+      "probability": 0.94281
+    },
+    {
+      "start": 63.88,
+      "end": 64.56,
+      "word": " questions.",
+      "probability": 0.61535
+    },
+    {
+      "start": 65.48,
+      "end": 65.5,
+      "word": " Get",
+      "probability": 0.90723
+    },
+    {
+      "start": 65.5,
+      "end": 65.92,
+      "word": " answers",
+      "probability": 0.98453
+    },
+    {
+      "start": 65.92,
+      "end": 66.44,
+      "word": " to",
+      "probability": 0.92406
+    },
+    {
+      "start": 66.44,
+      "end": 66.6,
+      "word": " both",
+      "probability": 0.18373
+    },
+    {
+      "start": 66.6,
+      "end": 66.84,
+      "word": " stuff",
+      "probability": 0.27775
+    },
+    {
+      "start": 66.84,
+      "end": 67.02,
+      "word": " for",
+      "probability": 0.79941
+    },
+    {
+      "start": 67.02,
+      "end": 67.1,
+      "word": " the",
+      "probability": 0.92353
+    },
+    {
+      "start": 67.1,
+      "end": 67.58,
+      "word": " activity",
+      "probability": 0.98247
+    },
+    {
+      "start": 67.58,
+      "end": 68.44,
+      "word": " with",
+      "probability": 0.52578
+    },
+    {
+      "start": 68.44,
+      "end": 68.78,
+      "word": " or",
+      "probability": 0.8532
+    },
+    {
+      "start": 68.78,
+      "end": 69.06,
+      "word": " without",
+      "probability": 0.98592
+    },
+    {
+      "start": 69.06,
+      "end": 69.38,
+      "word": " internet",
+      "probability": 0.51822
+    },
+    {
+      "start": 69.38,
+      "end": 69.86,
+      "word": " nearly",
+      "probability": 0.20286
+    },
+    {
+      "start": 69.86,
+      "end": 70.1,
+      "word": " a",
+      "probability": 0.40219
+    },
+    {
+      "start": 70.1,
+      "end": 70.3,
+      "word": " mobile",
+      "probability": 0.99841
+    },
+    {
+      "start": 70.3,
+      "end": 70.74,
+      "word": " phone",
+      "probability": 0.96177
+    },
+    {
+      "start": 70.74,
+      "end": 70.92,
+      "word": " and",
+      "probability": 0.64103
+    },
+    {
+      "start": 70.92,
+      "end": 71.14,
+      "word": " without",
+      "probability": 0.98477
+    },
+    {
+      "start": 71.14,
+      "end": 71.4,
+      "word": " giving",
+      "probability": 0.41174
+    },
+    {
+      "start": 71.4,
+      "end": 71.62,
+      "word": " me",
+      "probability": 0.59064
+    },
+    {
+      "start": 71.62,
+      "end": 71.66,
+      "word": " a",
+      "probability": 0.90024
+    },
+    {
+      "start": 71.66,
+      "end": 71.84,
+      "word": " thumbs",
+      "probability": 0.11848
+    },
+    {
+      "start": 71.84,
+      "end": 72.18,
+      "word": " up",
+      "probability": 0.8429
+    },
+    {
+      "start": 72.18,
+      "end": 72.54,
+      "word": " for",
+      "probability": 0.47319
+    },
+    {
+      "start": 72.54,
+      "end": 72.64,
+      "word": " free.",
+      "probability": 0.9129
+    },
+    {
+      "start": 72.94,
+      "end": 73.02,
+      "word": " So",
+      "probability": 0.87545
+    },
+    {
+      "start": 73.02,
+      "end": 73.28,
+      "word": " support",
+      "probability": 0.63807
+    },
+    {
+      "start": 73.28,
+      "end": 73.5,
+      "word": " us.",
+      "probability": 0.95946
+    },
+    {
+      "start": 74.0,
+      "end": 74.08,
+      "word": " Thank",
+      "probability": 0.99437
+    },
+    {
+      "start": 74.08,
+      "end": 74.3,
+      "word": " you.",
+      "probability": 0.99401
+    }
+  ],
+  "segments": [
+    {
+      "start": 19.28,
+      "end": 21.6,
+      "text": " as well as a team leader of server."
+    },
+    {
+      "start": 22.56,
+      "end": 27.26,
+      "text": " There are about three million small-scale funds across Africa"
+    },
+    {
+      "start": 27.26,
+      "end": 31.22,
+      "text": " with small older farmers, such as myself, working on these funds."
+    },
+    {
+      "start": 31.66,
+      "end": 35.16,
+      "text": " It's about 70% of the food consumed on the continent."
+    },
+    {
+      "start": 35.92,
+      "end": 39.5,
+      "text": " Ironically, most of these farmers are their families, who are good and hungry,"
+    },
+    {
+      "start": 40.16,
+      "end": 42.06,
+      "text": " and most of them will support rich and the poorest."
+    },
+    {
+      "start": 42.74,
+      "end": 45.98,
+      "text": " They often stay in rural areas that are selected,"
+    },
+    {
+      "start": 45.98,
+      "end": 51.84,
+      "text": " we can use it on have access to internet to get information to build stuff for the activity."
+    },
+    {
+      "start": 52.72,
+      "end": 56.64,
+      "text": " The beautiful thing is that most of them have simple mobile phones."
+    },
+    {
+      "start": 57.4,
+      "end": 62.48,
+      "text": " This is why at Act Summer we are deploying a peer-to-peer monthly sharing platform"
+    },
+    {
+      "start": 62.48,
+      "end": 64.56,
+      "text": " and that will come as questions."
+    },
+    {
+      "start": 65.48,
+      "end": 70.74,
+      "text": " Get answers to both stuff for the activity with or without internet nearly a mobile phone"
+    },
+    {
+      "start": 70.74,
+      "end": 72.64,
+      "text": " and without giving me a thumbs up for free."
+    },
+    {
+      "start": 72.94,
+      "end": 73.5,
+      "text": " So support us."
+    },
+    {
+      "start": 74.0,
+      "end": 74.3,
+      "text": " Thank you."
+    }
+  ],
+  "created_at": "2026-12-07T13:29:55.361523+08:00"
+}

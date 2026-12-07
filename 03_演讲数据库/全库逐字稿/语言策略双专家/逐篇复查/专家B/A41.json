@@ -1,0 +1,53 @@
+{
+  "id": "A41",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "but how",
+      "occurrence": 0,
+      "reason": "自问自答引出深海潜艇采样。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "the Alvin a Cree deep sea research submersible",
+      "occurrence": 0,
+      "reason": "解释Alvin为载人深海科研潜艇，Cree疑错。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "doing a DNA instraction to isolate all of our DNA for wet mug samples",
+      "occurrence": 0,
+      "reason": "解释DNA提取做什么，但instraction/wet mug错识严重，待校听。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "now I'll show you the behind",
+      "occurrence": 0,
+      "reason": "可能向观众展示幕后，也可能片中人物对话，字幕不完整。",
+      "uncertain": true
+    }
+  ],
+  "notes": "中间I have an important mission for you等为情景角色对话，非面对当前观众的直接参与资源；序列断裂较多，保守编码。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "增补定义：解释DNA提取做什么，但instraction/wet mug错识严重，待校听。"
+    ],
+    "review_note": "重读全文；任务对话you属于片中角色不标听众，Alvin释义错识仍不确定；补DNA提取的操作释义。"
+  },
+  "cross_review": {
+    "note": "重读全文；任务对话you属于片中角色不标听众，Alvin释义错识仍不确定；补DNA提取的操作释义。 交叉查看A本稿全部意见后，按原文调整了1项范围/功能/不确定说明。 当前保留定义、提问、观众指称；3处仍待确认。",
+    "changes": [
+      "交叉增补观众指称：可能向观众展示幕后，也可能片中人物对话，字幕不完整。"
+    ]
+  }
+}

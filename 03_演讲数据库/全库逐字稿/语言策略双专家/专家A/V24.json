@@ -1,0 +1,56 @@
+{
+  "id": "V24",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "What if their own customers could drive the growth?",
+      "occurrence": 0,
+      "reason": "邀请听众思考客户推动增长。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "诉诸共享知识",
+      "quote": "Word of mouth is more trusted than any other ads.",
+      "occurrence": 0,
+      "reason": "将口碑可信度呈现为无需再论证的共同认识；无显式shared marker，边界待核。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "It's a win-win for both. For brands, more sale, lower risk for shoppers, real rewards for real influence.",
+      "occurrence": 0,
+      "reason": "展开双方共赢的具体含义。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "I hope to share more with you soon.",
+      "occurrence": 0,
+      "reason": "you直接指向后续交流听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Let's make growth simple.",
+      "occurrence": 0,
+      "reason": "邀请听众共同参与。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Let's make growth simple.",
+      "occurrence": 0,
+      "reason": "let us共同指向听众。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

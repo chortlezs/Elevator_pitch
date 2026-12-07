@@ -1,0 +1,112 @@
+{
+  "id": "C32",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "hello world",
+      "occurrence": 0,
+      "reason": "向全球听众问候。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "附带评论",
+      "quote": "and nope I'm not a spy",
+      "occurrence": 0,
+      "reason": "借多国经历插入间谍玩笑。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "I have a couple of things in common with his mesmerizing under the Great Barrier Reef diverse and complex",
+      "occurrence": 0,
+      "reason": "以珊瑚礁多样复杂对应个人特质，字幕连接不清。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "附带评论",
+      "quote": "except I'm not as old and huge and able to be seen from out of space",
+      "occurrence": 0,
+      "reason": "类比后自嘲插话。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "please don't touch",
+      "occurrence": 0,
+      "reason": "引导听众保护珊瑚礁，不触摸。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "we must respect and protect nature from Human disregard",
+      "occurrence": 0,
+      "reason": "要求听众共同尊重保护自然。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we must respect and protect nature from Human disregard",
+      "occurrence": 0,
+      "reason": "we将听众纳入保护义务。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "let's not forget that living the local culture is a must as well",
+      "occurrence": 0,
+      "reason": "引导听众注意当地文化。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "let's not forget that living the local culture is a must as well",
+      "occurrence": 0,
+      "reason": "let us共同纳入文化体验。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "I'll help you see what I see",
+      "occurrence": 0,
+      "reason": "you指向观看其报道的听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "people of the world",
+      "occurrence": 0,
+      "reason": "直接称呼世界听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "remember wisdom begins in Wonder",
+      "occurrence": 0,
+      "reason": "要求听众记住结尾箴言。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "make time for the world today",
+      "occurrence": 0,
+      "reason": "邀请听众留时间探索世界。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

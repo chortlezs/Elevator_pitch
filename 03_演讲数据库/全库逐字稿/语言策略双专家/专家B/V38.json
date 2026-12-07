@@ -1,0 +1,32 @@
+{
+  "id": "V38",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Hi, everyone.",
+      "occurrence": 0,
+      "reason": "称呼所有听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we still need some coffee, Macha or a protein shake when you're studying in the library.",
+      "occurrence": 0,
+      "reason": "we/you将学生听众纳入夜间饮品需求。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "coffee, Macha or a protein shake",
+      "occurrence": 0,
+      "reason": "列举夜间所需饮品。",
+      "uncertain": false
+    }
+  ],
+  "notes": "students scan等第三人称流程不算当前听众指令。"
+}

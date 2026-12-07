@@ -1,0 +1,143 @@
+{
+  "status": "本地自动转写，待人工逐字校听",
+  "source": "公开可访问音轨 / faster-whisper small 本地转写 · https://www.youtube.com/watch?v=JzdhTAXX1-c",
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.55,
+      "text": "Texas is the de facto face of the American Southwest."
+    },
+    {
+      "start": 7.55,
+      "end": 13.55,
+      "text": "But change is the only constant, and today's Texas is a lot different than this Texas."
+    },
+    {
+      "start": 13.55,
+      "end": 16.55,
+      "text": "Or even this Texas."
+    },
+    {
+      "start": 16.55,
+      "end": 21.55,
+      "text": "And the state we love today is a patchwork of all corners of the world."
+    },
+    {
+      "start": 21.55,
+      "end": 25.55,
+      "text": "Texas is the fastest growing state in the United States."
+    },
+    {
+      "start": 25.55,
+      "end": 30.55,
+      "text": "Since 2000, the population of Texas has grown by about 10 million."
+    },
+    {
+      "start": 30.55,
+      "end": 35.23,
+      "text": "So, what does it mean to be a Texan?"
+    },
+    {
+      "start": 35.23,
+      "end": 37.47,
+      "text": "What does Texan sound like?"
+    },
+    {
+      "start": 37.47,
+      "end": 39.83,
+      "text": "How has it changed?"
+    },
+    {
+      "start": 39.83,
+      "end": 48.27,
+      "text": "That's what we at the Texas English Linguistics Lab hope to find out."
+    },
+    {
+      "start": 48.27,
+      "end": 53.67,
+      "text": "Our small team uses census data to analyze and visualize population trends in Texas."
+    },
+    {
+      "start": 53.67,
+      "end": 58.01,
+      "text": "We study interviews collected by the Home to Texas program from Texans to hear about"
+    },
+    {
+      "start": 58.01,
+      "end": 60.31,
+      "text": "their identity and background."
+    },
+    {
+      "start": 60.31,
+      "end": 66.47,
+      "text": "So the beauty of the Home to Texas research component is that students from all over the"
+    },
+    {
+      "start": 66.47,
+      "end": 73.99,
+      "text": "state of Texas are engaged in the same research activities with different faculty."
+    },
+    {
+      "start": 73.99,
+      "end": 77.37,
+      "text": "They are very effective data collectors."
+    },
+    {
+      "start": 77.37,
+      "end": 81.55,
+      "text": "We observed that younger speakers in more urban areas tended to adopt the new Texas"
+    },
+    {
+      "start": 81.55,
+      "end": 86.63,
+      "text": "English, losing features such as the monofungal, ah, and the price vowel, while older speakers"
+    },
+    {
+      "start": 86.63,
+      "end": 89.39,
+      "text": "preserve that classic Texas sound."
+    },
+    {
+      "start": 89.39,
+      "end": 94.03,
+      "text": "And finally, use advanced listening software to analyze linguistic patterns in Texas English"
+    },
+    {
+      "start": 94.03,
+      "end": 99.03,
+      "text": "speakers to understand the variations in the Texas dialect across demographics."
+    },
+    {
+      "start": 99.03,
+      "end": 104.75,
+      "text": "The AIDS, that was my high school year and so that's the one you remember."
+    },
+    {
+      "start": 104.75,
+      "end": 108.67,
+      "text": "From there, we can begin to observe where and who changes coming from."
+    },
+    {
+      "start": 108.67,
+      "end": 112.03,
+      "text": "We can start to understand what makes Texas, Texas."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=JzdhTAXX1-c",
+  "caption_type": "本地ASR",
+  "review_status": "未逐字校听；不得当作已校对字幕",
+  "timing": "模型句段时间（非词级；未经强制对齐）",
+  "retrieved_at": "2026-12-07T11:50:53.755608+08:00",
+  "video_metadata": {
+    "title": "Texas Talks: Voices of The Lone Star State",
+    "author": "Jennifer Smith",
+    "duration": 120,
+    "id": "JzdhTAXX1-c"
+  },
+  "transcription_scope": {
+    "start": 0,
+    "end": 119.9543125,
+    "description": "完整公开视频音轨"
+  }
+}

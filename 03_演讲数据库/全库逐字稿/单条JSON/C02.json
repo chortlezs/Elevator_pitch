@@ -1,0 +1,189 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=d-pHWe1S-KQ",
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.0,
+      "end": 7.8,
+      "text": "Hello, good morning. I am Sheryl"
+    },
+    {
+      "start": 5.2,
+      "end": 10.1,
+      "text": "Megabite, 22 years old, and I am your"
+    },
+    {
+      "start": 7.8,
+      "end": 11.9,
+      "text": "next accounting clerk."
+    },
+    {
+      "start": 10.1,
+      "end": 14.1,
+      "text": "I am a fresh graduate from Xavier"
+    },
+    {
+      "start": 11.9,
+      "end": 15.9,
+      "text": "University at the"
+    },
+    {
+      "start": 14.1,
+      "end": 18.0,
+      "text": "with a bachelor's degree of business"
+    },
+    {
+      "start": 15.9,
+      "end": 23.3,
+      "text": "administration major in financial"
+    },
+    {
+      "start": 18.0,
+      "end": 23.3,
+      "text": "management. My passions are making art,"
+    },
+    {
+      "start": 25.4,
+      "end": 28.1,
+      "text": "editing,"
+    },
+    {
+      "start": 30.5,
+      "end": 33.7,
+      "text": "and dancing."
+    },
+    {
+      "start": 36.7,
+      "end": 40.0,
+      "text": "I can speak English, Tagalog, and"
+    },
+    {
+      "start": 38.8,
+      "end": 42.7,
+      "text": "Visayan."
+    },
+    {
+      "start": 40.0,
+      "end": 46.7,
+      "text": "And also I am capable of using Microsoft"
+    },
+    {
+      "start": 42.7,
+      "end": 48.6,
+      "text": "Word, PowerPoint, and Excel."
+    },
+    {
+      "start": 46.7,
+      "end": 51.9,
+      "text": "I am an optimistic,"
+    },
+    {
+      "start": 48.6,
+      "end": 53.8,
+      "text": "passionate, hardworking, creative, and"
+    },
+    {
+      "start": 51.9,
+      "end": 55.4,
+      "text": "well-organized."
+    },
+    {
+      "start": 53.8,
+      "end": 57.0,
+      "text": "I am applying for the position of"
+    },
+    {
+      "start": 55.4,
+      "end": 59.0,
+      "text": "accounting clerk, which I will"
+    },
+    {
+      "start": 57.0,
+      "end": 61.7,
+      "text": "contribute my learnings in financial"
+    },
+    {
+      "start": 59.0,
+      "end": 65.0,
+      "text": "analysis, economics, investment"
+    },
+    {
+      "start": 61.7,
+      "end": 66.5,
+      "text": "strategies during my bachelor's degree."
+    },
+    {
+      "start": 65.0,
+      "end": 69.5,
+      "text": "I have experience working with"
+    },
+    {
+      "start": 66.5,
+      "end": 72.3,
+      "text": "Mitsubishi Motors, Cagayan de Oro during"
+    },
+    {
+      "start": 69.5,
+      "end": 74.8,
+      "text": "my internship, wherein it develops my"
+    },
+    {
+      "start": 72.3,
+      "end": 77.4,
+      "text": "skills and gives me great insight into"
+    },
+    {
+      "start": 74.8,
+      "end": 79.5,
+      "text": "how the industry works."
+    },
+    {
+      "start": 77.4,
+      "end": 82.1,
+      "text": "I am willing to do my best and learn new"
+    },
+    {
+      "start": 79.5,
+      "end": 83.4,
+      "text": "things so that I could be truly globally"
+    },
+    {
+      "start": 82.1,
+      "end": 85.1,
+      "text": "competitive."
+    },
+    {
+      "start": 83.4,
+      "end": 86.5,
+      "text": "Feel free to connect with my number and"
+    },
+    {
+      "start": 85.1,
+      "end": 88.2,
+      "text": "Gmail."
+    },
+    {
+      "start": 86.5,
+      "end": 91.3,
+      "text": "Thank you for lending your time watching"
+    },
+    {
+      "start": 88.2,
+      "end": 91.3,
+      "text": "my video resume."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=d-pHWe1S-KQ",
+  "caption_type": "自动字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:29.885981+08:00",
+  "source_page": "https://www.youtube.com/watch?v=d-pHWe1S-KQ",
+  "video_metadata": {
+    "title": "VIDEO RESUME | Sheryl Gabay",
+    "author": "Sheryl Gabay",
+    "lengthSeconds": "91",
+    "videoId": "d-pHWe1S-KQ"
+  }
+}

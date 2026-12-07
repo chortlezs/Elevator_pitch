@@ -1,0 +1,79 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=P2Cs9whjDeY",
+  "language": "en-CA",
+  "segments": [
+    {
+      "start": 11.6,
+      "end": 15.92,
+      "text": "With the Earth's growing population, the \nneed for increased food production has led"
+    },
+    {
+      "start": 15.92,
+      "end": 20.64,
+      "text": "to continuous intensive farming, using \nnitrogen-phosphorus fertilizers without"
+    },
+    {
+      "start": 20.64,
+      "end": 25.92,
+      "text": "resting periods. Excess fertilizers wash into \nsurface waters or percolate into groundwater,"
+    },
+    {
+      "start": 25.92,
+      "end": 31.04,
+      "text": "also affected by urban sewage not connected to \ntreatment plants, adding nitrogen and phosphorus."
+    },
+    {
+      "start": 31.04,
+      "end": 35.68,
+      "text": "These contaminants, from agriculture and \nresidential areas contribute to eutrophication,"
+    },
+    {
+      "start": 35.68,
+      "end": 40.72,
+      "text": "biodiversity loss, and, when in drinking \nwater, to form potential carcinogens."
+    },
+    {
+      "start": 40.72,
+      "end": 45.76,
+      "text": "My supervisor and I are developing a constructed \nwetland, a biofilter system using plants, soil,"
+    },
+    {
+      "start": 45.76,
+      "end": 49.76,
+      "text": "and microorganisms. By immobilizing \na specific nanoparticle, we enhance"
+    },
+    {
+      "start": 49.76,
+      "end": 54.16,
+      "text": "the soil's ability to support microbial \nlife and increase contaminant adsorption."
+    },
+    {
+      "start": 54.16,
+      "end": 59.04,
+      "text": "This cost effective biofilter maximizes the \nconversion of nitrates to nitrogen gas and"
+    },
+    {
+      "start": 59.04,
+      "end": 64.48,
+      "text": "adsorbs phosphorus, removing them from runoff and \nwastewater even in cold conditions. Periodically,"
+    },
+    {
+      "start": 64.48,
+      "end": 70.24,
+      "text": "we renew the system by using the enriched soil \nas fertilizer and replacing it with fresh soil."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=P2Cs9whjDeY",
+  "caption_type": "人工字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:08.794019+08:00",
+  "source_page": "https://www.youtube.com/watch?v=P2Cs9whjDeY",
+  "video_metadata": {
+    "title": "Green Filters: Innovating Wastewater Treatment for a Sustainable Future_ Ehsan Shafiepour",
+    "author": "uOGRADflix Concours-Competition",
+    "lengthSeconds": "71",
+    "videoId": "P2Cs9whjDeY"
+  }
+}

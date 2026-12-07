@@ -1,0 +1,16 @@
+{
+  "id": "C09",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "参加很多志工活动 如金山、金滩、金河、关怀教养院以及独进班",
+      "occurrence": 0,
+      "reason": "以活动例子说明志工经历，名称ASR待核。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

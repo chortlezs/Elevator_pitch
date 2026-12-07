@@ -1,0 +1,39 @@
+{
+  "id": "V23",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we're still using ineffective tools to teach the future generation.",
+      "occurrence": 0,
+      "reason": "we可指教育者/社会共同体，当前听众是否包含其中不明。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "build moodbot, an alarm bot, and a music bot, or take it apart, remix, and invent their own projects.",
+      "occurrence": 0,
+      "reason": "以几个机器人例子说明套件可建作品。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "B2B markets, including school camps and after school programs",
+      "occurrence": 0,
+      "reason": "以营地和课后项目说明B2B市场。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "保留候选并标不确定：we可指教育者/社会共同体，当前听众是否包含其中不明。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

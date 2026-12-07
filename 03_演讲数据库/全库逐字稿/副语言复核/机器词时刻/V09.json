@@ -1,0 +1,1412 @@
+{
+  "video_id": "V09",
+  "audio_sha256": "1fb215ca4f653a4302d72c62d3d82e855747de6b5a88e5913689defbf47e188d",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 1.17,
+      "end": 1.67,
+      "word": " Alright,",
+      "probability": 0.24559
+    },
+    {
+      "start": 1.77,
+      "end": 1.87,
+      "word": " my",
+      "probability": 0.9721
+    },
+    {
+      "start": 1.87,
+      "end": 1.99,
+      "word": " name",
+      "probability": 0.99483
+    },
+    {
+      "start": 1.99,
+      "end": 2.11,
+      "word": " is",
+      "probability": 0.69149
+    },
+    {
+      "start": 2.11,
+      "end": 2.25,
+      "word": " Gavin",
+      "probability": 0.91662
+    },
+    {
+      "start": 2.25,
+      "end": 2.55,
+      "word": " Clark.",
+      "probability": 0.87987
+    },
+    {
+      "start": 10.64,
+      "end": 11.08,
+      "word": " So",
+      "probability": 0.38537
+    },
+    {
+      "start": 11.08,
+      "end": 11.22,
+      "word": " did",
+      "probability": 0.80188
+    },
+    {
+      "start": 11.22,
+      "end": 11.32,
+      "word": " you",
+      "probability": 0.99845
+    },
+    {
+      "start": 11.32,
+      "end": 11.48,
+      "word": " know",
+      "probability": 0.99241
+    },
+    {
+      "start": 11.48,
+      "end": 11.58,
+      "word": " that",
+      "probability": 0.91052
+    },
+    {
+      "start": 11.58,
+      "end": 11.7,
+      "word": " there",
+      "probability": 0.93838
+    },
+    {
+      "start": 11.7,
+      "end": 11.86,
+      "word": " are",
+      "probability": 0.82895
+    },
+    {
+      "start": 11.86,
+      "end": 12.0,
+      "word": " over",
+      "probability": 0.95805
+    },
+    {
+      "start": 12.0,
+      "end": 12.46,
+      "word": " 12",
+      "probability": 0.9314
+    },
+    {
+      "start": 12.46,
+      "end": 12.88,
+      "word": " million",
+      "probability": 0.97869
+    },
+    {
+      "start": 12.88,
+      "end": 13.22,
+      "word": " boats",
+      "probability": 0.65724
+    },
+    {
+      "start": 13.22,
+      "end": 13.44,
+      "word": " registered",
+      "probability": 0.90921
+    },
+    {
+      "start": 13.44,
+      "end": 13.76,
+      "word": " in",
+      "probability": 0.90069
+    },
+    {
+      "start": 13.76,
+      "end": 13.84,
+      "word": " the",
+      "probability": 0.94978
+    },
+    {
+      "start": 13.84,
+      "end": 14.0,
+      "word": " United",
+      "probability": 0.93019
+    },
+    {
+      "start": 14.0,
+      "end": 14.26,
+      "word": " States",
+      "probability": 0.99811
+    },
+    {
+      "start": 14.26,
+      "end": 14.4,
+      "word": " of",
+      "probability": 0.98328
+    },
+    {
+      "start": 14.4,
+      "end": 14.7,
+      "word": " America?",
+      "probability": 0.99772
+    },
+    {
+      "start": 15.0,
+      "end": 15.12,
+      "word": " That",
+      "probability": 0.73764
+    },
+    {
+      "start": 15.12,
+      "end": 15.28,
+      "word": " means",
+      "probability": 0.99081
+    },
+    {
+      "start": 15.28,
+      "end": 15.46,
+      "word": " that",
+      "probability": 0.96065
+    },
+    {
+      "start": 15.46,
+      "end": 15.62,
+      "word": " over",
+      "probability": 0.98516
+    },
+    {
+      "start": 15.62,
+      "end": 15.94,
+      "word": " 12",
+      "probability": 0.98804
+    },
+    {
+      "start": 15.94,
+      "end": 16.22,
+      "word": " million",
+      "probability": 0.98938
+    },
+    {
+      "start": 16.22,
+      "end": 16.58,
+      "word": " people",
+      "probability": 0.98515
+    },
+    {
+      "start": 16.58,
+      "end": 16.74,
+      "word": " have",
+      "probability": 0.83197
+    },
+    {
+      "start": 16.74,
+      "end": 16.88,
+      "word": " the",
+      "probability": 0.99471
+    },
+    {
+      "start": 16.88,
+      "end": 17.1,
+      "word": " same",
+      "probability": 0.99884
+    },
+    {
+      "start": 17.1,
+      "end": 17.46,
+      "word": " problem.",
+      "probability": 0.99414
+    },
+    {
+      "start": 17.96,
+      "end": 18.1,
+      "word": " How",
+      "probability": 0.99016
+    },
+    {
+      "start": 18.1,
+      "end": 18.16,
+      "word": " do",
+      "probability": 0.99729
+    },
+    {
+      "start": 18.16,
+      "end": 18.26,
+      "word": " I",
+      "probability": 0.99742
+    },
+    {
+      "start": 18.26,
+      "end": 18.42,
+      "word": " protect",
+      "probability": 0.88788
+    },
+    {
+      "start": 18.42,
+      "end": 18.74,
+      "word": " my",
+      "probability": 0.99751
+    },
+    {
+      "start": 18.74,
+      "end": 18.92,
+      "word": " boat?",
+      "probability": 0.79558
+    },
+    {
+      "start": 20.1,
+      "end": 20.54,
+      "word": " There's",
+      "probability": 0.9246
+    },
+    {
+      "start": 20.54,
+      "end": 20.58,
+      "word": " a",
+      "probability": 0.99719
+    },
+    {
+      "start": 20.58,
+      "end": 20.72,
+      "word": " lot",
+      "probability": 0.99902
+    },
+    {
+      "start": 20.72,
+      "end": 20.82,
+      "word": " of",
+      "probability": 0.9978
+    },
+    {
+      "start": 20.82,
+      "end": 21.18,
+      "word": " solutions",
+      "probability": 0.98275
+    },
+    {
+      "start": 21.18,
+      "end": 21.4,
+      "word": " out",
+      "probability": 0.9962
+    },
+    {
+      "start": 21.4,
+      "end": 21.62,
+      "word": " there.",
+      "probability": 0.99423
+    },
+    {
+      "start": 21.92,
+      "end": 22.06,
+      "word": " of",
+      "probability": 0.99701
+    },
+    {
+      "start": 22.06,
+      "end": 22.18,
+      "word": " our",
+      "probability": 0.95558
+    },
+    {
+      "start": 22.18,
+      "end": 22.32,
+      "word": " main",
+      "probability": 0.94
+    },
+    {
+      "start": 22.32,
+      "end": 22.52,
+      "word": " ones",
+      "probability": 0.95836
+    },
+    {
+      "start": 22.52,
+      "end": 22.68,
+      "word": " that",
+      "probability": 0.89936
+    },
+    {
+      "start": 22.68,
+      "end": 22.8,
+      "word": " we",
+      "probability": 0.99827
+    },
+    {
+      "start": 22.8,
+      "end": 23.0,
+      "word": " do",
+      "probability": 0.99257
+    },
+    {
+      "start": 23.0,
+      "end": 23.48,
+      "word": " as",
+      "probability": 0.82194
+    },
+    {
+      "start": 23.48,
+      "end": 23.54,
+      "word": " a",
+      "probability": 0.98904
+    },
+    {
+      "start": 23.54,
+      "end": 23.8,
+      "word": " country",
+      "probability": 0.99618
+    },
+    {
+      "start": 23.8,
+      "end": 24.06,
+      "word": " is",
+      "probability": 0.89373
+    },
+    {
+      "start": 24.06,
+      "end": 24.12,
+      "word": " we",
+      "probability": 0.87672
+    },
+    {
+      "start": 24.12,
+      "end": 24.22,
+      "word": " have",
+      "probability": 0.99563
+    },
+    {
+      "start": 24.22,
+      "end": 24.38,
+      "word": " boat",
+      "probability": 0.99302
+    },
+    {
+      "start": 24.38,
+      "end": 24.62,
+      "word": " covers.",
+      "probability": 0.69245
+    },
+    {
+      "start": 25.06,
+      "end": 25.18,
+      "word": " Those",
+      "probability": 0.98234
+    },
+    {
+      "start": 25.18,
+      "end": 25.32,
+      "word": " are",
+      "probability": 0.99705
+    },
+    {
+      "start": 25.32,
+      "end": 25.66,
+      "word": " susceptible",
+      "probability": 0.99796
+    },
+    {
+      "start": 25.66,
+      "end": 26.24,
+      "word": " to",
+      "probability": 0.99822
+    },
+    {
+      "start": 26.24,
+      "end": 27.0,
+      "word": " water",
+      "probability": 0.99428
+    },
+    {
+      "start": 27.0,
+      "end": 27.34,
+      "word": " filling",
+      "probability": 0.99572
+    },
+    {
+      "start": 27.34,
+      "end": 27.62,
+      "word": " up",
+      "probability": 0.99576
+    },
+    {
+      "start": 27.62,
+      "end": 27.86,
+      "word": " and",
+      "probability": 0.95093
+    },
+    {
+      "start": 27.86,
+      "end": 28.24,
+      "word": " destroying",
+      "probability": 0.99844
+    },
+    {
+      "start": 28.24,
+      "end": 28.46,
+      "word": " the",
+      "probability": 0.94419
+    },
+    {
+      "start": 28.46,
+      "end": 28.9,
+      "word": " interior",
+      "probability": 0.99686
+    },
+    {
+      "start": 28.9,
+      "end": 29.16,
+      "word": " of",
+      "probability": 0.99412
+    },
+    {
+      "start": 29.16,
+      "end": 29.24,
+      "word": " our",
+      "probability": 0.99512
+    },
+    {
+      "start": 29.24,
+      "end": 29.46,
+      "word": " boats",
+      "probability": 0.94351
+    },
+    {
+      "start": 30.06,
+      "end": 30.3,
+      "word": " and",
+      "probability": 0.73149
+    },
+    {
+      "start": 30.3,
+      "end": 30.74,
+      "word": " also",
+      "probability": 0.98254
+    },
+    {
+      "start": 30.74,
+      "end": 31.26,
+      "word": " destroying",
+      "probability": 0.99792
+    },
+    {
+      "start": 31.26,
+      "end": 31.46,
+      "word": " the",
+      "probability": 0.98652
+    },
+    {
+      "start": 31.46,
+      "end": 31.78,
+      "word": " cover",
+      "probability": 0.99604
+    },
+    {
+      "start": 31.78,
+      "end": 32.14,
+      "word": " itself.",
+      "probability": 0.99842
+    },
+    {
+      "start": 32.14,
+      "end": 32.78,
+      "word": " So",
+      "probability": 0.30009
+    },
+    {
+      "start": 32.78,
+      "end": 32.96,
+      "word": " how",
+      "probability": 0.46121
+    },
+    {
+      "start": 32.96,
+      "end": 33.04,
+      "word": " do",
+      "probability": 0.95771
+    },
+    {
+      "start": 33.04,
+      "end": 33.12,
+      "word": " we",
+      "probability": 0.98011
+    },
+    {
+      "start": 33.12,
+      "end": 33.24,
+      "word": " think,",
+      "probability": 0.19038
+    },
+    {
+      "start": 33.46,
+      "end": 33.6,
+      "word": " and",
+      "probability": 0.94436
+    },
+    {
+      "start": 33.6,
+      "end": 33.72,
+      "word": " there",
+      "probability": 0.90976
+    },
+    {
+      "start": 33.72,
+      "end": 33.84,
+      "word": " are",
+      "probability": 0.83441
+    },
+    {
+      "start": 33.84,
+      "end": 34.02,
+      "word": " many",
+      "probability": 0.79554
+    },
+    {
+      "start": 34.02,
+      "end": 34.4,
+      "word": " people",
+      "probability": 0.98703
+    },
+    {
+      "start": 34.4,
+      "end": 34.6,
+      "word": " that",
+      "probability": 0.92689
+    },
+    {
+      "start": 34.6,
+      "end": 34.74,
+      "word": " have",
+      "probability": 0.61251
+    },
+    {
+      "start": 34.74,
+      "end": 34.92,
+      "word": " come",
+      "probability": 0.99321
+    },
+    {
+      "start": 34.92,
+      "end": 35.2,
+      "word": " before",
+      "probability": 0.99287
+    },
+    {
+      "start": 35.2,
+      "end": 35.48,
+      "word": " me,",
+      "probability": 0.99643
+    },
+    {
+      "start": 35.78,
+      "end": 35.88,
+      "word": " have",
+      "probability": 0.81463
+    },
+    {
+      "start": 35.88,
+      "end": 36.04,
+      "word": " tried",
+      "probability": 0.99315
+    },
+    {
+      "start": 36.04,
+      "end": 36.18,
+      "word": " to",
+      "probability": 0.99233
+    },
+    {
+      "start": 36.18,
+      "end": 36.3,
+      "word": " solve",
+      "probability": 0.99668
+    },
+    {
+      "start": 36.3,
+      "end": 36.5,
+      "word": " this",
+      "probability": 0.98741
+    },
+    {
+      "start": 36.5,
+      "end": 36.66,
+      "word": " problem",
+      "probability": 0.99277
+    },
+    {
+      "start": 36.66,
+      "end": 36.84,
+      "word": " as",
+      "probability": 0.95229
+    },
+    {
+      "start": 36.84,
+      "end": 37.0,
+      "word": " well.",
+      "probability": 0.99951
+    },
+    {
+      "start": 37.48,
+      "end": 37.66,
+      "word": " There's",
+      "probability": 0.94612
+    },
+    {
+      "start": 37.66,
+      "end": 37.84,
+      "word": " poll",
+      "probability": 0.17109
+    },
+    {
+      "start": 37.84,
+      "end": 38.24,
+      "word": " support,",
+      "probability": 0.99823
+    },
+    {
+      "start": 38.28,
+      "end": 38.42,
+      "word": " which",
+      "probability": 0.97361
+    },
+    {
+      "start": 38.42,
+      "end": 38.56,
+      "word": " is",
+      "probability": 0.99395
+    },
+    {
+      "start": 38.56,
+      "end": 38.66,
+      "word": " a",
+      "probability": 0.98529
+    },
+    {
+      "start": 38.66,
+      "end": 38.88,
+      "word": " single",
+      "probability": 0.99923
+    },
+    {
+      "start": 38.88,
+      "end": 39.14,
+      "word": " poll",
+      "probability": 0.998
+    },
+    {
+      "start": 39.14,
+      "end": 39.28,
+      "word": " that",
+      "probability": 0.93105
+    },
+    {
+      "start": 39.28,
+      "end": 39.46,
+      "word": " goes",
+      "probability": 0.99659
+    },
+    {
+      "start": 39.46,
+      "end": 39.6,
+      "word": " in",
+      "probability": 0.98173
+    },
+    {
+      "start": 39.6,
+      "end": 39.66,
+      "word": " the",
+      "probability": 0.99741
+    },
+    {
+      "start": 39.66,
+      "end": 39.88,
+      "word": " middle",
+      "probability": 0.9988
+    },
+    {
+      "start": 39.88,
+      "end": 40.0,
+      "word": " of",
+      "probability": 0.98585
+    },
+    {
+      "start": 40.0,
+      "end": 40.02,
+      "word": " the",
+      "probability": 0.98053
+    },
+    {
+      "start": 40.02,
+      "end": 40.26,
+      "word": " boat.",
+      "probability": 0.30153
+    },
+    {
+      "start": 40.98,
+      "end": 41.16,
+      "word": " It",
+      "probability": 0.59059
+    },
+    {
+      "start": 41.16,
+      "end": 41.34,
+      "word": " doesn't",
+      "probability": 0.97967
+    },
+    {
+      "start": 41.34,
+      "end": 41.48,
+      "word": " really",
+      "probability": 0.99379
+    },
+    {
+      "start": 41.48,
+      "end": 41.68,
+      "word": " make",
+      "probability": 0.78328
+    },
+    {
+      "start": 41.68,
+      "end": 41.82,
+      "word": " the",
+      "probability": 0.85848
+    },
+    {
+      "start": 41.82,
+      "end": 42.06,
+      "word": " problem",
+      "probability": 0.99488
+    },
+    {
+      "start": 42.06,
+      "end": 42.28,
+      "word": " of",
+      "probability": 0.975
+    },
+    {
+      "start": 42.28,
+      "end": 42.88,
+      "word": " the",
+      "probability": 0.98053
+    },
+    {
+      "start": 42.88,
+      "end": 43.1,
+      "word": " water",
+      "probability": 0.9995
+    },
+    {
+      "start": 43.1,
+      "end": 43.44,
+      "word": " because",
+      "probability": 0.44324
+    },
+    {
+      "start": 43.44,
+      "end": 43.56,
+      "word": " it",
+      "probability": 0.99387
+    },
+    {
+      "start": 43.56,
+      "end": 43.62,
+      "word": " will",
+      "probability": 0.35624
+    },
+    {
+      "start": 43.62,
+      "end": 43.8,
+      "word": " still",
+      "probability": 0.75574
+    },
+    {
+      "start": 43.8,
+      "end": 44.0,
+      "word": " sink",
+      "probability": 0.9974
+    },
+    {
+      "start": 44.0,
+      "end": 44.24,
+      "word": " into",
+      "probability": 0.82854
+    },
+    {
+      "start": 44.24,
+      "end": 44.38,
+      "word": " the",
+      "probability": 0.99801
+    },
+    {
+      "start": 44.38,
+      "end": 44.62,
+      "word": " middle.",
+      "probability": 0.99564
+    },
+    {
+      "start": 45.48,
+      "end": 45.84,
+      "word": " Screwing",
+      "probability": 0.40367
+    },
+    {
+      "start": 45.84,
+      "end": 46.04,
+      "word": " brackets",
+      "probability": 0.99173
+    },
+    {
+      "start": 46.04,
+      "end": 46.38,
+      "word": " which",
+      "probability": 0.30883
+    },
+    {
+      "start": 46.38,
+      "end": 46.7,
+      "word": " destroy",
+      "probability": 0.98681
+    },
+    {
+      "start": 46.7,
+      "end": 46.98,
+      "word": " our",
+      "probability": 0.99272
+    },
+    {
+      "start": 46.98,
+      "end": 47.2,
+      "word": " boats,",
+      "probability": 0.85599
+    },
+    {
+      "start": 48.04,
+      "end": 48.18,
+      "word": " and",
+      "probability": 0.77044
+    },
+    {
+      "start": 48.18,
+      "end": 49.74,
+      "word": " as",
+      "probability": 0.83134
+    },
+    {
+      "start": 49.74,
+      "end": 49.9,
+      "word": " well",
+      "probability": 0.9986
+    },
+    {
+      "start": 49.9,
+      "end": 50.14,
+      "word": " as",
+      "probability": 0.98975
+    },
+    {
+      "start": 50.14,
+      "end": 50.38,
+      "word": " making",
+      "probability": 0.99358
+    },
+    {
+      "start": 50.38,
+      "end": 50.6,
+      "word": " their",
+      "probability": 0.98926
+    },
+    {
+      "start": 50.6,
+      "end": 50.78,
+      "word": " own",
+      "probability": 0.99803
+    },
+    {
+      "start": 50.78,
+      "end": 51.04,
+      "word": " nature",
+      "probability": 0.66004
+    },
+    {
+      "start": 51.04,
+      "end": 51.3,
+      "word": " frame,",
+      "probability": 0.48254
+    },
+    {
+      "start": 51.56,
+      "end": 51.58,
+      "word": " which",
+      "probability": 0.97621
+    },
+    {
+      "start": 51.58,
+      "end": 51.66,
+      "word": " are",
+      "probability": 0.47759
+    },
+    {
+      "start": 51.66,
+      "end": 51.82,
+      "word": " hard",
+      "probability": 0.99116
+    },
+    {
+      "start": 51.82,
+      "end": 51.96,
+      "word": " to",
+      "probability": 0.99844
+    },
+    {
+      "start": 51.96,
+      "end": 52.1,
+      "word": " deal",
+      "probability": 0.99706
+    },
+    {
+      "start": 52.1,
+      "end": 52.3,
+      "word": " with",
+      "probability": 0.99902
+    },
+    {
+      "start": 52.3,
+      "end": 52.54,
+      "word": " and",
+      "probability": 0.65447
+    },
+    {
+      "start": 52.54,
+      "end": 52.72,
+      "word": " take",
+      "probability": 0.96563
+    },
+    {
+      "start": 52.72,
+      "end": 52.8,
+      "word": " a",
+      "probability": 0.99402
+    },
+    {
+      "start": 52.8,
+      "end": 52.94,
+      "word": " lot",
+      "probability": 0.99303
+    },
+    {
+      "start": 52.94,
+      "end": 53.02,
+      "word": " of",
+      "probability": 0.99787
+    },
+    {
+      "start": 53.02,
+      "end": 53.22,
+      "word": " time.",
+      "probability": 0.99882
+    },
+    {
+      "start": 53.58,
+      "end": 53.9,
+      "word": " So",
+      "probability": 0.97751
+    },
+    {
+      "start": 53.9,
+      "end": 54.12,
+      "word": " here's",
+      "probability": 0.97727
+    },
+    {
+      "start": 54.12,
+      "end": 54.24,
+      "word": " my",
+      "probability": 0.9992
+    },
+    {
+      "start": 54.24,
+      "end": 54.6,
+      "word": " solution.",
+      "probability": 0.99545
+    },
+    {
+      "start": 55.56,
+      "end": 56.0,
+      "word": " Self",
+      "probability": 0.20449
+    },
+    {
+      "start": 56.0,
+      "end": 56.26,
+      "word": "-lifting",
+      "probability": 0.71917
+    },
+    {
+      "start": 56.26,
+      "end": 56.54,
+      "word": " boat",
+      "probability": 0.5557
+    },
+    {
+      "start": 56.54,
+      "end": 56.76,
+      "word": " cover.",
+      "probability": 0.96229
+    },
+    {
+      "start": 57.0,
+      "end": 57.06,
+      "word": " This",
+      "probability": 0.97972
+    },
+    {
+      "start": 57.06,
+      "end": 57.18,
+      "word": " is",
+      "probability": 0.99622
+    },
+    {
+      "start": 57.18,
+      "end": 57.26,
+      "word": " a",
+      "probability": 0.96065
+    },
+    {
+      "start": 57.26,
+      "end": 57.38,
+      "word": " boat",
+      "probability": 0.99609
+    },
+    {
+      "start": 57.38,
+      "end": 57.62,
+      "word": " cover",
+      "probability": 0.98929
+    },
+    {
+      "start": 57.62,
+      "end": 58.24,
+      "word": " that",
+      "probability": 0.9767
+    },
+    {
+      "start": 58.24,
+      "end": 58.6,
+      "word": " has",
+      "probability": 0.98521
+    },
+    {
+      "start": 58.6,
+      "end": 58.78,
+      "word": " uniform",
+      "probability": 0.98071
+    },
+    {
+      "start": 58.78,
+      "end": 59.38,
+      "word": " pressure",
+      "probability": 0.98742
+    },
+    {
+      "start": 59.38,
+      "end": 59.76,
+      "word": " across",
+      "probability": 0.98072
+    },
+    {
+      "start": 59.76,
+      "end": 60.22,
+      "word": " that",
+      "probability": 0.22413
+    },
+    {
+      "start": 60.22,
+      "end": 60.44,
+      "word": " goes",
+      "probability": 0.99703
+    },
+    {
+      "start": 60.44,
+      "end": 60.74,
+      "word": " up",
+      "probability": 0.99629
+    },
+    {
+      "start": 60.74,
+      "end": 60.9,
+      "word": " and",
+      "probability": 0.99553
+    },
+    {
+      "start": 60.9,
+      "end": 61.2,
+      "word": " over",
+      "probability": 0.99921
+    },
+    {
+      "start": 61.2,
+      "end": 62.02,
+      "word": " so",
+      "probability": 0.62973
+    },
+    {
+      "start": 62.02,
+      "end": 62.16,
+      "word": " that",
+      "probability": 0.96642
+    },
+    {
+      "start": 62.16,
+      "end": 62.42,
+      "word": " there's",
+      "probability": 0.91492
+    },
+    {
+      "start": 62.42,
+      "end": 62.56,
+      "word": " no",
+      "probability": 0.99635
+    },
+    {
+      "start": 62.56,
+      "end": 62.88,
+      "word": " sinking",
+      "probability": 0.95186
+    },
+    {
+      "start": 62.88,
+      "end": 63.3,
+      "word": " in",
+      "probability": 0.70729
+    },
+    {
+      "start": 63.3,
+      "end": 63.98,
+      "word": " the",
+      "probability": 0.96999
+    },
+    {
+      "start": 63.98,
+      "end": 64.16,
+      "word": " boat",
+      "probability": 0.99488
+    },
+    {
+      "start": 64.16,
+      "end": 64.46,
+      "word": " cover",
+      "probability": 0.9925
+    },
+    {
+      "start": 64.46,
+      "end": 64.82,
+      "word": " itself.",
+      "probability": 0.99284
+    },
+    {
+      "start": 65.28,
+      "end": 65.42,
+      "word": " It's",
+      "probability": 0.95037
+    },
+    {
+      "start": 65.42,
+      "end": 65.6,
+      "word": " quick",
+      "probability": 0.98998
+    },
+    {
+      "start": 65.6,
+      "end": 65.76,
+      "word": " and",
+      "probability": 0.99352
+    },
+    {
+      "start": 65.76,
+      "end": 65.96,
+      "word": " simple",
+      "probability": 0.9798
+    },
+    {
+      "start": 65.96,
+      "end": 66.18,
+      "word": " to",
+      "probability": 0.99294
+    },
+    {
+      "start": 66.18,
+      "end": 66.34,
+      "word": " put",
+      "probability": 0.99906
+    },
+    {
+      "start": 66.34,
+      "end": 66.5,
+      "word": " on,",
+      "probability": 0.99675
+    },
+    {
+      "start": 66.66,
+      "end": 66.78,
+      "word": " taking",
+      "probability": 0.94205
+    },
+    {
+      "start": 66.78,
+      "end": 67.0,
+      "word": " only",
+      "probability": 0.91831
+    },
+    {
+      "start": 67.0,
+      "end": 67.14,
+      "word": " a",
+      "probability": 0.99382
+    },
+    {
+      "start": 67.14,
+      "end": 67.32,
+      "word": " few",
+      "probability": 0.99904
+    },
+    {
+      "start": 67.32,
+      "end": 67.64,
+      "word": " seconds.",
+      "probability": 0.99791
+    },
+    {
+      "start": 68.58,
+      "end": 68.7,
+      "word": " is",
+      "probability": 0.85613
+    },
+    {
+      "start": 68.7,
+      "end": 68.9,
+      "word": " cheaper",
+      "probability": 0.99926
+    },
+    {
+      "start": 68.9,
+      "end": 69.18,
+      "word": " than",
+      "probability": 0.98184
+    },
+    {
+      "start": 69.18,
+      "end": 69.26,
+      "word": " your",
+      "probability": 0.97186
+    },
+    {
+      "start": 69.26,
+      "end": 69.38,
+      "word": " typical",
+      "probability": 0.98006
+    },
+    {
+      "start": 69.38,
+      "end": 69.68,
+      "word": " boat",
+      "probability": 0.99127
+    },
+    {
+      "start": 69.68,
+      "end": 69.98,
+      "word": " cover.",
+      "probability": 0.99628
+    },
+    {
+      "start": 70.28,
+      "end": 70.5,
+      "word": " Thank",
+      "probability": 0.98797
+    },
+    {
+      "start": 70.5,
+      "end": 70.64,
+      "word": " you.",
+      "probability": 0.98806
+    }
+  ],
+  "segments": [
+    {
+      "start": 1.17,
+      "end": 2.55,
+      "text": " Alright, my name is Gavin Clark."
+    },
+    {
+      "start": 10.64,
+      "end": 14.7,
+      "text": " So did you know that there are over 12 million boats registered in the United States of America?"
+    },
+    {
+      "start": 15.0,
+      "end": 17.46,
+      "text": " That means that over 12 million people have the same problem."
+    },
+    {
+      "start": 17.96,
+      "end": 18.92,
+      "text": " How do I protect my boat?"
+    },
+    {
+      "start": 20.1,
+      "end": 21.62,
+      "text": " There's a lot of solutions out there."
+    },
+    {
+      "start": 21.92,
+      "end": 24.62,
+      "text": " One of our main ones that we do as a country is we have boat covers."
+    },
+    {
+      "start": 25.06,
+      "end": 29.46,
+      "text": " Those are susceptible to water filling up and destroying the interior of our boats"
+    },
+    {
+      "start": 30.06,
+      "end": 32.14,
+      "text": " and also destroying the cover itself."
+    },
+    {
+      "start": 32.14,
+      "end": 37.0,
+      "text": " So how do we think, and there are many people that have come before me, and have tried to solve this problem as well."
+    },
+    {
+      "start": 37.48,
+      "end": 40.26,
+      "text": " There's poll support, which is a single poll that goes in the middle of the boat."
+    },
+    {
+      "start": 40.98,
+      "end": 44.62,
+      "text": " It doesn't really make the problem of the water because it will still sink into the middle."
+    },
+    {
+      "start": 45.48,
+      "end": 53.22,
+      "text": " Screwing brackets which destroy our boats, and as well as making their own nature frame, which are hard to deal with and take a lot of time."
+    },
+    {
+      "start": 53.58,
+      "end": 54.6,
+      "text": " So here's my solution."
+    },
+    {
+      "start": 55.56,
+      "end": 61.2,
+      "text": " Self-lifting boat cover. This is a boat cover that has uniform pressure across that goes up and over"
+    },
+    {
+      "start": 61.2,
+      "end": 67.64,
+      "text": " so that there's no sinking in the boat cover itself. It's quick and simple to put on, taking only a few seconds."
+    },
+    {
+      "start": 68.58,
+      "end": 70.64,
+      "text": " It is cheaper than your typical boat cover. Thank you."
+    }
+  ],
+  "created_at": "2026-12-07T13:28:36.851624+08:00"
+}

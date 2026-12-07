@@ -1,0 +1,16 @@
+{
+  "id": "A05",
+  "expert": "A",
+  "status": "done",
+  "annotations": [],
+  "notes": "全文为研究背景、方法、结果和推论；we/our指研究团队，没有明确四类阐释或五类参与资源。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "A05：与B对照本篇全文后，保持无明确命中：主线自述/研究或产品事实未形成足够的九类功能证据。",
+    "changes": []
+  }
+}

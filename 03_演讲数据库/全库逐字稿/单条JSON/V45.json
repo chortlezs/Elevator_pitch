@@ -1,0 +1,152 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "Kaltura 平台字幕（制作方式未标明） / 公开播放器 · https://www.play.mdx.ac.uk/media/Sai%2BAli%2B-%2BMindHaven/1_tlqrs2l8/411068722",
+  "language": "en_gb",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.2,
+      "text": "You wake up on Saturday morning,"
+    },
+    {
+      "start": 2.2,
+      "end": 4.72,
+      "text": "you want to go somewhere, somewhere calm,"
+    },
+    {
+      "start": 4.72,
+      "end": 7.48,
+      "text": "comfortable, but 2 hours later,"
+    },
+    {
+      "start": 7.48,
+      "end": 9.72,
+      "text": "you're still scrolling through reviews,"
+    },
+    {
+      "start": 9.72,
+      "end": 11.4,
+      "text": "trying to answer one question."
+    },
+    {
+      "start": 11.4,
+      "end": 13.76,
+      "text": "How does this place actually feel?"
+    },
+    {
+      "start": 13.76,
+      "end": 15.36,
+      "text": "Will it be loud,"
+    },
+    {
+      "start": 15.36,
+      "end": 17.44,
+      "text": "crowded, overwhelming,"
+    },
+    {
+      "start": 17.44,
+      "end": 19.0,
+      "text": "or calm enough to stay?"
+    },
+    {
+      "start": 19.0,
+      "end": 22.48,
+      "text": "For over 700,000 autistic people in the UK,"
+    },
+    {
+      "start": 22.48,
+      "end": 25.64,
+      "text": "this is not a Saturday inconvenience."
+    },
+    {
+      "start": 25.64,
+      "end": 27.2,
+      "text": "It is every outing,"
+    },
+    {
+      "start": 27.2,
+      "end": 29.29,
+      "text": "every journey, and every decision."
+    },
+    {
+      "start": 29.29,
+      "end": 32.34,
+      "text": "Mind Haven exists to answer this question."
+    },
+    {
+      "start": 32.34,
+      "end": 34.18,
+      "text": "It helps people to find"
+    },
+    {
+      "start": 34.18,
+      "end": 35.98,
+      "text": "senses friendly places with"
+    },
+    {
+      "start": 35.98,
+      "end": 37.54,
+      "text": "the help of comfort School,"
+    },
+    {
+      "start": 37.54,
+      "end": 39.7,
+      "text": "which is built using public data,"
+    },
+    {
+      "start": 39.7,
+      "end": 42.3,
+      "text": "and we have already mapped more than"
+    },
+    {
+      "start": 42.3,
+      "end": 45.54,
+      "text": "197,000 locations in London."
+    },
+    {
+      "start": 45.54,
+      "end": 47.66,
+      "text": "We also secured our first letter"
+    },
+    {
+      "start": 47.66,
+      "end": 49.9,
+      "text": "of interest and preparing for the pilot."
+    },
+    {
+      "start": 49.9,
+      "end": 51.18,
+      "text": "Mind Haven is not"
+    },
+    {
+      "start": 51.18,
+      "end": 52.82,
+      "text": "here to make cities smarter."
+    },
+    {
+      "start": 52.82,
+      "end": 54.38,
+      "text": "It is here to make cities"
+    },
+    {
+      "start": 54.38,
+      "end": 56.06,
+      "text": "kinder for everyone."
+    },
+    {
+      "start": 56.06,
+      "end": 57.9,
+      "text": "Thank you."
+    }
+  ],
+  "video_url": "https://www.play.mdx.ac.uk/media/Sai%2BAli%2B-%2BMindHaven/1_tlqrs2l8/411068722",
+  "caption_type": "平台字幕，人工/自动未确认",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:45:30.225439+08:00",
+  "video_metadata": {
+    "title": "Sai Ali - MindHaven",
+    "duration": 57,
+    "id": "1_tlqrs2l8"
+  }
+}

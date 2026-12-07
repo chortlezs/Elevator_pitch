@@ -1,0 +1,55 @@
+{
+  "id": "A07",
+  "expert": "A",
+  "status": "done",
+  "fields": {
+    "purpose": {
+      "value": "介绍河流景观梯度与鸟类调查",
+      "status": "supported",
+      "evidence": "逐字稿：“looking at bird activity along this gradient”",
+      "source": "共同逐字稿 A07；https://www.youtube.com/watch?v=j4_rMeR_l90",
+      "alternatives": []
+    },
+    "audience_type": {
+      "value": "普通听众",
+      "status": "inferred",
+      "evidence": "科研短时传播/竞赛来源及本篇通俗解释方式支持面向广泛听众的推测，原听众名单未核。",
+      "source": "既有来源记录：https://research.utahtech.edu/research-in-a-minute-contest/；原视频：https://www.youtube.com/watch?v=j4_rMeR_l90",
+      "alternatives": []
+    },
+    "audience_size": {
+      "value": null,
+      "status": "uncertain",
+      "evidence": "未取得原交流人数、场地或听众画面证据；公开上传不代表原听众规模。",
+      "source": "既有来源记录：https://research.utahtech.edu/research-in-a-minute-contest/；原视频：https://www.youtube.com/watch?v=j4_rMeR_l90",
+      "alternatives": [
+        "单人",
+        "小规模",
+        "大规模"
+      ]
+    },
+    "context": {
+      "value": "竞赛",
+      "status": "supported",
+      "evidence": "现有材料形式/赛事名单：“比赛／一分钟科研视频”；官方获提名名单对应单条视频。原页按作者署名，未披露讲题；姓名为参赛署名，出镜待核。",
+      "source": "既有来源记录：https://research.utahtech.edu/research-in-a-minute-contest/；原视频：https://www.youtube.com/watch?v=j4_rMeR_l90",
+      "alternatives": []
+    },
+    "duration": {
+      "value": 61.0,
+      "status": "supported",
+      "evidence": "复用既有视频时长：61秒 · 原视频平台播放器元数据；可能包含片头片尾，净演讲起止未人工划定。",
+      "source": "数据库整片时长秒及其时长依据；https://www.youtube.com/watch?v=j4_rMeR_l90",
+      "alternatives": [],
+      "scope": "video_runtime"
+    },
+    "format": {
+      "value": "预录视频",
+      "status": "supported",
+      "evidence": "现有来源明确Research in a Minute科研视频作品。",
+      "source": "既有来源记录：https://research.utahtech.edu/research-in-a-minute-contest/；原视频：https://www.youtube.com/watch?v=j4_rMeR_l90",
+      "alternatives": []
+    }
+  },
+  "notes": "依据现有逐字稿与来源记录判读，本轮未播放视频或重新访问来源；未知项保留。"
+}

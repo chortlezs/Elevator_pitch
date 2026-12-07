@@ -1,0 +1,29 @@
+{
+  "id": "V59",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "As an incoming college student, wouldn't it be nice to know exactly what you want to do with your life?",
+      "occurrence": 0,
+      "reason": "反问邀请听众认同入学前明晰方向的需要。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "what you want to do with your life?",
+      "occurrence": 0,
+      "reason": "you/your将听众置于学生角色。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

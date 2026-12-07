@@ -1,0 +1,79 @@
+{
+  "id": "V20",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Filipinos are known for our hospitality.",
+      "occurrence": 0,
+      "reason": "our以菲律宾共同体纳入听众，若非菲律宾听众则边界不同。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "诉诸共享知识",
+      "quote": "Filipinos are known for our hospitality.",
+      "occurrence": 0,
+      "reason": "known for将热情好客作为公认印象。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "附带评论",
+      "quote": "So hospitable that even natural calamities are frequent visitors.",
+      "occurrence": 0,
+      "reason": "自然灾害作频繁访客的幽默推进问题主线，关系旁语功能不能确定。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "Traditional relieved food like instant noodles",
+      "occurrence": 0,
+      "reason": "以方便面说明救济食品。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "How do we achieve this?",
+      "occurrence": 0,
+      "reason": "自问自答引出分销模式。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "partner with us and join our mission to empow our nation by putting innovation at the heart of nutrition with masoy.",
+      "occurrence": 0,
+      "reason": "邀请听众合作加入使命。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "our nation",
+      "occurrence": 0,
+      "reason": "our以国家共同体连接听众，受众身份待核。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you very much.",
+      "occurrence": 0,
+      "reason": "向听众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "修订附带评论：自然灾害作频繁访客的幽默推进问题主线，关系旁语功能不能确定。"
+    ],
+    "review_note": "重读全文；国家our未必指现场听众，保留不确定；灾害访客幽默同时承担问题导入，旁语也不确定。"
+  }
+}

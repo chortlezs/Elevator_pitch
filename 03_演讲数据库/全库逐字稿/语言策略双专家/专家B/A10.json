@@ -1,0 +1,16 @@
+{
+  "id": "A10",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "high impact challenges like Chronic Low Back Pain",
+      "occurrence": 0,
+      "reason": "以慢性腰痛说明高影响挑战。",
+      "uncertain": false
+    }
+  ],
+  "notes": "字幕含连续重复一句，不将其当重述；our/we均为研究团队。"
+}

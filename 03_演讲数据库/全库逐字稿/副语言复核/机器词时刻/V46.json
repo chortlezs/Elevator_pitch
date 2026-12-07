@@ -1,0 +1,860 @@
+{
+  "video_id": "V46",
+  "audio_sha256": "63716e7462185b63351933d65938c94b9923207318a0c2381652b0fc38228254",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.32,
+      "word": " For",
+      "probability": 0.8167
+    },
+    {
+      "start": 0.32,
+      "end": 0.5,
+      "word": " law",
+      "probability": 0.87447
+    },
+    {
+      "start": 0.5,
+      "end": 0.94,
+      "word": " students,",
+      "probability": 0.99381
+    },
+    {
+      "start": 1.48,
+      "end": 1.64,
+      "word": " the",
+      "probability": 0.9
+    },
+    {
+      "start": 1.64,
+      "end": 1.78,
+      "word": " main",
+      "probability": 0.99646
+    },
+    {
+      "start": 1.78,
+      "end": 2.12,
+      "word": " challenge",
+      "probability": 0.99251
+    },
+    {
+      "start": 2.12,
+      "end": 2.68,
+      "word": " is",
+      "probability": 0.98564
+    },
+    {
+      "start": 2.68,
+      "end": 2.86,
+      "word": " not",
+      "probability": 0.99627
+    },
+    {
+      "start": 2.86,
+      "end": 3.58,
+      "word": " understanding",
+      "probability": 0.97801
+    },
+    {
+      "start": 3.58,
+      "end": 4.02,
+      "word": " the",
+      "probability": 0.96589
+    },
+    {
+      "start": 4.02,
+      "end": 4.28,
+      "word": " law,",
+      "probability": 0.999
+    },
+    {
+      "start": 4.9,
+      "end": 5.08,
+      "word": " because",
+      "probability": 0.93412
+    },
+    {
+      "start": 5.08,
+      "end": 5.56,
+      "word": " students",
+      "probability": 0.99063
+    },
+    {
+      "start": 5.56,
+      "end": 6.04,
+      "word": " already",
+      "probability": 0.94201
+    },
+    {
+      "start": 6.04,
+      "end": 6.32,
+      "word": " have",
+      "probability": 0.99924
+    },
+    {
+      "start": 6.32,
+      "end": 6.68,
+      "word": " access",
+      "probability": 0.99678
+    },
+    {
+      "start": 6.68,
+      "end": 7.02,
+      "word": " to",
+      "probability": 0.99048
+    },
+    {
+      "start": 7.02,
+      "end": 7.22,
+      "word": " case",
+      "probability": 0.83924
+    },
+    {
+      "start": 7.22,
+      "end": 7.92,
+      "word": " summaries,",
+      "probability": 0.98456
+    },
+    {
+      "start": 8.2,
+      "end": 8.3,
+      "word": " to",
+      "probability": 0.9935
+    },
+    {
+      "start": 8.3,
+      "end": 8.54,
+      "word": " AI.",
+      "probability": 0.84667
+    },
+    {
+      "start": 10.12,
+      "end": 10.22,
+      "word": " The",
+      "probability": 0.99436
+    },
+    {
+      "start": 10.22,
+      "end": 10.44,
+      "word": " real",
+      "probability": 0.99432
+    },
+    {
+      "start": 10.44,
+      "end": 10.98,
+      "word": " challenge",
+      "probability": 0.99876
+    },
+    {
+      "start": 10.98,
+      "end": 11.64,
+      "word": " is",
+      "probability": 0.98052
+    },
+    {
+      "start": 11.64,
+      "end": 12.02,
+      "word": " remembering",
+      "probability": 0.99708
+    },
+    {
+      "start": 12.02,
+      "end": 12.72,
+      "word": " cases,",
+      "probability": 0.98926
+    },
+    {
+      "start": 13.48,
+      "end": 13.92,
+      "word": " and",
+      "probability": 0.99615
+    },
+    {
+      "start": 13.92,
+      "end": 14.1,
+      "word": " law",
+      "probability": 0.91843
+    },
+    {
+      "start": 14.1,
+      "end": 14.52,
+      "word": " students",
+      "probability": 0.99651
+    },
+    {
+      "start": 14.52,
+      "end": 14.82,
+      "word": " have",
+      "probability": 0.99769
+    },
+    {
+      "start": 14.82,
+      "end": 15.22,
+      "word": " hundreds",
+      "probability": 0.98946
+    },
+    {
+      "start": 15.22,
+      "end": 15.44,
+      "word": " of",
+      "probability": 0.99872
+    },
+    {
+      "start": 15.44,
+      "end": 15.78,
+      "word": " cases",
+      "probability": 0.99824
+    },
+    {
+      "start": 15.78,
+      "end": 16.16,
+      "word": " to",
+      "probability": 0.99744
+    },
+    {
+      "start": 16.16,
+      "end": 16.46,
+      "word": " remember,",
+      "probability": 0.99767
+    },
+    {
+      "start": 17.12,
+      "end": 17.4,
+      "word": " yet",
+      "probability": 0.97343
+    },
+    {
+      "start": 17.4,
+      "end": 17.82,
+      "word": " most",
+      "probability": 0.958
+    },
+    {
+      "start": 17.82,
+      "end": 18.0,
+      "word": " of",
+      "probability": 0.99701
+    },
+    {
+      "start": 18.0,
+      "end": 18.12,
+      "word": " the",
+      "probability": 0.98009
+    },
+    {
+      "start": 18.12,
+      "end": 18.4,
+      "word": " revision",
+      "probability": 0.99684
+    },
+    {
+      "start": 18.4,
+      "end": 19.02,
+      "word": " methods",
+      "probability": 0.98391
+    },
+    {
+      "start": 19.02,
+      "end": 19.92,
+      "word": " still",
+      "probability": 0.9818
+    },
+    {
+      "start": 19.92,
+      "end": 20.14,
+      "word": " rely",
+      "probability": 0.99906
+    },
+    {
+      "start": 20.14,
+      "end": 20.38,
+      "word": " on",
+      "probability": 0.9978
+    },
+    {
+      "start": 20.38,
+      "end": 20.68,
+      "word": " passive",
+      "probability": 0.99855
+    },
+    {
+      "start": 20.68,
+      "end": 20.94,
+      "word": " reading",
+      "probability": 0.99575
+    },
+    {
+      "start": 20.94,
+      "end": 21.42,
+      "word": " and",
+      "probability": 0.98515
+    },
+    {
+      "start": 21.42,
+      "end": 21.98,
+      "word": " memorization.",
+      "probability": 0.99379
+    },
+    {
+      "start": 21.98,
+      "end": 23.28,
+      "word": " That's",
+      "probability": 0.75414
+    },
+    {
+      "start": 23.28,
+      "end": 23.4,
+      "word": " why",
+      "probability": 0.99373
+    },
+    {
+      "start": 23.4,
+      "end": 23.52,
+      "word": " I'm",
+      "probability": 0.94695
+    },
+    {
+      "start": 23.52,
+      "end": 23.72,
+      "word": " building",
+      "probability": 0.98105
+    },
+    {
+      "start": 23.72,
+      "end": 24.34,
+      "word": " CaseMaster,",
+      "probability": 0.55075
+    },
+    {
+      "start": 24.88,
+      "end": 25.38,
+      "word": " an",
+      "probability": 0.99055
+    },
+    {
+      "start": 25.38,
+      "end": 25.78,
+      "word": " active",
+      "probability": 0.9693
+    },
+    {
+      "start": 25.78,
+      "end": 26.08,
+      "word": " RICO",
+      "probability": 0.62656
+    },
+    {
+      "start": 26.08,
+      "end": 26.6,
+      "word": " platform",
+      "probability": 0.98142
+    },
+    {
+      "start": 26.6,
+      "end": 27.32,
+      "word": " that",
+      "probability": 0.93868
+    },
+    {
+      "start": 27.32,
+      "end": 27.46,
+      "word": " will",
+      "probability": 0.88864
+    },
+    {
+      "start": 27.46,
+      "end": 27.72,
+      "word": " help",
+      "probability": 0.99368
+    },
+    {
+      "start": 27.72,
+      "end": 28.1,
+      "word": " students",
+      "probability": 0.99352
+    },
+    {
+      "start": 28.1,
+      "end": 28.54,
+      "word": " master",
+      "probability": 0.98118
+    },
+    {
+      "start": 28.54,
+      "end": 29.04,
+      "word": " case",
+      "probability": 0.33129
+    },
+    {
+      "start": 29.04,
+      "end": 29.32,
+      "word": " law",
+      "probability": 0.61411
+    },
+    {
+      "start": 29.32,
+      "end": 29.96,
+      "word": " through",
+      "probability": 0.91315
+    },
+    {
+      "start": 29.96,
+      "end": 30.54,
+      "word": " interactive",
+      "probability": 0.99155
+    },
+    {
+      "start": 30.54,
+      "end": 30.96,
+      "word": " and",
+      "probability": 0.98769
+    },
+    {
+      "start": 30.96,
+      "end": 31.2,
+      "word": " exam",
+      "probability": 0.78237
+    },
+    {
+      "start": 31.2,
+      "end": 31.74,
+      "word": " focused",
+      "probability": 0.63166
+    },
+    {
+      "start": 31.74,
+      "end": 32.34,
+      "word": " practice.",
+      "probability": 0.94675
+    },
+    {
+      "start": 33.1,
+      "end": 33.36,
+      "word": " So",
+      "probability": 0.97058
+    },
+    {
+      "start": 33.36,
+      "end": 33.54,
+      "word": " instead",
+      "probability": 0.86451
+    },
+    {
+      "start": 33.54,
+      "end": 34.04,
+      "word": " of",
+      "probability": 0.99597
+    },
+    {
+      "start": 34.04,
+      "end": 34.32,
+      "word": " helping",
+      "probability": 0.99295
+    },
+    {
+      "start": 34.32,
+      "end": 35.02,
+      "word": " students",
+      "probability": 0.99609
+    },
+    {
+      "start": 35.02,
+      "end": 35.44,
+      "word": " read",
+      "probability": 0.95983
+    },
+    {
+      "start": 35.44,
+      "end": 35.86,
+      "word": " more,",
+      "probability": 0.99923
+    },
+    {
+      "start": 36.42,
+      "end": 37.06,
+      "word": " CaseMaster",
+      "probability": 0.97624
+    },
+    {
+      "start": 37.06,
+      "end": 37.74,
+      "word": " will",
+      "probability": 0.99092
+    },
+    {
+      "start": 37.74,
+      "end": 38.0,
+      "word": " help",
+      "probability": 0.99645
+    },
+    {
+      "start": 38.0,
+      "end": 38.28,
+      "word": " them",
+      "probability": 0.99712
+    },
+    {
+      "start": 38.28,
+      "end": 38.84,
+      "word": " remember",
+      "probability": 0.93808
+    },
+    {
+      "start": 38.84,
+      "end": 39.56,
+      "word": " more.",
+      "probability": 0.95863
+    },
+    {
+      "start": 40.68,
+      "end": 40.86,
+      "word": " The",
+      "probability": 0.97697
+    },
+    {
+      "start": 40.86,
+      "end": 41.08,
+      "word": " demand",
+      "probability": 0.99711
+    },
+    {
+      "start": 41.08,
+      "end": 41.48,
+      "word": " is",
+      "probability": 0.99592
+    },
+    {
+      "start": 41.48,
+      "end": 41.76,
+      "word": " already",
+      "probability": 0.99891
+    },
+    {
+      "start": 41.76,
+      "end": 42.14,
+      "word": " there.",
+      "probability": 0.99858
+    },
+    {
+      "start": 43.0,
+      "end": 43.6,
+      "word": "%",
+      "probability": 0.87243
+    },
+    {
+      "start": 43.6,
+      "end": 43.86,
+      "word": " of",
+      "probability": 0.99445
+    },
+    {
+      "start": 43.86,
+      "end": 44.0,
+      "word": " the",
+      "probability": 0.98043
+    },
+    {
+      "start": 44.0,
+      "end": 44.32,
+      "word": " student",
+      "probability": 0.83648
+    },
+    {
+      "start": 44.32,
+      "end": 44.74,
+      "word": " survey",
+      "probability": 0.50718
+    },
+    {
+      "start": 44.74,
+      "end": 45.2,
+      "word": " said",
+      "probability": 0.67677
+    },
+    {
+      "start": 45.2,
+      "end": 45.4,
+      "word": " a",
+      "probability": 0.98578
+    },
+    {
+      "start": 45.4,
+      "end": 45.56,
+      "word": " tool",
+      "probability": 0.99569
+    },
+    {
+      "start": 45.56,
+      "end": 45.78,
+      "word": " like",
+      "probability": 0.99826
+    },
+    {
+      "start": 45.78,
+      "end": 46.0,
+      "word": " this",
+      "probability": 0.99562
+    },
+    {
+      "start": 46.0,
+      "end": 46.26,
+      "word": " would",
+      "probability": 0.98366
+    },
+    {
+      "start": 46.26,
+      "end": 46.4,
+      "word": " be",
+      "probability": 0.99601
+    },
+    {
+      "start": 46.4,
+      "end": 46.78,
+      "word": " extremely",
+      "probability": 0.99861
+    },
+    {
+      "start": 46.78,
+      "end": 47.32,
+      "word": " useful",
+      "probability": 0.98817
+    },
+    {
+      "start": 47.32,
+      "end": 48.16,
+      "word": " and",
+      "probability": 0.52091
+    },
+    {
+      "start": 48.16,
+      "end": 48.38,
+      "word": " 20",
+      "probability": 0.96608
+    },
+    {
+      "start": 48.38,
+      "end": 48.86,
+      "word": " students",
+      "probability": 0.99668
+    },
+    {
+      "start": 48.86,
+      "end": 49.32,
+      "word": " already",
+      "probability": 0.78075
+    },
+    {
+      "start": 49.32,
+      "end": 49.66,
+      "word": " signed",
+      "probability": 0.99398
+    },
+    {
+      "start": 49.66,
+      "end": 49.88,
+      "word": " up",
+      "probability": 0.99123
+    },
+    {
+      "start": 49.88,
+      "end": 50.12,
+      "word": " for",
+      "probability": 0.9909
+    },
+    {
+      "start": 50.12,
+      "end": 50.32,
+      "word": " early",
+      "probability": 0.87845
+    },
+    {
+      "start": 50.32,
+      "end": 50.8,
+      "word": " access.",
+      "probability": 0.98465
+    },
+    {
+      "start": 52.48,
+      "end": 52.96,
+      "word": " So",
+      "probability": 0.90234
+    },
+    {
+      "start": 52.96,
+      "end": 53.22,
+      "word": " today",
+      "probability": 0.95282
+    },
+    {
+      "start": 53.22,
+      "end": 53.66,
+      "word": " I'm",
+      "probability": 0.82202
+    },
+    {
+      "start": 53.66,
+      "end": 53.96,
+      "word": " seeking",
+      "probability": 0.96633
+    },
+    {
+      "start": 53.96,
+      "end": 54.28,
+      "word": " 5",
+      "probability": 0.47545
+    },
+    {
+      "start": 54.28,
+      "end": 54.58,
+      "word": ",000",
+      "probability": 0.97111
+    },
+    {
+      "start": 54.58,
+      "end": 54.9,
+      "word": " pounds",
+      "probability": 0.90269
+    },
+    {
+      "start": 54.9,
+      "end": 55.2,
+      "word": " to",
+      "probability": 0.99528
+    },
+    {
+      "start": 55.2,
+      "end": 55.4,
+      "word": " build",
+      "probability": 0.99384
+    },
+    {
+      "start": 55.4,
+      "end": 55.58,
+      "word": " the",
+      "probability": 0.95936
+    },
+    {
+      "start": 55.58,
+      "end": 55.76,
+      "word": " A",
+      "probability": 0.41449
+    },
+    {
+      "start": 55.76,
+      "end": 56.04,
+      "word": "&P",
+      "probability": 0.63513
+    },
+    {
+      "start": 56.04,
+      "end": 56.34,
+      "word": " key",
+      "probability": 0.34744
+    },
+    {
+      "start": 56.34,
+      "end": 56.98,
+      "word": " and",
+      "probability": 0.90067
+    },
+    {
+      "start": 56.98,
+      "end": 57.32,
+      "word": " transform",
+      "probability": 0.87834
+    },
+    {
+      "start": 57.32,
+      "end": 57.64,
+      "word": " the",
+      "probability": 0.89752
+    },
+    {
+      "start": 57.64,
+      "end": 57.78,
+      "word": " way",
+      "probability": 0.72757
+    },
+    {
+      "start": 57.78,
+      "end": 58.0,
+      "word": " law",
+      "probability": 0.40333
+    },
+    {
+      "start": 58.0,
+      "end": 58.42,
+      "word": " students",
+      "probability": 0.99746
+    },
+    {
+      "start": 58.42,
+      "end": 58.92,
+      "word": " learn",
+      "probability": 0.98631
+    },
+    {
+      "start": 58.92,
+      "end": 59.22,
+      "word": " cases.",
+      "probability": 0.17982
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 8.54,
+      "text": " For law students, the main challenge is not understanding the law, because students already have access to case summaries, to AI."
+    },
+    {
+      "start": 10.12,
+      "end": 16.46,
+      "text": " The real challenge is remembering cases, and law students have hundreds of cases to remember,"
+    },
+    {
+      "start": 17.12,
+      "end": 21.98,
+      "text": " yet most of the revision methods still rely on passive reading and memorization."
+    },
+    {
+      "start": 21.98,
+      "end": 28.54,
+      "text": " That's why I'm building CaseMaster, an active RICO platform that will help students master"
+    },
+    {
+      "start": 28.54,
+      "end": 32.34,
+      "text": " case law through interactive and exam focused practice."
+    },
+    {
+      "start": 33.1,
+      "end": 39.56,
+      "text": " So instead of helping students read more, CaseMaster will help them remember more."
+    },
+    {
+      "start": 40.68,
+      "end": 42.14,
+      "text": " The demand is already there."
+    },
+    {
+      "start": 43.0,
+      "end": 48.86,
+      "text": " 86% of the student survey said a tool like this would be extremely useful and 20 students"
+    },
+    {
+      "start": 48.86,
+      "end": 55.58,
+      "text": " already signed up for early access. So today I'm seeking 5,000 pounds to build the"
+    },
+    {
+      "start": 55.58,
+      "end": 59.22,
+      "text": " A&P key and transform the way law students learn cases."
+    }
+  ],
+  "created_at": "2026-12-07T13:30:55.039503+08:00"
+}

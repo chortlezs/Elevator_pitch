@@ -1,0 +1,64 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=oC2XU_Rbgtk",
+  "language": "en-CA",
+  "segments": [
+    {
+      "start": 14.64,
+      "end": 18.96,
+      "text": "Rebuilding habits Relieving pain. Every \nday millions live with chronic low back"
+    },
+    {
+      "start": 18.96,
+      "end": 23.68,
+      "text": "pain not because they don't want to move \nbut because pain reshapes their habits."
+    },
+    {
+      "start": 23.68,
+      "end": 27.76,
+      "text": "Our research at the University of Ottawa \nis creating intelligent technologies that"
+    },
+    {
+      "start": 27.76,
+      "end": 32.96,
+      "text": "rebuild healthy habits step by step we \nuse digital Triggers to Remind Enhances"
+    },
+    {
+      "start": 32.96,
+      "end": 38.88,
+      "text": "to Motivate and Regulators to Sustain Progress. \nWe help people regain control over their daily"
+    },
+    {
+      "start": 38.88,
+      "end": 41.2,
+      "text": "routinesWe help people regain control over their \ndaily routines, we combine Behavioral Science,"
+    },
+    {
+      "start": 41.2,
+      "end": 50.48,
+      "text": "AI, this system is designed to provide \nguidance Safely, Ethically and Effectively."
+    },
+    {
+      "start": 52.56,
+      "end": 62.32,
+      "text": "We validate our approach on high impact challenges \nlike Chronic Low Back Pain; Because better habits"
+    },
+    {
+      "start": 62.32,
+      "end": 69.6,
+      "text": "mean better lives, this is how we're shaping the \nfuture of digital health, one habit at a time."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=oC2XU_Rbgtk",
+  "caption_type": "人工字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:06.064242+08:00",
+  "source_page": "https://www.youtube.com/watch?v=oC2XU_Rbgtk",
+  "video_metadata": {
+    "title": "A Mobile Application to Support Habit-Formation Systems for Chronic Lower Back Pain Management - Ali",
+    "author": "uOGRADflix Concours-Competition",
+    "lengthSeconds": "71",
+    "videoId": "oC2XU_Rbgtk"
+  }
+}

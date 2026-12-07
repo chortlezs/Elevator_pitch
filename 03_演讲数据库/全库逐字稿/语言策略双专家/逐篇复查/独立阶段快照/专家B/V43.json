@@ -1,0 +1,21 @@
+{
+  "id": "V43",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "致谢听众。",
+      "uncertain": false
+    }
+  ],
+  "notes": "产品定位和双问题为核心内容，we均企业，未强作定义/重述。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "重读全文；商业描述无充分定义/例证关系，not just jewelry为价值口号不强标重述，保留致谢。"
+  }
+}

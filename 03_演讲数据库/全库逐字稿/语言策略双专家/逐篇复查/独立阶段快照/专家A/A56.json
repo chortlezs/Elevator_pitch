@@ -1,0 +1,71 @@
+{
+  "id": "A56",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we use magnets for nearly all stable computer storage",
+      "occurrence": 0,
+      "reason": "we将磁性应用联系共同生活。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "for example density if the density of a material is greater than that of water it will sink",
+      "occurrence": 0,
+      "reason": "以密度和沉浮说明材料内在物性。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "in the same way materials have values that determine how they behave magnetically",
+      "occurrence": 0,
+      "reason": "同一材料物理属性与磁属性间的平行说明，可能为解释性类比，也可能仅并列推展，保留边界。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "as you might guess",
+      "occurrence": 0,
+      "reason": "you指向听众的可能推想。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "诉诸共享知识",
+      "quote": "as you might guess scientists really want to know those magnetic values for all kinds of materials",
+      "occurrence": 0,
+      "reason": "将科学家关心参数呈现为听众可推知之事。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "we can track how the material behaves and get a fingerprint of the material",
+      "occurrence": 0,
+      "reason": "以指纹解释材料可识别响应特征。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "thank you",
+      "occurrence": 0,
+      "reason": "向听众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "保留候选并标不确定：同一材料物理属性与磁属性间的平行说明，可能为解释性类比，也可能仅并列推展，保留边界。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=3lvIZCCCEPA",
+  "language": "en-US",
+  "segments": [
+    {
+      "start": 0.52,
+      "end": 6.6,
+      "text": "What makes an athlete excel in their sport? \nIs it training, determination… or something"
+    },
+    {
+      "start": 6.6,
+      "end": 12.48,
+      "text": "deeper? The answer might just lie in the \ntiny architects of life itself—our genes."
+    },
+    {
+      "start": 12.48,
+      "end": 17.88,
+      "text": "Hi, I’m Cecilia Dotson, a biology major at The \nUniversity of Texas at Austin. In the Genetic"
+    },
+    {
+      "start": 17.88,
+      "end": 22.64,
+      "text": "Anthropology Lab, I study how genetics and \nepigenetics shape athletic performance. My"
+    },
+    {
+      "start": 22.64,
+      "end": 28.72,
+      "text": "research focuses on an intriguing question: \ndo athletes in different sports show genetic"
+    },
+    {
+      "start": 28.72,
+      "end": 32.56,
+      "text": "and epigenetic differences linked \nto their type of physical activity?"
+    },
+    {
+      "start": 32.56,
+      "end": 37.84,
+      "text": "Our main focus is the ACE gene, a well-studied \ngene associated with physical fitness. With its"
+    },
+    {
+      "start": 37.84,
+      "end": 41.88,
+      "text": "role in blood pressure regulation and \nelectrolyte balance, we’re analyzing"
+    },
+    {
+      "start": 41.88,
+      "end": 46.08,
+      "text": "the insertion/deletion polymorphism to \nexplore how these genetic variations are"
+    },
+    {
+      "start": 46.08,
+      "end": 50.96,
+      "text": "linked to various athletic performances.\nWe’re analyzing samples from Kazakhstani"
+    },
+    {
+      "start": 50.96,
+      "end": 56.56,
+      "text": "athletes across boxing, wrestling, and \nmartial arts. Why this population? Well,"
+    },
+    {
+      "start": 56.56,
+      "end": 61.44,
+      "text": "much of what we know about this topic is based \non studies of a few populations. By including"
+    },
+    {
+      "start": 61.44,
+      "end": 66.24,
+      "text": "athletes from Kazakhstan, we aim to expand that \nknowledge, making it more representative of the"
+    },
+    {
+      "start": 66.24,
+      "end": 71.08,
+      "text": "human population as a whole. Plus, it’s an \nincredible opportunity to increase research"
+    },
+    {
+      "start": 71.08,
+      "end": 76.2,
+      "text": "on an underrepresented group in this field.\nTo analyze the ACE gene’s Insertion-Deletion"
+    },
+    {
+      "start": 76.2,
+      "end": 81.68,
+      "text": "polymorphism, we use PCR and gel electrophoresis \nto visualize these genetic variations. For"
+    },
+    {
+      "start": 81.68,
+      "end": 85.88,
+      "text": "the epigenetic analysis, we’ll measure \nDNA methylation levels using bisulfite"
+    },
+    {
+      "start": 85.88,
+      "end": 90.32,
+      "text": "conversion and pyrosequencing—an \nexciting step we’re starting soon."
+    },
+    {
+      "start": 90.32,
+      "end": 94.12,
+      "text": "But this research is about more than just \nsports. It’s about understanding how our"
+    },
+    {
+      "start": 94.12,
+      "end": 99.28,
+      "text": "genetics influence not only our inherited \ntraits but also how they adapt and change"
+    },
+    {
+      "start": 99.28,
+      "end": 105.12,
+      "text": "throughout our lives. Insights like these could \ntransform medicine, lifestyle recommendations,"
+    },
+    {
+      "start": 105.12,
+      "end": 108.8,
+      "text": "and even athletic training.\nBy bridging gaps in our"
+    },
+    {
+      "start": 108.8,
+      "end": 113.2,
+      "text": "understanding of genetics, epigenetics, and \nathletic performance, this project highlights"
+    },
+    {
+      "start": 113.2,
+      "end": 118.48,
+      "text": "the incredible interplay of biology and \nhuman potential. Thank you for watching!"
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=3lvIZCCCEPA",
+  "caption_type": "人工字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:09.883460+08:00",
+  "source_page": "https://www.youtube.com/watch?v=3lvIZCCCEPA",
+  "video_metadata": {
+    "title": "Genetic and Epigenetic Contributions to Athleticism",
+    "author": "Cecilia Dotson",
+    "lengthSeconds": "119",
+    "videoId": "3lvIZCCCEPA"
+  }
+}

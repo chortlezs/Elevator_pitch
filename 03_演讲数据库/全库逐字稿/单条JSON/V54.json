@@ -1,0 +1,83 @@
+{
+  "status": "本地自动转写，待人工逐字校听",
+  "source": "公开可访问音轨 / faster-whisper small 本地转写 · https://www.youtube.com/watch?v=4GZSxRvfWoI",
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.9,
+      "end": 12.58,
+      "text": "My name is Yutar Oka from Canada, CEO of Neutral Pride and former officer of the United Nations"
+    },
+    {
+      "start": 12.58,
+      "end": 18.02,
+      "text": "World Food Program Ghana. In rural Ghana, I was shocked to see school meals containing just rice."
+    },
+    {
+      "start": 18.98,
+      "end": 23.3,
+      "text": "To get fresh ingredients, school caterers need to spend two to three hours almost every morning in"
+    },
+    {
+      "start": 23.3,
+      "end": 28.82,
+      "text": "crowded open market, which is risky during the pandemic. For those who cannot afford to do that,"
+    },
+    {
+      "start": 28.82,
+      "end": 33.7,
+      "text": "make bulk purchases infrequently and rely heavily on less perishable foods and rice."
+    },
+    {
+      "start": 33.7,
+      "end": 39.56,
+      "text": "So we provide ingredient packages directly from local farmers and wholesalers according"
+    },
+    {
+      "start": 39.56,
+      "end": 42.82,
+      "text": "to meal plans we created with local dietitians."
+    },
+    {
+      "start": 42.82,
+      "end": 48.74,
+      "text": "This way we provide a wider variety of fresher ingredients more affordably and more conveniently."
+    },
+    {
+      "start": 48.74,
+      "end": 52.5,
+      "text": "We're currently getting demands from higher-income schools and non-school canteens, helping"
+    },
+    {
+      "start": 52.5,
+      "end": 56.5,
+      "text": "them to provide more micro nutrients with 20% less cost."
+    },
+    {
+      "start": 56.5,
+      "end": 60.5,
+      "text": "We're working to improve our supply chain to reduce the cost of meals even further"
+    },
+    {
+      "start": 60.5,
+      "end": 62.18,
+      "text": "to serve lower-income schools as well."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=4GZSxRvfWoI",
+  "caption_type": "本地ASR",
+  "review_status": "未逐字校听；不得当作已校对字幕",
+  "timing": "模型句段时间（非词级；未经强制对齐）",
+  "retrieved_at": "2026-12-07T11:54:33.367838+08:00",
+  "video_metadata": {
+    "title": "Elevator Pitch Contest | Pandemic-Proof Innovations | NutriPride | Yutaro Oka",
+    "author": "Sight and Life",
+    "duration": 68,
+    "id": "4GZSxRvfWoI"
+  },
+  "transcription_scope": {
+    "start": 0,
+    "end": 67.6165,
+    "description": "完整公开视频音轨"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "V06",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "Each unit costs $435 to produce, and we plan to sell them for $870. That's half the price of a traditional drone or satellitebased solution.",
+      "occurrence": 0,
+      "reason": "用传统方案一半价格重新呈现售价尺度。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "With your support, we'll expand pilot testing",
+      "occurrence": 0,
+      "reason": "your直接指向听众支持。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Help us conserve water, cut waste, and make sustainable agriculture more accessible, one balloon at a time.",
+      "occurrence": 0,
+      "reason": "请求听众支持节水农业。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

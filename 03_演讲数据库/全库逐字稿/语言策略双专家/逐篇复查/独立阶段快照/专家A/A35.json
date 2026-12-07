@@ -1,0 +1,53 @@
+{
+  "id": "A35",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "Hippotherapy is a tool used in physical, occupational, and speech therapy that utilizes the natural gait and movement of a horse to provide motor and sensory input.",
+      "occurrence": 0,
+      "reason": "解释马术治疗概念。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "But why horses?",
+      "occurrence": 0,
+      "reason": "设问引导治疗机制解释。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "the average horse walks at a rate of approximately 100 steps per minute, meaning that just 15 minutes of equine movement can represent 1,500 neuromotor inputs to the patient",
+      "occurrence": 0,
+      "reason": "将每分钟步频转述为15分钟神经运动输入数量。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "neuromotor inputs to the patient, which are signals from the nervous system that control and influence muscle activity.",
+      "occurrence": 0,
+      "reason": "解释神经运动输入。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "the horse's pelvis, just like the human pelvis, displays a three-axial movement pattern while walking",
+      "occurrence": 0,
+      "reason": "用人的骨盆运动说明马匹运动对治疗的作用。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

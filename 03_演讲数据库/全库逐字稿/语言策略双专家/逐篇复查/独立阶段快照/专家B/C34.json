@@ -1,0 +1,93 @@
+{
+  "id": "C34",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "come with me on an adventure of a lifetime to hamilton island",
+      "occurrence": 0,
+      "reason": "邀请观众跟随探险。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "crazy situations like out of airplanes and into freezing cold water",
+      "occurrence": 0,
+      "reason": "以跳机、入冰水举例冒险。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "everything from swedish chocolate balls to orphanages in latin america",
+      "occurrence": 0,
+      "reason": "举纪录片主题范围。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "i want you there with me",
+      "occurrence": 0,
+      "reason": "you直接邀观众参与。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "let me be your virtual tour guide of this precious ecosystem",
+      "occurrence": 0,
+      "reason": "请求允许自己担任虚拟导游。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "your virtual tour guide",
+      "occurrence": 0,
+      "reason": "your面向观众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "i guarantee you'll have tons of fun and gain a better appreciation of this amazing planet",
+      "occurrence": 0,
+      "reason": "you将旅游收益交给观众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "please vote for me",
+      "occurrence": 0,
+      "reason": "请求投票。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "vote for my mom",
+      "occurrence": 0,
+      "reason": "以玩笑继续投票请求。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "附带评论",
+      "quote": "but most of all vote for my mom she's sick of me living in her basement",
+      "occurrence": 0,
+      "reason": "用母亲厌烦同住的笑话收尾经营关系。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "重读全文；vote for my mom为幽默转义的投票请求，兼旁语合理；真实you与修辞指令保留。"
+  }
+}

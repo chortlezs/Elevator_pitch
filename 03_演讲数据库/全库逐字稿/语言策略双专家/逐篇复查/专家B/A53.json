@@ -1,0 +1,62 @@
+{
+  "id": "A53",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "every drop of fuel we burn releases carbon.",
+      "occurrence": 0,
+      "reason": "we将碳排放关联共同燃料消费。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "But what if some of that carbon is actually renewable [music] and we just can't measure it?",
+      "occurrence": 0,
+      "reason": "假设问句引出检测需求。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we just can't measure it?",
+      "occurrence": 0,
+      "reason": "we可能是共同测量困境，也可能仅技术研究者，指向不确定。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "an explainable AI soft sensor that predicts [music] renewable carbon directly from refinery data.",
+      "occurrence": 0,
+      "reason": "说明软传感器的所指与输入输出，亦接近方案功能描述，保留边界。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we can transform one of the world's largest industries into part of the climate solution.",
+      "occurrence": 0,
+      "reason": "we可指共同气候行动者或研究团队，保留不确定。",
+      "uncertain": true
+    }
+  ],
+  "notes": "we built为研究团队；soft sensor后predicts偏产品功能，未机械算定义。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "增补观众指称：we可能是共同测量困境，也可能仅技术研究者，指向不确定。",
+      "增补定义：说明软传感器的所指与输入输出，亦接近方案功能描述，保留边界。"
+    ],
+    "review_note": "重读全文；问题引导听众思考，但we可能研究者，补不确定指称；软传感器有功能释义候选。"
+  },
+  "cross_review": {
+    "note": "重读全文；问题引导听众思考，但we可能研究者，补不确定指称；软传感器有功能释义候选。 交叉查看A本稿全部意见后，按原文调整了1项范围/功能/不确定说明。 当前保留定义、提问、观众指称；3处仍待确认。",
+    "changes": [
+      "交叉增补观众指称：we可指共同气候行动者或研究团队，保留不确定。"
+    ]
+  }
+}

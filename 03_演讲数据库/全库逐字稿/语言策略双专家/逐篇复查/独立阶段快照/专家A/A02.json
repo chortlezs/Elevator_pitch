@@ -1,0 +1,87 @@
+{
+  "id": "A02",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you'll see if you pass by the Sheetz down the road",
+      "occurrence": 0,
+      "reason": "把油价现象联系听众附近加油站经验。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "our reliance on fossil fuels for transportation is creating economic and environmental crises that we have to tackle.",
+      "occurrence": 0,
+      "reason": "our/we将听众纳入共同面对能源危机的人群。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "诉诸共享知识",
+      "quote": "the skyrocketing price of oil which you'll see if you pass by the Sheetz down the road",
+      "occurrence": 0,
+      "reason": "附近油价被呈现为可见经验，但是否为诉诸共同已知而非单纯邀请观察存在边界，待确认。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "genome scale metabolic models. These are mathematical networks that contain all of the molecules and reactions that exist within a bacteria",
+      "occurrence": 0,
+      "reason": "解释全基因组代谢模型的所指。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "things like DNA alterations, temperature changes, PH",
+      "occurrence": 0,
+      "reason": "列举模型可用于优化的条件。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "As an example, the ability to take plants and convert it to ethanol, a key step inside of this jet fuel production process was increased by 50% in a single bacteria using metabolic model predictions.",
+      "occurrence": 0,
+      "reason": "用乙醇转化提升实例说明模型的优化作用。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "Without them, we'd be trying to speak a foreign language with little more than trial and error.",
+      "occurrence": 0,
+      "reason": "以学习陌生语言解释缺少模型时理解细菌的困难。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "these models creation and analysis serve as biological. Rosetta Stones",
+      "occurrence": 0,
+      "reason": "以罗塞塔石碑解释模型的生物解码功能，保留字幕断句。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "明确向听众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "保留候选并标不确定：附近油价被呈现为可见经验，但是否为诉诸共同已知而非单纯邀请观察存在边界，待确认。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

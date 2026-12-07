@@ -1,0 +1,120 @@
+{
+  "id": "A01",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "single use plastics we discard every year",
+      "occurrence": 0,
+      "reason": "we将听众纳入塑料使用者。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "These plastics come back to us in the form of microplastics and infiltrate our food chain.",
+      "occurrence": 0,
+      "reason": "us/our将微塑料危害联系讲者与听众，群体包容性需语境确认。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "What if these plastics can be used to form another critical to solve another critical mineral challenge?",
+      "occurrence": 0,
+      "reason": "假设问句引导思考塑料用途，但原字幕有重复断裂，需校听。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "How many of us use smartphones?",
+      "occurrence": 0,
+      "reason": "邀请听众虚拟回应。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "How many of us use smartphones?",
+      "occurrence": 0,
+      "reason": "us包括当前听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "everyday gadgets from smartphones and laptops to clean energy alternatives like electric vehicles",
+      "occurrence": 0,
+      "reason": "以手机、电脑、电车说明电池应用范围。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "forcing us to rely entirely on imports, making us the world's largest importer.",
+      "occurrence": 0,
+      "reason": "以国家共同体us纳入本地听众，指向有语境依赖。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "metal catalysts like iron and nickel",
+      "occurrence": 0,
+      "reason": "铁镍是金属催化剂实例。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "The next time you eat or drink from a plastic container",
+      "occurrence": 0,
+      "reason": "you将塑料容器经验交给听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "remember it's a battery waiting to be built.",
+      "occurrence": 0,
+      "reason": "要求听众记住废塑料转电池的联系。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "it's a battery waiting to be built",
+      "occurrence": 0,
+      "reason": "塑料是实际电池原料，电池待建的拟像也可能只是转化潜力陈述，类比边界仍不确定。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "you直接致谢听众。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "删除重述：该句补全开场数量的指代，不是充分的再阐释。",
+      "修订观众指称：假设问句引导思考塑料用途，但原字幕有重复断裂，需校听。"
+    ],
+    "review_note": "重读全文；开场数字后的补足尚未形成独立重述；末尾电池表达是材料转化潜力的修辞边界，保留不确定。"
+  },
+  "cross_review": {
+    "note": "重读全文；开场数字后的补足尚未形成独立重述；末尾电池表达是材料转化潜力的修辞边界，保留不确定。 交叉查看A本稿全部意见后，按原文调整了3项范围/功能/不确定说明。 当前保留举例、指令、提问、类比、观众指称；4处仍待确认。",
+    "changes": [
+      "交叉核对后保留双方任一未消除的不确定：提问",
+      "交叉修订类比：塑料是实际电池原料，电池待建的拟像也可能只是转化潜力陈述，类比边界仍不确定。",
+      "更正自查中按序号误写在观众指称上的设问说明；原us指称恢复相应依据。"
+    ]
+  }
+}

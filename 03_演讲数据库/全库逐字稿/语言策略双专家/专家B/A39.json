@@ -1,0 +1,56 @@
+{
+  "id": "A39",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "ever tried finding an accessible entrance",
+      "occurrence": 0,
+      "reason": "开场省略主语设问听众经历。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "附带评论",
+      "quote": "yeah good luck",
+      "occurrence": 0,
+      "reason": "对找入口难作讽刺旁评。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Google Maps and Apple Maps will take you somewhere",
+      "occurrence": 0,
+      "reason": "you使听众代入导航用户。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "less like a doorway and more like a hidden level in a video game tucked away and impossible to find",
+      "occurrence": 0,
+      "reason": "用游戏隐藏关卡解释无障碍入口难找。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "a ramp might work for one person but be impossible for another",
+      "occurrence": 0,
+      "reason": "以坡道说明无障碍需求差异。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "it doesn't just guide you to an accessible entrance it helps you see it",
+      "occurrence": 0,
+      "reason": "you联系听众对真实视觉导航的理解。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

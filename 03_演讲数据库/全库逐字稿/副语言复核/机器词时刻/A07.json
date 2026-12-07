@@ -1,0 +1,985 @@
+{
+  "video_id": "A07",
+  "audio_sha256": "bc51a1bb9f4c0459297cb11ebdf8856fe7f5d0028e9b32beab01489a6903433e",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 5.68,
+      "end": 6.1,
+      "word": " The",
+      "probability": 0.74489
+    },
+    {
+      "start": 6.1,
+      "end": 6.56,
+      "word": " landscaper",
+      "probability": 0.92992
+    },
+    {
+      "start": 6.56,
+      "end": 6.76,
+      "word": " on",
+      "probability": 0.98164
+    },
+    {
+      "start": 6.76,
+      "end": 6.86,
+      "word": " the",
+      "probability": 0.99781
+    },
+    {
+      "start": 6.86,
+      "end": 7.04,
+      "word": " river",
+      "probability": 0.96486
+    },
+    {
+      "start": 7.04,
+      "end": 7.38,
+      "word": " changes",
+      "probability": 0.51709
+    },
+    {
+      "start": 7.38,
+      "end": 7.7,
+      "word": " quite",
+      "probability": 0.99199
+    },
+    {
+      "start": 7.7,
+      "end": 7.84,
+      "word": " a",
+      "probability": 0.99754
+    },
+    {
+      "start": 7.84,
+      "end": 7.98,
+      "word": " bit",
+      "probability": 0.99779
+    },
+    {
+      "start": 7.98,
+      "end": 8.26,
+      "word": " as",
+      "probability": 0.74172
+    },
+    {
+      "start": 8.26,
+      "end": 8.4,
+      "word": " you",
+      "probability": 0.98961
+    },
+    {
+      "start": 8.4,
+      "end": 8.54,
+      "word": " move",
+      "probability": 0.98471
+    },
+    {
+      "start": 8.54,
+      "end": 8.9,
+      "word": " downstream.",
+      "probability": 0.97296
+    },
+    {
+      "start": 9.88,
+      "end": 9.98,
+      "word": " It",
+      "probability": 0.98756
+    },
+    {
+      "start": 9.98,
+      "end": 10.26,
+      "word": " starts",
+      "probability": 0.99619
+    },
+    {
+      "start": 10.26,
+      "end": 10.54,
+      "word": " at",
+      "probability": 0.99355
+    },
+    {
+      "start": 10.54,
+      "end": 10.76,
+      "word": " high",
+      "probability": 0.96657
+    },
+    {
+      "start": 10.76,
+      "end": 11.22,
+      "word": " elevation",
+      "probability": 0.99824
+    },
+    {
+      "start": 11.22,
+      "end": 11.88,
+      "word": " upon",
+      "probability": 0.82065
+    },
+    {
+      "start": 11.88,
+      "end": 12.2,
+      "word": " Cedar",
+      "probability": 0.97026
+    },
+    {
+      "start": 12.2,
+      "end": 12.62,
+      "word": " Mountain,",
+      "probability": 0.91032
+    },
+    {
+      "start": 13.1,
+      "end": 13.2,
+      "word": " moves",
+      "probability": 0.23483
+    },
+    {
+      "start": 13.2,
+      "end": 13.58,
+      "word": " through",
+      "probability": 0.99139
+    },
+    {
+      "start": 13.58,
+      "end": 13.88,
+      "word": " Zion",
+      "probability": 0.96809
+    },
+    {
+      "start": 13.88,
+      "end": 14.46,
+      "word": " National",
+      "probability": 0.98185
+    },
+    {
+      "start": 14.46,
+      "end": 14.7,
+      "word": " Park",
+      "probability": 0.98988
+    },
+    {
+      "start": 14.7,
+      "end": 14.96,
+      "word": " and",
+      "probability": 0.68474
+    },
+    {
+      "start": 14.96,
+      "end": 15.14,
+      "word": " some",
+      "probability": 0.99283
+    },
+    {
+      "start": 15.14,
+      "end": 15.54,
+      "word": " smaller",
+      "probability": 0.98452
+    },
+    {
+      "start": 15.54,
+      "end": 15.82,
+      "word": " rural",
+      "probability": 0.9932
+    },
+    {
+      "start": 15.82,
+      "end": 16.44,
+      "word": " areas",
+      "probability": 0.99672
+    },
+    {
+      "start": 16.44,
+      "end": 16.82,
+      "word": " before",
+      "probability": 0.92004
+    },
+    {
+      "start": 16.82,
+      "end": 17.04,
+      "word": " it",
+      "probability": 0.9953
+    },
+    {
+      "start": 17.04,
+      "end": 17.3,
+      "word": " reaches",
+      "probability": 0.99601
+    },
+    {
+      "start": 17.3,
+      "end": 17.56,
+      "word": " St.",
+      "probability": 0.88141
+    },
+    {
+      "start": 17.62,
+      "end": 17.94,
+      "word": " George,",
+      "probability": 0.98723
+    },
+    {
+      "start": 18.22,
+      "end": 18.32,
+      "word": " which",
+      "probability": 0.997
+    },
+    {
+      "start": 18.32,
+      "end": 18.5,
+      "word": " is",
+      "probability": 0.9433
+    },
+    {
+      "start": 18.5,
+      "end": 18.74,
+      "word": " much",
+      "probability": 0.97509
+    },
+    {
+      "start": 18.74,
+      "end": 19.46,
+      "word": " lower",
+      "probability": 0.98685
+    },
+    {
+      "start": 19.46,
+      "end": 19.9,
+      "word": " elevation",
+      "probability": 0.99775
+    },
+    {
+      "start": 19.9,
+      "end": 20.4,
+      "word": " and",
+      "probability": 0.98973
+    },
+    {
+      "start": 20.4,
+      "end": 20.68,
+      "word": " higher",
+      "probability": 0.99568
+    },
+    {
+      "start": 20.68,
+      "end": 21.14,
+      "word": " development",
+      "probability": 0.99756
+    },
+    {
+      "start": 21.14,
+      "end": 21.7,
+      "word": " compared",
+      "probability": 0.9515
+    },
+    {
+      "start": 21.7,
+      "end": 22.12,
+      "word": " to",
+      "probability": 0.99775
+    },
+    {
+      "start": 22.12,
+      "end": 22.3,
+      "word": " up",
+      "probability": 0.82972
+    },
+    {
+      "start": 22.3,
+      "end": 22.48,
+      "word": " at",
+      "probability": 0.95489
+    },
+    {
+      "start": 22.48,
+      "end": 22.54,
+      "word": " the",
+      "probability": 0.99531
+    },
+    {
+      "start": 22.54,
+      "end": 22.76,
+      "word": " top.",
+      "probability": 0.97888
+    },
+    {
+      "start": 23.66,
+      "end": 23.86,
+      "word": " I'm",
+      "probability": 0.99389
+    },
+    {
+      "start": 23.86,
+      "end": 24.02,
+      "word": " looking",
+      "probability": 0.99887
+    },
+    {
+      "start": 24.02,
+      "end": 24.32,
+      "word": " at",
+      "probability": 0.99919
+    },
+    {
+      "start": 24.32,
+      "end": 24.5,
+      "word": " bird",
+      "probability": 0.98853
+    },
+    {
+      "start": 24.5,
+      "end": 24.9,
+      "word": " activity",
+      "probability": 0.99912
+    },
+    {
+      "start": 24.9,
+      "end": 25.58,
+      "word": " along",
+      "probability": 0.99503
+    },
+    {
+      "start": 25.58,
+      "end": 26.02,
+      "word": " this",
+      "probability": 0.99251
+    },
+    {
+      "start": 26.02,
+      "end": 26.56,
+      "word": " gradient",
+      "probability": 0.99244
+    },
+    {
+      "start": 26.56,
+      "end": 27.08,
+      "word": " to",
+      "probability": 0.97496
+    },
+    {
+      "start": 27.08,
+      "end": 27.26,
+      "word": " see",
+      "probability": 0.99954
+    },
+    {
+      "start": 27.26,
+      "end": 27.38,
+      "word": " if",
+      "probability": 0.99783
+    },
+    {
+      "start": 27.38,
+      "end": 27.5,
+      "word": " there",
+      "probability": 0.99713
+    },
+    {
+      "start": 27.5,
+      "end": 27.64,
+      "word": " are",
+      "probability": 0.99206
+    },
+    {
+      "start": 27.64,
+      "end": 27.96,
+      "word": " changes",
+      "probability": 0.99938
+    },
+    {
+      "start": 28.64,
+      "end": 29.02,
+      "word": " in",
+      "probability": 0.9468
+    },
+    {
+      "start": 29.02,
+      "end": 29.4,
+      "word": " species",
+      "probability": 0.99499
+    },
+    {
+      "start": 29.4,
+      "end": 29.72,
+      "word": " composition",
+      "probability": 0.99388
+    },
+    {
+      "start": 29.72,
+      "end": 30.42,
+      "word": " and",
+      "probability": 0.98484
+    },
+    {
+      "start": 30.42,
+      "end": 30.7,
+      "word": " richness",
+      "probability": 0.99939
+    },
+    {
+      "start": 30.7,
+      "end": 31.26,
+      "word": " between",
+      "probability": 0.9925
+    },
+    {
+      "start": 31.26,
+      "end": 31.94,
+      "word": " upstream,",
+      "probability": 0.91726
+    },
+    {
+      "start": 32.38,
+      "end": 32.42,
+      "word": " mid",
+      "probability": 0.98965
+    },
+    {
+      "start": 32.42,
+      "end": 32.72,
+      "word": "-stream",
+      "probability": 0.60168
+    },
+    {
+      "start": 32.72,
+      "end": 33.06,
+      "word": " and",
+      "probability": 0.68475
+    },
+    {
+      "start": 33.06,
+      "end": 33.4,
+      "word": " downstream",
+      "probability": 0.9514
+    },
+    {
+      "start": 33.4,
+      "end": 34.02,
+      "word": " sites.",
+      "probability": 0.92906
+    },
+    {
+      "start": 34.02,
+      "end": 34.14,
+      "word": " I",
+      "probability": 0.91575
+    },
+    {
+      "start": 34.14,
+      "end": 34.42,
+      "word": " have",
+      "probability": 0.9319
+    },
+    {
+      "start": 34.42,
+      "end": 34.66,
+      "word": " five",
+      "probability": 0.8089
+    },
+    {
+      "start": 34.66,
+      "end": 34.86,
+      "word": " sites",
+      "probability": 0.9655
+    },
+    {
+      "start": 34.86,
+      "end": 35.26,
+      "word": " along",
+      "probability": 0.99316
+    },
+    {
+      "start": 35.26,
+      "end": 35.54,
+      "word": " the",
+      "probability": 0.99743
+    },
+    {
+      "start": 35.54,
+      "end": 35.72,
+      "word": " river",
+      "probability": 0.98484
+    },
+    {
+      "start": 35.72,
+      "end": 36.08,
+      "word": " from",
+      "probability": 0.9062
+    },
+    {
+      "start": 36.08,
+      "end": 36.3,
+      "word": " St.",
+      "probability": 0.91745
+    },
+    {
+      "start": 36.46,
+      "end": 36.6,
+      "word": " George",
+      "probability": 0.97179
+    },
+    {
+      "start": 36.6,
+      "end": 36.92,
+      "word": " to",
+      "probability": 0.97761
+    },
+    {
+      "start": 36.92,
+      "end": 37.18,
+      "word": " spring",
+      "probability": 0.29118
+    },
+    {
+      "start": 37.18,
+      "end": 37.46,
+      "word": " though.",
+      "probability": 0.62241
+    },
+    {
+      "start": 38.24,
+      "end": 38.28,
+      "word": " At",
+      "probability": 0.97622
+    },
+    {
+      "start": 38.28,
+      "end": 38.48,
+      "word": " each",
+      "probability": 0.99749
+    },
+    {
+      "start": 38.48,
+      "end": 38.72,
+      "word": " site",
+      "probability": 0.98531
+    },
+    {
+      "start": 38.72,
+      "end": 38.98,
+      "word": " I",
+      "probability": 0.55175
+    },
+    {
+      "start": 38.98,
+      "end": 39.22,
+      "word": " conduct",
+      "probability": 0.99359
+    },
+    {
+      "start": 39.22,
+      "end": 39.68,
+      "word": " 10",
+      "probability": 0.6525
+    },
+    {
+      "start": 39.68,
+      "end": 39.94,
+      "word": "-minute",
+      "probability": 0.71033
+    },
+    {
+      "start": 39.94,
+      "end": 40.4,
+      "word": " surveys",
+      "probability": 0.99883
+    },
+    {
+      "start": 40.4,
+      "end": 41.04,
+      "word": " visually",
+      "probability": 0.97101
+    },
+    {
+      "start": 41.04,
+      "end": 41.58,
+      "word": " and",
+      "probability": 0.88445
+    },
+    {
+      "start": 41.58,
+      "end": 41.94,
+      "word": " by",
+      "probability": 0.94899
+    },
+    {
+      "start": 41.94,
+      "end": 42.34,
+      "word": " sound",
+      "probability": 0.97929
+    },
+    {
+      "start": 42.34,
+      "end": 42.64,
+      "word": " using",
+      "probability": 0.92748
+    },
+    {
+      "start": 42.64,
+      "end": 42.9,
+      "word": " the",
+      "probability": 0.98538
+    },
+    {
+      "start": 42.9,
+      "end": 43.08,
+      "word": " Merlin",
+      "probability": 0.78881
+    },
+    {
+      "start": 43.08,
+      "end": 43.44,
+      "word": " app.",
+      "probability": 0.93053
+    },
+    {
+      "start": 44.34,
+      "end": 44.44,
+      "word": " Then",
+      "probability": 0.98518
+    },
+    {
+      "start": 44.44,
+      "end": 44.68,
+      "word": " I",
+      "probability": 0.92944
+    },
+    {
+      "start": 44.68,
+      "end": 44.92,
+      "word": " use",
+      "probability": 0.96869
+    },
+    {
+      "start": 44.92,
+      "end": 45.66,
+      "word": " ArcGIS",
+      "probability": 0.96946
+    },
+    {
+      "start": 45.66,
+      "end": 45.98,
+      "word": " Pro",
+      "probability": 0.87105
+    },
+    {
+      "start": 45.98,
+      "end": 46.18,
+      "word": " to",
+      "probability": 0.99133
+    },
+    {
+      "start": 46.18,
+      "end": 46.52,
+      "word": " calculate",
+      "probability": 0.99778
+    },
+    {
+      "start": 46.52,
+      "end": 47.3,
+      "word": " landscape",
+      "probability": 0.99466
+    },
+    {
+      "start": 47.3,
+      "end": 47.9,
+      "word": " variables",
+      "probability": 0.98487
+    },
+    {
+      "start": 47.9,
+      "end": 48.3,
+      "word": " such",
+      "probability": 0.8116
+    },
+    {
+      "start": 48.3,
+      "end": 48.52,
+      "word": " as",
+      "probability": 0.99159
+    },
+    {
+      "start": 48.52,
+      "end": 48.7,
+      "word": " the",
+      "probability": 0.98665
+    },
+    {
+      "start": 48.7,
+      "end": 49.0,
+      "word": " area",
+      "probability": 0.99801
+    },
+    {
+      "start": 49.0,
+      "end": 49.24,
+      "word": " of",
+      "probability": 0.95534
+    },
+    {
+      "start": 49.24,
+      "end": 49.62,
+      "word": " developed",
+      "probability": 0.96488
+    },
+    {
+      "start": 49.62,
+      "end": 49.96,
+      "word": " land",
+      "probability": 0.99807
+    },
+    {
+      "start": 49.96,
+      "end": 50.28,
+      "word": " within",
+      "probability": 0.992
+    },
+    {
+      "start": 50.28,
+      "end": 50.52,
+      "word": " a",
+      "probability": 0.99446
+    },
+    {
+      "start": 50.52,
+      "end": 50.76,
+      "word": " set",
+      "probability": 0.99281
+    },
+    {
+      "start": 50.76,
+      "end": 51.24,
+      "word": " distance",
+      "probability": 0.97765
+    },
+    {
+      "start": 51.24,
+      "end": 51.8,
+      "word": " around",
+      "probability": 0.98875
+    },
+    {
+      "start": 51.8,
+      "end": 52.04,
+      "word": " each",
+      "probability": 0.99682
+    },
+    {
+      "start": 52.04,
+      "end": 52.44,
+      "word": " site",
+      "probability": 0.99678
+    },
+    {
+      "start": 52.92,
+      "end": 53.2,
+      "word": " and",
+      "probability": 0.7282
+    },
+    {
+      "start": 53.2,
+      "end": 53.36,
+      "word": " see",
+      "probability": 0.99459
+    },
+    {
+      "start": 53.36,
+      "end": 53.54,
+      "word": " how",
+      "probability": 0.99875
+    },
+    {
+      "start": 53.54,
+      "end": 53.68,
+      "word": " that",
+      "probability": 0.99838
+    },
+    {
+      "start": 53.68,
+      "end": 54.0,
+      "word": " relates",
+      "probability": 0.99941
+    },
+    {
+      "start": 54.0,
+      "end": 54.28,
+      "word": " to",
+      "probability": 0.99861
+    },
+    {
+      "start": 54.28,
+      "end": 54.46,
+      "word": " bird",
+      "probability": 0.99724
+    },
+    {
+      "start": 54.46,
+      "end": 54.88,
+      "word": " activity.",
+      "probability": 0.99917
+    },
+    {
+      "start": 55.86,
+      "end": 55.92,
+      "word": " I",
+      "probability": 0.99627
+    },
+    {
+      "start": 55.92,
+      "end": 56.08,
+      "word": " expect",
+      "probability": 0.99491
+    },
+    {
+      "start": 56.08,
+      "end": 56.46,
+      "word": " there",
+      "probability": 0.99515
+    },
+    {
+      "start": 56.46,
+      "end": 56.6,
+      "word": " to",
+      "probability": 0.99457
+    },
+    {
+      "start": 56.6,
+      "end": 56.7,
+      "word": " be",
+      "probability": 0.9987
+    },
+    {
+      "start": 56.7,
+      "end": 56.96,
+      "word": " lower",
+      "probability": 0.98276
+    },
+    {
+      "start": 56.96,
+      "end": 57.36,
+      "word": " richness",
+      "probability": 0.99744
+    },
+    {
+      "start": 57.36,
+      "end": 57.78,
+      "word": " at",
+      "probability": 0.94374
+    },
+    {
+      "start": 57.78,
+      "end": 57.98,
+      "word": " developed",
+      "probability": 0.99217
+    },
+    {
+      "start": 57.98,
+      "end": 58.5,
+      "word": " sites",
+      "probability": 0.99915
+    },
+    {
+      "start": 58.5,
+      "end": 58.9,
+      "word": " and",
+      "probability": 0.96042
+    },
+    {
+      "start": 58.9,
+      "end": 59.08,
+      "word": " to",
+      "probability": 0.94973
+    },
+    {
+      "start": 59.08,
+      "end": 59.26,
+      "word": " see",
+      "probability": 0.99737
+    },
+    {
+      "start": 59.26,
+      "end": 59.52,
+      "word": " more",
+      "probability": 0.99876
+    },
+    {
+      "start": 59.52,
+      "end": 59.92,
+      "word": " urban",
+      "probability": 0.99016
+    },
+    {
+      "start": 59.92,
+      "end": 60.28,
+      "word": " adapted",
+      "probability": 0.78531
+    },
+    {
+      "start": 60.28,
+      "end": 60.84,
+      "word": " birds.",
+      "probability": 0.99596
+    }
+  ],
+  "segments": [
+    {
+      "start": 5.68,
+      "end": 8.9,
+      "text": " The landscaper on the river changes quite a bit as you move downstream."
+    },
+    {
+      "start": 9.88,
+      "end": 12.62,
+      "text": " It starts at high elevation upon Cedar Mountain,"
+    },
+    {
+      "start": 13.1,
+      "end": 17.94,
+      "text": " moves through Zion National Park and some smaller rural areas before it reaches St. George,"
+    },
+    {
+      "start": 18.22,
+      "end": 22.76,
+      "text": " which is much lower elevation and higher development compared to up at the top."
+    },
+    {
+      "start": 23.66,
+      "end": 27.96,
+      "text": " I'm looking at bird activity along this gradient to see if there are changes"
+    },
+    {
+      "start": 28.64,
+      "end": 34.02,
+      "text": " in species composition and richness between upstream, mid-stream and downstream sites."
+    },
+    {
+      "start": 34.02,
+      "end": 37.46,
+      "text": " I have five sites along the river from St. George to spring though."
+    },
+    {
+      "start": 38.24,
+      "end": 43.44,
+      "text": " At each site I conduct 10-minute surveys visually and by sound using the Merlin app."
+    },
+    {
+      "start": 44.34,
+      "end": 52.44,
+      "text": " Then I use ArcGIS Pro to calculate landscape variables such as the area of developed land within a set distance around each site"
+    },
+    {
+      "start": 52.92,
+      "end": 54.88,
+      "text": " and see how that relates to bird activity."
+    },
+    {
+      "start": 55.86,
+      "end": 60.84,
+      "text": " I expect there to be lower richness at developed sites and to see more urban adapted birds."
+    }
+  ],
+  "created_at": "2026-12-07T13:22:37.074285+08:00"
+}

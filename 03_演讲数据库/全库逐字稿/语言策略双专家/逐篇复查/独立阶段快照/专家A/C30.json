@@ -1,0 +1,14 @@
+{
+  "id": "C30",
+  "expert": "A",
+  "status": "done",
+  "annotations": [],
+  "notes": "后续Josh tell us...等为模拟采访角色之间问答，不作为讲者向当前观众发问/指令；In short总结主要为新说服结论，保守不计阐释重述。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "删除指令：开场直接进入模拟采访，let us更可能是片中角色共同开始采访，不应因开场而当作对当前观众。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

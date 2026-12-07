@@ -1,0 +1,149 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=rqll96RqX7s",
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.19,
+      "end": 5.41,
+      "text": "- As an incoming college\nstudent, wouldn't it be nice"
+    },
+    {
+      "start": 5.41,
+      "end": 7.52,
+      "text": "to know exactly what you\nwant to do with your life?"
+    },
+    {
+      "start": 7.52,
+      "end": 9.74,
+      "text": "This isn't the case for many\nas 80 percent of college"
+    },
+    {
+      "start": 9.74,
+      "end": 12.28,
+      "text": "students end up changing\ntheir major at least once."
+    },
+    {
+      "start": 12.28,
+      "end": 14.57,
+      "text": "In addition, the Department\nof Education claims"
+    },
+    {
+      "start": 14.57,
+      "end": 16.65,
+      "text": "that only 40 percent of\nstudents graduate within"
+    },
+    {
+      "start": 16.65,
+      "end": 19.766,
+      "text": "four years and on average\nit costs 23,000 dollars"
+    },
+    {
+      "start": 19.766,
+      "end": 22.24,
+      "text": "for an extra year of education."
+    },
+    {
+      "start": 22.24,
+      "end": 24.67,
+      "text": "Our online platform,\nCareerLead, helps students"
+    },
+    {
+      "start": 24.67,
+      "end": 27.41,
+      "text": "determine their career path\nbefore entering college."
+    },
+    {
+      "start": 27.41,
+      "end": 30.01,
+      "text": "Unique university and\nemployer submitted videos,"
+    },
+    {
+      "start": 30.01,
+      "end": 32.44,
+      "text": "detail each major's\npotential career path based"
+    },
+    {
+      "start": 32.44,
+      "end": 34.92,
+      "text": "on class work, extracurricular activities"
+    },
+    {
+      "start": 34.92,
+      "end": 37.32,
+      "text": "and employers that\nrecruit within each major."
+    },
+    {
+      "start": 37.32,
+      "end": 39.48,
+      "text": "University catalogs can\nprovide this information"
+    },
+    {
+      "start": 39.48,
+      "end": 42.06,
+      "text": "but it's often vague and\nunclear for students."
+    },
+    {
+      "start": 42.06,
+      "end": 43.91,
+      "text": "We'll target incoming US college students"
+    },
+    {
+      "start": 43.91,
+      "end": 45.5,
+      "text": "and their parents and\nwe will charge a monthly"
+    },
+    {
+      "start": 45.5,
+      "end": 47.49,
+      "text": "subscription fee for our service."
+    },
+    {
+      "start": 47.49,
+      "end": 49.9,
+      "text": "We're seeking 100K for\nmarketing and programming"
+    },
+    {
+      "start": 49.9,
+      "end": 52.17,
+      "text": "in exchange for 15\npercent of our business."
+    },
+    {
+      "start": 52.17,
+      "end": 54.68,
+      "text": "We estimate year four\nsales to be 2.1 million"
+    },
+    {
+      "start": 54.68,
+      "end": 56.66,
+      "text": "based on industry averages\nproviding an investor"
+    },
+    {
+      "start": 56.66,
+      "end": 58.71,
+      "text": "a 3X return in four years."
+    },
+    {
+      "start": 58.71,
+      "end": 60.64,
+      "text": "Career Lead, helping students choose"
+    },
+    {
+      "start": 60.64,
+      "end": 62.133,
+      "text": "so that they can't lose."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=rqll96RqX7s",
+  "caption_type": "人工字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:53.895384+08:00",
+  "source_page": "https://www.youtube.com/watch?v=rqll96RqX7s",
+  "video_metadata": {
+    "title": "2016 Elevator Pitch Winner, University of Dayton Flyer Pitch",
+    "author": "University of Dayton",
+    "lengthSeconds": "62",
+    "videoId": "rqll96RqX7s"
+  }
+}

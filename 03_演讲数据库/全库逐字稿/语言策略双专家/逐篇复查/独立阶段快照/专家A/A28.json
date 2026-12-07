@@ -1,0 +1,53 @@
+{
+  "id": "A28",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "did you know that in 2025 over 300,000 new cases of breast cancer have been diagnosed in the US",
+      "occurrence": 0,
+      "reason": "询问听众是否知道发病规模。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "did you know that in 2025 over 300,000 new cases of breast cancer have been diagnosed in the US",
+      "occurrence": 0,
+      "reason": "you直接指向听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "triple negative breast cancer or tnbc for short",
+      "occurrence": 0,
+      "reason": "给出术语缩写。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "so how do we test if a drug work that against cancer",
+      "occurrence": 0,
+      "reason": "用设问引导实验步骤，we主要指研究操作。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "growing breast cancer cells in the lab a process called cell culture",
+      "occurrence": 0,
+      "reason": "先说明过程再命名细胞培养。",
+      "uncertain": false
+    }
+  ],
+  "notes": "个人家族癌症经历支撑研究动机，不是离题旁语。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

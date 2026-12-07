@@ -1,0 +1,64 @@
+{
+  "id": "V01",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we struggle, like millions of us struggle to apply hair oil to our scalp.",
+      "occurrence": 0,
+      "reason": "we/us将具有护发经验的听众纳入困难。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "You remove the cap, pour the oil into the chamber, close the cap",
+      "occurrence": 0,
+      "reason": "you将听众代入使用过程。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "as we comb through our hair.",
+      "occurrence": 0,
+      "reason": "we/our把操作体验共同化。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "it does all the work for us.",
+      "occurrence": 0,
+      "reason": "us联系目标用户听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "It parts our hair for us",
+      "occurrence": 0,
+      "reason": "our/us指共同使用者。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we don't have to wipe the excessive oil from our forehead anymore.",
+      "occurrence": 0,
+      "reason": "we/our纳入共同护发体验。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you for your time and support.",
+      "occurrence": 0,
+      "reason": "直接感谢听众。",
+      "uncertain": false
+    }
+  ],
+  "notes": "产品操作以陈述演示，未将每步泛指you自动标为指令；后段we为团队。"
+}

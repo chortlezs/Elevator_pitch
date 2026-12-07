@@ -1,0 +1,1400 @@
+{
+  "video_id": "C03",
+  "audio_sha256": "74d9586360a3a27929906fe1d320dd9b1dc7fcb2b23ec5fd732f4532ad6d7be1",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 7.04,
+      "end": 7.56,
+      "word": " Growing",
+      "probability": 0.54312
+    },
+    {
+      "start": 7.56,
+      "end": 7.84,
+      "word": " up",
+      "probability": 0.99769
+    },
+    {
+      "start": 7.84,
+      "end": 8.0,
+      "word": " in",
+      "probability": 0.98447
+    },
+    {
+      "start": 8.0,
+      "end": 8.06,
+      "word": " the",
+      "probability": 0.98911
+    },
+    {
+      "start": 8.06,
+      "end": 8.32,
+      "word": " remote",
+      "probability": 0.98661
+    },
+    {
+      "start": 8.32,
+      "end": 9.06,
+      "word": " farmlands",
+      "probability": 0.857
+    },
+    {
+      "start": 9.06,
+      "end": 9.3,
+      "word": " of",
+      "probability": 0.93122
+    },
+    {
+      "start": 9.3,
+      "end": 9.68,
+      "word": " Viral,",
+      "probability": 0.68909
+    },
+    {
+      "start": 9.88,
+      "end": 10.16,
+      "word": " Wisconsin,",
+      "probability": 0.97928
+    },
+    {
+      "start": 10.92,
+      "end": 10.94,
+      "word": " I",
+      "probability": 0.99745
+    },
+    {
+      "start": 10.94,
+      "end": 11.1,
+      "word": " really",
+      "probability": 0.97866
+    },
+    {
+      "start": 11.1,
+      "end": 11.5,
+      "word": " developed",
+      "probability": 0.99817
+    },
+    {
+      "start": 11.5,
+      "end": 11.66,
+      "word": " an",
+      "probability": 0.98807
+    },
+    {
+      "start": 11.66,
+      "end": 12.24,
+      "word": " appreciation",
+      "probability": 0.99837
+    },
+    {
+      "start": 12.92,
+      "end": 13.18,
+      "word": " and",
+      "probability": 0.88455
+    },
+    {
+      "start": 13.18,
+      "end": 13.66,
+      "word": " admiration",
+      "probability": 0.98592
+    },
+    {
+      "start": 13.66,
+      "end": 14.42,
+      "word": " for",
+      "probability": 0.98822
+    },
+    {
+      "start": 14.42,
+      "end": 14.62,
+      "word": " all",
+      "probability": 0.98353
+    },
+    {
+      "start": 14.62,
+      "end": 14.76,
+      "word": " the",
+      "probability": 0.90056
+    },
+    {
+      "start": 14.76,
+      "end": 15.08,
+      "word": " beauties",
+      "probability": 0.98253
+    },
+    {
+      "start": 15.08,
+      "end": 15.18,
+      "word": " of",
+      "probability": 0.99469
+    },
+    {
+      "start": 15.18,
+      "end": 15.44,
+      "word": " nature,",
+      "probability": 0.97977
+    },
+    {
+      "start": 16.0,
+      "end": 16.08,
+      "word": " an",
+      "probability": 0.96939
+    },
+    {
+      "start": 16.08,
+      "end": 16.42,
+      "word": " appreciation",
+      "probability": 0.9997
+    },
+    {
+      "start": 16.42,
+      "end": 16.82,
+      "word": " that",
+      "probability": 0.99694
+    },
+    {
+      "start": 16.82,
+      "end": 17.12,
+      "word": " became",
+      "probability": 0.9952
+    },
+    {
+      "start": 17.12,
+      "end": 17.38,
+      "word": " apparent",
+      "probability": 0.67544
+    },
+    {
+      "start": 17.38,
+      "end": 18.32,
+      "word": " when",
+      "probability": 0.95556
+    },
+    {
+      "start": 18.32,
+      "end": 18.46,
+      "word": " I",
+      "probability": 0.9948
+    },
+    {
+      "start": 18.46,
+      "end": 18.66,
+      "word": " left",
+      "probability": 0.99928
+    },
+    {
+      "start": 18.66,
+      "end": 19.0,
+      "word": " nature",
+      "probability": 0.93076
+    },
+    {
+      "start": 19.0,
+      "end": 19.32,
+      "word": " behind",
+      "probability": 0.99806
+    },
+    {
+      "start": 19.32,
+      "end": 19.58,
+      "word": " for",
+      "probability": 0.99209
+    },
+    {
+      "start": 19.58,
+      "end": 19.82,
+      "word": " school",
+      "probability": 0.99176
+    },
+    {
+      "start": 19.82,
+      "end": 19.96,
+      "word": " in",
+      "probability": 0.91878
+    },
+    {
+      "start": 19.96,
+      "end": 20.06,
+      "word": " the",
+      "probability": 0.9806
+    },
+    {
+      "start": 20.06,
+      "end": 20.32,
+      "word": " city.",
+      "probability": 0.98897
+    },
+    {
+      "start": 20.9,
+      "end": 21.2,
+      "word": " Unfortunately,",
+      "probability": 0.98347
+    },
+    {
+      "start": 21.64,
+      "end": 21.78,
+      "word": " being",
+      "probability": 0.99414
+    },
+    {
+      "start": 21.78,
+      "end": 22.0,
+      "word": " away",
+      "probability": 0.99638
+    },
+    {
+      "start": 22.0,
+      "end": 22.32,
+      "word": " from",
+      "probability": 0.99643
+    },
+    {
+      "start": 22.32,
+      "end": 22.4,
+      "word": " the",
+      "probability": 0.9345
+    },
+    {
+      "start": 22.4,
+      "end": 22.68,
+      "word": " farm",
+      "probability": 0.99893
+    },
+    {
+      "start": 22.68,
+      "end": 23.26,
+      "word": " without",
+      "probability": 0.82156
+    },
+    {
+      "start": 23.26,
+      "end": 23.52,
+      "word": " any",
+      "probability": 0.98678
+    },
+    {
+      "start": 23.52,
+      "end": 23.8,
+      "word": " real",
+      "probability": 0.968
+    },
+    {
+      "start": 23.8,
+      "end": 24.08,
+      "word": " ties",
+      "probability": 0.99403
+    },
+    {
+      "start": 24.08,
+      "end": 24.32,
+      "word": " to",
+      "probability": 0.99394
+    },
+    {
+      "start": 24.32,
+      "end": 24.42,
+      "word": " the",
+      "probability": 0.9908
+    },
+    {
+      "start": 24.42,
+      "end": 24.76,
+      "word": " outdoors",
+      "probability": 0.99537
+    },
+    {
+      "start": 24.76,
+      "end": 25.2,
+      "word": " really",
+      "probability": 0.94093
+    },
+    {
+      "start": 25.2,
+      "end": 25.48,
+      "word": " left",
+      "probability": 0.99284
+    },
+    {
+      "start": 25.48,
+      "end": 25.66,
+      "word": " me",
+      "probability": 0.99811
+    },
+    {
+      "start": 25.66,
+      "end": 25.74,
+      "word": " in",
+      "probability": 0.66537
+    },
+    {
+      "start": 25.74,
+      "end": 25.92,
+      "word": " limbo.",
+      "probability": 0.96688
+    },
+    {
+      "start": 26.68,
+      "end": 26.7,
+      "word": " I",
+      "probability": 0.99763
+    },
+    {
+      "start": 26.7,
+      "end": 26.84,
+      "word": " felt",
+      "probability": 0.992
+    },
+    {
+      "start": 26.84,
+      "end": 27.02,
+      "word": " like",
+      "probability": 0.9933
+    },
+    {
+      "start": 27.02,
+      "end": 27.1,
+      "word": " I",
+      "probability": 0.9907
+    },
+    {
+      "start": 27.1,
+      "end": 27.32,
+      "word": " didn't",
+      "probability": 0.99362
+    },
+    {
+      "start": 27.32,
+      "end": 27.48,
+      "word": " belong.",
+      "probability": 0.99713
+    },
+    {
+      "start": 28.38,
+      "end": 28.4,
+      "word": " I",
+      "probability": 0.99816
+    },
+    {
+      "start": 28.4,
+      "end": 28.54,
+      "word": " made",
+      "probability": 0.9985
+    },
+    {
+      "start": 28.54,
+      "end": 28.64,
+      "word": " a",
+      "probability": 0.98986
+    },
+    {
+      "start": 28.64,
+      "end": 28.78,
+      "word": " life",
+      "probability": 0.99804
+    },
+    {
+      "start": 28.78,
+      "end": 29.02,
+      "word": " changing",
+      "probability": 0.37529
+    },
+    {
+      "start": 29.02,
+      "end": 29.46,
+      "word": " decision",
+      "probability": 0.99731
+    },
+    {
+      "start": 29.46,
+      "end": 29.78,
+      "word": " my",
+      "probability": 0.67283
+    },
+    {
+      "start": 29.78,
+      "end": 30.0,
+      "word": " junior",
+      "probability": 0.9718
+    },
+    {
+      "start": 30.0,
+      "end": 30.36,
+      "word": " year",
+      "probability": 0.99871
+    },
+    {
+      "start": 30.36,
+      "end": 30.7,
+      "word": " to",
+      "probability": 0.96303
+    },
+    {
+      "start": 30.7,
+      "end": 30.9,
+      "word": " switch",
+      "probability": 0.99803
+    },
+    {
+      "start": 30.9,
+      "end": 31.1,
+      "word": " my",
+      "probability": 0.99057
+    },
+    {
+      "start": 31.1,
+      "end": 31.36,
+      "word": " major",
+      "probability": 0.99736
+    },
+    {
+      "start": 31.36,
+      "end": 31.6,
+      "word": " to",
+      "probability": 0.99401
+    },
+    {
+      "start": 31.6,
+      "end": 31.78,
+      "word": " life",
+      "probability": 0.91946
+    },
+    {
+      "start": 31.78,
+      "end": 32.14,
+      "word": " sciences",
+      "probability": 0.94794
+    },
+    {
+      "start": 32.14,
+      "end": 32.56,
+      "word": " communication,",
+      "probability": 0.91578
+    },
+    {
+      "start": 32.56,
+      "end": 32.8,
+      "word": " Communication",
+      "probability": 0.02047
+    },
+    {
+      "start": 32.8,
+      "end": 33.44,
+      "word": " which",
+      "probability": 0.36031
+    },
+    {
+      "start": 33.44,
+      "end": 33.58,
+      "word": " has",
+      "probability": 0.85096
+    },
+    {
+      "start": 33.58,
+      "end": 33.82,
+      "word": " allowed",
+      "probability": 0.99194
+    },
+    {
+      "start": 33.82,
+      "end": 34.06,
+      "word": " me",
+      "probability": 0.99499
+    },
+    {
+      "start": 34.06,
+      "end": 34.14,
+      "word": " to",
+      "probability": 0.99793
+    },
+    {
+      "start": 34.14,
+      "end": 34.34,
+      "word": " blend",
+      "probability": 0.99409
+    },
+    {
+      "start": 34.34,
+      "end": 34.54,
+      "word": " my",
+      "probability": 0.99355
+    },
+    {
+      "start": 34.54,
+      "end": 34.7,
+      "word": " love",
+      "probability": 0.99693
+    },
+    {
+      "start": 34.7,
+      "end": 34.84,
+      "word": " of",
+      "probability": 0.99716
+    },
+    {
+      "start": 34.84,
+      "end": 35.08,
+      "word": " nature",
+      "probability": 0.96969
+    },
+    {
+      "start": 35.08,
+      "end": 35.62,
+      "word": " and",
+      "probability": 0.98492
+    },
+    {
+      "start": 35.62,
+      "end": 35.94,
+      "word": " passion",
+      "probability": 0.99046
+    },
+    {
+      "start": 35.94,
+      "end": 36.3,
+      "word": " for",
+      "probability": 0.99728
+    },
+    {
+      "start": 36.3,
+      "end": 36.5,
+      "word": " digital",
+      "probability": 0.98436
+    },
+    {
+      "start": 36.5,
+      "end": 36.88,
+      "word": " media",
+      "probability": 0.97906
+    },
+    {
+      "start": 36.88,
+      "end": 37.8,
+      "word": " living",
+      "probability": 0.26629
+    },
+    {
+      "start": 37.8,
+      "end": 37.98,
+      "word": " in",
+      "probability": 0.99437
+    },
+    {
+      "start": 37.98,
+      "end": 38.12,
+      "word": " rural",
+      "probability": 0.98917
+    },
+    {
+      "start": 38.12,
+      "end": 38.62,
+      "word": " Wisconsin",
+      "probability": 0.88864
+    },
+    {
+      "start": 38.62,
+      "end": 39.42,
+      "word": " is",
+      "probability": 0.90999
+    },
+    {
+      "start": 39.42,
+      "end": 39.6,
+      "word": " Unlike",
+      "probability": 0.22434
+    },
+    {
+      "start": 39.6,
+      "end": 40.0,
+      "word": " any",
+      "probability": 0.9913
+    },
+    {
+      "start": 40.0,
+      "end": 40.54,
+      "word": " experience",
+      "probability": 0.98975
+    },
+    {
+      "start": 40.54,
+      "end": 40.86,
+      "word": " known",
+      "probability": 0.99146
+    },
+    {
+      "start": 40.86,
+      "end": 41.08,
+      "word": " to",
+      "probability": 0.98948
+    },
+    {
+      "start": 41.08,
+      "end": 41.3,
+      "word": " man",
+      "probability": 0.96702
+    },
+    {
+      "start": 41.3,
+      "end": 42.16,
+      "word": " Whether",
+      "probability": 0.31142
+    },
+    {
+      "start": 42.16,
+      "end": 42.44,
+      "word": " they",
+      "probability": 0.99847
+    },
+    {
+      "start": 42.44,
+      "end": 42.56,
+      "word": " are",
+      "probability": 0.99845
+    },
+    {
+      "start": 42.56,
+      "end": 42.92,
+      "word": " rising",
+      "probability": 0.99621
+    },
+    {
+      "start": 42.92,
+      "end": 43.14,
+      "word": " with",
+      "probability": 0.99828
+    },
+    {
+      "start": 43.14,
+      "end": 43.26,
+      "word": " the",
+      "probability": 0.86285
+    },
+    {
+      "start": 43.26,
+      "end": 43.74,
+      "word": " roosters",
+      "probability": 0.97239
+    },
+    {
+      "start": 43.74,
+      "end": 44.18,
+      "word": " to",
+      "probability": 0.93944
+    },
+    {
+      "start": 44.18,
+      "end": 44.44,
+      "word": " start",
+      "probability": 0.99841
+    },
+    {
+      "start": 44.44,
+      "end": 44.7,
+      "word": " morning",
+      "probability": 0.58064
+    },
+    {
+      "start": 44.7,
+      "end": 45.06,
+      "word": " chores",
+      "probability": 0.95097
+    },
+    {
+      "start": 45.06,
+      "end": 45.78,
+      "word": " or",
+      "probability": 0.90403
+    },
+    {
+      "start": 45.78,
+      "end": 46.24,
+      "word": " moonlighting",
+      "probability": 0.93814
+    },
+    {
+      "start": 46.24,
+      "end": 46.58,
+      "word": " to",
+      "probability": 0.97413
+    },
+    {
+      "start": 46.58,
+      "end": 46.8,
+      "word": " cap",
+      "probability": 0.9924
+    },
+    {
+      "start": 46.8,
+      "end": 47.08,
+      "word": " off",
+      "probability": 0.99428
+    },
+    {
+      "start": 47.08,
+      "end": 47.2,
+      "word": " a",
+      "probability": 0.97995
+    },
+    {
+      "start": 47.2,
+      "end": 47.72,
+      "word": " bountiful",
+      "probability": 0.99853
+    },
+    {
+      "start": 47.72,
+      "end": 48.04,
+      "word": " fall",
+      "probability": 0.88637
+    },
+    {
+      "start": 48.04,
+      "end": 48.54,
+      "word": " harvest",
+      "probability": 0.89217
+    },
+    {
+      "start": 48.54,
+      "end": 49.32,
+      "word": " The",
+      "probability": 0.50264
+    },
+    {
+      "start": 49.32,
+      "end": 49.56,
+      "word": " farmer",
+      "probability": 0.98427
+    },
+    {
+      "start": 49.56,
+      "end": 49.86,
+      "word": " can",
+      "probability": 0.9991
+    },
+    {
+      "start": 49.86,
+      "end": 50.18,
+      "word": " always",
+      "probability": 0.999
+    },
+    {
+      "start": 50.18,
+      "end": 50.48,
+      "word": " find",
+      "probability": 0.99964
+    },
+    {
+      "start": 50.48,
+      "end": 50.76,
+      "word": " another",
+      "probability": 0.99314
+    },
+    {
+      "start": 50.76,
+      "end": 51.1,
+      "word": " challenge",
+      "probability": 0.99483
+    },
+    {
+      "start": 51.1,
+      "end": 51.58,
+      "word": " awaiting",
+      "probability": 0.9904
+    },
+    {
+      "start": 51.58,
+      "end": 51.86,
+      "word": " them",
+      "probability": 0.98211
+    },
+    {
+      "start": 51.86,
+      "end": 52.42,
+      "word": " the",
+      "probability": 0.61537
+    },
+    {
+      "start": 52.42,
+      "end": 52.68,
+      "word": " times",
+      "probability": 0.72245
+    },
+    {
+      "start": 52.68,
+      "end": 53.02,
+      "word": " exhausted",
+      "probability": 0.99073
+    },
+    {
+      "start": 53.02,
+      "end": 53.5,
+      "word": " outdoors",
+      "probability": 0.98948
+    },
+    {
+      "start": 53.5,
+      "end": 54.2,
+      "word": " cultivate",
+      "probability": 0.58828
+    },
+    {
+      "start": 54.2,
+      "end": 54.44,
+      "word": " a",
+      "probability": 0.99033
+    },
+    {
+      "start": 54.44,
+      "end": 54.92,
+      "word": " gratitude",
+      "probability": 0.99221
+    },
+    {
+      "start": 54.92,
+      "end": 55.56,
+      "word": " and",
+      "probability": 0.98262
+    },
+    {
+      "start": 55.56,
+      "end": 55.7,
+      "word": " and",
+      "probability": 0.37628
+    },
+    {
+      "start": 55.7,
+      "end": 56.26,
+      "word": " admiration",
+      "probability": 0.96927
+    },
+    {
+      "start": 56.26,
+      "end": 57.06,
+      "word": " for",
+      "probability": 0.93214
+    },
+    {
+      "start": 57.06,
+      "end": 57.3,
+      "word": " Mother",
+      "probability": 0.84986
+    },
+    {
+      "start": 57.3,
+      "end": 57.84,
+      "word": " Nature's",
+      "probability": 0.9879
+    },
+    {
+      "start": 57.84,
+      "end": 58.32,
+      "word": " magnificent",
+      "probability": 0.9463
+    },
+    {
+      "start": 58.32,
+      "end": 59.36,
+      "word": " marvels.",
+      "probability": 0.75154
+    },
+    {
+      "start": 59.68,
+      "end": 59.94,
+      "word": " Throughout",
+      "probability": 0.98819
+    },
+    {
+      "start": 59.94,
+      "end": 60.16,
+      "word": " my",
+      "probability": 0.99591
+    },
+    {
+      "start": 60.16,
+      "end": 60.52,
+      "word": " life,",
+      "probability": 0.99837
+    },
+    {
+      "start": 60.96,
+      "end": 61.02,
+      "word": " a",
+      "probability": 0.56603
+    },
+    {
+      "start": 61.02,
+      "end": 61.26,
+      "word": " reunion",
+      "probability": 0.99783
+    },
+    {
+      "start": 61.26,
+      "end": 61.48,
+      "word": " at",
+      "probability": 0.87183
+    },
+    {
+      "start": 61.48,
+      "end": 61.54,
+      "word": " the",
+      "probability": 0.99245
+    },
+    {
+      "start": 61.54,
+      "end": 61.78,
+      "word": " countryside",
+      "probability": 0.93248
+    },
+    {
+      "start": 62.1,
+      "end": 62.42,
+      "word": " brings",
+      "probability": 0.99176
+    },
+    {
+      "start": 62.42,
+      "end": 62.68,
+      "word": " with",
+      "probability": 0.99419
+    },
+    {
+      "start": 62.68,
+      "end": 62.82,
+      "word": " it",
+      "probability": 0.98853
+    },
+    {
+      "start": 62.82,
+      "end": 63.04,
+      "word": " a",
+      "probability": 0.98195
+    },
+    {
+      "start": 63.04,
+      "end": 63.22,
+      "word": " sense",
+      "probability": 0.9981
+    },
+    {
+      "start": 63.22,
+      "end": 63.36,
+      "word": " of",
+      "probability": 0.99695
+    },
+    {
+      "start": 63.36,
+      "end": 63.84,
+      "word": " nostalgia",
+      "probability": 0.98637
+    },
+    {
+      "start": 64.22,
+      "end": 64.54,
+      "word": " and",
+      "probability": 0.53931
+    },
+    {
+      "start": 64.54,
+      "end": 65.0,
+      "word": " yearning",
+      "probability": 0.98442
+    },
+    {
+      "start": 65.0,
+      "end": 65.24,
+      "word": " for",
+      "probability": 0.99772
+    },
+    {
+      "start": 65.24,
+      "end": 65.48,
+      "word": " childhood",
+      "probability": 0.99844
+    },
+    {
+      "start": 65.48,
+      "end": 65.96,
+      "word": " memories.",
+      "probability": 0.99949
+    },
+    {
+      "start": 66.62,
+      "end": 66.68,
+      "word": " It",
+      "probability": 0.99008
+    },
+    {
+      "start": 66.68,
+      "end": 66.92,
+      "word": " reminds",
+      "probability": 0.99872
+    },
+    {
+      "start": 66.92,
+      "end": 67.18,
+      "word": " me",
+      "probability": 0.9937
+    },
+    {
+      "start": 67.18,
+      "end": 67.3,
+      "word": " of",
+      "probability": 0.99675
+    },
+    {
+      "start": 67.3,
+      "end": 67.54,
+      "word": " Christ",
+      "probability": 0.3964
+    },
+    {
+      "start": 67.54,
+      "end": 68.16,
+      "word": " Autumn",
+      "probability": 0.40911
+    },
+    {
+      "start": 68.16,
+      "end": 68.44,
+      "word": " warning",
+      "probability": 0.32701
+    },
+    {
+      "start": 68.44,
+      "end": 68.84,
+      "word": " spent",
+      "probability": 0.75042
+    },
+    {
+      "start": 68.84,
+      "end": 69.3,
+      "word": " milking",
+      "probability": 0.98701
+    },
+    {
+      "start": 69.3,
+      "end": 69.6,
+      "word": " cows",
+      "probability": 0.9923
+    },
+    {
+      "start": 69.6,
+      "end": 70.28,
+      "word": " and",
+      "probability": 0.89365
+    },
+    {
+      "start": 70.28,
+      "end": 70.6,
+      "word": " warm",
+      "probability": 0.97403
+    },
+    {
+      "start": 70.6,
+      "end": 71.08,
+      "word": " summer",
+      "probability": 0.97201
+    },
+    {
+      "start": 71.08,
+      "end": 71.42,
+      "word": " nights",
+      "probability": 0.99709
+    },
+    {
+      "start": 71.42,
+      "end": 71.92,
+      "word": " spent",
+      "probability": 0.82464
+    },
+    {
+      "start": 71.92,
+      "end": 72.32,
+      "word": " over",
+      "probability": 0.98979
+    },
+    {
+      "start": 72.32,
+      "end": 72.48,
+      "word": " a",
+      "probability": 0.97483
+    },
+    {
+      "start": 72.48,
+      "end": 72.94,
+      "word": " roaring",
+      "probability": 0.97259
+    },
+    {
+      "start": 72.94,
+      "end": 73.52,
+      "word": " campfire",
+      "probability": 0.98901
+    },
+    {
+      "start": 73.52,
+      "end": 73.84,
+      "word": " laughing",
+      "probability": 0.85354
+    },
+    {
+      "start": 73.84,
+      "end": 74.24,
+      "word": " with",
+      "probability": 0.9985
+    },
+    {
+      "start": 74.24,
+      "end": 74.52,
+      "word": " friends.",
+      "probability": 0.99783
+    },
+    {
+      "start": 75.26,
+      "end": 75.46,
+      "word": " This",
+      "probability": 0.99416
+    },
+    {
+      "start": 75.46,
+      "end": 75.82,
+      "word": " longing",
+      "probability": 0.99878
+    },
+    {
+      "start": 75.82,
+      "end": 76.14,
+      "word": " has",
+      "probability": 0.99534
+    },
+    {
+      "start": 76.14,
+      "end": 76.36,
+      "word": " led",
+      "probability": 0.94622
+    },
+    {
+      "start": 76.36,
+      "end": 76.5,
+      "word": " me",
+      "probability": 0.99683
+    },
+    {
+      "start": 76.5,
+      "end": 76.6,
+      "word": " to",
+      "probability": 0.99583
+    },
+    {
+      "start": 76.6,
+      "end": 76.82,
+      "word": " chase",
+      "probability": 0.99613
+    },
+    {
+      "start": 76.82,
+      "end": 76.98,
+      "word": " a",
+      "probability": 0.99074
+    },
+    {
+      "start": 76.98,
+      "end": 77.22,
+      "word": " dream",
+      "probability": 0.99955
+    },
+    {
+      "start": 77.22,
+      "end": 77.66,
+      "word": " of",
+      "probability": 0.99572
+    },
+    {
+      "start": 77.66,
+      "end": 78.12,
+      "word": " capturing",
+      "probability": 0.99871
+    },
+    {
+      "start": 78.12,
+      "end": 78.56,
+      "word": " and",
+      "probability": 0.99604
+    },
+    {
+      "start": 78.56,
+      "end": 79.02,
+      "word": " sharing",
+      "probability": 0.98767
+    },
+    {
+      "start": 79.02,
+      "end": 79.58,
+      "word": " these",
+      "probability": 0.96512
+    },
+    {
+      "start": 79.58,
+      "end": 80.08,
+      "word": " timeless",
+      "probability": 0.9965
+    },
+    {
+      "start": 80.08,
+      "end": 80.56,
+      "word": " wonders",
+      "probability": 0.99907
+    },
+    {
+      "start": 80.82,
+      "end": 81.14,
+      "word": " through",
+      "probability": 0.61817
+    },
+    {
+      "start": 81.14,
+      "end": 81.46,
+      "word": " wildlife",
+      "probability": 0.97212
+    },
+    {
+      "start": 81.46,
+      "end": 82.08,
+      "word": " photography",
+      "probability": 0.99683
+    },
+    {
+      "start": 82.08,
+      "end": 82.92,
+      "word": " and",
+      "probability": 0.95685
+    },
+    {
+      "start": 82.92,
+      "end": 83.24,
+      "word": " video.",
+      "probability": 0.9016
+    },
+    {
+      "start": 83.24,
+      "end": 83.38,
+      "word": " Yeah.",
+      "probability": 0.0521
+    }
+  ],
+  "segments": [
+    {
+      "start": 7.04,
+      "end": 12.24,
+      "text": " Growing up in the remote farmlands of Viral, Wisconsin, I really developed an appreciation"
+    },
+    {
+      "start": 12.92,
+      "end": 18.32,
+      "text": " and admiration for all the beauties of nature, an appreciation that became apparent when"
+    },
+    {
+      "start": 18.32,
+      "end": 20.32,
+      "text": " I left nature behind for school in the city."
+    },
+    {
+      "start": 20.9,
+      "end": 25.66,
+      "text": " Unfortunately, being away from the farm without any real ties to the outdoors really left me"
+    },
+    {
+      "start": 25.66,
+      "end": 25.92,
+      "text": " in limbo."
+    },
+    {
+      "start": 26.68,
+      "end": 27.48,
+      "text": " I felt like I didn't belong."
+    },
+    {
+      "start": 28.38,
+      "end": 32.56,
+      "text": " I made a life changing decision my junior year to switch my major to life sciences communication,"
+    },
+    {
+      "start": 32.56,
+      "end": 39.42,
+      "text": " Communication which has allowed me to blend my love of nature and passion for digital media living in rural Wisconsin is"
+    },
+    {
+      "start": 39.42,
+      "end": 41.3,
+      "text": " Unlike any experience known to man"
+    },
+    {
+      "start": 41.3,
+      "end": 48.54,
+      "text": " Whether they are rising with the roosters to start morning chores or moonlighting to cap off a bountiful fall harvest"
+    },
+    {
+      "start": 48.54,
+      "end": 55.56,
+      "text": " The farmer can always find another challenge awaiting them the times exhausted outdoors cultivate a gratitude and"
+    },
+    {
+      "start": 55.56,
+      "end": 59.36,
+      "text": " and admiration for Mother Nature's magnificent marvels."
+    },
+    {
+      "start": 59.68,
+      "end": 61.78,
+      "text": " Throughout my life, a reunion at the countryside"
+    },
+    {
+      "start": 62.1,
+      "end": 63.84,
+      "text": " brings with it a sense of nostalgia"
+    },
+    {
+      "start": 64.22,
+      "end": 65.96,
+      "text": " and yearning for childhood memories."
+    },
+    {
+      "start": 66.62,
+      "end": 68.44,
+      "text": " It reminds me of Christ Autumn warning"
+    },
+    {
+      "start": 68.44,
+      "end": 71.42,
+      "text": " spent milking cows and warm summer nights"
+    },
+    {
+      "start": 71.42,
+      "end": 74.52,
+      "text": " spent over a roaring campfire laughing with friends."
+    },
+    {
+      "start": 75.26,
+      "end": 77.22,
+      "text": " This longing has led me to chase a dream"
+    },
+    {
+      "start": 77.22,
+      "end": 80.56,
+      "text": " of capturing and sharing these timeless wonders"
+    },
+    {
+      "start": 80.82,
+      "end": 83.24,
+      "text": " through wildlife photography and video."
+    },
+    {
+      "start": 83.24,
+      "end": 83.38,
+      "text": " Yeah."
+    }
+  ],
+  "created_at": "2026-12-07T13:26:47.266788+08:00"
+}

@@ -1,0 +1,88 @@
+{
+  "status": "本地自动转写，待人工逐字校听",
+  "source": "公开可访问音轨 / faster-whisper turbo 本地转写 · https://www.youtube.com/watch?v=E-qNLwdZaso",
+  "language": "en",
+  "segments": [
+    {
+      "start": 11.15,
+      "end": 15.93,
+      "text": "Hi, we're Avery and Sarah. We're seniors at the University of Texas and interns at Red Arena,"
+    },
+    {
+      "start": 16.07,
+      "end": 19.75,
+      "text": "a non-profit in Dripping Springs, where we're learning about how horses can empower children"
+    },
+    {
+      "start": 19.75,
+      "end": 23.83,
+      "text": "and their families through hippotherapy. Hippotherapy is a tool used in physical,"
+    },
+    {
+      "start": 23.99,
+      "end": 28.51,
+      "text": "occupational, and speech therapy that utilizes the natural gait and movement of a horse to"
+    },
+    {
+      "start": 28.51,
+      "end": 36.0,
+      "text": "provide motor and sensory input. But why horses? First, the average horse walks at a rate of"
+    },
+    {
+      "start": 36.0,
+      "end": 40.88,
+      "text": "approximately 100 steps per minute, meaning that just 15 minutes of equine movement can represent"
+    },
+    {
+      "start": 40.88,
+      "end": 45.42,
+      "text": "1,500 neuromotor inputs to the patient, which are signals from the nervous system that control"
+    },
+    {
+      "start": 45.42,
+      "end": 49.58,
+      "text": "and influence muscle activity. Additionally, the movement of the horse mimics the normal"
+    },
+    {
+      "start": 49.58,
+      "end": 53.64,
+      "text": "movements of a person during walking. This is because the horse's pelvis, just like the human"
+    },
+    {
+      "start": 53.64,
+      "end": 58.8,
+      "text": "pelvis, displays a three-axial movement pattern while walking, allowing patients to improve their"
+    },
+    {
+      "start": 58.8,
+      "end": 64.88,
+      "text": "balance, posture, range of motion, mobility, and gross motor skills. Finally, hypotherapy is a"
+    },
+    {
+      "start": 64.88,
+      "end": 69.36,
+      "text": "great way for a child to gain a sense of body and self-awareness while improving sensory"
+    },
+    {
+      "start": 69.36,
+      "end": 74.4,
+      "text": "integration, which sets the stage for improved confidence, concentration, and communication."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=E-qNLwdZaso",
+  "caption_type": "本地ASR",
+  "review_status": "未逐字校听；不得当作已校对字幕",
+  "timing": "模型句段时间（非词级；未经强制对齐）",
+  "retrieved_at": "2026-12-07T11:57:43.218778+08:00",
+  "video_metadata": {
+    "title": "Empowerment Through Horses @ REDArena",
+    "author": "Sarah Tarrance",
+    "duration": 102,
+    "id": "E-qNLwdZaso"
+  },
+  "transcription_scope": {
+    "start": 0,
+    "end": 102.307125,
+    "description": "完整公开视频音轨"
+  }
+}

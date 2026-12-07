@@ -1,0 +1,158 @@
+{
+  "id": "V11",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "what kind of advertising has that kind of exposure time?",
+      "occurrence": 0,
+      "reason": "设问强调曝光优势。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Ladies and gentlemen",
+      "occurrence": 0,
+      "reason": "直接称呼听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "That's right, we put your brand in their hand.",
+      "occurrence": 0,
+      "reason": "把杯广告概括为品牌到手的口号，存在普通价值口号边界。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "your brand",
+      "occurrence": 0,
+      "reason": "your指潜在广告客户。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "how does coffee cup advertising work?",
+      "occurrence": 0,
+      "reason": "设问引出商业模式。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "why does someone want to advertise on a coffee cup?",
+      "occurrence": 0,
+      "reason": "设问引出长曝光优势。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "that person's going to move around like a mobile billboard",
+      "occurrence": 0,
+      "reason": "以移动广告牌解释持杯者传播作用。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "What's in it for Cup Ad?",
+      "occurrence": 0,
+      "reason": "设问引出公司盈利。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "what's in it for the coffee stands?",
+      "occurrence": 0,
+      "reason": "设问引出咖啡店收益。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "诉诸共享知识",
+      "quote": "when most people think about coffee stands, they think about Starbucks.",
+      "occurrence": 0,
+      "reason": "将星巴克作为大众共同联想。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "But what about the 25,000 coffee stands in this nation that have plain white cups like this?",
+      "occurrence": 0,
+      "reason": "问句引导注意小咖啡店。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "ladies and gentlemen",
+      "occurrence": 0,
+      "reason": "再次称呼观众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "What kind of momentum have we started for this company?",
+      "occurrence": 0,
+      "reason": "设问引出增长数据。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "ladies and gentlemen",
+      "occurrence": 1,
+      "reason": "结尾再次呼告。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "In fact, our first customer, overstock.com, will see their cups hit the California market in 21 days.",
+      "occurrence": 0,
+      "reason": "以首个客户说明已开始投放。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you very much.",
+      "occurrence": 0,
+      "reason": "向听众致谢。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "it takes an individual 37 minutes to drink a cup of coffee on average.",
+      "occurrence": 0,
+      "reason": "将开场2220秒曝光时长转为熟悉分钟尺度。",
+      "uncertain": false
+    }
+  ],
+  "notes": "原文Why does cup为修正残片，未独立计提问。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "增补重述：将开场2220秒曝光时长转为熟悉分钟尺度。"
+    ],
+    "review_note": "重读全文；ladies多次指称按occurrence保留，客户例证合理；37分钟是前2220秒的数量换算补标。"
+  },
+  "cross_review": {
+    "note": "重读全文；ladies多次指称按occurrence保留，客户例证合理；37分钟是前2220秒的数量换算补标。 交叉查看A本稿全部意见后，按原文调整了2项范围/功能/不确定说明。 当前保留举例、提问、类比、观众指称、诉诸共享知识、重述；1处仍待确认。",
+    "changes": [
+      "同标签完整分句范围统一：类比",
+      "交叉修订重述：把杯广告概括为品牌到手的口号，存在普通价值口号边界。"
+    ]
+  }
+}

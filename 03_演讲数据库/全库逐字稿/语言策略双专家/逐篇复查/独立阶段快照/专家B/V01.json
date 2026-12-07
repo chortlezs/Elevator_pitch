@@ -1,0 +1,95 @@
+{
+  "id": "V01",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "millions of us struggle to apply hair oil to our scalp.",
+      "occurrence": 0,
+      "reason": "us/our共同纳入卷发群体。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "You remove the cap, pour the oil into the chamber, close the cap",
+      "occurrence": 0,
+      "reason": "you将观众代入操作。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "You remove the cap, pour the oil into the chamber, close the cap",
+      "occurrence": 0,
+      "reason": "演示式步骤指导听众使用。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "as we comb through our hair.",
+      "occurrence": 0,
+      "reason": "we/our指向共同使用者。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "This uh is a is a detangler massager and a hair oil dispenser.",
+      "occurrence": 0,
+      "reason": "把three in one展开为三种功能，但亦可能新增产品信息，重述边界需复核。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "it does all the work for us.",
+      "occurrence": 0,
+      "reason": "us包含使用者听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "It parts our hair for us",
+      "occurrence": 0,
+      "reason": "our/us共同使用经验。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we don't have to wipe the excessive oil from our forehead anymore.",
+      "occurrence": 0,
+      "reason": "we/our将痛点联系听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "We're getting 3 days back to do whatever",
+      "occurrence": 0,
+      "reason": "we共同分享省时收益，数值需原声核。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you for your time and support.",
+      "occurrence": 0,
+      "reason": "you/your向听众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": "创业团队we与卷发用户we分别判断；产品名mop/mock等错识未更正。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "修订重述：把three in one展开为三种功能，但亦可能新增产品信息，重述边界需复核。"
+    ],
+    "review_note": "重读全文；三功能是在前述三合一工具后的展开，重述保留边界不确定；we主要为用户共同体，不是公司时才保留。"
+  }
+}

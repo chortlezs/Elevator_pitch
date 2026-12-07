@@ -1,0 +1,34 @@
+{
+  "video_count": 117,
+  "existing_videos": 15,
+  "existing_annotations": 168,
+  "new_videos": 102,
+  "new_annotations": 533,
+  "total_annotations": 701,
+  "new_label_counts": {
+    "Hook": 111,
+    "Line": 179,
+    "Sinker": 140,
+    "Intro": 69,
+    "Ask": 34
+  },
+  "new_transcript_segments": 3408,
+  "new_covered_segments": 2990,
+  "new_unmarked_segments": 418,
+  "method": {
+    "scope": "117条：原15条168处语言细标不变，新增102条基于全文逐条语义判读进行AI初标。",
+    "rubric": "LMIT：Intro / Hook / Line / Sinker / Ask，直接沿用当前网页rubric及definitions，不新增二级标签。",
+    "offsets": "UTF-16零基字符偏移，左闭右开，与浏览器String.slice一致；firstSegment零基，cueId一基。跨段quote用一个空格连接。",
+    "timing": "start/end为覆盖原字幕的句段边界，未声称短语/词级对齐。保留平台自动字幕重叠和片尾超界，不修改原字幕。",
+    "limitations": "未逐字校听，未独立人类编码，不能计算评定者间信度；不将标注频率或阶段齐全程度当作表达效果。",
+    "ask_boundary": "普通疑问、感谢、自述未来计划和“欢迎/让我们”口号不自动算Ask；针对听众的明确联系、投资、投票、支持或行动邀请才选取，弱邀约在依据中注明。",
+    "caption_boundary": "错识的人名、公司名、专业词不静默修正；功能可辨则带疑点标注，无法判明则留空。"
+  },
+  "all_label_counts": {
+    "Hook": 144,
+    "Line": 231,
+    "Sinker": 193,
+    "Intro": 93,
+    "Ask": 40
+  }
+}

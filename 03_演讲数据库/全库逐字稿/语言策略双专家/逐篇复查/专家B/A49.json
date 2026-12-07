@@ -1,0 +1,35 @@
+{
+  "id": "A49",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "thank you",
+      "occurrence": 0,
+      "reason": "you向听众致谢。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "emotional resonance conveying the nuances present in the poem",
+      "occurrence": 0,
+      "reason": "对情感共鸣在本研究中的含义给出通俗释义。",
+      "uncertain": true
+    }
+  ],
+  "notes": "诗歌转舞蹈是研究对象，不因跨艺术转化就自动编码类比；结果主题列表不是额外举例。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "增补定义：对情感共鸣在本研究中的含义给出通俗释义。"
+    ],
+    "review_note": "重读全文；补emotional resonance同位解释，其他方法和发现列表不自动归举例，致谢保留。"
+  },
+  "cross_review": {
+    "note": "重读全文；补emotional resonance同位解释，其他方法和发现列表不自动归举例，致谢保留。 交叉查看A本稿全部意见后，本稿未发现需要采纳的额外标签或范围修改。 当前保留定义、观众指称；1处仍待确认。",
+    "changes": []
+  }
+}

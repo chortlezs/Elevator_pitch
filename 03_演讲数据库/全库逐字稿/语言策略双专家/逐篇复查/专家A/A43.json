@@ -1,0 +1,53 @@
+{
+  "id": "A43",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "can you imagine a world where doctors could identify if a patient can be cured or not in just about two weeks",
+      "occurrence": 0,
+      "reason": "以设问邀请听众想象快速预测的世界。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "can you imagine a world where doctors could identify if a patient can be cured or not in just about two weeks",
+      "occurrence": 0,
+      "reason": "you指向当前听众的想象。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "can you imagine a world where doctors could identify if a patient can be cured or not in just about two weeks",
+      "occurrence": 0,
+      "reason": "以问句形式引导听众进行认知想象。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "thank you for your time",
+      "occurrence": 0,
+      "reason": "感谢听众投入时间。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "保留候选并标不确定：由18天预测推到治疗调整属于结果意义说明，是否为重述而非新推论有边界。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "A43：复读本篇与B独立结果后，与B讨论后撤回重述：within 18 days this allows changes to be made in；不满足明确阐释/当前听众功能或为重复范围。。其余原句功能有文本依据，未作效果推断。",
+    "changes": [
+      "与B讨论后撤回重述：within 18 days this allows changes to be made in；不满足明确阐释/当前听众功能或为重复范围。"
+    ]
+  }
+}

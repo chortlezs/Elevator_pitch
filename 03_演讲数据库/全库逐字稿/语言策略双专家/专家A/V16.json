@@ -1,0 +1,40 @@
+{
+  "id": "V16",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we're here to talk to you today",
+      "occurrence": 0,
+      "reason": "you指向当前听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "elevated intraanial pressure or ICP",
+      "occurrence": 0,
+      "reason": "给出颅内压缩写，术语错识。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "the optic nerve sheath diameter or ONSD",
+      "occurrence": 0,
+      "reason": "给出视神经鞘直径及缩写。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "benefits of invasive monitoring devices, namely accurate brain pressure data",
+      "occurrence": 0,
+      "reason": "用namely澄清侵入式监测益处具体所指。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

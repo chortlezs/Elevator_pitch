@@ -1,0 +1,254 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=KsxgNKjKg_o",
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.96,
+      "end": 5.279,
+      "text": "the Earth is warming we have great"
+    },
+    {
+      "start": 3.399,
+      "end": 7.56,
+      "text": "confidence that CO2 emissions are"
+    },
+    {
+      "start": 5.279,
+      "end": 8.88,
+      "text": "responsible for man-made climate change"
+    },
+    {
+      "start": 7.56,
+      "end": 11.559,
+      "text": "but there's still a lot about climate"
+    },
+    {
+      "start": 8.88,
+      "end": 13.28,
+      "text": "change that we don't know scientists can"
+    },
+    {
+      "start": 11.559,
+      "end": 15.32,
+      "text": "estimate how hot the Earth was in the"
+    },
+    {
+      "start": 13.28,
+      "end": 17.8,
+      "text": "past by measuring the amount of CO2"
+    },
+    {
+      "start": 15.32,
+      "end": 20.64,
+      "text": "trapped in very old ice cores but"
+    },
+    {
+      "start": 17.8,
+      "end": 22.24,
+      "text": "there's still a big problem over time"
+    },
+    {
+      "start": 20.64,
+      "end": 24.68,
+      "text": "the amount of CO2 in a given region in"
+    },
+    {
+      "start": 22.24,
+      "end": 26.76,
+      "text": "an ice core can change due to a process"
+    },
+    {
+      "start": 24.68,
+      "end": 28.64,
+      "text": "called diffusion this means that the"
+    },
+    {
+      "start": 26.76,
+      "end": 30.84,
+      "text": "amount of CO2 we measured today in a"
+    },
+    {
+      "start": 28.64,
+      "end": 32.92,
+      "text": "milliony old ice core may not literally"
+    },
+    {
+      "start": 30.84,
+      "end": 36.399,
+      "text": "correspond to the amount of CO2 in the"
+    },
+    {
+      "start": 32.92,
+      "end": 38.52,
+      "text": "atmosphere a million years ago for my"
+    },
+    {
+      "start": 36.399,
+      "end": 40.16,
+      "text": "project I created a diffusion model that"
+    },
+    {
+      "start": 38.52,
+      "end": 42.52,
+      "text": "can tell us how much diffusion Alters"
+    },
+    {
+      "start": 40.16,
+      "end": 44.92,
+      "text": "the amount of CO2 in an ice core over"
+    },
+    {
+      "start": 42.52,
+      "end": 46.48,
+      "text": "the span of 1.5 million years the"
+    },
+    {
+      "start": 44.92,
+      "end": 48.64,
+      "text": "diffusion model is a piece of code that"
+    },
+    {
+      "start": 46.48,
+      "end": 50.92,
+      "text": "uses some fancy math to calculate the"
+    },
+    {
+      "start": 48.64,
+      "end": 53.8,
+      "text": "amount of CO2 presentence in an ice core"
+    },
+    {
+      "start": 50.92,
+      "end": 56.64,
+      "text": "at each time step there are two factors"
+    },
+    {
+      "start": 53.8,
+      "end": 58.199,
+      "text": "that can alter how much you diffuses how"
+    },
+    {
+      "start": 56.64,
+      "end": 61.44,
+      "text": "fast the ice flows to the surface from"
+    },
+    {
+      "start": 58.199,
+      "end": 63.519,
+      "text": "underground and how fast I thins there's"
+    },
+    {
+      "start": 61.44,
+      "end": 65.88,
+      "text": "another problem though in the region of"
+    },
+    {
+      "start": 63.519,
+      "end": 68.119,
+      "text": "Antartica di study we don't know how"
+    },
+    {
+      "start": 65.88,
+      "end": 70.759,
+      "text": "fast the ice flows to the surface and"
+    },
+    {
+      "start": 68.119,
+      "end": 72.759,
+      "text": "how fast the ice thins to get around"
+    },
+    {
+      "start": 70.759,
+      "end": 74.92,
+      "text": "this I modeled CO2 diffusion in"
+    },
+    {
+      "start": 72.759,
+      "end": 77.68,
+      "text": "different possible flow scenarios and"
+    },
+    {
+      "start": 74.92,
+      "end": 79.439,
+      "text": "thinning scenarios as a result this new"
+    },
+    {
+      "start": 77.68,
+      "end": 81.84,
+      "text": "model gives us an idea of how much we"
+    },
+    {
+      "start": 79.439,
+      "end": 83.92,
+      "text": "should expect CO2 to change in different"
+    },
+    {
+      "start": 81.84,
+      "end": 85.84,
+      "text": "possible flow in thinning"
+    },
+    {
+      "start": 83.92,
+      "end": 87.88,
+      "text": "scenarios This research is a step"
+    },
+    {
+      "start": 85.84,
+      "end": 90.4,
+      "text": "forward in interpreting very old CO2"
+    },
+    {
+      "start": 87.88,
+      "end": 92.159,
+      "text": "climate data by knowing how much if we"
+    },
+    {
+      "start": 90.4,
+      "end": 94.479,
+      "text": "can change the amount of C2 in an ice"
+    },
+    {
+      "start": 92.159,
+      "end": 96.68,
+      "text": "core we can have better confidence in"
+    },
+    {
+      "start": 94.479,
+      "end": 98.36,
+      "text": "what our past climate was like and even"
+    },
+    {
+      "start": 96.68,
+      "end": 101.439,
+      "text": "better confidence in what our future"
+    },
+    {
+      "start": 98.36,
+      "end": 102.72,
+      "text": "climate might be like signing off chono"
+    },
+    {
+      "start": 101.439,
+      "end": 107.759,
+      "text": "the physics major in the College of"
+    },
+    {
+      "start": 102.72,
+      "end": 107.759,
+      "text": "Natural Sciences thanks for watching"
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=KsxgNKjKg_o",
+  "caption_type": "自动字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:19.021683+08:00",
+  "source_page": "https://www.youtube.com/watch?v=KsxgNKjKg_o",
+  "video_metadata": {
+    "title": "What I Did Last Summer",
+    "author": "Fermion Physics",
+    "lengthSeconds": "106",
+    "videoId": "KsxgNKjKg_o"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "V17",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "Shoulder dystocia is a condition during vaginal childbirth, where the infant's head is delivered but fails to advance due to the impact of its shoulders on the maternal pubic bones.",
+      "occurrence": 0,
+      "reason": "解释肩难产。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Please contact us if you're interested in hearing more.",
+      "occurrence": 0,
+      "reason": "请求感兴趣听众联系。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "if you're interested in hearing more.",
+      "occurrence": 0,
+      "reason": "you指向潜在联系者。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Together we can embrace the future of Shoulder Dystocia treatment.",
+      "occurrence": 0,
+      "reason": "we将听众纳入共同未来。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

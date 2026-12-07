@@ -1,0 +1,24 @@
+{
+  "id": "V51",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "a grinding mill and a packaging machine",
+      "occurrence": 0,
+      "reason": "前文simple food processing plan which is made up of将其解释为加工设备组成。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "向听众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": "do not support疑donor support，保留原字幕；设备组成的释义不等于一般产品清单。"
+}

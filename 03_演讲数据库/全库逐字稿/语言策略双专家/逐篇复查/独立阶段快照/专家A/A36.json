@@ -1,0 +1,64 @@
+{
+  "id": "A36",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "sociocultural factors like family expectations gender roles and stigma",
+      "occurrence": 0,
+      "reason": "以家庭期待、性别角色、污名举例说明社会文化因素。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you guys know how it is like mental health isn't a thing for us",
+      "occurrence": 0,
+      "reason": "该段可能是视频内角色话语；直接对当前听众还是引用需镜头/原声区分。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "诉诸共享知识",
+      "quote": "you guys know how it is like mental health isn't a thing for us",
+      "occurrence": 0,
+      "reason": "若由当前讲者面向听众说则成立；若为嵌入角色片段则不直接计，待核。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "the SP spqr or suicide Behavior questionnaire",
+      "occurrence": 0,
+      "reason": "缩写与问卷名称对应，ASR缩写待核。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "that means that colleges need to rethink how they approach mental health support",
+      "occurrence": 0,
+      "reason": "将群体差异发现转述为院校支持的实际意义。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "if we keep grouping all Asian subgroups together we'll keep missing critical differences",
+      "occurrence": 0,
+      "reason": "we从团队转向共享分类实践，包含听众专业群体可能性待核。",
+      "uncertain": true
+    }
+  ],
+  "notes": "开头Dr Ryan问句为媒介角色引用，不记为当前演讲提问；家庭故事是论点证据。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "保留候选并标不确定：该段可能是视频内角色话语；直接对当前听众还是引用需镜头/原声区分。",
+      "同一文化经验段的共享知识亦保留角色边界不确定。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

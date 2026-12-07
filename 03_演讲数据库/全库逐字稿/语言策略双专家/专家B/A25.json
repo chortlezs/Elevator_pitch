@@ -1,0 +1,112 @@
+{
+  "id": "A25",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "come run an experiment with us",
+      "occurrence": 0,
+      "reason": "邀请听众跟随实验。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "pads an invasive species of small livebearing freshwater fish often used in Behavioral Studies",
+      "occurrence": 0,
+      "reason": "说明鱼类类别，pads疑错识。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "gambusa ainus or Western mosquito fish",
+      "occurrence": 0,
+      "reason": "学名与通俗名互释，原文疑错识。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "larger fish and birds such as herin",
+      "occurrence": 0,
+      "reason": "以鹭说明鸟类捕食者。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "check out these Guppies",
+      "occurrence": 0,
+      "reason": "要求听众看孔雀鱼。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "behaviors like freezes jumps startles and Predator inspections",
+      "occurrence": 0,
+      "reason": "列举编码的行为。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "let's take a look at what we found",
+      "occurrence": 0,
+      "reason": "引导查看结果。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "let's take a look at what we found",
+      "occurrence": 0,
+      "reason": "let us将听众纳入结果观看。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you can see this was a trial without the Heron present",
+      "occurrence": 0,
+      "reason": "you指听众看图。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "you can see this was a trial without the Heron present",
+      "occurrence": 0,
+      "reason": "提示听众识读图中条件。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you saw an increase in jumps and startles",
+      "occurrence": 0,
+      "reason": "you将结果观看交给听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you can see this was comparing the Heron to the Falcon trials versus a Noir trial",
+      "occurrence": 0,
+      "reason": "you指当前看图听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "you can see this was comparing the Heron to the Falcon trials versus a Noir trial",
+      "occurrence": 0,
+      "reason": "指引识读右图比较。",
+      "uncertain": false
+    }
+  ],
+  "notes": "thanks for watching无显式you，不另补写指称；研究团队us/we排除。"
+}

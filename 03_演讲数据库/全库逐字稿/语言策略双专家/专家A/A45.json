@@ -1,0 +1,128 @@
+{
+  "id": "A45",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Take a moment... and think about the last plastic bottle you threw away.",
+      "occurrence": 0,
+      "reason": "要求听众回想丢弃塑料瓶。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "the last plastic bottle you threw away.",
+      "occurrence": 0,
+      "reason": "you指向听众生活经历。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "When you dropped it into a recycling bin, you probably felt good",
+      "occurrence": 0,
+      "reason": "you让听众回想回收行为。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "诉诸共享知识",
+      "quote": "we've all been told the same story. Put the plastic into a recycling bin and it will become a new plastic again.",
+      "occurrence": 0,
+      "reason": "将回收承诺呈现为共同听过的说法。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we've all been told the same story.",
+      "occurrence": 0,
+      "reason": "包容性we包括听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "Imagine making a photocopy of a photocopy each time quality is lost.",
+      "occurrence": 0,
+      "reason": "以反复复印解释机械回收质量损失。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Imagine making a photocopy of a photocopy each time quality is lost.",
+      "occurrence": 0,
+      "reason": "要求听众想象复印情境。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "What if the plastic didn't have to die?",
+      "occurrence": 0,
+      "reason": "以假设问题引出替代方案。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "What if we could give it a new life over and over without sacrificing the quality?",
+      "occurrence": 0,
+      "reason": "邀请听众思考循环再生可能。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "What if we could give it a new life over and over without sacrificing the quality?",
+      "occurrence": 0,
+      "reason": "we将听众纳入共同愿景。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "PET is the most common plastic used in beverage models.",
+      "occurrence": 0,
+      "reason": "解释PET概念；models疑bottles错识。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "诉诸共享知识",
+      "quote": "Of course, using a catalyst make the process less energy intensive and ultimately greener.",
+      "occurrence": 0,
+      "reason": "of course将催化节能呈现为可共同接受的认识。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Imagine a future where yesterday's body will become tomorrow's bottle",
+      "occurrence": 0,
+      "reason": "邀请听众想象循环使用未来；body错识。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "yesterday's body will become tomorrow's bottle, and that's the vision of moving towards a circular economy and sustainability.",
+      "occurrence": 0,
+      "reason": "将前文分子再生成过程转为昨天/明天瓶子的直观愿景，字幕需核。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "向听众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": "By the way后的PET解释推进理解，不当旁语；Put the plastic...是被引用的公共说法，不当当前指令。"
+}

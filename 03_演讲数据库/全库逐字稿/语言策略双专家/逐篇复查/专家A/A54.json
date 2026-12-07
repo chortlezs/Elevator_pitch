@@ -1,0 +1,123 @@
+{
+  "id": "A54",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "hello everybody",
+      "occurrence": 0,
+      "reason": "称呼现场听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "诉诸共享知识",
+      "quote": "as we all can appreciate life begins as a single cell",
+      "occurrence": 0,
+      "reason": "将单细胞生命起源呈现为共同可理解的知识。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "as we all can appreciate life begins as a single cell",
+      "occurrence": 0,
+      "reason": "we将听众纳入共享认识。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "that cell grows and divides again and again in an orchestrated dance called the cell cycle",
+      "occurrence": 0,
+      "reason": "通过过程描述再命名细胞周期。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "just like every single person in this room",
+      "occurrence": 0,
+      "reason": "直接把多细胞生命联系在场听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "this process is an important series of accelerations and breaks the gas to go and the brake pedal when it's time to stop",
+      "occurrence": 0,
+      "reason": "以油门刹车解释细胞周期启停。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "our own growth and development from children to adulthood",
+      "occurrence": 0,
+      "reason": "our将发育意义联系听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "scaffolds that hold your DNA together and protect it proteins called histones",
+      "occurrence": 0,
+      "reason": "通过支架功能解释并命名组蛋白。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "scaffolds that hold your DNA together and protect it",
+      "occurrence": 0,
+      "reason": "your将细胞机制联系听众身体。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "when the cell grows the scaffold holds tight to the DNA and the brake has to be on but at some point the cell has to decide that the brakes must come off",
+      "occurrence": 0,
+      "reason": "延展支架/刹车对应关系解释生长调控。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "diseases like cancers",
+      "occurrence": 0,
+      "reason": "以癌症说明调控失常疾病。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "thank you",
+      "occurrence": 0,
+      "reason": "向听众致谢。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "scaffolds that hold your DNA together and protect it proteins called histones",
+      "occurrence": 0,
+      "reason": "交叉复核采纳：用脚手架解释组蛋白组织保护DNA。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "A54：复读本篇与B独立结果后，参考B并复核全文后补类比候选：scaffolds that hold your DNA together and protect it protein。其余原句功能有文本依据，未作效果推断。",
+    "changes": [
+      "参考B并复核全文后补类比候选：scaffolds that hold your DNA together and protect it protein"
+    ]
+  }
+}

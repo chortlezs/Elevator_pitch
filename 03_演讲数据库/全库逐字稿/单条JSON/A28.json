@@ -1,0 +1,244 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=DXAW44wyMfE",
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.839,
+      "end": 7.08,
+      "text": "did you know that in 2025 over 300,000"
+    },
+    {
+      "start": 5.2,
+      "end": 9.92,
+      "text": "new cases of breast cancer have been"
+    },
+    {
+      "start": 7.08,
+      "end": 12.48,
+      "text": "diagnosed in the US breast cancer is the"
+    },
+    {
+      "start": 9.92,
+      "end": 15.12,
+      "text": "most common cancer in women accounting"
+    },
+    {
+      "start": 12.48,
+      "end": 17.68,
+      "text": "for nearly 1third of all female cancer"
+    },
+    {
+      "start": 15.12,
+      "end": 19.88,
+      "text": "cases each year there are four subtypes"
+    },
+    {
+      "start": 17.68,
+      "end": 22.039,
+      "text": "of breast cancer and among them there's"
+    },
+    {
+      "start": 19.88,
+      "end": 24.76,
+      "text": "one that is particularly aggressive"
+    },
+    {
+      "start": 22.039,
+      "end": 27.039,
+      "text": "triple negative breast cancer or tnbc"
+    },
+    {
+      "start": 24.76,
+      "end": 30.32,
+      "text": "for short unlike other forms of breast"
+    },
+    {
+      "start": 27.039,
+      "end": 32.64,
+      "text": "cancer tnbc grows and spreads faster has"
+    },
+    {
+      "start": 30.32,
+      "end": 35.079,
+      "text": "fewer treatment options and often comes"
+    },
+    {
+      "start": 32.64,
+      "end": 36.879,
+      "text": "with a poor diagnosis that's why my"
+    },
+    {
+      "start": 35.079,
+      "end": 39.84,
+      "text": "research focuses on finding better"
+    },
+    {
+      "start": 36.879,
+      "end": 42.44,
+      "text": "treatments for this stead disease"
+    },
+    {
+      "start": 39.84,
+      "end": 44.76,
+      "text": "my name is rinka and this past summer I"
+    },
+    {
+      "start": 42.44,
+      "end": 47.16,
+      "text": "conducted research at the MCG Medical"
+    },
+    {
+      "start": 44.76,
+      "end": 50.36,
+      "text": "School my project investigates the"
+    },
+    {
+      "start": 47.16,
+      "end": 53.0,
+      "text": "effectiveness of FDA proofed drugs aacy"
+    },
+    {
+      "start": 50.36,
+      "end": 55.0,
+      "text": "and fatb in targeting key signaling"
+    },
+    {
+      "start": 53.0,
+      "end": 58.12,
+      "text": "Pathways that drive uncontrolled cell"
+    },
+    {
+      "start": 55.0,
+      "end": 60.0,
+      "text": "growth and breast cancer progression so"
+    },
+    {
+      "start": 58.12,
+      "end": 61.96,
+      "text": "how do we test if a drug work that"
+    },
+    {
+      "start": 60.0,
+      "end": 63.96,
+      "text": "against cancer"
+    },
+    {
+      "start": 61.96,
+      "end": 66.84,
+      "text": "we start by growing breast cancer cells"
+    },
+    {
+      "start": 63.96,
+      "end": 68.96,
+      "text": "in the lab a process called cell culture"
+    },
+    {
+      "start": 66.84,
+      "end": 71.439,
+      "text": "I then carefully place these cells into"
+    },
+    {
+      "start": 68.96,
+      "end": 73.2,
+      "text": "multiple test plates one plate tested"
+    },
+    {
+      "start": 71.439,
+      "end": 74.92,
+      "text": "the drugs separately while another"
+    },
+    {
+      "start": 73.2,
+      "end": 77.439,
+      "text": "tested them together to see if they"
+    },
+    {
+      "start": 74.92,
+      "end": 79.4,
+      "text": "worked better in combination"
+    },
+    {
+      "start": 77.439,
+      "end": 82.479,
+      "text": "next I treated the cells with different"
+    },
+    {
+      "start": 79.4,
+      "end": 85.52,
+      "text": "doses of aacy and fedratinib to see how"
+    },
+    {
+      "start": 82.479,
+      "end": 87.799,
+      "text": "they affected the cells after 48 hours I"
+    },
+    {
+      "start": 85.52,
+      "end": 90.2,
+      "text": "added a special die which changes color"
+    },
+    {
+      "start": 87.799,
+      "end": 92.04,
+      "text": "based on Cell survival the darkest the"
+    },
+    {
+      "start": 90.2,
+      "end": 94.399,
+      "text": "color the more cells survive the"
+    },
+    {
+      "start": 92.04,
+      "end": 96.119,
+      "text": "treatment this allow me to measure how"
+    },
+    {
+      "start": 94.399,
+      "end": 98.88,
+      "text": "effective each Shug was at killing"
+    },
+    {
+      "start": 96.119,
+      "end": 100.92,
+      "text": "cancer cells cancer has affected my"
+    },
+    {
+      "start": 98.88,
+      "end": 104.399,
+      "text": "family personally and I know so many"
+    },
+    {
+      "start": 100.92,
+      "end": 106.479,
+      "text": "others who share similar stories my goal"
+    },
+    {
+      "start": 104.399,
+      "end": 109.399,
+      "text": "is to continue pushing the boundaries of"
+    },
+    {
+      "start": 106.479,
+      "end": 114.079,
+      "text": "cancer research so that one day no one"
+    },
+    {
+      "start": 109.399,
+      "end": 114.079,
+      "text": "has to lose a loved one to this disease"
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=DXAW44wyMfE",
+  "caption_type": "自动字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:12.135724+08:00",
+  "source_page": "https://www.youtube.com/watch?v=DXAW44wyMfE",
+  "video_metadata": {
+    "title": "Targeting Triple-Negative Breast Cancer",
+    "author": "Rinka  Ko",
+    "lengthSeconds": "116",
+    "videoId": "DXAW44wyMfE"
+  }
+}

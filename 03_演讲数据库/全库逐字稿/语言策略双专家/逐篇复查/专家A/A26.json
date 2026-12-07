@@ -1,0 +1,147 @@
+{
+  "id": "A26",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "have you ever wondered what you'll look on the inside",
+      "occurrence": 0,
+      "reason": "询问听众对身体内部的好奇。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "have you ever wondered what you'll look on the inside",
+      "occurrence": 0,
+      "reason": "you指向听众经历。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "now you might wonder how would you get that without destroying yourself",
+      "occurrence": 0,
+      "reason": "代听众追问无损查看方式。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "now you might wonder how would you get that without destroying yourself",
+      "occurrence": 0,
+      "reason": "you/yourself将听众带入无损成像问题。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "scanning one's body on the outside using photogrametry for example",
+      "occurrence": 0,
+      "reason": "以摄影测量说明外部扫描。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "techniques which allow you to picture the inside which is more notably CT and MRI scanning",
+      "occurrence": 0,
+      "reason": "用CT和MRI例证内部扫描。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "techniques which allow you to picture the inside",
+      "occurrence": 0,
+      "reason": "you指向想象使用者听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "附带评论",
+      "quote": "to be or not to be",
+      "occurrence": 0,
+      "reason": "举着头骨时插入戏剧典故玩笑，暂离技术主线。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "as you can see it also has the brain",
+      "occurrence": 0,
+      "reason": "you指向实物演示观看者。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "as you can see it also has the brain",
+      "occurrence": 0,
+      "reason": "提示观看模型脑部。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you can also remove the tongue and also the brain",
+      "occurrence": 0,
+      "reason": "可为直接向观看者演示，也可为泛指模型操作者，待核受众指向。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "附带评论",
+      "quote": "uh without going bald which might not be a great option for a lot of people",
+      "occurrence": 0,
+      "reason": "以秃头玩笑评论常规扫描限制，兼有内容作用。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "this model is created one:1 ratio as are all the other models here showcased so everything fits over my own body because it is the same scale as my body",
+      "occurrence": 0,
+      "reason": "将1:1比例解释为与本人身体同尺度。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we don't have to be limited about the medical use of it",
+      "occurrence": 0,
+      "reason": "we将听众纳入技术应用可能。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "the atlas also known as C1 which is the bone that connects the skull to the spine",
+      "occurrence": 0,
+      "reason": "命名并解释寰椎功能。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "thank you for your attention",
+      "occurrence": 0,
+      "reason": "向听众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "保留候选并标不确定：可为直接向观看者演示，也可为泛指模型操作者，待核受众指向。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "A26：与B对照本篇全文后，保留提问、观众指称、举例、附带评论、指令、重述、定义；相关原句与当前听众或被解释内容的关系可辨。其中2处原不确定继续待核。",
+    "changes": []
+  }
+}

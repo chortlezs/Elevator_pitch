@@ -1,0 +1,128 @@
+{
+  "status": "本地自动转写，待人工逐字校听",
+  "source": "公开可访问音轨 / faster-whisper small 本地转写 · https://www.youtube.com/watch?v=hlYhXTHtgmM",
+  "language": "en",
+  "segments": [
+    {
+      "start": 19.28,
+      "end": 23.08,
+      "text": "as well as a team leader at our server."
+    },
+    {
+      "start": 23.08,
+      "end": 26.64,
+      "text": "There are about three million small scale farms"
+    },
+    {
+      "start": 26.64,
+      "end": 30.48,
+      "text": "across Africa with small older farmers such as myself"
+    },
+    {
+      "start": 30.48,
+      "end": 33.08,
+      "text": "working on these farms which produce about 70%"
+    },
+    {
+      "start": 33.08,
+      "end": 36.16,
+      "text": "of the food consumed on the continent."
+    },
+    {
+      "start": 36.16,
+      "end": 38.6,
+      "text": "Ironically, most of these farmers and their families"
+    },
+    {
+      "start": 38.6,
+      "end": 41.6,
+      "text": "go to bed hungry among the most impoverished"
+    },
+    {
+      "start": 41.6,
+      "end": 42.92,
+      "text": "and the poorest."
+    },
+    {
+      "start": 42.92,
+      "end": 46.52,
+      "text": "They often stay in rural areas that are isolated"
+    },
+    {
+      "start": 46.52,
+      "end": 48.56,
+      "text": "which means they don't have access to internet"
+    },
+    {
+      "start": 48.56,
+      "end": 52.96,
+      "text": "to get information to post up productivity."
+    },
+    {
+      "start": 52.96,
+      "end": 54.52,
+      "text": "The beautiful thing is that most of them"
+    },
+    {
+      "start": 54.52,
+      "end": 57.6,
+      "text": "have simple mobile phones."
+    },
+    {
+      "start": 57.6,
+      "end": 59.84,
+      "text": "This is why at Act Summer, we are deploying"
+    },
+    {
+      "start": 59.84,
+      "end": 63.0,
+      "text": "an API to peer monthly sharing platform"
+    },
+    {
+      "start": 63.0,
+      "end": 65.44,
+      "text": "that enables farmers to ask questions,"
+    },
+    {
+      "start": 65.44,
+      "end": 68.34,
+      "text": "get answers to post up productivity"
+    },
+    {
+      "start": 68.34,
+      "end": 70.92,
+      "text": "with or without the internet via their mobile phones"
+    },
+    {
+      "start": 70.92,
+      "end": 72.92,
+      "text": "and without leaving their phones all for free."
+    },
+    {
+      "start": 72.92,
+      "end": 73.96,
+      "text": "So support us."
+    },
+    {
+      "start": 73.96,
+      "end": 74.8,
+      "text": "Thank you."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=hlYhXTHtgmM",
+  "caption_type": "本地ASR",
+  "review_status": "未逐字校听；不得当作已校对字幕",
+  "timing": "模型句段时间（非词级；未经强制对齐）",
+  "retrieved_at": "2026-12-07T11:54:27.487987+08:00",
+  "video_metadata": {
+    "title": "Elevator Pitch Contest | Pandemic-Proof Innovations | Agserver | Chibuike Emmanuel",
+    "author": "Sight and Life",
+    "duration": 83,
+    "id": "hlYhXTHtgmM"
+  },
+  "transcription_scope": {
+    "start": 0,
+    "end": 82.802375,
+    "description": "完整公开视频音轨"
+  }
+}

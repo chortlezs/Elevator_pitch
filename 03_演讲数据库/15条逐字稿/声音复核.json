@@ -1,0 +1,473 @@
+{
+  "A01": {
+    "review": "独立音轨 127.8 秒，以本地 faster-whisper base.en 二次转写。按英文词序对齐，原轨 281 词中 269 词匹配（96%），此比例仅描述两轨一致程度。",
+    "corrections": [
+      {
+        "start": 72.6,
+        "end": 72.96,
+        "original": "base",
+        "suggestion": "waste",
+        "status": "二次转写与语境支持；原轨保留，待回听"
+      },
+      {
+        "start": 105.6,
+        "end": 105.86,
+        "original": "weighs",
+        "suggestion": "waste",
+        "status": "二次转写与语境支持；原轨保留，待回听"
+      }
+    ],
+    "annotations": [
+      {
+        "start": 96.98,
+        "end": 97.66,
+        "dimension": "P02",
+        "label": "句间停顿",
+        "comment": "候选。独立转写的 “needed.” 与 “On” 之间约 0.68 秒。间隔中段中位电平比邻近语境第 85 百分位低 59 dB；断句来自模型，需回听确认。"
+      },
+      {
+        "start": 13,
+        "end": 25,
+        "dimension": "P01",
+        "label": "快慢变化",
+        "comment": "同一讲者出镜段内，按独立转写词中点计数，连续两个 6 秒窗分别有 11 与 19 个英语词（约 110→190 词/分，含停顿）。每窗至少 88% 词与原字幕顺序吻合。此处标记局部话语速率变化。"
+      }
+    ],
+    "previous_checks": [
+      {
+        "start": 14.18,
+        "end": 14.58,
+        "label": "句间停顿",
+        "result": "独立轨内该区间中位电平较邻近语境的第 85 百分位低 57.2 dB。与低能量间隔相符。"
+      }
+    ],
+    "duration": 127.765375,
+    "near_silent_fraction": 0.0,
+    "audio_source": "平台音轨直接解码"
+  },
+  "A05": {
+    "review": "独立音轨 62.4 秒，以本地 faster-whisper base.en 二次转写。按英文词序对齐，原轨 174 词中 162 词匹配（93%），此比例仅描述两轨一致程度。",
+    "corrections": [
+      {
+        "start": 45.02,
+        "end": 45.38,
+        "original": "xyllem",
+        "suggestion": "xylem",
+        "status": "二次转写与语境支持；原轨保留，待回听"
+      },
+      {
+        "start": 2.96,
+        "end": 6.879,
+        "original": "Michael Barnett",
+        "suggestion": "Micah Barnett",
+        "status": "主办方获奖者名单与作品链接核实姓名拼写",
+        "source": "https://research.utahtech.edu/research-in-a-minute-contest/"
+      }
+    ],
+    "annotations": [],
+    "previous_checks": [],
+    "duration": 62.3786875,
+    "near_silent_fraction": 0.039,
+    "audio_source": "平台音轨直接解码"
+  },
+  "A47": {
+    "review": "独立音轨 62.3 秒，以本地 faster-whisper base.en 二次转写。按英文词序对齐，原轨 186 词中 177 词匹配（95%），此比例仅描述两轨一致程度。",
+    "corrections": [
+      {
+        "start": 3.28,
+        "end": 8.519,
+        "original": "Ana deep",
+        "suggestion": "Anya Adib",
+        "status": "主办方获奖者名单与作品链接核实姓名拼写",
+        "source": "https://research.utahtech.edu/research-in-a-minute-contest/"
+      }
+    ],
+    "annotations": [
+      {
+        "start": 46.32,
+        "end": 47.0,
+        "dimension": "P02",
+        "label": "句间停顿",
+        "comment": "候选。独立转写的 “intent.” 与 “Investigations” 之间约 0.68 秒。间隔中段中位电平比邻近语境第 85 百分位低 26 dB；断句来自模型，需回听确认。"
+      }
+    ],
+    "previous_checks": [],
+    "duration": 62.336,
+    "near_silent_fraction": 0.103,
+    "audio_source": "平台音轨直接解码"
+  },
+  "A51": {
+    "review": "独立音轨 60.0 秒，以本地 faster-whisper base.en 二次转写。按英文词序对齐，原轨 195 词中 168 词匹配（86%），此比例仅描述两轨一致程度。",
+    "corrections": [],
+    "annotations": [],
+    "previous_checks": [],
+    "duration": 60.001,
+    "near_silent_fraction": 0.005,
+    "audio_source": "浏览器媒体时钟采集，缓冲或剪接可使局部边界偏移"
+  },
+  "A54": {
+    "review": "独立音轨 110.2 秒，以本地 faster-whisper base.en 二次转写。按英文词序对齐，原轨 266 词中 252 词匹配（95%），此比例仅描述两轨一致程度。",
+    "corrections": [
+      {
+        "start": 103.83,
+        "end": 104.57,
+        "original": "disregulated",
+        "suggestion": "dysregulated",
+        "status": "二次转写与语境支持；原轨保留，待回听"
+      }
+    ],
+    "annotations": [
+      {
+        "start": 63.19,
+        "end": 64.01,
+        "dimension": "P02",
+        "label": "句间停顿",
+        "comment": "候选。独立转写的 “life.” 与 “And” 之间约 0.82 秒。间隔中段中位电平比邻近语境第 85 百分位低 21 dB；断句来自模型，需回听确认。"
+      },
+      {
+        "start": 21,
+        "end": 33,
+        "dimension": "P01",
+        "label": "快慢变化",
+        "comment": "同一讲者出镜段内，按独立转写词中点计数，连续两个 6 秒窗分别有 9 与 17 个英语词（约 90→170 词/分，含停顿）。每窗至少 88% 词与原字幕顺序吻合。此处标记局部话语速率变化。"
+      }
+    ],
+    "previous_checks": [],
+    "duration": 110.23675,
+    "near_silent_fraction": 0.0,
+    "audio_source": "平台音轨直接解码"
+  },
+  "C04": {
+    "review": "独立音轨 119.7 秒，以本地 faster-whisper base.en 二次转写。按英文词序对齐，原轨 279 词中 253 词匹配（91%），此比例仅描述两轨一致程度。",
+    "corrections": [
+      {
+        "start": 42.12,
+        "end": 42.56,
+        "original": "suit",
+        "suggestion": "suite",
+        "status": "二次转写与语境支持；原轨保留，待回听"
+      },
+      {
+        "start": 53.72,
+        "end": 53.98,
+        "original": "taxed",
+        "suggestion": "tasked",
+        "status": "二次转写与语境支持；原轨保留，待回听"
+      },
+      {
+        "start": 29.4,
+        "end": 34.26,
+        "original": "Marcus July said",
+        "suggestion": "Marcus G. Langseth",
+        "status": "学校航次报道与航次数据核实船名；按原字幕段落定位",
+        "source": "https://news.unm.edu/news/charting-new-territory"
+      },
+      {
+        "start": 52.32,
+        "end": 57.0,
+        "original": "Marcus July said",
+        "suggestion": "Marcus G. Langseth",
+        "status": "学校航次报道与航次数据核实船名；按原字幕段落定位",
+        "source": "https://news.unm.edu/news/charting-new-territory"
+      },
+      {
+        "start": 39.54,
+        "end": 44.82,
+        "original": "Marcus Gill accent",
+        "suggestion": "Marcus G. Langseth",
+        "status": "学校航次报道与航次数据核实船名；按原字幕段落定位",
+        "source": "https://news.unm.edu/news/charting-new-territory"
+      },
+      {
+        "start": 0,
+        "end": 1.94,
+        "original": "首条字幕以 and 开始",
+        "suggestion": "原片开头可能另有问候及自我介绍",
+        "status": "二次转写检出前导语音；自动识别的人名拼写与校方资料冲突，需听辨。"
+      }
+    ],
+    "annotations": [
+      {
+        "start": 16.72,
+        "end": 17.68,
+        "dimension": "P02",
+        "label": "句间停顿",
+        "comment": "候选。独立转写的 “future.” 与 “The” 之间约 0.96 秒。间隔中段中位电平比邻近语境第 85 百分位低 37 dB；断句来自模型，需回听确认。"
+      }
+    ],
+    "previous_checks": [],
+    "duration": 119.722125,
+    "near_silent_fraction": 0.003,
+    "audio_source": "平台音轨直接解码"
+  },
+  "C21": {
+    "review": "独立音轨 82.3 秒，以本地 faster-whisper base.en 二次转写。按英文词序对齐，原轨 241 词中 221 词匹配（92%），此比例仅描述两轨一致程度。",
+    "corrections": [],
+    "annotations": [
+      {
+        "start": 40.88,
+        "end": 41.88,
+        "dimension": "P02",
+        "label": "句间停顿",
+        "comment": "候选。独立转写的 “Photoshop.” 与 “I” 之间约 1.00 秒。间隔中段中位电平比邻近语境第 85 百分位低 33 dB；断句来自模型，需回听确认。"
+      },
+      {
+        "start": 63,
+        "end": 75,
+        "dimension": "P01",
+        "label": "快慢变化",
+        "comment": "同一讲者出镜段内，按独立转写词中点计数，连续两个 6 秒窗分别有 26 与 10 个英语词（约 260→100 词/分，含停顿）。每窗至少 88% 词与原字幕顺序吻合。此处标记局部话语速率变化。"
+      }
+    ],
+    "previous_checks": [],
+    "duration": 82.2566875,
+    "near_silent_fraction": 0.024,
+    "audio_source": "平台音轨直接解码"
+  },
+  "C22": {
+    "review": "独立音轨 92.6 秒，以本地 faster-whisper base.en 二次转写。按英文词序对齐，原轨 210 词中 197 词匹配（94%），此比例仅描述两轨一致程度。",
+    "corrections": [
+      {
+        "start": 70.84,
+        "end": 70.96,
+        "original": "vm",
+        "suggestion": "dm",
+        "status": "二次转写与语境支持；原轨保留，待回听"
+      }
+    ],
+    "annotations": [],
+    "previous_checks": [],
+    "duration": 92.636,
+    "near_silent_fraction": 0.001,
+    "audio_source": "平台音轨直接解码"
+  },
+  "C27": {
+    "review": "独立音轨 60.0 秒，以本地 faster-whisper base.en 二次转写。按英文词序对齐，原轨 160 词中 147 词匹配（92%），此比例仅描述两轨一致程度。",
+    "corrections": [],
+    "annotations": [
+      {
+        "start": 49.04,
+        "end": 49.48,
+        "dimension": "P02",
+        "label": "填充停顿",
+        "comment": "原轨与独立转写在同段均识别 uh。词界由二次转写给出；该词识别概率偏低，为待听辨候选。"
+      }
+    ],
+    "previous_checks": [],
+    "duration": 60.021,
+    "near_silent_fraction": 0.008,
+    "audio_source": "平台音轨直接解码"
+  },
+  "C34": {
+    "review": "独立音轨 59.6 秒，以本地 faster-whisper base.en 二次转写。按英文词序对齐，原轨 145 词中 142 词匹配（98%），此比例仅描述两轨一致程度。",
+    "corrections": [],
+    "annotations": [
+      {
+        "start": 29.68,
+        "end": 30.12,
+        "dimension": "P02",
+        "label": "句间停顿",
+        "comment": "候选。独立转写的 “America.” 与 “But” 之间约 0.44 秒。间隔中段中位电平比邻近语境第 85 百分位低 25 dB；断句来自模型，需回听确认。"
+      }
+    ],
+    "previous_checks": [],
+    "duration": 59.6055625,
+    "near_silent_fraction": 0.012,
+    "audio_source": "平台音轨直接解码"
+  },
+  "V11": {
+    "review": "独立音轨 115.6 秒，以本地 faster-whisper base.en 二次转写。按英文词序对齐，原轨 425 词中 407 词匹配（96%），此比例仅描述两轨一致程度。",
+    "corrections": [],
+    "annotations": [
+      {
+        "start": 94.02,
+        "end": 94.5,
+        "dimension": "P02",
+        "label": "句间停顿",
+        "comment": "候选。独立转写的 “year.” 与 “With” 之间约 0.48 秒。间隔中段中位电平比邻近语境第 85 百分位低 20 dB；断句来自模型，需回听确认。"
+      },
+      {
+        "start": 62,
+        "end": 74,
+        "dimension": "P01",
+        "label": "快慢变化",
+        "comment": "同一讲者出镜段内，按独立转写词中点计数，连续两个 6 秒窗分别有 30 与 20 个英语词（约 300→200 词/分，含停顿）。每窗至少 88% 词与原字幕顺序吻合。此处标记局部话语速率变化。"
+      }
+    ],
+    "previous_checks": [
+      {
+        "start": 14.072,
+        "end": 14.421,
+        "label": "语调下降",
+        "result": "独立轨起末有声帧中位基频 98→86 Hz（-2.1 半音）。趋势同向；仍需区分语音与音乐。"
+      }
+    ],
+    "duration": 115.647,
+    "near_silent_fraction": 0.017,
+    "audio_source": "平台音轨直接解码"
+  },
+  "V56": {
+    "review": "独立音轨 57.8 秒，以本地 faster-whisper base.en 二次转写。按英文词序对齐，原轨 181 词中 179 词匹配（99%），此比例仅描述两轨一致程度。",
+    "corrections": [],
+    "annotations": [
+      {
+        "start": 24.8,
+        "end": 25.18,
+        "dimension": "P02",
+        "label": "句间停顿",
+        "comment": "候选。独立转写的 “deodorant.” 与 “In” 之间约 0.38 秒。间隔中段中位电平比邻近语境第 85 百分位低 34 dB；断句来自模型，需回听确认。"
+      },
+      {
+        "start": 7,
+        "end": 19,
+        "dimension": "P01",
+        "label": "快慢变化",
+        "comment": "同一讲者出镜段内，按独立转写词中点计数，连续两个 6 秒窗分别有 32 与 20 个英语词（约 320→200 词/分，含停顿）。每窗至少 88% 词与原字幕顺序吻合。此处标记局部话语速率变化。"
+      }
+    ],
+    "previous_checks": [
+      {
+        "start": 12.16,
+        "end": 12.509,
+        "label": "语调上扬",
+        "result": "独立轨起末有声帧中位基频 173→176 Hz（+0.3 半音）。未稳定复现原方向，保留存疑。"
+      },
+      {
+        "start": 46.549,
+        "end": 46.902,
+        "label": "语调下降",
+        "result": "独立轨起末有声帧中位基频 145→138 Hz（-0.9 半音）。未稳定复现原方向，保留存疑。"
+      }
+    ],
+    "duration": 57.801,
+    "near_silent_fraction": 0.114,
+    "audio_source": "平台音轨直接解码"
+  },
+  "V62": {
+    "review": "独立音轨 67.2 秒，以本地 faster-whisper base.en 二次转写。按英文词序对齐，原轨 162 词中 150 词匹配（93%），此比例仅描述两轨一致程度。",
+    "corrections": [],
+    "annotations": [
+      {
+        "start": 18.56,
+        "end": 19.06,
+        "dimension": "P02",
+        "label": "句间停顿",
+        "comment": "候选。独立转写的 “Travelocity.” 与 “Travel” 之间约 0.50 秒。间隔中段中位电平比邻近语境第 85 百分位低 28 dB；断句来自模型，需回听确认。"
+      }
+    ],
+    "previous_checks": [
+      {
+        "start": 15.221,
+        "end": 15.72,
+        "label": "句间停顿",
+        "result": "独立轨内该区间中位电平较邻近语境的第 85 百分位低 24.2 dB。与低能量间隔相符。"
+      },
+      {
+        "start": 53.858,
+        "end": 54.207,
+        "label": "语调下降",
+        "result": "独立轨起末有声帧中位基频 229→205 Hz（-1.9 半音）。趋势同向；仍需区分语音与音乐。"
+      }
+    ],
+    "duration": 67.2426875,
+    "near_silent_fraction": 0.107,
+    "audio_source": "平台音轨直接解码"
+  },
+  "V01": {
+    "review": "独立音轨 117.8 秒，以本地 faster-whisper base.en 二次转写。按英文词序对齐，原轨 296 词中 243 词匹配（82%），此比例仅描述两轨一致程度。 浏览器分段采样覆盖约 95.5% 媒体时间；少量缺口会影响二次转写。",
+    "corrections": [
+      {
+        "start": 4.319,
+        "end": 8.32,
+        "original": "Cage.",
+        "suggestion": "CAGED",
+        "status": "主办方入围项目页核实品牌及产品名称；回放可核对所在句。",
+        "source": "https://innovate.ucdavis.edu/2025-big-bang-finalists"
+      },
+      {
+        "start": 72.0,
+        "end": 76.32,
+        "original": "the mop",
+        "suggestion": "the MOC",
+        "status": "主办方入围项目页核实品牌及产品名称；回放可核对所在句。",
+        "source": "https://innovate.ucdavis.edu/2025-big-bang-finalists"
+      },
+      {
+        "start": 91.439,
+        "end": 96.64,
+        "original": "the mock",
+        "suggestion": "the MOC",
+        "status": "主办方入围项目页核实品牌及产品名称；回放可核对所在句。",
+        "source": "https://innovate.ucdavis.edu/2025-big-bang-finalists"
+      }
+    ],
+    "annotations": [
+      {
+        "start": 8.84,
+        "end": 9.82,
+        "dimension": "P02",
+        "label": "句间停顿",
+        "comment": "候选。独立转写的 “needs.” 与 “You” 之间约 0.98 秒。间隔中段中位电平比邻近语境第 85 百分位低 26 dB；断句来自模型，需回听确认。"
+      },
+      {
+        "start": 53,
+        "end": 65,
+        "dimension": "P01",
+        "label": "快慢变化",
+        "comment": "同一讲者出镜段内，按独立转写词中点计数，连续两个 6 秒窗分别有 8 与 17 个英语词（约 80→170 词/分，含停顿）。每窗至少 88% 词与原字幕顺序吻合。此处标记局部话语速率变化。"
+      }
+    ],
+    "previous_checks": [
+      {
+        "start": 15.869,
+        "end": 16.219,
+        "label": "语调上扬",
+        "result": "独立轨起末有声帧中位基频 173→180 Hz（+0.7 半音）。未稳定复现原方向，保留存疑。"
+      }
+    ],
+    "duration": 117.801,
+    "near_silent_fraction": 0.015,
+    "audio_source": "浏览器媒体时钟采集，缓冲或剪接可使局部边界偏移"
+  },
+  "V09": {
+    "review": "独立音轨 71.2 秒，以本地 faster-whisper base.en 二次转写。按英文词序对齐，原轨 231 词中 209 词匹配（90%），此比例仅描述两轨一致程度。 浏览器分段采样覆盖约 98.0% 媒体时间；少量缺口会影响二次转写。",
+    "corrections": [
+      {
+        "start": 12.66,
+        "end": 15.66,
+        "original": "million votes registered",
+        "suggestion": "million boats registered",
+        "status": "两份机器轨均有 vote(s)，但项目题名及后文均讲船罩。语境提示同音误识，待听辨。",
+        "source": "https://www.uttyler.edu/research/centers/etx-launchpad/competitions/big-idea-pitch/"
+      },
+      {
+        "start": 17.279,
+        "end": 21.66,
+        "original": "protect my vote",
+        "suggestion": "protect my boat",
+        "status": "两份机器轨均有 vote(s)，但项目题名及后文均讲船罩。语境提示同音误识，待听辨。",
+        "source": "https://www.uttyler.edu/research/centers/etx-launchpad/competitions/big-idea-pitch/"
+      }
+    ],
+    "annotations": [
+      {
+        "start": 18.8,
+        "end": 20.08,
+        "dimension": "P02",
+        "label": "句间停顿",
+        "comment": "候选。独立转写的 “vote?” 与 “There's” 之间约 1.28 秒。间隔中段中位电平比邻近语境第 85 百分位低 16 dB；断句来自模型，需回听确认。"
+      },
+      {
+        "start": 7,
+        "end": 19,
+        "dimension": "P01",
+        "label": "快慢变化",
+        "comment": "同一讲者出镜段内，按独立转写词中点计数，连续两个 6 秒窗分别有 11 与 24 个英语词（约 110→240 词/分，含停顿）。每窗至少 88% 词与原字幕顺序吻合。此处标记局部话语速率变化。"
+      }
+    ],
+    "previous_checks": [],
+    "duration": 71.161,
+    "near_silent_fraction": 0.004,
+    "audio_source": "浏览器媒体时钟采集，缓冲或剪接可使局部边界偏移"
+  }
+}

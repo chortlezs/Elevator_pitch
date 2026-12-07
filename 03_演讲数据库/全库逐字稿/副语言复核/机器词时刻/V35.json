@@ -1,0 +1,799 @@
+{
+  "video_id": "V35",
+  "audio_sha256": "84801549087d853f97c1dc50be60e00907769121731d57a5a2775cb9e11b83e6",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 2.13,
+      "end": 3.05,
+      "word": " Did",
+      "probability": 0.69807
+    },
+    {
+      "start": 3.05,
+      "end": 3.13,
+      "word": " you",
+      "probability": 0.90933
+    },
+    {
+      "start": 3.13,
+      "end": 3.31,
+      "word": " know",
+      "probability": 0.98604
+    },
+    {
+      "start": 3.31,
+      "end": 3.51,
+      "word": " that",
+      "probability": 0.96907
+    },
+    {
+      "start": 3.51,
+      "end": 3.73,
+      "word": " just",
+      "probability": 0.88206
+    },
+    {
+      "start": 3.73,
+      "end": 3.99,
+      "word": " losing",
+      "probability": 0.98327
+    },
+    {
+      "start": 3.99,
+      "end": 4.31,
+      "word": " one",
+      "probability": 0.60067
+    },
+    {
+      "start": 4.31,
+      "end": 4.45,
+      "word": " of",
+      "probability": 0.89724
+    },
+    {
+      "start": 4.45,
+      "end": 4.71,
+      "word": " percent",
+      "probability": 0.48611
+    },
+    {
+      "start": 4.71,
+      "end": 4.93,
+      "word": " of",
+      "probability": 0.99635
+    },
+    {
+      "start": 4.93,
+      "end": 5.05,
+      "word": " the",
+      "probability": 0.94494
+    },
+    {
+      "start": 5.05,
+      "end": 5.49,
+      "word": " students",
+      "probability": 0.99113
+    },
+    {
+      "start": 5.49,
+      "end": 5.69,
+      "word": " could",
+      "probability": 0.99272
+    },
+    {
+      "start": 5.69,
+      "end": 5.97,
+      "word": " cause",
+      "probability": 0.87942
+    },
+    {
+      "start": 5.97,
+      "end": 6.15,
+      "word": " the",
+      "probability": 0.98207
+    },
+    {
+      "start": 6.15,
+      "end": 6.85,
+      "word": " university's",
+      "probability": 0.46385
+    },
+    {
+      "start": 6.85,
+      "end": 7.01,
+      "word": " up",
+      "probability": 0.91027
+    },
+    {
+      "start": 7.01,
+      "end": 7.17,
+      "word": " to",
+      "probability": 0.99368
+    },
+    {
+      "start": 7.17,
+      "end": 7.47,
+      "word": " 2",
+      "probability": 0.945
+    },
+    {
+      "start": 7.47,
+      "end": 8.09,
+      "word": ".7",
+      "probability": 0.99392
+    },
+    {
+      "start": 8.09,
+      "end": 8.33,
+      "word": " million",
+      "probability": 0.86747
+    },
+    {
+      "start": 8.33,
+      "end": 8.77,
+      "word": " pounds",
+      "probability": 0.90034
+    },
+    {
+      "start": 8.77,
+      "end": 9.15,
+      "word": " tuition",
+      "probability": 0.38119
+    },
+    {
+      "start": 9.15,
+      "end": 9.51,
+      "word": "-free",
+      "probability": 0.61695
+    },
+    {
+      "start": 9.51,
+      "end": 9.97,
+      "word": " income?",
+      "probability": 0.98895
+    },
+    {
+      "start": 11.45,
+      "end": 12.07,
+      "word": " Student",
+      "probability": 0.97662
+    },
+    {
+      "start": 12.07,
+      "end": 12.51,
+      "word": " continuation",
+      "probability": 0.77926
+    },
+    {
+      "start": 12.51,
+      "end": 13.69,
+      "word": " also",
+      "probability": 0.9891
+    },
+    {
+      "start": 13.69,
+      "end": 14.25,
+      "word": " contributes",
+      "probability": 0.99368
+    },
+    {
+      "start": 14.25,
+      "end": 15.01,
+      "word": " up",
+      "probability": 0.97267
+    },
+    {
+      "start": 15.01,
+      "end": 15.23,
+      "word": " to",
+      "probability": 0.99864
+    },
+    {
+      "start": 15.23,
+      "end": 15.51,
+      "word": " 15",
+      "probability": 0.92564
+    },
+    {
+      "start": 15.51,
+      "end": 16.07,
+      "word": " percent",
+      "probability": 0.56952
+    },
+    {
+      "start": 16.07,
+      "end": 16.87,
+      "word": " of",
+      "probability": 0.97424
+    },
+    {
+      "start": 16.87,
+      "end": 16.95,
+      "word": " a",
+      "probability": 0.93684
+    },
+    {
+      "start": 16.95,
+      "end": 17.69,
+      "word": " university's",
+      "probability": 0.98155
+    },
+    {
+      "start": 17.69,
+      "end": 17.93,
+      "word": " ranking",
+      "probability": 0.96066
+    },
+    {
+      "start": 17.93,
+      "end": 18.59,
+      "word": " score,",
+      "probability": 0.99539
+    },
+    {
+      "start": 18.99,
+      "end": 19.49,
+      "word": " making",
+      "probability": 0.99799
+    },
+    {
+      "start": 19.49,
+      "end": 19.83,
+      "word": " student",
+      "probability": 0.98169
+    },
+    {
+      "start": 19.83,
+      "end": 20.49,
+      "word": " engagement",
+      "probability": 0.9899
+    },
+    {
+      "start": 20.49,
+      "end": 21.09,
+      "word": " a",
+      "probability": 0.95036
+    },
+    {
+      "start": 21.09,
+      "end": 21.31,
+      "word": " strategic",
+      "probability": 0.92798
+    },
+    {
+      "start": 21.31,
+      "end": 22.25,
+      "word": " priority.",
+      "probability": 0.99931
+    },
+    {
+      "start": 23.15,
+      "end": 23.51,
+      "word": " Yet",
+      "probability": 0.98466
+    },
+    {
+      "start": 23.51,
+      "end": 23.73,
+      "word": " in",
+      "probability": 0.66289
+    },
+    {
+      "start": 23.73,
+      "end": 23.87,
+      "word": " my",
+      "probability": 0.99593
+    },
+    {
+      "start": 23.87,
+      "end": 24.11,
+      "word": " survey",
+      "probability": 0.98716
+    },
+    {
+      "start": 24.11,
+      "end": 24.43,
+      "word": " of",
+      "probability": 0.99214
+    },
+    {
+      "start": 24.43,
+      "end": 25.09,
+      "word": " 61",
+      "probability": 0.98236
+    },
+    {
+      "start": 25.09,
+      "end": 25.31,
+      "word": " middle",
+      "probability": 0.51791
+    },
+    {
+      "start": 25.31,
+      "end": 25.59,
+      "word": "-sex",
+      "probability": 0.82268
+    },
+    {
+      "start": 25.59,
+      "end": 26.29,
+      "word": " university",
+      "probability": 0.96535
+    },
+    {
+      "start": 26.29,
+      "end": 26.91,
+      "word": " students,",
+      "probability": 0.98242
+    },
+    {
+      "start": 28.01,
+      "end": 28.69,
+      "word": " 62",
+      "probability": 0.6681
+    },
+    {
+      "start": 28.69,
+      "end": 29.37,
+      "word": "%",
+      "probability": 0.67139
+    },
+    {
+      "start": 29.37,
+      "end": 29.71,
+      "word": " said",
+      "probability": 0.78324
+    },
+    {
+      "start": 29.71,
+      "end": 29.99,
+      "word": " they",
+      "probability": 0.91556
+    },
+    {
+      "start": 29.99,
+      "end": 30.13,
+      "word": " had",
+      "probability": 0.66333
+    },
+    {
+      "start": 30.13,
+      "end": 30.41,
+      "word": " never",
+      "probability": 0.98675
+    },
+    {
+      "start": 30.41,
+      "end": 30.71,
+      "word": " seen",
+      "probability": 0.9908
+    },
+    {
+      "start": 30.71,
+      "end": 30.89,
+      "word": " the",
+      "probability": 0.99146
+    },
+    {
+      "start": 30.89,
+      "end": 31.21,
+      "word": " outcome",
+      "probability": 0.98162
+    },
+    {
+      "start": 31.21,
+      "end": 31.53,
+      "word": " of",
+      "probability": 0.98994
+    },
+    {
+      "start": 31.53,
+      "end": 31.65,
+      "word": " the",
+      "probability": 0.96056
+    },
+    {
+      "start": 31.65,
+      "end": 31.99,
+      "word": " feedback",
+      "probability": 0.99693
+    },
+    {
+      "start": 31.99,
+      "end": 32.33,
+      "word": " they",
+      "probability": 0.9559
+    },
+    {
+      "start": 32.33,
+      "end": 32.47,
+      "word": " had",
+      "probability": 0.96415
+    },
+    {
+      "start": 32.47,
+      "end": 32.93,
+      "word": " provided.",
+      "probability": 0.99701
+    },
+    {
+      "start": 33.97,
+      "end": 34.45,
+      "word": " That's",
+      "probability": 0.95071
+    },
+    {
+      "start": 34.45,
+      "end": 34.61,
+      "word": " why",
+      "probability": 0.99901
+    },
+    {
+      "start": 34.61,
+      "end": 34.89,
+      "word": " I",
+      "probability": 0.9863
+    },
+    {
+      "start": 34.89,
+      "end": 35.27,
+      "word": " created",
+      "probability": 0.99589
+    },
+    {
+      "start": 35.27,
+      "end": 35.63,
+      "word": " Project",
+      "probability": 0.89188
+    },
+    {
+      "start": 35.63,
+      "end": 36.23,
+      "word": " Polis,",
+      "probability": 0.54604
+    },
+    {
+      "start": 36.37,
+      "end": 36.61,
+      "word": " Polis",
+      "probability": 0.96498
+    },
+    {
+      "start": 36.61,
+      "end": 36.81,
+      "word": " helps",
+      "probability": 0.64888
+    },
+    {
+      "start": 36.81,
+      "end": 37.17,
+      "word": " universities",
+      "probability": 0.66117
+    },
+    {
+      "start": 37.17,
+      "end": 37.85,
+      "word": " close",
+      "probability": 0.99234
+    },
+    {
+      "start": 37.85,
+      "end": 38.09,
+      "word": " that",
+      "probability": 0.836
+    },
+    {
+      "start": 38.09,
+      "end": 38.41,
+      "word": " feedback",
+      "probability": 0.98231
+    },
+    {
+      "start": 38.41,
+      "end": 38.81,
+      "word": " loop.",
+      "probability": 0.99847
+    },
+    {
+      "start": 40.31,
+      "end": 40.65,
+      "word": " By",
+      "probability": 0.96451
+    },
+    {
+      "start": 40.65,
+      "end": 40.89,
+      "word": " showing",
+      "probability": 0.90687
+    },
+    {
+      "start": 40.89,
+      "end": 41.61,
+      "word": " students",
+      "probability": 0.99581
+    },
+    {
+      "start": 41.61,
+      "end": 41.91,
+      "word": " what",
+      "probability": 0.99584
+    },
+    {
+      "start": 41.91,
+      "end": 42.31,
+      "word": " happens",
+      "probability": 0.99084
+    },
+    {
+      "start": 42.31,
+      "end": 42.71,
+      "word": " after",
+      "probability": 0.99579
+    },
+    {
+      "start": 42.71,
+      "end": 43.11,
+      "word": " their",
+      "probability": 0.67958
+    },
+    {
+      "start": 43.11,
+      "end": 43.35,
+      "word": " shared",
+      "probability": 0.74633
+    },
+    {
+      "start": 43.35,
+      "end": 43.65,
+      "word": " their",
+      "probability": 0.71513
+    },
+    {
+      "start": 43.65,
+      "end": 44.09,
+      "word": " feedback,",
+      "probability": 0.99803
+    },
+    {
+      "start": 44.55,
+      "end": 44.63,
+      "word": " it",
+      "probability": 0.98347
+    },
+    {
+      "start": 44.63,
+      "end": 44.89,
+      "word": " helps",
+      "probability": 0.99288
+    },
+    {
+      "start": 44.89,
+      "end": 45.21,
+      "word": " build",
+      "probability": 0.98393
+    },
+    {
+      "start": 45.21,
+      "end": 45.63,
+      "word": " trust,",
+      "probability": 0.99257
+    },
+    {
+      "start": 46.75,
+      "end": 47.09,
+      "word": " strengthen",
+      "probability": 0.90909
+    },
+    {
+      "start": 47.09,
+      "end": 47.73,
+      "word": " student",
+      "probability": 0.8758
+    },
+    {
+      "start": 47.73,
+      "end": 48.15,
+      "word": " engagement,",
+      "probability": 0.93388
+    },
+    {
+      "start": 49.21,
+      "end": 49.39,
+      "word": " and",
+      "probability": 0.96575
+    },
+    {
+      "start": 49.39,
+      "end": 49.69,
+      "word": " support",
+      "probability": 0.99648
+    },
+    {
+      "start": 49.69,
+      "end": 49.97,
+      "word": " the",
+      "probability": 0.99481
+    },
+    {
+      "start": 49.97,
+      "end": 50.33,
+      "word": " outcomes",
+      "probability": 0.99696
+    },
+    {
+      "start": 50.33,
+      "end": 50.81,
+      "word": " already",
+      "probability": 0.97491
+    },
+    {
+      "start": 50.81,
+      "end": 51.09,
+      "word": " the",
+      "probability": 0.94661
+    },
+    {
+      "start": 51.09,
+      "end": 51.53,
+      "word": " universities",
+      "probability": 0.96102
+    },
+    {
+      "start": 51.53,
+      "end": 51.81,
+      "word": " are",
+      "probability": 0.99448
+    },
+    {
+      "start": 51.81,
+      "end": 52.15,
+      "word": " working",
+      "probability": 0.99748
+    },
+    {
+      "start": 52.15,
+      "end": 52.33,
+      "word": " to",
+      "probability": 0.99717
+    },
+    {
+      "start": 52.33,
+      "end": 52.71,
+      "word": " improve.",
+      "probability": 0.99888
+    },
+    {
+      "start": 53.49,
+      "end": 54.19,
+      "word": " When",
+      "probability": 0.69843
+    },
+    {
+      "start": 54.19,
+      "end": 54.47,
+      "word": " students",
+      "probability": 0.99152
+    },
+    {
+      "start": 54.47,
+      "end": 54.91,
+      "word": " see",
+      "probability": 0.98383
+    },
+    {
+      "start": 54.91,
+      "end": 55.15,
+      "word": " that",
+      "probability": 0.95633
+    },
+    {
+      "start": 55.15,
+      "end": 55.35,
+      "word": " their",
+      "probability": 0.96125
+    },
+    {
+      "start": 55.35,
+      "end": 55.59,
+      "word": " feedback",
+      "probability": 0.99915
+    },
+    {
+      "start": 55.59,
+      "end": 56.05,
+      "word": " leads",
+      "probability": 0.99259
+    },
+    {
+      "start": 56.05,
+      "end": 56.27,
+      "word": " to",
+      "probability": 0.99673
+    },
+    {
+      "start": 56.27,
+      "end": 56.61,
+      "word": " actions,",
+      "probability": 0.96174
+    },
+    {
+      "start": 57.43,
+      "end": 57.57,
+      "word": " then",
+      "probability": 0.93341
+    },
+    {
+      "start": 57.57,
+      "end": 57.93,
+      "word": " everyone",
+      "probability": 0.98821
+    },
+    {
+      "start": 57.93,
+      "end": 58.47,
+      "word": " benefits.",
+      "probability": 0.98086
+    }
+  ],
+  "segments": [
+    {
+      "start": 2.13,
+      "end": 6.15,
+      "text": " Did you know that just losing one of percent of the students could cause the"
+    },
+    {
+      "start": 6.15,
+      "end": 9.97,
+      "text": " university's up to 2.7 million pounds tuition-free income?"
+    },
+    {
+      "start": 11.45,
+      "end": 18.59,
+      "text": " Student continuation also contributes up to 15 percent of a university's ranking score,"
+    },
+    {
+      "start": 18.99,
+      "end": 22.25,
+      "text": " making student engagement a strategic priority."
+    },
+    {
+      "start": 23.15,
+      "end": 26.91,
+      "text": " Yet in my survey of 61 middle-sex university students,"
+    },
+    {
+      "start": 28.01,
+      "end": 32.93,
+      "text": " 62% said they had never seen the outcome of the feedback they had provided."
+    },
+    {
+      "start": 33.97,
+      "end": 38.81,
+      "text": " That's why I created Project Polis, Polis helps universities close that feedback loop."
+    },
+    {
+      "start": 40.31,
+      "end": 45.63,
+      "text": " By showing students what happens after their shared their feedback, it helps build trust,"
+    },
+    {
+      "start": 46.75,
+      "end": 52.15,
+      "text": " strengthen student engagement, and support the outcomes already the universities are working"
+    },
+    {
+      "start": 52.15,
+      "end": 52.71,
+      "text": " to improve."
+    },
+    {
+      "start": 53.49,
+      "end": 58.47,
+      "text": " When students see that their feedback leads to actions, then everyone benefits."
+    }
+  ],
+  "created_at": "2026-12-07T13:29:39.477999+08:00"
+}

@@ -1,0 +1,94 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=AeDbasr24C8",
+  "language": "en-CA",
+  "segments": [
+    {
+      "start": 9.76,
+      "end": 14.48,
+      "text": "There has been a huge influx of Hong Kong \nnewcomers arriving into Canada since 2020."
+    },
+    {
+      "start": 14.48,
+      "end": 18.88,
+      "text": "However, they are found to be inadequately \nsupported, and generally avoid seeking help."
+    },
+    {
+      "start": 18.88,
+      "end": 24.0,
+      "text": "As a result, there is little information \nabout the mental health of these newcomers."
+    },
+    {
+      "start": 24.0,
+      "end": 27.84,
+      "text": "Spurred on by this development, we aimed \nto explore the perceptions of the Hong Kong"
+    },
+    {
+      "start": 27.84,
+      "end": 30.16,
+      "text": "newcomer post-secondary students’ mental health,"
+    },
+    {
+      "start": 30.16,
+      "end": 34.08,
+      "text": "and their perceptions of the mental health \nservices in the Ottawa-Gatineau region."
+    },
+    {
+      "start": 34.08,
+      "end": 37.28,
+      "text": "My qualitative study conducted 10 \nsemi-structured interviews with"
+    },
+    {
+      "start": 37.28,
+      "end": 40.88,
+      "text": "these Hong Kong newcomer post-secondary \nstudents to further explore this topic,"
+    },
+    {
+      "start": 40.88,
+      "end": 45.04,
+      "text": "which were then analyzed using a combination \nof inductive and deductive approaches."
+    },
+    {
+      "start": 45.04,
+      "end": 49.44,
+      "text": "These Hong Kong newcomer students experienced \nlanguage, financial and social challenges,"
+    },
+    {
+      "start": 49.44,
+      "end": 53.2,
+      "text": "and tend to not seek help due to \nfear of stigma and lack of awareness."
+    },
+    {
+      "start": 53.2,
+      "end": 56.32,
+      "text": "They generally relied on existing \nsocial networks for support,"
+    },
+    {
+      "start": 56.32,
+      "end": 60.88,
+      "text": "and suggested the need to increase awareness."
+    },
+    {
+      "start": 60.88,
+      "end": 64.4,
+      "text": "The findings from this study can help \npolicy makers and health providers make"
+    },
+    {
+      "start": 64.4,
+      "end": 68.64,
+      "text": "informed decisions for improving \nmental health care experiences."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=AeDbasr24C8",
+  "caption_type": "人工字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:05.489375+08:00",
+  "source_page": "https://www.youtube.com/watch?v=AeDbasr24C8",
+  "video_metadata": {
+    "title": "A study on the Hong Kong Newcomer Post-secondary Students’ Mental Health Perceptions _ Abraham Wan",
+    "author": "uOGRADflix Concours-Competition",
+    "lengthSeconds": "70",
+    "videoId": "AeDbasr24C8"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "C09",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "参加很多志工活动 如金山、金滩、金河、关怀教养院以及独进班",
+      "occurrence": 0,
+      "reason": "以具体志工活动说明经验范围，活动名错识。",
+      "uncertain": true
+    }
+  ],
+  "notes": "简历自述与技能清单不自动算举例；末尾谢谢无显式听众称呼。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "C09：复读本篇与B独立结果后，与B核对同一举例功能，统一为完整分句原文范围。。仍有1处依角色、字幕或分类边界待确认。",
+    "changes": [
+      "与B核对同一举例功能，统一为完整分句原文范围。"
+    ]
+  }
+}

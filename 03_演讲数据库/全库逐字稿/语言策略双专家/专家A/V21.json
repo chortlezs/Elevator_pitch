@@ -1,0 +1,56 @@
+{
+  "id": "V21",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "antibodies, essential tools, and life-saving treatments and diagnostics.",
+      "occurrence": 0,
+      "reason": "同位解释抗体用途，逗号结构可能解析不完整。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "a light switchable molecule called an optobody which binds to a target antibbody only when triggered by light.",
+      "occurrence": 0,
+      "reason": "说明并命名光控分子。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "It's attached to a magnetic particle forming what we call an optomag body.",
+      "occurrence": 0,
+      "reason": "以组成方式解释并命名optomag body。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "a magnetic support, the maglock",
+      "occurrence": 0,
+      "reason": "普通名与专名对应。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Whether you're purifying therapeutic antibodies, working with fragile mabs, or developing sensitive diagnostics",
+      "occurrence": 0,
+      "reason": "you将听众置于潜在客户角色。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Optomaglock helps you get there faster, cleaner, and without damaging your product.",
+      "occurrence": 0,
+      "reason": "you/your直接联系客户收益。",
+      "uncertain": false
+    }
+  ],
+  "notes": "We asked what if...标明团队既往提问，不另算面向观众的提问。"
+}

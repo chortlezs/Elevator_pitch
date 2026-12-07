@@ -1,0 +1,23 @@
+{
+  "id": "C09",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "参加很多志工活动 如金山、金滩、金河、关怀教养院以及独进班",
+      "occurrence": 0,
+      "reason": "如后列出志工活动实例，但金山/金滩等词项疑错识，需校听。",
+      "uncertain": true
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "修订举例：如后列出志工活动实例，但金山/金滩等词项疑错识，需校听。"
+    ],
+    "review_note": "重读中文全文；志工实例确有如引导，但实体名错识，改不确定。"
+  }
+}

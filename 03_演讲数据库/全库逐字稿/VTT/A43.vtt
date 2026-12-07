@@ -1,0 +1,154 @@
+WEBVTT
+
+00:00:03.520 --> 00:00:07.480
+hello my name is rahu rajad Morgan and
+
+00:00:05.879 --> 00:00:08.840
+I'm a third-year biomedical engineering
+
+00:00:07.480 --> 00:00:10.519
+student at the cauo School of
+
+00:00:08.840 --> 00:00:13.000
+Engineering at the University of Texas
+
+00:00:10.519 --> 00:00:15.200
+at Austin my research focuses on
+
+00:00:13.000 --> 00:00:17.640
+modeling how cancerous tumors which are
+
+00:00:15.200 --> 00:00:20.400
+put into live mice respond to a certain
+
+00:00:17.640 --> 00:00:22.680
+medication combination pexel and carop
+
+00:00:20.400 --> 00:00:24.279
+plating I chose to get involved in this
+
+00:00:22.680 --> 00:00:26.439
+because of my skills in computational
+
+00:00:24.279 --> 00:00:28.840
+engineering and my passion for
+
+00:00:26.439 --> 00:00:30.599
+oncology cancer research is an ongoing
+
+00:00:28.840 --> 00:00:32.800
+Mission and I want to be a part of that
+
+00:00:30.599 --> 00:00:34.239
+by making groundbreaking progress in
+
+00:00:32.800 --> 00:00:36.440
+this vast field of the
+
+00:00:34.239 --> 00:00:38.200
+unknown Baylor College of Medicine
+
+00:00:36.440 --> 00:00:40.920
+scientists injected breast cancer
+
+00:00:38.200 --> 00:00:42.760
+patient cells into live mice they sent
+
+00:00:40.920 --> 00:00:44.640
+my principal investigator and I the raw
+
+00:00:42.760 --> 00:00:47.320
+data which contained the tumor volume
+
+00:00:44.640 --> 00:00:49.280
+measurements of these mice first we had
+
+00:00:47.320 --> 00:00:51.199
+to run a bunch of mathematical models to
+
+00:00:49.280 --> 00:00:52.680
+figure out which one actually applies to
+
+00:00:51.199 --> 00:00:55.039
+the trend of the tumor
+
+00:00:52.680 --> 00:00:56.359
+growth it turned out to be the logistic
+
+00:00:55.039 --> 00:00:57.840
+model which had a pretty strong
+
+00:00:56.359 --> 00:01:00.600
+correlation of
+
+00:00:57.840 --> 00:01:02.640
+0.78 then we added a treat term to the
+
+00:01:00.600 --> 00:01:04.479
+logistic equation since the mice were
+
+00:01:02.640 --> 00:01:06.920
+given medicine to control the tumor and
+
+00:01:04.479 --> 00:01:09.080
+not just left to die at this point we
+
+00:01:06.920 --> 00:01:11.240
+evaluated how well the logistic plus
+
+00:01:09.080 --> 00:01:13.520
+treatment equation performed and it was
+
+00:01:11.240 --> 00:01:16.439
+still a pretty solid
+
+00:01:13.520 --> 00:01:17.960
+0.73 now we started pondering that maybe
+
+00:01:16.439 --> 00:01:19.720
+we can actually predict whether the
+
+00:01:17.960 --> 00:01:21.799
+medication would actually work or not
+
+00:01:19.720 --> 00:01:23.640
+for any given patient which would really
+
+00:01:21.799 --> 00:01:26.439
+help scientists and doctors treat cancer
+
+00:01:23.640 --> 00:01:28.040
+patients as best as possible so using
+
+00:01:26.439 --> 00:01:29.960
+about four weeks of data to create a
+
+00:01:28.040 --> 00:01:31.520
+predictive model we were actually able
+
+00:01:29.960 --> 00:01:33.399
+able to predict whether this drug
+
+00:01:31.520 --> 00:01:36.240
+combination would cure the patient or
+
+00:01:33.399 --> 00:01:37.960
+not within 18 days this allows changes
+
+00:01:36.240 --> 00:01:40.360
+to be made in the treatment plan as soon
+
+00:01:37.960 --> 00:01:42.159
+as possible can you imagine a world
+
+00:01:40.360 --> 00:01:43.840
+where doctors could identify if a
+
+00:01:42.159 --> 00:01:45.399
+patient can be cured or not in just
+
+00:01:43.840 --> 00:01:50.000
+about two
+
+00:01:45.399 --> 00:01:50.000
+weeks thank you for your time

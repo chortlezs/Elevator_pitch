@@ -1,0 +1,33 @@
+{
+  "id": "A52",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "In laser texturing, an extremely precise laser is used to create a microstructure on the surface.",
+      "occurrence": 0,
+      "reason": "解释激光纹理加工。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "向听众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "A52：与B对照本篇全文后，保留定义、观众指称；相关原句与当前听众或被解释内容的关系可辨。",
+    "changes": []
+  }
+}

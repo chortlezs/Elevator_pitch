@@ -1,0 +1,24 @@
+{
+  "id": "V51",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "simple food processing plan which is made up of a grinding mill and a packaging machine",
+      "occurrence": 0,
+      "reason": "将食品加工设备解释为磨机与包装机，plan疑plant。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "致谢观众。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

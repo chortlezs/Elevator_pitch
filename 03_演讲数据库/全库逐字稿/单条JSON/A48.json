@@ -1,0 +1,179 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=o6i60dOiEA4",
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.04,
+      "end": 5.44,
+      "text": "my name is Madison Bullock I'm a student"
+    },
+    {
+      "start": 3.639,
+      "end": 7.879,
+      "text": "here at Utah Tech University studying"
+    },
+    {
+      "start": 5.44,
+      "end": 9.32,
+      "text": "under the guidance of Dr Rico Del cesto"
+    },
+    {
+      "start": 7.879,
+      "end": 11.24,
+      "text": "um here at Utah Tech there's a lot of"
+    },
+    {
+      "start": 9.32,
+      "end": 13.08,
+      "text": "opportunities for Innovative exploration"
+    },
+    {
+      "start": 11.24,
+      "end": 14.719,
+      "text": "within the sciences and aligned with"
+    },
+    {
+      "start": 13.08,
+      "end": 16.56,
+      "text": "this principle we're researching the"
+    },
+    {
+      "start": 14.719,
+      "end": 18.72,
+      "text": "efficacy of a transdermal Delivery Agent"
+    },
+    {
+      "start": 16.56,
+      "end": 20.439,
+      "text": "in transporting cannaboid compounds now"
+    },
+    {
+      "start": 18.72,
+      "end": 22.119,
+      "text": "many cannaboid compounds historically"
+    },
+    {
+      "start": 20.439,
+      "end": 24.199,
+      "text": "have had limitations as far as oral and"
+    },
+    {
+      "start": 22.119,
+      "end": 25.88,
+      "text": "sub lingual delivery due to the complex"
+    },
+    {
+      "start": 24.199,
+      "end": 26.84,
+      "text": "facets of absorption within the body now"
+    },
+    {
+      "start": 25.88,
+      "end": 28.84,
+      "text": "a lot of these compounds have"
+    },
+    {
+      "start": 26.84,
+      "end": 31.359,
+      "text": "therapeutic effects like as an analgesic"
+    },
+    {
+      "start": 28.84,
+      "end": 33.16,
+      "text": "anti-inflammatory anti-anxiety and to"
+    },
+    {
+      "start": 31.359,
+      "end": 34.96,
+      "text": "mitigate the limitations of trans dermal"
+    },
+    {
+      "start": 33.16,
+      "end": 37.12,
+      "text": "delivery we're using a carrier compound"
+    },
+    {
+      "start": 34.96,
+      "end": 39.16,
+      "text": "known as Chine drate or cage this"
+    },
+    {
+      "start": 37.12,
+      "end": 41.32,
+      "text": "compound is amphilic and non-toxic which"
+    },
+    {
+      "start": 39.16,
+      "end": 43.44,
+      "text": "makes it a great asset for a transal"
+    },
+    {
+      "start": 41.32,
+      "end": 45.28,
+      "text": "delivery compound test on the efficacy"
+    },
+    {
+      "start": 43.44,
+      "end": 47.12,
+      "text": "of cage as a carrier compound is done in"
+    },
+    {
+      "start": 45.28,
+      "end": 49.16,
+      "text": "simulated in futural conditions like"
+    },
+    {
+      "start": 47.12,
+      "end": 50.92,
+      "text": "with this diffusion cell Florine is"
+    },
+    {
+      "start": 49.16,
+      "end": 52.64,
+      "text": "added to cage as a fluorescent marker to"
+    },
+    {
+      "start": 50.92,
+      "end": 54.48,
+      "text": "help monitor diffusion the receptor"
+    },
+    {
+      "start": 52.64,
+      "end": 56.199,
+      "text": "medium is then taken and evaluated via"
+    },
+    {
+      "start": 54.48,
+      "end": 57.879,
+      "text": "NMR analysis enhancements to this"
+    },
+    {
+      "start": 56.199,
+      "end": 59.519,
+      "text": "pathway opens up many opportunities for"
+    },
+    {
+      "start": 57.879,
+      "end": 63.519,
+      "text": "more efficient delivery and utilization"
+    },
+    {
+      "start": 59.519,
+      "end": 63.519,
+      "text": "of can oids is Therapeutics"
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=o6i60dOiEA4",
+  "caption_type": "自动字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:24.601994+08:00",
+  "source_page": "https://www.youtube.com/watch?v=o6i60dOiEA4",
+  "video_metadata": {
+    "title": "Maddison Bulloch",
+    "author": "Utah Tech University Research Office",
+    "lengthSeconds": "64",
+    "videoId": "o6i60dOiEA4"
+  }
+}

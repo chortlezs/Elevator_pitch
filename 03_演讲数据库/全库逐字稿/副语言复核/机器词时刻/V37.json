@@ -1,0 +1,1101 @@
+{
+  "video_id": "V37",
+  "audio_sha256": "405d1cd29f773969a9c096cea19f051342a6e96f7c32fa87a95b7625dc09d576",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.53,
+      "end": 1.03,
+      "word": " Hi,",
+      "probability": 0.39929
+    },
+    {
+      "start": 1.35,
+      "end": 1.45,
+      "word": " my",
+      "probability": 0.94781
+    },
+    {
+      "start": 1.45,
+      "end": 1.61,
+      "word": " name",
+      "probability": 0.99676
+    },
+    {
+      "start": 1.61,
+      "end": 1.77,
+      "word": " is",
+      "probability": 0.99207
+    },
+    {
+      "start": 1.77,
+      "end": 2.09,
+      "word": " Seifal",
+      "probability": 0.27915
+    },
+    {
+      "start": 2.09,
+      "end": 2.41,
+      "word": " Meqbal",
+      "probability": 0.55165
+    },
+    {
+      "start": 2.41,
+      "end": 2.57,
+      "word": " and",
+      "probability": 0.84985
+    },
+    {
+      "start": 2.57,
+      "end": 2.69,
+      "word": " I'm",
+      "probability": 0.89091
+    },
+    {
+      "start": 2.69,
+      "end": 3.05,
+      "word": " presenting",
+      "probability": 0.99116
+    },
+    {
+      "start": 3.05,
+      "end": 3.35,
+      "word": " fair",
+      "probability": 0.54608
+    },
+    {
+      "start": 3.35,
+      "end": 3.55,
+      "word": " share",
+      "probability": 0.93545
+    },
+    {
+      "start": 3.55,
+      "end": 3.79,
+      "word": " to",
+      "probability": 0.86351
+    },
+    {
+      "start": 3.79,
+      "end": 3.89,
+      "word": " you",
+      "probability": 0.98877
+    },
+    {
+      "start": 3.89,
+      "end": 4.17,
+      "word": " today.",
+      "probability": 0.98656
+    },
+    {
+      "start": 4.99,
+      "end": 5.37,
+      "word": " What",
+      "probability": 0.92984
+    },
+    {
+      "start": 5.37,
+      "end": 5.53,
+      "word": " if",
+      "probability": 0.97525
+    },
+    {
+      "start": 5.53,
+      "end": 5.67,
+      "word": " I",
+      "probability": 0.9928
+    },
+    {
+      "start": 5.67,
+      "end": 5.91,
+      "word": " told",
+      "probability": 0.99631
+    },
+    {
+      "start": 5.91,
+      "end": 6.09,
+      "word": " you",
+      "probability": 0.99779
+    },
+    {
+      "start": 6.09,
+      "end": 6.19,
+      "word": " that",
+      "probability": 0.98375
+    },
+    {
+      "start": 6.19,
+      "end": 6.63,
+      "word": " universities",
+      "probability": 0.92195
+    },
+    {
+      "start": 6.63,
+      "end": 6.91,
+      "word": " are",
+      "probability": 0.99359
+    },
+    {
+      "start": 6.91,
+      "end": 7.17,
+      "word": " graduating",
+      "probability": 0.97205
+    },
+    {
+      "start": 7.17,
+      "end": 7.73,
+      "word": " students",
+      "probability": 0.973
+    },
+    {
+      "start": 7.73,
+      "end": 8.07,
+      "word": " with",
+      "probability": 0.99451
+    },
+    {
+      "start": 8.07,
+      "end": 8.35,
+      "word": " degrees,",
+      "probability": 0.98577
+    },
+    {
+      "start": 8.87,
+      "end": 9.09,
+      "word": " but",
+      "probability": 0.34367
+    },
+    {
+      "start": 9.09,
+      "end": 9.29,
+      "word": " without",
+      "probability": 0.99545
+    },
+    {
+      "start": 9.29,
+      "end": 9.63,
+      "word": " clear",
+      "probability": 0.82816
+    },
+    {
+      "start": 9.63,
+      "end": 9.93,
+      "word": " understanding",
+      "probability": 0.9954
+    },
+    {
+      "start": 9.93,
+      "end": 10.33,
+      "word": " of",
+      "probability": 0.99497
+    },
+    {
+      "start": 10.33,
+      "end": 10.45,
+      "word": " their",
+      "probability": 0.49628
+    },
+    {
+      "start": 10.45,
+      "end": 10.61,
+      "word": " real",
+      "probability": 0.98516
+    },
+    {
+      "start": 10.61,
+      "end": 10.81,
+      "word": " world",
+      "probability": 0.59425
+    },
+    {
+      "start": 10.81,
+      "end": 11.09,
+      "word": " skills?",
+      "probability": 0.98556
+    },
+    {
+      "start": 12.11,
+      "end": 12.53,
+      "word": " In",
+      "probability": 0.93504
+    },
+    {
+      "start": 12.53,
+      "end": 12.71,
+      "word": " most",
+      "probability": 0.99525
+    },
+    {
+      "start": 12.71,
+      "end": 13.45,
+      "word": " universities,",
+      "probability": 0.97185
+    },
+    {
+      "start": 13.79,
+      "end": 13.99,
+      "word": " group",
+      "probability": 0.52694
+    },
+    {
+      "start": 13.99,
+      "end": 14.15,
+      "word": " work",
+      "probability": 0.27555
+    },
+    {
+      "start": 14.15,
+      "end": 14.43,
+      "word": " accounts",
+      "probability": 0.98908
+    },
+    {
+      "start": 14.43,
+      "end": 14.67,
+      "word": " for",
+      "probability": 0.97401
+    },
+    {
+      "start": 14.67,
+      "end": 14.81,
+      "word": " about",
+      "probability": 0.97646
+    },
+    {
+      "start": 14.81,
+      "end": 15.21,
+      "word": " 40",
+      "probability": 0.97723
+    },
+    {
+      "start": 15.21,
+      "end": 15.65,
+      "word": "%",
+      "probability": 0.79506
+    },
+    {
+      "start": 15.65,
+      "end": 15.85,
+      "word": " of",
+      "probability": 0.99261
+    },
+    {
+      "start": 15.85,
+      "end": 15.91,
+      "word": " the",
+      "probability": 0.48282
+    },
+    {
+      "start": 15.91,
+      "end": 16.33,
+      "word": " students",
+      "probability": 0.68153
+    },
+    {
+      "start": 16.33,
+      "end": 16.55,
+      "word": " grade,",
+      "probability": 0.81107
+    },
+    {
+      "start": 17.13,
+      "end": 17.25,
+      "word": " but",
+      "probability": 0.99287
+    },
+    {
+      "start": 17.25,
+      "end": 17.37,
+      "word": " when",
+      "probability": 0.9962
+    },
+    {
+      "start": 17.37,
+      "end": 17.55,
+      "word": " one",
+      "probability": 0.99217
+    },
+    {
+      "start": 17.55,
+      "end": 17.85,
+      "word": " person",
+      "probability": 0.99452
+    },
+    {
+      "start": 17.85,
+      "end": 18.07,
+      "word": " does",
+      "probability": 0.99806
+    },
+    {
+      "start": 18.07,
+      "end": 18.37,
+      "word": " all",
+      "probability": 0.99716
+    },
+    {
+      "start": 18.37,
+      "end": 18.51,
+      "word": " the",
+      "probability": 0.98917
+    },
+    {
+      "start": 18.51,
+      "end": 18.69,
+      "word": " work",
+      "probability": 0.99831
+    },
+    {
+      "start": 18.69,
+      "end": 18.85,
+      "word": " and",
+      "probability": 0.95075
+    },
+    {
+      "start": 18.85,
+      "end": 19.05,
+      "word": " everyone",
+      "probability": 0.99237
+    },
+    {
+      "start": 19.05,
+      "end": 19.29,
+      "word": " gets",
+      "probability": 0.99364
+    },
+    {
+      "start": 19.29,
+      "end": 19.47,
+      "word": " the",
+      "probability": 0.99791
+    },
+    {
+      "start": 19.47,
+      "end": 19.67,
+      "word": " same",
+      "probability": 0.99942
+    },
+    {
+      "start": 19.67,
+      "end": 19.99,
+      "word": " grade,",
+      "probability": 0.9889
+    },
+    {
+      "start": 20.51,
+      "end": 20.77,
+      "word": " that's",
+      "probability": 0.98972
+    },
+    {
+      "start": 20.77,
+      "end": 20.89,
+      "word": " both",
+      "probability": 0.97289
+    },
+    {
+      "start": 20.89,
+      "end": 21.03,
+      "word": " a",
+      "probability": 0.74041
+    },
+    {
+      "start": 21.03,
+      "end": 21.27,
+      "word": " grading",
+      "probability": 0.99536
+    },
+    {
+      "start": 21.27,
+      "end": 21.67,
+      "word": " issue",
+      "probability": 0.98111
+    },
+    {
+      "start": 21.67,
+      "end": 22.09,
+      "word": " and",
+      "probability": 0.97025
+    },
+    {
+      "start": 22.09,
+      "end": 22.17,
+      "word": " a",
+      "probability": 0.97691
+    },
+    {
+      "start": 22.17,
+      "end": 22.43,
+      "word": " fairness",
+      "probability": 0.99526
+    },
+    {
+      "start": 22.43,
+      "end": 22.91,
+      "word": " issue.",
+      "probability": 0.99724
+    },
+    {
+      "start": 23.55,
+      "end": 24.09,
+      "word": " Fair",
+      "probability": 0.9593
+    },
+    {
+      "start": 24.09,
+      "end": 24.27,
+      "word": " share",
+      "probability": 0.96001
+    },
+    {
+      "start": 24.27,
+      "end": 24.61,
+      "word": " fixes",
+      "probability": 0.98687
+    },
+    {
+      "start": 24.61,
+      "end": 24.95,
+      "word": " that.",
+      "probability": 0.94232
+    },
+    {
+      "start": 25.49,
+      "end": 25.79,
+      "word": " My",
+      "probability": 0.99099
+    },
+    {
+      "start": 25.79,
+      "end": 26.01,
+      "word": " platform",
+      "probability": 0.99702
+    },
+    {
+      "start": 26.01,
+      "end": 26.47,
+      "word": " uses",
+      "probability": 0.9801
+    },
+    {
+      "start": 26.47,
+      "end": 26.75,
+      "word": " AI",
+      "probability": 0.93722
+    },
+    {
+      "start": 26.75,
+      "end": 27.05,
+      "word": " to",
+      "probability": 0.99686
+    },
+    {
+      "start": 27.05,
+      "end": 27.21,
+      "word": " track",
+      "probability": 0.99223
+    },
+    {
+      "start": 27.21,
+      "end": 27.57,
+      "word": " individual",
+      "probability": 0.98418
+    },
+    {
+      "start": 27.57,
+      "end": 28.01,
+      "word": " contributions",
+      "probability": 0.99647
+    },
+    {
+      "start": 28.01,
+      "end": 28.59,
+      "word": " in",
+      "probability": 0.99202
+    },
+    {
+      "start": 28.59,
+      "end": 28.71,
+      "word": " real",
+      "probability": 0.9987
+    },
+    {
+      "start": 28.71,
+      "end": 29.05,
+      "word": " time",
+      "probability": 0.88195
+    },
+    {
+      "start": 29.05,
+      "end": 29.71,
+      "word": " and",
+      "probability": 0.48435
+    },
+    {
+      "start": 29.71,
+      "end": 29.93,
+      "word": " gives",
+      "probability": 0.87447
+    },
+    {
+      "start": 29.93,
+      "end": 30.41,
+      "word": " lecturers",
+      "probability": 0.8243
+    },
+    {
+      "start": 30.41,
+      "end": 30.59,
+      "word": " an",
+      "probability": 0.94865
+    },
+    {
+      "start": 30.59,
+      "end": 31.13,
+      "word": " exportable",
+      "probability": 0.53008
+    },
+    {
+      "start": 31.13,
+      "end": 31.45,
+      "word": " analytics",
+      "probability": 0.95081
+    },
+    {
+      "start": 31.45,
+      "end": 32.07,
+      "word": " PDF",
+      "probability": 0.69028
+    },
+    {
+      "start": 32.07,
+      "end": 32.43,
+      "word": " report",
+      "probability": 0.99426
+    },
+    {
+      "start": 32.43,
+      "end": 33.21,
+      "word": " they",
+      "probability": 0.71216
+    },
+    {
+      "start": 33.21,
+      "end": 33.37,
+      "word": " can",
+      "probability": 0.99375
+    },
+    {
+      "start": 33.37,
+      "end": 33.57,
+      "word": " use",
+      "probability": 0.99487
+    },
+    {
+      "start": 33.57,
+      "end": 33.77,
+      "word": " to",
+      "probability": 0.99476
+    },
+    {
+      "start": 33.77,
+      "end": 33.97,
+      "word": " grade",
+      "probability": 0.98632
+    },
+    {
+      "start": 33.97,
+      "end": 34.21,
+      "word": " each",
+      "probability": 0.99316
+    },
+    {
+      "start": 34.21,
+      "end": 34.61,
+      "word": " student",
+      "probability": 0.99204
+    },
+    {
+      "start": 34.61,
+      "end": 35.03,
+      "word": " on",
+      "probability": 0.96851
+    },
+    {
+      "start": 35.03,
+      "end": 35.19,
+      "word": " what",
+      "probability": 0.99663
+    },
+    {
+      "start": 35.19,
+      "end": 35.33,
+      "word": " they",
+      "probability": 0.99473
+    },
+    {
+      "start": 35.33,
+      "end": 35.61,
+      "word": " actually",
+      "probability": 0.98607
+    },
+    {
+      "start": 35.61,
+      "end": 35.91,
+      "word": " did.",
+      "probability": 0.99131
+    },
+    {
+      "start": 36.55,
+      "end": 36.91,
+      "word": " It",
+      "probability": 0.96664
+    },
+    {
+      "start": 36.91,
+      "end": 37.03,
+      "word": " gives",
+      "probability": 0.97621
+    },
+    {
+      "start": 37.03,
+      "end": 37.35,
+      "word": " students",
+      "probability": 0.98899
+    },
+    {
+      "start": 37.35,
+      "end": 37.89,
+      "word": " actionable",
+      "probability": 0.98061
+    },
+    {
+      "start": 37.89,
+      "end": 38.19,
+      "word": " feedback",
+      "probability": 0.99854
+    },
+    {
+      "start": 38.19,
+      "end": 38.67,
+      "word": " on",
+      "probability": 0.99323
+    },
+    {
+      "start": 38.67,
+      "end": 38.85,
+      "word": " what",
+      "probability": 0.99886
+    },
+    {
+      "start": 38.85,
+      "end": 39.09,
+      "word": " they've",
+      "probability": 0.95433
+    },
+    {
+      "start": 39.09,
+      "end": 39.25,
+      "word": " done",
+      "probability": 0.99915
+    },
+    {
+      "start": 39.25,
+      "end": 39.49,
+      "word": " so",
+      "probability": 0.77417
+    },
+    {
+      "start": 39.49,
+      "end": 39.61,
+      "word": " it",
+      "probability": 0.83691
+    },
+    {
+      "start": 39.61,
+      "end": 39.69,
+      "word": " can",
+      "probability": 0.99595
+    },
+    {
+      "start": 39.69,
+      "end": 39.93,
+      "word": " prepare",
+      "probability": 0.99714
+    },
+    {
+      "start": 39.93,
+      "end": 40.17,
+      "word": " them",
+      "probability": 0.9973
+    },
+    {
+      "start": 40.17,
+      "end": 40.31,
+      "word": " for",
+      "probability": 0.99722
+    },
+    {
+      "start": 40.31,
+      "end": 40.51,
+      "word": " life",
+      "probability": 0.98067
+    },
+    {
+      "start": 40.51,
+      "end": 40.93,
+      "word": " after",
+      "probability": 0.99662
+    },
+    {
+      "start": 40.93,
+      "end": 41.23,
+      "word": " university.",
+      "probability": 0.85466
+    },
+    {
+      "start": 42.59,
+      "end": 43.11,
+      "word": " The",
+      "probability": 0.97639
+    },
+    {
+      "start": 43.11,
+      "end": 43.27,
+      "word": " website",
+      "probability": 0.95687
+    },
+    {
+      "start": 43.27,
+      "end": 43.57,
+      "word": " is",
+      "probability": 0.99656
+    },
+    {
+      "start": 43.57,
+      "end": 43.77,
+      "word": " running",
+      "probability": 0.91679
+    },
+    {
+      "start": 43.77,
+      "end": 43.95,
+      "word": " and",
+      "probability": 0.93749
+    },
+    {
+      "start": 43.95,
+      "end": 44.29,
+      "word": " functional",
+      "probability": 0.99658
+    },
+    {
+      "start": 44.29,
+      "end": 44.85,
+      "word": " at",
+      "probability": 0.91863
+    },
+    {
+      "start": 44.85,
+      "end": 45.69,
+      "word": " https",
+      "probability": 0.45053
+    },
+    {
+      "start": 45.69,
+      "end": 46.97,
+      "word": ".slash",
+      "probability": 0.8133
+    },
+    {
+      "start": 46.97,
+      "end": 48.37,
+      "word": "-fairsharework",
+      "probability": 0.49433
+    },
+    {
+      "start": 48.37,
+      "end": 49.03,
+      "word": ".space",
+      "probability": 0.96825
+    },
+    {
+      "start": 49.03,
+      "end": 49.97,
+      "word": " and",
+      "probability": 0.80369
+    },
+    {
+      "start": 49.97,
+      "end": 50.15,
+      "word": " I'm",
+      "probability": 0.94791
+    },
+    {
+      "start": 50.15,
+      "end": 50.31,
+      "word": " raising",
+      "probability": 0.99718
+    },
+    {
+      "start": 50.31,
+      "end": 50.77,
+      "word": " 25",
+      "probability": 0.34234
+    },
+    {
+      "start": 50.77,
+      "end": 51.31,
+      "word": ",000",
+      "probability": 0.95932
+    },
+    {
+      "start": 51.31,
+      "end": 51.53,
+      "word": " pounds",
+      "probability": 0.82192
+    },
+    {
+      "start": 51.53,
+      "end": 51.79,
+      "word": " to",
+      "probability": 0.99821
+    },
+    {
+      "start": 51.79,
+      "end": 52.05,
+      "word": " secure",
+      "probability": 0.99455
+    },
+    {
+      "start": 52.05,
+      "end": 52.37,
+      "word": " our",
+      "probability": 0.99222
+    },
+    {
+      "start": 52.37,
+      "end": 52.59,
+      "word": " first",
+      "probability": 0.99664
+    },
+    {
+      "start": 52.59,
+      "end": 52.93,
+      "word": " pilot",
+      "probability": 0.98913
+    },
+    {
+      "start": 52.93,
+      "end": 53.19,
+      "word": " with",
+      "probability": 0.99022
+    },
+    {
+      "start": 53.19,
+      "end": 53.27,
+      "word": " the",
+      "probability": 0.76146
+    },
+    {
+      "start": 53.27,
+      "end": 53.53,
+      "word": " university.",
+      "probability": 0.78946
+    },
+    {
+      "start": 54.67,
+      "end": 54.85,
+      "word": " I",
+      "probability": 0.99543
+    },
+    {
+      "start": 54.85,
+      "end": 55.01,
+      "word": " live",
+      "probability": 0.60024
+    },
+    {
+      "start": 55.01,
+      "end": 55.23,
+      "word": " this",
+      "probability": 0.99538
+    },
+    {
+      "start": 55.23,
+      "end": 55.49,
+      "word": " problem",
+      "probability": 0.99652
+    },
+    {
+      "start": 55.49,
+      "end": 56.19,
+      "word": " now",
+      "probability": 0.39429
+    },
+    {
+      "start": 56.19,
+      "end": 56.35,
+      "word": " I'm",
+      "probability": 0.82107
+    },
+    {
+      "start": 56.35,
+      "end": 56.55,
+      "word": " working",
+      "probability": 0.99589
+    },
+    {
+      "start": 56.55,
+      "end": 56.81,
+      "word": " towards",
+      "probability": 0.96693
+    },
+    {
+      "start": 56.81,
+      "end": 57.11,
+      "word": " helping",
+      "probability": 0.99599
+    },
+    {
+      "start": 57.11,
+      "end": 57.37,
+      "word": " the",
+      "probability": 0.98714
+    },
+    {
+      "start": 57.37,
+      "end": 57.59,
+      "word": " future",
+      "probability": 0.99672
+    },
+    {
+      "start": 57.59,
+      "end": 57.93,
+      "word": " generation",
+      "probability": 0.85023
+    },
+    {
+      "start": 57.93,
+      "end": 58.33,
+      "word": " to",
+      "probability": 0.98626
+    },
+    {
+      "start": 58.33,
+      "end": 58.53,
+      "word": " never",
+      "probability": 0.22348
+    },
+    {
+      "start": 58.53,
+      "end": 58.87,
+      "word": " experienced",
+      "probability": 0.71696
+    },
+    {
+      "start": 58.87,
+      "end": 59.07,
+      "word": " it",
+      "probability": 0.92357
+    },
+    {
+      "start": 59.07,
+      "end": 59.31,
+      "word": " again.",
+      "probability": 0.98468
+    },
+    {
+      "start": 59.65,
+      "end": 59.75,
+      "word": " Thank",
+      "probability": 0.96551
+    },
+    {
+      "start": 59.75,
+      "end": 59.95,
+      "word": " you.",
+      "probability": 0.9839
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.53,
+      "end": 4.17,
+      "text": " Hi, my name is Seifal Meqbal and I'm presenting fair share to you today."
+    },
+    {
+      "start": 4.99,
+      "end": 8.35,
+      "text": " What if I told you that universities are graduating students with degrees,"
+    },
+    {
+      "start": 8.87,
+      "end": 11.09,
+      "text": " but without clear understanding of their real world skills?"
+    },
+    {
+      "start": 12.11,
+      "end": 16.55,
+      "text": " In most universities, group work accounts for about 40% of the students grade,"
+    },
+    {
+      "start": 17.13,
+      "end": 19.99,
+      "text": " but when one person does all the work and everyone gets the same grade,"
+    },
+    {
+      "start": 20.51,
+      "end": 22.91,
+      "text": " that's both a grading issue and a fairness issue."
+    },
+    {
+      "start": 23.55,
+      "end": 24.95,
+      "text": " Fair share fixes that."
+    },
+    {
+      "start": 25.49,
+      "end": 29.05,
+      "text": " My platform uses AI to track individual contributions in real time"
+    },
+    {
+      "start": 29.05,
+      "end": 34.21,
+      "text": " and gives lecturers an exportable analytics PDF report they can use to grade each"
+    },
+    {
+      "start": 34.21,
+      "end": 38.67,
+      "text": " student on what they actually did. It gives students actionable feedback on"
+    },
+    {
+      "start": 38.67,
+      "end": 43.57,
+      "text": " what they've done so it can prepare them for life after university. The website is"
+    },
+    {
+      "start": 43.57,
+      "end": 50.15,
+      "text": " running and functional at https.slash-fairsharework.space and I'm"
+    },
+    {
+      "start": 50.15,
+      "end": 55.01,
+      "text": " raising 25,000 pounds to secure our first pilot with the university. I live"
+    },
+    {
+      "start": 55.01,
+      "end": 58.33,
+      "text": " this problem now I'm working towards helping the future generation to"
+    },
+    {
+      "start": 58.33,
+      "end": 59.95,
+      "text": " never experienced it again. Thank you."
+    }
+  ],
+  "created_at": "2026-12-07T13:29:45.116682+08:00"
+}

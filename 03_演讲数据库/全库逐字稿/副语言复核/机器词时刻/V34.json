@@ -1,0 +1,847 @@
+{
+  "video_id": "V34",
+  "audio_sha256": "fe6fb8e27bce104970aa4840ae700ec98d29e5f2f9cc83bb5c917fe9c85cf159",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.1,
+      "word": " In",
+      "probability": 0.40366
+    },
+    {
+      "start": 0.1,
+      "end": 0.2,
+      "word": " the",
+      "probability": 0.98612
+    },
+    {
+      "start": 0.2,
+      "end": 0.54,
+      "word": " UK,",
+      "probability": 0.91795
+    },
+    {
+      "start": 1.02,
+      "end": 1.74,
+      "word": " one",
+      "probability": 0.87822
+    },
+    {
+      "start": 1.74,
+      "end": 1.86,
+      "word": " in",
+      "probability": 0.81346
+    },
+    {
+      "start": 1.86,
+      "end": 2.12,
+      "word": " four",
+      "probability": 0.94289
+    },
+    {
+      "start": 2.12,
+      "end": 2.32,
+      "word": " of",
+      "probability": 0.99561
+    },
+    {
+      "start": 2.32,
+      "end": 2.56,
+      "word": " us",
+      "probability": 0.99638
+    },
+    {
+      "start": 2.56,
+      "end": 2.88,
+      "word": " faced",
+      "probability": 0.74421
+    },
+    {
+      "start": 2.88,
+      "end": 4.0,
+      "word": " mental",
+      "probability": 0.97784
+    },
+    {
+      "start": 4.0,
+      "end": 4.26,
+      "word": " ill",
+      "probability": 0.99859
+    },
+    {
+      "start": 4.26,
+      "end": 4.54,
+      "word": " health",
+      "probability": 0.87549
+    },
+    {
+      "start": 4.54,
+      "end": 4.84,
+      "word": " every",
+      "probability": 0.82037
+    },
+    {
+      "start": 4.84,
+      "end": 5.26,
+      "word": " day.",
+      "probability": 0.99821
+    },
+    {
+      "start": 6.02,
+      "end": 6.16,
+      "word": " I",
+      "probability": 0.97545
+    },
+    {
+      "start": 6.16,
+      "end": 6.34,
+      "word": " know",
+      "probability": 0.96247
+    },
+    {
+      "start": 6.34,
+      "end": 6.52,
+      "word": " I",
+      "probability": 0.83703
+    },
+    {
+      "start": 6.52,
+      "end": 6.7,
+      "word": " was",
+      "probability": 0.98584
+    },
+    {
+      "start": 6.7,
+      "end": 6.84,
+      "word": " the",
+      "probability": 0.94941
+    },
+    {
+      "start": 6.84,
+      "end": 7.0,
+      "word": " one",
+      "probability": 0.99651
+    },
+    {
+      "start": 7.0,
+      "end": 7.16,
+      "word": " in",
+      "probability": 0.98743
+    },
+    {
+      "start": 7.16,
+      "end": 7.32,
+      "word": " that",
+      "probability": 0.97323
+    },
+    {
+      "start": 7.32,
+      "end": 7.62,
+      "word": " four.",
+      "probability": 0.88557
+    },
+    {
+      "start": 8.56,
+      "end": 9.1,
+      "word": " Today's",
+      "probability": 0.98141
+    },
+    {
+      "start": 9.1,
+      "end": 9.3,
+      "word": " card",
+      "probability": 0.6619
+    },
+    {
+      "start": 9.3,
+      "end": 9.78,
+      "word": " saying,",
+      "probability": 0.45642
+    },
+    {
+      "start": 10.12,
+      "end": 10.16,
+      "word": " you",
+      "probability": 0.32842
+    },
+    {
+      "start": 10.16,
+      "end": 10.38,
+      "word": " got",
+      "probability": 0.91949
+    },
+    {
+      "start": 10.38,
+      "end": 10.72,
+      "word": " this",
+      "probability": 0.99571
+    },
+    {
+      "start": 10.72,
+      "end": 11.7,
+      "word": " and",
+      "probability": 0.53086
+    },
+    {
+      "start": 11.7,
+      "end": 11.96,
+      "word": " pretend",
+      "probability": 0.97132
+    },
+    {
+      "start": 11.96,
+      "end": 12.38,
+      "word": " it's",
+      "probability": 0.9867
+    },
+    {
+      "start": 12.38,
+      "end": 12.62,
+      "word": " fine,",
+      "probability": 0.99834
+    },
+    {
+      "start": 13.12,
+      "end": 13.3,
+      "word": " it's",
+      "probability": 0.99136
+    },
+    {
+      "start": 13.3,
+      "end": 13.48,
+      "word": " not.",
+      "probability": 0.9966
+    },
+    {
+      "start": 13.84,
+      "end": 13.94,
+      "word": " in",
+      "probability": 0.98804
+    },
+    {
+      "start": 13.94,
+      "end": 15.16,
+      "word": " 2026,",
+      "probability": 0.91177
+    },
+    {
+      "start": 15.9,
+      "end": 16.06,
+      "word": " it's",
+      "probability": 0.99552
+    },
+    {
+      "start": 16.06,
+      "end": 16.46,
+      "word": " unacceptable.",
+      "probability": 0.99389
+    },
+    {
+      "start": 17.8,
+      "end": 18.06,
+      "word": " OK,",
+      "probability": 0.38554
+    },
+    {
+      "start": 18.2,
+      "end": 18.3,
+      "word": " which",
+      "probability": 0.1768
+    },
+    {
+      "start": 18.3,
+      "end": 18.4,
+      "word": " is",
+      "probability": 0.99549
+    },
+    {
+      "start": 18.4,
+      "end": 18.66,
+      "word": " set",
+      "probability": 0.99491
+    },
+    {
+      "start": 18.66,
+      "end": 19.06,
+      "word": " to",
+      "probability": 0.99768
+    },
+    {
+      "start": 19.06,
+      "end": 19.9,
+      "word": " revolutionize",
+      "probability": 0.82303
+    },
+    {
+      "start": 19.9,
+      "end": 20.48,
+      "word": " the",
+      "probability": 0.96708
+    },
+    {
+      "start": 20.48,
+      "end": 20.68,
+      "word": " greeting",
+      "probability": 0.98648
+    },
+    {
+      "start": 20.68,
+      "end": 21.06,
+      "word": " card",
+      "probability": 0.99759
+    },
+    {
+      "start": 21.06,
+      "end": 21.44,
+      "word": " industry.",
+      "probability": 0.9994
+    },
+    {
+      "start": 22.58,
+      "end": 22.62,
+      "word": " With",
+      "probability": 0.95598
+    },
+    {
+      "start": 22.62,
+      "end": 22.78,
+      "word": " a",
+      "probability": 0.87278
+    },
+    {
+      "start": 22.78,
+      "end": 23.0,
+      "word": " new",
+      "probability": 0.99408
+    },
+    {
+      "start": 23.0,
+      "end": 23.36,
+      "word": " well",
+      "probability": 0.45239
+    },
+    {
+      "start": 23.36,
+      "end": 23.62,
+      "word": "-being",
+      "probability": 0.94071
+    },
+    {
+      "start": 23.62,
+      "end": 24.2,
+      "word": " category,",
+      "probability": 0.99949
+    },
+    {
+      "start": 24.54,
+      "end": 24.72,
+      "word": " our",
+      "probability": 0.93757
+    },
+    {
+      "start": 24.72,
+      "end": 24.94,
+      "word": " cards",
+      "probability": 0.88912
+    },
+    {
+      "start": 24.94,
+      "end": 25.36,
+      "word": " use",
+      "probability": 0.75063
+    },
+    {
+      "start": 25.36,
+      "end": 25.64,
+      "word": " mental",
+      "probability": 0.94069
+    },
+    {
+      "start": 25.64,
+      "end": 26.08,
+      "word": " health",
+      "probability": 0.99837
+    },
+    {
+      "start": 26.08,
+      "end": 26.44,
+      "word": " research",
+      "probability": 0.9914
+    },
+    {
+      "start": 26.44,
+      "end": 26.84,
+      "word": " search,",
+      "probability": 0.04656
+    },
+    {
+      "start": 27.12,
+      "end": 27.5,
+      "word": " written",
+      "probability": 0.97724
+    },
+    {
+      "start": 27.5,
+      "end": 27.8,
+      "word": " by",
+      "probability": 0.99551
+    },
+    {
+      "start": 27.8,
+      "end": 28.28,
+      "word": " sufferers",
+      "probability": 0.91258
+    },
+    {
+      "start": 28.28,
+      "end": 28.5,
+      "word": " like",
+      "probability": 0.9716
+    },
+    {
+      "start": 28.5,
+      "end": 28.76,
+      "word": " me,",
+      "probability": 0.99704
+    },
+    {
+      "start": 29.36,
+      "end": 29.58,
+      "word": " who",
+      "probability": 0.99422
+    },
+    {
+      "start": 29.58,
+      "end": 29.9,
+      "word": " practice",
+      "probability": 0.54142
+    },
+    {
+      "start": 29.9,
+      "end": 30.24,
+      "word": " the",
+      "probability": 0.7757
+    },
+    {
+      "start": 30.24,
+      "end": 30.58,
+      "word": " insights",
+      "probability": 0.73399
+    },
+    {
+      "start": 30.58,
+      "end": 30.98,
+      "word": " and",
+      "probability": 0.92906
+    },
+    {
+      "start": 30.98,
+      "end": 31.32,
+      "word": " don't",
+      "probability": 0.96152
+    },
+    {
+      "start": 31.32,
+      "end": 31.56,
+      "word": " just",
+      "probability": 0.90244
+    },
+    {
+      "start": 31.56,
+      "end": 31.84,
+      "word": " quote",
+      "probability": 0.99841
+    },
+    {
+      "start": 31.84,
+      "end": 32.14,
+      "word": " them.",
+      "probability": 0.99534
+    },
+    {
+      "start": 33.24,
+      "end": 33.7,
+      "word": " Through",
+      "probability": 0.90929
+    },
+    {
+      "start": 33.7,
+      "end": 34.26,
+      "word": " B2B",
+      "probability": 0.83182
+    },
+    {
+      "start": 34.26,
+      "end": 34.56,
+      "word": " and",
+      "probability": 0.65381
+    },
+    {
+      "start": 34.56,
+      "end": 35.72,
+      "word": " B2B",
+      "probability": 0.72741
+    },
+    {
+      "start": 35.72,
+      "end": 36.04,
+      "word": " and",
+      "probability": 0.83197
+    },
+    {
+      "start": 36.04,
+      "end": 36.88,
+      "word": " influencers",
+      "probability": 0.81606
+    },
+    {
+      "start": 36.88,
+      "end": 37.4,
+      "word": " we've",
+      "probability": 0.65442
+    },
+    {
+      "start": 37.4,
+      "end": 37.86,
+      "word": " lived",
+      "probability": 0.99657
+    },
+    {
+      "start": 37.86,
+      "end": 38.5,
+      "word": " experience,",
+      "probability": 0.95268
+    },
+    {
+      "start": 38.8,
+      "end": 39.32,
+      "word": " Okish",
+      "probability": 0.53142
+    },
+    {
+      "start": 39.32,
+      "end": 39.68,
+      "word": " targets",
+      "probability": 0.98796
+    },
+    {
+      "start": 39.68,
+      "end": 40.52,
+      "word": " the",
+      "probability": 0.91809
+    },
+    {
+      "start": 40.52,
+      "end": 40.84,
+      "word": " £5",
+      "probability": 0.87805
+    },
+    {
+      "start": 40.84,
+      "end": 41.1,
+      "word": " million",
+      "probability": 0.29018
+    },
+    {
+      "start": 41.1,
+      "end": 42.06,
+      "word": " greeting",
+      "probability": 0.69849
+    },
+    {
+      "start": 42.06,
+      "end": 42.32,
+      "word": " cards",
+      "probability": 0.20025
+    },
+    {
+      "start": 42.32,
+      "end": 42.78,
+      "word": " gap.",
+      "probability": 0.98669
+    },
+    {
+      "start": 43.88,
+      "end": 44.48,
+      "word": " We",
+      "probability": 0.9873
+    },
+    {
+      "start": 44.48,
+      "end": 44.74,
+      "word": " break",
+      "probability": 0.86373
+    },
+    {
+      "start": 44.74,
+      "end": 45.04,
+      "word": " stigma,",
+      "probability": 0.99006
+    },
+    {
+      "start": 45.9,
+      "end": 46.3,
+      "word": " community,",
+      "probability": 0.99303
+    },
+    {
+      "start": 47.1,
+      "end": 47.22,
+      "word": " make",
+      "probability": 0.97787
+    },
+    {
+      "start": 47.22,
+      "end": 48.02,
+      "word": " support",
+      "probability": 0.88369
+    },
+    {
+      "start": 48.02,
+      "end": 48.9,
+      "word": " tangible",
+      "probability": 0.51075
+    },
+    {
+      "start": 48.9,
+      "end": 49.48,
+      "word": " one",
+      "probability": 0.7605
+    },
+    {
+      "start": 49.48,
+      "end": 49.78,
+      "word": " card",
+      "probability": 0.94639
+    },
+    {
+      "start": 49.78,
+      "end": 49.94,
+      "word": " at",
+      "probability": 0.9827
+    },
+    {
+      "start": 49.94,
+      "end": 50.12,
+      "word": " a",
+      "probability": 0.8638
+    },
+    {
+      "start": 50.12,
+      "end": 50.4,
+      "word": " time,",
+      "probability": 0.99922
+    },
+    {
+      "start": 50.84,
+      "end": 51.14,
+      "word": " invest",
+      "probability": 0.8503
+    },
+    {
+      "start": 51.14,
+      "end": 51.4,
+      "word": " in",
+      "probability": 0.99575
+    },
+    {
+      "start": 51.4,
+      "end": 52.04,
+      "word": " Okish",
+      "probability": 0.97891
+    },
+    {
+      "start": 52.04,
+      "end": 52.24,
+      "word": " and",
+      "probability": 0.90369
+    },
+    {
+      "start": 52.24,
+      "end": 52.48,
+      "word": " change",
+      "probability": 0.99094
+    },
+    {
+      "start": 52.48,
+      "end": 53.04,
+      "word": " how",
+      "probability": 0.99277
+    },
+    {
+      "start": 53.04,
+      "end": 53.2,
+      "word": " we",
+      "probability": 0.99563
+    },
+    {
+      "start": 53.2,
+      "end": 53.52,
+      "word": " care",
+      "probability": 0.97844
+    },
+    {
+      "start": 53.52,
+      "end": 53.84,
+      "word": " for",
+      "probability": 0.99263
+    },
+    {
+      "start": 53.84,
+      "end": 54.02,
+      "word": " each",
+      "probability": 0.99865
+    },
+    {
+      "start": 54.02,
+      "end": 54.2,
+      "word": " other",
+      "probability": 0.99642
+    },
+    {
+      "start": 54.2,
+      "end": 55.08,
+      "word": " because",
+      "probability": 0.58365
+    },
+    {
+      "start": 55.08,
+      "end": 55.38,
+      "word": " real",
+      "probability": 0.96696
+    },
+    {
+      "start": 55.38,
+      "end": 55.72,
+      "word": " mental",
+      "probability": 0.95213
+    },
+    {
+      "start": 55.72,
+      "end": 55.88,
+      "word": " to",
+      "probability": 0.38928
+    },
+    {
+      "start": 55.88,
+      "end": 56.12,
+      "word": " health.",
+      "probability": 0.5859
+    },
+    {
+      "start": 57.34,
+      "end": 57.92,
+      "word": " Support",
+      "probability": 0.9371
+    },
+    {
+      "start": 57.92,
+      "end": 58.26,
+      "word": " now",
+      "probability": 0.80272
+    },
+    {
+      "start": 58.26,
+      "end": 58.56,
+      "word": " come",
+      "probability": 0.5498
+    },
+    {
+      "start": 58.56,
+      "end": 58.98,
+      "word": " arise",
+      "probability": 0.35046
+    },
+    {
+      "start": 58.98,
+      "end": 59.26,
+      "word": " in",
+      "probability": 0.82075
+    },
+    {
+      "start": 59.26,
+      "end": 59.32,
+      "word": " the",
+      "probability": 0.99064
+    },
+    {
+      "start": 59.32,
+      "end": 59.56,
+      "word": " post.",
+      "probability": 0.95746
+    },
+    {
+      "start": 60.14,
+      "end": 60.22,
+      "word": " Thank",
+      "probability": 0.98878
+    },
+    {
+      "start": 60.22,
+      "end": 60.46,
+      "word": " you.",
+      "probability": 0.98536
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.26,
+      "text": " In the UK, one in four of us faced mental ill health every day."
+    },
+    {
+      "start": 6.02,
+      "end": 7.62,
+      "text": " I know I was the one in that four."
+    },
+    {
+      "start": 8.56,
+      "end": 13.48,
+      "text": " Today's card saying, you got this and pretend it's fine, it's not."
+    },
+    {
+      "start": 13.84,
+      "end": 16.46,
+      "text": " And in 2026, it's unacceptable."
+    },
+    {
+      "start": 17.8,
+      "end": 21.44,
+      "text": " OK, which is set to revolutionize the greeting card industry."
+    },
+    {
+      "start": 22.58,
+      "end": 26.44,
+      "text": " With a new well-being category, our cards use mental health research"
+    },
+    {
+      "start": 26.44,
+      "end": 31.84,
+      "text": " search, written by sufferers like me, who practice the insights and don't just quote"
+    },
+    {
+      "start": 31.84,
+      "end": 40.84,
+      "text": " them. Through B2B and B2B and influencers we've lived experience, Okish targets the £5"
+    },
+    {
+      "start": 40.84,
+      "end": 49.48,
+      "text": " million greeting cards gap. We break stigma, build community, make support tangible one"
+    },
+    {
+      "start": 49.48,
+      "end": 55.72,
+      "text": " card at a time, invest in Okish and change how we care for each other because real mental"
+    },
+    {
+      "start": 55.72,
+      "end": 60.46,
+      "text": " to health. Support now come arise in the post. Thank you."
+    }
+  ],
+  "created_at": "2026-12-07T13:29:37.164294+08:00"
+}

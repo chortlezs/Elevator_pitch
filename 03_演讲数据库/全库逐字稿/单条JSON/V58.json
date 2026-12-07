@@ -1,0 +1,74 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=YKHg1wOsZx0",
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.48,
+      "end": 9.76,
+      "text": "Why are Americans spending over 46 billion dollars\non fitness? Let's face it, we all want the"
+    },
+    {
+      "start": 9.76,
+      "end": 15.039,
+      "text": "quickest, easiest way to stay healthy and\nto look good. Currently lifting straps can"
+    },
+    {
+      "start": 15.039,
+      "end": 18.89,
+      "text": "be used to improve the user's grip on the\nbar which can be necessary for certain weights"
+    },
+    {
+      "start": 18.89,
+      "end": 24.609,
+      "text": "and lifts. The problem is that they just take\ntoo long to use and the application is difficult."
+    },
+    {
+      "start": 24.609,
+      "end": 30.15,
+      "text": "We solve this problem. Slap Wraps is an innovative,\npatent pending product that enables the user"
+    },
+    {
+      "start": 30.15,
+      "end": 35.8,
+      "text": "to obtain their grip instantaneously through\nits key auto-wrapping abilities. This proprietary"
+    },
+    {
+      "start": 35.8,
+      "end": 40.23,
+      "text": "feature has been so well received that we sold\nout of our initial stock and cannot keep up"
+    },
+    {
+      "start": 40.23,
+      "end": 45.02,
+      "text": "with demand. Slap wraps will also be sold\nthrough retail locations such as Dick's Sporting"
+    },
+    {
+      "start": 45.02,
+      "end": 50.59,
+      "text": "Goods, internet venues, fitness events, and\nits own website. We are seeking $60,000 for"
+    },
+    {
+      "start": 50.59,
+      "end": 56.019,
+      "text": "the means of mass production and the investor\ncan expect a 20% stake in the company. So"
+    },
+    {
+      "start": 56.019,
+      "end": 61.899,
+      "text": "who's ready to get a grip on getting rich?\nSlap Wraps, an instant equal grip. Thank you."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=YKHg1wOsZx0",
+  "caption_type": "人工字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:55.014617+08:00",
+  "source_page": "https://www.youtube.com/watch?v=YKHg1wOsZx0",
+  "video_metadata": {
+    "title": "2015 Elevator Pitch Winner, University of Dayton Business Plan Competition",
+    "author": "University of Dayton",
+    "lengthSeconds": "63",
+    "videoId": "YKHg1wOsZx0"
+  }
+}

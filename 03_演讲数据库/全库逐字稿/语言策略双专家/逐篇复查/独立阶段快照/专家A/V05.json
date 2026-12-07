@@ -1,0 +1,87 @@
+{
+  "id": "V05",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "You might think that disposing this coffee cup might be an easy thing to do.",
+      "occurrence": 0,
+      "reason": "预判听众对丢弃咖啡杯的理解。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "once you're done",
+      "occurrence": 0,
+      "reason": "you将听众纳入咖啡杯情境。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "why only 30% of it is disposed of correctly?",
+      "occurrence": 0,
+      "reason": "以提问凸显垃圾分类落差。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you can imagine when 292 million tons of waste is generated in this country every year",
+      "occurrence": 0,
+      "reason": "you将听众纳入推想。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "you can imagine when 292 million tons of waste is generated in this country every year",
+      "occurrence": 0,
+      "reason": "引导听众推想大规模分类问题。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "various locations such as universities, businesses, and schools.",
+      "occurrence": 0,
+      "reason": "以校园企业说明使用地点。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "several stakeholders such as the ex director of YOLO waste management facility and other waste management facilities",
+      "occurrence": 0,
+      "reason": "以废物处理设施人员说明访谈利益相关者。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "commercialized spaces such as malls.",
+      "occurrence": 0,
+      "reason": "以商场说明商业空间。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "So let's give a demonstration of how this product works.",
+      "occurrence": 0,
+      "reason": "let us也可能仅指台前演示团队，是否对当前听众共同观看的引导待核。",
+      "uncertain": true
+    }
+  ],
+  "notes": "Just dump it...属于对错误想法的演绎，非当前倡导；结尾盖/杯分类与开头矛盾，保留原字幕。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "补记演示过渡指令候选，不确定听众所指。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

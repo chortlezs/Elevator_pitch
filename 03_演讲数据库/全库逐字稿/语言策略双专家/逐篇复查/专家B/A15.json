@@ -1,0 +1,85 @@
+{
+  "id": "A15",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "This is a mathematical knot — a tangled loop that lives in 3-dimensional space.",
+      "occurrence": 0,
+      "reason": "解释数学结的含义。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "invariants, which are properties that stay the same no matter how the knot looks.",
+      "occurrence": 0,
+      "reason": "解释不变量。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "Invariants can be in various forms such as a number, equations and pictures.",
+      "occurrence": 0,
+      "reason": "列举不变量的表现形式。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "Knot floer homology is a machine — it takes as input a Heegaard diagram",
+      "occurrence": 0,
+      "reason": "以输入输出机器解释同调工具。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "a Heegaard diagram —a special picture of the knot",
+      "occurrence": 0,
+      "reason": "解释Heegaard图。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "This is the invariant — a multilayered, algebraic structure.",
+      "occurrence": 0,
+      "reason": "以多层代数结构解释所指不变量。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "persistence — a kind of scanner that extracts only essential patterns.",
+      "occurrence": 0,
+      "reason": "以扫描器解释提取关键模式的方法。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "My laces may look knotted, but they can still be easily undone. But, if I fuse the ends to form a closed loop, now it can’t be untied without cutting.",
+      "occurrence": 0,
+      "reason": "鞋带闭环演示为后续数学结概念提供具体实例。",
+      "uncertain": true
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "增补举例：鞋带闭环演示为后续数学结概念提供具体实例。"
+    ],
+    "review_note": "重读全文；数学工具定义与机器/扫描器类比成立，前段鞋带实例可提供一般数学结的具体演示。"
+  },
+  "cross_review": {
+    "note": "重读全文；数学工具定义与机器/扫描器类比成立，前段鞋带实例可提供一般数学结的具体演示。 交叉查看A本稿全部意见后，按原文调整了1项范围/功能/不确定说明。 当前保留举例、定义、类比；1处仍待确认。",
+    "changes": [
+      "同标签完整分句范围统一：定义"
+    ]
+  }
+}

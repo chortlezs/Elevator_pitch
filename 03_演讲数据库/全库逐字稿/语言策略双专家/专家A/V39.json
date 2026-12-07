@@ -1,0 +1,32 @@
+{
+  "id": "V39",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you can click pictures of anything which is around you",
+      "occurrence": 0,
+      "reason": "you将听众纳入使用过程。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "it will tell you what the thing is, how you can make that thing from scratch.",
+      "occurrence": 0,
+      "reason": "you将学习利益指向听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "if this thing is not working, how you can fix it.",
+      "occurrence": 0,
+      "reason": "you让听众代入修理任务。",
+      "uncertain": false
+    }
+  ],
+  "notes": "I was like why...为过去自问叙事，非当前面向听众发问；完整个人故事是项目动机。"
+}

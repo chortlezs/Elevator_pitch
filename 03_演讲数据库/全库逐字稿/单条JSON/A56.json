@@ -1,0 +1,264 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=1MOuVllTlc0",
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.64,
+      "end": 9.12,
+      "text": "magnets they are complicated but vital"
+    },
+    {
+      "start": 6.96,
+      "end": 11.28,
+      "text": "part of physics and the modern world"
+    },
+    {
+      "start": 9.12,
+      "end": 13.599,
+      "text": "we use magnets for nearly all stable"
+    },
+    {
+      "start": 11.28,
+      "end": 15.679,
+      "text": "computer storage so understanding how"
+    },
+    {
+      "start": 13.599,
+      "end": 17.199,
+      "text": "they work is critical"
+    },
+    {
+      "start": 15.679,
+      "end": 19.199,
+      "text": "not all materials behave the same"
+    },
+    {
+      "start": 17.199,
+      "end": 21.359,
+      "text": "magnetically and this is because of"
+    },
+    {
+      "start": 19.199,
+      "end": 22.96,
+      "text": "certain values intrinsic to them"
+    },
+    {
+      "start": 21.359,
+      "end": 25.039,
+      "text": "materials have all sorts of values that"
+    },
+    {
+      "start": 22.96,
+      "end": 27.279,
+      "text": "determine how they behave physically for"
+    },
+    {
+      "start": 25.039,
+      "end": 29.039,
+      "text": "example density if the density of a"
+    },
+    {
+      "start": 27.279,
+      "end": 31.76,
+      "text": "material is greater than that of water"
+    },
+    {
+      "start": 29.039,
+      "end": 33.04,
+      "text": "it will sink in the same way materials"
+    },
+    {
+      "start": 31.76,
+      "end": 35.12,
+      "text": "have values that determine how they"
+    },
+    {
+      "start": 33.04,
+      "end": 37.12,
+      "text": "behave magnetically"
+    },
+    {
+      "start": 35.12,
+      "end": 38.96,
+      "text": "as you might guess scientists really"
+    },
+    {
+      "start": 37.12,
+      "end": 40.559,
+      "text": "want to know those magnetic values for"
+    },
+    {
+      "start": 38.96,
+      "end": 42.48,
+      "text": "all kinds of materials"
+    },
+    {
+      "start": 40.559,
+      "end": 45.12,
+      "text": "but right now it's very hard to"
+    },
+    {
+      "start": 42.48,
+      "end": 47.84,
+      "text": "accurately determine them however it is"
+    },
+    {
+      "start": 45.12,
+      "end": 50.879,
+      "text": "relatively easy to simulate a material"
+    },
+    {
+      "start": 47.84,
+      "end": 52.719,
+      "text": "if we randomly generate magnetic values"
+    },
+    {
+      "start": 50.879,
+      "end": 54.32,
+      "text": "for it"
+    },
+    {
+      "start": 52.719,
+      "end": 55.92,
+      "text": "because no two materials with different"
+    },
+    {
+      "start": 54.32,
+      "end": 58.32,
+      "text": "magnetic values should behave"
+    },
+    {
+      "start": 55.92,
+      "end": 60.8,
+      "text": "identically in theory the behavior of a"
+    },
+    {
+      "start": 58.32,
+      "end": 62.8,
+      "text": "material is uniquely dependent on and"
+    },
+    {
+      "start": 60.8,
+      "end": 64.32,
+      "text": "contains information about its magnetic"
+    },
+    {
+      "start": 62.8,
+      "end": 66.799,
+      "text": "values"
+    },
+    {
+      "start": 64.32,
+      "end": 69.28,
+      "text": "the way we can observe a material's"
+    },
+    {
+      "start": 66.799,
+      "end": 72.0,
+      "text": "behavior reproducibly is by putting it"
+    },
+    {
+      "start": 69.28,
+      "end": 73.92,
+      "text": "in the field of a giant magnet"
+    },
+    {
+      "start": 72.0,
+      "end": 76.479,
+      "text": "as we change the strength of that"
+    },
+    {
+      "start": 73.92,
+      "end": 78.799,
+      "text": "magnetic field it's in we can track how"
+    },
+    {
+      "start": 76.479,
+      "end": 82.24,
+      "text": "the material behaves"
+    },
+    {
+      "start": 78.799,
+      "end": 83.92,
+      "text": "and get a fingerprint of the material"
+    },
+    {
+      "start": 82.24,
+      "end": 86.32,
+      "text": "we're hopeful that if we simulate"
+    },
+    {
+      "start": 83.92,
+      "end": 88.799,
+      "text": "thousands of materials we can feed the"
+    },
+    {
+      "start": 86.32,
+      "end": 90.88,
+      "text": "randomly generated values"
+    },
+    {
+      "start": 88.799,
+      "end": 93.119,
+      "text": "and the fingerprint image"
+    },
+    {
+      "start": 90.88,
+      "end": 95.04,
+      "text": "of each material into a computer and use"
+    },
+    {
+      "start": 93.119,
+      "end": 97.28,
+      "text": "artificial intelligence to train it to"
+    },
+    {
+      "start": 95.04,
+      "end": 99.119,
+      "text": "predict the values of the material just"
+    },
+    {
+      "start": 97.28,
+      "end": 101.119,
+      "text": "from the fingerprint image even if it's"
+    },
+    {
+      "start": 99.119,
+      "end": 103.439,
+      "text": "never seen it before"
+    },
+    {
+      "start": 101.119,
+      "end": 104.96,
+      "text": "if training the ai goes well more"
+    },
+    {
+      "start": 103.439,
+      "end": 107.439,
+      "text": "research can be done to improve the"
+    },
+    {
+      "start": 104.96,
+      "end": 110.079,
+      "text": "accuracy of the computer's prediction"
+    },
+    {
+      "start": 107.439,
+      "end": 110.079,
+      "text": "thank you"
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=1MOuVllTlc0",
+  "caption_type": "自动字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:28.341916+08:00",
+  "source_page": "https://www.youtube.com/watch?v=1MOuVllTlc0",
+  "video_metadata": {
+    "title": "Two-minute REU: Bradley Fugetta (2021)",
+    "author": "Physics [Organization]",
+    "lengthSeconds": "108",
+    "videoId": "1MOuVllTlc0"
+  }
+}

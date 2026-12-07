@@ -1,0 +1,1255 @@
+{
+  "video_id": "V59",
+  "audio_sha256": "48d8ed9eb8823278b01d108d3ae6472da3b1c4926d9fa4b4b07246ad104b1663",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 2.86,
+      "end": 3.34,
+      "word": " As",
+      "probability": 0.70282
+    },
+    {
+      "start": 3.34,
+      "end": 3.44,
+      "word": " an",
+      "probability": 0.99019
+    },
+    {
+      "start": 3.44,
+      "end": 3.68,
+      "word": " incoming",
+      "probability": 0.92665
+    },
+    {
+      "start": 3.68,
+      "end": 4.04,
+      "word": " college",
+      "probability": 0.97509
+    },
+    {
+      "start": 4.04,
+      "end": 4.44,
+      "word": " student,",
+      "probability": 0.99757
+    },
+    {
+      "start": 4.66,
+      "end": 4.98,
+      "word": " wouldn't",
+      "probability": 0.9869
+    },
+    {
+      "start": 4.98,
+      "end": 5.06,
+      "word": " it",
+      "probability": 0.99575
+    },
+    {
+      "start": 5.06,
+      "end": 5.18,
+      "word": " be",
+      "probability": 0.99264
+    },
+    {
+      "start": 5.18,
+      "end": 5.32,
+      "word": " nice",
+      "probability": 0.99712
+    },
+    {
+      "start": 5.32,
+      "end": 5.46,
+      "word": " to",
+      "probability": 0.99103
+    },
+    {
+      "start": 5.46,
+      "end": 5.6,
+      "word": " know",
+      "probability": 0.99855
+    },
+    {
+      "start": 5.6,
+      "end": 5.82,
+      "word": " exactly",
+      "probability": 0.95844
+    },
+    {
+      "start": 5.82,
+      "end": 6.28,
+      "word": " what",
+      "probability": 0.99501
+    },
+    {
+      "start": 6.28,
+      "end": 6.38,
+      "word": " you",
+      "probability": 0.99623
+    },
+    {
+      "start": 6.38,
+      "end": 6.5,
+      "word": " want",
+      "probability": 0.93472
+    },
+    {
+      "start": 6.5,
+      "end": 6.6,
+      "word": " to",
+      "probability": 0.9954
+    },
+    {
+      "start": 6.6,
+      "end": 6.7,
+      "word": " do",
+      "probability": 0.98273
+    },
+    {
+      "start": 6.7,
+      "end": 6.82,
+      "word": " with",
+      "probability": 0.99126
+    },
+    {
+      "start": 6.82,
+      "end": 6.94,
+      "word": " your",
+      "probability": 0.99329
+    },
+    {
+      "start": 6.94,
+      "end": 7.1,
+      "word": " life?",
+      "probability": 0.99652
+    },
+    {
+      "start": 7.56,
+      "end": 7.68,
+      "word": " This",
+      "probability": 0.98401
+    },
+    {
+      "start": 7.68,
+      "end": 7.88,
+      "word": " isn't",
+      "probability": 0.99767
+    },
+    {
+      "start": 7.88,
+      "end": 7.96,
+      "word": " the",
+      "probability": 0.99511
+    },
+    {
+      "start": 7.96,
+      "end": 8.12,
+      "word": " case",
+      "probability": 0.99875
+    },
+    {
+      "start": 8.12,
+      "end": 8.3,
+      "word": " for",
+      "probability": 0.99394
+    },
+    {
+      "start": 8.3,
+      "end": 8.48,
+      "word": " many,",
+      "probability": 0.99826
+    },
+    {
+      "start": 8.66,
+      "end": 8.7,
+      "word": " as",
+      "probability": 0.99468
+    },
+    {
+      "start": 8.7,
+      "end": 9.0,
+      "word": " 80",
+      "probability": 0.9682
+    },
+    {
+      "start": 9.0,
+      "end": 9.3,
+      "word": "%",
+      "probability": 0.82377
+    },
+    {
+      "start": 9.3,
+      "end": 9.44,
+      "word": " of",
+      "probability": 0.99264
+    },
+    {
+      "start": 9.44,
+      "end": 9.58,
+      "word": " college",
+      "probability": 0.97493
+    },
+    {
+      "start": 9.58,
+      "end": 10.0,
+      "word": " students",
+      "probability": 0.99686
+    },
+    {
+      "start": 10.0,
+      "end": 10.14,
+      "word": " end",
+      "probability": 0.9633
+    },
+    {
+      "start": 10.14,
+      "end": 10.26,
+      "word": " up",
+      "probability": 0.99324
+    },
+    {
+      "start": 10.26,
+      "end": 10.48,
+      "word": " changing",
+      "probability": 0.99668
+    },
+    {
+      "start": 10.48,
+      "end": 10.74,
+      "word": " their",
+      "probability": 0.99262
+    },
+    {
+      "start": 10.74,
+      "end": 10.92,
+      "word": " major",
+      "probability": 0.98362
+    },
+    {
+      "start": 10.92,
+      "end": 11.16,
+      "word": " at",
+      "probability": 0.9805
+    },
+    {
+      "start": 11.16,
+      "end": 11.3,
+      "word": " least",
+      "probability": 0.99793
+    },
+    {
+      "start": 11.3,
+      "end": 11.6,
+      "word": " once.",
+      "probability": 0.99871
+    },
+    {
+      "start": 12.38,
+      "end": 12.4,
+      "word": " In",
+      "probability": 0.99628
+    },
+    {
+      "start": 12.4,
+      "end": 12.64,
+      "word": " addition,",
+      "probability": 0.99938
+    },
+    {
+      "start": 13.16,
+      "end": 13.22,
+      "word": " the",
+      "probability": 0.98547
+    },
+    {
+      "start": 13.22,
+      "end": 13.44,
+      "word": " Department",
+      "probability": 0.93844
+    },
+    {
+      "start": 13.44,
+      "end": 13.66,
+      "word": " of",
+      "probability": 0.99577
+    },
+    {
+      "start": 13.66,
+      "end": 13.94,
+      "word": " Education",
+      "probability": 0.99387
+    },
+    {
+      "start": 13.94,
+      "end": 14.5,
+      "word": " claims",
+      "probability": 0.99796
+    },
+    {
+      "start": 14.5,
+      "end": 14.62,
+      "word": " that",
+      "probability": 0.95893
+    },
+    {
+      "start": 14.62,
+      "end": 14.8,
+      "word": " only",
+      "probability": 0.98446
+    },
+    {
+      "start": 14.8,
+      "end": 15.16,
+      "word": " 40",
+      "probability": 0.99423
+    },
+    {
+      "start": 15.16,
+      "end": 15.48,
+      "word": "%",
+      "probability": 0.96618
+    },
+    {
+      "start": 15.48,
+      "end": 15.6,
+      "word": " of",
+      "probability": 0.99356
+    },
+    {
+      "start": 15.6,
+      "end": 15.88,
+      "word": " students",
+      "probability": 0.99469
+    },
+    {
+      "start": 15.88,
+      "end": 16.12,
+      "word": " graduate",
+      "probability": 0.99525
+    },
+    {
+      "start": 16.12,
+      "end": 16.54,
+      "word": " within",
+      "probability": 0.98789
+    },
+    {
+      "start": 16.54,
+      "end": 16.82,
+      "word": " four",
+      "probability": 0.76309
+    },
+    {
+      "start": 16.82,
+      "end": 17.06,
+      "word": " years,",
+      "probability": 0.9985
+    },
+    {
+      "start": 17.36,
+      "end": 17.52,
+      "word": " and",
+      "probability": 0.99826
+    },
+    {
+      "start": 17.52,
+      "end": 17.64,
+      "word": " on",
+      "probability": 0.96471
+    },
+    {
+      "start": 17.64,
+      "end": 17.98,
+      "word": " average,",
+      "probability": 0.99844
+    },
+    {
+      "start": 18.22,
+      "end": 18.26,
+      "word": " it",
+      "probability": 0.99594
+    },
+    {
+      "start": 18.26,
+      "end": 18.4,
+      "word": " costs",
+      "probability": 0.93418
+    },
+    {
+      "start": 18.4,
+      "end": 18.8,
+      "word": " $23",
+      "probability": 0.9139
+    },
+    {
+      "start": 18.8,
+      "end": 19.48,
+      "word": ",000",
+      "probability": 0.99364
+    },
+    {
+      "start": 19.48,
+      "end": 20.26,
+      "word": " for",
+      "probability": 0.97022
+    },
+    {
+      "start": 20.26,
+      "end": 20.34,
+      "word": " an",
+      "probability": 0.99206
+    },
+    {
+      "start": 20.34,
+      "end": 20.52,
+      "word": " extra",
+      "probability": 0.99872
+    },
+    {
+      "start": 20.52,
+      "end": 20.88,
+      "word": " year",
+      "probability": 0.99799
+    },
+    {
+      "start": 20.88,
+      "end": 21.06,
+      "word": " of",
+      "probability": 0.99827
+    },
+    {
+      "start": 21.06,
+      "end": 21.42,
+      "word": " education.",
+      "probability": 0.99455
+    },
+    {
+      "start": 22.26,
+      "end": 22.42,
+      "word": " Our",
+      "probability": 0.99775
+    },
+    {
+      "start": 22.42,
+      "end": 22.64,
+      "word": " online",
+      "probability": 0.9912
+    },
+    {
+      "start": 22.64,
+      "end": 23.14,
+      "word": " platform,",
+      "probability": 0.9969
+    },
+    {
+      "start": 23.28,
+      "end": 23.48,
+      "word": " Career",
+      "probability": 0.64255
+    },
+    {
+      "start": 23.48,
+      "end": 23.76,
+      "word": " Lead,",
+      "probability": 0.37381
+    },
+    {
+      "start": 24.12,
+      "end": 24.28,
+      "word": " helps",
+      "probability": 0.95861
+    },
+    {
+      "start": 24.28,
+      "end": 24.58,
+      "word": " students",
+      "probability": 0.99722
+    },
+    {
+      "start": 24.58,
+      "end": 24.9,
+      "word": " determine",
+      "probability": 0.97201
+    },
+    {
+      "start": 24.9,
+      "end": 25.18,
+      "word": " their",
+      "probability": 0.99886
+    },
+    {
+      "start": 25.18,
+      "end": 25.42,
+      "word": " career",
+      "probability": 0.99571
+    },
+    {
+      "start": 25.42,
+      "end": 25.7,
+      "word": " path",
+      "probability": 0.99478
+    },
+    {
+      "start": 25.7,
+      "end": 25.98,
+      "word": " before",
+      "probability": 0.99016
+    },
+    {
+      "start": 25.98,
+      "end": 26.6,
+      "word": " entering",
+      "probability": 0.99875
+    },
+    {
+      "start": 26.6,
+      "end": 26.84,
+      "word": " college.",
+      "probability": 0.99686
+    },
+    {
+      "start": 27.52,
+      "end": 27.64,
+      "word": " Unique",
+      "probability": 0.96898
+    },
+    {
+      "start": 27.64,
+      "end": 28.16,
+      "word": " University",
+      "probability": 0.675
+    },
+    {
+      "start": 28.16,
+      "end": 28.58,
+      "word": " and",
+      "probability": 0.86203
+    },
+    {
+      "start": 28.58,
+      "end": 28.84,
+      "word": " employer",
+      "probability": 0.2622
+    },
+    {
+      "start": 28.84,
+      "end": 29.26,
+      "word": "-submitted",
+      "probability": 0.83681
+    },
+    {
+      "start": 29.26,
+      "end": 29.62,
+      "word": " videos",
+      "probability": 0.99615
+    },
+    {
+      "start": 29.62,
+      "end": 30.2,
+      "word": " detail",
+      "probability": 0.96614
+    },
+    {
+      "start": 30.2,
+      "end": 30.58,
+      "word": " each",
+      "probability": 0.99857
+    },
+    {
+      "start": 30.58,
+      "end": 30.86,
+      "word": " major's",
+      "probability": 0.99416
+    },
+    {
+      "start": 30.86,
+      "end": 31.3,
+      "word": " potential",
+      "probability": 0.99198
+    },
+    {
+      "start": 31.3,
+      "end": 31.68,
+      "word": " career",
+      "probability": 0.99616
+    },
+    {
+      "start": 31.68,
+      "end": 32.02,
+      "word": " path",
+      "probability": 0.99758
+    },
+    {
+      "start": 32.02,
+      "end": 32.34,
+      "word": " based",
+      "probability": 0.71878
+    },
+    {
+      "start": 32.34,
+      "end": 32.52,
+      "word": " on",
+      "probability": 0.99791
+    },
+    {
+      "start": 32.52,
+      "end": 33.12,
+      "word": " classwork,",
+      "probability": 0.79613
+    },
+    {
+      "start": 33.42,
+      "end": 34.18,
+      "word": " extracurricular",
+      "probability": 0.99009
+    },
+    {
+      "start": 34.18,
+      "end": 34.6,
+      "word": " activities,",
+      "probability": 0.99885
+    },
+    {
+      "start": 34.96,
+      "end": 35.12,
+      "word": " and",
+      "probability": 0.9989
+    },
+    {
+      "start": 35.12,
+      "end": 35.44,
+      "word": " employers",
+      "probability": 0.98941
+    },
+    {
+      "start": 35.44,
+      "end": 35.66,
+      "word": " that",
+      "probability": 0.99714
+    },
+    {
+      "start": 35.66,
+      "end": 35.88,
+      "word": " recruit",
+      "probability": 0.99747
+    },
+    {
+      "start": 35.88,
+      "end": 36.24,
+      "word": " within",
+      "probability": 0.99692
+    },
+    {
+      "start": 36.24,
+      "end": 36.46,
+      "word": " each",
+      "probability": 0.99947
+    },
+    {
+      "start": 36.46,
+      "end": 36.74,
+      "word": " major.",
+      "probability": 0.99769
+    },
+    {
+      "start": 37.3,
+      "end": 37.68,
+      "word": " University",
+      "probability": 0.98428
+    },
+    {
+      "start": 37.68,
+      "end": 38.42,
+      "word": " catalogs",
+      "probability": 0.92661
+    },
+    {
+      "start": 38.42,
+      "end": 38.52,
+      "word": " can",
+      "probability": 0.99849
+    },
+    {
+      "start": 38.52,
+      "end": 38.7,
+      "word": " provide",
+      "probability": 0.99942
+    },
+    {
+      "start": 38.7,
+      "end": 38.86,
+      "word": " this",
+      "probability": 0.99558
+    },
+    {
+      "start": 38.86,
+      "end": 39.1,
+      "word": " information,",
+      "probability": 0.99921
+    },
+    {
+      "start": 39.28,
+      "end": 39.58,
+      "word": " but",
+      "probability": 0.99883
+    },
+    {
+      "start": 39.58,
+      "end": 39.68,
+      "word": " it's",
+      "probability": 0.9804
+    },
+    {
+      "start": 39.68,
+      "end": 39.96,
+      "word": " often",
+      "probability": 0.99916
+    },
+    {
+      "start": 39.96,
+      "end": 40.24,
+      "word": " vague",
+      "probability": 0.99946
+    },
+    {
+      "start": 40.24,
+      "end": 40.54,
+      "word": " and",
+      "probability": 0.9911
+    },
+    {
+      "start": 40.54,
+      "end": 40.72,
+      "word": " unclear",
+      "probability": 0.99786
+    },
+    {
+      "start": 40.72,
+      "end": 41.1,
+      "word": " for",
+      "probability": 0.99893
+    },
+    {
+      "start": 41.1,
+      "end": 41.46,
+      "word": " students.",
+      "probability": 0.99878
+    },
+    {
+      "start": 42.08,
+      "end": 42.18,
+      "word": " We",
+      "probability": 0.99661
+    },
+    {
+      "start": 42.18,
+      "end": 42.24,
+      "word": " will",
+      "probability": 0.93355
+    },
+    {
+      "start": 42.24,
+      "end": 42.42,
+      "word": " target",
+      "probability": 0.99906
+    },
+    {
+      "start": 42.42,
+      "end": 42.8,
+      "word": " income",
+      "probability": 0.71743
+    },
+    {
+      "start": 42.8,
+      "end": 43.08,
+      "word": " U",
+      "probability": 0.21582
+    },
+    {
+      "start": 43.08,
+      "end": 43.22,
+      "word": ".S.",
+      "probability": 0.99437
+    },
+    {
+      "start": 43.22,
+      "end": 43.5,
+      "word": " college",
+      "probability": 0.97052
+    },
+    {
+      "start": 43.5,
+      "end": 43.78,
+      "word": " students",
+      "probability": 0.9961
+    },
+    {
+      "start": 43.78,
+      "end": 44.02,
+      "word": " and",
+      "probability": 0.98294
+    },
+    {
+      "start": 44.02,
+      "end": 44.12,
+      "word": " their",
+      "probability": 0.99875
+    },
+    {
+      "start": 44.12,
+      "end": 44.38,
+      "word": " parents,",
+      "probability": 0.99887
+    },
+    {
+      "start": 44.38,
+      "end": 44.66,
+      "word": " and",
+      "probability": 0.99878
+    },
+    {
+      "start": 44.66,
+      "end": 44.76,
+      "word": " we",
+      "probability": 0.98868
+    },
+    {
+      "start": 44.76,
+      "end": 44.82,
+      "word": " will",
+      "probability": 0.99434
+    },
+    {
+      "start": 44.82,
+      "end": 45.0,
+      "word": " charge",
+      "probability": 0.99818
+    },
+    {
+      "start": 45.0,
+      "end": 45.12,
+      "word": " a",
+      "probability": 0.99812
+    },
+    {
+      "start": 45.12,
+      "end": 45.3,
+      "word": " monthly",
+      "probability": 0.99927
+    },
+    {
+      "start": 45.3,
+      "end": 45.84,
+      "word": " subscription",
+      "probability": 0.99874
+    },
+    {
+      "start": 45.84,
+      "end": 46.24,
+      "word": " fee",
+      "probability": 0.99954
+    },
+    {
+      "start": 46.24,
+      "end": 46.48,
+      "word": " for",
+      "probability": 0.99841
+    },
+    {
+      "start": 46.48,
+      "end": 46.62,
+      "word": " our",
+      "probability": 0.99947
+    },
+    {
+      "start": 46.62,
+      "end": 46.96,
+      "word": " service.",
+      "probability": 0.99745
+    },
+    {
+      "start": 47.5,
+      "end": 47.6,
+      "word": " We're",
+      "probability": 0.98405
+    },
+    {
+      "start": 47.6,
+      "end": 47.76,
+      "word": " seeking",
+      "probability": 0.94972
+    },
+    {
+      "start": 47.76,
+      "end": 48.42,
+      "word": " 100k",
+      "probability": 0.65166
+    },
+    {
+      "start": 48.42,
+      "end": 48.74,
+      "word": " for",
+      "probability": 0.98845
+    },
+    {
+      "start": 48.74,
+      "end": 49.06,
+      "word": " marketing",
+      "probability": 0.98949
+    },
+    {
+      "start": 49.06,
+      "end": 49.32,
+      "word": " and",
+      "probability": 0.97267
+    },
+    {
+      "start": 49.32,
+      "end": 49.66,
+      "word": " programming",
+      "probability": 0.99078
+    },
+    {
+      "start": 49.66,
+      "end": 50.0,
+      "word": " and",
+      "probability": 0.27575
+    },
+    {
+      "start": 50.0,
+      "end": 50.16,
+      "word": " exchange",
+      "probability": 0.99498
+    },
+    {
+      "start": 50.16,
+      "end": 50.38,
+      "word": " for",
+      "probability": 0.99654
+    },
+    {
+      "start": 50.38,
+      "end": 50.64,
+      "word": " 15",
+      "probability": 0.98685
+    },
+    {
+      "start": 50.64,
+      "end": 51.0,
+      "word": "%",
+      "probability": 0.79273
+    },
+    {
+      "start": 51.0,
+      "end": 51.24,
+      "word": " of",
+      "probability": 0.99591
+    },
+    {
+      "start": 51.24,
+      "end": 51.32,
+      "word": " our",
+      "probability": 0.9991
+    },
+    {
+      "start": 51.32,
+      "end": 51.54,
+      "word": " business.",
+      "probability": 0.99736
+    },
+    {
+      "start": 52.2,
+      "end": 52.28,
+      "word": " We",
+      "probability": 0.99835
+    },
+    {
+      "start": 52.28,
+      "end": 52.4,
+      "word": " estimate",
+      "probability": 0.99065
+    },
+    {
+      "start": 52.4,
+      "end": 52.7,
+      "word": " year",
+      "probability": 0.97624
+    },
+    {
+      "start": 52.7,
+      "end": 52.96,
+      "word": " four",
+      "probability": 0.77797
+    },
+    {
+      "start": 52.96,
+      "end": 53.2,
+      "word": " sales",
+      "probability": 0.99428
+    },
+    {
+      "start": 53.2,
+      "end": 53.44,
+      "word": " to",
+      "probability": 0.99576
+    },
+    {
+      "start": 53.44,
+      "end": 53.52,
+      "word": " be",
+      "probability": 0.99861
+    },
+    {
+      "start": 53.52,
+      "end": 53.7,
+      "word": " 2",
+      "probability": 0.88266
+    },
+    {
+      "start": 53.7,
+      "end": 54.1,
+      "word": ".1",
+      "probability": 0.99476
+    },
+    {
+      "start": 54.1,
+      "end": 54.3,
+      "word": " million",
+      "probability": 0.98786
+    },
+    {
+      "start": 54.3,
+      "end": 54.82,
+      "word": " based",
+      "probability": 0.80189
+    },
+    {
+      "start": 54.82,
+      "end": 55.0,
+      "word": " on",
+      "probability": 0.99967
+    },
+    {
+      "start": 55.0,
+      "end": 55.28,
+      "word": " industry",
+      "probability": 0.99646
+    },
+    {
+      "start": 55.28,
+      "end": 55.6,
+      "word": " averages,",
+      "probability": 0.99818
+    },
+    {
+      "start": 55.6,
+      "end": 56.08,
+      "word": " providing",
+      "probability": 0.99833
+    },
+    {
+      "start": 56.08,
+      "end": 56.26,
+      "word": " an",
+      "probability": 0.99739
+    },
+    {
+      "start": 56.26,
+      "end": 56.48,
+      "word": " investor",
+      "probability": 0.99606
+    },
+    {
+      "start": 56.48,
+      "end": 56.74,
+      "word": " a",
+      "probability": 0.98195
+    },
+    {
+      "start": 56.74,
+      "end": 56.92,
+      "word": " three",
+      "probability": 0.66456
+    },
+    {
+      "start": 56.92,
+      "end": 57.06,
+      "word": "-x",
+      "probability": 0.58317
+    },
+    {
+      "start": 57.06,
+      "end": 57.24,
+      "word": " return",
+      "probability": 0.99046
+    },
+    {
+      "start": 57.24,
+      "end": 57.76,
+      "word": " in",
+      "probability": 0.98444
+    },
+    {
+      "start": 57.76,
+      "end": 57.96,
+      "word": " four",
+      "probability": 0.98875
+    },
+    {
+      "start": 57.96,
+      "end": 58.2,
+      "word": " years.",
+      "probability": 0.99749
+    },
+    {
+      "start": 58.68,
+      "end": 58.86,
+      "word": " Career",
+      "probability": 0.97345
+    },
+    {
+      "start": 58.86,
+      "end": 59.14,
+      "word": " really",
+      "probability": 0.17893
+    },
+    {
+      "start": 59.14,
+      "end": 59.68,
+      "word": " helping",
+      "probability": 0.82971
+    },
+    {
+      "start": 59.68,
+      "end": 60.12,
+      "word": " students",
+      "probability": 0.98715
+    },
+    {
+      "start": 60.12,
+      "end": 60.4,
+      "word": " choose",
+      "probability": 0.97787
+    },
+    {
+      "start": 60.4,
+      "end": 60.78,
+      "word": " so",
+      "probability": 0.95836
+    },
+    {
+      "start": 60.78,
+      "end": 60.92,
+      "word": " that",
+      "probability": 0.97144
+    },
+    {
+      "start": 60.92,
+      "end": 61.06,
+      "word": " they",
+      "probability": 0.99642
+    },
+    {
+      "start": 61.06,
+      "end": 61.5,
+      "word": " can't",
+      "probability": 0.98433
+    },
+    {
+      "start": 61.5,
+      "end": 61.68,
+      "word": " lose.",
+      "probability": 0.98983
+    }
+  ],
+  "segments": [
+    {
+      "start": 2.86,
+      "end": 6.6,
+      "text": " As an incoming college student, wouldn't it be nice to know exactly what you want to"
+    },
+    {
+      "start": 6.6,
+      "end": 7.1,
+      "text": " do with your life?"
+    },
+    {
+      "start": 7.56,
+      "end": 11.3,
+      "text": " This isn't the case for many, as 80% of college students end up changing their major at least"
+    },
+    {
+      "start": 11.3,
+      "end": 11.6,
+      "text": " once."
+    },
+    {
+      "start": 12.38,
+      "end": 16.82,
+      "text": " In addition, the Department of Education claims that only 40% of students graduate within four"
+    },
+    {
+      "start": 16.82,
+      "end": 21.42,
+      "text": " years, and on average, it costs $23,000 for an extra year of education."
+    },
+    {
+      "start": 22.26,
+      "end": 26.6,
+      "text": " Our online platform, Career Lead, helps students determine their career path before entering"
+    },
+    {
+      "start": 26.6,
+      "end": 26.84,
+      "text": " college."
+    },
+    {
+      "start": 27.52,
+      "end": 32.02,
+      "text": " Unique University and employer-submitted videos detail each major's potential career path"
+    },
+    {
+      "start": 32.02,
+      "end": 35.88,
+      "text": " based on classwork, extracurricular activities, and employers that recruit"
+    },
+    {
+      "start": 35.88,
+      "end": 39.68,
+      "text": " within each major. University catalogs can provide this information, but it's"
+    },
+    {
+      "start": 39.68,
+      "end": 43.78,
+      "text": " often vague and unclear for students. We will target income U.S. college students"
+    },
+    {
+      "start": 43.78,
+      "end": 46.96,
+      "text": " and their parents, and we will charge a monthly subscription fee for our service."
+    },
+    {
+      "start": 47.5,
+      "end": 51.32,
+      "text": " We're seeking 100k for marketing and programming and exchange for 15% of our"
+    },
+    {
+      "start": 51.32,
+      "end": 55.28,
+      "text": " business. We estimate year four sales to be 2.1 million based on industry"
+    },
+    {
+      "start": 55.28,
+      "end": 58.86,
+      "text": " averages, providing an investor a three-x return in four years. Career"
+    },
+    {
+      "start": 58.86,
+      "end": 61.68,
+      "text": " really helping students choose so that they can't lose."
+    }
+  ],
+  "created_at": "2026-12-07T13:30:20.422608+08:00"
+}

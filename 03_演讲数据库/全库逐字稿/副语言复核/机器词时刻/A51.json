@@ -1,0 +1,1210 @@
+{
+  "video_id": "A51",
+  "audio_sha256": "e9e07a8afc4094342f46d9a3e5d5d720ad78f5a089bff8bad207681ed09c8261",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 2.48,
+      "end": 2.94,
+      "word": " Hi,",
+      "probability": 0.81195
+    },
+    {
+      "start": 3.18,
+      "end": 3.4,
+      "word": " I'm",
+      "probability": 0.975
+    },
+    {
+      "start": 3.4,
+      "end": 3.64,
+      "word": " Brinley",
+      "probability": 0.47451
+    },
+    {
+      "start": 3.64,
+      "end": 3.82,
+      "word": " Jordan,",
+      "probability": 0.91499
+    },
+    {
+      "start": 4.12,
+      "end": 4.14,
+      "word": " a",
+      "probability": 0.82751
+    },
+    {
+      "start": 4.14,
+      "end": 4.32,
+      "word": " senior",
+      "probability": 0.688
+    },
+    {
+      "start": 4.32,
+      "end": 4.6,
+      "word": " mechanical",
+      "probability": 0.95907
+    },
+    {
+      "start": 4.6,
+      "end": 4.98,
+      "word": " engineering",
+      "probability": 0.99766
+    },
+    {
+      "start": 4.98,
+      "end": 5.5,
+      "word": " student",
+      "probability": 0.99561
+    },
+    {
+      "start": 5.5,
+      "end": 5.78,
+      "word": " at",
+      "probability": 0.99209
+    },
+    {
+      "start": 5.78,
+      "end": 6.26,
+      "word": " USF.",
+      "probability": 0.92194
+    },
+    {
+      "start": 7.36,
+      "end": 7.62,
+      "word": " Every",
+      "probability": 0.73947
+    },
+    {
+      "start": 7.62,
+      "end": 7.88,
+      "word": " year",
+      "probability": 0.99651
+    },
+    {
+      "start": 7.88,
+      "end": 8.04,
+      "word": " we",
+      "probability": 0.63139
+    },
+    {
+      "start": 8.04,
+      "end": 8.3,
+      "word": " produce",
+      "probability": 0.65544
+    },
+    {
+      "start": 8.3,
+      "end": 8.54,
+      "word": " over",
+      "probability": 0.9812
+    },
+    {
+      "start": 8.54,
+      "end": 8.82,
+      "word": " 400",
+      "probability": 0.98097
+    },
+    {
+      "start": 8.82,
+      "end": 9.14,
+      "word": " million",
+      "probability": 0.92156
+    },
+    {
+      "start": 9.14,
+      "end": 9.36,
+      "word": " tonnes",
+      "probability": 0.47444
+    },
+    {
+      "start": 9.36,
+      "end": 9.54,
+      "word": " of",
+      "probability": 0.98236
+    },
+    {
+      "start": 9.54,
+      "end": 9.7,
+      "word": " plastic",
+      "probability": 0.99947
+    },
+    {
+      "start": 9.7,
+      "end": 10.06,
+      "word": " waste.",
+      "probability": 0.99867
+    },
+    {
+      "start": 10.54,
+      "end": 10.56,
+      "word": " I",
+      "probability": 0.99651
+    },
+    {
+      "start": 10.56,
+      "end": 10.7,
+      "word": " wanted",
+      "probability": 0.98249
+    },
+    {
+      "start": 10.7,
+      "end": 10.9,
+      "word": " to",
+      "probability": 0.99852
+    },
+    {
+      "start": 10.9,
+      "end": 11.1,
+      "word": " take",
+      "probability": 0.99841
+    },
+    {
+      "start": 11.1,
+      "end": 11.28,
+      "word": " this",
+      "probability": 0.98809
+    },
+    {
+      "start": 11.28,
+      "end": 11.44,
+      "word": " global",
+      "probability": 0.9857
+    },
+    {
+      "start": 11.44,
+      "end": 11.76,
+      "word": " crisis",
+      "probability": 0.9965
+    },
+    {
+      "start": 11.76,
+      "end": 12.12,
+      "word": " and",
+      "probability": 0.98543
+    },
+    {
+      "start": 12.12,
+      "end": 12.42,
+      "word": " recycle",
+      "probability": 0.9856
+    },
+    {
+      "start": 12.42,
+      "end": 12.68,
+      "word": " it",
+      "probability": 0.8121
+    },
+    {
+      "start": 12.68,
+      "end": 12.84,
+      "word": " into",
+      "probability": 0.98907
+    },
+    {
+      "start": 12.84,
+      "end": 12.94,
+      "word": " a",
+      "probability": 0.92015
+    },
+    {
+      "start": 12.94,
+      "end": 13.24,
+      "word": " sustainable",
+      "probability": 0.99935
+    },
+    {
+      "start": 13.24,
+      "end": 13.78,
+      "word": " solution,",
+      "probability": 0.99819
+    },
+    {
+      "start": 14.0,
+      "end": 14.56,
+      "word": " transforming",
+      "probability": 0.99722
+    },
+    {
+      "start": 14.56,
+      "end": 14.9,
+      "word": " plastic",
+      "probability": 0.99131
+    },
+    {
+      "start": 14.9,
+      "end": 15.24,
+      "word": " bottles",
+      "probability": 0.99806
+    },
+    {
+      "start": 15.24,
+      "end": 15.52,
+      "word": " into",
+      "probability": 0.97911
+    },
+    {
+      "start": 15.52,
+      "end": 15.76,
+      "word": " high",
+      "probability": 0.95874
+    },
+    {
+      "start": 15.76,
+      "end": 16.08,
+      "word": "-quality",
+      "probability": 0.67651
+    },
+    {
+      "start": 16.08,
+      "end": 16.36,
+      "word": " 3D",
+      "probability": 0.53211
+    },
+    {
+      "start": 16.36,
+      "end": 16.58,
+      "word": " printing",
+      "probability": 0.97777
+    },
+    {
+      "start": 16.58,
+      "end": 17.02,
+      "word": " filaments.",
+      "probability": 0.83562
+    },
+    {
+      "start": 17.58,
+      "end": 17.64,
+      "word": " My",
+      "probability": 0.98932
+    },
+    {
+      "start": 17.64,
+      "end": 17.8,
+      "word": " dream",
+      "probability": 0.72524
+    },
+    {
+      "start": 17.8,
+      "end": 18.1,
+      "word": " began",
+      "probability": 0.95293
+    },
+    {
+      "start": 18.1,
+      "end": 18.32,
+      "word": " by",
+      "probability": 0.97767
+    },
+    {
+      "start": 18.32,
+      "end": 18.58,
+      "word": " building",
+      "probability": 0.99719
+    },
+    {
+      "start": 18.58,
+      "end": 18.8,
+      "word": " a",
+      "probability": 0.99744
+    },
+    {
+      "start": 18.8,
+      "end": 19.2,
+      "word": " protrusion",
+      "probability": 0.98428
+    },
+    {
+      "start": 19.2,
+      "end": 19.46,
+      "word": " machine",
+      "probability": 0.98933
+    },
+    {
+      "start": 19.46,
+      "end": 19.72,
+      "word": " from",
+      "probability": 0.99713
+    },
+    {
+      "start": 19.72,
+      "end": 19.96,
+      "word": " scratch.",
+      "probability": 0.99923
+    },
+    {
+      "start": 20.28,
+      "end": 20.32,
+      "word": " It",
+      "probability": 0.71561
+    },
+    {
+      "start": 20.32,
+      "end": 20.48,
+      "word": " was",
+      "probability": 0.30743
+    },
+    {
+      "start": 20.48,
+      "end": 20.82,
+      "word": " energy",
+      "probability": 0.91403
+    },
+    {
+      "start": 20.82,
+      "end": 21.08,
+      "word": "-intensive,",
+      "probability": 0.74911
+    },
+    {
+      "start": 21.8,
+      "end": 21.82,
+      "word": " more",
+      "probability": 0.99665
+    },
+    {
+      "start": 21.82,
+      "end": 22.08,
+      "word": " cost",
+      "probability": 0.90792
+    },
+    {
+      "start": 22.08,
+      "end": 22.36,
+      "word": "-effective,",
+      "probability": 0.77653
+    },
+    {
+      "start": 22.94,
+      "end": 22.96,
+      "word": " and",
+      "probability": 0.99365
+    },
+    {
+      "start": 22.96,
+      "end": 23.14,
+      "word": " most",
+      "probability": 0.82211
+    },
+    {
+      "start": 23.14,
+      "end": 23.42,
+      "word": " importantly",
+      "probability": 0.91236
+    },
+    {
+      "start": 23.42,
+      "end": 23.86,
+      "word": " accessible,",
+      "probability": 0.87592
+    },
+    {
+      "start": 24.28,
+      "end": 24.38,
+      "word": " so",
+      "probability": 0.99373
+    },
+    {
+      "start": 24.38,
+      "end": 24.58,
+      "word": " even",
+      "probability": 0.97493
+    },
+    {
+      "start": 24.58,
+      "end": 24.8,
+      "word": " you",
+      "probability": 0.96383
+    },
+    {
+      "start": 24.8,
+      "end": 24.94,
+      "word": " could",
+      "probability": 0.89739
+    },
+    {
+      "start": 24.94,
+      "end": 25.1,
+      "word": " do",
+      "probability": 0.94429
+    },
+    {
+      "start": 25.1,
+      "end": 25.2,
+      "word": " it",
+      "probability": 0.96457
+    },
+    {
+      "start": 25.2,
+      "end": 25.28,
+      "word": " at",
+      "probability": 0.9941
+    },
+    {
+      "start": 25.28,
+      "end": 25.48,
+      "word": " home.",
+      "probability": 0.99805
+    },
+    {
+      "start": 25.88,
+      "end": 26.02,
+      "word": " My",
+      "probability": 0.99318
+    },
+    {
+      "start": 26.02,
+      "end": 26.12,
+      "word": " next",
+      "probability": 0.94358
+    },
+    {
+      "start": 26.12,
+      "end": 26.36,
+      "word": " steps",
+      "probability": 0.98686
+    },
+    {
+      "start": 26.36,
+      "end": 26.6,
+      "word": " included",
+      "probability": 0.99165
+    },
+    {
+      "start": 26.6,
+      "end": 27.02,
+      "word": " cleaning",
+      "probability": 0.99893
+    },
+    {
+      "start": 27.02,
+      "end": 27.28,
+      "word": " and",
+      "probability": 0.98121
+    },
+    {
+      "start": 27.28,
+      "end": 27.42,
+      "word": " slicing",
+      "probability": 0.98495
+    },
+    {
+      "start": 27.42,
+      "end": 27.68,
+      "word": " the",
+      "probability": 0.9637
+    },
+    {
+      "start": 27.68,
+      "end": 27.86,
+      "word": " bottles",
+      "probability": 0.99709
+    },
+    {
+      "start": 27.86,
+      "end": 28.12,
+      "word": " into",
+      "probability": 0.99033
+    },
+    {
+      "start": 28.12,
+      "end": 28.4,
+      "word": " uniform",
+      "probability": 0.99112
+    },
+    {
+      "start": 28.4,
+      "end": 28.78,
+      "word": " strips.",
+      "probability": 0.99734
+    },
+    {
+      "start": 28.78,
+      "end": 29.16,
+      "word": " I",
+      "probability": 0.72275
+    },
+    {
+      "start": 29.16,
+      "end": 29.28,
+      "word": " ran",
+      "probability": 0.43014
+    },
+    {
+      "start": 29.28,
+      "end": 29.64,
+      "word": " optimization",
+      "probability": 0.62289
+    },
+    {
+      "start": 29.64,
+      "end": 30.2,
+      "word": " experiments",
+      "probability": 0.99483
+    },
+    {
+      "start": 30.2,
+      "end": 30.6,
+      "word": " to",
+      "probability": 0.99384
+    },
+    {
+      "start": 30.6,
+      "end": 30.72,
+      "word": " refine",
+      "probability": 0.98988
+    },
+    {
+      "start": 30.72,
+      "end": 30.96,
+      "word": " the",
+      "probability": 0.99281
+    },
+    {
+      "start": 30.96,
+      "end": 31.16,
+      "word": " production",
+      "probability": 0.98652
+    },
+    {
+      "start": 31.16,
+      "end": 31.6,
+      "word": " process.",
+      "probability": 0.99766
+    },
+    {
+      "start": 32.24,
+      "end": 32.34,
+      "word": " After",
+      "probability": 0.98418
+    },
+    {
+      "start": 32.34,
+      "end": 32.62,
+      "word": " confirming",
+      "probability": 0.9911
+    },
+    {
+      "start": 32.62,
+      "end": 32.78,
+      "word": " the",
+      "probability": 0.9935
+    },
+    {
+      "start": 32.78,
+      "end": 33.04,
+      "word": " quality",
+      "probability": 0.99669
+    },
+    {
+      "start": 33.04,
+      "end": 33.24,
+      "word": " and",
+      "probability": 0.49341
+    },
+    {
+      "start": 33.24,
+      "end": 33.34,
+      "word": " the",
+      "probability": 0.80438
+    },
+    {
+      "start": 33.34,
+      "end": 33.56,
+      "word": " microscope,",
+      "probability": 0.64831
+    },
+    {
+      "start": 33.94,
+      "end": 34.0,
+      "word": " I",
+      "probability": 0.96269
+    },
+    {
+      "start": 34.0,
+      "end": 34.16,
+      "word": " viewed",
+      "probability": 0.23911
+    },
+    {
+      "start": 34.16,
+      "end": 34.28,
+      "word": " it",
+      "probability": 0.31599
+    },
+    {
+      "start": 34.28,
+      "end": 34.42,
+      "word": " printed",
+      "probability": 0.6805
+    },
+    {
+      "start": 34.42,
+      "end": 34.78,
+      "word": " benchmark",
+      "probability": 0.47754
+    },
+    {
+      "start": 34.78,
+      "end": 35.04,
+      "word": " samples",
+      "probability": 0.98309
+    },
+    {
+      "start": 35.04,
+      "end": 35.46,
+      "word": " and",
+      "probability": 0.94284
+    },
+    {
+      "start": 35.46,
+      "end": 35.76,
+      "word": " conducted",
+      "probability": 0.98864
+    },
+    {
+      "start": 35.76,
+      "end": 36.22,
+      "word": " tensile",
+      "probability": 0.67935
+    },
+    {
+      "start": 36.22,
+      "end": 36.38,
+      "word": " tests",
+      "probability": 0.94791
+    },
+    {
+      "start": 36.38,
+      "end": 36.68,
+      "word": " to",
+      "probability": 0.41853
+    },
+    {
+      "start": 36.68,
+      "end": 36.76,
+      "word": " prove",
+      "probability": 0.71769
+    },
+    {
+      "start": 36.76,
+      "end": 36.9,
+      "word": " their",
+      "probability": 0.98106
+    },
+    {
+      "start": 36.9,
+      "end": 37.16,
+      "word": " strength.",
+      "probability": 0.70502
+    },
+    {
+      "start": 37.68,
+      "end": 37.76,
+      "word": " The",
+      "probability": 0.81363
+    },
+    {
+      "start": 37.76,
+      "end": 38.04,
+      "word": " result,",
+      "probability": 0.91152
+    },
+    {
+      "start": 38.4,
+      "end": 38.48,
+      "word": " my",
+      "probability": 0.97487
+    },
+    {
+      "start": 38.48,
+      "end": 38.9,
+      "word": " recycled",
+      "probability": 0.83506
+    },
+    {
+      "start": 38.9,
+      "end": 39.12,
+      "word": " PET",
+      "probability": 0.92298
+    },
+    {
+      "start": 39.12,
+      "end": 39.62,
+      "word": " achieved",
+      "probability": 0.88016
+    },
+    {
+      "start": 39.62,
+      "end": 40.0,
+      "word": " a",
+      "probability": 0.98816
+    },
+    {
+      "start": 40.0,
+      "end": 40.3,
+      "word": " tensile",
+      "probability": 0.99346
+    },
+    {
+      "start": 40.3,
+      "end": 40.5,
+      "word": " strength,",
+      "probability": 0.94934
+    },
+    {
+      "start": 40.96,
+      "end": 41.06,
+      "word": " greater",
+      "probability": 0.98785
+    },
+    {
+      "start": 41.06,
+      "end": 41.36,
+      "word": " than",
+      "probability": 0.98626
+    },
+    {
+      "start": 41.36,
+      "end": 41.62,
+      "word": " commercial",
+      "probability": 0.92722
+    },
+    {
+      "start": 41.62,
+      "end": 42.38,
+      "word": " PETG,",
+      "probability": 0.95595
+    },
+    {
+      "start": 42.7,
+      "end": 42.74,
+      "word": " and",
+      "probability": 0.76366
+    },
+    {
+      "start": 42.74,
+      "end": 43.08,
+      "word": " bibling",
+      "probability": 0.4324
+    },
+    {
+      "start": 43.08,
+      "end": 43.26,
+      "word": " the",
+      "probability": 0.98798
+    },
+    {
+      "start": 43.26,
+      "end": 43.44,
+      "word": " strength",
+      "probability": 0.98293
+    },
+    {
+      "start": 43.44,
+      "end": 43.7,
+      "word": " of",
+      "probability": 0.97115
+    },
+    {
+      "start": 43.7,
+      "end": 43.84,
+      "word": " PLA.",
+      "probability": 0.97096
+    },
+    {
+      "start": 44.5,
+      "end": 44.8,
+      "word": " While",
+      "probability": 0.89551
+    },
+    {
+      "start": 44.8,
+      "end": 44.92,
+      "word": " I'm",
+      "probability": 0.93731
+    },
+    {
+      "start": 44.92,
+      "end": 45.08,
+      "word": " still",
+      "probability": 0.99754
+    },
+    {
+      "start": 45.08,
+      "end": 45.26,
+      "word": " refining",
+      "probability": 0.96631
+    },
+    {
+      "start": 45.26,
+      "end": 45.6,
+      "word": " the",
+      "probability": 0.99474
+    },
+    {
+      "start": 45.6,
+      "end": 45.86,
+      "word": " process",
+      "probability": 0.99359
+    },
+    {
+      "start": 45.86,
+      "end": 46.06,
+      "word": " for",
+      "probability": 0.99381
+    },
+    {
+      "start": 46.06,
+      "end": 46.3,
+      "word": " software",
+      "probability": 0.88478
+    },
+    {
+      "start": 46.3,
+      "end": 46.72,
+      "word": " HTTP",
+      "probability": 0.53456
+    },
+    {
+      "start": 46.72,
+      "end": 47.18,
+      "word": " plastics,",
+      "probability": 0.38974
+    },
+    {
+      "start": 47.76,
+      "end": 47.88,
+      "word": " this",
+      "probability": 0.87302
+    },
+    {
+      "start": 47.88,
+      "end": 48.06,
+      "word": " research",
+      "probability": 0.99215
+    },
+    {
+      "start": 48.06,
+      "end": 48.28,
+      "word": " has",
+      "probability": 0.9959
+    },
+    {
+      "start": 48.28,
+      "end": 48.52,
+      "word": " opened",
+      "probability": 0.95948
+    },
+    {
+      "start": 48.52,
+      "end": 48.72,
+      "word": " doors",
+      "probability": 0.99289
+    },
+    {
+      "start": 48.72,
+      "end": 48.9,
+      "word": " I",
+      "probability": 0.95989
+    },
+    {
+      "start": 48.9,
+      "end": 49.04,
+      "word": " could",
+      "probability": 0.98592
+    },
+    {
+      "start": 49.04,
+      "end": 49.12,
+      "word": " have",
+      "probability": 0.84218
+    },
+    {
+      "start": 49.12,
+      "end": 49.34,
+      "word": " never",
+      "probability": 0.99905
+    },
+    {
+      "start": 49.34,
+      "end": 49.54,
+      "word": " dreamed",
+      "probability": 0.9911
+    },
+    {
+      "start": 49.54,
+      "end": 49.86,
+      "word": " of.",
+      "probability": 0.98835
+    },
+    {
+      "start": 50.22,
+      "end": 50.36,
+      "word": " I've",
+      "probability": 0.52826
+    },
+    {
+      "start": 50.36,
+      "end": 50.62,
+      "word": " presented",
+      "probability": 0.99146
+    },
+    {
+      "start": 50.62,
+      "end": 50.8,
+      "word": " it",
+      "probability": 0.76287
+    },
+    {
+      "start": 50.8,
+      "end": 50.86,
+      "word": " at",
+      "probability": 0.89958
+    },
+    {
+      "start": 50.86,
+      "end": 51.02,
+      "word": " 3",
+      "probability": 0.26954
+    },
+    {
+      "start": 51.02,
+      "end": 51.3,
+      "word": " conferences,",
+      "probability": 0.85436
+    },
+    {
+      "start": 51.8,
+      "end": 51.92,
+      "word": " guests'",
+      "probability": 0.20255
+    },
+    {
+      "start": 52.08,
+      "end": 52.14,
+      "word": " lecture",
+      "probability": 0.7445
+    },
+    {
+      "start": 52.14,
+      "end": 52.46,
+      "word": " for",
+      "probability": 0.84274
+    },
+    {
+      "start": 52.46,
+      "end": 52.56,
+      "word": " the",
+      "probability": 0.92401
+    },
+    {
+      "start": 52.56,
+      "end": 52.8,
+      "word": " Honors",
+      "probability": 0.95725
+    },
+    {
+      "start": 52.8,
+      "end": 52.94,
+      "word": " College,",
+      "probability": 0.96601
+    },
+    {
+      "start": 53.28,
+      "end": 53.32,
+      "word": " and",
+      "probability": 0.9913
+    },
+    {
+      "start": 53.32,
+      "end": 53.6,
+      "word": " completed",
+      "probability": 0.9949
+    },
+    {
+      "start": 53.6,
+      "end": 53.8,
+      "word": " a",
+      "probability": 0.90846
+    },
+    {
+      "start": 53.8,
+      "end": 54.08,
+      "word": " 61",
+      "probability": 0.97667
+    },
+    {
+      "start": 54.08,
+      "end": 54.5,
+      "word": "-page",
+      "probability": 0.92688
+    },
+    {
+      "start": 54.5,
+      "end": 54.88,
+      "word": " Honors",
+      "probability": 0.72685
+    },
+    {
+      "start": 54.88,
+      "end": 55.04,
+      "word": " thesis.",
+      "probability": 0.90378
+    },
+    {
+      "start": 55.04,
+      "end": 55.88,
+      "word": " At",
+      "probability": 0.40265
+    },
+    {
+      "start": 55.88,
+      "end": 56.28,
+      "word": " USF,",
+      "probability": 0.79214
+    },
+    {
+      "start": 56.56,
+      "end": 56.64,
+      "word": " we're",
+      "probability": 0.95919
+    },
+    {
+      "start": 56.64,
+      "end": 56.68,
+      "word": " not",
+      "probability": 0.62779
+    },
+    {
+      "start": 56.68,
+      "end": 56.88,
+      "word": " just",
+      "probability": 0.99342
+    },
+    {
+      "start": 56.88,
+      "end": 57.1,
+      "word": " doing",
+      "probability": 0.34391
+    },
+    {
+      "start": 57.1,
+      "end": 57.34,
+      "word": " printing",
+      "probability": 0.83887
+    },
+    {
+      "start": 57.34,
+      "end": 57.62,
+      "word": " parts,",
+      "probability": 0.98067
+    },
+    {
+      "start": 57.98,
+      "end": 58.06,
+      "word": " we're",
+      "probability": 0.98293
+    },
+    {
+      "start": 58.06,
+      "end": 58.28,
+      "word": " printing",
+      "probability": 0.97957
+    },
+    {
+      "start": 58.28,
+      "end": 58.5,
+      "word": " a",
+      "probability": 0.99601
+    },
+    {
+      "start": 58.5,
+      "end": 58.8,
+      "word": " sustainable",
+      "probability": 0.99537
+    },
+    {
+      "start": 58.8,
+      "end": 59.38,
+      "word": " future.",
+      "probability": 0.99826
+    }
+  ],
+  "segments": [
+    {
+      "start": 2.48,
+      "end": 6.26,
+      "text": " Hi, I'm Brinley Jordan, a senior mechanical engineering student at USF."
+    },
+    {
+      "start": 7.36,
+      "end": 10.06,
+      "text": " Every year we produce over 400 million tonnes of plastic waste."
+    },
+    {
+      "start": 10.54,
+      "end": 14.56,
+      "text": " I wanted to take this global crisis and recycle it into a sustainable solution, transforming"
+    },
+    {
+      "start": 14.56,
+      "end": 17.02,
+      "text": " plastic bottles into high-quality 3D printing filaments."
+    },
+    {
+      "start": 17.58,
+      "end": 19.96,
+      "text": " My dream began by building a protrusion machine from scratch."
+    },
+    {
+      "start": 20.28,
+      "end": 24.8,
+      "text": " It was energy-intensive, more cost-effective, and most importantly accessible, so even you"
+    },
+    {
+      "start": 24.8,
+      "end": 25.48,
+      "text": " could do it at home."
+    },
+    {
+      "start": 25.88,
+      "end": 28.78,
+      "text": " My next steps included cleaning and slicing the bottles into uniform strips."
+    },
+    {
+      "start": 28.78,
+      "end": 31.6,
+      "text": " I ran optimization experiments to refine the production process."
+    },
+    {
+      "start": 32.24,
+      "end": 37.16,
+      "text": " After confirming the quality and the microscope, I viewed it printed benchmark samples and conducted tensile tests to prove their strength."
+    },
+    {
+      "start": 37.68,
+      "end": 43.84,
+      "text": " The result, my recycled PET achieved a tensile strength, greater than commercial PETG, and bibling the strength of PLA."
+    },
+    {
+      "start": 44.5,
+      "end": 49.86,
+      "text": " While I'm still refining the process for software HTTP plastics, this research has opened doors I could have never dreamed of."
+    },
+    {
+      "start": 50.22,
+      "end": 55.04,
+      "text": " I've presented it at 3 conferences, guests' lecture for the Honors College, and completed a 61-page Honors thesis."
+    },
+    {
+      "start": 55.04,
+      "end": 59.38,
+      "text": " At USF, we're not just doing printing parts, we're printing a sustainable future."
+    }
+  ],
+  "created_at": "2026-12-07T13:26:22.141321+08:00"
+}

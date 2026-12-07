@@ -1,0 +1,1902 @@
+{
+  "video_id": "A29",
+  "audio_sha256": "d5c6eb8f085faf5002d1749baa6845538d2257b168ad6f6d25b9df218202c006",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.27,
+      "end": 0.69,
+      "word": " The",
+      "probability": 0.57648
+    },
+    {
+      "start": 0.69,
+      "end": 0.89,
+      "word": " food",
+      "probability": 0.98819
+    },
+    {
+      "start": 0.89,
+      "end": 1.09,
+      "word": " we",
+      "probability": 0.99262
+    },
+    {
+      "start": 1.09,
+      "end": 1.35,
+      "word": " eat,",
+      "probability": 0.99867
+    },
+    {
+      "start": 1.57,
+      "end": 1.69,
+      "word": " the",
+      "probability": 0.98355
+    },
+    {
+      "start": 1.69,
+      "end": 1.87,
+      "word": " air",
+      "probability": 0.9704
+    },
+    {
+      "start": 1.87,
+      "end": 1.95,
+      "word": " we",
+      "probability": 0.93005
+    },
+    {
+      "start": 1.95,
+      "end": 2.19,
+      "word": " breathe,",
+      "probability": 0.9526
+    },
+    {
+      "start": 2.51,
+      "end": 2.59,
+      "word": " the",
+      "probability": 0.9903
+    },
+    {
+      "start": 2.59,
+      "end": 2.83,
+      "word": " medicine",
+      "probability": 0.99453
+    },
+    {
+      "start": 2.83,
+      "end": 3.01,
+      "word": " we",
+      "probability": 0.99516
+    },
+    {
+      "start": 3.01,
+      "end": 3.19,
+      "word": " use",
+      "probability": 0.63043
+    },
+    {
+      "start": 3.19,
+      "end": 3.33,
+      "word": " to",
+      "probability": 0.99801
+    },
+    {
+      "start": 3.33,
+      "end": 3.49,
+      "word": " heal.",
+      "probability": 0.9988
+    },
+    {
+      "start": 4.09,
+      "end": 4.19,
+      "word": " These",
+      "probability": 0.97972
+    },
+    {
+      "start": 4.19,
+      "end": 4.47,
+      "word": " critical",
+      "probability": 0.99873
+    },
+    {
+      "start": 4.47,
+      "end": 4.97,
+      "word": " aspects",
+      "probability": 0.99673
+    },
+    {
+      "start": 4.97,
+      "end": 5.29,
+      "word": " of",
+      "probability": 0.99816
+    },
+    {
+      "start": 5.29,
+      "end": 5.49,
+      "word": " life",
+      "probability": 0.99864
+    },
+    {
+      "start": 5.49,
+      "end": 5.79,
+      "word": " depend",
+      "probability": 0.91817
+    },
+    {
+      "start": 5.79,
+      "end": 6.05,
+      "word": " on",
+      "probability": 0.99724
+    },
+    {
+      "start": 6.05,
+      "end": 6.43,
+      "word": " biodiversity.",
+      "probability": 0.98864
+    },
+    {
+      "start": 7.49,
+      "end": 7.75,
+      "word": " Take",
+      "probability": 0.98878
+    },
+    {
+      "start": 7.75,
+      "end": 8.25,
+      "word": " salamanders,",
+      "probability": 0.83176
+    },
+    {
+      "start": 8.37,
+      "end": 8.47,
+      "word": " for",
+      "probability": 0.99748
+    },
+    {
+      "start": 8.47,
+      "end": 8.69,
+      "word": " instance.",
+      "probability": 0.99913
+    },
+    {
+      "start": 9.39,
+      "end": 9.49,
+      "word": " Although",
+      "probability": 0.99606
+    },
+    {
+      "start": 9.49,
+      "end": 9.75,
+      "word": " they",
+      "probability": 0.9935
+    },
+    {
+      "start": 9.75,
+      "end": 9.85,
+      "word": " are",
+      "probability": 0.88999
+    },
+    {
+      "start": 9.85,
+      "end": 10.11,
+      "word": " rarely",
+      "probability": 0.99728
+    },
+    {
+      "start": 10.11,
+      "end": 10.51,
+      "word": " seen,",
+      "probability": 0.99871
+    },
+    {
+      "start": 10.85,
+      "end": 11.09,
+      "word": " hidden",
+      "probability": 0.91915
+    },
+    {
+      "start": 11.09,
+      "end": 11.39,
+      "word": " away",
+      "probability": 0.99079
+    },
+    {
+      "start": 11.39,
+      "end": 11.79,
+      "word": " under",
+      "probability": 0.98551
+    },
+    {
+      "start": 11.79,
+      "end": 11.99,
+      "word": " rocks",
+      "probability": 0.97725
+    },
+    {
+      "start": 11.99,
+      "end": 12.17,
+      "word": " and",
+      "probability": 0.99266
+    },
+    {
+      "start": 12.17,
+      "end": 12.43,
+      "word": " caves,",
+      "probability": 0.12578
+    },
+    {
+      "start": 12.93,
+      "end": 13.07,
+      "word": " they",
+      "probability": 0.97308
+    },
+    {
+      "start": 13.07,
+      "end": 13.11,
+      "word": " are",
+      "probability": 0.48535
+    },
+    {
+      "start": 13.11,
+      "end": 13.39,
+      "word": " important",
+      "probability": 0.97457
+    },
+    {
+      "start": 13.39,
+      "end": 13.85,
+      "word": " members",
+      "probability": 0.99578
+    },
+    {
+      "start": 13.85,
+      "end": 14.13,
+      "word": " of",
+      "probability": 0.99758
+    },
+    {
+      "start": 14.13,
+      "end": 14.27,
+      "word": " our",
+      "probability": 0.9892
+    },
+    {
+      "start": 14.27,
+      "end": 14.63,
+      "word": " ecosystems,",
+      "probability": 0.95143
+    },
+    {
+      "start": 15.75,
+      "end": 16.11,
+      "word": " to",
+      "probability": 0.99809
+    },
+    {
+      "start": 16.11,
+      "end": 16.41,
+      "word": " nutrient",
+      "probability": 0.98681
+    },
+    {
+      "start": 16.41,
+      "end": 16.81,
+      "word": " cycling,",
+      "probability": 0.96964
+    },
+    {
+      "start": 17.27,
+      "end": 17.83,
+      "word": " decomposition",
+      "probability": 0.9961
+    },
+    {
+      "start": 17.83,
+      "end": 18.19,
+      "word": " rates,",
+      "probability": 0.98825
+    },
+    {
+      "start": 18.59,
+      "end": 18.87,
+      "word": " medical",
+      "probability": 0.99607
+    },
+    {
+      "start": 18.87,
+      "end": 19.31,
+      "word": " research,",
+      "probability": 0.99761
+    },
+    {
+      "start": 19.67,
+      "end": 19.75,
+      "word": " and",
+      "probability": 0.99859
+    },
+    {
+      "start": 19.75,
+      "end": 20.19,
+      "word": " indications",
+      "probability": 0.99785
+    },
+    {
+      "start": 20.19,
+      "end": 20.55,
+      "word": " of",
+      "probability": 0.9992
+    },
+    {
+      "start": 20.55,
+      "end": 20.85,
+      "word": " environmental",
+      "probability": 0.99523
+    },
+    {
+      "start": 20.85,
+      "end": 21.43,
+      "word": " quality.",
+      "probability": 0.99561
+    },
+    {
+      "start": 22.71,
+      "end": 22.85,
+      "word": " One",
+      "probability": 0.97174
+    },
+    {
+      "start": 22.85,
+      "end": 23.17,
+      "word": " intriguing",
+      "probability": 0.99914
+    },
+    {
+      "start": 23.17,
+      "end": 23.59,
+      "word": " question",
+      "probability": 0.99888
+    },
+    {
+      "start": 23.59,
+      "end": 23.97,
+      "word": " emerges",
+      "probability": 0.72654
+    },
+    {
+      "start": 23.97,
+      "end": 24.29,
+      "word": " from",
+      "probability": 0.99858
+    },
+    {
+      "start": 24.29,
+      "end": 24.43,
+      "word": " their",
+      "probability": 0.98367
+    },
+    {
+      "start": 24.43,
+      "end": 24.73,
+      "word": " ecological",
+      "probability": 0.9992
+    },
+    {
+      "start": 24.73,
+      "end": 25.27,
+      "word": " significance.",
+      "probability": 0.99908
+    },
+    {
+      "start": 25.27,
+      "end": 26.29,
+      "word": " How",
+      "probability": 0.3636
+    },
+    {
+      "start": 26.29,
+      "end": 26.47,
+      "word": " have",
+      "probability": 0.95835
+    },
+    {
+      "start": 26.47,
+      "end": 26.57,
+      "word": " the",
+      "probability": 0.96366
+    },
+    {
+      "start": 26.57,
+      "end": 27.07,
+      "word": " salamanders,",
+      "probability": 0.96383
+    },
+    {
+      "start": 27.33,
+      "end": 27.53,
+      "word": " deep",
+      "probability": 0.98502
+    },
+    {
+      "start": 27.53,
+      "end": 27.67,
+      "word": " in",
+      "probability": 0.93461
+    },
+    {
+      "start": 27.67,
+      "end": 27.75,
+      "word": " the",
+      "probability": 0.99422
+    },
+    {
+      "start": 27.75,
+      "end": 27.91,
+      "word": " caves",
+      "probability": 0.86588
+    },
+    {
+      "start": 27.91,
+      "end": 28.01,
+      "word": " of",
+      "probability": 0.99159
+    },
+    {
+      "start": 28.01,
+      "end": 28.33,
+      "word": " Texas,",
+      "probability": 0.96557
+    },
+    {
+      "start": 28.77,
+      "end": 29.05,
+      "word": " adapted",
+      "probability": 0.99274
+    },
+    {
+      "start": 29.05,
+      "end": 29.43,
+      "word": " to",
+      "probability": 0.99512
+    },
+    {
+      "start": 29.43,
+      "end": 29.55,
+      "word": " their",
+      "probability": 0.97102
+    },
+    {
+      "start": 29.55,
+      "end": 29.85,
+      "word": " dark",
+      "probability": 0.99006
+    },
+    {
+      "start": 29.85,
+      "end": 30.13,
+      "word": " habitats?",
+      "probability": 0.9927
+    },
+    {
+      "start": 31.57,
+      "end": 31.85,
+      "word": " Cave",
+      "probability": 0.74716
+    },
+    {
+      "start": 31.85,
+      "end": 32.05,
+      "word": "-delling",
+      "probability": 0.50836
+    },
+    {
+      "start": 32.05,
+      "end": 32.83,
+      "word": " salamanders",
+      "probability": 0.99504
+    },
+    {
+      "start": 32.83,
+      "end": 33.05,
+      "word": " have",
+      "probability": 0.99394
+    },
+    {
+      "start": 33.05,
+      "end": 33.35,
+      "word": " lost",
+      "probability": 0.9965
+    },
+    {
+      "start": 33.35,
+      "end": 33.59,
+      "word": " their",
+      "probability": 0.99734
+    },
+    {
+      "start": 33.59,
+      "end": 33.85,
+      "word": " eyes,",
+      "probability": 0.99752
+    },
+    {
+      "start": 33.85,
+      "end": 34.27,
+      "word": " gained",
+      "probability": 0.99476
+    },
+    {
+      "start": 34.27,
+      "end": 34.59,
+      "word": " heightened",
+      "probability": 0.84857
+    },
+    {
+      "start": 34.59,
+      "end": 35.03,
+      "word": " senses,",
+      "probability": 0.96285
+    },
+    {
+      "start": 35.23,
+      "end": 35.27,
+      "word": " and",
+      "probability": 0.99761
+    },
+    {
+      "start": 35.27,
+      "end": 35.57,
+      "word": " adapted",
+      "probability": 0.99491
+    },
+    {
+      "start": 35.57,
+      "end": 35.89,
+      "word": " to",
+      "probability": 0.99765
+    },
+    {
+      "start": 35.89,
+      "end": 36.19,
+      "word": " eternal",
+      "probability": 0.97934
+    },
+    {
+      "start": 36.19,
+      "end": 36.55,
+      "word": " darkness",
+      "probability": 0.99187
+    },
+    {
+      "start": 36.55,
+      "end": 37.19,
+      "word": " through",
+      "probability": 0.90537
+    },
+    {
+      "start": 37.19,
+      "end": 37.71,
+      "word": " convergent",
+      "probability": 0.73759
+    },
+    {
+      "start": 37.71,
+      "end": 37.95,
+      "word": " evolution.",
+      "probability": 0.9964
+    },
+    {
+      "start": 39.53,
+      "end": 39.81,
+      "word": " We've",
+      "probability": 0.95078
+    },
+    {
+      "start": 39.81,
+      "end": 39.91,
+      "word": " been",
+      "probability": 0.99659
+    },
+    {
+      "start": 39.91,
+      "end": 40.15,
+      "word": " studying",
+      "probability": 0.99879
+    },
+    {
+      "start": 40.15,
+      "end": 40.43,
+      "word": " these",
+      "probability": 0.99209
+    },
+    {
+      "start": 40.43,
+      "end": 40.73,
+      "word": " adaptations",
+      "probability": 0.99463
+    },
+    {
+      "start": 40.73,
+      "end": 41.23,
+      "word": " at",
+      "probability": 0.99214
+    },
+    {
+      "start": 41.23,
+      "end": 41.33,
+      "word": " the",
+      "probability": 0.99172
+    },
+    {
+      "start": 41.33,
+      "end": 41.53,
+      "word": " molecular",
+      "probability": 0.99394
+    },
+    {
+      "start": 41.53,
+      "end": 42.07,
+      "word": " level.",
+      "probability": 0.99887
+    },
+    {
+      "start": 43.19,
+      "end": 43.75,
+      "word": " This",
+      "probability": 0.99014
+    },
+    {
+      "start": 43.75,
+      "end": 44.01,
+      "word": " isn't",
+      "probability": 0.99859
+    },
+    {
+      "start": 44.01,
+      "end": 44.19,
+      "word": " just",
+      "probability": 0.99911
+    },
+    {
+      "start": 44.19,
+      "end": 44.35,
+      "word": " a",
+      "probability": 0.99235
+    },
+    {
+      "start": 44.35,
+      "end": 44.75,
+      "word": " salamander",
+      "probability": 0.9908
+    },
+    {
+      "start": 44.75,
+      "end": 45.01,
+      "word": " story,",
+      "probability": 0.99264
+    },
+    {
+      "start": 45.29,
+      "end": 45.43,
+      "word": " it's",
+      "probability": 0.98771
+    },
+    {
+      "start": 45.43,
+      "end": 45.49,
+      "word": " a",
+      "probability": 0.99638
+    },
+    {
+      "start": 45.49,
+      "end": 45.77,
+      "word": " window",
+      "probability": 0.99777
+    },
+    {
+      "start": 45.77,
+      "end": 46.07,
+      "word": " into",
+      "probability": 0.98689
+    },
+    {
+      "start": 46.07,
+      "end": 46.23,
+      "word": " the",
+      "probability": 0.98658
+    },
+    {
+      "start": 46.23,
+      "end": 46.59,
+      "word": " resilience",
+      "probability": 0.99181
+    },
+    {
+      "start": 46.59,
+      "end": 47.05,
+      "word": " of",
+      "probability": 0.99874
+    },
+    {
+      "start": 47.05,
+      "end": 47.27,
+      "word": " life,",
+      "probability": 0.99806
+    },
+    {
+      "start": 47.61,
+      "end": 47.85,
+      "word": " how",
+      "probability": 0.9953
+    },
+    {
+      "start": 47.85,
+      "end": 47.95,
+      "word": " it",
+      "probability": 0.99917
+    },
+    {
+      "start": 47.95,
+      "end": 48.13,
+      "word": " evolves",
+      "probability": 0.98101
+    },
+    {
+      "start": 48.13,
+      "end": 48.51,
+      "word": " to",
+      "probability": 0.99429
+    },
+    {
+      "start": 48.51,
+      "end": 48.87,
+      "word": " overcome",
+      "probability": 0.99843
+    },
+    {
+      "start": 48.87,
+      "end": 49.09,
+      "word": " the",
+      "probability": 0.99672
+    },
+    {
+      "start": 49.09,
+      "end": 49.41,
+      "word": " challenges",
+      "probability": 0.9985
+    },
+    {
+      "start": 49.41,
+      "end": 49.77,
+      "word": " of",
+      "probability": 0.99765
+    },
+    {
+      "start": 49.77,
+      "end": 49.87,
+      "word": " an",
+      "probability": 0.99316
+    },
+    {
+      "start": 49.87,
+      "end": 50.25,
+      "word": " extreme",
+      "probability": 0.99887
+    },
+    {
+      "start": 50.25,
+      "end": 50.83,
+      "word": " environment.",
+      "probability": 0.99631
+    },
+    {
+      "start": 50.83,
+      "end": 52.01,
+      "word": " We",
+      "probability": 0.42415
+    },
+    {
+      "start": 52.01,
+      "end": 53.11,
+      "word": " collected",
+      "probability": 0.95025
+    },
+    {
+      "start": 53.11,
+      "end": 53.41,
+      "word": " RNA",
+      "probability": 0.97237
+    },
+    {
+      "start": 53.41,
+      "end": 53.79,
+      "word": " from",
+      "probability": 0.99315
+    },
+    {
+      "start": 53.79,
+      "end": 54.05,
+      "word": " 20",
+      "probability": 0.95879
+    },
+    {
+      "start": 54.05,
+      "end": 54.57,
+      "word": " salamander",
+      "probability": 0.91559
+    },
+    {
+      "start": 54.57,
+      "end": 54.97,
+      "word": " species",
+      "probability": 0.99614
+    },
+    {
+      "start": 54.97,
+      "end": 55.47,
+      "word": " including",
+      "probability": 0.60074
+    },
+    {
+      "start": 55.47,
+      "end": 55.83,
+      "word": " cave",
+      "probability": 0.90428
+    },
+    {
+      "start": 55.83,
+      "end": 56.05,
+      "word": " and",
+      "probability": 0.9806
+    },
+    {
+      "start": 56.05,
+      "end": 56.29,
+      "word": " surface",
+      "probability": 0.86352
+    },
+    {
+      "start": 56.29,
+      "end": 56.87,
+      "word": " dwellers.",
+      "probability": 0.99287
+    },
+    {
+      "start": 57.19,
+      "end": 57.45,
+      "word": " Using",
+      "probability": 0.99324
+    },
+    {
+      "start": 57.45,
+      "end": 57.77,
+      "word": " computational",
+      "probability": 0.99271
+    },
+    {
+      "start": 57.77,
+      "end": 58.37,
+      "word": " pipelines",
+      "probability": 0.98871
+    },
+    {
+      "start": 58.37,
+      "end": 58.89,
+      "word": " we",
+      "probability": 0.33271
+    },
+    {
+      "start": 58.89,
+      "end": 59.19,
+      "word": " assembled",
+      "probability": 0.87861
+    },
+    {
+      "start": 59.19,
+      "end": 59.39,
+      "word": " our",
+      "probability": 0.48068
+    },
+    {
+      "start": 59.39,
+      "end": 59.71,
+      "word": " RNA",
+      "probability": 0.97725
+    },
+    {
+      "start": 59.71,
+      "end": 59.93,
+      "word": " fragments",
+      "probability": 0.98865
+    },
+    {
+      "start": 59.93,
+      "end": 60.65,
+      "word": " and",
+      "probability": 0.96622
+    },
+    {
+      "start": 60.65,
+      "end": 61.23,
+      "word": " annotated",
+      "probability": 0.92222
+    },
+    {
+      "start": 61.23,
+      "end": 61.35,
+      "word": " them",
+      "probability": 0.97333
+    },
+    {
+      "start": 61.35,
+      "end": 61.49,
+      "word": " to",
+      "probability": 0.9889
+    },
+    {
+      "start": 61.49,
+      "end": 61.87,
+      "word": " identify",
+      "probability": 0.99593
+    },
+    {
+      "start": 61.87,
+      "end": 62.21,
+      "word": " genes",
+      "probability": 0.94483
+    },
+    {
+      "start": 62.21,
+      "end": 62.69,
+      "word": " associated",
+      "probability": 0.9216
+    },
+    {
+      "start": 62.69,
+      "end": 62.97,
+      "word": " with",
+      "probability": 0.99772
+    },
+    {
+      "start": 62.97,
+      "end": 63.51,
+      "word": " subterranean",
+      "probability": 0.89462
+    },
+    {
+      "start": 63.51,
+      "end": 64.23,
+      "word": " characteristics.",
+      "probability": 0.98328
+    },
+    {
+      "start": 65.23,
+      "end": 65.61,
+      "word": " Next",
+      "probability": 0.99005
+    },
+    {
+      "start": 65.61,
+      "end": 65.89,
+      "word": " we",
+      "probability": 0.68273
+    },
+    {
+      "start": 65.89,
+      "end": 66.07,
+      "word": " used",
+      "probability": 0.40405
+    },
+    {
+      "start": 66.07,
+      "end": 66.43,
+      "word": " another",
+      "probability": 0.99455
+    },
+    {
+      "start": 66.43,
+      "end": 66.93,
+      "word": " automated",
+      "probability": 0.99302
+    },
+    {
+      "start": 66.93,
+      "end": 67.19,
+      "word": " pipeline",
+      "probability": 0.99504
+    },
+    {
+      "start": 67.19,
+      "end": 67.57,
+      "word": " to",
+      "probability": 0.99819
+    },
+    {
+      "start": 67.57,
+      "end": 67.87,
+      "word": " detect",
+      "probability": 0.99927
+    },
+    {
+      "start": 67.87,
+      "end": 68.45,
+      "word": " evolutionary",
+      "probability": 0.99088
+    },
+    {
+      "start": 68.45,
+      "end": 69.45,
+      "word": " hotspots,",
+      "probability": 0.81344
+    },
+    {
+      "start": 69.97,
+      "end": 70.03,
+      "word": " the",
+      "probability": 0.98787
+    },
+    {
+      "start": 70.03,
+      "end": 70.25,
+      "word": " genes",
+      "probability": 0.97726
+    },
+    {
+      "start": 70.25,
+      "end": 70.55,
+      "word": " under",
+      "probability": 0.99423
+    },
+    {
+      "start": 70.55,
+      "end": 71.03,
+      "word": " positive",
+      "probability": 0.99183
+    },
+    {
+      "start": 71.03,
+      "end": 71.37,
+      "word": " selection",
+      "probability": 0.99895
+    },
+    {
+      "start": 71.37,
+      "end": 71.85,
+      "word": " by",
+      "probability": 0.95172
+    },
+    {
+      "start": 71.85,
+      "end": 72.13,
+      "word": " evolution",
+      "probability": 0.9805
+    },
+    {
+      "start": 72.13,
+      "end": 72.67,
+      "word": " to",
+      "probability": 0.75196
+    },
+    {
+      "start": 72.67,
+      "end": 72.93,
+      "word": " drive",
+      "probability": 0.98533
+    },
+    {
+      "start": 72.93,
+      "end": 73.21,
+      "word": " change.",
+      "probability": 0.99541
+    },
+    {
+      "start": 74.39,
+      "end": 75.11,
+      "word": " As",
+      "probability": 0.99074
+    },
+    {
+      "start": 75.11,
+      "end": 75.65,
+      "word": " undergrads",
+      "probability": 0.91876
+    },
+    {
+      "start": 75.65,
+      "end": 75.83,
+      "word": " new",
+      "probability": 0.74288
+    },
+    {
+      "start": 75.83,
+      "end": 75.97,
+      "word": " to",
+      "probability": 0.99189
+    },
+    {
+      "start": 75.97,
+      "end": 76.29,
+      "word": " research",
+      "probability": 0.99468
+    },
+    {
+      "start": 76.29,
+      "end": 76.59,
+      "word": " and",
+      "probability": 0.96824
+    },
+    {
+      "start": 76.59,
+      "end": 76.95,
+      "word": " computational",
+      "probability": 0.99666
+    },
+    {
+      "start": 76.95,
+      "end": 77.37,
+      "word": " biology",
+      "probability": 0.99746
+    },
+    {
+      "start": 77.37,
+      "end": 78.25,
+      "word": " we",
+      "probability": 0.56012
+    },
+    {
+      "start": 78.25,
+      "end": 78.45,
+      "word": " faced",
+      "probability": 0.91089
+    },
+    {
+      "start": 78.45,
+      "end": 78.71,
+      "word": " a",
+      "probability": 0.99269
+    },
+    {
+      "start": 78.71,
+      "end": 78.99,
+      "word": " steep",
+      "probability": 0.99739
+    },
+    {
+      "start": 78.99,
+      "end": 79.35,
+      "word": " learning",
+      "probability": 0.99702
+    },
+    {
+      "start": 79.35,
+      "end": 79.73,
+      "word": " curve",
+      "probability": 0.98938
+    },
+    {
+      "start": 79.73,
+      "end": 79.95,
+      "word": " in",
+      "probability": 0.96752
+    },
+    {
+      "start": 79.95,
+      "end": 80.17,
+      "word": " in",
+      "probability": 0.31952
+    },
+    {
+      "start": 80.17,
+      "end": 80.45,
+      "word": " maneuvering",
+      "probability": 0.8834
+    },
+    {
+      "start": 80.45,
+      "end": 80.59,
+      "word": " the",
+      "probability": 0.99268
+    },
+    {
+      "start": 80.59,
+      "end": 80.77,
+      "word": " Linux",
+      "probability": 0.95066
+    },
+    {
+      "start": 80.77,
+      "end": 81.09,
+      "word": " command",
+      "probability": 0.95853
+    },
+    {
+      "start": 81.09,
+      "end": 81.43,
+      "word": " line,",
+      "probability": 0.97772
+    },
+    {
+      "start": 81.77,
+      "end": 82.29,
+      "word": " troubleshooting",
+      "probability": 0.968
+    },
+    {
+      "start": 82.29,
+      "end": 82.57,
+      "word": " pipelines,",
+      "probability": 0.96135
+    },
+    {
+      "start": 83.13,
+      "end": 83.19,
+      "word": " and",
+      "probability": 0.99893
+    },
+    {
+      "start": 83.19,
+      "end": 83.45,
+      "word": " adapting",
+      "probability": 0.99694
+    },
+    {
+      "start": 83.45,
+      "end": 83.89,
+      "word": " programs.",
+      "probability": 0.99606
+    },
+    {
+      "start": 84.77,
+      "end": 84.91,
+      "word": " We",
+      "probability": 0.99538
+    },
+    {
+      "start": 84.91,
+      "end": 85.05,
+      "word": " thank",
+      "probability": 0.99285
+    },
+    {
+      "start": 85.05,
+      "end": 85.37,
+      "word": " Dr.",
+      "probability": 0.95952
+    },
+    {
+      "start": 85.69,
+      "end": 86.03,
+      "word": " Devitt,",
+      "probability": 0.53268
+    },
+    {
+      "start": 86.17,
+      "end": 86.27,
+      "word": " peer",
+      "probability": 0.79433
+    },
+    {
+      "start": 86.27,
+      "end": 86.51,
+      "word": " mentors,",
+      "probability": 0.97301
+    },
+    {
+      "start": 87.11,
+      "end": 87.17,
+      "word": " and",
+      "probability": 0.99332
+    },
+    {
+      "start": 87.17,
+      "end": 87.61,
+      "word": " UT's",
+      "probability": 0.97681
+    },
+    {
+      "start": 87.61,
+      "end": 87.85,
+      "word": " computing",
+      "probability": 0.74992
+    },
+    {
+      "start": 87.85,
+      "end": 88.23,
+      "word": " facility",
+      "probability": 0.98523
+    },
+    {
+      "start": 88.23,
+      "end": 88.65,
+      "word": " staff",
+      "probability": 0.99988
+    },
+    {
+      "start": 88.65,
+      "end": 88.95,
+      "word": " on",
+      "probability": 0.98127
+    },
+    {
+      "start": 88.95,
+      "end": 89.09,
+      "word": " their",
+      "probability": 0.99498
+    },
+    {
+      "start": 89.09,
+      "end": 89.37,
+      "word": " guidance.",
+      "probability": 0.99837
+    },
+    {
+      "start": 90.95,
+      "end": 91.35,
+      "word": " This",
+      "probability": 0.98013
+    },
+    {
+      "start": 91.35,
+      "end": 91.55,
+      "word": " work",
+      "probability": 0.99882
+    },
+    {
+      "start": 91.55,
+      "end": 91.87,
+      "word": " isn't",
+      "probability": 0.97854
+    },
+    {
+      "start": 91.87,
+      "end": 92.03,
+      "word": " just",
+      "probability": 0.99868
+    },
+    {
+      "start": 92.03,
+      "end": 92.31,
+      "word": " about",
+      "probability": 0.99944
+    },
+    {
+      "start": 92.31,
+      "end": 92.85,
+      "word": " salamanders.",
+      "probability": 0.83579
+    },
+    {
+      "start": 93.23,
+      "end": 93.31,
+      "word": " By",
+      "probability": 0.99805
+    },
+    {
+      "start": 93.31,
+      "end": 93.67,
+      "word": " revealing",
+      "probability": 0.99767
+    },
+    {
+      "start": 93.67,
+      "end": 93.97,
+      "word": " how",
+      "probability": 0.99857
+    },
+    {
+      "start": 93.97,
+      "end": 94.09,
+      "word": " the",
+      "probability": 0.99431
+    },
+    {
+      "start": 94.09,
+      "end": 94.47,
+      "word": " environment",
+      "probability": 0.99963
+    },
+    {
+      "start": 94.47,
+      "end": 94.75,
+      "word": " can",
+      "probability": 0.99833
+    },
+    {
+      "start": 94.75,
+      "end": 95.05,
+      "word": " drive",
+      "probability": 0.9966
+    },
+    {
+      "start": 95.05,
+      "end": 95.39,
+      "word": " adaptation,",
+      "probability": 0.99718
+    },
+    {
+      "start": 96.19,
+      "end": 96.31,
+      "word": " we",
+      "probability": 0.99875
+    },
+    {
+      "start": 96.31,
+      "end": 96.43,
+      "word": " can",
+      "probability": 0.99909
+    },
+    {
+      "start": 96.43,
+      "end": 96.73,
+      "word": " better",
+      "probability": 0.99881
+    },
+    {
+      "start": 96.73,
+      "end": 97.15,
+      "word": " protect",
+      "probability": 0.99932
+    },
+    {
+      "start": 97.15,
+      "end": 97.41,
+      "word": " endangered",
+      "probability": 0.96617
+    },
+    {
+      "start": 97.41,
+      "end": 98.03,
+      "word": " species",
+      "probability": 0.99958
+    },
+    {
+      "start": 98.03,
+      "end": 98.33,
+      "word": " in",
+      "probability": 0.52243
+    },
+    {
+      "start": 98.33,
+      "end": 98.51,
+      "word": " changing",
+      "probability": 0.97116
+    },
+    {
+      "start": 98.51,
+      "end": 98.93,
+      "word": " climates.",
+      "probability": 0.99882
+    },
+    {
+      "start": 99.53,
+      "end": 99.63,
+      "word": " In",
+      "probability": 0.98973
+    },
+    {
+      "start": 99.63,
+      "end": 99.87,
+      "word": " humans,",
+      "probability": 0.99659
+    },
+    {
+      "start": 100.25,
+      "end": 100.51,
+      "word": " we",
+      "probability": 0.99949
+    },
+    {
+      "start": 100.51,
+      "end": 100.65,
+      "word": " can",
+      "probability": 0.99938
+    },
+    {
+      "start": 100.65,
+      "end": 101.01,
+      "word": " unlock",
+      "probability": 0.99669
+    },
+    {
+      "start": 101.01,
+      "end": 101.45,
+      "word": " insights",
+      "probability": 0.99362
+    },
+    {
+      "start": 101.45,
+      "end": 101.85,
+      "word": " about",
+      "probability": 0.9933
+    },
+    {
+      "start": 101.85,
+      "end": 102.13,
+      "word": " vision",
+      "probability": 0.99693
+    },
+    {
+      "start": 102.13,
+      "end": 102.51,
+      "word": " disorders,",
+      "probability": 0.99325
+    },
+    {
+      "start": 103.13,
+      "end": 103.17,
+      "word": " limb",
+      "probability": 0.9987
+    },
+    {
+      "start": 103.17,
+      "end": 103.53,
+      "word": " generation,",
+      "probability": 0.99007
+    },
+    {
+      "start": 103.93,
+      "end": 103.97,
+      "word": " and",
+      "probability": 0.99916
+    },
+    {
+      "start": 103.97,
+      "end": 104.65,
+      "word": " craniofacial",
+      "probability": 0.8833
+    },
+    {
+      "start": 104.65,
+      "end": 105.09,
+      "word": " abnormalities.",
+      "probability": 0.98417
+    },
+    {
+      "start": 106.71,
+      "end": 107.35,
+      "word": " Evolution",
+      "probability": 0.98489
+    },
+    {
+      "start": 107.35,
+      "end": 107.73,
+      "word": " is",
+      "probability": 0.99868
+    },
+    {
+      "start": 107.73,
+      "end": 108.13,
+      "word": " nature's",
+      "probability": 0.97053
+    },
+    {
+      "start": 108.13,
+      "end": 108.47,
+      "word": " greatest",
+      "probability": 0.99932
+    },
+    {
+      "start": 108.47,
+      "end": 109.09,
+      "word": " innovator,",
+      "probability": 0.9988
+    },
+    {
+      "start": 109.09,
+      "end": 109.57,
+      "word": " and",
+      "probability": 0.51672
+    },
+    {
+      "start": 109.57,
+      "end": 109.99,
+      "word": " biodiversity",
+      "probability": 0.97932
+    },
+    {
+      "start": 109.99,
+      "end": 110.79,
+      "word": " is",
+      "probability": 0.99255
+    },
+    {
+      "start": 110.79,
+      "end": 110.95,
+      "word": " nature",
+      "probability": 0.93878
+    },
+    {
+      "start": 110.95,
+      "end": 111.39,
+      "word": " itself.",
+      "probability": 0.96271
+    },
+    {
+      "start": 111.99,
+      "end": 112.23,
+      "word": " Studies",
+      "probability": 0.99571
+    },
+    {
+      "start": 112.23,
+      "end": 112.51,
+      "word": " like",
+      "probability": 0.99768
+    },
+    {
+      "start": 112.51,
+      "end": 112.77,
+      "word": " this",
+      "probability": 0.99769
+    },
+    {
+      "start": 112.77,
+      "end": 113.05,
+      "word": " help",
+      "probability": 0.95815
+    },
+    {
+      "start": 113.05,
+      "end": 113.37,
+      "word": " us",
+      "probability": 0.99908
+    },
+    {
+      "start": 113.37,
+      "end": 113.81,
+      "word": " contribute",
+      "probability": 0.99739
+    },
+    {
+      "start": 113.81,
+      "end": 114.09,
+      "word": " to",
+      "probability": 0.99897
+    },
+    {
+      "start": 114.09,
+      "end": 114.37,
+      "word": " safeguards",
+      "probability": 0.98075
+    },
+    {
+      "start": 114.37,
+      "end": 115.05,
+      "word": " for",
+      "probability": 0.89601
+    },
+    {
+      "start": 115.05,
+      "end": 115.23,
+      "word": " not",
+      "probability": 0.99709
+    },
+    {
+      "start": 115.23,
+      "end": 115.63,
+      "word": " only",
+      "probability": 0.99961
+    },
+    {
+      "start": 115.63,
+      "end": 115.89,
+      "word": " our",
+      "probability": 0.94005
+    },
+    {
+      "start": 115.89,
+      "end": 116.25,
+      "word": " small",
+      "probability": 0.99795
+    },
+    {
+      "start": 116.25,
+      "end": 116.59,
+      "word": " local",
+      "probability": 0.96749
+    },
+    {
+      "start": 116.59,
+      "end": 117.21,
+      "word": " salamanders",
+      "probability": 0.84068
+    },
+    {
+      "start": 117.21,
+      "end": 117.77,
+      "word": " but",
+      "probability": 0.54366
+    },
+    {
+      "start": 117.77,
+      "end": 117.89,
+      "word": " the",
+      "probability": 0.99317
+    },
+    {
+      "start": 117.89,
+      "end": 118.25,
+      "word": " entirety",
+      "probability": 0.99958
+    },
+    {
+      "start": 118.25,
+      "end": 118.55,
+      "word": " of",
+      "probability": 0.99695
+    },
+    {
+      "start": 118.55,
+      "end": 118.63,
+      "word": " our",
+      "probability": 0.94572
+    },
+    {
+      "start": 118.63,
+      "end": 118.97,
+      "word": " natural",
+      "probability": 0.99445
+    },
+    {
+      "start": 118.97,
+      "end": 119.49,
+      "word": " heritage.",
+      "probability": 0.99541
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.27,
+      "end": 3.49,
+      "text": " The food we eat, the air we breathe, the medicine we use to heal."
+    },
+    {
+      "start": 4.09,
+      "end": 6.43,
+      "text": " These critical aspects of life depend on biodiversity."
+    },
+    {
+      "start": 7.49,
+      "end": 8.69,
+      "text": " Take salamanders, for instance."
+    },
+    {
+      "start": 9.39,
+      "end": 13.85,
+      "text": " Although they are rarely seen, hidden away under rocks and caves, they are important members"
+    },
+    {
+      "start": 13.85,
+      "end": 19.31,
+      "text": " of our ecosystems, contributing to nutrient cycling, decomposition rates, medical research,"
+    },
+    {
+      "start": 19.67,
+      "end": 21.43,
+      "text": " and indications of environmental quality."
+    },
+    {
+      "start": 22.71,
+      "end": 25.27,
+      "text": " One intriguing question emerges from their ecological significance."
+    },
+    {
+      "start": 25.27,
+      "end": 30.13,
+      "text": " How have the salamanders, deep in the caves of Texas, adapted to their dark habitats?"
+    },
+    {
+      "start": 31.57,
+      "end": 37.95,
+      "text": " Cave-delling salamanders have lost their eyes, gained heightened senses, and adapted to eternal darkness through convergent evolution."
+    },
+    {
+      "start": 39.53,
+      "end": 42.07,
+      "text": " We've been studying these adaptations at the molecular level."
+    },
+    {
+      "start": 43.19,
+      "end": 50.83,
+      "text": " This isn't just a salamander story, it's a window into the resilience of life, how it evolves to overcome the challenges of an extreme environment."
+    },
+    {
+      "start": 50.83,
+      "end": 56.29,
+      "text": " We collected RNA from 20 salamander species including cave and surface"
+    },
+    {
+      "start": 56.29,
+      "end": 61.23,
+      "text": " dwellers. Using computational pipelines we assembled our RNA fragments and annotated"
+    },
+    {
+      "start": 61.23,
+      "end": 65.89,
+      "text": " them to identify genes associated with subterranean characteristics. Next we"
+    },
+    {
+      "start": 65.89,
+      "end": 70.25,
+      "text": " used another automated pipeline to detect evolutionary hotspots, the genes"
+    },
+    {
+      "start": 70.25,
+      "end": 75.97,
+      "text": " under positive selection by evolution to drive change. As undergrads new to"
+    },
+    {
+      "start": 75.97,
+      "end": 79.95,
+      "text": " research and computational biology we faced a steep learning curve in"
+    },
+    {
+      "start": 79.95,
+      "end": 81.43,
+      "text": " in maneuvering the Linux command line,"
+    },
+    {
+      "start": 81.77,
+      "end": 83.89,
+      "text": " troubleshooting pipelines, and adapting programs."
+    },
+    {
+      "start": 84.77,
+      "end": 86.51,
+      "text": " We thank Dr. Tom Devitt, peer mentors,"
+    },
+    {
+      "start": 87.11,
+      "end": 89.37,
+      "text": " and UT's computing facility staff on their guidance."
+    },
+    {
+      "start": 90.95,
+      "end": 92.85,
+      "text": " This work isn't just about salamanders."
+    },
+    {
+      "start": 93.23,
+      "end": 95.39,
+      "text": " By revealing how the environment can drive adaptation,"
+    },
+    {
+      "start": 96.19,
+      "end": 98.03,
+      "text": " we can better protect endangered species"
+    },
+    {
+      "start": 98.03,
+      "end": 98.93,
+      "text": " in changing climates."
+    },
+    {
+      "start": 99.53,
+      "end": 102.51,
+      "text": " In humans, we can unlock insights about vision disorders,"
+    },
+    {
+      "start": 103.13,
+      "end": 105.09,
+      "text": " limb generation, and craniofacial abnormalities."
+    },
+    {
+      "start": 106.71,
+      "end": 109.09,
+      "text": " Evolution is nature's greatest innovator,"
+    },
+    {
+      "start": 109.09,
+      "end": 114.37,
+      "text": " and biodiversity is nature itself. Studies like this help us contribute to safeguards"
+    },
+    {
+      "start": 114.37,
+      "end": 119.49,
+      "text": " for not only our small local salamanders but the entirety of our natural heritage."
+    }
+  ],
+  "created_at": "2026-12-07T13:24:41.275014+08:00"
+}

@@ -1,0 +1,1128 @@
+{
+  "video_id": "V48",
+  "audio_sha256": "fb98e5c4345bd1dfdc3585ef3ed615f95de8807de342ecd0da45e6ac66457209",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 16.21,
+      "end": 16.49,
+      "word": " Hi",
+      "probability": 0.54621
+    },
+    {
+      "start": 16.49,
+      "end": 16.69,
+      "word": " there.",
+      "probability": 0.87258
+    },
+    {
+      "start": 17.17,
+      "end": 17.35,
+      "word": " My",
+      "probability": 0.98784
+    },
+    {
+      "start": 17.35,
+      "end": 17.51,
+      "word": " name",
+      "probability": 0.99184
+    },
+    {
+      "start": 17.51,
+      "end": 17.65,
+      "word": " is",
+      "probability": 0.99456
+    },
+    {
+      "start": 17.65,
+      "end": 17.79,
+      "word": " Elizabeth",
+      "probability": 0.8032
+    },
+    {
+      "start": 17.79,
+      "end": 18.35,
+      "word": " Dike.",
+      "probability": 0.2303
+    },
+    {
+      "start": 18.55,
+      "end": 18.67,
+      "word": " the",
+      "probability": 0.74046
+    },
+    {
+      "start": 18.67,
+      "end": 18.93,
+      "word": " founder",
+      "probability": 0.95842
+    },
+    {
+      "start": 18.93,
+      "end": 19.19,
+      "word": " of",
+      "probability": 0.99566
+    },
+    {
+      "start": 19.19,
+      "end": 19.59,
+      "word": " Mocha",
+      "probability": 0.26978
+    },
+    {
+      "start": 19.59,
+      "end": 19.81,
+      "word": " Foods",
+      "probability": 0.95389
+    },
+    {
+      "start": 19.81,
+      "end": 20.33,
+      "word": " and",
+      "probability": 0.6196
+    },
+    {
+      "start": 20.33,
+      "end": 20.47,
+      "word": " I'm",
+      "probability": 0.48092
+    },
+    {
+      "start": 20.47,
+      "end": 20.61,
+      "word": " a",
+      "probability": 0.71975
+    },
+    {
+      "start": 20.61,
+      "end": 20.63,
+      "word": " social",
+      "probability": 0.15082
+    },
+    {
+      "start": 20.63,
+      "end": 20.97,
+      "word": " developer",
+      "probability": 0.85708
+    },
+    {
+      "start": 20.97,
+      "end": 21.33,
+      "word": " and",
+      "probability": 0.47625
+    },
+    {
+      "start": 21.33,
+      "end": 21.69,
+      "word": " professional.",
+      "probability": 0.90072
+    },
+    {
+      "start": 22.29,
+      "end": 22.55,
+      "word": " In",
+      "probability": 0.94454
+    },
+    {
+      "start": 22.55,
+      "end": 22.79,
+      "word": " Kenya,",
+      "probability": 0.9906
+    },
+    {
+      "start": 23.27,
+      "end": 23.73,
+      "word": " 5",
+      "probability": 0.55413
+    },
+    {
+      "start": 23.73,
+      "end": 24.01,
+      "word": " million",
+      "probability": 0.98223
+    },
+    {
+      "start": 24.01,
+      "end": 24.43,
+      "word": " children",
+      "probability": 0.99119
+    },
+    {
+      "start": 24.43,
+      "end": 24.63,
+      "word": " and",
+      "probability": 0.98968
+    },
+    {
+      "start": 24.63,
+      "end": 24.97,
+      "word": " adults",
+      "probability": 0.99884
+    },
+    {
+      "start": 24.97,
+      "end": 25.29,
+      "word": " living",
+      "probability": 0.98482
+    },
+    {
+      "start": 25.29,
+      "end": 25.57,
+      "word": " at",
+      "probability": 0.94525
+    },
+    {
+      "start": 25.57,
+      "end": 25.65,
+      "word": " the",
+      "probability": 0.97412
+    },
+    {
+      "start": 25.65,
+      "end": 25.91,
+      "word": " base",
+      "probability": 0.32772
+    },
+    {
+      "start": 25.91,
+      "end": 26.01,
+      "word": " of",
+      "probability": 0.99643
+    },
+    {
+      "start": 26.01,
+      "end": 26.13,
+      "word": " the",
+      "probability": 0.93709
+    },
+    {
+      "start": 26.13,
+      "end": 26.37,
+      "word": " pyramid",
+      "probability": 0.95775
+    },
+    {
+      "start": 26.37,
+      "end": 27.01,
+      "word": " are",
+      "probability": 0.8681
+    },
+    {
+      "start": 27.01,
+      "end": 27.15,
+      "word": " at",
+      "probability": 0.84971
+    },
+    {
+      "start": 27.15,
+      "end": 27.23,
+      "word": " a",
+      "probability": 0.53712
+    },
+    {
+      "start": 27.23,
+      "end": 27.41,
+      "word": " risk",
+      "probability": 0.99107
+    },
+    {
+      "start": 27.41,
+      "end": 27.59,
+      "word": " of",
+      "probability": 0.89562
+    },
+    {
+      "start": 27.59,
+      "end": 27.83,
+      "word": " malnutrition.",
+      "probability": 0.97404
+    },
+    {
+      "start": 28.71,
+      "end": 28.95,
+      "word": " This",
+      "probability": 0.99202
+    },
+    {
+      "start": 28.95,
+      "end": 29.15,
+      "word": " has",
+      "probability": 0.99794
+    },
+    {
+      "start": 29.15,
+      "end": 29.33,
+      "word": " been",
+      "probability": 0.99266
+    },
+    {
+      "start": 29.33,
+      "end": 29.59,
+      "word": " caused",
+      "probability": 0.99476
+    },
+    {
+      "start": 29.59,
+      "end": 29.89,
+      "word": " by",
+      "probability": 0.99731
+    },
+    {
+      "start": 29.89,
+      "end": 30.01,
+      "word": " an",
+      "probability": 0.9815
+    },
+    {
+      "start": 30.01,
+      "end": 30.29,
+      "word": " increase",
+      "probability": 0.98857
+    },
+    {
+      "start": 30.29,
+      "end": 30.51,
+      "word": " in",
+      "probability": 0.99544
+    },
+    {
+      "start": 30.51,
+      "end": 30.61,
+      "word": " the",
+      "probability": 0.99287
+    },
+    {
+      "start": 30.61,
+      "end": 30.87,
+      "word": " prices",
+      "probability": 0.78456
+    },
+    {
+      "start": 30.87,
+      "end": 31.17,
+      "word": " of",
+      "probability": 0.99603
+    },
+    {
+      "start": 31.17,
+      "end": 31.49,
+      "word": " commonly",
+      "probability": 0.95705
+    },
+    {
+      "start": 31.49,
+      "end": 31.91,
+      "word": " consumed",
+      "probability": 0.96389
+    },
+    {
+      "start": 31.91,
+      "end": 32.43,
+      "word": " foods",
+      "probability": 0.85517
+    },
+    {
+      "start": 32.43,
+      "end": 32.73,
+      "word": " such",
+      "probability": 0.81846
+    },
+    {
+      "start": 32.73,
+      "end": 32.97,
+      "word": " as",
+      "probability": 0.99906
+    },
+    {
+      "start": 32.97,
+      "end": 33.13,
+      "word": " maize",
+      "probability": 0.73404
+    },
+    {
+      "start": 33.13,
+      "end": 33.35,
+      "word": " and",
+      "probability": 0.64626
+    },
+    {
+      "start": 33.35,
+      "end": 33.55,
+      "word": " wheat",
+      "probability": 0.91834
+    },
+    {
+      "start": 33.55,
+      "end": 33.85,
+      "word": " flam,",
+      "probability": 0.73237
+    },
+    {
+      "start": 34.25,
+      "end": 34.35,
+      "word": " which",
+      "probability": 0.99616
+    },
+    {
+      "start": 34.35,
+      "end": 34.53,
+      "word": " has",
+      "probability": 0.98068
+    },
+    {
+      "start": 34.53,
+      "end": 34.69,
+      "word": " been",
+      "probability": 0.99096
+    },
+    {
+      "start": 34.69,
+      "end": 34.97,
+      "word": " caused",
+      "probability": 0.99723
+    },
+    {
+      "start": 34.97,
+      "end": 35.27,
+      "word": " by",
+      "probability": 0.99757
+    },
+    {
+      "start": 35.27,
+      "end": 35.49,
+      "word": " an",
+      "probability": 0.99171
+    },
+    {
+      "start": 35.49,
+      "end": 35.87,
+      "word": " increase",
+      "probability": 0.99572
+    },
+    {
+      "start": 35.87,
+      "end": 36.11,
+      "word": " in",
+      "probability": 0.99387
+    },
+    {
+      "start": 36.11,
+      "end": 36.21,
+      "word": " the",
+      "probability": 0.99367
+    },
+    {
+      "start": 36.21,
+      "end": 36.45,
+      "word": " cases",
+      "probability": 0.9737
+    },
+    {
+      "start": 36.45,
+      "end": 36.67,
+      "word": " of",
+      "probability": 0.89141
+    },
+    {
+      "start": 36.67,
+      "end": 36.85,
+      "word": " drought",
+      "probability": 0.47303
+    },
+    {
+      "start": 36.85,
+      "end": 37.05,
+      "word": " in",
+      "probability": 0.96409
+    },
+    {
+      "start": 37.05,
+      "end": 37.17,
+      "word": " the",
+      "probability": 0.97545
+    },
+    {
+      "start": 37.17,
+      "end": 37.45,
+      "word": " country.",
+      "probability": 0.99223
+    },
+    {
+      "start": 38.13,
+      "end": 38.27,
+      "word": " On",
+      "probability": 0.99225
+    },
+    {
+      "start": 38.27,
+      "end": 38.37,
+      "word": " the",
+      "probability": 0.99682
+    },
+    {
+      "start": 38.37,
+      "end": 38.49,
+      "word": " other",
+      "probability": 0.99882
+    },
+    {
+      "start": 38.49,
+      "end": 38.79,
+      "word": " hand,",
+      "probability": 0.99679
+    },
+    {
+      "start": 39.11,
+      "end": 39.47,
+      "word": " 60",
+      "probability": 0.94833
+    },
+    {
+      "start": 39.47,
+      "end": 39.79,
+      "word": "%",
+      "probability": 0.8616
+    },
+    {
+      "start": 39.79,
+      "end": 46.11,
+      "word": " of",
+      "probability": 0.92815
+    },
+    {
+      "start": 46.11,
+      "end": 46.23,
+      "word": " It",
+      "probability": 0.12786
+    },
+    {
+      "start": 46.23,
+      "end": 46.33,
+      "word": " is",
+      "probability": 0.7772
+    },
+    {
+      "start": 46.33,
+      "end": 46.65,
+      "word": " included",
+      "probability": 0.88243
+    },
+    {
+      "start": 46.65,
+      "end": 47.15,
+      "word": " exploitation",
+      "probability": 0.09169
+    },
+    {
+      "start": 47.15,
+      "end": 47.45,
+      "word": " by",
+      "probability": 0.78128
+    },
+    {
+      "start": 47.45,
+      "end": 47.89,
+      "word": " middlemen",
+      "probability": 0.75444
+    },
+    {
+      "start": 47.89,
+      "end": 48.37,
+      "word": " and",
+      "probability": 0.78917
+    },
+    {
+      "start": 48.37,
+      "end": 48.53,
+      "word": " lack",
+      "probability": 0.97435
+    },
+    {
+      "start": 48.53,
+      "end": 48.71,
+      "word": " of",
+      "probability": 0.99662
+    },
+    {
+      "start": 48.71,
+      "end": 48.81,
+      "word": " a",
+      "probability": 0.96262
+    },
+    {
+      "start": 48.81,
+      "end": 49.13,
+      "word": " constant",
+      "probability": 0.97388
+    },
+    {
+      "start": 49.13,
+      "end": 49.61,
+      "word": " market",
+      "probability": 0.98185
+    },
+    {
+      "start": 49.61,
+      "end": 49.89,
+      "word": " for",
+      "probability": 0.9925
+    },
+    {
+      "start": 49.89,
+      "end": 50.05,
+      "word": " their",
+      "probability": 0.9337
+    },
+    {
+      "start": 50.05,
+      "end": 50.33,
+      "word": " produce.",
+      "probability": 0.98662
+    },
+    {
+      "start": 51.11,
+      "end": 51.45,
+      "word": " At",
+      "probability": 0.80564
+    },
+    {
+      "start": 51.45,
+      "end": 51.85,
+      "word": " Muhoku",
+      "probability": 0.43883
+    },
+    {
+      "start": 51.85,
+      "end": 52.13,
+      "word": " Foods,",
+      "probability": 0.29987
+    },
+    {
+      "start": 52.59,
+      "end": 52.69,
+      "word": " we",
+      "probability": 0.9867
+    },
+    {
+      "start": 52.69,
+      "end": 52.99,
+      "word": " process",
+      "probability": 0.66367
+    },
+    {
+      "start": 52.99,
+      "end": 53.21,
+      "word": " the",
+      "probability": 0.4696
+    },
+    {
+      "start": 53.21,
+      "end": 53.85,
+      "word": " savantubas",
+      "probability": 0.55536
+    },
+    {
+      "start": 53.85,
+      "end": 54.11,
+      "word": " into",
+      "probability": 0.9767
+    },
+    {
+      "start": 54.11,
+      "end": 54.51,
+      "word": " affordable",
+      "probability": 0.45685
+    },
+    {
+      "start": 54.51,
+      "end": 55.13,
+      "word": " and",
+      "probability": 0.91129
+    },
+    {
+      "start": 55.13,
+      "end": 55.45,
+      "word": " nutritious,",
+      "probability": 0.9882
+    },
+    {
+      "start": 55.85,
+      "end": 56.09,
+      "word": " gluten",
+      "probability": 0.4648
+    },
+    {
+      "start": 56.09,
+      "end": 56.43,
+      "word": "-free",
+      "probability": 0.8461
+    },
+    {
+      "start": 56.43,
+      "end": 56.69,
+      "word": " flour",
+      "probability": 0.38143
+    },
+    {
+      "start": 56.69,
+      "end": 57.19,
+      "word": " for",
+      "probability": 0.78006
+    },
+    {
+      "start": 57.19,
+      "end": 57.29,
+      "word": " the",
+      "probability": 0.61349
+    },
+    {
+      "start": 57.29,
+      "end": 57.45,
+      "word": " low",
+      "probability": 0.9415
+    },
+    {
+      "start": 57.45,
+      "end": 57.67,
+      "word": " and",
+      "probability": 0.91002
+    },
+    {
+      "start": 57.67,
+      "end": 57.85,
+      "word": " middle",
+      "probability": 0.99231
+    },
+    {
+      "start": 57.85,
+      "end": 58.15,
+      "word": " income",
+      "probability": 0.87069
+    },
+    {
+      "start": 58.15,
+      "end": 58.43,
+      "word": " as",
+      "probability": 0.07851
+    },
+    {
+      "start": 58.43,
+      "end": 58.67,
+      "word": " in",
+      "probability": 0.472
+    },
+    {
+      "start": 58.67,
+      "end": 58.85,
+      "word": " Kenya.",
+      "probability": 0.77191
+    },
+    {
+      "start": 59.59,
+      "end": 59.69,
+      "word": " We",
+      "probability": 0.99201
+    },
+    {
+      "start": 59.69,
+      "end": 59.81,
+      "word": " work",
+      "probability": 0.95626
+    },
+    {
+      "start": 59.81,
+      "end": 60.01,
+      "word": " with",
+      "probability": 0.98514
+    },
+    {
+      "start": 60.01,
+      "end": 60.13,
+      "word": " over",
+      "probability": 0.98367
+    },
+    {
+      "start": 60.13,
+      "end": 60.43,
+      "word": " 8",
+      "probability": 0.73616
+    },
+    {
+      "start": 60.43,
+      "end": 60.79,
+      "word": ",000",
+      "probability": 0.97038
+    },
+    {
+      "start": 60.79,
+      "end": 61.03,
+      "word": " small",
+      "probability": 0.91659
+    },
+    {
+      "start": 61.03,
+      "end": 61.37,
+      "word": "-holder",
+      "probability": 0.3111
+    },
+    {
+      "start": 61.37,
+      "end": 61.67,
+      "word": " farmers",
+      "probability": 0.99563
+    },
+    {
+      "start": 61.67,
+      "end": 62.25,
+      "word": " while",
+      "probability": 0.65215
+    },
+    {
+      "start": 62.25,
+      "end": 62.39,
+      "word": " we",
+      "probability": 0.9757
+    },
+    {
+      "start": 62.39,
+      "end": 62.55,
+      "word": " train",
+      "probability": 0.91281
+    },
+    {
+      "start": 62.55,
+      "end": 62.79,
+      "word": " them",
+      "probability": 0.98929
+    },
+    {
+      "start": 62.79,
+      "end": 62.93,
+      "word": " on",
+      "probability": 0.54001
+    },
+    {
+      "start": 62.93,
+      "end": 63.15,
+      "word": " how",
+      "probability": 0.93027
+    },
+    {
+      "start": 63.15,
+      "end": 63.31,
+      "word": " to",
+      "probability": 0.97676
+    },
+    {
+      "start": 63.31,
+      "end": 63.49,
+      "word": " farm",
+      "probability": 0.29134
+    },
+    {
+      "start": 63.49,
+      "end": 63.65,
+      "word": " the",
+      "probability": 0.82294
+    },
+    {
+      "start": 63.65,
+      "end": 64.41,
+      "word": " savantubas",
+      "probability": 0.88838
+    },
+    {
+      "start": 64.41,
+      "end": 64.93,
+      "word": " and",
+      "probability": 0.95127
+    },
+    {
+      "start": 64.93,
+      "end": 65.13,
+      "word": " provide",
+      "probability": 0.99735
+    },
+    {
+      "start": 65.13,
+      "end": 65.41,
+      "word": " them",
+      "probability": 0.9952
+    },
+    {
+      "start": 65.41,
+      "end": 65.55,
+      "word": " with",
+      "probability": 0.99065
+    },
+    {
+      "start": 65.55,
+      "end": 65.65,
+      "word": " a",
+      "probability": 0.67348
+    },
+    {
+      "start": 65.65,
+      "end": 65.89,
+      "word": " market",
+      "probability": 0.99593
+    },
+    {
+      "start": 65.89,
+      "end": 66.13,
+      "word": " for",
+      "probability": 0.99551
+    },
+    {
+      "start": 66.13,
+      "end": 66.27,
+      "word": " their",
+      "probability": 0.98507
+    },
+    {
+      "start": 66.27,
+      "end": 66.61,
+      "word": " produce",
+      "probability": 0.99785
+    },
+    {
+      "start": 66.61,
+      "end": 66.93,
+      "word": " by",
+      "probability": 0.87809
+    },
+    {
+      "start": 66.93,
+      "end": 67.31,
+      "word": " purchasing",
+      "probability": 0.91549
+    },
+    {
+      "start": 67.31,
+      "end": 67.55,
+      "word": " the",
+      "probability": 0.98019
+    },
+    {
+      "start": 67.55,
+      "end": 67.87,
+      "word": " tubas",
+      "probability": 0.59946
+    },
+    {
+      "start": 67.87,
+      "end": 68.07,
+      "word": " from",
+      "probability": 0.99503
+    },
+    {
+      "start": 68.07,
+      "end": 68.27,
+      "word": " them.",
+      "probability": 0.94653
+    },
+    {
+      "start": 69.07,
+      "end": 69.49,
+      "word": " Kansawa",
+      "probability": 0.31441
+    },
+    {
+      "start": 69.49,
+      "end": 69.71,
+      "word": " is",
+      "probability": 0.99001
+    },
+    {
+      "start": 69.71,
+      "end": 69.83,
+      "word": " a",
+      "probability": 0.94251
+    },
+    {
+      "start": 69.83,
+      "end": 70.01,
+      "word": " drought",
+      "probability": 0.11534
+    },
+    {
+      "start": 70.01,
+      "end": 70.33,
+      "word": " resistant",
+      "probability": 0.82308
+    },
+    {
+      "start": 70.33,
+      "end": 70.79,
+      "word": " crop",
+      "probability": 0.95977
+    },
+    {
+      "start": 70.79,
+      "end": 71.31,
+      "word": " and",
+      "probability": 0.94235
+    },
+    {
+      "start": 71.31,
+      "end": 71.49,
+      "word": " can",
+      "probability": 0.99719
+    },
+    {
+      "start": 71.49,
+      "end": 71.79,
+      "word": " grow",
+      "probability": 0.99637
+    },
+    {
+      "start": 71.79,
+      "end": 72.01,
+      "word": " in",
+      "probability": 0.98931
+    },
+    {
+      "start": 72.01,
+      "end": 72.35,
+      "word": " any",
+      "probability": 0.99026
+    },
+    {
+      "start": 72.35,
+      "end": 72.65,
+      "word": " weather",
+      "probability": 0.97806
+    },
+    {
+      "start": 72.65,
+      "end": 73.03,
+      "word": " condition",
+      "probability": 0.90529
+    },
+    {
+      "start": 73.03,
+      "end": 73.73,
+      "word": " and",
+      "probability": 0.94223
+    },
+    {
+      "start": 73.73,
+      "end": 73.95,
+      "word": " can",
+      "probability": 0.95404
+    },
+    {
+      "start": 73.95,
+      "end": 74.27,
+      "word": " end",
+      "probability": 0.08098
+    },
+    {
+      "start": 74.27,
+      "end": 74.63,
+      "word": " It's",
+      "probability": 0.56699
+    },
+    {
+      "start": 74.63,
+      "end": 74.79,
+      "word": " very",
+      "probability": 0.96143
+    },
+    {
+      "start": 74.79,
+      "end": 75.13,
+      "word": " easy",
+      "probability": 0.9985
+    },
+    {
+      "start": 75.13,
+      "end": 75.31,
+      "word": " to",
+      "probability": 0.99272
+    },
+    {
+      "start": 75.31,
+      "end": 75.59,
+      "word": " confirm.",
+      "probability": 0.2074
+    },
+    {
+      "start": 76.25,
+      "end": 76.33,
+      "word": " Thank",
+      "probability": 0.98415
+    },
+    {
+      "start": 76.33,
+      "end": 76.51,
+      "word": " you.",
+      "probability": 0.98479
+    }
+  ],
+  "segments": [
+    {
+      "start": 16.21,
+      "end": 20.97,
+      "text": " Hi there. My name is Elizabeth Dike. I'm the founder of Mocha Foods and I'm a social developer"
+    },
+    {
+      "start": 20.97,
+      "end": 26.37,
+      "text": " and professional. In Kenya, 5 million children and adults living at the base of the pyramid"
+    },
+    {
+      "start": 26.37,
+      "end": 31.17,
+      "text": " are at a risk of malnutrition. This has been caused by an increase in the prices of"
+    },
+    {
+      "start": 31.17,
+      "end": 35.49,
+      "text": " commonly consumed foods such as maize and wheat flam, which has been caused by an"
+    },
+    {
+      "start": 35.49,
+      "end": 46.11,
+      "text": " increase in the cases of drought in the country. On the other hand, 60% of small"
+    },
+    {
+      "start": 46.11,
+      "end": 50.33,
+      "text": " It is included exploitation by middlemen and lack of a constant market for their produce."
+    },
+    {
+      "start": 51.11,
+      "end": 56.43,
+      "text": " At Muhoku Foods, we process the savantubas into affordable and nutritious, gluten-free"
+    },
+    {
+      "start": 56.43,
+      "end": 58.85,
+      "text": " flour for the low and middle income as in Kenya."
+    },
+    {
+      "start": 59.59,
+      "end": 64.41,
+      "text": " We work with over 8,000 small-holder farmers while we train them on how to farm the savantubas"
+    },
+    {
+      "start": 64.41,
+      "end": 68.27,
+      "text": " and provide them with a market for their produce by purchasing the tubas from them."
+    },
+    {
+      "start": 69.07,
+      "end": 74.27,
+      "text": " Kansawa is a drought resistant crop and can grow in any weather condition and can end"
+    },
+    {
+      "start": 74.27,
+      "end": 76.51,
+      "text": " It's very easy to confirm. Thank you."
+    }
+  ],
+  "created_at": "2026-12-07T13:29:50.464211+08:00"
+}

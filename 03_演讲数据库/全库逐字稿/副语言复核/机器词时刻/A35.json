@@ -1,0 +1,1239 @@
+{
+  "video_id": "A35",
+  "audio_sha256": "a3c15327a61cc3fb0cad05b89f8dcca9822006d888bcaf622ab285111e925f1a",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 11.15,
+      "end": 11.59,
+      "word": " Hi,",
+      "probability": 0.63957
+    },
+    {
+      "start": 11.73,
+      "end": 11.87,
+      "word": " we're",
+      "probability": 0.96936
+    },
+    {
+      "start": 11.87,
+      "end": 12.03,
+      "word": " Avery",
+      "probability": 0.38748
+    },
+    {
+      "start": 12.03,
+      "end": 12.33,
+      "word": " and",
+      "probability": 0.98196
+    },
+    {
+      "start": 12.33,
+      "end": 12.57,
+      "word": " Sarah.",
+      "probability": 0.82688
+    },
+    {
+      "start": 12.81,
+      "end": 12.85,
+      "word": " We're",
+      "probability": 0.97673
+    },
+    {
+      "start": 12.85,
+      "end": 13.03,
+      "word": " seniors",
+      "probability": 0.93616
+    },
+    {
+      "start": 13.03,
+      "end": 13.41,
+      "word": " at",
+      "probability": 0.98452
+    },
+    {
+      "start": 13.41,
+      "end": 13.51,
+      "word": " the",
+      "probability": 0.97133
+    },
+    {
+      "start": 13.51,
+      "end": 13.91,
+      "word": " University",
+      "probability": 0.98302
+    },
+    {
+      "start": 13.91,
+      "end": 14.11,
+      "word": " of",
+      "probability": 0.99697
+    },
+    {
+      "start": 14.11,
+      "end": 14.37,
+      "word": " Texas",
+      "probability": 0.98474
+    },
+    {
+      "start": 14.37,
+      "end": 14.73,
+      "word": " and",
+      "probability": 0.81953
+    },
+    {
+      "start": 14.73,
+      "end": 15.05,
+      "word": " interns",
+      "probability": 0.9342
+    },
+    {
+      "start": 15.05,
+      "end": 15.39,
+      "word": " at",
+      "probability": 0.98841
+    },
+    {
+      "start": 15.39,
+      "end": 15.59,
+      "word": " Red",
+      "probability": 0.76686
+    },
+    {
+      "start": 15.59,
+      "end": 15.89,
+      "word": " Arena,",
+      "probability": 0.78785
+    },
+    {
+      "start": 16.07,
+      "end": 16.09,
+      "word": " a",
+      "probability": 0.96705
+    },
+    {
+      "start": 16.09,
+      "end": 16.23,
+      "word": " non",
+      "probability": 0.30401
+    },
+    {
+      "start": 16.23,
+      "end": 16.59,
+      "word": "-profit",
+      "probability": 0.97548
+    },
+    {
+      "start": 16.59,
+      "end": 16.81,
+      "word": " and",
+      "probability": 0.46874
+    },
+    {
+      "start": 16.81,
+      "end": 16.95,
+      "word": " dripping",
+      "probability": 0.9065
+    },
+    {
+      "start": 16.95,
+      "end": 17.27,
+      "word": " springs",
+      "probability": 0.87132
+    },
+    {
+      "start": 17.27,
+      "end": 17.65,
+      "word": " where",
+      "probability": 0.85362
+    },
+    {
+      "start": 17.65,
+      "end": 17.81,
+      "word": " we're",
+      "probability": 0.97099
+    },
+    {
+      "start": 17.81,
+      "end": 18.05,
+      "word": " learning",
+      "probability": 0.9975
+    },
+    {
+      "start": 18.05,
+      "end": 18.25,
+      "word": " about",
+      "probability": 0.98006
+    },
+    {
+      "start": 18.25,
+      "end": 18.47,
+      "word": " how",
+      "probability": 0.99641
+    },
+    {
+      "start": 18.47,
+      "end": 18.75,
+      "word": " horses",
+      "probability": 0.95741
+    },
+    {
+      "start": 18.75,
+      "end": 19.01,
+      "word": " can",
+      "probability": 0.99685
+    },
+    {
+      "start": 19.01,
+      "end": 19.23,
+      "word": " empower",
+      "probability": 0.99787
+    },
+    {
+      "start": 19.23,
+      "end": 19.69,
+      "word": " children",
+      "probability": 0.98001
+    },
+    {
+      "start": 19.69,
+      "end": 19.87,
+      "word": " and",
+      "probability": 0.99055
+    },
+    {
+      "start": 19.87,
+      "end": 19.99,
+      "word": " their",
+      "probability": 0.99283
+    },
+    {
+      "start": 19.99,
+      "end": 20.27,
+      "word": " families",
+      "probability": 0.9927
+    },
+    {
+      "start": 20.27,
+      "end": 20.57,
+      "word": " through",
+      "probability": 0.87431
+    },
+    {
+      "start": 20.57,
+      "end": 20.83,
+      "word": " hippo",
+      "probability": 0.42043
+    },
+    {
+      "start": 20.83,
+      "end": 21.03,
+      "word": " therapy.",
+      "probability": 0.90417
+    },
+    {
+      "start": 21.91,
+      "end": 22.23,
+      "word": " Hippo",
+      "probability": 0.78201
+    },
+    {
+      "start": 22.23,
+      "end": 22.41,
+      "word": " therapy",
+      "probability": 0.95819
+    },
+    {
+      "start": 22.41,
+      "end": 22.75,
+      "word": " is",
+      "probability": 0.98842
+    },
+    {
+      "start": 22.75,
+      "end": 22.83,
+      "word": " a",
+      "probability": 0.98712
+    },
+    {
+      "start": 22.83,
+      "end": 22.99,
+      "word": " tool",
+      "probability": 0.9992
+    },
+    {
+      "start": 22.99,
+      "end": 23.29,
+      "word": " used",
+      "probability": 0.96953
+    },
+    {
+      "start": 23.29,
+      "end": 23.41,
+      "word": " in",
+      "probability": 0.97635
+    },
+    {
+      "start": 23.41,
+      "end": 23.67,
+      "word": " physical,",
+      "probability": 0.98923
+    },
+    {
+      "start": 23.91,
+      "end": 24.25,
+      "word": " occupational,",
+      "probability": 0.96245
+    },
+    {
+      "start": 24.65,
+      "end": 24.91,
+      "word": " speech",
+      "probability": 0.99793
+    },
+    {
+      "start": 24.91,
+      "end": 25.25,
+      "word": " therapy",
+      "probability": 0.99892
+    },
+    {
+      "start": 25.25,
+      "end": 25.61,
+      "word": " that",
+      "probability": 0.98994
+    },
+    {
+      "start": 25.61,
+      "end": 26.07,
+      "word": " utilizes",
+      "probability": 0.99502
+    },
+    {
+      "start": 26.45,
+      "end": 26.71,
+      "word": " the",
+      "probability": 0.98996
+    },
+    {
+      "start": 26.71,
+      "end": 26.99,
+      "word": " natural",
+      "probability": 0.98073
+    },
+    {
+      "start": 26.99,
+      "end": 27.41,
+      "word": " gait",
+      "probability": 0.67718
+    },
+    {
+      "start": 27.41,
+      "end": 27.53,
+      "word": " and",
+      "probability": 0.94869
+    },
+    {
+      "start": 27.53,
+      "end": 27.69,
+      "word": " movement",
+      "probability": 0.99907
+    },
+    {
+      "start": 27.69,
+      "end": 28.03,
+      "word": " of",
+      "probability": 0.99708
+    },
+    {
+      "start": 28.03,
+      "end": 28.09,
+      "word": " a",
+      "probability": 0.97911
+    },
+    {
+      "start": 28.09,
+      "end": 28.27,
+      "word": " horse",
+      "probability": 0.99524
+    },
+    {
+      "start": 28.27,
+      "end": 28.45,
+      "word": " to",
+      "probability": 0.99124
+    },
+    {
+      "start": 28.45,
+      "end": 28.67,
+      "word": " provide",
+      "probability": 0.91572
+    },
+    {
+      "start": 28.67,
+      "end": 29.09,
+      "word": " motor",
+      "probability": 0.9918
+    },
+    {
+      "start": 29.09,
+      "end": 29.37,
+      "word": " and",
+      "probability": 0.95784
+    },
+    {
+      "start": 29.37,
+      "end": 29.73,
+      "word": " sensory",
+      "probability": 0.99868
+    },
+    {
+      "start": 29.73,
+      "end": 30.07,
+      "word": " input.",
+      "probability": 0.9884
+    },
+    {
+      "start": 32.16,
+      "end": 32.4,
+      "word": " But",
+      "probability": 0.65878
+    },
+    {
+      "start": 32.4,
+      "end": 32.6,
+      "word": " why",
+      "probability": 0.93414
+    },
+    {
+      "start": 32.6,
+      "end": 32.9,
+      "word": " horses?",
+      "probability": 0.99057
+    },
+    {
+      "start": 33.78,
+      "end": 34.04,
+      "word": " First,",
+      "probability": 0.99178
+    },
+    {
+      "start": 34.56,
+      "end": 34.68,
+      "word": " the",
+      "probability": 0.99259
+    },
+    {
+      "start": 34.68,
+      "end": 34.82,
+      "word": " average",
+      "probability": 0.9951
+    },
+    {
+      "start": 34.82,
+      "end": 35.1,
+      "word": " horse",
+      "probability": 0.99916
+    },
+    {
+      "start": 35.1,
+      "end": 35.36,
+      "word": " walks",
+      "probability": 0.99194
+    },
+    {
+      "start": 35.36,
+      "end": 35.58,
+      "word": " at",
+      "probability": 0.99877
+    },
+    {
+      "start": 35.58,
+      "end": 35.62,
+      "word": " a",
+      "probability": 0.99425
+    },
+    {
+      "start": 35.62,
+      "end": 35.78,
+      "word": " rate",
+      "probability": 0.99943
+    },
+    {
+      "start": 35.78,
+      "end": 35.96,
+      "word": " of",
+      "probability": 0.9953
+    },
+    {
+      "start": 35.96,
+      "end": 36.36,
+      "word": " approximately",
+      "probability": 0.99598
+    },
+    {
+      "start": 36.36,
+      "end": 36.8,
+      "word": " 100",
+      "probability": 0.96607
+    },
+    {
+      "start": 36.8,
+      "end": 37.1,
+      "word": " steps",
+      "probability": 0.99368
+    },
+    {
+      "start": 37.1,
+      "end": 37.32,
+      "word": " per",
+      "probability": 0.99088
+    },
+    {
+      "start": 37.32,
+      "end": 37.54,
+      "word": " minute,",
+      "probability": 0.99827
+    },
+    {
+      "start": 37.82,
+      "end": 38.1,
+      "word": " meaning",
+      "probability": 0.99835
+    },
+    {
+      "start": 38.1,
+      "end": 38.3,
+      "word": " that",
+      "probability": 0.66028
+    },
+    {
+      "start": 38.3,
+      "end": 38.48,
+      "word": " just",
+      "probability": 0.95955
+    },
+    {
+      "start": 38.48,
+      "end": 38.92,
+      "word": " 15",
+      "probability": 0.95625
+    },
+    {
+      "start": 38.92,
+      "end": 39.26,
+      "word": " minutes",
+      "probability": 0.99171
+    },
+    {
+      "start": 39.26,
+      "end": 39.56,
+      "word": " of",
+      "probability": 0.98024
+    },
+    {
+      "start": 39.56,
+      "end": 39.9,
+      "word": " equine",
+      "probability": 0.89401
+    },
+    {
+      "start": 39.9,
+      "end": 40.12,
+      "word": " movement",
+      "probability": 0.99222
+    },
+    {
+      "start": 40.12,
+      "end": 40.46,
+      "word": " can",
+      "probability": 0.95108
+    },
+    {
+      "start": 40.46,
+      "end": 40.7,
+      "word": " represent",
+      "probability": 0.99289
+    },
+    {
+      "start": 40.7,
+      "end": 41.8,
+      "word": " 1500",
+      "probability": 0.78345
+    },
+    {
+      "start": 41.8,
+      "end": 42.46,
+      "word": " neuromotor",
+      "probability": 0.82296
+    },
+    {
+      "start": 42.46,
+      "end": 42.78,
+      "word": " inputs",
+      "probability": 0.9742
+    },
+    {
+      "start": 42.78,
+      "end": 43.08,
+      "word": " to",
+      "probability": 0.99578
+    },
+    {
+      "start": 43.08,
+      "end": 43.12,
+      "word": " the",
+      "probability": 0.99679
+    },
+    {
+      "start": 43.12,
+      "end": 43.4,
+      "word": " patient,",
+      "probability": 0.9959
+    },
+    {
+      "start": 43.64,
+      "end": 43.7,
+      "word": " which",
+      "probability": 0.99702
+    },
+    {
+      "start": 43.7,
+      "end": 43.82,
+      "word": " are",
+      "probability": 0.93522
+    },
+    {
+      "start": 43.82,
+      "end": 44.06,
+      "word": " signals",
+      "probability": 0.99869
+    },
+    {
+      "start": 44.06,
+      "end": 44.24,
+      "word": " from",
+      "probability": 0.99535
+    },
+    {
+      "start": 44.24,
+      "end": 44.34,
+      "word": " the",
+      "probability": 0.97051
+    },
+    {
+      "start": 44.34,
+      "end": 44.52,
+      "word": " nervous",
+      "probability": 0.99917
+    },
+    {
+      "start": 44.52,
+      "end": 44.82,
+      "word": " system",
+      "probability": 0.9986
+    },
+    {
+      "start": 44.82,
+      "end": 45.02,
+      "word": " that",
+      "probability": 0.99484
+    },
+    {
+      "start": 45.02,
+      "end": 45.34,
+      "word": " control",
+      "probability": 0.99652
+    },
+    {
+      "start": 45.34,
+      "end": 45.52,
+      "word": " and",
+      "probability": 0.97621
+    },
+    {
+      "start": 45.52,
+      "end": 45.8,
+      "word": " influence",
+      "probability": 0.9976
+    },
+    {
+      "start": 45.8,
+      "end": 46.04,
+      "word": " muscle",
+      "probability": 0.99826
+    },
+    {
+      "start": 46.04,
+      "end": 46.4,
+      "word": " activity.",
+      "probability": 0.99651
+    },
+    {
+      "start": 46.92,
+      "end": 47.4,
+      "word": " Additionally,",
+      "probability": 0.99628
+    },
+    {
+      "start": 47.86,
+      "end": 48.08,
+      "word": " the",
+      "probability": 0.99652
+    },
+    {
+      "start": 48.08,
+      "end": 48.26,
+      "word": " movement",
+      "probability": 0.99642
+    },
+    {
+      "start": 48.26,
+      "end": 48.44,
+      "word": " of",
+      "probability": 0.99725
+    },
+    {
+      "start": 48.44,
+      "end": 48.52,
+      "word": " the",
+      "probability": 0.99701
+    },
+    {
+      "start": 48.52,
+      "end": 48.7,
+      "word": " horse",
+      "probability": 0.9896
+    },
+    {
+      "start": 48.7,
+      "end": 49.22,
+      "word": " mimics",
+      "probability": 0.99603
+    },
+    {
+      "start": 49.22,
+      "end": 49.32,
+      "word": " the",
+      "probability": 0.99862
+    },
+    {
+      "start": 49.32,
+      "end": 49.46,
+      "word": " normal",
+      "probability": 0.9973
+    },
+    {
+      "start": 49.46,
+      "end": 49.78,
+      "word": " movements",
+      "probability": 0.98465
+    },
+    {
+      "start": 49.78,
+      "end": 49.98,
+      "word": " of",
+      "probability": 0.99561
+    },
+    {
+      "start": 49.98,
+      "end": 50.06,
+      "word": " a",
+      "probability": 0.99141
+    },
+    {
+      "start": 50.06,
+      "end": 50.3,
+      "word": " person",
+      "probability": 0.99889
+    },
+    {
+      "start": 50.3,
+      "end": 50.5,
+      "word": " during",
+      "probability": 0.98981
+    },
+    {
+      "start": 50.5,
+      "end": 50.74,
+      "word": " walking.",
+      "probability": 0.99714
+    },
+    {
+      "start": 51.42,
+      "end": 51.54,
+      "word": " This",
+      "probability": 0.99486
+    },
+    {
+      "start": 51.54,
+      "end": 51.64,
+      "word": " is",
+      "probability": 0.99711
+    },
+    {
+      "start": 51.64,
+      "end": 51.86,
+      "word": " because",
+      "probability": 0.99847
+    },
+    {
+      "start": 51.86,
+      "end": 52.12,
+      "word": " the",
+      "probability": 0.98767
+    },
+    {
+      "start": 52.12,
+      "end": 52.42,
+      "word": " horse's",
+      "probability": 0.93439
+    },
+    {
+      "start": 52.42,
+      "end": 52.72,
+      "word": " pelvis,",
+      "probability": 0.99843
+    },
+    {
+      "start": 52.94,
+      "end": 53.12,
+      "word": " just",
+      "probability": 0.99755
+    },
+    {
+      "start": 53.12,
+      "end": 53.32,
+      "word": " like",
+      "probability": 0.99853
+    },
+    {
+      "start": 53.32,
+      "end": 53.42,
+      "word": " the",
+      "probability": 0.99585
+    },
+    {
+      "start": 53.42,
+      "end": 53.56,
+      "word": " human",
+      "probability": 0.98921
+    },
+    {
+      "start": 53.56,
+      "end": 53.94,
+      "word": " pelvis,",
+      "probability": 0.99883
+    },
+    {
+      "start": 54.14,
+      "end": 54.46,
+      "word": " displays",
+      "probability": 0.9952
+    },
+    {
+      "start": 54.46,
+      "end": 54.7,
+      "word": " a",
+      "probability": 0.99678
+    },
+    {
+      "start": 54.7,
+      "end": 55.0,
+      "word": " three",
+      "probability": 0.88099
+    },
+    {
+      "start": 55.0,
+      "end": 55.68,
+      "word": "-axial",
+      "probability": 0.69701
+    },
+    {
+      "start": 55.68,
+      "end": 55.9,
+      "word": " movement",
+      "probability": 0.98908
+    },
+    {
+      "start": 55.9,
+      "end": 56.4,
+      "word": " pattern",
+      "probability": 0.99915
+    },
+    {
+      "start": 56.4,
+      "end": 56.68,
+      "word": " while",
+      "probability": 0.96866
+    },
+    {
+      "start": 56.68,
+      "end": 57.02,
+      "word": " walking,",
+      "probability": 0.99863
+    },
+    {
+      "start": 57.42,
+      "end": 57.68,
+      "word": " allowing",
+      "probability": 0.99801
+    },
+    {
+      "start": 57.68,
+      "end": 58.04,
+      "word": " patients",
+      "probability": 0.99501
+    },
+    {
+      "start": 58.04,
+      "end": 58.3,
+      "word": " to",
+      "probability": 0.99816
+    },
+    {
+      "start": 58.3,
+      "end": 58.48,
+      "word": " improve",
+      "probability": 0.99941
+    },
+    {
+      "start": 58.48,
+      "end": 58.72,
+      "word": " their",
+      "probability": 0.99657
+    },
+    {
+      "start": 58.72,
+      "end": 59.06,
+      "word": " balance,",
+      "probability": 0.99847
+    },
+    {
+      "start": 59.36,
+      "end": 59.58,
+      "word": " posture,",
+      "probability": 0.99818
+    },
+    {
+      "start": 60.04,
+      "end": 60.18,
+      "word": " range",
+      "probability": 0.99953
+    },
+    {
+      "start": 60.18,
+      "end": 60.36,
+      "word": " of",
+      "probability": 0.99377
+    },
+    {
+      "start": 60.36,
+      "end": 60.64,
+      "word": " motion,",
+      "probability": 0.99886
+    },
+    {
+      "start": 60.9,
+      "end": 61.14,
+      "word": " mobility,",
+      "probability": 0.99856
+    },
+    {
+      "start": 61.58,
+      "end": 61.7,
+      "word": " and",
+      "probability": 0.99944
+    },
+    {
+      "start": 61.7,
+      "end": 61.88,
+      "word": " gross",
+      "probability": 0.98403
+    },
+    {
+      "start": 61.88,
+      "end": 62.08,
+      "word": " motor",
+      "probability": 0.99743
+    },
+    {
+      "start": 62.08,
+      "end": 62.36,
+      "word": " skills.",
+      "probability": 0.99858
+    },
+    {
+      "start": 63.12,
+      "end": 63.6,
+      "word": " Finally,",
+      "probability": 0.99099
+    },
+    {
+      "start": 64.06,
+      "end": 64.6,
+      "word": " hypotherapy",
+      "probability": 0.75056
+    },
+    {
+      "start": 64.6,
+      "end": 64.72,
+      "word": " is",
+      "probability": 0.96916
+    },
+    {
+      "start": 64.72,
+      "end": 64.8,
+      "word": " a",
+      "probability": 0.99649
+    },
+    {
+      "start": 64.8,
+      "end": 65.0,
+      "word": " great",
+      "probability": 0.99853
+    },
+    {
+      "start": 65.0,
+      "end": 65.24,
+      "word": " way",
+      "probability": 0.9995
+    },
+    {
+      "start": 65.24,
+      "end": 65.44,
+      "word": " for",
+      "probability": 0.99742
+    },
+    {
+      "start": 65.44,
+      "end": 65.5,
+      "word": " a",
+      "probability": 0.99374
+    },
+    {
+      "start": 65.5,
+      "end": 65.78,
+      "word": " child's",
+      "probability": 0.57679
+    },
+    {
+      "start": 65.78,
+      "end": 65.88,
+      "word": " to",
+      "probability": 0.12287
+    },
+    {
+      "start": 65.88,
+      "end": 65.98,
+      "word": " gain",
+      "probability": 0.96766
+    },
+    {
+      "start": 65.98,
+      "end": 66.12,
+      "word": " a",
+      "probability": 0.97133
+    },
+    {
+      "start": 66.12,
+      "end": 66.32,
+      "word": " sense",
+      "probability": 0.99653
+    },
+    {
+      "start": 66.32,
+      "end": 66.78,
+      "word": " of",
+      "probability": 0.98585
+    },
+    {
+      "start": 66.78,
+      "end": 67.12,
+      "word": " body",
+      "probability": 0.99254
+    },
+    {
+      "start": 67.12,
+      "end": 67.38,
+      "word": " and",
+      "probability": 0.99339
+    },
+    {
+      "start": 67.38,
+      "end": 67.6,
+      "word": " self",
+      "probability": 0.9985
+    },
+    {
+      "start": 67.6,
+      "end": 67.84,
+      "word": "-awareness",
+      "probability": 0.94004
+    },
+    {
+      "start": 67.84,
+      "end": 68.3,
+      "word": " while",
+      "probability": 0.96846
+    },
+    {
+      "start": 68.3,
+      "end": 68.74,
+      "word": " improving",
+      "probability": 0.97914
+    },
+    {
+      "start": 68.74,
+      "end": 69.12,
+      "word": " sensory",
+      "probability": 0.99751
+    },
+    {
+      "start": 69.12,
+      "end": 69.78,
+      "word": " integration,",
+      "probability": 0.99462
+    },
+    {
+      "start": 70.28,
+      "end": 70.44,
+      "word": " which",
+      "probability": 0.99702
+    },
+    {
+      "start": 70.44,
+      "end": 70.62,
+      "word": " sets",
+      "probability": 0.99591
+    },
+    {
+      "start": 70.62,
+      "end": 70.82,
+      "word": " the",
+      "probability": 0.99546
+    },
+    {
+      "start": 70.82,
+      "end": 71.12,
+      "word": " stage",
+      "probability": 0.99752
+    },
+    {
+      "start": 71.12,
+      "end": 71.7,
+      "word": " for",
+      "probability": 0.98958
+    },
+    {
+      "start": 71.7,
+      "end": 72.1,
+      "word": " improved",
+      "probability": 0.9903
+    },
+    {
+      "start": 72.1,
+      "end": 72.6,
+      "word": " confidence,",
+      "probability": 0.99659
+    },
+    {
+      "start": 72.78,
+      "end": 73.2,
+      "word": " concentration,",
+      "probability": 0.99581
+    },
+    {
+      "start": 73.78,
+      "end": 73.82,
+      "word": " and",
+      "probability": 0.99891
+    },
+    {
+      "start": 73.82,
+      "end": 74.16,
+      "word": " communication.",
+      "probability": 0.99587
+    }
+  ],
+  "segments": [
+    {
+      "start": 11.15,
+      "end": 15.39,
+      "text": " Hi, we're Avery and Sarah. We're seniors at the University of Texas and interns at"
+    },
+    {
+      "start": 15.39,
+      "end": 19.01,
+      "text": " Red Arena, a non-profit and dripping springs where we're learning about how horses can"
+    },
+    {
+      "start": 19.01,
+      "end": 21.03,
+      "text": " empower children and their families through hippo therapy."
+    },
+    {
+      "start": 21.91,
+      "end": 26.07,
+      "text": " Hippo therapy is a tool used in physical, occupational, and speech therapy that utilizes"
+    },
+    {
+      "start": 26.45,
+      "end": 30.07,
+      "text": " the natural gait and movement of a horse to provide motor and sensory input."
+    },
+    {
+      "start": 32.16,
+      "end": 32.9,
+      "text": " But why horses?"
+    },
+    {
+      "start": 33.78,
+      "end": 38.1,
+      "text": " First, the average horse walks at a rate of approximately 100 steps per minute, meaning"
+    },
+    {
+      "start": 38.1,
+      "end": 43.4,
+      "text": " that just 15 minutes of equine movement can represent 1500 neuromotor inputs to the patient,"
+    },
+    {
+      "start": 43.64,
+      "end": 46.4,
+      "text": " which are signals from the nervous system that control and influence muscle activity."
+    },
+    {
+      "start": 46.92,
+      "end": 50.74,
+      "text": " Additionally, the movement of the horse mimics the normal movements of a person during walking."
+    },
+    {
+      "start": 51.42,
+      "end": 55.9,
+      "text": " This is because the horse's pelvis, just like the human pelvis, displays a three-axial movement"
+    },
+    {
+      "start": 55.9,
+      "end": 60.64,
+      "text": " pattern while walking, allowing patients to improve their balance, posture, range of motion,"
+    },
+    {
+      "start": 60.9,
+      "end": 65.78,
+      "text": " mobility, and gross motor skills. Finally, hypotherapy is a great way for a child's"
+    },
+    {
+      "start": 65.78,
+      "end": 70.44,
+      "text": " to gain a sense of body and self-awareness while improving sensory integration, which"
+    },
+    {
+      "start": 70.44,
+      "end": 74.16,
+      "text": " sets the stage for improved confidence, concentration, and communication."
+    }
+  ],
+  "created_at": "2026-12-07T13:25:21.456261+08:00"
+}

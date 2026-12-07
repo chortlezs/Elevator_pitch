@@ -1,0 +1,21 @@
+from _review_helper import *
+def noncontest(id,val='正式'):
+ r=EVIDENCE[id]['record'];return (val,'inferred','来源为课程作业/个人求职作品，非已核实竞赛；按任务化呈现暂推此情境，实际交流场合未明。','record.材料形式；cached_public_metadata.description；'+r.get('出处',r['观看入口']),['半正式'])
+def resumevideo(id):
+ r=EVIDENCE[id]['record'];return ('预录视频','supported','既有来源明确视频简历/申请短片，文本直接称此视频或呈现为提交作品。','record.材料形式；cached_public_metadata.description；'+r.get('出处',r['观看入口']))
+review('A56','介绍利用AI从磁性指纹预测材料参数的研究','重读全文；密度类比、材料指纹类比用于解释，as you might guess诉诸推理熟悉性成立；不将研究we泛标。',context=('正式','inferred','官网列为REU研究视频，未找到明确此条为竞赛的证据，不能沿用记录竞赛硬判。','record.核验备注；'+EVIDENCE['A56']['record']['出处'],['半正式','竞赛']),fmt=('预录视频','inferred','官网名为REU Videos、作品题名Research Video，倾向专门录制但未观看。','record.作品/核验备注；'+EVIDENCE['A56']['record']['出处'],['线下']),aud=general('A56'))
+review('C01','在课程推介中展示能力并邀请潜在雇主联系','重读全文；工作并行是多任务能力例证，明确call me为请求，保留；课程情境与模拟雇主受众分开。',context=noncontest('C01'),fmt=resumevideo('C01'),notes='缓存简介明确BUS 6050课程作品；原稿拟制雇主与实际课程评阅者不能等同。')
+review('C02','以课程视频履历模拟应聘会计文员并邀请联系','重读全文；软件/语言清单非上位概念阐释例证，不机械加标；your/连接邀请保留。',context=noncontest('C02'),fmt=resumevideo('C02'),notes='缓存简介明确Oral Communication期中作业与重录示例，非已核实真实岗位申请；专业程度不从模拟雇主身份推断。')
+review('C03','通过个人经历展示自然影像创作志向','重读全文；农场生活细节是general rural life的具体例证，可补候选；核心自传不标旁语。',adds=[add('LCOMP','举例','Whether they are rising with the roosters to start morning chores or moonlighting to cap off a bountiful fall harvest','以清晨农活和收获说明前述乡村生活经验。',True)],context=noncontest('C03'),fmt=resumevideo('C03'))
+review('C04','争取2024年暑期实习与后续雇主交流','重读全文；we can discuss为双方交流，补温和讨论邀请指令候选，团队采集we排除，保留技术举例。',adds=[add('LENG','指令',"I'm hoping we can discuss about this in the future",'间接表达希望听众后续讨论，属于请求的边界形式。',True)],aud=('有一定专业知识的非专家','inferred','地质学会学生就业活动并面向your company，推测具相关职业知识的雇主，不能确定同领域程度。','record.核验备注；逐字稿your company；'+EVIDENCE['C04']['record']['出处'],['同领域同行','同细分领域同行']),fmt=('预录视频','inferred','文本称watching this video并期待未来学生Expo，倾向预先职业推介，但仍可能现场录制。','逐字稿末句；'+EVIDENCE['C04']['record']['观看入口'],['线下']))
+review('C08','争取即时摄影师工作与未来合作机会','重读中文全文；项目和偏好例证保留，非正式自述不等于现场非正式；字幕多错识不校改。',fmt=resumevideo('C08'),notes='活动题名支持竞赛，但原受众规模和知识程度未明。')
+review('C09','通过视频履历展示技能与志工经验','重读中文全文；志工实例确有如引导，但实体名错识，改不确定。',updates={0:{'uncertain':True,'reason':'如后列出志工活动实例，但金山/金滩等词项疑错识，需校听。'}},fmt=resumevideo('C09'))
+review('C15','在职业推介赛中争取咨询传播或政策岗位','重读全文；片头准备对话不算主体听众指令；CORE确有组织定义，职业列表非举例，不增。',aud=('有一定专业知识的非专家','inferred','职业节评审/潜在雇主是职业相关听众的候选，来源未披露细分专业构成。','cached_public_metadata.description；'+EVIDENCE['C15']['record']['出处'],['普通听众','同领域同行']),fmt=('线下','inferred','片首有人准备录制，片尾掌声支持有在场互动，但未直接观看是否同时线上。','逐字稿片首及[Applause]；'+EVIDENCE['C15']['record']['观看入口'],['预录视频']))
+review('C21','争取伦敦视觉设计岗位并展示技能经验','重读全文；机构同位释义保留，软件使用经历是能力展示而非定义，剪辑口令Cut that不向当前听众。',context=noncontest('C21'),fmt=resumevideo('C21'))
+review('C22','向企业主推介社交媒体服务并争取雇用联系','重读全文；建议和联系请求均面向企业主，职业团队us可含双方，保留多类；服务清单不强作举例。',adds=[add('LENG','观众指称','welcome to my channel','欢迎当前频道观众，但省略代词，作为直接称呼的边界候选。',True)],context=noncontest('C22','半正式'),fmt=resumevideo('C22'))
+review('C24','向潜在雇主展示内容创作能力与岗位适配','重读全文；real question是面向雇主的自问自答，保留；okay enough about this只是转场不自动旁语。',context=noncontest('C24'),fmt=resumevideo('C24'))
+review('C25','展示影像创作经历并建立潜在合作联系','重读全文；个人核心故事不作旁语，here goes nothing是紧张自我评论候选；补you see的注意引导边界。',updates={2:{'uncertain':True,'reason':'here goes nothing短暂评论讲述姿态，关系作用需原声确认。'}},adds=[add('LENG','指令','you see I grew up skateboarding','you see可能是引导注意，也可能仅口头连接，语用不确定。',True)],context=noncontest('C25','半正式'),fmt=resumevideo('C25'))
+review('C26','争取电气工程工作并引导查看作品集联系','重读全文；未来雇主称呼和作品集指令明确，列表是个人经历不强归举例；senior one工具释义字幕不够可靠未补。',context=noncontest('C26'),fmt=resumevideo('C26'),notes='学历、年龄、项目名字幕错识明显，保留原文不以错误信息推元数据。')
+review('C27','以岗位申请短片展示个人能力并争取岛屿管理员工作','重读全文；you go a long way和lionfish可能片内对话，保留全部不确定，不假作当前听众指令已确认。',fmt=resumevideo('C27'),notes='证言与户外对话混剪；原音缺口，听众指向仍不确定。')
+review('C28','申请野生动物看护岗位并展示旅游和自然经验','重读全文；海洋/企鹅幽默既是岗位展示亦有关系评论，旁语改不确定；Australia拟人称呼指向招聘方。',updates={0:{'uncertain':True,'reason':'企鹅主管愿望带幽默，但也推进岗位形象，暂不确定是否旁语。'}},fmt=resumevideo('C28'))
+print('B累计60篇')

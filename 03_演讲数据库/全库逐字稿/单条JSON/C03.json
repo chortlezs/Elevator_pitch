@@ -1,0 +1,88 @@
+{
+  "status": "本地自动转写，待人工逐字校听",
+  "source": "公开可访问音轨 / faster-whisper turbo 本地转写 · https://www.youtube.com/watch?v=jxdqiI7qJgQ",
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.59,
+      "end": 15.74,
+      "text": "Growing up in the remote farmlands of rural Wisconsin, I really developed an appreciation and admiration for all the beauties of nature."
+    },
+    {
+      "start": 15.74,
+      "end": 20.74,
+      "text": "An appreciation that became apparent when I left nature behind for school in the city."
+    },
+    {
+      "start": 20.74,
+      "end": 25.74,
+      "text": "Unfortunately, being away from the farm without any real ties to the outdoors really left me in limbo."
+    },
+    {
+      "start": 25.74,
+      "end": 27.74,
+      "text": "I felt like I didn't belong."
+    },
+    {
+      "start": 27.74,
+      "end": 32.92,
+      "text": "I made a life-changing decision my junior year to switch my major to life sciences communication,"
+    },
+    {
+      "start": 33.4,
+      "end": 37.02,
+      "text": "which has allowed me to blend my love of nature and passion for digital media."
+    },
+    {
+      "start": 37.64,
+      "end": 41.42,
+      "text": "Living in rural Wisconsin is unlike any experience known to man."
+    },
+    {
+      "start": 42.08,
+      "end": 48.7,
+      "text": "Whether they are rising with the roosters to start morning chores or moonlighting to cap off a bountiful fall harvest,"
+    },
+    {
+      "start": 49.26,
+      "end": 51.92,
+      "text": "the farmer can always find another challenge awaiting them."
+    },
+    {
+      "start": 51.92,
+      "end": 59.3,
+      "text": "The times exhausted outdoors cultivate a gratitude and admiration for Mother Nature's magnificent marbles."
+    },
+    {
+      "start": 59.88,
+      "end": 66.14,
+      "text": "Throughout my life, a reunion at the countryside brings with it a sense of nostalgia and yearning for childhood memories."
+    },
+    {
+      "start": 66.64,
+      "end": 74.68,
+      "text": "It reminds me of crisp autumn mornings spent milking cows and warm summer nights spent over a roaring campfire laughing with friends."
+    },
+    {
+      "start": 74.68,
+      "end": 83.64,
+      "text": "This longing has led me to chase a dream of capturing and sharing these timeless wonders through wildlife photography and videography."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=jxdqiI7qJgQ",
+  "caption_type": "本地ASR",
+  "review_status": "未逐字校听；不得当作已校对字幕",
+  "timing": "模型句段时间（非词级；未经强制对齐）",
+  "retrieved_at": "2026-12-07T11:58:41.469586+08:00",
+  "video_metadata": {
+    "title": "My LSC",
+    "author": "Travis Senn",
+    "duration": 125,
+    "id": "jxdqiI7qJgQ"
+  },
+  "transcription_scope": {
+    "start": 0,
+    "end": 125.2484375,
+    "description": "完整公开视频音轨"
+  }
+}

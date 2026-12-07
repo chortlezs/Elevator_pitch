@@ -1,0 +1,1074 @@
+{
+  "video_id": "V55",
+  "audio_sha256": "15f2fa3910149684aeef330adb35f8c41323aa38db33541345c85a5a996424cd",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 6.93,
+      "end": 7.49,
+      "word": " Hi,",
+      "probability": 0.85786
+    },
+    {
+      "start": 7.81,
+      "end": 7.89,
+      "word": " my",
+      "probability": 0.94717
+    },
+    {
+      "start": 7.89,
+      "end": 8.07,
+      "word": " name",
+      "probability": 0.99555
+    },
+    {
+      "start": 8.07,
+      "end": 8.25,
+      "word": " is",
+      "probability": 0.99293
+    },
+    {
+      "start": 8.25,
+      "end": 8.57,
+      "word": " Wilby",
+      "probability": 0.22874
+    },
+    {
+      "start": 8.57,
+      "end": 8.65,
+      "word": " and",
+      "probability": 0.65663
+    },
+    {
+      "start": 8.65,
+      "end": 8.77,
+      "word": " you",
+      "probability": 0.84964
+    },
+    {
+      "start": 8.77,
+      "end": 8.87,
+      "word": " are",
+      "probability": 0.77231
+    },
+    {
+      "start": 8.87,
+      "end": 9.11,
+      "word": " from",
+      "probability": 0.17153
+    },
+    {
+      "start": 9.11,
+      "end": 9.29,
+      "word": " the",
+      "probability": 0.76072
+    },
+    {
+      "start": 9.29,
+      "end": 9.61,
+      "word": " Philippines.",
+      "probability": 0.99697
+    },
+    {
+      "start": 10.23,
+      "end": 10.35,
+      "word": " I'm",
+      "probability": 0.85399
+    },
+    {
+      "start": 10.35,
+      "end": 10.37,
+      "word": " a",
+      "probability": 0.91816
+    },
+    {
+      "start": 10.37,
+      "end": 10.49,
+      "word": " co",
+      "probability": 0.61067
+    },
+    {
+      "start": 10.49,
+      "end": 10.85,
+      "word": "-founder",
+      "probability": 0.96785
+    },
+    {
+      "start": 10.85,
+      "end": 11.13,
+      "word": " of",
+      "probability": 0.99076
+    },
+    {
+      "start": 11.13,
+      "end": 11.63,
+      "word": " Atahani.",
+      "probability": 0.36272
+    },
+    {
+      "start": 12.11,
+      "end": 12.37,
+      "word": " despite",
+      "probability": 0.99236
+    },
+    {
+      "start": 12.37,
+      "end": 12.79,
+      "word": " being",
+      "probability": 0.99761
+    },
+    {
+      "start": 12.79,
+      "end": 12.89,
+      "word": " a",
+      "probability": 0.71344
+    },
+    {
+      "start": 12.89,
+      "end": 13.29,
+      "word": " agricultural",
+      "probability": 0.94002
+    },
+    {
+      "start": 13.29,
+      "end": 14.09,
+      "word": " country,",
+      "probability": 0.98825
+    },
+    {
+      "start": 14.57,
+      "end": 14.61,
+      "word": " the",
+      "probability": 0.95039
+    },
+    {
+      "start": 14.61,
+      "end": 14.83,
+      "word": " average",
+      "probability": 0.99116
+    },
+    {
+      "start": 14.83,
+      "end": 15.23,
+      "word": " age",
+      "probability": 0.9708
+    },
+    {
+      "start": 15.23,
+      "end": 15.39,
+      "word": " of",
+      "probability": 0.99636
+    },
+    {
+      "start": 15.39,
+      "end": 15.63,
+      "word": " farmers",
+      "probability": 0.99304
+    },
+    {
+      "start": 15.63,
+      "end": 15.99,
+      "word": " is",
+      "probability": 0.99337
+    },
+    {
+      "start": 15.99,
+      "end": 16.21,
+      "word": " 57",
+      "probability": 0.98748
+    },
+    {
+      "start": 16.21,
+      "end": 16.77,
+      "word": " years",
+      "probability": 0.98663
+    },
+    {
+      "start": 16.77,
+      "end": 17.11,
+      "word": " old.",
+      "probability": 0.99574
+    },
+    {
+      "start": 17.33,
+      "end": 17.61,
+      "word": " majority",
+      "probability": 0.98912
+    },
+    {
+      "start": 17.61,
+      "end": 18.07,
+      "word": " don't",
+      "probability": 0.96264
+    },
+    {
+      "start": 18.07,
+      "end": 18.19,
+      "word": " want",
+      "probability": 0.99707
+    },
+    {
+      "start": 18.19,
+      "end": 18.33,
+      "word": " to",
+      "probability": 0.99802
+    },
+    {
+      "start": 18.33,
+      "end": 18.49,
+      "word": " go",
+      "probability": 0.99527
+    },
+    {
+      "start": 18.49,
+      "end": 18.69,
+      "word": " into",
+      "probability": 0.99632
+    },
+    {
+      "start": 18.69,
+      "end": 19.03,
+      "word": " farming",
+      "probability": 0.9997
+    },
+    {
+      "start": 19.03,
+      "end": 19.73,
+      "word": " due",
+      "probability": 0.42332
+    },
+    {
+      "start": 19.73,
+      "end": 19.87,
+      "word": " to",
+      "probability": 0.98825
+    },
+    {
+      "start": 19.87,
+      "end": 20.09,
+      "word": " low",
+      "probability": 0.99287
+    },
+    {
+      "start": 20.09,
+      "end": 20.35,
+      "word": " income,",
+      "probability": 0.57168
+    },
+    {
+      "start": 20.89,
+      "end": 21.09,
+      "word": "-based",
+      "probability": 0.49981
+    },
+    {
+      "start": 21.09,
+      "end": 21.39,
+      "word": " supply",
+      "probability": 0.99567
+    },
+    {
+      "start": 21.39,
+      "end": 21.73,
+      "word": " losses,",
+      "probability": 0.99496
+    },
+    {
+      "start": 22.11,
+      "end": 22.39,
+      "word": " recently",
+      "probability": 0.98529
+    },
+    {
+      "start": 22.39,
+      "end": 22.89,
+      "word": " supply",
+      "probability": 0.75691
+    },
+    {
+      "start": 22.89,
+      "end": 23.25,
+      "word": " chain",
+      "probability": 0.98661
+    },
+    {
+      "start": 23.25,
+      "end": 23.47,
+      "word": " disruption",
+      "probability": 0.87066
+    },
+    {
+      "start": 23.47,
+      "end": 24.35,
+      "word": " due",
+      "probability": 0.97632
+    },
+    {
+      "start": 24.35,
+      "end": 24.51,
+      "word": " to",
+      "probability": 0.99914
+    },
+    {
+      "start": 24.51,
+      "end": 24.97,
+      "word": " pandemic",
+      "probability": 0.87692
+    },
+    {
+      "start": 24.97,
+      "end": 25.27,
+      "word": " restrictions.",
+      "probability": 0.99932
+    },
+    {
+      "start": 26.07,
+      "end": 26.23,
+      "word": " To",
+      "probability": 0.81566
+    },
+    {
+      "start": 26.23,
+      "end": 26.45,
+      "word": " address",
+      "probability": 0.98891
+    },
+    {
+      "start": 26.45,
+      "end": 26.73,
+      "word": " this,",
+      "probability": 0.98766
+    },
+    {
+      "start": 27.05,
+      "end": 27.55,
+      "word": " Atahani's",
+      "probability": 0.96455
+    },
+    {
+      "start": 27.55,
+      "end": 27.83,
+      "word": " model",
+      "probability": 0.99077
+    },
+    {
+      "start": 27.83,
+      "end": 28.29,
+      "word": " afflicts",
+      "probability": 0.93183
+    },
+    {
+      "start": 28.29,
+      "end": 28.53,
+      "word": " the",
+      "probability": 0.99303
+    },
+    {
+      "start": 28.53,
+      "end": 28.75,
+      "word": " lives",
+      "probability": 0.95801
+    },
+    {
+      "start": 28.75,
+      "end": 29.03,
+      "word": " of",
+      "probability": 0.99856
+    },
+    {
+      "start": 29.03,
+      "end": 29.09,
+      "word": " our",
+      "probability": 0.98323
+    },
+    {
+      "start": 29.09,
+      "end": 29.47,
+      "word": " farmers",
+      "probability": 0.99774
+    },
+    {
+      "start": 29.47,
+      "end": 30.05,
+      "word": " to",
+      "probability": 0.87772
+    },
+    {
+      "start": 30.05,
+      "end": 30.29,
+      "word": " direct",
+      "probability": 0.9976
+    },
+    {
+      "start": 30.29,
+      "end": 30.85,
+      "word": " distribution",
+      "probability": 0.98481
+    },
+    {
+      "start": 30.85,
+      "end": 31.09,
+      "word": " of",
+      "probability": 0.97521
+    },
+    {
+      "start": 31.09,
+      "end": 31.53,
+      "word": " products",
+      "probability": 0.99192
+    },
+    {
+      "start": 31.53,
+      "end": 31.87,
+      "word": " from",
+      "probability": 0.99059
+    },
+    {
+      "start": 31.87,
+      "end": 32.25,
+      "word": " partner",
+      "probability": 0.92495
+    },
+    {
+      "start": 32.25,
+      "end": 32.71,
+      "word": " farms",
+      "probability": 0.97616
+    },
+    {
+      "start": 32.71,
+      "end": 32.95,
+      "word": " straight",
+      "probability": 0.73143
+    },
+    {
+      "start": 32.95,
+      "end": 33.17,
+      "word": " to",
+      "probability": 0.8514
+    },
+    {
+      "start": 33.17,
+      "end": 33.33,
+      "word": " nearby",
+      "probability": 0.99144
+    },
+    {
+      "start": 33.33,
+      "end": 33.85,
+      "word": " customers.",
+      "probability": 0.98905
+    },
+    {
+      "start": 34.65,
+      "end": 34.67,
+      "word": " We",
+      "probability": 0.98505
+    },
+    {
+      "start": 34.67,
+      "end": 34.85,
+      "word": " use",
+      "probability": 0.97578
+    },
+    {
+      "start": 34.85,
+      "end": 35.13,
+      "word": " digital",
+      "probability": 0.96297
+    },
+    {
+      "start": 35.13,
+      "end": 35.59,
+      "word": " platforms",
+      "probability": 0.98866
+    },
+    {
+      "start": 35.59,
+      "end": 36.01,
+      "word": " forms",
+      "probability": 0.20741
+    },
+    {
+      "start": 36.01,
+      "end": 36.21,
+      "word": " to",
+      "probability": 0.96072
+    },
+    {
+      "start": 36.21,
+      "end": 36.51,
+      "word": " provide",
+      "probability": 0.99362
+    },
+    {
+      "start": 36.51,
+      "end": 37.19,
+      "word": " recommendations",
+      "probability": 0.99115
+    },
+    {
+      "start": 37.19,
+      "end": 37.77,
+      "word": " on",
+      "probability": 0.81614
+    },
+    {
+      "start": 37.77,
+      "end": 37.87,
+      "word": " the",
+      "probability": 0.98572
+    },
+    {
+      "start": 37.87,
+      "end": 38.15,
+      "word": " tight",
+      "probability": 0.60272
+    },
+    {
+      "start": 38.15,
+      "end": 38.67,
+      "word": " and",
+      "probability": 0.94266
+    },
+    {
+      "start": 38.67,
+      "end": 38.89,
+      "word": " amount",
+      "probability": 0.80455
+    },
+    {
+      "start": 38.89,
+      "end": 39.11,
+      "word": " of",
+      "probability": 0.99659
+    },
+    {
+      "start": 39.11,
+      "end": 39.33,
+      "word": " crops",
+      "probability": 0.99439
+    },
+    {
+      "start": 39.33,
+      "end": 39.57,
+      "word": " to",
+      "probability": 0.99006
+    },
+    {
+      "start": 39.57,
+      "end": 39.65,
+      "word": " be",
+      "probability": 0.99636
+    },
+    {
+      "start": 39.65,
+      "end": 39.93,
+      "word": " planted",
+      "probability": 0.99955
+    },
+    {
+      "start": 39.93,
+      "end": 40.33,
+      "word": " with",
+      "probability": 0.50697
+    },
+    {
+      "start": 40.33,
+      "end": 40.41,
+      "word": " the",
+      "probability": 0.42654
+    },
+    {
+      "start": 40.41,
+      "end": 40.75,
+      "word": " Neshward",
+      "probability": 0.40285
+    },
+    {
+      "start": 40.75,
+      "end": 41.09,
+      "word": " market.",
+      "probability": 0.44379
+    },
+    {
+      "start": 41.75,
+      "end": 41.83,
+      "word": " This",
+      "probability": 0.96863
+    },
+    {
+      "start": 41.83,
+      "end": 42.31,
+      "word": " eliminates",
+      "probability": 0.99473
+    },
+    {
+      "start": 42.31,
+      "end": 42.63,
+      "word": " supply",
+      "probability": 0.95521
+    },
+    {
+      "start": 42.63,
+      "end": 43.13,
+      "word": " losses",
+      "probability": 0.99395
+    },
+    {
+      "start": 43.13,
+      "end": 43.61,
+      "word": " while",
+      "probability": 0.92464
+    },
+    {
+      "start": 43.61,
+      "end": 43.87,
+      "word": " meeting",
+      "probability": 0.97612
+    },
+    {
+      "start": 43.87,
+      "end": 44.19,
+      "word": " customer",
+      "probability": 0.9502
+    },
+    {
+      "start": 44.19,
+      "end": 44.73,
+      "word": " demand.",
+      "probability": 0.99363
+    },
+    {
+      "start": 45.27,
+      "end": 45.77,
+      "word": " Sustainable",
+      "probability": 0.96888
+    },
+    {
+      "start": 45.77,
+      "end": 46.23,
+      "word": " farming",
+      "probability": 0.93959
+    },
+    {
+      "start": 46.23,
+      "end": 46.63,
+      "word": " is",
+      "probability": 0.99357
+    },
+    {
+      "start": 46.63,
+      "end": 46.81,
+      "word": " also",
+      "probability": 0.99643
+    },
+    {
+      "start": 46.81,
+      "end": 47.33,
+      "word": " practiced",
+      "probability": 0.76152
+    },
+    {
+      "start": 47.33,
+      "end": 47.97,
+      "word": " reducing",
+      "probability": 0.56804
+    },
+    {
+      "start": 47.97,
+      "end": 48.35,
+      "word": " reliance",
+      "probability": 0.98592
+    },
+    {
+      "start": 48.35,
+      "end": 48.69,
+      "word": " on",
+      "probability": 0.78888
+    },
+    {
+      "start": 48.69,
+      "end": 49.01,
+      "word": " harmful",
+      "probability": 0.98439
+    },
+    {
+      "start": 49.01,
+      "end": 49.63,
+      "word": " synthetics",
+      "probability": 0.98679
+    },
+    {
+      "start": 49.63,
+      "end": 50.15,
+      "word": " to",
+      "probability": 0.96533
+    },
+    {
+      "start": 50.15,
+      "end": 50.31,
+      "word": " health",
+      "probability": 0.40626
+    },
+    {
+      "start": 50.31,
+      "end": 50.65,
+      "word": "-saver",
+      "probability": 0.77771
+    },
+    {
+      "start": 50.65,
+      "end": 50.93,
+      "word": " planet.",
+      "probability": 0.74904
+    },
+    {
+      "start": 51.63,
+      "end": 51.77,
+      "word": " This",
+      "probability": 0.94551
+    },
+    {
+      "start": 51.77,
+      "end": 52.01,
+      "word": " year",
+      "probability": 0.99715
+    },
+    {
+      "start": 52.01,
+      "end": 52.21,
+      "word": " we",
+      "probability": 0.74308
+    },
+    {
+      "start": 52.21,
+      "end": 52.55,
+      "word": " expanded",
+      "probability": 0.98784
+    },
+    {
+      "start": 52.55,
+      "end": 52.85,
+      "word": " in",
+      "probability": 0.96667
+    },
+    {
+      "start": 52.85,
+      "end": 53.19,
+      "word": " Bohal",
+      "probability": 0.52771
+    },
+    {
+      "start": 53.19,
+      "end": 53.69,
+      "word": " with",
+      "probability": 0.55742
+    },
+    {
+      "start": 53.69,
+      "end": 53.95,
+      "word": " 20",
+      "probability": 0.90301
+    },
+    {
+      "start": 53.95,
+      "end": 54.43,
+      "word": " farmers",
+      "probability": 0.98819
+    },
+    {
+      "start": 54.43,
+      "end": 54.79,
+      "word": " in",
+      "probability": 0.97886
+    },
+    {
+      "start": 54.79,
+      "end": 55.19,
+      "word": " collaboration",
+      "probability": 0.99661
+    },
+    {
+      "start": 55.19,
+      "end": 55.55,
+      "word": " with",
+      "probability": 0.96314
+    },
+    {
+      "start": 55.55,
+      "end": 55.99,
+      "word": " ESIP,",
+      "probability": 0.61501
+    },
+    {
+      "start": 56.15,
+      "end": 56.39,
+      "word": " supported",
+      "probability": 0.98356
+    },
+    {
+      "start": 56.39,
+      "end": 56.77,
+      "word": " by",
+      "probability": 0.98969
+    },
+    {
+      "start": 56.77,
+      "end": 57.41,
+      "word": " UNDP,",
+      "probability": 0.83917
+    },
+    {
+      "start": 57.87,
+      "end": 58.17,
+      "word": "-up",
+      "probability": 0.7729
+    },
+    {
+      "start": 58.17,
+      "end": 58.59,
+      "word": " and",
+      "probability": 0.74739
+    },
+    {
+      "start": 58.59,
+      "end": 58.93,
+      "word": " Australian",
+      "probability": 0.93
+    },
+    {
+      "start": 58.93,
+      "end": 59.29,
+      "word": " A.",
+      "probability": 0.32146
+    },
+    {
+      "start": 59.55,
+      "end": 59.73,
+      "word": " In",
+      "probability": 0.98873
+    },
+    {
+      "start": 59.73,
+      "end": 59.87,
+      "word": " the",
+      "probability": 0.99543
+    },
+    {
+      "start": 59.87,
+      "end": 60.17,
+      "word": " future",
+      "probability": 0.99908
+    },
+    {
+      "start": 60.17,
+      "end": 60.53,
+      "word": " we",
+      "probability": 0.58674
+    },
+    {
+      "start": 60.53,
+      "end": 60.71,
+      "word": " will",
+      "probability": 0.9917
+    },
+    {
+      "start": 60.71,
+      "end": 60.99,
+      "word": " expand",
+      "probability": 0.95542
+    },
+    {
+      "start": 60.99,
+      "end": 61.21,
+      "word": " into",
+      "probability": 0.24307
+    },
+    {
+      "start": 61.21,
+      "end": 61.53,
+      "word": " Buh",
+      "probability": 0.41229
+    },
+    {
+      "start": 61.53,
+      "end": 61.95,
+      "word": " in",
+      "probability": 0.34704
+    },
+    {
+      "start": 61.95,
+      "end": 62.31,
+      "word": " collaboration",
+      "probability": 0.9903
+    },
+    {
+      "start": 62.31,
+      "end": 62.73,
+      "word": " with",
+      "probability": 0.98573
+    },
+    {
+      "start": 62.73,
+      "end": 62.95,
+      "word": " World",
+      "probability": 0.84821
+    },
+    {
+      "start": 62.95,
+      "end": 63.31,
+      "word": " Vision.",
+      "probability": 0.94866
+    },
+    {
+      "start": 63.89,
+      "end": 63.95,
+      "word": " With",
+      "probability": 0.96565
+    },
+    {
+      "start": 63.95,
+      "end": 64.19,
+      "word": " this,",
+      "probability": 0.98682
+    },
+    {
+      "start": 64.47,
+      "end": 64.53,
+      "word": " we",
+      "probability": 0.99713
+    },
+    {
+      "start": 64.53,
+      "end": 64.69,
+      "word": " hope",
+      "probability": 0.99588
+    },
+    {
+      "start": 64.69,
+      "end": 64.83,
+      "word": " to",
+      "probability": 0.94132
+    },
+    {
+      "start": 64.83,
+      "end": 65.03,
+      "word": " spread",
+      "probability": 0.99748
+    },
+    {
+      "start": 65.03,
+      "end": 65.23,
+      "word": " our",
+      "probability": 0.97526
+    },
+    {
+      "start": 65.23,
+      "end": 65.47,
+      "word": " solution",
+      "probability": 0.94072
+    },
+    {
+      "start": 65.47,
+      "end": 66.13,
+      "word": " to",
+      "probability": 0.98494
+    },
+    {
+      "start": 66.13,
+      "end": 66.21,
+      "word": " the",
+      "probability": 0.99133
+    },
+    {
+      "start": 66.21,
+      "end": 66.41,
+      "word": " rest",
+      "probability": 0.99876
+    },
+    {
+      "start": 66.41,
+      "end": 66.59,
+      "word": " of",
+      "probability": 0.99899
+    },
+    {
+      "start": 66.59,
+      "end": 66.69,
+      "word": " the",
+      "probability": 0.99493
+    },
+    {
+      "start": 66.69,
+      "end": 67.07,
+      "word": " country.",
+      "probability": 0.99455
+    }
+  ],
+  "segments": [
+    {
+      "start": 6.93,
+      "end": 11.63,
+      "text": " Hi, my name is Wilby and you are from the Philippines. I'm a co-founder of Atahani."
+    },
+    {
+      "start": 12.07,
+      "end": 17.11,
+      "text": " Now, despite being a agricultural country, the average age of farmers is 57 years old."
+    },
+    {
+      "start": 17.33,
+      "end": 21.73,
+      "text": " This majority don't want to go into farming due to low income, broad-based supply losses,"
+    },
+    {
+      "start": 22.11,
+      "end": 25.27,
+      "text": " and recently supply chain disruption due to pandemic restrictions."
+    },
+    {
+      "start": 26.07,
+      "end": 30.85,
+      "text": " To address this, Atahani's model afflicts the lives of our farmers to direct distribution"
+    },
+    {
+      "start": 30.85,
+      "end": 35.59,
+      "text": " of products from partner farms straight to nearby customers. We use digital platforms"
+    },
+    {
+      "start": 35.59,
+      "end": 40.41,
+      "text": " forms to provide recommendations on the tight and amount of crops to be planted with the"
+    },
+    {
+      "start": 40.41,
+      "end": 45.77,
+      "text": " Neshward market. This eliminates supply losses while meeting customer demand. Sustainable"
+    },
+    {
+      "start": 45.77,
+      "end": 50.93,
+      "text": " farming is also practiced reducing reliance on harmful synthetics to health-saver planet."
+    },
+    {
+      "start": 51.63,
+      "end": 55.99,
+      "text": " This year we expanded in Bohal with 20 farmers in collaboration with ESIP,"
+    },
+    {
+      "start": 56.15,
+      "end": 61.53,
+      "text": " supported by UNDP, build-up and Australian A. In the future we will expand into Buh"
+    },
+    {
+      "start": 61.53,
+      "end": 67.07,
+      "text": " in collaboration with World Vision. With this, we hope to spread our solution to the rest of the country."
+    }
+  ],
+  "created_at": "2026-12-07T13:30:09.034204+08:00"
+}

@@ -1,0 +1,1205 @@
+{
+  "video_id": "V60",
+  "audio_sha256": "1f37dcf06b61ed5e8ad1ebf9807d807bf4b07324ef9c63f7712a38363abcc7b9",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 2.77,
+      "end": 3.21,
+      "word": " The",
+      "probability": 0.57887
+    },
+    {
+      "start": 3.21,
+      "end": 3.45,
+      "word": " restaurant",
+      "probability": 0.96048
+    },
+    {
+      "start": 3.45,
+      "end": 3.87,
+      "word": " is",
+      "probability": 0.89175
+    },
+    {
+      "start": 3.87,
+      "end": 4.15,
+      "word": " only",
+      "probability": 0.98889
+    },
+    {
+      "start": 4.15,
+      "end": 4.37,
+      "word": " as",
+      "probability": 0.98924
+    },
+    {
+      "start": 4.37,
+      "end": 4.53,
+      "word": " good",
+      "probability": 0.99655
+    },
+    {
+      "start": 4.53,
+      "end": 4.67,
+      "word": " as",
+      "probability": 0.99151
+    },
+    {
+      "start": 4.67,
+      "end": 4.79,
+      "word": " it",
+      "probability": 0.58094
+    },
+    {
+      "start": 4.79,
+      "end": 5.01,
+      "word": " bad.",
+      "probability": 0.19494
+    },
+    {
+      "start": 5.51,
+      "end": 5.59,
+      "word": " The",
+      "probability": 0.9658
+    },
+    {
+      "start": 5.59,
+      "end": 5.95,
+      "word": " adage",
+      "probability": 0.6748
+    },
+    {
+      "start": 5.95,
+      "end": 6.11,
+      "word": " is",
+      "probability": 0.76099
+    },
+    {
+      "start": 6.11,
+      "end": 6.19,
+      "word": " a",
+      "probability": 0.7337
+    },
+    {
+      "start": 6.19,
+      "end": 6.39,
+      "word": " lively",
+      "probability": 0.99092
+    },
+    {
+      "start": 6.39,
+      "end": 6.73,
+      "word": " weapon",
+      "probability": 0.14236
+    },
+    {
+      "start": 6.73,
+      "end": 7.09,
+      "word": " today",
+      "probability": 0.79335
+    },
+    {
+      "start": 7.09,
+      "end": 7.21,
+      "word": " is",
+      "probability": 0.78472
+    },
+    {
+      "start": 7.21,
+      "end": 7.41,
+      "word": " ever",
+      "probability": 0.75382
+    },
+    {
+      "start": 7.41,
+      "end": 7.59,
+      "word": " more",
+      "probability": 0.9571
+    },
+    {
+      "start": 7.59,
+      "end": 7.83,
+      "word": " custom",
+      "probability": 0.54107
+    },
+    {
+      "start": 7.83,
+      "end": 8.01,
+      "word": " available",
+      "probability": 0.177
+    },
+    {
+      "start": 8.01,
+      "end": 8.27,
+      "word": " to",
+      "probability": 0.60381
+    },
+    {
+      "start": 8.27,
+      "end": 8.47,
+      "word": " the",
+      "probability": 0.33053
+    },
+    {
+      "start": 8.93,
+      "end": 9.17,
+      "word": " Yet,",
+      "probability": 0.92981
+    },
+    {
+      "start": 9.45,
+      "end": 9.63,
+      "word": " we",
+      "probability": 0.98508
+    },
+    {
+      "start": 9.63,
+      "end": 9.85,
+      "word": " find",
+      "probability": 0.97222
+    },
+    {
+      "start": 9.85,
+      "end": 10.01,
+      "word": " your",
+      "probability": 0.25339
+    },
+    {
+      "start": 10.01,
+      "end": 10.31,
+      "word": " sinks",
+      "probability": 0.87735
+    },
+    {
+      "start": 10.31,
+      "end": 10.83,
+      "word": " and",
+      "probability": 0.89845
+    },
+    {
+      "start": 10.83,
+      "end": 10.97,
+      "word": " the",
+      "probability": 0.50003
+    },
+    {
+      "start": 10.97,
+      "end": 11.35,
+      "word": " tower",
+      "probability": 0.7243
+    },
+    {
+      "start": 11.35,
+      "end": 11.61,
+      "word": " racks",
+      "probability": 0.23338
+    },
+    {
+      "start": 11.61,
+      "end": 11.83,
+      "word": " and",
+      "probability": 0.28051
+    },
+    {
+      "start": 11.83,
+      "end": 12.11,
+      "word": " trash",
+      "probability": 0.94145
+    },
+    {
+      "start": 12.11,
+      "end": 12.41,
+      "word": " in",
+      "probability": 0.70182
+    },
+    {
+      "start": 12.41,
+      "end": 12.65,
+      "word": " restaurants",
+      "probability": 0.97092
+    },
+    {
+      "start": 12.65,
+      "end": 13.03,
+      "word": " across",
+      "probability": 0.97075
+    },
+    {
+      "start": 13.03,
+      "end": 13.33,
+      "word": " the",
+      "probability": 0.99609
+    },
+    {
+      "start": 13.33,
+      "end": 13.57,
+      "word": " US.",
+      "probability": 0.58845
+    },
+    {
+      "start": 14.35,
+      "end": 14.55,
+      "word": " My",
+      "probability": 0.95948
+    },
+    {
+      "start": 14.55,
+      "end": 14.79,
+      "word": " assertion?",
+      "probability": 0.10903
+    },
+    {
+      "start": 15.65,
+      "end": 15.67,
+      "word": " The",
+      "probability": 0.87844
+    },
+    {
+      "start": 15.67,
+      "end": 15.79,
+      "word": " sink",
+      "probability": 0.74226
+    },
+    {
+      "start": 15.79,
+      "end": 16.01,
+      "word": " 2",
+      "probability": 0.27983
+    },
+    {
+      "start": 16.01,
+      "end": 16.37,
+      "word": ".0.",
+      "probability": 0.68694
+    },
+    {
+      "start": 17.11,
+      "end": 17.29,
+      "word": " Inspired",
+      "probability": 0.96745
+    },
+    {
+      "start": 17.29,
+      "end": 17.61,
+      "word": " by",
+      "probability": 0.99152
+    },
+    {
+      "start": 17.61,
+      "end": 17.73,
+      "word": " the",
+      "probability": 0.97193
+    },
+    {
+      "start": 17.73,
+      "end": 17.95,
+      "word": " waste,",
+      "probability": 0.95562
+    },
+    {
+      "start": 18.51,
+      "end": 18.71,
+      "word": " maintenance,",
+      "probability": 0.99853
+    },
+    {
+      "start": 19.05,
+      "end": 19.07,
+      "word": " and",
+      "probability": 0.98944
+    },
+    {
+      "start": 19.07,
+      "end": 19.41,
+      "word": " grunge",
+      "probability": 0.4637
+    },
+    {
+      "start": 19.41,
+      "end": 19.81,
+      "word": " traditional",
+      "probability": 0.98838
+    },
+    {
+      "start": 19.81,
+      "end": 20.03,
+      "word": " wash",
+      "probability": 0.60023
+    },
+    {
+      "start": 20.03,
+      "end": 20.25,
+      "word": " dishes,",
+      "probability": 0.4497
+    },
+    {
+      "start": 20.55,
+      "end": 20.69,
+      "word": " sink",
+      "probability": 0.99214
+    },
+    {
+      "start": 20.69,
+      "end": 20.97,
+      "word": " 2",
+      "probability": 0.98772
+    },
+    {
+      "start": 20.97,
+      "end": 21.37,
+      "word": ".0",
+      "probability": 0.99327
+    },
+    {
+      "start": 21.37,
+      "end": 21.79,
+      "word": " eliminates",
+      "probability": 0.96063
+    },
+    {
+      "start": 21.79,
+      "end": 22.27,
+      "word": " the",
+      "probability": 0.99498
+    },
+    {
+      "start": 22.27,
+      "end": 22.43,
+      "word": " need",
+      "probability": 0.9926
+    },
+    {
+      "start": 22.43,
+      "end": 22.85,
+      "word": " for",
+      "probability": 0.73784
+    },
+    {
+      "start": 22.85,
+      "end": 23.01,
+      "word": " separate",
+      "probability": 0.82089
+    },
+    {
+      "start": 23.01,
+      "end": 23.37,
+      "word": " towels",
+      "probability": 0.53805
+    },
+    {
+      "start": 23.37,
+      "end": 23.73,
+      "word": " and",
+      "probability": 0.95147
+    },
+    {
+      "start": 23.73,
+      "end": 23.85,
+      "word": " soap",
+      "probability": 0.91843
+    },
+    {
+      "start": 23.85,
+      "end": 24.33,
+      "word": " dispensers,",
+      "probability": 0.99484
+    },
+    {
+      "start": 24.61,
+      "end": 24.89,
+      "word": " sinks,",
+      "probability": 0.98993
+    },
+    {
+      "start": 25.17,
+      "end": 25.21,
+      "word": " and",
+      "probability": 0.98132
+    },
+    {
+      "start": 25.21,
+      "end": 25.41,
+      "word": " trash",
+      "probability": 0.99487
+    },
+    {
+      "start": 25.41,
+      "end": 25.73,
+      "word": " cans.",
+      "probability": 0.71087
+    },
+    {
+      "start": 26.53,
+      "end": 26.61,
+      "word": " We're",
+      "probability": 0.61462
+    },
+    {
+      "start": 26.61,
+      "end": 26.87,
+      "word": " specifically",
+      "probability": 0.79225
+    },
+    {
+      "start": 26.87,
+      "end": 27.21,
+      "word": " placing",
+      "probability": 0.9686
+    },
+    {
+      "start": 27.21,
+      "end": 27.41,
+      "word": " your",
+      "probability": 0.70909
+    },
+    {
+      "start": 27.41,
+      "end": 27.53,
+      "word": " hand",
+      "probability": 0.54474
+    },
+    {
+      "start": 27.53,
+      "end": 27.81,
+      "word": " inside,",
+      "probability": 0.98849
+    },
+    {
+      "start": 27.81,
+      "end": 27.87,
+      "word": " by",
+      "probability": 0.31101
+    },
+    {
+      "start": 27.87,
+      "end": 28.53,
+      "word": " letting",
+      "probability": 0.90601
+    },
+    {
+      "start": 28.53,
+      "end": 28.73,
+      "word": " water",
+      "probability": 0.98933
+    },
+    {
+      "start": 28.73,
+      "end": 28.95,
+      "word": " and",
+      "probability": 0.90403
+    },
+    {
+      "start": 28.95,
+      "end": 29.13,
+      "word": " soap",
+      "probability": 0.59682
+    },
+    {
+      "start": 29.13,
+      "end": 29.41,
+      "word": " test",
+      "probability": 0.20177
+    },
+    {
+      "start": 29.41,
+      "end": 29.65,
+      "word": " in",
+      "probability": 0.56886
+    },
+    {
+      "start": 29.65,
+      "end": 29.83,
+      "word": " your",
+      "probability": 0.97283
+    },
+    {
+      "start": 29.83,
+      "end": 30.01,
+      "word": " hands",
+      "probability": 0.59028
+    },
+    {
+      "start": 30.29,
+      "end": 30.53,
+      "word": " and",
+      "probability": 0.68585
+    },
+    {
+      "start": 30.53,
+      "end": 30.73,
+      "word": " drying",
+      "probability": 0.84377
+    },
+    {
+      "start": 30.73,
+      "end": 30.91,
+      "word": " with",
+      "probability": 0.79007
+    },
+    {
+      "start": 30.91,
+      "end": 30.97,
+      "word": " a",
+      "probability": 0.68863
+    },
+    {
+      "start": 30.97,
+      "end": 31.13,
+      "word": " air",
+      "probability": 0.13426
+    },
+    {
+      "start": 31.13,
+      "end": 31.31,
+      "word": " jet,",
+      "probability": 0.63797
+    },
+    {
+      "start": 31.69,
+      "end": 32.03,
+      "word": " similar",
+      "probability": 0.92955
+    },
+    {
+      "start": 32.03,
+      "end": 32.25,
+      "word": " to",
+      "probability": 0.99255
+    },
+    {
+      "start": 32.25,
+      "end": 32.49,
+      "word": " Diocese",
+      "probability": 0.34415
+    },
+    {
+      "start": 32.49,
+      "end": 32.83,
+      "word": " Airplane",
+      "probability": 0.65445
+    },
+    {
+      "start": 32.83,
+      "end": 33.07,
+      "word": " technology.",
+      "probability": 0.63697
+    },
+    {
+      "start": 33.99,
+      "end": 34.17,
+      "word": " What",
+      "probability": 0.97465
+    },
+    {
+      "start": 34.17,
+      "end": 34.33,
+      "word": " sets",
+      "probability": 0.56118
+    },
+    {
+      "start": 34.33,
+      "end": 34.55,
+      "word": " the",
+      "probability": 0.55824
+    },
+    {
+      "start": 34.55,
+      "end": 34.71,
+      "word": " Sink",
+      "probability": 0.35177
+    },
+    {
+      "start": 34.71,
+      "end": 34.91,
+      "word": " 2",
+      "probability": 0.97002
+    },
+    {
+      "start": 34.91,
+      "end": 35.25,
+      "word": ".0",
+      "probability": 0.99374
+    },
+    {
+      "start": 35.25,
+      "end": 35.47,
+      "word": " apart",
+      "probability": 0.99698
+    },
+    {
+      "start": 35.47,
+      "end": 36.31,
+      "word": " is",
+      "probability": 0.92117
+    },
+    {
+      "start": 36.31,
+      "end": 36.43,
+      "word": " its",
+      "probability": 0.93145
+    },
+    {
+      "start": 36.43,
+      "end": 36.71,
+      "word": " design.",
+      "probability": 0.96336
+    },
+    {
+      "start": 37.55,
+      "end": 37.79,
+      "word": " Integrating",
+      "probability": 0.7987
+    },
+    {
+      "start": 37.79,
+      "end": 38.11,
+      "word": " five",
+      "probability": 0.84373
+    },
+    {
+      "start": 38.11,
+      "end": 38.51,
+      "word": " pieces",
+      "probability": 0.99087
+    },
+    {
+      "start": 38.51,
+      "end": 38.73,
+      "word": " into",
+      "probability": 0.96548
+    },
+    {
+      "start": 38.73,
+      "end": 38.95,
+      "word": " one",
+      "probability": 0.99035
+    },
+    {
+      "start": 38.95,
+      "end": 39.41,
+      "word": " lowers",
+      "probability": 0.96604
+    },
+    {
+      "start": 39.41,
+      "end": 39.81,
+      "word": " cost",
+      "probability": 0.81964
+    },
+    {
+      "start": 39.81,
+      "end": 40.15,
+      "word": " dramatically,",
+      "probability": 0.46113
+    },
+    {
+      "start": 40.63,
+      "end": 40.79,
+      "word": " allows",
+      "probability": 0.93102
+    },
+    {
+      "start": 40.79,
+      "end": 40.97,
+      "word": " for",
+      "probability": 0.96557
+    },
+    {
+      "start": 40.97,
+      "end": 41.17,
+      "word": " better",
+      "probability": 0.85722
+    },
+    {
+      "start": 41.17,
+      "end": 41.41,
+      "word": " user",
+      "probability": 0.98287
+    },
+    {
+      "start": 41.41,
+      "end": 41.63,
+      "word": " experience,",
+      "probability": 0.94815
+    },
+    {
+      "start": 42.41,
+      "end": 42.47,
+      "word": " and",
+      "probability": 0.98838
+    },
+    {
+      "start": 42.47,
+      "end": 42.77,
+      "word": " eliminates",
+      "probability": 0.99459
+    },
+    {
+      "start": 42.77,
+      "end": 43.05,
+      "word": " nearly",
+      "probability": 0.99787
+    },
+    {
+      "start": 43.05,
+      "end": 43.27,
+      "word": " all",
+      "probability": 0.97988
+    },
+    {
+      "start": 43.27,
+      "end": 43.45,
+      "word": " mess.",
+      "probability": 0.30587
+    },
+    {
+      "start": 44.17,
+      "end": 44.41,
+      "word": " By",
+      "probability": 0.98435
+    },
+    {
+      "start": 44.41,
+      "end": 44.63,
+      "word": " selling",
+      "probability": 0.99536
+    },
+    {
+      "start": 44.63,
+      "end": 44.81,
+      "word": " these",
+      "probability": 0.97047
+    },
+    {
+      "start": 44.81,
+      "end": 45.07,
+      "word": " stations",
+      "probability": 0.98089
+    },
+    {
+      "start": 45.07,
+      "end": 45.29,
+      "word": " to",
+      "probability": 0.82691
+    },
+    {
+      "start": 45.29,
+      "end": 45.39,
+      "word": " the",
+      "probability": 0.62133
+    },
+    {
+      "start": 45.39,
+      "end": 45.51,
+      "word": " 1",
+      "probability": 0.29416
+    },
+    {
+      "start": 45.51,
+      "end": 45.93,
+      "word": ",200",
+      "probability": 0.99648
+    },
+    {
+      "start": 45.93,
+      "end": 46.13,
+      "word": " plus",
+      "probability": 0.77036
+    },
+    {
+      "start": 46.13,
+      "end": 46.41,
+      "word": " 18",
+      "probability": 0.50618
+    },
+    {
+      "start": 46.41,
+      "end": 46.67,
+      "word": " restaurants,",
+      "probability": 0.9737
+    },
+    {
+      "start": 46.87,
+      "end": 47.13,
+      "word": " driving",
+      "probability": 0.10417
+    },
+    {
+      "start": 47.13,
+      "end": 47.37,
+      "word": " back",
+      "probability": 0.37585
+    },
+    {
+      "start": 47.37,
+      "end": 47.49,
+      "word": " to",
+      "probability": 0.99015
+    },
+    {
+      "start": 47.49,
+      "end": 47.79,
+      "word": " 100",
+      "probability": 0.69832
+    },
+    {
+      "start": 47.79,
+      "end": 47.97,
+      "word": " plus",
+      "probability": 0.95788
+    },
+    {
+      "start": 47.97,
+      "end": 48.21,
+      "word": " hours",
+      "probability": 0.91805
+    },
+    {
+      "start": 48.21,
+      "end": 48.43,
+      "word": " of",
+      "probability": 0.68977
+    },
+    {
+      "start": 48.43,
+      "end": 48.69,
+      "word": " primary",
+      "probability": 0.54132
+    },
+    {
+      "start": 48.69,
+      "end": 49.03,
+      "word": " and",
+      "probability": 0.99445
+    },
+    {
+      "start": 49.03,
+      "end": 49.35,
+      "word": " secondary",
+      "probability": 0.99837
+    },
+    {
+      "start": 49.35,
+      "end": 49.79,
+      "word": " research,",
+      "probability": 0.99785
+    },
+    {
+      "start": 50.37,
+      "end": 50.41,
+      "word": " and",
+      "probability": 0.90197
+    },
+    {
+      "start": 50.41,
+      "end": 50.61,
+      "word": " expanding",
+      "probability": 0.99176
+    },
+    {
+      "start": 50.61,
+      "end": 50.93,
+      "word": " to",
+      "probability": 0.96577
+    },
+    {
+      "start": 50.93,
+      "end": 50.99,
+      "word": " the",
+      "probability": 0.59154
+    },
+    {
+      "start": 50.99,
+      "end": 51.29,
+      "word": " 22",
+      "probability": 0.96555
+    },
+    {
+      "start": 51.29,
+      "end": 51.61,
+      "word": ",000",
+      "probability": 0.9853
+    },
+    {
+      "start": 51.61,
+      "end": 51.71,
+      "word": " of",
+      "probability": 0.97782
+    },
+    {
+      "start": 51.71,
+      "end": 51.95,
+      "word": " high",
+      "probability": 0.19311
+    },
+    {
+      "start": 51.95,
+      "end": 52.07,
+      "word": "-level",
+      "probability": 0.4853
+    },
+    {
+      "start": 52.07,
+      "end": 52.57,
+      "word": " restaurants,",
+      "probability": 0.98609
+    },
+    {
+      "start": 53.15,
+      "end": 53.23,
+      "word": " I",
+      "probability": 0.17998
+    },
+    {
+      "start": 53.23,
+      "end": 53.41,
+      "word": " guarantee",
+      "probability": 0.98607
+    },
+    {
+      "start": 53.41,
+      "end": 53.89,
+      "word": " you,",
+      "probability": 0.41963
+    },
+    {
+      "start": 54.01,
+      "end": 54.15,
+      "word": " a",
+      "probability": 0.53738
+    },
+    {
+      "start": 54.15,
+      "end": 54.43,
+      "word": " 10x",
+      "probability": 0.72135
+    },
+    {
+      "start": 54.43,
+      "end": 54.67,
+      "word": " return",
+      "probability": 0.99762
+    },
+    {
+      "start": 54.67,
+      "end": 55.25,
+      "word": " on",
+      "probability": 0.94885
+    },
+    {
+      "start": 55.25,
+      "end": 55.33,
+      "word": " a",
+      "probability": 0.5034
+    },
+    {
+      "start": 55.33,
+      "end": 55.55,
+      "word": " 100",
+      "probability": 0.72202
+    },
+    {
+      "start": 55.55,
+      "end": 55.85,
+      "word": ",000",
+      "probability": 0.99407
+    },
+    {
+      "start": 55.85,
+      "end": 55.97,
+      "word": "-dollar",
+      "probability": 0.48013
+    },
+    {
+      "start": 55.97,
+      "end": 56.39,
+      "word": " investment",
+      "probability": 0.99823
+    },
+    {
+      "start": 56.39,
+      "end": 56.99,
+      "word": " within",
+      "probability": 0.24029
+    },
+    {
+      "start": 56.99,
+      "end": 57.19,
+      "word": " five",
+      "probability": 0.77651
+    },
+    {
+      "start": 57.19,
+      "end": 57.53,
+      "word": " years.",
+      "probability": 0.98297
+    },
+    {
+      "start": 57.87,
+      "end": 58.03,
+      "word": " It's",
+      "probability": 0.5474
+    },
+    {
+      "start": 58.03,
+      "end": 58.05,
+      "word": " not",
+      "probability": 0.85107
+    },
+    {
+      "start": 58.05,
+      "end": 58.23,
+      "word": " every",
+      "probability": 0.82717
+    },
+    {
+      "start": 58.23,
+      "end": 58.45,
+      "word": " day",
+      "probability": 0.99876
+    },
+    {
+      "start": 58.45,
+      "end": 58.83,
+      "word": " someone",
+      "probability": 0.54271
+    },
+    {
+      "start": 58.83,
+      "end": 59.31,
+      "word": " invades",
+      "probability": 0.62571
+    },
+    {
+      "start": 59.31,
+      "end": 59.63,
+      "word": " the",
+      "probability": 0.63695
+    },
+    {
+      "start": 59.63,
+      "end": 59.81,
+      "word": " battle.",
+      "probability": 0.3891
+    },
+    {
+      "start": 60.53,
+      "end": 60.75,
+      "word": " Sing",
+      "probability": 0.14219
+    },
+    {
+      "start": 60.75,
+      "end": 60.93,
+      "word": " to",
+      "probability": 0.38519
+    },
+    {
+      "start": 60.93,
+      "end": 61.13,
+      "word": " one.",
+      "probability": 0.64916
+    }
+  ],
+  "segments": [
+    {
+      "start": 2.77,
+      "end": 7.59,
+      "text": " The restaurant is only as good as it is bad. The adage is a lively weapon today is ever more"
+    },
+    {
+      "start": 7.59,
+      "end": 12.41,
+      "text": " custom available to the store. Yet, we find your sinks and the tower racks and trash in"
+    },
+    {
+      "start": 12.41,
+      "end": 18.71,
+      "text": " restaurants across the US. My assertion? The sink 2.0. Inspired by the waste, maintenance,"
+    },
+    {
+      "start": 19.05,
+      "end": 23.37,
+      "text": " and grunge of traditional wash dishes, the sink 2.0 eliminates the need for separate towels"
+    },
+    {
+      "start": 23.37,
+      "end": 27.81,
+      "text": " and soap dispensers, sinks, and trash cans. We're specifically placing your hand inside,"
+    },
+    {
+      "start": 27.81,
+      "end": 30.01,
+      "text": " by letting water and soap test in your hands"
+    },
+    {
+      "start": 30.29,
+      "end": 32.83,
+      "text": " and drying with a air jet, similar to Diocese Airplane"
+    },
+    {
+      "start": 32.83,
+      "end": 33.07,
+      "text": " technology."
+    },
+    {
+      "start": 33.99,
+      "end": 36.71,
+      "text": " What sets the Sink 2.0 apart is its design."
+    },
+    {
+      "start": 37.55,
+      "end": 40.15,
+      "text": " Integrating five pieces into one lowers cost dramatically,"
+    },
+    {
+      "start": 40.63,
+      "end": 43.27,
+      "text": " allows for better user experience, and eliminates nearly all"
+    },
+    {
+      "start": 43.27,
+      "end": 43.45,
+      "text": " mess."
+    },
+    {
+      "start": 44.17,
+      "end": 46.67,
+      "text": " By selling these stations to the 1,200 plus 18 restaurants,"
+    },
+    {
+      "start": 46.87,
+      "end": 49.35,
+      "text": " driving back to 100 plus hours of primary and secondary"
+    },
+    {
+      "start": 49.35,
+      "end": 52.57,
+      "text": " research, and expanding to the 22,000 of high-level restaurants,"
+    },
+    {
+      "start": 53.15,
+      "end": 56.39,
+      "text": " I guarantee you, a 10x return on a 100,000-dollar investment"
+    },
+    {
+      "start": 56.39,
+      "end": 57.53,
+      "text": " within five years."
+    },
+    {
+      "start": 57.87,
+      "end": 59.81,
+      "text": " It's not every day someone invades the battle."
+    },
+    {
+      "start": 60.53,
+      "end": 61.13,
+      "text": " Sing to one."
+    }
+  ],
+  "created_at": "2026-12-07T13:30:23.665574+08:00"
+}

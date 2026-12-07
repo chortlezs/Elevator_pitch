@@ -1,0 +1,45 @@
+{
+  "id": "V50",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "small older farmers such as myself",
+      "occurrence": 0,
+      "reason": "用自己作为小农实例。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "support us.",
+      "occurrence": 0,
+      "reason": "直接请求听众支持。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "向听众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "保留候选并标不确定：which means呈现隔离所带来的信息后果；是否重述而非新因果信息边界待核。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "V50：复读本篇与B独立结果后，与B讨论后撤回重述：They often stay in rural areas that are isolated；不满足明确阐释/当前听众功能或为重复范围。。其余原句功能有文本依据，未作效果推断。",
+    "changes": [
+      "与B讨论后撤回重述：They often stay in rural areas that are isolated；不满足明确阐释/当前听众功能或为重复范围。"
+    ]
+  }
+}

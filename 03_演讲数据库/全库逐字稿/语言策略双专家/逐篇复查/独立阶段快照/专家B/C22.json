@@ -1,0 +1,111 @@
+{
+  "id": "C22",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "thank you so much for watching this video",
+      "occurrence": 0,
+      "reason": "向观看者致谢。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you as a business owner should focus on doing more important roles in your business",
+      "occurrence": 0,
+      "reason": "you/your面向企业主听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "you as a business owner should focus on doing more important roles in your business",
+      "occurrence": 0,
+      "reason": "should focus建议听众专注重要业务。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "free up some of your time and go back to enjoying the life you envisioned when you first own it",
+      "occurrence": 0,
+      "reason": "要求释放时间回到理想生活。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "your time and go back to enjoying the life you envisioned when you first own it",
+      "occurrence": 0,
+      "reason": "your/you将价值联系观众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "send me a vm now",
+      "occurrence": 0,
+      "reason": "要求现在联系。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "let us work together to level up your business",
+      "occurrence": 0,
+      "reason": "us/your包含讲者与潜在客户。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "let us work together to level up your business",
+      "occurrence": 0,
+      "reason": "邀请共同合作。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you can also check out my contact information on the comment box below",
+      "occurrence": 0,
+      "reason": "you指向观看者。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "you can also check out my contact information on the comment box below",
+      "occurrence": 0,
+      "reason": "指示查看评论区联系方式。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "thank you so much for watching and i'm looking forward to working with you",
+      "occurrence": 0,
+      "reason": "you面向观看者和未来客户。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "welcome to my channel",
+      "occurrence": 0,
+      "reason": "欢迎当前频道观众，但省略代词，作为直接称呼的边界候选。",
+      "uncertain": true
+    }
+  ],
+  "notes": "结尾孤立you疑字幕尾音，不单独计；服务清单不自动全部为举例。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "增补观众指称：欢迎当前频道观众，但省略代词，作为直接称呼的边界候选。"
+    ],
+    "review_note": "重读全文；建议和联系请求均面向企业主，职业团队us可含双方，保留多类；服务清单不强作举例。"
+  }
+}

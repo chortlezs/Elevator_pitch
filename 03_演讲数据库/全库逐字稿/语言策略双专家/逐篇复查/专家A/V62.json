@@ -1,0 +1,62 @@
+{
+  "id": "V62",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "It's like a match.com for friends.",
+      "occurrence": 0,
+      "reason": "用交友配对网站解释旅行伙伴匹配平台。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Register online for free, tell us about yourself, your ideal travel partners, and where you wanna go.",
+      "occurrence": 0,
+      "reason": "祈使句是在向当前听众邀请注册，还是代入用户流程演示，语境边界待核。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "yourself, your ideal travel partners, and where you wanna go.",
+      "occurrence": 0,
+      "reason": "yourself/your/you将操作指向听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "no major travel provider addresses the social aspect of travel: not Orbitz, not Expedia, not Travelocity.",
+      "occurrence": 0,
+      "reason": "交叉复核采纳：列举大旅行平台说明社交缺口。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Make Friends, Go Places!",
+      "occurrence": 0,
+      "reason": "交叉复核采纳：品牌口号为祈使形式，但实际听众指令功能较弱，保留待核。",
+      "uncertain": true
+    }
+  ],
+  "notes": "our travel experts为公司团队，已排除听众指称。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "保留候选并标不确定：祈使句是在向当前听众邀请注册，还是代入用户流程演示，语境边界待核。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "V62：复读本篇与B独立结果后，参考B并复核全文后补举例候选：no major travel provider addresses the social aspect of trav；参考B并复核全文后补指令候选：Make Friends, Go Places!（不确定）。仍有2处依角色、字幕或分类边界待确认。",
+    "changes": [
+      "参考B并复核全文后补举例候选：no major travel provider addresses the social aspect of trav",
+      "参考B并复核全文后补指令候选：Make Friends, Go Places!（不确定）"
+    ]
+  }
+}

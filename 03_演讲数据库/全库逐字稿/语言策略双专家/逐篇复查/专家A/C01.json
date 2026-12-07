@@ -1,0 +1,43 @@
+{
+  "id": "C01",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "I'm very good at multitasking. Not only do I work full-time in the financial industry, but I also run a business on the side and I flip helps.",
+      "occurrence": 0,
+      "reason": "兼职经营与全职工作为多任务能力的具体实例；末词错识不改变例证关系。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "I want you to call me.",
+      "occurrence": 0,
+      "reason": "you直接指向潜在雇主听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "I want you to call me.",
+      "occurrence": 0,
+      "reason": "请求听众联系。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "复核例证关系可辨，解除仅因末词错识造成的不确定，原词不改。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "C01：与B对照本篇全文后，保留举例、观众指称、指令；相关原句与当前听众或被解释内容的关系可辨。",
+    "changes": []
+  }
+}

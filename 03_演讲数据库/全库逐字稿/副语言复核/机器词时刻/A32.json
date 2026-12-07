@@ -1,0 +1,1691 @@
+{
+  "video_id": "A32",
+  "audio_sha256": "ae0632c76e66c25e18b560a08fde701e68ac25fcc1d9a615eebd6e24de2a135e",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 4.31,
+      "end": 4.87,
+      "word": " Texas",
+      "probability": 0.54837
+    },
+    {
+      "start": 4.87,
+      "end": 5.25,
+      "word": " is",
+      "probability": 0.98949
+    },
+    {
+      "start": 5.25,
+      "end": 5.41,
+      "word": " the",
+      "probability": 0.99307
+    },
+    {
+      "start": 5.41,
+      "end": 5.55,
+      "word": " de",
+      "probability": 0.85276
+    },
+    {
+      "start": 5.55,
+      "end": 5.71,
+      "word": " facto",
+      "probability": 0.95389
+    },
+    {
+      "start": 5.71,
+      "end": 6.13,
+      "word": " face",
+      "probability": 0.98553
+    },
+    {
+      "start": 6.13,
+      "end": 6.31,
+      "word": " of",
+      "probability": 0.99535
+    },
+    {
+      "start": 6.31,
+      "end": 6.41,
+      "word": " the",
+      "probability": 0.97314
+    },
+    {
+      "start": 6.41,
+      "end": 6.65,
+      "word": " American",
+      "probability": 0.95525
+    },
+    {
+      "start": 6.65,
+      "end": 7.15,
+      "word": " Southwest,",
+      "probability": 0.88946
+    },
+    {
+      "start": 7.89,
+      "end": 9.19,
+      "word": " but",
+      "probability": 0.93973
+    },
+    {
+      "start": 9.19,
+      "end": 9.45,
+      "word": " change",
+      "probability": 0.86155
+    },
+    {
+      "start": 9.45,
+      "end": 9.71,
+      "word": " is",
+      "probability": 0.99453
+    },
+    {
+      "start": 9.71,
+      "end": 9.83,
+      "word": " the",
+      "probability": 0.99207
+    },
+    {
+      "start": 9.83,
+      "end": 10.03,
+      "word": " only",
+      "probability": 0.99826
+    },
+    {
+      "start": 10.03,
+      "end": 10.41,
+      "word": " constant,",
+      "probability": 0.99717
+    },
+    {
+      "start": 10.97,
+      "end": 11.03,
+      "word": " and",
+      "probability": 0.99061
+    },
+    {
+      "start": 11.03,
+      "end": 11.39,
+      "word": " today's",
+      "probability": 0.96826
+    },
+    {
+      "start": 11.39,
+      "end": 11.71,
+      "word": " Texas",
+      "probability": 0.98972
+    },
+    {
+      "start": 11.71,
+      "end": 11.99,
+      "word": " is",
+      "probability": 0.98978
+    },
+    {
+      "start": 11.99,
+      "end": 12.11,
+      "word": " a",
+      "probability": 0.98707
+    },
+    {
+      "start": 12.11,
+      "end": 12.31,
+      "word": " lot",
+      "probability": 0.99472
+    },
+    {
+      "start": 12.31,
+      "end": 12.65,
+      "word": " different",
+      "probability": 0.99038
+    },
+    {
+      "start": 12.65,
+      "end": 13.01,
+      "word": " than",
+      "probability": 0.96624
+    },
+    {
+      "start": 13.01,
+      "end": 13.17,
+      "word": " this",
+      "probability": 0.97705
+    },
+    {
+      "start": 13.17,
+      "end": 13.43,
+      "word": " Texas,",
+      "probability": 0.98314
+    },
+    {
+      "start": 14.19,
+      "end": 15.07,
+      "word": " or",
+      "probability": 0.97564
+    },
+    {
+      "start": 15.07,
+      "end": 15.65,
+      "word": " even",
+      "probability": 0.96981
+    },
+    {
+      "start": 15.65,
+      "end": 15.85,
+      "word": " this",
+      "probability": 0.98788
+    },
+    {
+      "start": 15.85,
+      "end": 16.21,
+      "word": " Texas.",
+      "probability": 0.99547
+    },
+    {
+      "start": 17.65,
+      "end": 17.89,
+      "word": " And",
+      "probability": 0.92567
+    },
+    {
+      "start": 17.89,
+      "end": 18.03,
+      "word": " the",
+      "probability": 0.97418
+    },
+    {
+      "start": 18.03,
+      "end": 18.25,
+      "word": " state",
+      "probability": 0.98209
+    },
+    {
+      "start": 18.25,
+      "end": 18.51,
+      "word": " we",
+      "probability": 0.99138
+    },
+    {
+      "start": 18.51,
+      "end": 18.73,
+      "word": " love",
+      "probability": 0.9955
+    },
+    {
+      "start": 18.73,
+      "end": 19.11,
+      "word": " today",
+      "probability": 0.99665
+    },
+    {
+      "start": 19.11,
+      "end": 19.41,
+      "word": " is",
+      "probability": 0.98179
+    },
+    {
+      "start": 19.41,
+      "end": 19.51,
+      "word": " a",
+      "probability": 0.98848
+    },
+    {
+      "start": 19.51,
+      "end": 19.97,
+      "word": " patchwork",
+      "probability": 0.98835
+    },
+    {
+      "start": 19.97,
+      "end": 20.13,
+      "word": " of",
+      "probability": 0.9656
+    },
+    {
+      "start": 20.13,
+      "end": 20.37,
+      "word": " all",
+      "probability": 0.99549
+    },
+    {
+      "start": 20.37,
+      "end": 20.67,
+      "word": " corners",
+      "probability": 0.99093
+    },
+    {
+      "start": 20.67,
+      "end": 20.97,
+      "word": " of",
+      "probability": 0.99794
+    },
+    {
+      "start": 20.97,
+      "end": 21.11,
+      "word": " the",
+      "probability": 0.99763
+    },
+    {
+      "start": 21.11,
+      "end": 21.33,
+      "word": " world.",
+      "probability": 0.99809
+    },
+    {
+      "start": 22.77,
+      "end": 23.33,
+      "word": " Texas",
+      "probability": 0.9769
+    },
+    {
+      "start": 23.33,
+      "end": 23.55,
+      "word": " is",
+      "probability": 0.99643
+    },
+    {
+      "start": 23.55,
+      "end": 23.71,
+      "word": " the",
+      "probability": 0.99826
+    },
+    {
+      "start": 23.71,
+      "end": 24.19,
+      "word": " fastest",
+      "probability": 0.99653
+    },
+    {
+      "start": 24.19,
+      "end": 24.51,
+      "word": " growing",
+      "probability": 0.87624
+    },
+    {
+      "start": 24.51,
+      "end": 24.91,
+      "word": " state",
+      "probability": 0.99221
+    },
+    {
+      "start": 24.91,
+      "end": 25.21,
+      "word": " in",
+      "probability": 0.99721
+    },
+    {
+      "start": 25.21,
+      "end": 25.33,
+      "word": " the",
+      "probability": 0.99828
+    },
+    {
+      "start": 25.33,
+      "end": 25.53,
+      "word": " United",
+      "probability": 0.95351
+    },
+    {
+      "start": 25.53,
+      "end": 25.99,
+      "word": " States.",
+      "probability": 0.99621
+    },
+    {
+      "start": 26.59,
+      "end": 26.71,
+      "word": " Since",
+      "probability": 0.99745
+    },
+    {
+      "start": 26.71,
+      "end": 27.19,
+      "word": " 2000,",
+      "probability": 0.97704
+    },
+    {
+      "start": 27.59,
+      "end": 27.67,
+      "word": " the",
+      "probability": 0.99674
+    },
+    {
+      "start": 27.67,
+      "end": 28.05,
+      "word": " population",
+      "probability": 0.98866
+    },
+    {
+      "start": 28.05,
+      "end": 28.43,
+      "word": " of",
+      "probability": 0.99601
+    },
+    {
+      "start": 28.43,
+      "end": 28.67,
+      "word": " Texas",
+      "probability": 0.99614
+    },
+    {
+      "start": 28.67,
+      "end": 29.09,
+      "word": " has",
+      "probability": 0.99332
+    },
+    {
+      "start": 29.09,
+      "end": 29.29,
+      "word": " grown",
+      "probability": 0.9986
+    },
+    {
+      "start": 29.29,
+      "end": 29.55,
+      "word": " by",
+      "probability": 0.99645
+    },
+    {
+      "start": 29.55,
+      "end": 29.83,
+      "word": " about",
+      "probability": 0.99042
+    },
+    {
+      "start": 29.83,
+      "end": 30.19,
+      "word": " 10",
+      "probability": 0.88875
+    },
+    {
+      "start": 30.19,
+      "end": 30.47,
+      "word": " million.",
+      "probability": 0.97946
+    },
+    {
+      "start": 30.47,
+      "end": 30.69,
+      "word": " million.",
+      "probability": 0.04196
+    },
+    {
+      "start": 31.71,
+      "end": 32.23,
+      "word": " So,",
+      "probability": 0.88315
+    },
+    {
+      "start": 32.83,
+      "end": 33.05,
+      "word": " what",
+      "probability": 0.98214
+    },
+    {
+      "start": 33.05,
+      "end": 33.17,
+      "word": " does",
+      "probability": 0.96783
+    },
+    {
+      "start": 33.17,
+      "end": 33.31,
+      "word": " it",
+      "probability": 0.98727
+    },
+    {
+      "start": 33.31,
+      "end": 33.49,
+      "word": " mean",
+      "probability": 0.99581
+    },
+    {
+      "start": 33.49,
+      "end": 33.77,
+      "word": " to",
+      "probability": 0.98921
+    },
+    {
+      "start": 33.77,
+      "end": 33.91,
+      "word": " be",
+      "probability": 0.99502
+    },
+    {
+      "start": 33.91,
+      "end": 33.99,
+      "word": " a",
+      "probability": 0.99545
+    },
+    {
+      "start": 33.99,
+      "end": 34.45,
+      "word": " Texan?",
+      "probability": 0.97925
+    },
+    {
+      "start": 34.91,
+      "end": 35.19,
+      "word": " What",
+      "probability": 0.97535
+    },
+    {
+      "start": 35.19,
+      "end": 35.41,
+      "word": " does",
+      "probability": 0.99522
+    },
+    {
+      "start": 35.41,
+      "end": 35.95,
+      "word": " Texan",
+      "probability": 0.96851
+    },
+    {
+      "start": 35.95,
+      "end": 36.51,
+      "word": " sound",
+      "probability": 0.97235
+    },
+    {
+      "start": 36.51,
+      "end": 36.81,
+      "word": " like?",
+      "probability": 0.99832
+    },
+    {
+      "start": 37.35,
+      "end": 37.51,
+      "word": " How",
+      "probability": 0.99188
+    },
+    {
+      "start": 37.51,
+      "end": 37.69,
+      "word": " has",
+      "probability": 0.99159
+    },
+    {
+      "start": 37.69,
+      "end": 37.81,
+      "word": " it",
+      "probability": 0.9974
+    },
+    {
+      "start": 37.81,
+      "end": 38.09,
+      "word": " changed?",
+      "probability": 0.99531
+    },
+    {
+      "start": 39.59,
+      "end": 39.87,
+      "word": " That's",
+      "probability": 0.97863
+    },
+    {
+      "start": 39.87,
+      "end": 39.97,
+      "word": " what",
+      "probability": 0.99429
+    },
+    {
+      "start": 39.97,
+      "end": 40.13,
+      "word": " we",
+      "probability": 0.99023
+    },
+    {
+      "start": 40.13,
+      "end": 40.29,
+      "word": " at",
+      "probability": 0.96413
+    },
+    {
+      "start": 40.29,
+      "end": 40.39,
+      "word": " the",
+      "probability": 0.96813
+    },
+    {
+      "start": 40.39,
+      "end": 40.65,
+      "word": " Texas",
+      "probability": 0.97855
+    },
+    {
+      "start": 40.65,
+      "end": 41.07,
+      "word": " English",
+      "probability": 0.97121
+    },
+    {
+      "start": 41.07,
+      "end": 41.67,
+      "word": " Linguistics",
+      "probability": 0.94828
+    },
+    {
+      "start": 41.67,
+      "end": 42.07,
+      "word": " Lab",
+      "probability": 0.94258
+    },
+    {
+      "start": 42.07,
+      "end": 42.39,
+      "word": " hope",
+      "probability": 0.97317
+    },
+    {
+      "start": 42.39,
+      "end": 42.59,
+      "word": " to",
+      "probability": 0.99706
+    },
+    {
+      "start": 42.59,
+      "end": 42.85,
+      "word": " find",
+      "probability": 0.99912
+    },
+    {
+      "start": 42.85,
+      "end": 43.03,
+      "word": " out.",
+      "probability": 0.99658
+    },
+    {
+      "start": 48.21,
+      "end": 48.29,
+      "word": " Our",
+      "probability": 0.99661
+    },
+    {
+      "start": 48.29,
+      "end": 48.53,
+      "word": " small",
+      "probability": 0.97241
+    },
+    {
+      "start": 48.53,
+      "end": 48.93,
+      "word": " team",
+      "probability": 0.99226
+    },
+    {
+      "start": 48.93,
+      "end": 49.29,
+      "word": " uses",
+      "probability": 0.99413
+    },
+    {
+      "start": 49.29,
+      "end": 49.55,
+      "word": " census",
+      "probability": 0.74462
+    },
+    {
+      "start": 49.55,
+      "end": 49.97,
+      "word": " data",
+      "probability": 0.99904
+    },
+    {
+      "start": 49.97,
+      "end": 50.21,
+      "word": " to",
+      "probability": 0.99681
+    },
+    {
+      "start": 50.21,
+      "end": 50.41,
+      "word": " analyze",
+      "probability": 0.98935
+    },
+    {
+      "start": 50.41,
+      "end": 51.15,
+      "word": " visualize",
+      "probability": 0.9845
+    },
+    {
+      "start": 51.15,
+      "end": 51.57,
+      "word": " population",
+      "probability": 0.98316
+    },
+    {
+      "start": 51.57,
+      "end": 52.17,
+      "word": " trends",
+      "probability": 0.99827
+    },
+    {
+      "start": 52.17,
+      "end": 52.41,
+      "word": " in",
+      "probability": 0.99334
+    },
+    {
+      "start": 52.41,
+      "end": 52.67,
+      "word": " Texas.",
+      "probability": 0.99184
+    },
+    {
+      "start": 53.53,
+      "end": 53.67,
+      "word": " We",
+      "probability": 0.98697
+    },
+    {
+      "start": 53.67,
+      "end": 53.89,
+      "word": " study",
+      "probability": 0.99255
+    },
+    {
+      "start": 53.89,
+      "end": 54.45,
+      "word": " interviews",
+      "probability": 0.99945
+    },
+    {
+      "start": 54.45,
+      "end": 54.81,
+      "word": " collected",
+      "probability": 0.98878
+    },
+    {
+      "start": 54.81,
+      "end": 55.17,
+      "word": " by",
+      "probability": 0.9987
+    },
+    {
+      "start": 55.17,
+      "end": 55.31,
+      "word": " the",
+      "probability": 0.95726
+    },
+    {
+      "start": 55.31,
+      "end": 55.49,
+      "word": " Home",
+      "probability": 0.67336
+    },
+    {
+      "start": 55.49,
+      "end": 55.67,
+      "word": " to",
+      "probability": 0.83207
+    },
+    {
+      "start": 55.67,
+      "end": 55.95,
+      "word": " Texas",
+      "probability": 0.98761
+    },
+    {
+      "start": 55.95,
+      "end": 56.27,
+      "word": " program",
+      "probability": 0.79751
+    },
+    {
+      "start": 56.27,
+      "end": 56.71,
+      "word": " from",
+      "probability": 0.98439
+    },
+    {
+      "start": 56.71,
+      "end": 56.99,
+      "word": " Texans",
+      "probability": 0.9306
+    },
+    {
+      "start": 56.99,
+      "end": 57.51,
+      "word": " to",
+      "probability": 0.97234
+    },
+    {
+      "start": 57.51,
+      "end": 57.67,
+      "word": " hear",
+      "probability": 0.9987
+    },
+    {
+      "start": 57.67,
+      "end": 57.95,
+      "word": " about",
+      "probability": 0.99748
+    },
+    {
+      "start": 57.95,
+      "end": 58.15,
+      "word": " their",
+      "probability": 0.99626
+    },
+    {
+      "start": 58.15,
+      "end": 58.57,
+      "word": " identity",
+      "probability": 0.98986
+    },
+    {
+      "start": 58.57,
+      "end": 58.91,
+      "word": " and",
+      "probability": 0.98245
+    },
+    {
+      "start": 58.91,
+      "end": 59.23,
+      "word": " background.",
+      "probability": 0.99787
+    },
+    {
+      "start": 59.23,
+      "end": 59.47,
+      "word": " background.",
+      "probability": 0.36891
+    },
+    {
+      "start": 60.03,
+      "end": 60.33,
+      "word": " So",
+      "probability": 0.76944
+    },
+    {
+      "start": 60.33,
+      "end": 60.47,
+      "word": " the",
+      "probability": 0.8217
+    },
+    {
+      "start": 60.47,
+      "end": 60.75,
+      "word": " beauty",
+      "probability": 0.99641
+    },
+    {
+      "start": 60.75,
+      "end": 61.11,
+      "word": " of",
+      "probability": 0.99815
+    },
+    {
+      "start": 61.11,
+      "end": 61.31,
+      "word": " the",
+      "probability": 0.98015
+    },
+    {
+      "start": 61.31,
+      "end": 61.51,
+      "word": " home",
+      "probability": 0.90577
+    },
+    {
+      "start": 61.51,
+      "end": 61.69,
+      "word": " to",
+      "probability": 0.98901
+    },
+    {
+      "start": 61.69,
+      "end": 62.01,
+      "word": " Texas",
+      "probability": 0.96026
+    },
+    {
+      "start": 62.01,
+      "end": 62.43,
+      "word": " research",
+      "probability": 0.89097
+    },
+    {
+      "start": 62.43,
+      "end": 63.67,
+      "word": " component",
+      "probability": 0.98031
+    },
+    {
+      "start": 63.67,
+      "end": 64.55,
+      "word": " is",
+      "probability": 0.95604
+    },
+    {
+      "start": 64.55,
+      "end": 64.87,
+      "word": " that",
+      "probability": 0.99646
+    },
+    {
+      "start": 64.87,
+      "end": 65.45,
+      "word": " students",
+      "probability": 0.9923
+    },
+    {
+      "start": 65.45,
+      "end": 65.73,
+      "word": " from",
+      "probability": 0.99297
+    },
+    {
+      "start": 65.73,
+      "end": 66.03,
+      "word": " all",
+      "probability": 0.99892
+    },
+    {
+      "start": 66.03,
+      "end": 66.35,
+      "word": " over",
+      "probability": 0.99957
+    },
+    {
+      "start": 66.35,
+      "end": 66.49,
+      "word": " the",
+      "probability": 0.99829
+    },
+    {
+      "start": 66.49,
+      "end": 66.69,
+      "word": " state",
+      "probability": 0.9443
+    },
+    {
+      "start": 66.69,
+      "end": 66.83,
+      "word": " of",
+      "probability": 0.99867
+    },
+    {
+      "start": 66.83,
+      "end": 67.15,
+      "word": " Texas",
+      "probability": 0.99379
+    },
+    {
+      "start": 67.15,
+      "end": 68.15,
+      "word": " are",
+      "probability": 0.97245
+    },
+    {
+      "start": 68.15,
+      "end": 68.49,
+      "word": " engaged",
+      "probability": 0.99836
+    },
+    {
+      "start": 68.49,
+      "end": 68.93,
+      "word": " in",
+      "probability": 0.99922
+    },
+    {
+      "start": 68.93,
+      "end": 69.09,
+      "word": " the",
+      "probability": 0.99836
+    },
+    {
+      "start": 69.09,
+      "end": 69.49,
+      "word": " same",
+      "probability": 0.99885
+    },
+    {
+      "start": 69.49,
+      "end": 70.27,
+      "word": " research",
+      "probability": 0.99739
+    },
+    {
+      "start": 70.27,
+      "end": 71.55,
+      "word": " activities",
+      "probability": 0.96492
+    },
+    {
+      "start": 71.55,
+      "end": 72.49,
+      "word": " with",
+      "probability": 0.98703
+    },
+    {
+      "start": 72.49,
+      "end": 72.89,
+      "word": " different",
+      "probability": 0.99881
+    },
+    {
+      "start": 72.89,
+      "end": 73.33,
+      "word": " faculty.",
+      "probability": 0.99331
+    },
+    {
+      "start": 73.99,
+      "end": 74.05,
+      "word": " They",
+      "probability": 0.99459
+    },
+    {
+      "start": 74.05,
+      "end": 74.19,
+      "word": " are",
+      "probability": 0.99284
+    },
+    {
+      "start": 74.19,
+      "end": 74.41,
+      "word": " very",
+      "probability": 0.99608
+    },
+    {
+      "start": 74.41,
+      "end": 75.09,
+      "word": " effective",
+      "probability": 0.99022
+    },
+    {
+      "start": 75.09,
+      "end": 75.39,
+      "word": " data",
+      "probability": 0.99631
+    },
+    {
+      "start": 75.39,
+      "end": 76.03,
+      "word": " collectors.",
+      "probability": 0.99763
+    },
+    {
+      "start": 77.01,
+      "end": 77.41,
+      "word": " We",
+      "probability": 0.9887
+    },
+    {
+      "start": 77.41,
+      "end": 77.77,
+      "word": " observed",
+      "probability": 0.99191
+    },
+    {
+      "start": 77.77,
+      "end": 78.13,
+      "word": " that",
+      "probability": 0.67549
+    },
+    {
+      "start": 78.13,
+      "end": 78.31,
+      "word": " younger",
+      "probability": 0.99186
+    },
+    {
+      "start": 78.31,
+      "end": 78.73,
+      "word": " speakers",
+      "probability": 0.99589
+    },
+    {
+      "start": 78.73,
+      "end": 79.05,
+      "word": " in",
+      "probability": 0.94547
+    },
+    {
+      "start": 79.05,
+      "end": 79.19,
+      "word": " more",
+      "probability": 0.99783
+    },
+    {
+      "start": 79.19,
+      "end": 79.47,
+      "word": " urban",
+      "probability": 0.99804
+    },
+    {
+      "start": 79.47,
+      "end": 79.85,
+      "word": " areas",
+      "probability": 0.99944
+    },
+    {
+      "start": 79.85,
+      "end": 80.21,
+      "word": " tended",
+      "probability": 0.99591
+    },
+    {
+      "start": 80.21,
+      "end": 80.47,
+      "word": " to",
+      "probability": 0.99974
+    },
+    {
+      "start": 80.47,
+      "end": 80.71,
+      "word": " adopt",
+      "probability": 0.99903
+    },
+    {
+      "start": 80.71,
+      "end": 80.95,
+      "word": " the",
+      "probability": 0.9955
+    },
+    {
+      "start": 80.95,
+      "end": 81.09,
+      "word": " new",
+      "probability": 0.86563
+    },
+    {
+      "start": 81.09,
+      "end": 81.43,
+      "word": " Texas",
+      "probability": 0.98347
+    },
+    {
+      "start": 81.43,
+      "end": 81.75,
+      "word": " English,",
+      "probability": 0.98814
+    },
+    {
+      "start": 81.75,
+      "end": 82.55,
+      "word": " losing",
+      "probability": 0.98394
+    },
+    {
+      "start": 82.55,
+      "end": 82.83,
+      "word": " features",
+      "probability": 0.994
+    },
+    {
+      "start": 82.83,
+      "end": 83.13,
+      "word": " such",
+      "probability": 0.97974
+    },
+    {
+      "start": 83.13,
+      "end": 83.31,
+      "word": " as",
+      "probability": 0.99638
+    },
+    {
+      "start": 83.31,
+      "end": 83.43,
+      "word": " the",
+      "probability": 0.99478
+    },
+    {
+      "start": 83.43,
+      "end": 84.07,
+      "word": " monofungal",
+      "probability": 0.76319
+    },
+    {
+      "start": 84.07,
+      "end": 84.37,
+      "word": " ah",
+      "probability": 0.08206
+    },
+    {
+      "start": 84.37,
+      "end": 84.73,
+      "word": " in",
+      "probability": 0.81922
+    },
+    {
+      "start": 84.73,
+      "end": 84.85,
+      "word": " the",
+      "probability": 0.6472
+    },
+    {
+      "start": 84.85,
+      "end": 85.07,
+      "word": " price",
+      "probability": 0.97647
+    },
+    {
+      "start": 85.07,
+      "end": 85.33,
+      "word": " valve",
+      "probability": 0.58724
+    },
+    {
+      "start": 85.33,
+      "end": 85.97,
+      "word": " while",
+      "probability": 0.75635
+    },
+    {
+      "start": 85.97,
+      "end": 86.15,
+      "word": " older",
+      "probability": 0.84541
+    },
+    {
+      "start": 86.15,
+      "end": 86.51,
+      "word": " speakers",
+      "probability": 0.98004
+    },
+    {
+      "start": 86.51,
+      "end": 86.97,
+      "word": " preserve",
+      "probability": 0.89179
+    },
+    {
+      "start": 86.97,
+      "end": 87.25,
+      "word": " that",
+      "probability": 0.95945
+    },
+    {
+      "start": 87.25,
+      "end": 87.59,
+      "word": " classic",
+      "probability": 0.99824
+    },
+    {
+      "start": 87.59,
+      "end": 87.93,
+      "word": " Texas",
+      "probability": 0.91381
+    },
+    {
+      "start": 87.93,
+      "end": 88.37,
+      "word": " sound.",
+      "probability": 0.95563
+    },
+    {
+      "start": 89.19,
+      "end": 89.39,
+      "word": " And",
+      "probability": 0.8208
+    },
+    {
+      "start": 89.39,
+      "end": 89.77,
+      "word": " finally,",
+      "probability": 0.94836
+    },
+    {
+      "start": 90.03,
+      "end": 90.27,
+      "word": " use",
+      "probability": 0.99536
+    },
+    {
+      "start": 90.27,
+      "end": 90.55,
+      "word": " advanced",
+      "probability": 0.93825
+    },
+    {
+      "start": 90.55,
+      "end": 91.01,
+      "word": " listening",
+      "probability": 0.99024
+    },
+    {
+      "start": 91.01,
+      "end": 91.43,
+      "word": " software",
+      "probability": 0.99911
+    },
+    {
+      "start": 91.43,
+      "end": 91.67,
+      "word": " to",
+      "probability": 0.99711
+    },
+    {
+      "start": 91.67,
+      "end": 91.99,
+      "word": " analyze",
+      "probability": 0.99423
+    },
+    {
+      "start": 91.99,
+      "end": 92.31,
+      "word": " linguistic",
+      "probability": 0.99417
+    },
+    {
+      "start": 92.31,
+      "end": 93.03,
+      "word": " patterns",
+      "probability": 0.99795
+    },
+    {
+      "start": 93.03,
+      "end": 93.31,
+      "word": " in",
+      "probability": 0.98277
+    },
+    {
+      "start": 93.31,
+      "end": 93.57,
+      "word": " Texas",
+      "probability": 0.98845
+    },
+    {
+      "start": 93.57,
+      "end": 93.93,
+      "word": " English",
+      "probability": 0.959
+    },
+    {
+      "start": 93.93,
+      "end": 94.31,
+      "word": " speakers",
+      "probability": 0.97141
+    },
+    {
+      "start": 94.31,
+      "end": 94.59,
+      "word": " to",
+      "probability": 0.98564
+    },
+    {
+      "start": 94.59,
+      "end": 94.95,
+      "word": " understand",
+      "probability": 0.9991
+    },
+    {
+      "start": 94.95,
+      "end": 95.25,
+      "word": " the",
+      "probability": 0.99871
+    },
+    {
+      "start": 95.25,
+      "end": 95.63,
+      "word": " variations",
+      "probability": 0.99465
+    },
+    {
+      "start": 95.63,
+      "end": 96.13,
+      "word": " in",
+      "probability": 0.98806
+    },
+    {
+      "start": 96.13,
+      "end": 96.23,
+      "word": " the",
+      "probability": 0.99407
+    },
+    {
+      "start": 96.23,
+      "end": 96.55,
+      "word": " Texas",
+      "probability": 0.98295
+    },
+    {
+      "start": 96.55,
+      "end": 96.87,
+      "word": " dialect",
+      "probability": 0.9814
+    },
+    {
+      "start": 96.87,
+      "end": 97.35,
+      "word": " across",
+      "probability": 0.97604
+    },
+    {
+      "start": 97.35,
+      "end": 98.05,
+      "word": " demographics.",
+      "probability": 0.99726
+    },
+    {
+      "start": 98.85,
+      "end": 99.07,
+      "word": " The",
+      "probability": 0.13893
+    },
+    {
+      "start": 99.07,
+      "end": 99.29,
+      "word": " age,",
+      "probability": 0.33974
+    },
+    {
+      "start": 99.97,
+      "end": 100.15,
+      "word": " that",
+      "probability": 0.57999
+    },
+    {
+      "start": 100.15,
+      "end": 100.63,
+      "word": " was",
+      "probability": 0.80163
+    },
+    {
+      "start": 100.63,
+      "end": 100.79,
+      "word": " my",
+      "probability": 0.99609
+    },
+    {
+      "start": 100.79,
+      "end": 100.97,
+      "word": " high",
+      "probability": 0.93127
+    },
+    {
+      "start": 100.97,
+      "end": 101.19,
+      "word": " school",
+      "probability": 0.99891
+    },
+    {
+      "start": 101.19,
+      "end": 101.55,
+      "word": " years,",
+      "probability": 0.61978
+    },
+    {
+      "start": 102.05,
+      "end": 102.13,
+      "word": " and",
+      "probability": 0.86352
+    },
+    {
+      "start": 102.13,
+      "end": 102.33,
+      "word": " so",
+      "probability": 0.96564
+    },
+    {
+      "start": 102.33,
+      "end": 102.63,
+      "word": " that's",
+      "probability": 0.94622
+    },
+    {
+      "start": 102.63,
+      "end": 102.73,
+      "word": " the",
+      "probability": 0.9923
+    },
+    {
+      "start": 102.73,
+      "end": 102.87,
+      "word": " one",
+      "probability": 0.97
+    },
+    {
+      "start": 102.87,
+      "end": 103.03,
+      "word": " you",
+      "probability": 0.95606
+    },
+    {
+      "start": 103.03,
+      "end": 103.29,
+      "word": " remember.",
+      "probability": 0.98965
+    },
+    {
+      "start": 104.11,
+      "end": 104.71,
+      "word": " From",
+      "probability": 0.97633
+    },
+    {
+      "start": 104.71,
+      "end": 104.99,
+      "word": " there,",
+      "probability": 0.99824
+    },
+    {
+      "start": 105.25,
+      "end": 105.45,
+      "word": " we",
+      "probability": 0.99812
+    },
+    {
+      "start": 105.45,
+      "end": 105.61,
+      "word": " can",
+      "probability": 0.99061
+    },
+    {
+      "start": 105.61,
+      "end": 105.85,
+      "word": " begin",
+      "probability": 0.9939
+    },
+    {
+      "start": 105.85,
+      "end": 106.05,
+      "word": " to",
+      "probability": 0.99881
+    },
+    {
+      "start": 106.05,
+      "end": 106.35,
+      "word": " observe",
+      "probability": 0.99873
+    },
+    {
+      "start": 106.35,
+      "end": 106.71,
+      "word": " where",
+      "probability": 0.99316
+    },
+    {
+      "start": 106.71,
+      "end": 106.99,
+      "word": " and",
+      "probability": 0.99662
+    },
+    {
+      "start": 106.99,
+      "end": 107.19,
+      "word": " who",
+      "probability": 0.98113
+    },
+    {
+      "start": 107.19,
+      "end": 107.51,
+      "word": " changes",
+      "probability": 0.98002
+    },
+    {
+      "start": 107.51,
+      "end": 107.83,
+      "word": " coming",
+      "probability": 0.99175
+    },
+    {
+      "start": 107.83,
+      "end": 108.11,
+      "word": " from.",
+      "probability": 0.99886
+    },
+    {
+      "start": 108.57,
+      "end": 108.73,
+      "word": " We",
+      "probability": 0.99743
+    },
+    {
+      "start": 108.73,
+      "end": 108.87,
+      "word": " can",
+      "probability": 0.99745
+    },
+    {
+      "start": 108.87,
+      "end": 109.07,
+      "word": " start",
+      "probability": 0.99878
+    },
+    {
+      "start": 109.07,
+      "end": 109.29,
+      "word": " to",
+      "probability": 0.99822
+    },
+    {
+      "start": 109.29,
+      "end": 109.77,
+      "word": " understand",
+      "probability": 0.99938
+    },
+    {
+      "start": 109.77,
+      "end": 110.09,
+      "word": " what",
+      "probability": 0.98551
+    },
+    {
+      "start": 110.09,
+      "end": 110.35,
+      "word": " makes",
+      "probability": 0.99862
+    },
+    {
+      "start": 110.35,
+      "end": 110.87,
+      "word": " Texas",
+      "probability": 0.99392
+    },
+    {
+      "start": 110.87,
+      "end": 111.73,
+      "word": " Texas.",
+      "probability": 0.78517
+    }
+  ],
+  "segments": [
+    {
+      "start": 4.31,
+      "end": 10.41,
+      "text": " Texas is the de facto face of the American Southwest, but change is the only constant,"
+    },
+    {
+      "start": 10.97,
+      "end": 16.21,
+      "text": " and today's Texas is a lot different than this Texas, or even this Texas."
+    },
+    {
+      "start": 17.65,
+      "end": 21.33,
+      "text": " And the state we love today is a patchwork of all corners of the world."
+    },
+    {
+      "start": 22.77,
+      "end": 25.99,
+      "text": " Texas is the fastest growing state in the United States."
+    },
+    {
+      "start": 26.59,
+      "end": 30.47,
+      "text": " Since 2000, the population of Texas has grown by about 10 million."
+    },
+    {
+      "start": 30.47,
+      "end": 38.09,
+      "text": " million. So, what does it mean to be a Texan? What does Texan sound like? How has it changed?"
+    },
+    {
+      "start": 39.59,
+      "end": 49.29,
+      "text": " That's what we at the Texas English Linguistics Lab hope to find out. Our small team uses"
+    },
+    {
+      "start": 49.29,
+      "end": 54.81,
+      "text": " census data to analyze and visualize population trends in Texas. We study interviews collected"
+    },
+    {
+      "start": 54.81,
+      "end": 59.23,
+      "text": " by the Home to Texas program from Texans to hear about their identity and background."
+    },
+    {
+      "start": 59.23,
+      "end": 66.03,
+      "text": " background. So the beauty of the home to Texas research component is that students from all"
+    },
+    {
+      "start": 66.03,
+      "end": 73.33,
+      "text": " over the state of Texas are engaged in the same research activities with different faculty."
+    },
+    {
+      "start": 73.99,
+      "end": 79.47,
+      "text": " They are very effective data collectors. We observed that younger speakers in more urban"
+    },
+    {
+      "start": 79.47,
+      "end": 84.73,
+      "text": " areas tended to adopt the new Texas English, losing features such as the monofungal ah in"
+    },
+    {
+      "start": 84.73,
+      "end": 88.37,
+      "text": " the price valve while older speakers preserve that classic Texas sound."
+    },
+    {
+      "start": 89.19,
+      "end": 93.93,
+      "text": " And finally, use advanced listening software to analyze linguistic patterns in Texas English"
+    },
+    {
+      "start": 93.93,
+      "end": 98.05,
+      "text": " speakers to understand the variations in the Texas dialect across demographics."
+    },
+    {
+      "start": 98.85,
+      "end": 103.29,
+      "text": " The age, that was my high school years, and so that's the one you remember."
+    },
+    {
+      "start": 104.11,
+      "end": 108.11,
+      "text": " From there, we can begin to observe where and who changes coming from."
+    },
+    {
+      "start": 108.57,
+      "end": 111.73,
+      "text": " We can start to understand what makes Texas Texas."
+    }
+  ],
+  "created_at": "2026-12-07T13:25:09.198405+08:00"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "V47",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "our own artistic advocacy campaigns, such as our award winning World War two epic Soja, which brought financial support to Ghanaian World War two veterans.",
+      "occurrence": 0,
+      "reason": "以获奖剧作说明艺术倡议活动及实际价值。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "With your investment, we'll formalise our partnership structure",
+      "occurrence": 0,
+      "reason": "your直接指向投资听众。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "V47：与B对照本篇全文后，保留举例、观众指称；相关原句与当前听众或被解释内容的关系可辨。",
+    "changes": []
+  }
+}

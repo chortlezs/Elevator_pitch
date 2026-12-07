@@ -1,0 +1,1456 @@
+{
+  "video_id": "A39",
+  "audio_sha256": "f90eef50943cf7fc5ceb399011b7c6c97494bfff1299fd6bff8faa97c972c490",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.37,
+      "end": 1.13,
+      "word": " UT's",
+      "probability": 0.94873
+    },
+    {
+      "start": 1.13,
+      "end": 1.37,
+      "word": " campus",
+      "probability": 0.97417
+    },
+    {
+      "start": 1.37,
+      "end": 1.77,
+      "word": " is",
+      "probability": 0.99826
+    },
+    {
+      "start": 1.77,
+      "end": 2.09,
+      "word": " huge,",
+      "probability": 0.98646
+    },
+    {
+      "start": 2.39,
+      "end": 2.49,
+      "word": " and",
+      "probability": 0.9944
+    },
+    {
+      "start": 2.49,
+      "end": 2.63,
+      "word": " for",
+      "probability": 0.985
+    },
+    {
+      "start": 2.63,
+      "end": 2.83,
+      "word": " most",
+      "probability": 0.99704
+    },
+    {
+      "start": 2.83,
+      "end": 3.27,
+      "word": " students,",
+      "probability": 0.9935
+    },
+    {
+      "start": 3.63,
+      "end": 3.75,
+      "word": " getting",
+      "probability": 0.99459
+    },
+    {
+      "start": 3.75,
+      "end": 4.09,
+      "word": " around",
+      "probability": 0.99422
+    },
+    {
+      "start": 4.09,
+      "end": 4.37,
+      "word": " is",
+      "probability": 0.99148
+    },
+    {
+      "start": 4.37,
+      "end": 4.61,
+      "word": " easy.",
+      "probability": 0.99563
+    },
+    {
+      "start": 5.75,
+      "end": 5.95,
+      "word": " But",
+      "probability": 0.98835
+    },
+    {
+      "start": 5.95,
+      "end": 6.15,
+      "word": " for",
+      "probability": 0.95991
+    },
+    {
+      "start": 6.15,
+      "end": 6.33,
+      "word": " wheelchair",
+      "probability": 0.99416
+    },
+    {
+      "start": 6.33,
+      "end": 6.93,
+      "word": " users,",
+      "probability": 0.99839
+    },
+    {
+      "start": 7.53,
+      "end": 7.87,
+      "word": " it's",
+      "probability": 0.99177
+    },
+    {
+      "start": 7.87,
+      "end": 7.93,
+      "word": " a",
+      "probability": 0.99868
+    },
+    {
+      "start": 7.93,
+      "end": 8.19,
+      "word": " different",
+      "probability": 0.99722
+    },
+    {
+      "start": 8.19,
+      "end": 8.63,
+      "word": " story.",
+      "probability": 0.99939
+    },
+    {
+      "start": 9.41,
+      "end": 9.49,
+      "word": " Ever",
+      "probability": 0.90723
+    },
+    {
+      "start": 9.49,
+      "end": 9.81,
+      "word": " tried",
+      "probability": 0.99567
+    },
+    {
+      "start": 9.81,
+      "end": 10.17,
+      "word": " finding",
+      "probability": 0.98798
+    },
+    {
+      "start": 10.17,
+      "end": 10.31,
+      "word": " an",
+      "probability": 0.98849
+    },
+    {
+      "start": 10.31,
+      "end": 10.77,
+      "word": " accessible",
+      "probability": 0.81139
+    },
+    {
+      "start": 10.77,
+      "end": 11.25,
+      "word": " entrance?",
+      "probability": 0.9975
+    },
+    {
+      "start": 12.17,
+      "end": 12.31,
+      "word": " Yeah,",
+      "probability": 0.96213
+    },
+    {
+      "start": 12.63,
+      "end": 12.79,
+      "word": " good",
+      "probability": 0.99858
+    },
+    {
+      "start": 12.79,
+      "end": 13.09,
+      "word": " luck.",
+      "probability": 0.99737
+    },
+    {
+      "start": 13.97,
+      "end": 14.35,
+      "word": " Maps",
+      "probability": 0.81708
+    },
+    {
+      "start": 14.35,
+      "end": 14.63,
+      "word": " and",
+      "probability": 0.98751
+    },
+    {
+      "start": 14.63,
+      "end": 14.83,
+      "word": " Apple",
+      "probability": 0.99556
+    },
+    {
+      "start": 14.83,
+      "end": 15.11,
+      "word": " Maps",
+      "probability": 0.9876
+    },
+    {
+      "start": 15.11,
+      "end": 15.37,
+      "word": " will",
+      "probability": 0.9935
+    },
+    {
+      "start": 15.37,
+      "end": 15.57,
+      "word": " take",
+      "probability": 0.9989
+    },
+    {
+      "start": 15.57,
+      "end": 15.71,
+      "word": " you",
+      "probability": 0.99946
+    },
+    {
+      "start": 15.71,
+      "end": 16.01,
+      "word": " somewhere,",
+      "probability": 0.99873
+    },
+    {
+      "start": 16.37,
+      "end": 16.59,
+      "word": " but",
+      "probability": 0.99862
+    },
+    {
+      "start": 16.59,
+      "end": 16.97,
+      "word": " rarely",
+      "probability": 0.98988
+    },
+    {
+      "start": 16.97,
+      "end": 17.37,
+      "word": " to",
+      "probability": 0.96877
+    },
+    {
+      "start": 17.37,
+      "end": 17.49,
+      "word": " the",
+      "probability": 0.9979
+    },
+    {
+      "start": 17.49,
+      "end": 17.65,
+      "word": " right",
+      "probability": 0.99902
+    },
+    {
+      "start": 17.65,
+      "end": 17.97,
+      "word": " spot.",
+      "probability": 0.99955
+    },
+    {
+      "start": 18.65,
+      "end": 18.79,
+      "word": " And",
+      "probability": 0.98108
+    },
+    {
+      "start": 18.79,
+      "end": 18.93,
+      "word": " when",
+      "probability": 0.98932
+    },
+    {
+      "start": 18.93,
+      "end": 19.09,
+      "word": " they",
+      "probability": 0.99857
+    },
+    {
+      "start": 19.09,
+      "end": 19.33,
+      "word": " do,",
+      "probability": 0.99925
+    },
+    {
+      "start": 19.73,
+      "end": 19.91,
+      "word": " the",
+      "probability": 0.97908
+    },
+    {
+      "start": 19.91,
+      "end": 20.17,
+      "word": " entrance",
+      "probability": 0.99959
+    },
+    {
+      "start": 20.17,
+      "end": 20.51,
+      "word": " feels",
+      "probability": 0.99828
+    },
+    {
+      "start": 20.51,
+      "end": 20.81,
+      "word": " less",
+      "probability": 0.99401
+    },
+    {
+      "start": 20.81,
+      "end": 21.07,
+      "word": " like",
+      "probability": 0.99697
+    },
+    {
+      "start": 21.07,
+      "end": 21.15,
+      "word": " a",
+      "probability": 0.99874
+    },
+    {
+      "start": 21.15,
+      "end": 21.41,
+      "word": " doorway",
+      "probability": 0.99476
+    },
+    {
+      "start": 21.41,
+      "end": 22.17,
+      "word": " and",
+      "probability": 0.70235
+    },
+    {
+      "start": 22.17,
+      "end": 22.33,
+      "word": " more",
+      "probability": 0.99787
+    },
+    {
+      "start": 22.33,
+      "end": 22.51,
+      "word": " like",
+      "probability": 0.99663
+    },
+    {
+      "start": 22.51,
+      "end": 22.63,
+      "word": " a",
+      "probability": 0.99488
+    },
+    {
+      "start": 22.63,
+      "end": 22.87,
+      "word": " hidden",
+      "probability": 0.99811
+    },
+    {
+      "start": 22.87,
+      "end": 23.21,
+      "word": " level",
+      "probability": 0.9904
+    },
+    {
+      "start": 23.21,
+      "end": 23.39,
+      "word": " in",
+      "probability": 0.97292
+    },
+    {
+      "start": 23.39,
+      "end": 23.47,
+      "word": " a",
+      "probability": 0.99277
+    },
+    {
+      "start": 23.47,
+      "end": 23.69,
+      "word": " video",
+      "probability": 0.98898
+    },
+    {
+      "start": 23.69,
+      "end": 24.05,
+      "word": " game,",
+      "probability": 0.99916
+    },
+    {
+      "start": 24.55,
+      "end": 24.83,
+      "word": " tucked",
+      "probability": 0.9993
+    },
+    {
+      "start": 24.83,
+      "end": 25.27,
+      "word": " away",
+      "probability": 0.99735
+    },
+    {
+      "start": 25.27,
+      "end": 25.73,
+      "word": " and",
+      "probability": 0.92818
+    },
+    {
+      "start": 25.73,
+      "end": 26.13,
+      "word": " impossible",
+      "probability": 0.99517
+    },
+    {
+      "start": 26.13,
+      "end": 26.55,
+      "word": " to",
+      "probability": 0.99833
+    },
+    {
+      "start": 26.55,
+      "end": 26.85,
+      "word": " find.",
+      "probability": 0.99985
+    },
+    {
+      "start": 27.25,
+      "end": 27.59,
+      "word": " That's",
+      "probability": 0.99741
+    },
+    {
+      "start": 27.59,
+      "end": 27.77,
+      "word": " where",
+      "probability": 0.99699
+    },
+    {
+      "start": 27.77,
+      "end": 28.09,
+      "word": " Able",
+      "probability": 0.57628
+    },
+    {
+      "start": 28.09,
+      "end": 28.51,
+      "word": " comes",
+      "probability": 0.98726
+    },
+    {
+      "start": 28.51,
+      "end": 28.75,
+      "word": " in.",
+      "probability": 0.99872
+    },
+    {
+      "start": 28.75,
+      "end": 29.67,
+      "word": " Hi,",
+      "probability": 0.68534
+    },
+    {
+      "start": 29.89,
+      "end": 30.01,
+      "word": " I'm",
+      "probability": 0.98232
+    },
+    {
+      "start": 30.01,
+      "end": 30.21,
+      "word": " Devon",
+      "probability": 0.39603
+    },
+    {
+      "start": 30.21,
+      "end": 30.67,
+      "word": " Foyles,",
+      "probability": 0.64829
+    },
+    {
+      "start": 30.99,
+      "end": 31.01,
+      "word": " and",
+      "probability": 0.96532
+    },
+    {
+      "start": 31.01,
+      "end": 31.21,
+      "word": " I'm",
+      "probability": 0.98747
+    },
+    {
+      "start": 31.21,
+      "end": 31.29,
+      "word": " an",
+      "probability": 0.86643
+    },
+    {
+      "start": 31.29,
+      "end": 31.75,
+      "word": " English",
+      "probability": 0.98292
+    },
+    {
+      "start": 31.75,
+      "end": 32.05,
+      "word": " major,",
+      "probability": 0.97115
+    },
+    {
+      "start": 32.49,
+      "end": 32.67,
+      "word": " but",
+      "probability": 0.99491
+    },
+    {
+      "start": 32.67,
+      "end": 32.93,
+      "word": " I'm",
+      "probability": 0.98809
+    },
+    {
+      "start": 32.93,
+      "end": 33.31,
+      "word": " completing",
+      "probability": 0.99817
+    },
+    {
+      "start": 33.31,
+      "end": 33.65,
+      "word": " research",
+      "probability": 0.92492
+    },
+    {
+      "start": 33.65,
+      "end": 34.51,
+      "word": " within",
+      "probability": 0.97988
+    },
+    {
+      "start": 34.51,
+      "end": 34.99,
+      "word": " the",
+      "probability": 0.98251
+    },
+    {
+      "start": 34.99,
+      "end": 35.23,
+      "word": " Digital",
+      "probability": 0.62439
+    },
+    {
+      "start": 35.23,
+      "end": 35.49,
+      "word": " Arts",
+      "probability": 0.95011
+    },
+    {
+      "start": 35.49,
+      "end": 35.73,
+      "word": " and",
+      "probability": 0.80155
+    },
+    {
+      "start": 35.73,
+      "end": 36.01,
+      "word": " Media",
+      "probability": 0.99388
+    },
+    {
+      "start": 36.01,
+      "end": 37.01,
+      "word": " Bridging",
+      "probability": 0.78571
+    },
+    {
+      "start": 37.01,
+      "end": 37.47,
+      "word": " Disciplined",
+      "probability": 0.63263
+    },
+    {
+      "start": 37.47,
+      "end": 37.83,
+      "word": " Program.",
+      "probability": 0.69839
+    },
+    {
+      "start": 38.03,
+      "end": 38.27,
+      "word": " Inspired",
+      "probability": 0.98161
+    },
+    {
+      "start": 38.27,
+      "end": 38.53,
+      "word": " by",
+      "probability": 0.99882
+    },
+    {
+      "start": 38.53,
+      "end": 38.65,
+      "word": " my",
+      "probability": 0.99354
+    },
+    {
+      "start": 38.65,
+      "end": 38.99,
+      "word": " sister,",
+      "probability": 0.99901
+    },
+    {
+      "start": 39.35,
+      "end": 39.45,
+      "word": " a",
+      "probability": 0.99674
+    },
+    {
+      "start": 39.45,
+      "end": 39.63,
+      "word": " wheelchair",
+      "probability": 0.99476
+    },
+    {
+      "start": 39.63,
+      "end": 40.19,
+      "word": " user,",
+      "probability": 0.98814
+    },
+    {
+      "start": 40.51,
+      "end": 40.65,
+      "word": " and",
+      "probability": 0.86517
+    },
+    {
+      "start": 40.65,
+      "end": 40.77,
+      "word": " the",
+      "probability": 0.99636
+    },
+    {
+      "start": 40.77,
+      "end": 41.17,
+      "word": " limitations",
+      "probability": 0.99655
+    },
+    {
+      "start": 41.17,
+      "end": 41.73,
+      "word": " of",
+      "probability": 0.99906
+    },
+    {
+      "start": 41.73,
+      "end": 42.01,
+      "word": " traditional",
+      "probability": 0.98954
+    },
+    {
+      "start": 42.01,
+      "end": 42.57,
+      "word": " map",
+      "probability": 0.71156
+    },
+    {
+      "start": 42.57,
+      "end": 42.83,
+      "word": " apps,",
+      "probability": 0.94302
+    },
+    {
+      "start": 43.45,
+      "end": 43.57,
+      "word": " my",
+      "probability": 0.9785
+    },
+    {
+      "start": 43.57,
+      "end": 43.97,
+      "word": " research",
+      "probability": 0.9917
+    },
+    {
+      "start": 43.97,
+      "end": 44.43,
+      "word": " project",
+      "probability": 0.99127
+    },
+    {
+      "start": 44.43,
+      "end": 44.93,
+      "word": " focuses",
+      "probability": 0.99491
+    },
+    {
+      "start": 44.93,
+      "end": 45.23,
+      "word": " on",
+      "probability": 0.9979
+    },
+    {
+      "start": 45.23,
+      "end": 45.53,
+      "word": " creating",
+      "probability": 0.9994
+    },
+    {
+      "start": 45.53,
+      "end": 45.77,
+      "word": " a",
+      "probability": 0.99842
+    },
+    {
+      "start": 45.77,
+      "end": 46.17,
+      "word": " revolutionary",
+      "probability": 0.998
+    },
+    {
+      "start": 46.17,
+      "end": 47.29,
+      "word": " interface.",
+      "probability": 0.99194
+    },
+    {
+      "start": 48.11,
+      "end": 48.45,
+      "word": " 360",
+      "probability": 0.97122
+    },
+    {
+      "start": 48.45,
+      "end": 49.13,
+      "word": "-degree",
+      "probability": 0.76243
+    },
+    {
+      "start": 49.13,
+      "end": 49.43,
+      "word": " imaging,",
+      "probability": 0.99914
+    },
+    {
+      "start": 49.87,
+      "end": 49.89,
+      "word": " it",
+      "probability": 0.99659
+    },
+    {
+      "start": 49.89,
+      "end": 50.17,
+      "word": " provides",
+      "probability": 0.99771
+    },
+    {
+      "start": 50.17,
+      "end": 50.61,
+      "word": " clear",
+      "probability": 0.98876
+    },
+    {
+      "start": 50.61,
+      "end": 51.41,
+      "word": " GPS",
+      "probability": 0.93996
+    },
+    {
+      "start": 51.41,
+      "end": 51.81,
+      "word": " guided",
+      "probability": 0.72085
+    },
+    {
+      "start": 51.81,
+      "end": 52.27,
+      "word": " directions",
+      "probability": 0.97551
+    },
+    {
+      "start": 52.27,
+      "end": 52.79,
+      "word": " to",
+      "probability": 0.99088
+    },
+    {
+      "start": 52.79,
+      "end": 53.21,
+      "word": " accessible",
+      "probability": 0.99493
+    },
+    {
+      "start": 53.21,
+      "end": 54.07,
+      "word": " entrances.",
+      "probability": 0.9967
+    },
+    {
+      "start": 55.69,
+      "end": 56.33,
+      "word": " Accessibility",
+      "probability": 0.85192
+    },
+    {
+      "start": 56.33,
+      "end": 56.91,
+      "word": " isn't",
+      "probability": 0.97646
+    },
+    {
+      "start": 56.91,
+      "end": 57.23,
+      "word": " one",
+      "probability": 0.97924
+    },
+    {
+      "start": 57.23,
+      "end": 57.65,
+      "word": " size",
+      "probability": 0.89157
+    },
+    {
+      "start": 57.65,
+      "end": 58.01,
+      "word": " fits",
+      "probability": 0.99699
+    },
+    {
+      "start": 58.01,
+      "end": 58.33,
+      "word": " all.",
+      "probability": 0.99536
+    },
+    {
+      "start": 58.81,
+      "end": 58.87,
+      "word": " A",
+      "probability": 0.88048
+    },
+    {
+      "start": 58.87,
+      "end": 59.05,
+      "word": " ramp",
+      "probability": 0.82914
+    },
+    {
+      "start": 59.05,
+      "end": 59.29,
+      "word": " might",
+      "probability": 0.94475
+    },
+    {
+      "start": 59.29,
+      "end": 59.49,
+      "word": " work",
+      "probability": 0.99712
+    },
+    {
+      "start": 59.49,
+      "end": 59.71,
+      "word": " for",
+      "probability": 0.99346
+    },
+    {
+      "start": 59.71,
+      "end": 59.91,
+      "word": " one",
+      "probability": 0.98695
+    },
+    {
+      "start": 59.91,
+      "end": 60.21,
+      "word": " person",
+      "probability": 0.99816
+    },
+    {
+      "start": 60.21,
+      "end": 60.67,
+      "word": " but",
+      "probability": 0.47896
+    },
+    {
+      "start": 60.67,
+      "end": 60.83,
+      "word": " be",
+      "probability": 0.95671
+    },
+    {
+      "start": 60.83,
+      "end": 61.19,
+      "word": " impossible",
+      "probability": 0.99069
+    },
+    {
+      "start": 61.19,
+      "end": 61.65,
+      "word": " for",
+      "probability": 0.99362
+    },
+    {
+      "start": 61.65,
+      "end": 61.93,
+      "word": " another.",
+      "probability": 0.9889
+    },
+    {
+      "start": 62.71,
+      "end": 62.75,
+      "word": " The",
+      "probability": 0.99117
+    },
+    {
+      "start": 62.75,
+      "end": 62.95,
+      "word": " only",
+      "probability": 0.99917
+    },
+    {
+      "start": 62.95,
+      "end": 63.45,
+      "word": " way",
+      "probability": 0.99795
+    },
+    {
+      "start": 63.45,
+      "end": 63.75,
+      "word": " to",
+      "probability": 0.99569
+    },
+    {
+      "start": 63.75,
+      "end": 64.07,
+      "word": " truly",
+      "probability": 0.98587
+    },
+    {
+      "start": 64.07,
+      "end": 64.51,
+      "word": " prepare",
+      "probability": 0.99667
+    },
+    {
+      "start": 64.51,
+      "end": 64.75,
+      "word": " for",
+      "probability": 0.95245
+    },
+    {
+      "start": 64.75,
+      "end": 64.97,
+      "word": " obstacles",
+      "probability": 0.99649
+    },
+    {
+      "start": 64.97,
+      "end": 65.43,
+      "word": " ahead",
+      "probability": 0.99913
+    },
+    {
+      "start": 65.43,
+      "end": 65.53,
+      "word": " of",
+      "probability": 0.99214
+    },
+    {
+      "start": 65.53,
+      "end": 65.83,
+      "word": " time",
+      "probability": 0.99813
+    },
+    {
+      "start": 65.83,
+      "end": 66.37,
+      "word": " is",
+      "probability": 0.969
+    },
+    {
+      "start": 66.37,
+      "end": 66.53,
+      "word": " through",
+      "probability": 0.97366
+    },
+    {
+      "start": 66.53,
+      "end": 66.93,
+      "word": " real",
+      "probability": 0.99669
+    },
+    {
+      "start": 66.93,
+      "end": 67.41,
+      "word": " immersive",
+      "probability": 0.91844
+    },
+    {
+      "start": 67.41,
+      "end": 67.99,
+      "word": " visuals.",
+      "probability": 0.979
+    },
+    {
+      "start": 68.97,
+      "end": 69.17,
+      "word": " That's",
+      "probability": 0.98582
+    },
+    {
+      "start": 69.17,
+      "end": 69.29,
+      "word": " why",
+      "probability": 0.99588
+    },
+    {
+      "start": 69.29,
+      "end": 69.67,
+      "word": " ABLE",
+      "probability": 0.69781
+    },
+    {
+      "start": 69.67,
+      "end": 70.01,
+      "word": " doesn't",
+      "probability": 0.97866
+    },
+    {
+      "start": 70.01,
+      "end": 70.21,
+      "word": " just",
+      "probability": 0.98103
+    },
+    {
+      "start": 70.21,
+      "end": 70.35,
+      "word": " use",
+      "probability": 0.99781
+    },
+    {
+      "start": 70.35,
+      "end": 70.59,
+      "word": " symbols",
+      "probability": 0.98984
+    },
+    {
+      "start": 70.59,
+      "end": 70.93,
+      "word": " on",
+      "probability": 0.99585
+    },
+    {
+      "start": 70.93,
+      "end": 71.01,
+      "word": " a",
+      "probability": 0.92395
+    },
+    {
+      "start": 71.01,
+      "end": 71.17,
+      "word": " map.",
+      "probability": 0.99845
+    },
+    {
+      "start": 71.77,
+      "end": 71.79,
+      "word": " It",
+      "probability": 0.9062
+    },
+    {
+      "start": 71.79,
+      "end": 72.03,
+      "word": " provides",
+      "probability": 0.99062
+    },
+    {
+      "start": 72.03,
+      "end": 72.51,
+      "word": " actual",
+      "probability": 0.9878
+    },
+    {
+      "start": 72.51,
+      "end": 73.05,
+      "word": " 360",
+      "probability": 0.97183
+    },
+    {
+      "start": 73.05,
+      "end": 73.71,
+      "word": " degree",
+      "probability": 0.71618
+    },
+    {
+      "start": 73.71,
+      "end": 74.21,
+      "word": " views",
+      "probability": 0.96292
+    },
+    {
+      "start": 74.21,
+      "end": 74.51,
+      "word": " of",
+      "probability": 0.99608
+    },
+    {
+      "start": 74.51,
+      "end": 74.91,
+      "word": " entrances",
+      "probability": 0.99206
+    },
+    {
+      "start": 74.91,
+      "end": 75.33,
+      "word": " and",
+      "probability": 0.99405
+    },
+    {
+      "start": 75.33,
+      "end": 75.57,
+      "word": " pathways.",
+      "probability": 0.99645
+    },
+    {
+      "start": 76.43,
+      "end": 76.53,
+      "word": " With",
+      "probability": 0.99761
+    },
+    {
+      "start": 76.53,
+      "end": 76.99,
+      "word": " ABLE,",
+      "probability": 0.99762
+    },
+    {
+      "start": 77.23,
+      "end": 77.59,
+      "word": " students",
+      "probability": 0.99612
+    },
+    {
+      "start": 77.59,
+      "end": 77.83,
+      "word": " can",
+      "probability": 0.9984
+    },
+    {
+      "start": 77.83,
+      "end": 78.01,
+      "word": " see",
+      "probability": 0.99794
+    },
+    {
+      "start": 78.01,
+      "end": 78.29,
+      "word": " every",
+      "probability": 0.9942
+    },
+    {
+      "start": 78.29,
+      "end": 78.63,
+      "word": " curb",
+      "probability": 0.91876
+    },
+    {
+      "start": 78.63,
+      "end": 79.01,
+      "word": " and",
+      "probability": 0.93253
+    },
+    {
+      "start": 79.01,
+      "end": 79.29,
+      "word": " client",
+      "probability": 0.91708
+    },
+    {
+      "start": 79.29,
+      "end": 79.57,
+      "word": " or",
+      "probability": 0.93456
+    },
+    {
+      "start": 79.57,
+      "end": 79.91,
+      "word": " obstruction",
+      "probability": 0.9679
+    },
+    {
+      "start": 79.91,
+      "end": 80.27,
+      "word": " before",
+      "probability": 0.99733
+    },
+    {
+      "start": 80.27,
+      "end": 80.67,
+      "word": " they",
+      "probability": 0.99846
+    },
+    {
+      "start": 80.67,
+      "end": 80.89,
+      "word": " even",
+      "probability": 0.44569
+    },
+    {
+      "start": 80.89,
+      "end": 81.07,
+      "word": " leave",
+      "probability": 0.99566
+    },
+    {
+      "start": 81.07,
+      "end": 81.31,
+      "word": " home.",
+      "probability": 0.99865
+    },
+    {
+      "start": 82.01,
+      "end": 82.03,
+      "word": " It",
+      "probability": 0.97218
+    },
+    {
+      "start": 82.03,
+      "end": 82.27,
+      "word": " doesn't",
+      "probability": 0.99232
+    },
+    {
+      "start": 82.27,
+      "end": 82.47,
+      "word": " just",
+      "probability": 0.99179
+    },
+    {
+      "start": 82.47,
+      "end": 82.71,
+      "word": " guide",
+      "probability": 0.99892
+    },
+    {
+      "start": 82.71,
+      "end": 82.87,
+      "word": " you",
+      "probability": 0.99787
+    },
+    {
+      "start": 82.87,
+      "end": 83.03,
+      "word": " to",
+      "probability": 0.98834
+    },
+    {
+      "start": 83.03,
+      "end": 83.17,
+      "word": " an",
+      "probability": 0.99089
+    },
+    {
+      "start": 83.17,
+      "end": 83.53,
+      "word": " accessible",
+      "probability": 0.99466
+    },
+    {
+      "start": 83.53,
+      "end": 83.89,
+      "word": " entrance.",
+      "probability": 0.99894
+    },
+    {
+      "start": 84.51,
+      "end": 84.55,
+      "word": " It",
+      "probability": 0.98148
+    },
+    {
+      "start": 84.55,
+      "end": 84.73,
+      "word": " helps",
+      "probability": 0.9979
+    },
+    {
+      "start": 84.73,
+      "end": 84.97,
+      "word": " you",
+      "probability": 0.99675
+    },
+    {
+      "start": 84.97,
+      "end": 85.15,
+      "word": " see",
+      "probability": 0.98796
+    },
+    {
+      "start": 85.15,
+      "end": 85.41,
+      "word": " it.",
+      "probability": 0.99162
+    },
+    {
+      "start": 86.45,
+      "end": 86.75,
+      "word": " F",
+      "probability": 0.09051
+    },
+    {
+      "start": 86.75,
+      "end": 87.03,
+      "word": "-A",
+      "probability": 0.55454
+    },
+    {
+      "start": 87.03,
+      "end": 87.29,
+      "word": "-1",
+      "probability": 0.63477
+    },
+    {
+      "start": 87.29,
+      "end": 87.45,
+      "word": " just",
+      "probability": 0.25542
+    },
+    {
+      "start": 87.45,
+      "end": 87.67,
+      "word": " lives",
+      "probability": 0.16336
+    },
+    {
+      "start": 87.67,
+      "end": 87.89,
+      "word": " the",
+      "probability": 0.46768
+    },
+    {
+      "start": 87.89,
+      "end": 88.05,
+      "word": " way",
+      "probability": 0.93808
+    },
+    {
+      "start": 88.05,
+      "end": 88.41,
+      "word": " in.",
+      "probability": 0.72929
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.37,
+      "end": 4.61,
+      "text": " UT's campus is huge, and for most students, getting around is easy."
+    },
+    {
+      "start": 5.75,
+      "end": 8.63,
+      "text": " But for wheelchair users, it's a different story."
+    },
+    {
+      "start": 9.41,
+      "end": 11.25,
+      "text": " Ever tried finding an accessible entrance?"
+    },
+    {
+      "start": 12.17,
+      "end": 13.09,
+      "text": " Yeah, good luck."
+    },
+    {
+      "start": 13.97,
+      "end": 17.97,
+      "text": " Google Maps and Apple Maps will take you somewhere, but rarely to the right spot."
+    },
+    {
+      "start": 18.65,
+      "end": 23.21,
+      "text": " And when they do, the entrance feels less like a doorway and more like a hidden level"
+    },
+    {
+      "start": 23.21,
+      "end": 26.85,
+      "text": " in a video game, tucked away and impossible to find."
+    },
+    {
+      "start": 27.25,
+      "end": 28.75,
+      "text": " That's where Able comes in."
+    },
+    {
+      "start": 28.75,
+      "end": 34.51,
+      "text": " Hi, I'm Devon Foyles, and I'm an English major, but I'm completing research within"
+    },
+    {
+      "start": 34.51,
+      "end": 37.83,
+      "text": " the Digital Arts and Media Bridging Disciplined Program."
+    },
+    {
+      "start": 38.03,
+      "end": 42.83,
+      "text": " Inspired by my sister, a wheelchair user, and the limitations of traditional map apps,"
+    },
+    {
+      "start": 43.45,
+      "end": 47.29,
+      "text": " my research project focuses on creating a revolutionary interface."
+    },
+    {
+      "start": 48.11,
+      "end": 54.07,
+      "text": " Using 360-degree imaging, it provides clear GPS guided directions to accessible entrances."
+    },
+    {
+      "start": 55.69,
+      "end": 60.83,
+      "text": " Accessibility isn't one size fits all. A ramp might work for one person but be"
+    },
+    {
+      "start": 60.83,
+      "end": 65.53,
+      "text": " impossible for another. The only way to truly prepare for obstacles ahead of"
+    },
+    {
+      "start": 65.53,
+      "end": 70.35,
+      "text": " time is through real immersive visuals. That's why ABLE doesn't just use"
+    },
+    {
+      "start": 70.35,
+      "end": 75.57,
+      "text": " symbols on a map. It provides actual 360 degree views of entrances and pathways."
+    },
+    {
+      "start": 76.43,
+      "end": 80.67,
+      "text": " With ABLE, students can see every curb and client or obstruction before they"
+    },
+    {
+      "start": 80.67,
+      "end": 85.41,
+      "text": " even leave home. It doesn't just guide you to an accessible entrance. It helps you see it."
+    },
+    {
+      "start": 86.45,
+      "end": 88.41,
+      "text": " F-A-1 just lives the way in."
+    }
+  ],
+  "created_at": "2026-12-07T13:25:34.941748+08:00"
+}

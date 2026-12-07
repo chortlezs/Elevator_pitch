@@ -1,0 +1,122 @@
+{
+  "A02": [
+    {
+      "segment": 10,
+      "startOffset": 32,
+      "endOffset": 33,
+      "text": ",",
+      "start": 32.732,
+      "end": 36.569
+    }
+  ],
+  "A31": [
+    {
+      "segment": 53,
+      "startOffset": 36,
+      "endOffset": 40,
+      "text": "with",
+      "start": 103.64,
+      "end": 107.88
+    }
+  ],
+  "A54": [
+    {
+      "segment": 11,
+      "startOffset": 5,
+      "endOffset": 8,
+      "text": "and",
+      "start": 28.96,
+      "end": 34.92
+    },
+    {
+      "segment": 14,
+      "startOffset": 13,
+      "endOffset": 16,
+      "text": "and",
+      "start": 37.32,
+      "end": 42.719
+    },
+    {
+      "segment": 37,
+      "startOffset": 8,
+      "endOffset": 10,
+      "text": "so",
+      "start": 95.159,
+      "end": 100.68
+    }
+  ],
+  "C04": [
+    {
+      "segment": 10,
+      "startOffset": 0,
+      "endOffset": 21,
+      "text": "and pursuance to this",
+      "start": 26.939,
+      "end": 31.199
+    },
+    {
+      "segment": 36,
+      "startOffset": 25,
+      "endOffset": 28,
+      "text": "and",
+      "start": 97.38,
+      "end": 102.0
+    }
+  ],
+  "C21": [
+    {
+      "segment": 37,
+      "startOffset": 11,
+      "endOffset": 14,
+      "text": "and",
+      "start": 64.8,
+      "end": 68.44
+    }
+  ],
+  "C22": [
+    {
+      "segment": 4,
+      "startOffset": 8,
+      "endOffset": 15,
+      "text": "that is",
+      "start": 16.0,
+      "end": 20.48
+    },
+    {
+      "segment": 12,
+      "startOffset": 33,
+      "endOffset": 35,
+      "text": "to",
+      "start": 35.36,
+      "end": 39.2
+    }
+  ],
+  "C27": [
+    {
+      "segment": 0,
+      "startOffset": 0,
+      "endOffset": 2,
+      "text": "hi",
+      "start": 1.079,
+      "end": 4.759
+    }
+  ],
+  "C34": [
+    {
+      "segment": 2,
+      "startOffset": 0,
+      "endOffset": 8,
+      "text": "hi there",
+      "start": 10.32,
+      "end": 14.639
+    },
+    {
+      "segment": 11,
+      "startOffset": 28,
+      "endOffset": 31,
+      "text": "and",
+      "start": 32.0,
+      "end": 34.64
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "C28",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "附带评论",
+      "quote": "have some pretty serious ambition to be a baby penguin supervisor at SeaWorld when I grow up",
+      "occurrence": 0,
+      "reason": "企鹅主管愿望带幽默，但也推进岗位形象，暂不确定是否旁语。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Australia let's do this",
+      "occurrence": 0,
+      "reason": "呼告澳大利亚招聘受众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "let's do this",
+      "occurrence": 0,
+      "reason": "邀请共同行动。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "修订附带评论：企鹅主管愿望带幽默，但也推进岗位形象，暂不确定是否旁语。"
+    ],
+    "review_note": "重读全文；海洋/企鹅幽默既是岗位展示亦有关系评论，旁语改不确定；Australia拟人称呼指向招聘方。"
+  }
+}

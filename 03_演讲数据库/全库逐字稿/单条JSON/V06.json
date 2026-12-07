@@ -1,0 +1,299 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=Kvt7415eYyQ",
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.16,
+      "end": 3.919,
+      "text": "California agriculture is facing a major"
+    },
+    {
+      "start": 2.159,
+      "end": 5.52,
+      "text": "challenge. Every year, orchards lose"
+    },
+    {
+      "start": 3.919,
+      "end": 7.2,
+      "text": "millions of gallons of water and"
+    },
+    {
+      "start": 5.52,
+      "end": 9.679,
+      "text": "thousands of dollars because of hidden"
+    },
+    {
+      "start": 7.2,
+      "end": 11.12,
+      "text": "irrigation leaks. Our market research"
+    },
+    {
+      "start": 9.679,
+      "end": 13.28,
+      "text": "shows that farmers experience water loss"
+    },
+    {
+      "start": 11.12,
+      "end": 15.2,
+      "text": "with nearly every irrigation cycle."
+    },
+    {
+      "start": 13.28,
+      "end": 17.44,
+      "text": "Pipes are frequently damaged by animals,"
+    },
+    {
+      "start": 15.2,
+      "end": 19.84,
+      "text": "shifting soil and general wear. Locating"
+    },
+    {
+      "start": 17.44,
+      "end": 22.64,
+      "text": "these leaks takes hours of manual labor,"
+    },
+    {
+      "start": 19.84,
+      "end": 24.8,
+      "text": "costing farmers up to $7,000 per season"
+    },
+    {
+      "start": 22.64,
+      "end": 27.599,
+      "text": "per orchard in wasted water, lost"
+    },
+    {
+      "start": 24.8,
+      "end": 29.439,
+      "text": "productivity, and replanting costs."
+    },
+    {
+      "start": 27.599,
+      "end": 30.72,
+      "text": "That's why we created Orchard Eye, a"
+    },
+    {
+      "start": 29.439,
+      "end": 32.48,
+      "text": "weather balloon system that uses"
+    },
+    {
+      "start": 30.72,
+      "end": 34.719,
+      "text": "infrared imaging to detect irrigation"
+    },
+    {
+      "start": 32.48,
+      "end": 36.48,
+      "text": "leaks from above. The system scans large"
+    },
+    {
+      "start": 34.719,
+      "end": 38.239,
+      "text": "areas of farmland, identifying thermal"
+    },
+    {
+      "start": 36.48,
+      "end": 40.0,
+      "text": "and moisture anomalies and instantly"
+    },
+    {
+      "start": 38.239,
+      "end": 42.399,
+      "text": "sending leak coordinates to a farmer's"
+    },
+    {
+      "start": 40.0,
+      "end": 43.84,
+      "text": "phone or dashboard. Using sensing"
+    },
+    {
+      "start": 42.399,
+      "end": 45.84,
+      "text": "equipment comparable to that used in a"
+    },
+    {
+      "start": 43.84,
+      "end": 47.84,
+      "text": "thermal imaging study by the IAS in"
+    },
+    {
+      "start": 45.84,
+      "end": 49.76,
+      "text": "Cordova, Spain, we estimate each unit"
+    },
+    {
+      "start": 47.84,
+      "end": 51.76,
+      "text": "will be able to monitor up to 90 acres"
+    },
+    {
+      "start": 49.76,
+      "end": 54.0,
+      "text": "at a time, making Orchard Eye efficient"
+    },
+    {
+      "start": 51.76,
+      "end": 55.6,
+      "text": "and scalable for mid to largeiz farms."
+    },
+    {
+      "start": 54.0,
+      "end": 57.36,
+      "text": "To support the system in the field, we"
+    },
+    {
+      "start": 55.6,
+      "end": 59.199,
+      "text": "designed a rugged, lightweight, 3D"
+    },
+    {
+      "start": 57.36,
+      "end": 61.44,
+      "text": "printed casing that securely houses all"
+    },
+    {
+      "start": 59.199,
+      "end": 63.12,
+      "text": "sensing equipment. It's built into tough"
+    },
+    {
+      "start": 61.44,
+      "end": 64.96,
+      "text": "agricultural environments, and we've"
+    },
+    {
+      "start": 63.12,
+      "end": 66.96,
+      "text": "already prototype both the casing and"
+    },
+    {
+      "start": 64.96,
+      "end": 68.96,
+      "text": "the balloon to demonstrate functionality"
+    },
+    {
+      "start": 66.96,
+      "end": 72.08,
+      "text": "and durability under realworld"
+    },
+    {
+      "start": 68.96,
+      "end": 74.28,
+      "text": "conditions. Each unit costs $435 to"
+    },
+    {
+      "start": 72.08,
+      "end": 76.4,
+      "text": "produce, and we plan to sell them for"
+    },
+    {
+      "start": 74.28,
+      "end": 78.24,
+      "text": "$870. That's half the price of a"
+    },
+    {
+      "start": 76.4,
+      "end": 80.159,
+      "text": "traditional drone or satellitebased"
+    },
+    {
+      "start": 78.24,
+      "end": 82.24,
+      "text": "solution. According to our estimations,"
+    },
+    {
+      "start": 80.159,
+      "end": 84.799,
+      "text": "in a single season, Orchard Eye can save"
+    },
+    {
+      "start": 82.24,
+      "end": 87.92,
+      "text": "farmers over 40,000 gallons of water,"
+    },
+    {
+      "start": 84.799,
+      "end": 91.119,
+      "text": "cut leak related labor by up to 80%, and"
+    },
+    {
+      "start": 87.92,
+      "end": 93.119,
+      "text": "save up to $7,000 per orchard. And we're"
+    },
+    {
+      "start": 91.119,
+      "end": 94.64,
+      "text": "thinking beyond just leaks. Our stretch"
+    },
+    {
+      "start": 93.119,
+      "end": 96.96,
+      "text": "goal is to equip Orchard Eye with"
+    },
+    {
+      "start": 94.64,
+      "end": 99.119,
+      "text": "multisspectral cameras that detect early"
+    },
+    {
+      "start": 96.96,
+      "end": 101.52,
+      "text": "signs of nitrogen deficiencies, helping"
+    },
+    {
+      "start": 99.119,
+      "end": 104.079,
+      "text": "farmers optimize fertilizer use and"
+    },
+    {
+      "start": 101.52,
+      "end": 106.159,
+      "text": "improve long-term tree health. With your"
+    },
+    {
+      "start": 104.079,
+      "end": 108.56,
+      "text": "support, we'll expand pilot testing,"
+    },
+    {
+      "start": 106.159,
+      "end": 110.72,
+      "text": "refine our analytics platform, and bring"
+    },
+    {
+      "start": 108.56,
+      "end": 113.36,
+      "text": "orchard eye to orchards across"
+    },
+    {
+      "start": 110.72,
+      "end": 115.439,
+      "text": "California. Help us conserve water, cut"
+    },
+    {
+      "start": 113.36,
+      "end": 120.92,
+      "text": "waste, and make sustainable agriculture"
+    },
+    {
+      "start": 115.439,
+      "end": 120.92,
+      "text": "more accessible, one balloon at a time."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=Kvt7415eYyQ",
+  "caption_type": "自动字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:43.412059+08:00",
+  "source_page": "https://www.youtube.com/watch?v=Kvt7415eYyQ",
+  "video_metadata": {
+    "title": "Orchard Eye - Pitch Video for UC Davis Big Bang Competition 2025",
+    "author": "Pranvat Singh",
+    "lengthSeconds": "121",
+    "videoId": "Kvt7415eYyQ"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "C03",
+  "expert": "A",
+  "status": "done",
+  "fields": {
+    "purpose": {
+      "value": "以个人经历展示自然影像创作方向",
+      "status": "inferred",
+      "evidence": "逐字稿：“capturing and sharing these timeless wonders through wildlife photography and videography.”；该交流目的为全文功能概括，未出现明确同等请求。",
+      "source": "共同逐字稿 C03；https://www.youtube.com/watch?v=jxdqiI7qJgQ",
+      "alternatives": []
+    },
+    "audience_type": {
+      "value": null,
+      "status": "uncertain",
+      "evidence": "现有来源及逐字稿不足以确认原听众的专业背景；不以题目难度推定。",
+      "source": "既有来源记录：https://designlab.wisc.edu/my-video-resume/；原视频：https://www.youtube.com/watch?v=jxdqiI7qJgQ",
+      "alternatives": [
+        "普通听众",
+        "有一定专业知识的非专家"
+      ]
+    },
+    "audience_size": {
+      "value": null,
+      "status": "uncertain",
+      "evidence": "未取得原交流人数、场地或听众画面证据；公开上传不代表原听众规模。",
+      "source": "既有来源记录：https://designlab.wisc.edu/my-video-resume/；原视频：https://www.youtube.com/watch?v=jxdqiI7qJgQ",
+      "alternatives": [
+        "单人",
+        "小规模",
+        "大规模"
+      ]
+    },
+    "context": {
+      "value": "正式",
+      "status": "inferred",
+      "evidence": "职业/课程作品的任务性支持“正式”的推测；是否半正式需原制作和使用场合证据。",
+      "source": "既有来源记录：https://designlab.wisc.edu/my-video-resume/；原视频：https://www.youtube.com/watch?v=jxdqiI7qJgQ",
+      "alternatives": [
+        "半正式"
+      ]
+    },
+    "duration": {
+      "value": 125.0,
+      "status": "supported",
+      "evidence": "复用既有视频时长：125秒 · 原视频平台播放器元数据；可能包含片头片尾，净演讲起止未人工划定。",
+      "source": "数据库整片时长秒及其时长依据；https://www.youtube.com/watch?v=jxdqiI7qJgQ",
+      "alternatives": [],
+      "scope": "video_runtime"
+    },
+    "format": {
+      "value": "预录视频",
+      "status": "supported",
+      "evidence": "既有校方作品记录明确课程视频履历、旁白作品集。",
+      "source": "既有来源记录：https://designlab.wisc.edu/my-video-resume/；原视频：https://www.youtube.com/watch?v=jxdqiI7qJgQ",
+      "alternatives": []
+    }
+  },
+  "notes": "依据现有逐字稿与来源记录判读，本轮未播放视频或重新访问来源；未知项保留。"
+}

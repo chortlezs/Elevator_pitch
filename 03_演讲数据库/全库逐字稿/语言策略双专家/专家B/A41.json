@@ -1,0 +1,24 @@
+{
+  "id": "A41",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "but how",
+      "occurrence": 0,
+      "reason": "自问自答引出深海潜艇采样。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "the Alvin a Cree deep sea research submersible",
+      "occurrence": 0,
+      "reason": "解释Alvin为载人深海科研潜艇，Cree疑错。",
+      "uncertain": true
+    }
+  ],
+  "notes": "中间I have an important mission for you等为情景角色对话，非面对当前观众的直接参与资源；序列断裂较多，保守编码。"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "C04",
+  "expert": "A",
+  "status": "done",
+  "fields": {
+    "purpose": {
+      "value": "争取2024暑期实习并邀请后续交流",
+      "status": "supported",
+      "evidence": "逐字稿：“I am currently looking for an internship position”",
+      "source": "共同逐字稿 C04；https://www.youtube.com/watch?v=7BDmE6Xxv4Q",
+      "alternatives": []
+    },
+    "audience_type": {
+      "value": "同领域同行",
+      "status": "inferred",
+      "evidence": "原文明确面向雇主/企业或课程评阅者，可推测具有一定职业领域知识，但具体专业层级未核。",
+      "source": "既有来源记录：https://news.unm.edu/news/earth-and-planetary-sciences-ph-d-student-wins-first-place-at-national-elevator-pitch-competition；原视频：https://www.youtube.com/watch?v=7BDmE6Xxv4Q",
+      "alternatives": []
+    },
+    "audience_size": {
+      "value": null,
+      "status": "uncertain",
+      "evidence": "未取得原交流人数、场地或听众画面证据；公开上传不代表原听众规模。",
+      "source": "既有来源记录：https://news.unm.edu/news/earth-and-planetary-sciences-ph-d-student-wins-first-place-at-national-elevator-pitch-competition；原视频：https://www.youtube.com/watch?v=7BDmE6Xxv4Q",
+      "alternatives": [
+        "单人",
+        "小规模",
+        "大规模"
+      ]
+    },
+    "context": {
+      "value": "竞赛",
+      "status": "supported",
+      "evidence": "现有材料形式/赛事名单：“竞赛个人推介（研究背景转述为职业价值）”；校方链接原视频，报道确认获一等奖。机构页面的嵌入链接或链接已核，待试听。YouTube oEmbed 实时返回标题，未逐帧观看。片长来自播放页 lengthSeconds。",
+      "source": "既有来源记录：https://news.unm.edu/news/earth-and-planetary-sciences-ph-d-student-wins-first-place-at-national-elevator-pitch-competition；原视频：https://www.youtube.com/watch?v=7BDmE6Xxv4Q",
+      "alternatives": []
+    },
+    "duration": {
+      "value": 119.741,
+      "status": "supported",
+      "evidence": "复用既有视频时长：119.741秒 · 既有浏览器媒体播放检查；可能包含片头片尾，净演讲起止未人工划定。",
+      "source": "数据库整片时长秒及其时长依据；https://www.youtube.com/watch?v=7BDmE6Xxv4Q",
+      "alternatives": [],
+      "scope": "video_runtime"
+    },
+    "format": {
+      "value": "预录视频",
+      "status": "inferred",
+      "evidence": "逐字稿thank you for watching this video及未来Expo邀约，推测为预制职业推介，尚未核原画面。",
+      "source": "既有来源记录：https://news.unm.edu/news/earth-and-planetary-sciences-ph-d-student-wins-first-place-at-national-elevator-pitch-competition；原视频：https://www.youtube.com/watch?v=7BDmE6Xxv4Q",
+      "alternatives": []
+    }
+  },
+  "notes": "依据现有逐字稿与来源记录判读，本轮未播放视频或重新访问来源；未知项保留。"
+}

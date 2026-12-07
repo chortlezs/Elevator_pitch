@@ -1,0 +1,916 @@
+{
+  "video_id": "V45",
+  "audio_sha256": "f7a1a1df52a0bd62a20300a34a563b1f6bb829104c39285531758ad3226ed24a",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.02,
+      "end": 0.52,
+      "word": " You",
+      "probability": 0.42405
+    },
+    {
+      "start": 0.52,
+      "end": 0.76,
+      "word": " wake",
+      "probability": 0.99018
+    },
+    {
+      "start": 0.76,
+      "end": 1.0,
+      "word": " up",
+      "probability": 0.99175
+    },
+    {
+      "start": 1.0,
+      "end": 1.26,
+      "word": " on",
+      "probability": 0.89913
+    },
+    {
+      "start": 1.26,
+      "end": 1.52,
+      "word": " Saturday",
+      "probability": 0.99683
+    },
+    {
+      "start": 1.52,
+      "end": 1.96,
+      "word": " morning,",
+      "probability": 0.98523
+    },
+    {
+      "start": 2.38,
+      "end": 2.46,
+      "word": " you",
+      "probability": 0.96706
+    },
+    {
+      "start": 2.46,
+      "end": 2.62,
+      "word": " want",
+      "probability": 0.97716
+    },
+    {
+      "start": 2.62,
+      "end": 2.76,
+      "word": " to",
+      "probability": 0.99368
+    },
+    {
+      "start": 2.76,
+      "end": 2.94,
+      "word": " go",
+      "probability": 0.9555
+    },
+    {
+      "start": 2.94,
+      "end": 3.24,
+      "word": " somewhere.",
+      "probability": 0.97997
+    },
+    {
+      "start": 3.58,
+      "end": 3.78,
+      "word": " Some",
+      "probability": 0.80861
+    },
+    {
+      "start": 3.78,
+      "end": 4.18,
+      "word": " become",
+      "probability": 0.32643
+    },
+    {
+      "start": 4.18,
+      "end": 5.3,
+      "word": " comfortable,",
+      "probability": 0.99013
+    },
+    {
+      "start": 5.74,
+      "end": 5.92,
+      "word": " but",
+      "probability": 0.98109
+    },
+    {
+      "start": 5.92,
+      "end": 6.18,
+      "word": " two",
+      "probability": 0.91158
+    },
+    {
+      "start": 6.18,
+      "end": 6.72,
+      "word": " hours",
+      "probability": 0.99861
+    },
+    {
+      "start": 6.72,
+      "end": 7.24,
+      "word": " later.",
+      "probability": 0.99625
+    },
+    {
+      "start": 7.76,
+      "end": 7.84,
+      "word": " You're",
+      "probability": 0.89427
+    },
+    {
+      "start": 7.84,
+      "end": 8.06,
+      "word": " still",
+      "probability": 0.9829
+    },
+    {
+      "start": 8.06,
+      "end": 8.58,
+      "word": " scrolling",
+      "probability": 0.99526
+    },
+    {
+      "start": 8.58,
+      "end": 8.82,
+      "word": " through",
+      "probability": 0.99566
+    },
+    {
+      "start": 8.82,
+      "end": 9.24,
+      "word": " reviews,",
+      "probability": 0.93343
+    },
+    {
+      "start": 9.78,
+      "end": 10.18,
+      "word": " trying",
+      "probability": 0.99475
+    },
+    {
+      "start": 10.18,
+      "end": 10.4,
+      "word": " to",
+      "probability": 0.99424
+    },
+    {
+      "start": 10.4,
+      "end": 10.7,
+      "word": " answer",
+      "probability": 0.99191
+    },
+    {
+      "start": 10.7,
+      "end": 10.96,
+      "word": " one",
+      "probability": 0.9788
+    },
+    {
+      "start": 10.96,
+      "end": 11.2,
+      "word": " question.",
+      "probability": 0.99745
+    },
+    {
+      "start": 11.7,
+      "end": 11.86,
+      "word": " How",
+      "probability": 0.8645
+    },
+    {
+      "start": 11.86,
+      "end": 12.32,
+      "word": " does",
+      "probability": 0.99686
+    },
+    {
+      "start": 12.32,
+      "end": 12.62,
+      "word": " this",
+      "probability": 0.99195
+    },
+    {
+      "start": 12.62,
+      "end": 12.9,
+      "word": " place",
+      "probability": 0.90308
+    },
+    {
+      "start": 12.9,
+      "end": 13.2,
+      "word": " actually",
+      "probability": 0.99498
+    },
+    {
+      "start": 13.2,
+      "end": 13.58,
+      "word": " feel?",
+      "probability": 0.99459
+    },
+    {
+      "start": 14.3,
+      "end": 14.36,
+      "word": " Will",
+      "probability": 0.68363
+    },
+    {
+      "start": 14.36,
+      "end": 14.44,
+      "word": " it",
+      "probability": 0.99057
+    },
+    {
+      "start": 14.44,
+      "end": 14.6,
+      "word": " be",
+      "probability": 0.89515
+    },
+    {
+      "start": 14.6,
+      "end": 14.86,
+      "word": " loud,",
+      "probability": 0.96095
+    },
+    {
+      "start": 16.52,
+      "end": 17.04,
+      "word": " overwhelming,",
+      "probability": 0.9979
+    },
+    {
+      "start": 17.64,
+      "end": 17.68,
+      "word": " or",
+      "probability": 0.99149
+    },
+    {
+      "start": 17.68,
+      "end": 17.86,
+      "word": " calm",
+      "probability": 0.42934
+    },
+    {
+      "start": 17.86,
+      "end": 18.14,
+      "word": " enough",
+      "probability": 0.97886
+    },
+    {
+      "start": 18.14,
+      "end": 18.36,
+      "word": " to",
+      "probability": 0.98976
+    },
+    {
+      "start": 18.36,
+      "end": 18.6,
+      "word": " stay?",
+      "probability": 0.93609
+    },
+    {
+      "start": 19.26,
+      "end": 19.34,
+      "word": " For",
+      "probability": 0.87323
+    },
+    {
+      "start": 19.34,
+      "end": 19.6,
+      "word": " over",
+      "probability": 0.99182
+    },
+    {
+      "start": 19.6,
+      "end": 20.08,
+      "word": " 700",
+      "probability": 0.98506
+    },
+    {
+      "start": 20.08,
+      "end": 20.68,
+      "word": ",000",
+      "probability": 0.98088
+    },
+    {
+      "start": 20.68,
+      "end": 21.02,
+      "word": " autistic",
+      "probability": 0.97923
+    },
+    {
+      "start": 21.02,
+      "end": 21.56,
+      "word": " people",
+      "probability": 0.99811
+    },
+    {
+      "start": 21.56,
+      "end": 21.74,
+      "word": " in",
+      "probability": 0.98954
+    },
+    {
+      "start": 21.74,
+      "end": 21.88,
+      "word": " the",
+      "probability": 0.99184
+    },
+    {
+      "start": 21.88,
+      "end": 22.08,
+      "word": " UK,",
+      "probability": 0.97212
+    },
+    {
+      "start": 22.44,
+      "end": 22.74,
+      "word": " this",
+      "probability": 0.99118
+    },
+    {
+      "start": 22.74,
+      "end": 23.1,
+      "word": " is",
+      "probability": 0.99758
+    },
+    {
+      "start": 23.1,
+      "end": 23.68,
+      "word": " not",
+      "probability": 0.99865
+    },
+    {
+      "start": 23.68,
+      "end": 24.14,
+      "word": " a",
+      "probability": 0.93092
+    },
+    {
+      "start": 24.14,
+      "end": 24.48,
+      "word": " Saturday",
+      "probability": 0.75174
+    },
+    {
+      "start": 24.48,
+      "end": 24.76,
+      "word": " in",
+      "probability": 0.58914
+    },
+    {
+      "start": 24.76,
+      "end": 24.84,
+      "word": " the",
+      "probability": 0.21381
+    },
+    {
+      "start": 24.84,
+      "end": 25.1,
+      "word": " community.",
+      "probability": 0.38481
+    },
+    {
+      "start": 25.1,
+      "end": 25.82,
+      "word": " It",
+      "probability": 0.19928
+    },
+    {
+      "start": 25.82,
+      "end": 25.98,
+      "word": " is",
+      "probability": 0.86522
+    },
+    {
+      "start": 25.98,
+      "end": 26.5,
+      "word": " every",
+      "probability": 0.4953
+    },
+    {
+      "start": 26.5,
+      "end": 26.88,
+      "word": " outing,",
+      "probability": 0.97526
+    },
+    {
+      "start": 27.2,
+      "end": 27.44,
+      "word": " every",
+      "probability": 0.92687
+    },
+    {
+      "start": 27.44,
+      "end": 28.02,
+      "word": " journey,",
+      "probability": 0.99828
+    },
+    {
+      "start": 28.24,
+      "end": 28.34,
+      "word": " and",
+      "probability": 0.95629
+    },
+    {
+      "start": 28.34,
+      "end": 28.54,
+      "word": " every",
+      "probability": 0.9911
+    },
+    {
+      "start": 28.54,
+      "end": 28.88,
+      "word": " decision.",
+      "probability": 0.99778
+    },
+    {
+      "start": 29.74,
+      "end": 30.22,
+      "word": " Mindhaven",
+      "probability": 0.68747
+    },
+    {
+      "start": 30.22,
+      "end": 30.6,
+      "word": " exists",
+      "probability": 0.82844
+    },
+    {
+      "start": 30.6,
+      "end": 31.22,
+      "word": " to",
+      "probability": 0.97355
+    },
+    {
+      "start": 31.22,
+      "end": 31.54,
+      "word": " answer",
+      "probability": 0.99016
+    },
+    {
+      "start": 31.54,
+      "end": 31.88,
+      "word": " this",
+      "probability": 0.98091
+    },
+    {
+      "start": 31.88,
+      "end": 32.08,
+      "word": " question.",
+      "probability": 0.99813
+    },
+    {
+      "start": 32.6,
+      "end": 32.68,
+      "word": " It",
+      "probability": 0.98431
+    },
+    {
+      "start": 32.68,
+      "end": 32.88,
+      "word": " helps",
+      "probability": 0.96386
+    },
+    {
+      "start": 32.88,
+      "end": 33.34,
+      "word": " people",
+      "probability": 0.99497
+    },
+    {
+      "start": 33.34,
+      "end": 34.02,
+      "word": " to",
+      "probability": 0.95677
+    },
+    {
+      "start": 34.02,
+      "end": 34.28,
+      "word": " find",
+      "probability": 0.99782
+    },
+    {
+      "start": 34.28,
+      "end": 34.72,
+      "word": " sensitive",
+      "probability": 0.62523
+    },
+    {
+      "start": 34.72,
+      "end": 35.02,
+      "word": " friendly",
+      "probability": 0.90139
+    },
+    {
+      "start": 35.02,
+      "end": 35.54,
+      "word": " places",
+      "probability": 0.98274
+    },
+    {
+      "start": 35.54,
+      "end": 35.96,
+      "word": " that",
+      "probability": 0.7658
+    },
+    {
+      "start": 35.96,
+      "end": 36.08,
+      "word": " they",
+      "probability": 0.98054
+    },
+    {
+      "start": 36.08,
+      "end": 36.24,
+      "word": " have",
+      "probability": 0.88541
+    },
+    {
+      "start": 36.24,
+      "end": 36.42,
+      "word": " of",
+      "probability": 0.28388
+    },
+    {
+      "start": 36.42,
+      "end": 36.72,
+      "word": " comfort",
+      "probability": 0.847
+    },
+    {
+      "start": 36.72,
+      "end": 37.18,
+      "word": " school,",
+      "probability": 0.9501
+    },
+    {
+      "start": 37.44,
+      "end": 37.5,
+      "word": " which",
+      "probability": 0.98542
+    },
+    {
+      "start": 37.5,
+      "end": 37.68,
+      "word": " is",
+      "probability": 0.96957
+    },
+    {
+      "start": 37.68,
+      "end": 37.94,
+      "word": " built",
+      "probability": 0.99073
+    },
+    {
+      "start": 37.94,
+      "end": 38.58,
+      "word": " using",
+      "probability": 0.98419
+    },
+    {
+      "start": 38.58,
+      "end": 39.12,
+      "word": " public",
+      "probability": 0.98588
+    },
+    {
+      "start": 39.12,
+      "end": 39.52,
+      "word": " data.",
+      "probability": 0.99831
+    },
+    {
+      "start": 40.04,
+      "end": 40.22,
+      "word": " we",
+      "probability": 0.98898
+    },
+    {
+      "start": 40.22,
+      "end": 40.44,
+      "word": " have",
+      "probability": 0.99121
+    },
+    {
+      "start": 40.44,
+      "end": 40.98,
+      "word": " already",
+      "probability": 0.99432
+    },
+    {
+      "start": 40.98,
+      "end": 41.28,
+      "word": " mapped",
+      "probability": 0.99764
+    },
+    {
+      "start": 41.28,
+      "end": 41.74,
+      "word": " more",
+      "probability": 0.97949
+    },
+    {
+      "start": 41.74,
+      "end": 42.04,
+      "word": " than",
+      "probability": 0.99766
+    },
+    {
+      "start": 42.04,
+      "end": 42.92,
+      "word": " 197",
+      "probability": 0.93841
+    },
+    {
+      "start": 42.92,
+      "end": 43.94,
+      "word": ",000",
+      "probability": 0.98667
+    },
+    {
+      "start": 43.94,
+      "end": 44.4,
+      "word": " locations",
+      "probability": 0.9958
+    },
+    {
+      "start": 44.4,
+      "end": 44.84,
+      "word": " in",
+      "probability": 0.99309
+    },
+    {
+      "start": 44.84,
+      "end": 45.12,
+      "word": " London.",
+      "probability": 0.99837
+    },
+    {
+      "start": 45.72,
+      "end": 45.94,
+      "word": " We",
+      "probability": 0.98984
+    },
+    {
+      "start": 45.94,
+      "end": 46.08,
+      "word": " also",
+      "probability": 0.99585
+    },
+    {
+      "start": 46.08,
+      "end": 46.5,
+      "word": " secured",
+      "probability": 0.96597
+    },
+    {
+      "start": 46.5,
+      "end": 46.92,
+      "word": " our",
+      "probability": 0.99431
+    },
+    {
+      "start": 46.92,
+      "end": 47.22,
+      "word": " first",
+      "probability": 0.97907
+    },
+    {
+      "start": 47.22,
+      "end": 47.46,
+      "word": " letter",
+      "probability": 0.78128
+    },
+    {
+      "start": 47.46,
+      "end": 47.78,
+      "word": " of",
+      "probability": 0.9759
+    },
+    {
+      "start": 47.78,
+      "end": 47.98,
+      "word": " interest",
+      "probability": 0.88353
+    },
+    {
+      "start": 47.98,
+      "end": 48.5,
+      "word": " and",
+      "probability": 0.88002
+    },
+    {
+      "start": 48.5,
+      "end": 48.74,
+      "word": " preparing",
+      "probability": 0.96675
+    },
+    {
+      "start": 48.74,
+      "end": 49.14,
+      "word": " for",
+      "probability": 0.99861
+    },
+    {
+      "start": 49.14,
+      "end": 49.26,
+      "word": " the",
+      "probability": 0.99548
+    },
+    {
+      "start": 49.26,
+      "end": 49.46,
+      "word": " pilot.",
+      "probability": 0.64171
+    },
+    {
+      "start": 50.08,
+      "end": 50.56,
+      "word": " Mindhaven",
+      "probability": 0.9849
+    },
+    {
+      "start": 50.56,
+      "end": 50.78,
+      "word": " is",
+      "probability": 0.99292
+    },
+    {
+      "start": 50.78,
+      "end": 51.1,
+      "word": " not",
+      "probability": 0.99769
+    },
+    {
+      "start": 51.1,
+      "end": 51.32,
+      "word": " here",
+      "probability": 0.99523
+    },
+    {
+      "start": 51.32,
+      "end": 51.5,
+      "word": " to",
+      "probability": 0.99793
+    },
+    {
+      "start": 51.5,
+      "end": 51.66,
+      "word": " make",
+      "probability": 0.93293
+    },
+    {
+      "start": 51.66,
+      "end": 51.86,
+      "word": " cities",
+      "probability": 0.94013
+    },
+    {
+      "start": 51.86,
+      "end": 52.32,
+      "word": " smarter.",
+      "probability": 0.99886
+    },
+    {
+      "start": 52.32,
+      "end": 53.1,
+      "word": " It",
+      "probability": 0.35867
+    },
+    {
+      "start": 53.1,
+      "end": 53.24,
+      "word": " is",
+      "probability": 0.91755
+    },
+    {
+      "start": 53.24,
+      "end": 53.48,
+      "word": " here",
+      "probability": 0.95604
+    },
+    {
+      "start": 53.48,
+      "end": 53.72,
+      "word": " to",
+      "probability": 0.992
+    },
+    {
+      "start": 53.72,
+      "end": 53.88,
+      "word": " make",
+      "probability": 0.94284
+    },
+    {
+      "start": 53.88,
+      "end": 54.14,
+      "word": " cities",
+      "probability": 0.82903
+    },
+    {
+      "start": 54.14,
+      "end": 54.76,
+      "word": " kinder",
+      "probability": 0.6688
+    },
+    {
+      "start": 54.76,
+      "end": 55.06,
+      "word": " for",
+      "probability": 0.98047
+    },
+    {
+      "start": 55.06,
+      "end": 55.7,
+      "word": " everyone.",
+      "probability": 0.4002
+    },
+    {
+      "start": 56.62,
+      "end": 56.68,
+      "word": " Thank",
+      "probability": 0.98673
+    },
+    {
+      "start": 56.68,
+      "end": 56.94,
+      "word": " you.",
+      "probability": 0.98234
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 7.24,
+      "text": " You wake up on Saturday morning, you want to go somewhere. Some become comfortable, but two hours later."
+    },
+    {
+      "start": 7.76,
+      "end": 11.2,
+      "text": " You're still scrolling through reviews, trying to answer one question."
+    },
+    {
+      "start": 11.7,
+      "end": 18.6,
+      "text": " How does this place actually feel? Will it be loud, crowded, overwhelming, or calm enough to stay?"
+    },
+    {
+      "start": 19.26,
+      "end": 25.1,
+      "text": " For over 700,000 autistic people in the UK, this is not a Saturday in the community."
+    },
+    {
+      "start": 25.1,
+      "end": 28.88,
+      "text": " It is every outing, every journey, and every decision."
+    },
+    {
+      "start": 29.74,
+      "end": 32.08,
+      "text": " Mindhaven exists to answer this question."
+    },
+    {
+      "start": 32.6,
+      "end": 35.54,
+      "text": " It helps people to find sensitive friendly places"
+    },
+    {
+      "start": 35.54,
+      "end": 37.18,
+      "text": " that they have of comfort school,"
+    },
+    {
+      "start": 37.44,
+      "end": 39.52,
+      "text": " which is built using public data."
+    },
+    {
+      "start": 40.04,
+      "end": 45.12,
+      "text": " And we have already mapped more than 197,000 locations in London."
+    },
+    {
+      "start": 45.72,
+      "end": 47.98,
+      "text": " We also secured our first letter of interest"
+    },
+    {
+      "start": 47.98,
+      "end": 49.46,
+      "text": " and preparing for the pilot."
+    },
+    {
+      "start": 50.08,
+      "end": 52.32,
+      "text": " Mindhaven is not here to make cities smarter."
+    },
+    {
+      "start": 52.32,
+      "end": 56.94,
+      "text": " It is here to make cities kinder for everyone. Thank you."
+    }
+  ],
+  "created_at": "2026-12-07T13:30:52.635618+08:00"
+}

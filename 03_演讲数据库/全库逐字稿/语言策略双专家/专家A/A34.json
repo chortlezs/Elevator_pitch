@@ -1,0 +1,72 @@
+{
+  "id": "A34",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "how important was guilt to the ancient Roman Empire and how has it changed over time",
+      "occurrence": 0,
+      "reason": "用设问引入历史心理议题。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "while we don't have time machines that can take us back to these ancient societies what we do have is their text",
+      "occurrence": 0,
+      "reason": "we/us将听众纳入人类面对历史研究的共同处境。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "constructs like individuality religiosity guilt and shame",
+      "occurrence": 0,
+      "reason": "以个体性、宗教性等说明心理构念。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you might have seen something like this if you've taken a personality type test or maybe even as part of a work interview",
+      "occurrence": 0,
+      "reason": "联系听众人格测试或面试经历。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "诉诸共享知识",
+      "quote": "you might have seen something like this if you've taken a personality type test or maybe even as part of a work interview",
+      "occurrence": 0,
+      "reason": "诉诸听众可能熟悉的问卷场景以建立理解基础。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "a metric called CCR this involves calculating the similarity between a text and a questionnaire question to understand the relevance of the text to a certain construct",
+      "occurrence": 0,
+      "reason": "说明CCR指标计算含义。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "free form content like social media and essays",
+      "occurrence": 0,
+      "reason": "以社媒和文章说明自由文本内容。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "Advanced computational Techniques like fine-tuning with contrast of learning hierarchical retrieval and optimizing code for attack supercomputers",
+      "occurrence": 0,
+      "reason": "列举所用计算技术；技术词错识。",
+      "uncertain": true
+    }
+  ],
+  "notes": "研究实施的we指研究团队。"
+}

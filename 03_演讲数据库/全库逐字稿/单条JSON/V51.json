@@ -1,0 +1,78 @@
+{
+  "status": "本地自动转写，待人工逐字校听",
+  "source": "公开可访问音轨 / faster-whisper small 本地转写 · https://www.youtube.com/watch?v=wLMMVuYZvJ0",
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.34,
+      "end": 20.83,
+      "text": "My name is Prince Abu Grey and I work with the Presbyterian Primary Health Care in Northern Ghana."
+    },
+    {
+      "start": 20.83,
+      "end": 25.83,
+      "text": "Malnutrition is a major challenge in this part of the country and the onset of the COVID-19"
+    },
+    {
+      "start": 25.83,
+      "end": 31.83,
+      "text": "which disrupted supply chains, affected food supplementation programs in this area"
+    },
+    {
+      "start": 31.83,
+      "end": 36.83,
+      "text": "and has resulted in worsening the nutritional status of children under 5 in Northern Ghana."
+    },
+    {
+      "start": 36.83,
+      "end": 42.83,
+      "text": "Despite these challenges, central government and donor support for food supplementation programs"
+    },
+    {
+      "start": 42.83,
+      "end": 50.11,
+      "text": "doing it over the years and in many communities non-existent. Our innovation is therefore to"
+    },
+    {
+      "start": 50.11,
+      "end": 56.67,
+      "text": "ensure that rural clinics are less dependent on central government and do not support for their"
+    },
+    {
+      "start": 56.67,
+      "end": 63.07,
+      "text": "food supplementation programs by providing them with simple food processing plan which is made"
+    },
+    {
+      "start": 63.07,
+      "end": 69.15,
+      "text": "up of a grinding mill and a packaging machine to ensure that the clinics are able to produce"
+    },
+    {
+      "start": 69.15,
+      "end": 74.15,
+      "text": "their own food supplements for their own programs in these rural communities."
+    },
+    {
+      "start": 74.15,
+      "end": 75.15,
+      "text": "Thank you."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=wLMMVuYZvJ0",
+  "caption_type": "本地ASR",
+  "review_status": "未逐字校听；不得当作已校对字幕",
+  "timing": "模型句段时间（非词级；未经强制对齐）",
+  "retrieved_at": "2026-12-07T11:52:49.557216+08:00",
+  "video_metadata": {
+    "title": "Elevator Pitch Contest | Pandemic-Proof Innovations | Presbyterian Health Services | Prince Abugri",
+    "author": "Sight and Life",
+    "duration": 83,
+    "id": "wLMMVuYZvJ0"
+  },
+  "transcription_scope": {
+    "start": 0,
+    "end": 82.8488125,
+    "description": "完整公开视频音轨"
+  }
+}

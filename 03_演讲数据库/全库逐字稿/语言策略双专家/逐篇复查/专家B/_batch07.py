@@ -1,0 +1,21 @@
+from _review_helper import *
+def wy(id):
+ r=EVIDENCE[id]['record'];return ('预录视频','inferred','学校官方60秒参赛视频展示，缺少原始场地/制作流程资料。','record.材料形式；'+r['出处'],['线下'])
+def pp(id):
+ r=EVIDENCE[id]['record'];return ('预录视频','supported','缓存简介将本条短推介与未来另场五分钟live pitch区分，支持本条为预先提交短片。','cached_public_metadata.description；'+r['观看入口'])
+review('V36','推介一站式美容品牌并寻求支持','重读全文；个人母亲经历是创业主线动机不当旁语；一站式说明是产品定位不必定义，保留无明确命中。',fmt=wy('V36'))
+review('V37','推介小组贡献评价平台并筹集大学试点资金','重读全文；一人工作同分是一般不公平问题的实例，提问与you明确；团队our非听众。',fmt=wy('V37'))
+review('V38','推介校园自助饮品服务','重读全文；饮品列表是实际提供产品，不明确阐释一般概念，撤下举例；补场所扩展示例。',remove={2:'咖啡抹茶蛋白饮是产品清单，没有明确一般内容阐释关系。'},adds=[add('LCOMP','举例','office, gyms, airports, and other busy spaces','以办公室健身房机场说明未来可拓展的忙碌场所。')],fmt=wy('V38'))
+review('V39','推介视觉化AI学习平台并寻求股权投资','重读全文；回忆中的why no AI为角色自问，不补听众提问；you代入平台用户保留。',fmt=wy('V39'))
+review('V40','推介阿富汗绿茶及女性收入和可持续价值','重读全文；not just tea是口号价值延伸，不是充分解释性重述；仅致谢明确听众指称。',fmt=wy('V40'))
+review('V41','推介互动儿童安全教育平台并寻求支持','重读全文；陌生人场景是安全课程实例，开头we社会支付共同体可含听众但不确定。',updates={0:{'uncertain':True,'reason':'we可能泛指政策/学校群体，也可能纳入听众，不由社会论断自动判断。'}},fmt=wy('V41'))
+review('V42','推介餐饮场所艺术订阅并寻求种子资金','重读全文；Nandos实例与扫描祈使保留，字幕大量断裂导致操作指令范围有不确定。',updates={3:{'uncertain':True,'reason':'Scan/buy为面向观众的操作引导，但need artists疑错识，需回听。'}},fmt=wy('V42'))
+review('V43','推介定制串珠品牌及技能就业价值','重读全文；商业描述无充分定义/例证关系，not just jewelry为价值口号不强标重述，保留致谢。',fmt=wy('V43'))
+review('V44','推介连接英国游客与肯尼亚当地体验的平台','重读全文；叔父经历用作当地讲述者未获益问题的实例，可保留；不是附带个人闲谈。',fmt=wy('V44'))
+review('V45','推介面向自闭症群体的感官友好地点服务','重读全文；两个疑问嵌于想象使用者思考，仍可能引发当前听众代入，保留但标边界；日常外出重述不确定。',updates={1:{'uncertain':True,'reason':'问题为设想使用者内心话，同时可引导当前听众，需语境确认。'},2:{'uncertain':True,'reason':'延续设想使用者内心问题，当前听众参与功能并非唯一。'},3:{'uncertain':True,'reason':'把周六不便扩展为持续障碍是意义再阐释，也可能增加关于目标群体的新信息。'}},fmt=wy('V45'))
+review('V46','推介法学案例主动回忆平台并寻求开发资金','重读全文；read more/remember more明确重述前段主动回忆目标，保留；MVP不释义不自动定义。',fmt=wy('V46'))
+review('V47','推介戏剧倡议机构并寻求投资合作','重读全文；Soja是倡议作品实例，your investment明确受众指称；未来伙伴名单不一概举例。',fmt=wy('V47'))
+review('V48','推介营养木薯粉及小农合作模式','重读全文；木薯抗旱句更像产品卖点不完整定义，且cloud错识，保留不确定不提升；中间剥削实例也错识。',updates={1:{'uncertain':True,'reason':'include列举不平等类型，但expectation疑exploitation，内容待校听。'}},fmt=pp('V48'))
+review('V49','推介Traza Geospatials的Green Basket生鲜与营养服务','重读全文并核对缓存简介；Green Basket是Traza开发的产品，不构成元数据项目名冲突，撤回旧备注；错识仍需校听。',notes='撤回上轮“标题与口播项目名不一致”的疑点：缓存简介明确Traza Geospatials正在开发Green Basket，两名分别为机构与产品，互不矛盾。字幕严重错识仍待校听。',fmt=pp('V49'))
+review('V50','推介小农移动知识交流平台并请求支持','重读全文；隔离导致无网为问题的新因果说明，不足以当意义重述，删除；自身小农例证与请求保留。',remove={1:'偏远导致网络不足是新的因果内容，非对既有信息的等义或直观重述。'},fmt=pp('V50'))
+print('B累计105篇')

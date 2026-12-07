@@ -1,0 +1,25 @@
+{
+  "id": "A16",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "a constructed wetland, a biofilter system using plants, soil, and microorganisms.",
+      "occurrence": 0,
+      "reason": "解释人工湿地为生物过滤系统。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "重读全文；人工湿地同位定义成立，we持续指研究团队，未补参与资源。"
+  },
+  "cross_review": {
+    "note": "重读全文；人工湿地同位定义成立，we持续指研究团队，未补参与资源。 交叉查看A本稿全部意见后，本稿未发现需要采纳的额外标签或范围修改。 当前保留定义；0处仍待确认。",
+    "changes": []
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "V45",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "You wake up on Saturday morning, you want to go somewhere, somewhere calm, comfortable, but 2 hours later, you're still scrolling through reviews",
+      "occurrence": 0,
+      "reason": "you将听众带入寻找舒适地点的场景。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "How does this place actually feel?",
+      "occurrence": 0,
+      "reason": "借代入式提问引发听众对场所感受的思考。 交叉复核：问题为设想使用者内心话，同时可引导当前听众，需语境确认。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "Will it be loud, crowded, overwhelming, or calm enough to stay?",
+      "occurrence": 0,
+      "reason": "提出听众在情境中的虚拟问题。 交叉复核：延续设想使用者内心问题，当前听众参与功能并非唯一。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "向听众致谢。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "this is not a Saturday inconvenience. It is every outing, every journey, and every decision.",
+      "occurrence": 0,
+      "reason": "交叉复核采纳：把周六不便扩展为持续障碍是意义再阐释，也可能增加关于目标群体的新信息。",
+      "uncertain": true
+    }
+  ],
+  "notes": "问题属于讲者邀请听众代入，而非独立第三方引语；开头无阐释前文对象，未当类比。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "V45：复读本篇与B独立结果后，采纳B提示，保留提问边界/证据不确定。；采纳B提示，保留提问边界/证据不确定。；参考B并复核全文后补重述候选：this is not a Saturday inconvenience. It is every outing, ev（不确定）。仍有3处依角色、字幕或分类边界待确认。",
+    "changes": [
+      "采纳B提示，保留提问边界/证据不确定。",
+      "采纳B提示，保留提问边界/证据不确定。",
+      "参考B并复核全文后补重述候选：this is not a Saturday inconvenience. It is every outing, ev（不确定）"
+    ]
+  }
+}

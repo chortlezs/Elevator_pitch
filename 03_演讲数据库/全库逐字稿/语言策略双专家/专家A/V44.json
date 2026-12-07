@@ -1,0 +1,24 @@
+{
+  "id": "V44",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "My uncle is a fisherman in Lake Victoria, Kenya. He often takes visitors around the Samia Hills sharing stories of Lake Victoria and the Lua heritage. Tourists live with unforgettable memories, but like many local storytellers, he isn't paid for the value he creates.",
+      "occurrence": 0,
+      "reason": "以叔叔的具体处境例证当地讲述者不获公平报酬的一般问题。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "向听众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

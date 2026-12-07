@@ -1,0 +1,53 @@
+{
+  "id": "V48",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "commonly consumed foods such as maize and wheat flour",
+      "occurrence": 0,
+      "reason": "以玉米、小麦粉举例常见食物。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "These inequalities include expectation by middlemen and lack of a constant market for their produce.",
+      "occurrence": 0,
+      "reason": "include列举不平等类型，但expectation疑exploitation，内容待校听。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "Cassava is a cloud resistant crop and can grow in any weather condition and can and it's very easy to farm.",
+      "occurrence": 0,
+      "reason": "解释木薯特性，cloud疑drought，需原声核。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "致谢观众。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "修订举例：include列举不平等类型，但expectation疑exploitation，内容待校听。"
+    ],
+    "review_note": "重读全文；木薯抗旱句更像产品卖点不完整定义，且cloud错识，保留不确定不提升；中间剥削实例也错识。"
+  },
+  "cross_review": {
+    "note": "重读全文；木薯抗旱句更像产品卖点不完整定义，且cloud错识，保留不确定不提升；中间剥削实例也错识。 交叉查看A本稿全部意见后，按原文调整了1项范围/功能/不确定说明。 当前保留举例、定义、观众指称；2处仍待确认。",
+    "changes": [
+      "交叉修订定义：统一完整分句或不确定状态"
+    ]
+  }
+}

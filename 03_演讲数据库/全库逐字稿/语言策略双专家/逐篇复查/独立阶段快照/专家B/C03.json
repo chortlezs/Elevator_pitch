@@ -1,0 +1,23 @@
+{
+  "id": "C03",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "Whether they are rising with the roosters to start morning chores or moonlighting to cap off a bountiful fall harvest",
+      "occurrence": 0,
+      "reason": "以清晨农活和收获说明前述乡村生活经验。",
+      "uncertain": true
+    }
+  ],
+  "notes": "全文个人经历及职业目标主线；没有明确参与资源或对概念的阐释关系。自然美景描写不自动算类比/举例。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "增补举例：以清晨农活和收获说明前述乡村生活经验。"
+    ],
+    "review_note": "重读全文；农场生活细节是general rural life的具体例证，可补候选；核心自传不标旁语。"
+  }
+}

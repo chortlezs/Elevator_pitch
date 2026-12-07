@@ -1,0 +1,1139 @@
+{
+  "video_id": "V36",
+  "audio_sha256": "52f2ec34a6b30b4883887e8430f6252e88e6518c4441cd14569b15b1c3e0c82d",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.02,
+      "end": 0.52,
+      "word": " Hello,",
+      "probability": 0.87644
+    },
+    {
+      "start": 0.9,
+      "end": 1.08,
+      "word": " my",
+      "probability": 0.8875
+    },
+    {
+      "start": 1.08,
+      "end": 1.18,
+      "word": " name",
+      "probability": 0.98652
+    },
+    {
+      "start": 1.18,
+      "end": 1.38,
+      "word": " is",
+      "probability": 0.99281
+    },
+    {
+      "start": 1.38,
+      "end": 1.66,
+      "word": " Aisha,",
+      "probability": 0.71376
+    },
+    {
+      "start": 2.04,
+      "end": 2.38,
+      "word": " founder",
+      "probability": 0.94399
+    },
+    {
+      "start": 2.38,
+      "end": 2.6,
+      "word": " of",
+      "probability": 0.99747
+    },
+    {
+      "start": 2.6,
+      "end": 2.9,
+      "word": " Juve",
+      "probability": 0.45872
+    },
+    {
+      "start": 2.9,
+      "end": 3.24,
+      "word": " Luxury",
+      "probability": 0.5115
+    },
+    {
+      "start": 3.24,
+      "end": 3.5,
+      "word": " Beauty.",
+      "probability": 0.9147
+    },
+    {
+      "start": 4.16,
+      "end": 4.42,
+      "word": " I",
+      "probability": 0.98879
+    },
+    {
+      "start": 4.42,
+      "end": 4.7,
+      "word": " started",
+      "probability": 0.98828
+    },
+    {
+      "start": 4.7,
+      "end": 4.92,
+      "word": " my",
+      "probability": 0.98546
+    },
+    {
+      "start": 4.92,
+      "end": 5.12,
+      "word": " beauty",
+      "probability": 0.35224
+    },
+    {
+      "start": 5.12,
+      "end": 5.58,
+      "word": " journey",
+      "probability": 0.98206
+    },
+    {
+      "start": 5.58,
+      "end": 5.92,
+      "word": " in",
+      "probability": 0.98008
+    },
+    {
+      "start": 5.92,
+      "end": 6.8,
+      "word": " 2015",
+      "probability": 0.99834
+    },
+    {
+      "start": 6.8,
+      "end": 7.48,
+      "word": " from",
+      "probability": 0.49039
+    },
+    {
+      "start": 7.48,
+      "end": 7.64,
+      "word": " a",
+      "probability": 0.98901
+    },
+    {
+      "start": 7.64,
+      "end": 7.84,
+      "word": " small",
+      "probability": 0.99767
+    },
+    {
+      "start": 7.84,
+      "end": 8.22,
+      "word": " space",
+      "probability": 0.99419
+    },
+    {
+      "start": 8.22,
+      "end": 8.68,
+      "word": " at",
+      "probability": 0.89548
+    },
+    {
+      "start": 8.68,
+      "end": 8.78,
+      "word": " the",
+      "probability": 0.99434
+    },
+    {
+      "start": 8.78,
+      "end": 8.96,
+      "word": " back",
+      "probability": 0.93736
+    },
+    {
+      "start": 8.96,
+      "end": 9.12,
+      "word": " of",
+      "probability": 0.99663
+    },
+    {
+      "start": 9.12,
+      "end": 9.24,
+      "word": " a",
+      "probability": 0.96496
+    },
+    {
+      "start": 9.24,
+      "end": 9.72,
+      "word": " barbershop.",
+      "probability": 0.87225
+    },
+    {
+      "start": 10.24,
+      "end": 10.42,
+      "word": " Over",
+      "probability": 0.99562
+    },
+    {
+      "start": 10.42,
+      "end": 10.64,
+      "word": " the",
+      "probability": 0.98645
+    },
+    {
+      "start": 10.64,
+      "end": 10.92,
+      "word": " years,",
+      "probability": 0.99743
+    },
+    {
+      "start": 11.18,
+      "end": 11.26,
+      "word": " I",
+      "probability": 0.99659
+    },
+    {
+      "start": 11.26,
+      "end": 11.4,
+      "word": " have",
+      "probability": 0.96618
+    },
+    {
+      "start": 11.4,
+      "end": 11.72,
+      "word": " noticed",
+      "probability": 0.99225
+    },
+    {
+      "start": 11.72,
+      "end": 11.96,
+      "word": " that",
+      "probability": 0.9893
+    },
+    {
+      "start": 11.96,
+      "end": 12.12,
+      "word": " many",
+      "probability": 0.99474
+    },
+    {
+      "start": 12.12,
+      "end": 12.52,
+      "word": " women",
+      "probability": 0.99303
+    },
+    {
+      "start": 12.52,
+      "end": 12.88,
+      "word": " have",
+      "probability": 0.98613
+    },
+    {
+      "start": 12.88,
+      "end": 13.04,
+      "word": " to",
+      "probability": 0.99203
+    },
+    {
+      "start": 13.04,
+      "end": 13.3,
+      "word": " visit",
+      "probability": 0.99712
+    },
+    {
+      "start": 13.3,
+      "end": 13.64,
+      "word": " different",
+      "probability": 0.98967
+    },
+    {
+      "start": 13.64,
+      "end": 14.22,
+      "word": " places",
+      "probability": 0.99392
+    },
+    {
+      "start": 14.22,
+      "end": 14.74,
+      "word": " for",
+      "probability": 0.98674
+    },
+    {
+      "start": 14.74,
+      "end": 14.9,
+      "word": " their",
+      "probability": 0.9971
+    },
+    {
+      "start": 14.9,
+      "end": 15.32,
+      "word": " beauty",
+      "probability": 0.98953
+    },
+    {
+      "start": 15.32,
+      "end": 15.76,
+      "word": " and",
+      "probability": 0.99274
+    },
+    {
+      "start": 15.76,
+      "end": 16.08,
+      "word": " fashion",
+      "probability": 0.99221
+    },
+    {
+      "start": 16.08,
+      "end": 16.38,
+      "word": " needs.",
+      "probability": 0.99461
+    },
+    {
+      "start": 17.1,
+      "end": 17.16,
+      "word": " As",
+      "probability": 0.96761
+    },
+    {
+      "start": 17.16,
+      "end": 17.26,
+      "word": " a",
+      "probability": 0.98006
+    },
+    {
+      "start": 17.26,
+      "end": 17.68,
+      "word": " bismol",
+      "probability": 0.45674
+    },
+    {
+      "start": 17.68,
+      "end": 18.0,
+      "word": " myself,",
+      "probability": 0.94944
+    },
+    {
+      "start": 18.38,
+      "end": 18.52,
+      "word": " I",
+      "probability": 0.998
+    },
+    {
+      "start": 18.52,
+      "end": 18.68,
+      "word": " know",
+      "probability": 0.99373
+    },
+    {
+      "start": 18.68,
+      "end": 18.9,
+      "word": " how",
+      "probability": 0.99796
+    },
+    {
+      "start": 18.9,
+      "end": 19.34,
+      "word": " frustrating",
+      "probability": 0.99821
+    },
+    {
+      "start": 19.34,
+      "end": 20.32,
+      "word": " and",
+      "probability": 0.98788
+    },
+    {
+      "start": 20.32,
+      "end": 20.6,
+      "word": " time",
+      "probability": 0.97969
+    },
+    {
+      "start": 20.6,
+      "end": 21.02,
+      "word": " consuming",
+      "probability": 0.94982
+    },
+    {
+      "start": 21.02,
+      "end": 21.52,
+      "word": " that",
+      "probability": 0.99146
+    },
+    {
+      "start": 21.52,
+      "end": 21.72,
+      "word": " can",
+      "probability": 0.99752
+    },
+    {
+      "start": 21.72,
+      "end": 21.98,
+      "word": " be.",
+      "probability": 0.99838
+    },
+    {
+      "start": 22.62,
+      "end": 22.8,
+      "word": " This",
+      "probability": 0.98487
+    },
+    {
+      "start": 22.8,
+      "end": 22.94,
+      "word": " is",
+      "probability": 0.99588
+    },
+    {
+      "start": 22.94,
+      "end": 23.24,
+      "word": " why",
+      "probability": 0.99648
+    },
+    {
+      "start": 23.24,
+      "end": 23.5,
+      "word": " I",
+      "probability": 0.9919
+    },
+    {
+      "start": 23.5,
+      "end": 23.94,
+      "word": " created",
+      "probability": 0.96295
+    },
+    {
+      "start": 23.94,
+      "end": 24.46,
+      "word": " Juve",
+      "probability": 0.95057
+    },
+    {
+      "start": 24.46,
+      "end": 24.98,
+      "word": " Luxury",
+      "probability": 0.99523
+    },
+    {
+      "start": 24.98,
+      "end": 25.42,
+      "word": " Beauty,",
+      "probability": 0.9748
+    },
+    {
+      "start": 26.06,
+      "end": 26.16,
+      "word": " a",
+      "probability": 0.97384
+    },
+    {
+      "start": 26.16,
+      "end": 26.34,
+      "word": " one",
+      "probability": 0.93017
+    },
+    {
+      "start": 26.34,
+      "end": 26.6,
+      "word": "-stop",
+      "probability": 0.79564
+    },
+    {
+      "start": 26.6,
+      "end": 27.16,
+      "word": " beauty",
+      "probability": 0.98483
+    },
+    {
+      "start": 27.16,
+      "end": 27.62,
+      "word": " and",
+      "probability": 0.81743
+    },
+    {
+      "start": 27.62,
+      "end": 27.94,
+      "word": " lifestyle",
+      "probability": 0.9546
+    },
+    {
+      "start": 27.94,
+      "end": 28.72,
+      "word": " destination",
+      "probability": 0.99894
+    },
+    {
+      "start": 28.72,
+      "end": 29.08,
+      "word": " nation",
+      "probability": 0.10656
+    },
+    {
+      "start": 29.08,
+      "end": 29.46,
+      "word": " where",
+      "probability": 0.87223
+    },
+    {
+      "start": 29.46,
+      "end": 29.76,
+      "word": " women",
+      "probability": 0.97471
+    },
+    {
+      "start": 29.76,
+      "end": 30.04,
+      "word": " can",
+      "probability": 0.99298
+    },
+    {
+      "start": 30.04,
+      "end": 30.56,
+      "word": " access",
+      "probability": 0.9869
+    },
+    {
+      "start": 30.56,
+      "end": 31.26,
+      "word": " everything",
+      "probability": 0.97899
+    },
+    {
+      "start": 31.26,
+      "end": 31.64,
+      "word": " they",
+      "probability": 0.97939
+    },
+    {
+      "start": 31.64,
+      "end": 31.98,
+      "word": " need",
+      "probability": 0.99344
+    },
+    {
+      "start": 31.98,
+      "end": 32.26,
+      "word": " in",
+      "probability": 0.98236
+    },
+    {
+      "start": 32.26,
+      "end": 32.44,
+      "word": " one",
+      "probability": 0.99013
+    },
+    {
+      "start": 32.44,
+      "end": 32.78,
+      "word": " place,",
+      "probability": 0.99476
+    },
+    {
+      "start": 33.22,
+      "end": 33.44,
+      "word": " while",
+      "probability": 0.99517
+    },
+    {
+      "start": 33.44,
+      "end": 33.86,
+      "word": " feeling",
+      "probability": 0.98613
+    },
+    {
+      "start": 33.86,
+      "end": 34.32,
+      "word": " confident,",
+      "probability": 0.99079
+    },
+    {
+      "start": 34.88,
+      "end": 35.3,
+      "word": " valued",
+      "probability": 0.99718
+    },
+    {
+      "start": 35.3,
+      "end": 36.18,
+      "word": " and",
+      "probability": 0.6482
+    },
+    {
+      "start": 36.18,
+      "end": 36.52,
+      "word": " empowered.",
+      "probability": 0.99822
+    },
+    {
+      "start": 37.56,
+      "end": 37.72,
+      "word": " This",
+      "probability": 0.98006
+    },
+    {
+      "start": 37.72,
+      "end": 38.1,
+      "word": " business",
+      "probability": 0.9937
+    },
+    {
+      "start": 38.1,
+      "end": 38.44,
+      "word": " is",
+      "probability": 0.99645
+    },
+    {
+      "start": 38.44,
+      "end": 38.7,
+      "word": " built",
+      "probability": 0.84166
+    },
+    {
+      "start": 38.7,
+      "end": 38.92,
+      "word": " on",
+      "probability": 0.97222
+    },
+    {
+      "start": 38.92,
+      "end": 39.1,
+      "word": " real",
+      "probability": 0.98686
+    },
+    {
+      "start": 39.1,
+      "end": 39.42,
+      "word": " life",
+      "probability": 0.70501
+    },
+    {
+      "start": 39.42,
+      "end": 39.96,
+      "word": " experience.",
+      "probability": 0.91262
+    },
+    {
+      "start": 40.6,
+      "end": 40.68,
+      "word": " I",
+      "probability": 0.9903
+    },
+    {
+      "start": 40.68,
+      "end": 40.84,
+      "word": " have",
+      "probability": 0.99007
+    },
+    {
+      "start": 40.84,
+      "end": 41.06,
+      "word": " over",
+      "probability": 0.99076
+    },
+    {
+      "start": 41.06,
+      "end": 41.32,
+      "word": " 10",
+      "probability": 0.80449
+    },
+    {
+      "start": 41.32,
+      "end": 41.58,
+      "word": " years",
+      "probability": 0.99315
+    },
+    {
+      "start": 41.58,
+      "end": 41.84,
+      "word": " of",
+      "probability": 0.99097
+    },
+    {
+      "start": 41.84,
+      "end": 42.04,
+      "word": " built",
+      "probability": 0.84209
+    },
+    {
+      "start": 42.04,
+      "end": 42.34,
+      "word": " industrial",
+      "probability": 0.5417
+    },
+    {
+      "start": 42.34,
+      "end": 43.4,
+      "word": " experience,",
+      "probability": 0.97105
+    },
+    {
+      "start": 43.7,
+      "end": 44.1,
+      "word": " build",
+      "probability": 0.5432
+    },
+    {
+      "start": 44.1,
+      "end": 44.44,
+      "word": " strong",
+      "probability": 0.94563
+    },
+    {
+      "start": 44.44,
+      "end": 45.22,
+      "word": " relationship",
+      "probability": 0.6967
+    },
+    {
+      "start": 45.22,
+      "end": 45.84,
+      "word": " with",
+      "probability": 0.98061
+    },
+    {
+      "start": 45.84,
+      "end": 46.28,
+      "word": " returning",
+      "probability": 0.89858
+    },
+    {
+      "start": 46.28,
+      "end": 46.72,
+      "word": " customers,",
+      "probability": 0.98847
+    },
+    {
+      "start": 47.48,
+      "end": 47.64,
+      "word": " receive",
+      "probability": 0.90676
+    },
+    {
+      "start": 47.64,
+      "end": 47.94,
+      "word": " 5",
+      "probability": 0.56369
+    },
+    {
+      "start": 47.94,
+      "end": 48.22,
+      "word": " star",
+      "probability": 0.35979
+    },
+    {
+      "start": 48.22,
+      "end": 48.6,
+      "word": " reviews",
+      "probability": 0.99389
+    },
+    {
+      "start": 48.6,
+      "end": 49.3,
+      "word": " and",
+      "probability": 0.90226
+    },
+    {
+      "start": 49.3,
+      "end": 49.68,
+      "word": " registered",
+      "probability": 0.7186
+    },
+    {
+      "start": 49.68,
+      "end": 50.02,
+      "word": " my",
+      "probability": 0.35087
+    },
+    {
+      "start": 50.02,
+      "end": 50.2,
+      "word": " limited",
+      "probability": 0.98633
+    },
+    {
+      "start": 50.2,
+      "end": 50.82,
+      "word": " company.",
+      "probability": 0.99513
+    },
+    {
+      "start": 52.02,
+      "end": 52.26,
+      "word": " I",
+      "probability": 0.75119
+    },
+    {
+      "start": 52.26,
+      "end": 52.36,
+      "word": " am",
+      "probability": 0.43449
+    },
+    {
+      "start": 52.36,
+      "end": 52.64,
+      "word": " seeking",
+      "probability": 0.98682
+    },
+    {
+      "start": 52.64,
+      "end": 53.16,
+      "word": " support",
+      "probability": 0.77175
+    },
+    {
+      "start": 53.16,
+      "end": 53.44,
+      "word": " to",
+      "probability": 0.99308
+    },
+    {
+      "start": 53.44,
+      "end": 53.64,
+      "word": " build",
+      "probability": 0.99541
+    },
+    {
+      "start": 53.64,
+      "end": 53.76,
+      "word": " a",
+      "probability": 0.91076
+    },
+    {
+      "start": 53.76,
+      "end": 54.0,
+      "word": " brand",
+      "probability": 0.9978
+    },
+    {
+      "start": 54.0,
+      "end": 54.58,
+      "word": " that",
+      "probability": 0.87716
+    },
+    {
+      "start": 54.58,
+      "end": 55.1,
+      "word": " empowers",
+      "probability": 0.97205
+    },
+    {
+      "start": 55.1,
+      "end": 55.54,
+      "word": " women",
+      "probability": 0.13203
+    },
+    {
+      "start": 55.54,
+      "end": 56.06,
+      "word": " create",
+      "probability": 0.76582
+    },
+    {
+      "start": 56.06,
+      "end": 56.68,
+      "word": " opportunities",
+      "probability": 0.99322
+    },
+    {
+      "start": 56.68,
+      "end": 57.46,
+      "word": " and",
+      "probability": 0.95715
+    },
+    {
+      "start": 57.46,
+      "end": 57.9,
+      "word": " inspire",
+      "probability": 0.99807
+    },
+    {
+      "start": 57.9,
+      "end": 58.46,
+      "word": " others",
+      "probability": 0.99842
+    },
+    {
+      "start": 58.46,
+      "end": 58.72,
+      "word": " to",
+      "probability": 0.9968
+    },
+    {
+      "start": 58.72,
+      "end": 59.02,
+      "word": " believe",
+      "probability": 0.99735
+    },
+    {
+      "start": 59.02,
+      "end": 59.34,
+      "word": " that",
+      "probability": 0.94588
+    },
+    {
+      "start": 59.34,
+      "end": 59.82,
+      "word": " their",
+      "probability": 0.99089
+    },
+    {
+      "start": 59.82,
+      "end": 60.4,
+      "word": " circumstances",
+      "probability": 0.98977
+    },
+    {
+      "start": 60.4,
+      "end": 61.08,
+      "word": " does",
+      "probability": 0.90359
+    },
+    {
+      "start": 61.08,
+      "end": 61.32,
+      "word": " not",
+      "probability": 0.99961
+    },
+    {
+      "start": 61.32,
+      "end": 61.6,
+      "word": " define",
+      "probability": 0.98685
+    },
+    {
+      "start": 61.6,
+      "end": 61.94,
+      "word": " their",
+      "probability": 0.99717
+    },
+    {
+      "start": 61.94,
+      "end": 62.34,
+      "word": " future.",
+      "probability": 0.99919
+    },
+    {
+      "start": 63.22,
+      "end": 63.5,
+      "word": " My",
+      "probability": 0.99544
+    },
+    {
+      "start": 63.5,
+      "end": 63.84,
+      "word": " vision",
+      "probability": 0.99965
+    },
+    {
+      "start": 63.84,
+      "end": 64.18,
+      "word": " is",
+      "probability": 0.99933
+    },
+    {
+      "start": 64.18,
+      "end": 64.36,
+      "word": " to",
+      "probability": 0.99672
+    },
+    {
+      "start": 64.36,
+      "end": 64.62,
+      "word": " create",
+      "probability": 0.99755
+    },
+    {
+      "start": 64.62,
+      "end": 64.82,
+      "word": " a",
+      "probability": 0.99894
+    },
+    {
+      "start": 64.82,
+      "end": 65.22,
+      "word": " recognized",
+      "probability": 0.69867
+    },
+    {
+      "start": 65.22,
+      "end": 65.8,
+      "word": " beauty",
+      "probability": 0.94661
+    },
+    {
+      "start": 65.8,
+      "end": 66.16,
+      "word": " and",
+      "probability": 0.99024
+    },
+    {
+      "start": 66.16,
+      "end": 66.46,
+      "word": " lifestyle",
+      "probability": 0.99306
+    },
+    {
+      "start": 66.46,
+      "end": 66.98,
+      "word": " brand",
+      "probability": 0.99309
+    },
+    {
+      "start": 66.98,
+      "end": 67.6,
+      "word": " that",
+      "probability": 0.99398
+    },
+    {
+      "start": 67.6,
+      "end": 68.0,
+      "word": " celebrates",
+      "probability": 0.99416
+    },
+    {
+      "start": 68.0,
+      "end": 69.02,
+      "word": " diversity",
+      "probability": 0.99689
+    },
+    {
+      "start": 69.02,
+      "end": 69.68,
+      "word": " and",
+      "probability": 0.74543
+    },
+    {
+      "start": 69.68,
+      "end": 70.04,
+      "word": " powers",
+      "probability": 0.96936
+    },
+    {
+      "start": 70.04,
+      "end": 70.48,
+      "word": " women",
+      "probability": 0.8938
+    },
+    {
+      "start": 70.48,
+      "end": 70.9,
+      "word": " and",
+      "probability": 0.97769
+    },
+    {
+      "start": 70.9,
+      "end": 71.22,
+      "word": " creates",
+      "probability": 0.83039
+    },
+    {
+      "start": 71.22,
+      "end": 72.0,
+      "word": " opportunities",
+      "probability": 0.99819
+    },
+    {
+      "start": 72.0,
+      "end": 72.84,
+      "word": " within",
+      "probability": 0.99727
+    },
+    {
+      "start": 72.84,
+      "end": 73.18,
+      "word": " the",
+      "probability": 0.99571
+    },
+    {
+      "start": 73.18,
+      "end": 73.64,
+      "word": " communities",
+      "probability": 0.97912
+    },
+    {
+      "start": 73.64,
+      "end": 74.36,
+      "word": " across",
+      "probability": 0.99392
+    },
+    {
+      "start": 74.36,
+      "end": 74.84,
+      "word": " United",
+      "probability": 0.60216
+    },
+    {
+      "start": 74.84,
+      "end": 75.52,
+      "word": " Kingdom.",
+      "probability": 0.99589
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 3.5,
+      "text": " Hello, my name is Aisha, founder of Juve Luxury Beauty."
+    },
+    {
+      "start": 4.16,
+      "end": 9.72,
+      "text": " I started my beauty journey in 2015 from a small space at the back of a barbershop."
+    },
+    {
+      "start": 10.24,
+      "end": 16.38,
+      "text": " Over the years, I have noticed that many women have to visit different places for their beauty and fashion needs."
+    },
+    {
+      "start": 17.1,
+      "end": 21.98,
+      "text": " As a bismol myself, I know how frustrating and time consuming that can be."
+    },
+    {
+      "start": 22.62,
+      "end": 28.72,
+      "text": " This is why I created Juve Luxury Beauty, a one-stop beauty and lifestyle destination"
+    },
+    {
+      "start": 28.72,
+      "end": 34.32,
+      "text": " nation where women can access everything they need in one place, while feeling confident,"
+    },
+    {
+      "start": 34.88,
+      "end": 41.58,
+      "text": " valued and empowered. This business is built on real life experience. I have over 10 years"
+    },
+    {
+      "start": 41.58,
+      "end": 47.64,
+      "text": " of built industrial experience, build strong relationship with returning customers, receive"
+    },
+    {
+      "start": 47.64,
+      "end": 55.1,
+      "text": " 5 star reviews and registered my limited company. I am seeking support to build a brand that empowers"
+    },
+    {
+      "start": 55.1,
+      "end": 59.82,
+      "text": " women create opportunities and inspire others to believe that their"
+    },
+    {
+      "start": 59.82,
+      "end": 64.82,
+      "text": " circumstances does not define their future. My vision is to create a"
+    },
+    {
+      "start": 64.82,
+      "end": 70.04,
+      "text": " recognized beauty and lifestyle brand that celebrates diversity and powers"
+    },
+    {
+      "start": 70.04,
+      "end": 75.52,
+      "text": " women and creates opportunities within the communities across United Kingdom."
+    }
+  ],
+  "created_at": "2026-12-07T13:29:42.341147+08:00"
+}

@@ -1,0 +1,119 @@
+{
+  "id": "C22",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you as a business owner should focus on doing more important roles in your business",
+      "occurrence": 0,
+      "reason": "直接把听众定位企业主。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "you as a business owner should focus on doing more important roles in your business",
+      "occurrence": 0,
+      "reason": "引导企业主将注意力转向重要工作。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "free up some of your time and go back to enjoying the life you envisioned when you first own it",
+      "occurrence": 0,
+      "reason": "劝听众释放时间重回理想生活。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "free up some of your time and go back to enjoying the life you envisioned when you first own it",
+      "occurrence": 0,
+      "reason": "your/you指向听众的时间和愿景。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "let us work together to level up your business",
+      "occurrence": 0,
+      "reason": "us包含听众，your指其企业。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "you can also check out my contact information on the comment box below",
+      "occurrence": 0,
+      "reason": "引导听众查看评论区联系方式。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you can also check out my contact information on the comment box below",
+      "occurrence": 0,
+      "reason": "you直接指向观看听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "thank you so much for watching and i'm looking forward to working with you",
+      "occurrence": 0,
+      "reason": "直接致谢并期待与听众合作。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "welcome to my channel",
+      "occurrence": 0,
+      "reason": "欢迎省略you，直接受众指向边界待核。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "thank you so much for watching this video",
+      "occurrence": 0,
+      "reason": "明确感谢视频观看者。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "send me a vm now",
+      "occurrence": 0,
+      "reason": "请求当前听众联系。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "let us work together to level up your business",
+      "occurrence": 0,
+      "reason": "另一个合作邀请，按独立指令记录。",
+      "uncertain": false
+    }
+  ],
+  "notes": "祝愿式告别不作为引导行动/理解的指令；末尾孤立you疑尾音，不标。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "删除举例：该段为核心服务项目清单，没有额外阐释抽象概念，不把任何服务列举都算code gloss。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "C22：复读本篇与B独立结果后，采纳B提示，保留观众指称边界/证据不确定。；与B按独立事件/分句重划观众指称，避免一对多配对重复。；与B按独立事件/分句重划指令，避免一对多配对重复。。仍有1处依角色、字幕或分类边界待确认。",
+    "changes": [
+      "采纳B提示，保留观众指称边界/证据不确定。",
+      "与B按独立事件/分句重划观众指称，避免一对多配对重复。",
+      "与B按独立事件/分句重划指令，避免一对多配对重复。"
+    ]
+  }
+}

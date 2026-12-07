@@ -1,0 +1,16 @@
+{
+  "id": "C30",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Let's start with some questions.",
+      "occurrence": 0,
+      "reason": "邀请观看者进入问答形式，同时可能是扮演采访者对本人，角色不明。",
+      "uncertain": true
+    }
+  ],
+  "notes": "后续Josh tell us...等为模拟采访角色之间问答，不作为讲者向当前观众发问/指令；In short总结主要为新说服结论，保守不计阐释重述。"
+}

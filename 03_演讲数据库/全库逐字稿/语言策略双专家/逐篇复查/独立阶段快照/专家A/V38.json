@@ -1,0 +1,39 @@
+{
+  "id": "V38",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Hi, everyone.",
+      "occurrence": 0,
+      "reason": "直接称呼听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we still need some coffee, Macha or a protein shake when you're studying in the library.",
+      "occurrence": 0,
+      "reason": "we指大学生群体，you引导学习情境但当前评委不一定学生，包容性不完全确定。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "the office, gyms, airports, and other busy spaces",
+      "occurrence": 0,
+      "reason": "用办公场所、健身房、机场例证未来繁忙空间。",
+      "uncertain": false
+    }
+  ],
+  "notes": "three tabs后为产品配置清单，不当举例。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "保留候选并标不确定：we指大学生群体，you引导学习情境但当前评委不一定学生，包容性不完全确定。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

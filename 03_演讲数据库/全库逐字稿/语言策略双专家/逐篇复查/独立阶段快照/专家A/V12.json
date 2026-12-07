@@ -1,0 +1,53 @@
+{
+  "id": "V12",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you're at your son's football game.",
+      "occurrence": 0,
+      "reason": "you/your将听众置入看球场景。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you realize these bleachers are so cold",
+      "occurrence": 0,
+      "reason": "you联系寒冷不适体验。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "a USB port to charge your mobile device.",
+      "occurrence": 0,
+      "reason": "your将功能联系听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Don't let frost bite your buns. Get the Hot Seat.",
+      "occurrence": 0,
+      "reason": "以幽默劝购句邀请购买。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "your buns",
+      "occurrence": 0,
+      "reason": "your指向听众身体体验。",
+      "uncertain": false
+    }
+  ],
+  "notes": "开头想象式场景主要呈现需求，未明确阐释前述技术内容，未算类比。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

@@ -1,0 +1,21 @@
+from _review_helper import *
+def application(id):
+ r=EVIDENCE[id]['record'];return ('预录视频','supported','既有记录和/或缓存简介明确岗位申请短片，不因线上上传本身推断。','record.材料形式；cached_public_metadata.description；'+r.get('出处',r['观看入口']))
+def bigbang(id):
+ r=EVIDENCE[id]['record'];return ('预录视频','supported','既有主办方目录将此条标为决赛预录项目介绍，仍保留原片未观看限制。','record.材料形式/核验备注；'+r['出处'])
+review('C29','申请岛屿管理员并展示旅行影像经验','重读全文；雪地解释是暂离履历主线的现场评论，指令与旁语保留；folks直接称呼。',fmt=application('C29'))
+review('C30','以模拟入职采访展示岛屿管理员岗位能力','重读全文；主持提问与应答属于作品角色，不自动编码当前受众参与；末尾In short重述能力意义保留。',fmt=application('C30'),notes='模拟采访角色与真实评审区分，未把角色问题标成当前听众提问。')
+review('C31','以音乐视频申请岛屿管理员并展示传播能力','重读全文；thanks for watching中省略you不强加指称；buom同位释义错识保持不确定，for you是受众。',fmt=application('C31'))
+review('C32','申请岛屿管理员并展示跨文化与探索能力','重读全文；not spy是关系幽默，reef类比字幕破损仍不确定；环保祈使面向观众保留。',fmt=application('C32'))
+review('C33','争取岛屿管理员岗位并邀请选择自己','重读全文；单身女士评论偏离职业主线属旁语；袋鼠对话是角色表演不标当前指令；welcome地名不擅加。',fmt=application('C33'))
+review('C34','申请岛屿管理员并请求观众投票支持','重读全文；vote for my mom为幽默转义的投票请求，兼旁语合理；真实you与修辞指令保留。',fmt=application('C34'))
+review('V01','推介护发油梳并争取产品支持','重读全文；三功能是在前述三合一工具后的展开，重述保留边界不确定；we主要为用户共同体，不是公司时才保留。',updates={4:{'reason':'把three in one展开为三种功能，但亦可能新增产品信息，重述边界需复核。','uncertain':True}},fmt=bigbang('V01'))
+review('V02','推介校园技能服务平台并争取社区支持','重读全文；针与社媒类比具有阐释功能；us学生共同体可纳入观众但不知评审身份，增加不确定候选。',adds=[add('LENG','观众指称',"Existing platform just don't cut it for us.",'us以学生群体立场发言，是否纳入当前评审/听众不明。',True)],fmt=bigbang('V02'))
+review('V03','推介AI诊断辅助平台及减少等待价值','重读全文；糖尿病例与专家混合机制释义成立；面向用户的you是修辞代入而非已知原受众身份。',fmt=bigbang('V03'))
+review('V04','推介拳击脑损伤风险监测护具','重读全文；方案功能说明不机械标定义，两个设问明确模拟观众；不把shouldnt risk当命令。',fmt=bigbang('V04'))
+review('V05','推介智能垃圾分类装置及教育和成本价值','重读全文；咖啡杯反例与后文演示存在分类矛盾，保持不确定；补let us演示邀请为指令边界，不将产品新信息全部当理解策略。',adds=[add('LENG','指令',"let's give a demonstration of how this product works.",'可能邀请听众共同观看演示，也可能团队内部转场，指向不确定。',True)],fmt=bigbang('V05'))
+review('V06','推介果园漏水监测方案并寻求试点支持','重读全文；半价是相对其他方案的新比较，未给传统价格，不能当数量等义重述，删除；支持请求保留。',remove={0:'前文只给本品成本和售价，传统方案价格为新比较信息，非同一数值改述。'},fmt=bigbang('V06'))
+review('V07','推介免费职业培训并寻求场地和伙伴支持','重读全文；弱势群体具体实例成立，个人经历是核心动机不作旁语；职业学院功能介绍不硬作定义。',fmt=bigbang('V07'))
+review('V08','推介兽医麻醉模拟训练平台及订阅用途','重读全文；完整流程为产品操作说明，未见明确四类阐释或听众指向；Welcome to品牌不是明确称呼，保留无命中。',fmt=bigbang('V08'))
+review('V09','推介自升式船罩解决积水问题','重读全文；票/船错识使问题及数量意义待听，指称our boats可泛指船主听众；柱撑定义和方案例证保留。',updates={0:{'uncertain':True,'reason':'did you know面向听众提问，但votes为boats错识，事实句需校听。'},2:{'uncertain':True,'reason':'把船只数量转为船主问题规模，但一船一人推定不严且字幕votes错识。'}},fmt=('线下','inferred','来源为高校获奖示例，演讲自我介绍后直接推介；无明确提交预制说明，现场形式仍待核。','record.材料形式；'+EVIDENCE['V09']['record']['出处'],['预录视频']))
+print('B累计75篇')

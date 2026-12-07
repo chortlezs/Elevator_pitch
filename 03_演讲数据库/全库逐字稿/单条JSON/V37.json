@@ -1,0 +1,182 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "Kaltura 平台字幕（制作方式未标明） / 公开播放器 · https://www.play.mdx.ac.uk/media/Saif%2BAl%2BMeqbel%2B-%2BFairShare%2B-60s%2BPitch.mov/1_93jsvf19/411068722",
+  "language": "en_gb",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.48,
+      "text": "Hi, my name is Saif Al Meqbel,"
+    },
+    {
+      "start": 2.48,
+      "end": 4.635,
+      "text": "and I'm presenting FairShare to you today."
+    },
+    {
+      "start": 4.635,
+      "end": 6.11,
+      "text": "What if I told you"
+    },
+    {
+      "start": 6.11,
+      "end": 7.59,
+      "text": "that universities are graduating"
+    },
+    {
+      "start": 7.59,
+      "end": 9.35,
+      "text": "students with degrees but without"
+    },
+    {
+      "start": 9.35,
+      "end": 10.31,
+      "text": "a clear understanding of"
+    },
+    {
+      "start": 10.31,
+      "end": 11.87,
+      "text": "their real world skills?"
+    },
+    {
+      "start": 11.87,
+      "end": 14.27,
+      "text": "In most universities, group work"
+    },
+    {
+      "start": 14.27,
+      "end": 16.95,
+      "text": "accounts for about 40% of a student's grade."
+    },
+    {
+      "start": 16.95,
+      "end": 18.67,
+      "text": "But when one person does all the work"
+    },
+    {
+      "start": 18.67,
+      "end": 20.27,
+      "text": "and everyone gets the same grade,"
+    },
+    {
+      "start": 20.27,
+      "end": 21.55,
+      "text": "that's both a grading"
+    },
+    {
+      "start": 21.55,
+      "end": 23.31,
+      "text": "issue and a fairness issue."
+    },
+    {
+      "start": 23.31,
+      "end": 25.31,
+      "text": "FairShare fixes that."
+    },
+    {
+      "start": 25.31,
+      "end": 27.39,
+      "text": "My platform uses AI to track"
+    },
+    {
+      "start": 27.39,
+      "end": 28.63,
+      "text": "individual contributions"
+    },
+    {
+      "start": 28.63,
+      "end": 29.95,
+      "text": "in real time and gives"
+    },
+    {
+      "start": 29.95,
+      "end": 32.87,
+      "text": "lecturers an exportable analytics PDF report"
+    },
+    {
+      "start": 32.87,
+      "end": 34.39,
+      "text": "they can use to grade each"
+    },
+    {
+      "start": 34.39,
+      "end": 36.31,
+      "text": "student on what they actually did."
+    },
+    {
+      "start": 36.31,
+      "end": 38.03,
+      "text": "It gives students actionable"
+    },
+    {
+      "start": 38.03,
+      "end": 39.11,
+      "text": "feedback on what they've"
+    },
+    {
+      "start": 39.11,
+      "end": 40.27,
+      "text": "done so it can prepare them"
+    },
+    {
+      "start": 40.27,
+      "end": 42.195,
+      "text": "for life after university."
+    },
+    {
+      "start": 42.195,
+      "end": 45.04,
+      "text": "The website is running and functional at"
+    },
+    {
+      "start": 45.04,
+      "end": 48.48,
+      "text": "https://fairsharework.space"
+    },
+    {
+      "start": 48.48,
+      "end": 51.2,
+      "text": "and I'm raising £25,000"
+    },
+    {
+      "start": 51.2,
+      "end": 52.44,
+      "text": "to secure our"
+    },
+    {
+      "start": 52.44,
+      "end": 54.32,
+      "text": "first pilot with the university."
+    },
+    {
+      "start": 54.32,
+      "end": 56.6,
+      "text": "I lived this problem. Now I'm working"
+    },
+    {
+      "start": 56.6,
+      "end": 58.2,
+      "text": "towards helping the future generation"
+    },
+    {
+      "start": 58.2,
+      "end": 59.52,
+      "text": "to never experience it again."
+    },
+    {
+      "start": 59.52,
+      "end": 61.0,
+      "text": "Thank you."
+    }
+  ],
+  "video_url": "https://www.play.mdx.ac.uk/media/Saif%2BAl%2BMeqbel%2B-%2BFairShare%2B-60s%2BPitch.mov/1_93jsvf19/411068722",
+  "caption_type": "平台字幕，人工/自动未确认",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:45:15.465252+08:00",
+  "video_metadata": {
+    "title": "Saif Al Meqbel - FairShare -60s Pitch.mov",
+    "duration": 61,
+    "id": "1_93jsvf19"
+  }
+}

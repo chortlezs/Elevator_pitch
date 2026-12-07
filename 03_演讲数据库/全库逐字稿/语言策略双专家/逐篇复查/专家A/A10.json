@@ -1,0 +1,35 @@
+{
+  "id": "A10",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "high impact challenges like Chronic Low Back Pain",
+      "occurrence": 0,
+      "reason": "以慢性腰痛举例说明高影响挑战。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "digital Triggers to Remind Enhances to Motivate and Regulators to Sustain Progress",
+      "occurrence": 0,
+      "reason": "交叉复核采纳：以提醒/激励/维持说明三种机制名称，但Enhances疑为错识。",
+      "uncertain": true
+    }
+  ],
+  "notes": "we/our为研究团队；重复句为字幕重复，未标重述。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "A10：复读本篇与B独立结果后，参考B并复核全文后补定义候选：digital Triggers to Remind Enhances to Motivate and Regulato（不确定）。仍有1处依角色、字幕或分类边界待确认。",
+    "changes": [
+      "参考B并复核全文后补定义候选：digital Triggers to Remind Enhances to Motivate and Regulato（不确定）"
+    ]
+  }
+}

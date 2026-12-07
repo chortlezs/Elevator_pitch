@@ -1,0 +1,1510 @@
+{
+  "video_id": "V21",
+  "audio_sha256": "905b9e8118c1822c581f9b25f26429f5ea389cd1ca7f59027ec70ca29d3ea253",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.75,
+      "end": 1.31,
+      "word": " Every",
+      "probability": 0.92307
+    },
+    {
+      "start": 1.31,
+      "end": 1.59,
+      "word": " year,",
+      "probability": 0.99808
+    },
+    {
+      "start": 1.71,
+      "end": 1.87,
+      "word": " billions",
+      "probability": 0.99417
+    },
+    {
+      "start": 1.87,
+      "end": 2.19,
+      "word": " of",
+      "probability": 0.99771
+    },
+    {
+      "start": 2.19,
+      "end": 2.47,
+      "word": " dollars",
+      "probability": 0.99855
+    },
+    {
+      "start": 2.47,
+      "end": 2.65,
+      "word": " are",
+      "probability": 0.99681
+    },
+    {
+      "start": 2.65,
+      "end": 2.85,
+      "word": " spent",
+      "probability": 0.99848
+    },
+    {
+      "start": 2.85,
+      "end": 3.43,
+      "word": " purifying",
+      "probability": 0.99704
+    },
+    {
+      "start": 3.43,
+      "end": 3.77,
+      "word": " antibodies,",
+      "probability": 0.99013
+    },
+    {
+      "start": 4.49,
+      "end": 4.79,
+      "word": " essential",
+      "probability": 0.99465
+    },
+    {
+      "start": 4.79,
+      "end": 5.23,
+      "word": " tools",
+      "probability": 0.99786
+    },
+    {
+      "start": 5.23,
+      "end": 5.57,
+      "word": " in",
+      "probability": 0.84946
+    },
+    {
+      "start": 5.57,
+      "end": 5.73,
+      "word": " life",
+      "probability": 0.73576
+    },
+    {
+      "start": 5.73,
+      "end": 6.03,
+      "word": "-saving",
+      "probability": 0.92998
+    },
+    {
+      "start": 6.03,
+      "end": 6.41,
+      "word": " treatments",
+      "probability": 0.99528
+    },
+    {
+      "start": 6.41,
+      "end": 6.63,
+      "word": " and",
+      "probability": 0.91176
+    },
+    {
+      "start": 6.63,
+      "end": 7.27,
+      "word": " diagnostics,",
+      "probability": 0.99808
+    },
+    {
+      "start": 7.73,
+      "end": 7.91,
+      "word": " but",
+      "probability": 0.99104
+    },
+    {
+      "start": 7.91,
+      "end": 8.11,
+      "word": " traditional",
+      "probability": 0.99235
+    },
+    {
+      "start": 8.11,
+      "end": 8.61,
+      "word": " methods",
+      "probability": 0.99831
+    },
+    {
+      "start": 8.61,
+      "end": 8.85,
+      "word": " are",
+      "probability": 0.99864
+    },
+    {
+      "start": 8.85,
+      "end": 9.15,
+      "word": " expensive,",
+      "probability": 0.99821
+    },
+    {
+      "start": 9.73,
+      "end": 9.93,
+      "word": " wasteful,",
+      "probability": 0.9986
+    },
+    {
+      "start": 10.73,
+      "end": 10.77,
+      "word": " and",
+      "probability": 0.99709
+    },
+    {
+      "start": 10.77,
+      "end": 11.01,
+      "word": " often",
+      "probability": 0.97996
+    },
+    {
+      "start": 11.01,
+      "end": 11.21,
+      "word": " too",
+      "probability": 0.99178
+    },
+    {
+      "start": 11.21,
+      "end": 11.49,
+      "word": " harsh",
+      "probability": 0.99966
+    },
+    {
+      "start": 11.49,
+      "end": 11.71,
+      "word": " for",
+      "probability": 0.99657
+    },
+    {
+      "start": 11.71,
+      "end": 12.01,
+      "word": " fragile",
+      "probability": 0.99967
+    },
+    {
+      "start": 12.01,
+      "end": 12.51,
+      "word": " antibodies.",
+      "probability": 0.99252
+    },
+    {
+      "start": 13.35,
+      "end": 13.37,
+      "word": " We",
+      "probability": 0.98316
+    },
+    {
+      "start": 13.37,
+      "end": 13.59,
+      "word": " asked,",
+      "probability": 0.99297
+    },
+    {
+      "start": 14.27,
+      "end": 14.53,
+      "word": " what",
+      "probability": 0.42554
+    },
+    {
+      "start": 14.53,
+      "end": 14.65,
+      "word": " if",
+      "probability": 0.99846
+    },
+    {
+      "start": 14.65,
+      "end": 14.83,
+      "word": " there",
+      "probability": 0.87575
+    },
+    {
+      "start": 14.83,
+      "end": 14.97,
+      "word": " were",
+      "probability": 0.96844
+    },
+    {
+      "start": 14.97,
+      "end": 15.09,
+      "word": " a",
+      "probability": 0.98459
+    },
+    {
+      "start": 15.09,
+      "end": 15.39,
+      "word": " smarter,",
+      "probability": 0.99123
+    },
+    {
+      "start": 15.79,
+      "end": 16.17,
+      "word": " gentler,",
+      "probability": 0.9977
+    },
+    {
+      "start": 16.73,
+      "end": 16.79,
+      "word": " and",
+      "probability": 0.9974
+    },
+    {
+      "start": 16.79,
+      "end": 16.93,
+      "word": " more",
+      "probability": 0.99741
+    },
+    {
+      "start": 16.93,
+      "end": 17.23,
+      "word": " precise",
+      "probability": 0.98855
+    },
+    {
+      "start": 17.23,
+      "end": 17.61,
+      "word": " way?",
+      "probability": 0.99844
+    },
+    {
+      "start": 19.17,
+      "end": 19.43,
+      "word": " Meet",
+      "probability": 0.89314
+    },
+    {
+      "start": 19.43,
+      "end": 20.35,
+      "word": " OptoMaglock,",
+      "probability": 0.77202
+    },
+    {
+      "start": 20.75,
+      "end": 20.81,
+      "word": " a",
+      "probability": 0.99802
+    },
+    {
+      "start": 20.81,
+      "end": 21.05,
+      "word": " breakthrough",
+      "probability": 0.98847
+    },
+    {
+      "start": 21.05,
+      "end": 21.65,
+      "word": " purification",
+      "probability": 0.99503
+    },
+    {
+      "start": 21.65,
+      "end": 22.21,
+      "word": " platform",
+      "probability": 0.99922
+    },
+    {
+      "start": 22.21,
+      "end": 22.55,
+      "word": " that",
+      "probability": 0.99539
+    },
+    {
+      "start": 22.55,
+      "end": 22.77,
+      "word": " uses",
+      "probability": 0.99823
+    },
+    {
+      "start": 22.77,
+      "end": 23.13,
+      "word": " light",
+      "probability": 0.98681
+    },
+    {
+      "start": 23.13,
+      "end": 23.39,
+      "word": " and",
+      "probability": 0.99764
+    },
+    {
+      "start": 23.39,
+      "end": 24.01,
+      "word": " magnetism",
+      "probability": 0.9967
+    },
+    {
+      "start": 24.01,
+      "end": 24.19,
+      "word": " to",
+      "probability": 0.99408
+    },
+    {
+      "start": 24.19,
+      "end": 24.53,
+      "word": " isolate",
+      "probability": 0.99828
+    },
+    {
+      "start": 24.53,
+      "end": 24.99,
+      "word": " antibodies",
+      "probability": 0.99852
+    },
+    {
+      "start": 24.99,
+      "end": 25.47,
+      "word": " with",
+      "probability": 0.99364
+    },
+    {
+      "start": 25.47,
+      "end": 25.77,
+      "word": " unmatched",
+      "probability": 0.99866
+    },
+    {
+      "start": 25.77,
+      "end": 26.27,
+      "word": " precision",
+      "probability": 0.99895
+    },
+    {
+      "start": 26.27,
+      "end": 26.63,
+      "word": " and",
+      "probability": 0.98443
+    },
+    {
+      "start": 26.63,
+      "end": 26.83,
+      "word": " purity.",
+      "probability": 0.99941
+    },
+    {
+      "start": 28.25,
+      "end": 28.85,
+      "word": " Here's",
+      "probability": 0.98937
+    },
+    {
+      "start": 28.85,
+      "end": 28.95,
+      "word": " how",
+      "probability": 0.99952
+    },
+    {
+      "start": 28.95,
+      "end": 29.05,
+      "word": " it",
+      "probability": 0.9992
+    },
+    {
+      "start": 29.05,
+      "end": 29.25,
+      "word": " works.",
+      "probability": 0.99934
+    },
+    {
+      "start": 29.25,
+      "end": 30.03,
+      "word": " At",
+      "probability": 0.56808
+    },
+    {
+      "start": 30.03,
+      "end": 30.15,
+      "word": " the",
+      "probability": 0.99692
+    },
+    {
+      "start": 30.15,
+      "end": 30.37,
+      "word": " core",
+      "probability": 0.99431
+    },
+    {
+      "start": 30.37,
+      "end": 30.57,
+      "word": " is",
+      "probability": 0.97907
+    },
+    {
+      "start": 30.57,
+      "end": 30.63,
+      "word": " a",
+      "probability": 0.98165
+    },
+    {
+      "start": 30.63,
+      "end": 30.85,
+      "word": " light",
+      "probability": 0.9949
+    },
+    {
+      "start": 30.85,
+      "end": 31.27,
+      "word": " switchable",
+      "probability": 0.9234
+    },
+    {
+      "start": 31.27,
+      "end": 31.65,
+      "word": " molecule",
+      "probability": 0.9979
+    },
+    {
+      "start": 31.65,
+      "end": 32.11,
+      "word": " called",
+      "probability": 0.97853
+    },
+    {
+      "start": 32.11,
+      "end": 32.21,
+      "word": " an",
+      "probability": 0.99172
+    },
+    {
+      "start": 32.21,
+      "end": 32.83,
+      "word": " optobody,",
+      "probability": 0.90612
+    },
+    {
+      "start": 33.17,
+      "end": 33.51,
+      "word": " which",
+      "probability": 0.98602
+    },
+    {
+      "start": 33.51,
+      "end": 33.75,
+      "word": " binds",
+      "probability": 0.99935
+    },
+    {
+      "start": 33.75,
+      "end": 34.07,
+      "word": " to",
+      "probability": 0.99738
+    },
+    {
+      "start": 34.07,
+      "end": 34.15,
+      "word": " a",
+      "probability": 0.99464
+    },
+    {
+      "start": 34.15,
+      "end": 34.45,
+      "word": " target",
+      "probability": 0.99454
+    },
+    {
+      "start": 34.45,
+      "end": 34.83,
+      "word": " antibody,",
+      "probability": 0.98428
+    },
+    {
+      "start": 35.39,
+      "end": 35.57,
+      "word": " only",
+      "probability": 0.99696
+    },
+    {
+      "start": 35.57,
+      "end": 35.73,
+      "word": " when",
+      "probability": 0.99595
+    },
+    {
+      "start": 35.73,
+      "end": 35.97,
+      "word": " triggered",
+      "probability": 0.99917
+    },
+    {
+      "start": 35.97,
+      "end": 36.25,
+      "word": " by",
+      "probability": 0.99906
+    },
+    {
+      "start": 36.25,
+      "end": 36.45,
+      "word": " light.",
+      "probability": 0.99133
+    },
+    {
+      "start": 37.13,
+      "end": 37.21,
+      "word": " It's",
+      "probability": 0.95761
+    },
+    {
+      "start": 37.21,
+      "end": 37.47,
+      "word": " attached",
+      "probability": 0.9976
+    },
+    {
+      "start": 37.47,
+      "end": 37.71,
+      "word": " to",
+      "probability": 0.99726
+    },
+    {
+      "start": 37.71,
+      "end": 37.79,
+      "word": " a",
+      "probability": 0.99747
+    },
+    {
+      "start": 37.79,
+      "end": 38.07,
+      "word": " magnetic",
+      "probability": 0.99637
+    },
+    {
+      "start": 38.07,
+      "end": 38.45,
+      "word": " particle,",
+      "probability": 0.99911
+    },
+    {
+      "start": 38.45,
+      "end": 39.21,
+      "word": " forming",
+      "probability": 0.99931
+    },
+    {
+      "start": 39.21,
+      "end": 39.41,
+      "word": " what",
+      "probability": 0.99734
+    },
+    {
+      "start": 39.41,
+      "end": 39.57,
+      "word": " we",
+      "probability": 0.99953
+    },
+    {
+      "start": 39.57,
+      "end": 39.83,
+      "word": " call",
+      "probability": 0.99714
+    },
+    {
+      "start": 39.83,
+      "end": 39.97,
+      "word": " an",
+      "probability": 0.9943
+    },
+    {
+      "start": 39.97,
+      "end": 40.59,
+      "word": " optomag",
+      "probability": 0.882
+    },
+    {
+      "start": 40.59,
+      "end": 40.89,
+      "word": " body.",
+      "probability": 0.85033
+    },
+    {
+      "start": 41.45,
+      "end": 41.67,
+      "word": " Combined",
+      "probability": 0.99323
+    },
+    {
+      "start": 41.67,
+      "end": 42.05,
+      "word": " with",
+      "probability": 0.99956
+    },
+    {
+      "start": 42.05,
+      "end": 42.15,
+      "word": " the",
+      "probability": 0.74415
+    },
+    {
+      "start": 42.15,
+      "end": 42.49,
+      "word": " magnetic",
+      "probability": 0.99776
+    },
+    {
+      "start": 42.49,
+      "end": 42.91,
+      "word": " support,",
+      "probability": 0.99711
+    },
+    {
+      "start": 43.39,
+      "end": 43.53,
+      "word": " the",
+      "probability": 0.98534
+    },
+    {
+      "start": 43.53,
+      "end": 43.87,
+      "word": " maglock.",
+      "probability": 0.46018
+    },
+    {
+      "start": 44.11,
+      "end": 44.25,
+      "word": " We",
+      "probability": 0.97167
+    },
+    {
+      "start": 44.25,
+      "end": 44.35,
+      "word": " can",
+      "probability": 0.93912
+    },
+    {
+      "start": 44.35,
+      "end": 44.65,
+      "word": " bind,",
+      "probability": 0.97669
+    },
+    {
+      "start": 44.87,
+      "end": 45.13,
+      "word": " isolate,",
+      "probability": 0.99715
+    },
+    {
+      "start": 45.43,
+      "end": 45.49,
+      "word": " and",
+      "probability": 0.99866
+    },
+    {
+      "start": 45.49,
+      "end": 45.73,
+      "word": " release",
+      "probability": 0.99849
+    },
+    {
+      "start": 45.73,
+      "end": 46.11,
+      "word": " antibodies",
+      "probability": 0.99409
+    },
+    {
+      "start": 46.11,
+      "end": 46.53,
+      "word": " on",
+      "probability": 0.99272
+    },
+    {
+      "start": 46.53,
+      "end": 46.79,
+      "word": " demand.",
+      "probability": 0.94534
+    },
+    {
+      "start": 48.15,
+      "end": 48.75,
+      "word": " Whether",
+      "probability": 0.97131
+    },
+    {
+      "start": 48.75,
+      "end": 48.95,
+      "word": " you're",
+      "probability": 0.95949
+    },
+    {
+      "start": 48.95,
+      "end": 49.41,
+      "word": " purifying",
+      "probability": 0.9978
+    },
+    {
+      "start": 49.41,
+      "end": 49.89,
+      "word": " therapeutic",
+      "probability": 0.98964
+    },
+    {
+      "start": 49.89,
+      "end": 50.35,
+      "word": " antibodies,",
+      "probability": 0.9977
+    },
+    {
+      "start": 50.75,
+      "end": 50.97,
+      "word": " working",
+      "probability": 0.99799
+    },
+    {
+      "start": 50.97,
+      "end": 51.15,
+      "word": " with",
+      "probability": 0.99922
+    },
+    {
+      "start": 51.15,
+      "end": 51.41,
+      "word": " fragile",
+      "probability": 0.99702
+    },
+    {
+      "start": 51.41,
+      "end": 51.87,
+      "word": " mabs",
+      "probability": 0.75451
+    },
+    {
+      "start": 51.87,
+      "end": 52.17,
+      "word": " or",
+      "probability": 0.68562
+    },
+    {
+      "start": 52.17,
+      "end": 52.47,
+      "word": " developing",
+      "probability": 0.99864
+    },
+    {
+      "start": 52.47,
+      "end": 53.01,
+      "word": " sensitive",
+      "probability": 0.99546
+    },
+    {
+      "start": 53.01,
+      "end": 53.31,
+      "word": " diagnostics,",
+      "probability": 0.99815
+    },
+    {
+      "start": 53.31,
+      "end": 53.87,
+      "word": " diagnostics,",
+      "probability": 0.56977
+    },
+    {
+      "start": 54.23,
+      "end": 55.09,
+      "word": " Optomaglock",
+      "probability": 0.69401
+    },
+    {
+      "start": 55.09,
+      "end": 55.37,
+      "word": " helps",
+      "probability": 0.98957
+    },
+    {
+      "start": 55.37,
+      "end": 55.61,
+      "word": " you",
+      "probability": 0.9893
+    },
+    {
+      "start": 55.61,
+      "end": 55.75,
+      "word": " get",
+      "probability": 0.99531
+    },
+    {
+      "start": 55.75,
+      "end": 55.97,
+      "word": " there",
+      "probability": 0.90582
+    },
+    {
+      "start": 55.97,
+      "end": 56.23,
+      "word": " faster,",
+      "probability": 0.99531
+    },
+    {
+      "start": 56.63,
+      "end": 56.93,
+      "word": " cleaner,",
+      "probability": 0.99493
+    },
+    {
+      "start": 57.39,
+      "end": 57.47,
+      "word": " and",
+      "probability": 0.98651
+    },
+    {
+      "start": 57.47,
+      "end": 57.57,
+      "word": " without",
+      "probability": 0.99751
+    },
+    {
+      "start": 57.57,
+      "end": 58.05,
+      "word": " damaging",
+      "probability": 0.99861
+    },
+    {
+      "start": 58.05,
+      "end": 58.29,
+      "word": " your",
+      "probability": 0.99368
+    },
+    {
+      "start": 58.29,
+      "end": 58.61,
+      "word": " product.",
+      "probability": 0.99466
+    },
+    {
+      "start": 60.05,
+      "end": 60.51,
+      "word": " This",
+      "probability": 0.97979
+    },
+    {
+      "start": 60.51,
+      "end": 60.91,
+      "word": " system",
+      "probability": 0.99272
+    },
+    {
+      "start": 60.91,
+      "end": 61.23,
+      "word": " eliminates",
+      "probability": 0.99452
+    },
+    {
+      "start": 61.23,
+      "end": 61.55,
+      "word": " harsh",
+      "probability": 0.98931
+    },
+    {
+      "start": 61.55,
+      "end": 61.91,
+      "word": " chemicals,",
+      "probability": 0.9977
+    },
+    {
+      "start": 62.59,
+      "end": 62.71,
+      "word": " is",
+      "probability": 0.99521
+    },
+    {
+      "start": 62.71,
+      "end": 63.05,
+      "word": " engineered",
+      "probability": 0.99908
+    },
+    {
+      "start": 63.05,
+      "end": 63.37,
+      "word": " for",
+      "probability": 0.99823
+    },
+    {
+      "start": 63.37,
+      "end": 63.59,
+      "word": " optimal",
+      "probability": 0.99395
+    },
+    {
+      "start": 63.59,
+      "end": 64.07,
+      "word": " yield",
+      "probability": 0.99261
+    },
+    {
+      "start": 64.07,
+      "end": 64.31,
+      "word": " and",
+      "probability": 0.94159
+    },
+    {
+      "start": 64.31,
+      "end": 64.53,
+      "word": " purity,",
+      "probability": 0.99864
+    },
+    {
+      "start": 65.15,
+      "end": 65.23,
+      "word": " and",
+      "probability": 0.99635
+    },
+    {
+      "start": 65.23,
+      "end": 65.33,
+      "word": " is",
+      "probability": 0.99703
+    },
+    {
+      "start": 65.33,
+      "end": 65.59,
+      "word": " fully",
+      "probability": 0.99573
+    },
+    {
+      "start": 65.59,
+      "end": 66.05,
+      "word": " reusable,",
+      "probability": 0.98911
+    },
+    {
+      "start": 66.85,
+      "end": 67.21,
+      "word": " lowering",
+      "probability": 0.99539
+    },
+    {
+      "start": 67.21,
+      "end": 67.51,
+      "word": " operational",
+      "probability": 0.99337
+    },
+    {
+      "start": 67.51,
+      "end": 68.27,
+      "word": " expenses,",
+      "probability": 0.99797
+    },
+    {
+      "start": 68.87,
+      "end": 68.97,
+      "word": " and",
+      "probability": 0.99856
+    },
+    {
+      "start": 68.97,
+      "end": 69.23,
+      "word": " ensuring",
+      "probability": 0.98926
+    },
+    {
+      "start": 69.23,
+      "end": 69.51,
+      "word": " the",
+      "probability": 0.99802
+    },
+    {
+      "start": 69.51,
+      "end": 69.95,
+      "word": " integrity",
+      "probability": 0.99944
+    },
+    {
+      "start": 69.95,
+      "end": 70.17,
+      "word": " of",
+      "probability": 0.99754
+    },
+    {
+      "start": 70.17,
+      "end": 70.35,
+      "word": " even",
+      "probability": 0.99193
+    },
+    {
+      "start": 70.35,
+      "end": 70.49,
+      "word": " the",
+      "probability": 0.99787
+    },
+    {
+      "start": 70.49,
+      "end": 70.65,
+      "word": " most",
+      "probability": 0.99926
+    },
+    {
+      "start": 70.65,
+      "end": 71.05,
+      "word": " delicate",
+      "probability": 0.9986
+    },
+    {
+      "start": 71.05,
+      "end": 71.45,
+      "word": " antibodies.",
+      "probability": 0.99703
+    },
+    {
+      "start": 72.53,
+      "end": 72.65,
+      "word": " And",
+      "probability": 0.9759
+    },
+    {
+      "start": 72.65,
+      "end": 72.79,
+      "word": " by",
+      "probability": 0.96996
+    },
+    {
+      "start": 72.79,
+      "end": 73.15,
+      "word": " protecting",
+      "probability": 0.99778
+    },
+    {
+      "start": 73.15,
+      "end": 73.43,
+      "word": " the",
+      "probability": 0.99871
+    },
+    {
+      "start": 73.43,
+      "end": 73.81,
+      "word": " molecules",
+      "probability": 0.99791
+    },
+    {
+      "start": 73.81,
+      "end": 74.19,
+      "word": " at",
+      "probability": 0.99584
+    },
+    {
+      "start": 74.19,
+      "end": 74.29,
+      "word": " the",
+      "probability": 0.99907
+    },
+    {
+      "start": 74.29,
+      "end": 74.53,
+      "word": " heart",
+      "probability": 0.99889
+    },
+    {
+      "start": 74.53,
+      "end": 74.65,
+      "word": " of",
+      "probability": 0.99937
+    },
+    {
+      "start": 74.65,
+      "end": 74.83,
+      "word": " modern",
+      "probability": 0.97152
+    },
+    {
+      "start": 74.83,
+      "end": 75.31,
+      "word": " medicine,",
+      "probability": 0.99868
+    },
+    {
+      "start": 75.79,
+      "end": 76.05,
+      "word": " we're",
+      "probability": 0.9638
+    },
+    {
+      "start": 76.05,
+      "end": 76.21,
+      "word": " helping",
+      "probability": 0.99828
+    },
+    {
+      "start": 76.21,
+      "end": 76.49,
+      "word": " our",
+      "probability": 0.99898
+    },
+    {
+      "start": 76.49,
+      "end": 76.87,
+      "word": " partners",
+      "probability": 0.99525
+    },
+    {
+      "start": 76.87,
+      "end": 77.31,
+      "word": " deliver",
+      "probability": 0.99446
+    },
+    {
+      "start": 77.31,
+      "end": 77.75,
+      "word": " life",
+      "probability": 0.9214
+    },
+    {
+      "start": 77.75,
+      "end": 78.19,
+      "word": "-saving",
+      "probability": 0.90806
+    },
+    {
+      "start": 78.19,
+      "end": 78.61,
+      "word": " treatments",
+      "probability": 0.99765
+    },
+    {
+      "start": 78.61,
+      "end": 78.95,
+      "word": " to",
+      "probability": 0.99881
+    },
+    {
+      "start": 78.95,
+      "end": 79.25,
+      "word": " patients",
+      "probability": 0.99884
+    },
+    {
+      "start": 79.25,
+      "end": 79.61,
+      "word": " who",
+      "probability": 0.99569
+    },
+    {
+      "start": 79.61,
+      "end": 79.81,
+      "word": " need",
+      "probability": 0.99908
+    },
+    {
+      "start": 79.81,
+      "end": 80.03,
+      "word": " them",
+      "probability": 0.85289
+    },
+    {
+      "start": 80.03,
+      "end": 80.33,
+      "word": " most.",
+      "probability": 0.9967
+    },
+    {
+      "start": 81.49,
+      "end": 82.21,
+      "word": " At",
+      "probability": 0.89345
+    },
+    {
+      "start": 82.21,
+      "end": 82.59,
+      "word": " Lightlock",
+      "probability": 0.48176
+    },
+    {
+      "start": 82.59,
+      "end": 82.81,
+      "word": " Bio",
+      "probability": 0.85834
+    },
+    {
+      "start": 82.81,
+      "end": 83.35,
+      "word": " we're",
+      "probability": 0.70423
+    },
+    {
+      "start": 83.35,
+      "end": 83.59,
+      "word": " building",
+      "probability": 0.9989
+    },
+    {
+      "start": 83.59,
+      "end": 83.79,
+      "word": " the",
+      "probability": 0.99686
+    },
+    {
+      "start": 83.79,
+      "end": 83.97,
+      "word": " new",
+      "probability": 0.98415
+    },
+    {
+      "start": 83.97,
+      "end": 84.41,
+      "word": " standard",
+      "probability": 0.97845
+    },
+    {
+      "start": 84.41,
+      "end": 84.61,
+      "word": " in",
+      "probability": 0.95125
+    },
+    {
+      "start": 84.61,
+      "end": 85.01,
+      "word": " antibody",
+      "probability": 0.93832
+    },
+    {
+      "start": 85.01,
+      "end": 85.73,
+      "word": " purification",
+      "probability": 0.99858
+    },
+    {
+      "start": 85.73,
+      "end": 86.23,
+      "word": " to",
+      "probability": 0.98948
+    },
+    {
+      "start": 86.23,
+      "end": 86.51,
+      "word": " power",
+      "probability": 0.998
+    },
+    {
+      "start": 86.51,
+      "end": 86.77,
+      "word": " the",
+      "probability": 0.99927
+    },
+    {
+      "start": 86.77,
+      "end": 86.99,
+      "word": " next",
+      "probability": 0.9962
+    },
+    {
+      "start": 86.99,
+      "end": 87.43,
+      "word": " generation",
+      "probability": 0.98465
+    },
+    {
+      "start": 87.43,
+      "end": 87.79,
+      "word": " of",
+      "probability": 0.99929
+    },
+    {
+      "start": 87.79,
+      "end": 88.65,
+      "word": " biotherapeutics",
+      "probability": 0.90024
+    },
+    {
+      "start": 88.65,
+      "end": 88.87,
+      "word": " and",
+      "probability": 0.99711
+    },
+    {
+      "start": 88.87,
+      "end": 89.47,
+      "word": " diagnostics.",
+      "probability": 0.99549
+    },
+    {
+      "start": 90.27,
+      "end": 90.43,
+      "word": " Together",
+      "probability": 0.99447
+    },
+    {
+      "start": 90.43,
+      "end": 91.13,
+      "word": " we're",
+      "probability": 0.73223
+    },
+    {
+      "start": 91.13,
+      "end": 91.75,
+      "word": " redefining",
+      "probability": 0.98903
+    },
+    {
+      "start": 91.75,
+      "end": 91.99,
+      "word": " the",
+      "probability": 0.99918
+    },
+    {
+      "start": 91.99,
+      "end": 92.33,
+      "word": " future",
+      "probability": 0.99691
+    },
+    {
+      "start": 92.33,
+      "end": 92.63,
+      "word": " of",
+      "probability": 0.9993
+    },
+    {
+      "start": 92.63,
+      "end": 92.89,
+      "word": " antibody",
+      "probability": 0.99396
+    },
+    {
+      "start": 92.89,
+      "end": 93.77,
+      "word": " purification.",
+      "probability": 0.99958
+    },
+    {
+      "start": 94.59,
+      "end": 94.67,
+      "word": " One",
+      "probability": 0.95461
+    },
+    {
+      "start": 94.67,
+      "end": 95.03,
+      "word": " light",
+      "probability": 0.99082
+    },
+    {
+      "start": 95.03,
+      "end": 95.43,
+      "word": " triggered",
+      "probability": 0.93632
+    },
+    {
+      "start": 95.43,
+      "end": 95.75,
+      "word": " break",
+      "probability": 0.03801
+    },
+    {
+      "start": 95.75,
+      "end": 96.01,
+      "word": " through",
+      "probability": 0.67945
+    },
+    {
+      "start": 96.01,
+      "end": 96.25,
+      "word": " at",
+      "probability": 0.9971
+    },
+    {
+      "start": 96.25,
+      "end": 96.31,
+      "word": " a",
+      "probability": 0.99686
+    },
+    {
+      "start": 96.31,
+      "end": 96.67,
+      "word": " time.",
+      "probability": 0.99962
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.75,
+      "end": 7.27,
+      "text": " Every year, billions of dollars are spent purifying antibodies, essential tools in life-saving treatments and diagnostics,"
+    },
+    {
+      "start": 7.73,
+      "end": 12.51,
+      "text": " but traditional methods are expensive, wasteful, and often too harsh for fragile antibodies."
+    },
+    {
+      "start": 13.35,
+      "end": 17.61,
+      "text": " We asked, what if there were a smarter, gentler, and more precise way?"
+    },
+    {
+      "start": 19.17,
+      "end": 26.83,
+      "text": " Meet OptoMaglock, a breakthrough purification platform that uses light and magnetism to isolate antibodies with unmatched precision and purity."
+    },
+    {
+      "start": 28.25,
+      "end": 29.25,
+      "text": " Here's how it works."
+    },
+    {
+      "start": 29.25,
+      "end": 36.45,
+      "text": " At the core is a light switchable molecule called an optobody, which binds to a target antibody, only when triggered by light."
+    },
+    {
+      "start": 37.13,
+      "end": 43.87,
+      "text": " It's attached to a magnetic particle, forming what we call an optomag body. Combined with the magnetic support, the maglock."
+    },
+    {
+      "start": 44.11,
+      "end": 46.79,
+      "text": " We can bind, isolate, and release antibodies on demand."
+    },
+    {
+      "start": 48.15,
+      "end": 53.31,
+      "text": " Whether you're purifying therapeutic antibodies, working with fragile mabs or developing sensitive diagnostics,"
+    },
+    {
+      "start": 53.31,
+      "end": 58.29,
+      "text": " diagnostics, Optomaglock helps you get there faster, cleaner, and without damaging your"
+    },
+    {
+      "start": 58.29,
+      "end": 58.61,
+      "text": " product."
+    },
+    {
+      "start": 60.05,
+      "end": 64.53,
+      "text": " This system eliminates harsh chemicals, is engineered for optimal yield and purity,"
+    },
+    {
+      "start": 65.15,
+      "end": 70.35,
+      "text": " and is fully reusable, lowering operational expenses, and ensuring the integrity of even"
+    },
+    {
+      "start": 70.35,
+      "end": 71.45,
+      "text": " the most delicate antibodies."
+    },
+    {
+      "start": 72.53,
+      "end": 76.87,
+      "text": " And by protecting the molecules at the heart of modern medicine, we're helping our partners"
+    },
+    {
+      "start": 76.87,
+      "end": 80.33,
+      "text": " deliver life-saving treatments to patients who need them most."
+    },
+    {
+      "start": 81.49,
+      "end": 86.23,
+      "text": " At Lightlock Bio we're building the new standard in antibody purification to"
+    },
+    {
+      "start": 86.23,
+      "end": 90.43,
+      "text": " power the next generation of biotherapeutics and diagnostics. Together"
+    },
+    {
+      "start": 90.43,
+      "end": 95.75,
+      "text": " we're redefining the future of antibody purification. One light triggered break"
+    },
+    {
+      "start": 95.75,
+      "end": 96.67,
+      "text": " through at a time."
+    }
+  ],
+  "created_at": "2026-12-07T13:29:17.589984+08:00"
+}

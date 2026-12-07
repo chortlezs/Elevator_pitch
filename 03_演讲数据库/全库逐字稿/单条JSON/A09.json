@@ -1,0 +1,164 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=lNI7wK-8848",
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.439,
+      "end": 7.12,
+      "text": "Hello, my name is Sicily Burgess. I'm a"
+    },
+    {
+      "start": 5.44,
+      "end": 9.28,
+      "text": "graduate student here at Utah Tech"
+    },
+    {
+      "start": 7.12,
+      "end": 10.639,
+      "text": "University. I'm in my final semester of"
+    },
+    {
+      "start": 9.28,
+      "end": 12.8,
+      "text": "the technical writing and digital"
+    },
+    {
+      "start": 10.639,
+      "end": 15.599,
+      "text": "rhetoric program. My research involves"
+    },
+    {
+      "start": 12.8,
+      "end": 17.52,
+      "text": "QR codes. QR technology has rapidly"
+    },
+    {
+      "start": 15.599,
+      "end": 19.76,
+      "text": "become a popular design element in all"
+    },
+    {
+      "start": 17.52,
+      "end": 21.68,
+      "text": "kinds of deliverables like flyers,"
+    },
+    {
+      "start": 19.76,
+      "end": 24.08,
+      "text": "signs, commercials, and more. My focus"
+    },
+    {
+      "start": 21.68,
+      "end": 26.16,
+      "text": "is on storefronts. My research study"
+    },
+    {
+      "start": 24.08,
+      "end": 28.08,
+      "text": "used a document analysis approach to"
+    },
+    {
+      "start": 26.16,
+      "end": 30.24,
+      "text": "examine QR code deliverables in the"
+    },
+    {
+      "start": 28.08,
+      "end": 32.96,
+      "text": "context of visual rhetoric, digital"
+    },
+    {
+      "start": 30.24,
+      "end": 34.559,
+      "text": "rhetoric, and usability. 30 storefronts"
+    },
+    {
+      "start": 32.96,
+      "end": 36.64,
+      "text": "were selected from the following three"
+    },
+    {
+      "start": 34.559,
+      "end": 38.64,
+      "text": "sites. The district at Green Valley"
+    },
+    {
+      "start": 36.64,
+      "end": 41.2,
+      "text": "Ranch in Henderson, Nevada. The Anaheim"
+    },
+    {
+      "start": 38.64,
+      "end": 43.6,
+      "text": "Garden Walk in Anaheim, California, and"
+    },
+    {
+      "start": 41.2,
+      "end": 45.76,
+      "text": "of course, the shops at Zion here in St."
+    },
+    {
+      "start": 43.6,
+      "end": 47.44,
+      "text": "George, Utah. Overall, signs are the"
+    },
+    {
+      "start": 45.76,
+      "end": 49.52,
+      "text": "most popular deliverable, followed by"
+    },
+    {
+      "start": 47.44,
+      "end": 51.68,
+      "text": "decals and flyers, and most captions"
+    },
+    {
+      "start": 49.52,
+      "end": 53.12,
+      "text": "were imperative. Research like mine is"
+    },
+    {
+      "start": 51.68,
+      "end": 54.8,
+      "text": "important for technical writers and"
+    },
+    {
+      "start": 53.12,
+      "end": 57.039,
+      "text": "business marketers. By making our"
+    },
+    {
+      "start": 54.8,
+      "end": 58.48,
+      "text": "deliverables that use QR codes more user"
+    },
+    {
+      "start": 57.039,
+      "end": 60.399,
+      "text": "centered, our designs will be more"
+    },
+    {
+      "start": 58.48,
+      "end": 63.6,
+      "text": "effective for users and customers. Thank"
+    },
+    {
+      "start": 60.399,
+      "end": 63.6,
+      "text": "you for considering my research."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=lNI7wK-8848",
+  "caption_type": "自动字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:05.042027+08:00",
+  "source_page": "https://www.youtube.com/watch?v=lNI7wK-8848",
+  "video_metadata": {
+    "title": "Cisalee Burgess",
+    "author": "Utah Tech University Research Office",
+    "lengthSeconds": "62",
+    "videoId": "lNI7wK-8848"
+  }
+}

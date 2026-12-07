@@ -1,0 +1,71 @@
+{
+  "id": "A31",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "AI is becoming more common in daily life from chat boxes to Virtual assistance and now even in VR environments",
+      "occurrence": 0,
+      "reason": "以聊天工具、虚拟助手、VR例证AI日常应用。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "Social presence the feeling of being together",
+      "occurrence": 0,
+      "reason": "解释社会临场感。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "user experiences such as agent likeability",
+      "occurrence": 0,
+      "reason": "用智能体喜好度举例说明用户体验。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "agent likeability so how much they like the agent",
+      "occurrence": 0,
+      "reason": "通俗释义智能体喜好度。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "media enjoyment AK their enjoyment of just using VR",
+      "occurrence": 0,
+      "reason": "换措辞说明媒介愉悦度，AK疑为aka。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "alone or the control condition",
+      "occurrence": 0,
+      "reason": "是实验组命名对照还是概念定义有边界，保留待确认。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "areas like education and Healthcare",
+      "occurrence": 0,
+      "reason": "以教育医疗说明应用领域。",
+      "uncertain": false
+    }
+  ],
+  "notes": "could AI...前有团队wondered，作为研究问题内容不计参与提问。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "保留候选并标不确定：是实验组命名对照还是概念定义有边界，保留待确认。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

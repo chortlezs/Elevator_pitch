@@ -1,0 +1,828 @@
+{
+  "video_id": "A10",
+  "audio_sha256": "2f9633f19442cb046a3966d719a9dd732ee80cebf2291c68b7b619f2a024049a",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 14.35,
+      "end": 14.97,
+      "word": " Rebuilding",
+      "probability": 0.92767
+    },
+    {
+      "start": 14.97,
+      "end": 15.25,
+      "word": " habits,",
+      "probability": 0.88837
+    },
+    {
+      "start": 15.77,
+      "end": 16.11,
+      "word": " relieving",
+      "probability": 0.99821
+    },
+    {
+      "start": 16.11,
+      "end": 16.31,
+      "word": " pain,",
+      "probability": 0.99876
+    },
+    {
+      "start": 16.63,
+      "end": 17.01,
+      "word": " every",
+      "probability": 0.41424
+    },
+    {
+      "start": 17.01,
+      "end": 17.29,
+      "word": " day",
+      "probability": 0.99749
+    },
+    {
+      "start": 17.29,
+      "end": 17.51,
+      "word": " millions",
+      "probability": 0.98068
+    },
+    {
+      "start": 17.51,
+      "end": 17.97,
+      "word": " live",
+      "probability": 0.99423
+    },
+    {
+      "start": 17.97,
+      "end": 18.13,
+      "word": " with",
+      "probability": 0.99742
+    },
+    {
+      "start": 18.13,
+      "end": 18.31,
+      "word": " chronic",
+      "probability": 0.99692
+    },
+    {
+      "start": 18.31,
+      "end": 18.65,
+      "word": " low",
+      "probability": 0.95077
+    },
+    {
+      "start": 18.65,
+      "end": 18.85,
+      "word": " back",
+      "probability": 0.89688
+    },
+    {
+      "start": 18.85,
+      "end": 19.13,
+      "word": " pain.",
+      "probability": 0.99862
+    },
+    {
+      "start": 19.51,
+      "end": 19.83,
+      "word": " Not",
+      "probability": 0.99086
+    },
+    {
+      "start": 19.83,
+      "end": 20.09,
+      "word": " because",
+      "probability": 0.99767
+    },
+    {
+      "start": 20.09,
+      "end": 20.27,
+      "word": " they",
+      "probability": 0.99818
+    },
+    {
+      "start": 20.27,
+      "end": 20.49,
+      "word": " don't",
+      "probability": 0.99386
+    },
+    {
+      "start": 20.49,
+      "end": 20.63,
+      "word": " want",
+      "probability": 0.99684
+    },
+    {
+      "start": 20.63,
+      "end": 20.77,
+      "word": " to",
+      "probability": 0.99858
+    },
+    {
+      "start": 20.77,
+      "end": 20.97,
+      "word": " move,",
+      "probability": 0.99853
+    },
+    {
+      "start": 21.25,
+      "end": 21.29,
+      "word": " but",
+      "probability": 0.99769
+    },
+    {
+      "start": 21.29,
+      "end": 21.53,
+      "word": " because",
+      "probability": 0.99871
+    },
+    {
+      "start": 21.53,
+      "end": 21.85,
+      "word": " pain",
+      "probability": 0.99682
+    },
+    {
+      "start": 21.85,
+      "end": 22.27,
+      "word": " reshapes",
+      "probability": 0.99493
+    },
+    {
+      "start": 22.27,
+      "end": 22.47,
+      "word": " their",
+      "probability": 0.9981
+    },
+    {
+      "start": 22.47,
+      "end": 22.77,
+      "word": " habits.",
+      "probability": 0.99889
+    },
+    {
+      "start": 23.81,
+      "end": 23.91,
+      "word": " Our",
+      "probability": 0.99625
+    },
+    {
+      "start": 23.91,
+      "end": 24.21,
+      "word": " research",
+      "probability": 0.99589
+    },
+    {
+      "start": 24.21,
+      "end": 24.43,
+      "word": " at",
+      "probability": 0.99469
+    },
+    {
+      "start": 24.43,
+      "end": 24.51,
+      "word": " the",
+      "probability": 0.96677
+    },
+    {
+      "start": 24.51,
+      "end": 24.91,
+      "word": " University",
+      "probability": 0.99142
+    },
+    {
+      "start": 24.91,
+      "end": 25.19,
+      "word": " of",
+      "probability": 0.99813
+    },
+    {
+      "start": 25.19,
+      "end": 25.43,
+      "word": " Ottawa",
+      "probability": 0.99973
+    },
+    {
+      "start": 25.43,
+      "end": 25.79,
+      "word": " is",
+      "probability": 0.99005
+    },
+    {
+      "start": 25.79,
+      "end": 26.09,
+      "word": " creating",
+      "probability": 0.99884
+    },
+    {
+      "start": 26.09,
+      "end": 26.49,
+      "word": " intelligent",
+      "probability": 0.99036
+    },
+    {
+      "start": 26.49,
+      "end": 27.39,
+      "word": " technologies",
+      "probability": 0.99633
+    },
+    {
+      "start": 27.39,
+      "end": 27.69,
+      "word": " that",
+      "probability": 0.99628
+    },
+    {
+      "start": 27.69,
+      "end": 27.95,
+      "word": " rebuild",
+      "probability": 0.99286
+    },
+    {
+      "start": 27.95,
+      "end": 28.41,
+      "word": " healthy",
+      "probability": 0.9989
+    },
+    {
+      "start": 28.41,
+      "end": 28.83,
+      "word": " habits.",
+      "probability": 0.99986
+    },
+    {
+      "start": 29.41,
+      "end": 29.53,
+      "word": " Step",
+      "probability": 0.92326
+    },
+    {
+      "start": 29.53,
+      "end": 29.87,
+      "word": " by",
+      "probability": 0.80976
+    },
+    {
+      "start": 29.87,
+      "end": 30.13,
+      "word": " step,",
+      "probability": 0.99696
+    },
+    {
+      "start": 30.41,
+      "end": 30.49,
+      "word": " we",
+      "probability": 0.99605
+    },
+    {
+      "start": 30.49,
+      "end": 30.63,
+      "word": " use",
+      "probability": 0.99571
+    },
+    {
+      "start": 30.63,
+      "end": 30.87,
+      "word": " digital",
+      "probability": 0.9959
+    },
+    {
+      "start": 30.87,
+      "end": 31.27,
+      "word": " triggers",
+      "probability": 0.99911
+    },
+    {
+      "start": 31.27,
+      "end": 31.57,
+      "word": " to",
+      "probability": 0.99892
+    },
+    {
+      "start": 31.57,
+      "end": 31.81,
+      "word": " remind,",
+      "probability": 0.99702
+    },
+    {
+      "start": 32.53,
+      "end": 32.85,
+      "word": " enhancers",
+      "probability": 0.91787
+    },
+    {
+      "start": 32.85,
+      "end": 33.09,
+      "word": " to",
+      "probability": 0.99835
+    },
+    {
+      "start": 33.09,
+      "end": 33.39,
+      "word": " motivate,",
+      "probability": 0.99698
+    },
+    {
+      "start": 33.91,
+      "end": 34.01,
+      "word": " and",
+      "probability": 0.99913
+    },
+    {
+      "start": 34.01,
+      "end": 34.31,
+      "word": " regulators",
+      "probability": 0.99488
+    },
+    {
+      "start": 34.31,
+      "end": 34.77,
+      "word": " to",
+      "probability": 0.99754
+    },
+    {
+      "start": 34.77,
+      "end": 35.01,
+      "word": " sustain",
+      "probability": 0.99765
+    },
+    {
+      "start": 35.01,
+      "end": 35.47,
+      "word": " progress.",
+      "probability": 0.99917
+    },
+    {
+      "start": 36.37,
+      "end": 36.95,
+      "word": " We",
+      "probability": 0.99698
+    },
+    {
+      "start": 36.95,
+      "end": 37.09,
+      "word": " help",
+      "probability": 0.99718
+    },
+    {
+      "start": 37.09,
+      "end": 37.31,
+      "word": " people",
+      "probability": 0.99953
+    },
+    {
+      "start": 37.31,
+      "end": 37.53,
+      "word": " regain",
+      "probability": 0.99808
+    },
+    {
+      "start": 37.53,
+      "end": 38.03,
+      "word": " control",
+      "probability": 0.99975
+    },
+    {
+      "start": 38.03,
+      "end": 38.35,
+      "word": " over",
+      "probability": 0.99843
+    },
+    {
+      "start": 38.35,
+      "end": 38.49,
+      "word": " their",
+      "probability": 0.99739
+    },
+    {
+      "start": 38.49,
+      "end": 38.69,
+      "word": " daily",
+      "probability": 0.99945
+    },
+    {
+      "start": 38.69,
+      "end": 39.07,
+      "word": " routines.",
+      "probability": 0.99563
+    },
+    {
+      "start": 39.07,
+      "end": 39.73,
+      "word": " We",
+      "probability": 0.66454
+    },
+    {
+      "start": 39.73,
+      "end": 39.89,
+      "word": " combine",
+      "probability": 0.84488
+    },
+    {
+      "start": 39.89,
+      "end": 40.39,
+      "word": " behavioral",
+      "probability": 0.90933
+    },
+    {
+      "start": 40.39,
+      "end": 40.81,
+      "word": " science,",
+      "probability": 0.9946
+    },
+    {
+      "start": 41.25,
+      "end": 41.41,
+      "word": " AI,",
+      "probability": 0.94795
+    },
+    {
+      "start": 41.79,
+      "end": 41.81,
+      "word": " and",
+      "probability": 0.99769
+    },
+    {
+      "start": 41.81,
+      "end": 41.99,
+      "word": " mobile",
+      "probability": 0.9752
+    },
+    {
+      "start": 41.99,
+      "end": 42.31,
+      "word": " health",
+      "probability": 0.99227
+    },
+    {
+      "start": 42.31,
+      "end": 42.53,
+      "word": " to",
+      "probability": 0.99316
+    },
+    {
+      "start": 42.53,
+      "end": 43.07,
+      "word": " personalize",
+      "probability": 0.91515
+    },
+    {
+      "start": 43.07,
+      "end": 43.37,
+      "word": " support",
+      "probability": 0.99674
+    },
+    {
+      "start": 43.37,
+      "end": 43.59,
+      "word": " for",
+      "probability": 0.99661
+    },
+    {
+      "start": 43.59,
+      "end": 43.77,
+      "word": " each",
+      "probability": 0.99938
+    },
+    {
+      "start": 43.77,
+      "end": 44.11,
+      "word": " user.",
+      "probability": 0.99769
+    },
+    {
+      "start": 44.37,
+      "end": 44.43,
+      "word": " This",
+      "probability": 0.99307
+    },
+    {
+      "start": 44.43,
+      "end": 44.73,
+      "word": " system",
+      "probability": 0.99684
+    },
+    {
+      "start": 44.73,
+      "end": 44.89,
+      "word": " is",
+      "probability": 0.99923
+    },
+    {
+      "start": 44.89,
+      "end": 45.23,
+      "word": " designed",
+      "probability": 0.99864
+    },
+    {
+      "start": 45.23,
+      "end": 45.39,
+      "word": " to",
+      "probability": 0.9996
+    },
+    {
+      "start": 45.39,
+      "end": 45.63,
+      "word": " provide",
+      "probability": 0.99808
+    },
+    {
+      "start": 45.63,
+      "end": 46.03,
+      "word": " guidance",
+      "probability": 0.9995
+    },
+    {
+      "start": 46.03,
+      "end": 46.39,
+      "word": " safely,",
+      "probability": 0.94136
+    },
+    {
+      "start": 46.93,
+      "end": 47.29,
+      "word": " ethically,",
+      "probability": 0.9976
+    },
+    {
+      "start": 47.69,
+      "end": 47.83,
+      "word": " and",
+      "probability": 0.99833
+    },
+    {
+      "start": 47.83,
+      "end": 48.09,
+      "word": " effectively.",
+      "probability": 0.99552
+    },
+    {
+      "start": 52.48,
+      "end": 52.78,
+      "word": " We",
+      "probability": 0.99637
+    },
+    {
+      "start": 52.78,
+      "end": 52.96,
+      "word": " validate",
+      "probability": 0.9985
+    },
+    {
+      "start": 52.96,
+      "end": 53.32,
+      "word": " our",
+      "probability": 0.99885
+    },
+    {
+      "start": 53.32,
+      "end": 53.64,
+      "word": " approach",
+      "probability": 0.99741
+    },
+    {
+      "start": 53.64,
+      "end": 53.82,
+      "word": " on",
+      "probability": 0.9983
+    },
+    {
+      "start": 53.82,
+      "end": 54.02,
+      "word": " high",
+      "probability": 0.99492
+    },
+    {
+      "start": 54.02,
+      "end": 54.22,
+      "word": " impact",
+      "probability": 0.51559
+    },
+    {
+      "start": 54.22,
+      "end": 54.72,
+      "word": " challenges",
+      "probability": 0.99915
+    },
+    {
+      "start": 54.72,
+      "end": 55.04,
+      "word": " like",
+      "probability": 0.94343
+    },
+    {
+      "start": 55.04,
+      "end": 55.28,
+      "word": " chronic",
+      "probability": 0.99797
+    },
+    {
+      "start": 55.28,
+      "end": 55.56,
+      "word": " low",
+      "probability": 0.97498
+    },
+    {
+      "start": 55.56,
+      "end": 55.76,
+      "word": " back",
+      "probability": 0.87739
+    },
+    {
+      "start": 55.76,
+      "end": 56.04,
+      "word": " pain",
+      "probability": 0.95127
+    },
+    {
+      "start": 56.04,
+      "end": 56.96,
+      "word": " because",
+      "probability": 0.3281
+    },
+    {
+      "start": 61.63,
+      "end": 61.85,
+      "word": " better",
+      "probability": 0.98281
+    },
+    {
+      "start": 61.85,
+      "end": 62.23,
+      "word": " habits",
+      "probability": 0.99941
+    },
+    {
+      "start": 62.23,
+      "end": 62.47,
+      "word": " mean",
+      "probability": 0.99416
+    },
+    {
+      "start": 62.47,
+      "end": 62.71,
+      "word": " better",
+      "probability": 0.99953
+    },
+    {
+      "start": 62.71,
+      "end": 62.93,
+      "word": " lives.",
+      "probability": 0.99664
+    },
+    {
+      "start": 63.81,
+      "end": 63.95,
+      "word": " This",
+      "probability": 0.99695
+    },
+    {
+      "start": 63.95,
+      "end": 64.05,
+      "word": " is",
+      "probability": 0.99397
+    },
+    {
+      "start": 64.05,
+      "end": 64.19,
+      "word": " how",
+      "probability": 0.99917
+    },
+    {
+      "start": 64.19,
+      "end": 64.31,
+      "word": " we're",
+      "probability": 0.9731
+    },
+    {
+      "start": 64.31,
+      "end": 64.53,
+      "word": " shaping",
+      "probability": 0.99987
+    },
+    {
+      "start": 64.53,
+      "end": 64.75,
+      "word": " the",
+      "probability": 0.99902
+    },
+    {
+      "start": 64.75,
+      "end": 64.99,
+      "word": " future",
+      "probability": 0.99891
+    },
+    {
+      "start": 64.99,
+      "end": 65.25,
+      "word": " of",
+      "probability": 0.99785
+    },
+    {
+      "start": 65.25,
+      "end": 65.49,
+      "word": " digital",
+      "probability": 0.97028
+    },
+    {
+      "start": 65.49,
+      "end": 65.77,
+      "word": " health.",
+      "probability": 0.99621
+    },
+    {
+      "start": 66.57,
+      "end": 66.59,
+      "word": " One",
+      "probability": 0.98795
+    },
+    {
+      "start": 66.59,
+      "end": 66.87,
+      "word": " habit",
+      "probability": 0.9897
+    },
+    {
+      "start": 66.87,
+      "end": 67.09,
+      "word": " at",
+      "probability": 0.9974
+    },
+    {
+      "start": 67.09,
+      "end": 67.17,
+      "word": " a",
+      "probability": 0.99863
+    },
+    {
+      "start": 67.17,
+      "end": 67.43,
+      "word": " time.",
+      "probability": 0.99989
+    }
+  ],
+  "segments": [
+    {
+      "start": 14.35,
+      "end": 19.13,
+      "text": " Rebuilding habits, relieving pain, every day millions live with chronic low back pain."
+    },
+    {
+      "start": 19.51,
+      "end": 22.77,
+      "text": " Not because they don't want to move, but because pain reshapes their habits."
+    },
+    {
+      "start": 23.81,
+      "end": 28.83,
+      "text": " Our research at the University of Ottawa is creating intelligent technologies that rebuild healthy habits."
+    },
+    {
+      "start": 29.41,
+      "end": 31.81,
+      "text": " Step by step, we use digital triggers to remind,"
+    },
+    {
+      "start": 32.53,
+      "end": 35.47,
+      "text": " enhancers to motivate, and regulators to sustain progress."
+    },
+    {
+      "start": 36.37,
+      "end": 39.07,
+      "text": " We help people regain control over their daily routines."
+    },
+    {
+      "start": 39.07,
+      "end": 44.11,
+      "text": " We combine behavioral science, AI, and mobile health to personalize support for each user."
+    },
+    {
+      "start": 44.37,
+      "end": 48.09,
+      "text": " This system is designed to provide guidance safely, ethically, and effectively."
+    },
+    {
+      "start": 52.48,
+      "end": 56.04,
+      "text": " We validate our approach on high impact challenges like chronic low back pain"
+    },
+    {
+      "start": 56.04,
+      "end": 62.93,
+      "text": " because better habits mean better lives."
+    },
+    {
+      "start": 63.81,
+      "end": 65.77,
+      "text": " This is how we're shaping the future of digital health."
+    },
+    {
+      "start": 66.57,
+      "end": 67.43,
+      "text": " One habit at a time."
+    }
+  ],
+  "created_at": "2026-12-07T13:22:51.329265+08:00"
+}

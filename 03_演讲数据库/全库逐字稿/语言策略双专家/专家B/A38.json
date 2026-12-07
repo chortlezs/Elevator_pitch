@@ -1,0 +1,40 @@
+{
+  "id": "A38",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we have great confidence that CO2 emissions are responsible for man-made climate change but there's still a lot about climate change that we don't know",
+      "occurrence": 0,
+      "reason": "we将当前科学认识作为共同知识背景。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "this means that the amount of CO2 we measured today in a milliony old ice core may not literally correspond to the amount of CO2 in the atmosphere a million years ago",
+      "occurrence": 0,
+      "reason": "将扩散问题解释为古气候测值与历史真实量不一致。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "the diffusion model is a piece of code that uses some fancy math to calculate the amount of CO2 presentence in an ice core at each time step",
+      "occurrence": 0,
+      "reason": "通俗解释扩散模型。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we can have better confidence in what our past climate was like and even better confidence in what our future climate might be like",
+      "occurrence": 0,
+      "reason": "we/our把意义扩展到共同气候认识。",
+      "uncertain": false
+    }
+  ],
+  "notes": "测量与模型分析的we偏研究执行者，未全部当观众指称。"
+}

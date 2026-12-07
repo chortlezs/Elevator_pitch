@@ -1,0 +1,202 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "Kaltura 平台字幕（制作方式未标明） / 公开播放器 · https://www.play.mdx.ac.uk/media/Luca%2BDAngelo%2B-%2BRipple%2B-%2B60s%2BPitch/1_0dlnvyin/411068722",
+  "language": "en_gb",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.24,
+      "text": "I'm Luca, co-founder of Ripple."
+    },
+    {
+      "start": 2.24,
+      "end": 3.84,
+      "text": "Today, millions of people care"
+    },
+    {
+      "start": 3.84,
+      "end": 6.36,
+      "text": "deeply about social and environmental causes,"
+    },
+    {
+      "start": 6.36,
+      "end": 7.84,
+      "text": "yet many simply cannot"
+    },
+    {
+      "start": 7.84,
+      "end": 9.88,
+      "text": "afford to donate regularly to charity."
+    },
+    {
+      "start": 9.88,
+      "end": 11.88,
+      "text": "At the same time, charities face"
+    },
+    {
+      "start": 11.88,
+      "end": 13.64,
+      "text": "declining donations and growing"
+    },
+    {
+      "start": 13.64,
+      "end": 15.36,
+      "text": "public demand for transparency."
+    },
+    {
+      "start": 15.36,
+      "end": 17.36,
+      "text": "Ripple solves this by allowing"
+    },
+    {
+      "start": 17.36,
+      "end": 18.52,
+      "text": "people to support charities"
+    },
+    {
+      "start": 18.52,
+      "end": 19.8,
+      "text": "without spending their own money."
+    },
+    {
+      "start": 19.8,
+      "end": 21.88,
+      "text": "Users generate charitable funding"
+    },
+    {
+      "start": 21.88,
+      "end": 23.12,
+      "text": "simply by engaging with"
+    },
+    {
+      "start": 23.12,
+      "end": 24.72,
+      "text": "digital activity inside the app,"
+    },
+    {
+      "start": 24.72,
+      "end": 26.36,
+      "text": "so watching advertisements,"
+    },
+    {
+      "start": 26.36,
+      "end": 27.4,
+      "text": "completing surveys,"
+    },
+    {
+      "start": 27.4,
+      "end": 29.52,
+      "text": "and interaction with brand partnerships."
+    },
+    {
+      "start": 29.52,
+      "end": 31.2,
+      "text": "But this is only the beginning."
+    },
+    {
+      "start": 31.2,
+      "end": 33.76,
+      "text": "Imagine a world where simply buying grocery,"
+    },
+    {
+      "start": 33.76,
+      "end": 35.92,
+      "text": "shopping online or completing challenges in"
+    },
+    {
+      "start": 35.92,
+      "end": 37.52,
+      "text": "your favourite games automatically"
+    },
+    {
+      "start": 37.52,
+      "end": 39.65,
+      "text": "generates funding for causes you care about."
+    },
+    {
+      "start": 39.65,
+      "end": 41.98,
+      "text": "Revenue generated through the platform is"
+    },
+    {
+      "start": 41.98,
+      "end": 43.58,
+      "text": "split between funding verified"
+    },
+    {
+      "start": 43.58,
+      "end": 44.94,
+      "text": "charities and businesses,"
+    },
+    {
+      "start": 44.94,
+      "end": 47.54,
+      "text": "creating a self sustaining ecosystem where"
+    },
+    {
+      "start": 47.54,
+      "end": 49.38,
+      "text": "everyday digital engagement becomes"
+    },
+    {
+      "start": 49.38,
+      "end": 51.02,
+      "text": "measurable real world impact."
+    },
+    {
+      "start": 51.02,
+      "end": 53.58,
+      "text": "Users can track exactly where funding goes,"
+    },
+    {
+      "start": 53.58,
+      "end": 54.14,
+      "text": "ensuring"
+    },
+    {
+      "start": 54.14,
+      "end": 56.18,
+      "text": "full transparency and accountability."
+    },
+    {
+      "start": 56.18,
+      "end": 58.02,
+      "text": "Ripple is building a new model"
+    },
+    {
+      "start": 58.02,
+      "end": 59.54,
+      "text": "of charitable giving, scalable,"
+    },
+    {
+      "start": 59.54,
+      "end": 61.06,
+      "text": "transparent, accessible,"
+    },
+    {
+      "start": 61.06,
+      "end": 62.42,
+      "text": "and desire to turn technology"
+    },
+    {
+      "start": 62.42,
+      "end": 63.98,
+      "text": "into a force for global impact."
+    },
+    {
+      "start": 63.98,
+      "end": 67.58,
+      "text": "Join us and together, let's make waves."
+    }
+  ],
+  "video_url": "https://www.play.mdx.ac.uk/media/Luca%2BDAngelo%2B-%2BRipple%2B-%2B60s%2BPitch/1_0dlnvyin/411068722",
+  "caption_type": "平台字幕，人工/自动未确认",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:45:07.917375+08:00",
+  "video_metadata": {
+    "title": "Luca D'Angelo - Ripple - 60s Pitch",
+    "duration": 68,
+    "id": "1_0dlnvyin"
+  }
+}

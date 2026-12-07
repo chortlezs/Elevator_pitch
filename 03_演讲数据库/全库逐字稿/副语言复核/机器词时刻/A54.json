@@ -1,0 +1,1680 @@
+{
+  "video_id": "A54",
+  "audio_sha256": "d3f7ac90b2a0160b269fc3846dbfc4deb55545da4eb8f1bf9ed98c379f8a8ea2",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.75,
+      "end": 1.29,
+      "word": " Hello",
+      "probability": 0.70309
+    },
+    {
+      "start": 1.29,
+      "end": 1.61,
+      "word": " everybody,",
+      "probability": 0.80605
+    },
+    {
+      "start": 1.85,
+      "end": 2.01,
+      "word": " my",
+      "probability": 0.9755
+    },
+    {
+      "start": 2.01,
+      "end": 2.17,
+      "word": " name",
+      "probability": 0.99595
+    },
+    {
+      "start": 2.17,
+      "end": 2.35,
+      "word": " is",
+      "probability": 0.99182
+    },
+    {
+      "start": 2.35,
+      "end": 2.53,
+      "word": " Eric",
+      "probability": 0.90223
+    },
+    {
+      "start": 2.53,
+      "end": 2.93,
+      "word": " Alpert,",
+      "probability": 0.62259
+    },
+    {
+      "start": 3.21,
+      "end": 3.57,
+      "word": " I",
+      "probability": 0.99268
+    },
+    {
+      "start": 3.57,
+      "end": 3.71,
+      "word": " am",
+      "probability": 0.47206
+    },
+    {
+      "start": 3.71,
+      "end": 3.79,
+      "word": " a",
+      "probability": 0.98197
+    },
+    {
+      "start": 3.79,
+      "end": 4.01,
+      "word": " freshman",
+      "probability": 0.69143
+    },
+    {
+      "start": 4.01,
+      "end": 4.45,
+      "word": " into",
+      "probability": 0.13362
+    },
+    {
+      "start": 4.45,
+      "end": 4.71,
+      "word": " graduate",
+      "probability": 0.96313
+    },
+    {
+      "start": 4.71,
+      "end": 5.25,
+      "word": " student",
+      "probability": 0.99097
+    },
+    {
+      "start": 5.25,
+      "end": 5.39,
+      "word": " at",
+      "probability": 0.91847
+    },
+    {
+      "start": 5.39,
+      "end": 5.63,
+      "word": " Dartmouth,",
+      "probability": 0.98444
+    },
+    {
+      "start": 6.11,
+      "end": 6.29,
+      "word": " where",
+      "probability": 0.98515
+    },
+    {
+      "start": 6.29,
+      "end": 6.43,
+      "word": " my",
+      "probability": 0.99547
+    },
+    {
+      "start": 6.43,
+      "end": 6.63,
+      "word": " lab",
+      "probability": 0.6981
+    },
+    {
+      "start": 6.63,
+      "end": 7.17,
+      "word": " studies",
+      "probability": 0.98943
+    },
+    {
+      "start": 7.17,
+      "end": 7.51,
+      "word": " how",
+      "probability": 0.97517
+    },
+    {
+      "start": 7.51,
+      "end": 8.09,
+      "word": " cells",
+      "probability": 0.97276
+    },
+    {
+      "start": 8.09,
+      "end": 9.07,
+      "word": " Decide",
+      "probability": 0.45716
+    },
+    {
+      "start": 9.07,
+      "end": 9.49,
+      "word": " when",
+      "probability": 0.81308
+    },
+    {
+      "start": 9.49,
+      "end": 9.69,
+      "word": " to",
+      "probability": 0.99855
+    },
+    {
+      "start": 9.69,
+      "end": 9.93,
+      "word": " grow",
+      "probability": 0.99393
+    },
+    {
+      "start": 9.93,
+      "end": 10.55,
+      "word": " and",
+      "probability": 0.96382
+    },
+    {
+      "start": 10.55,
+      "end": 10.71,
+      "word": " when",
+      "probability": 0.6631
+    },
+    {
+      "start": 10.71,
+      "end": 10.89,
+      "word": " to",
+      "probability": 0.98514
+    },
+    {
+      "start": 10.89,
+      "end": 11.09,
+      "word": " divide",
+      "probability": 0.98704
+    },
+    {
+      "start": 11.79,
+      "end": 12.23,
+      "word": " So",
+      "probability": 0.2542
+    },
+    {
+      "start": 12.23,
+      "end": 12.35,
+      "word": " as",
+      "probability": 0.89154
+    },
+    {
+      "start": 12.35,
+      "end": 12.45,
+      "word": " we",
+      "probability": 0.99921
+    },
+    {
+      "start": 12.45,
+      "end": 12.61,
+      "word": " all",
+      "probability": 0.99898
+    },
+    {
+      "start": 12.61,
+      "end": 12.79,
+      "word": " can",
+      "probability": 0.96865
+    },
+    {
+      "start": 12.79,
+      "end": 13.17,
+      "word": " appreciate",
+      "probability": 0.95523
+    },
+    {
+      "start": 13.17,
+      "end": 13.61,
+      "word": " life",
+      "probability": 0.86121
+    },
+    {
+      "start": 13.61,
+      "end": 13.91,
+      "word": " begins",
+      "probability": 0.87551
+    },
+    {
+      "start": 13.91,
+      "end": 14.39,
+      "word": " as",
+      "probability": 0.95577
+    },
+    {
+      "start": 14.39,
+      "end": 14.53,
+      "word": " a",
+      "probability": 0.99632
+    },
+    {
+      "start": 14.53,
+      "end": 14.71,
+      "word": " single",
+      "probability": 0.99922
+    },
+    {
+      "start": 14.71,
+      "end": 15.09,
+      "word": " cell",
+      "probability": 0.98672
+    },
+    {
+      "start": 15.09,
+      "end": 15.85,
+      "word": " that",
+      "probability": 0.69907
+    },
+    {
+      "start": 15.85,
+      "end": 16.05,
+      "word": " cell",
+      "probability": 0.53828
+    },
+    {
+      "start": 16.05,
+      "end": 16.43,
+      "word": " grows",
+      "probability": 0.98974
+    },
+    {
+      "start": 16.43,
+      "end": 16.93,
+      "word": " and",
+      "probability": 0.95935
+    },
+    {
+      "start": 16.93,
+      "end": 17.25,
+      "word": " divides",
+      "probability": 0.9786
+    },
+    {
+      "start": 17.25,
+      "end": 17.83,
+      "word": " again",
+      "probability": 0.99249
+    },
+    {
+      "start": 17.83,
+      "end": 18.23,
+      "word": " and",
+      "probability": 0.94078
+    },
+    {
+      "start": 18.23,
+      "end": 18.49,
+      "word": " again",
+      "probability": 0.99079
+    },
+    {
+      "start": 18.49,
+      "end": 19.21,
+      "word": " in",
+      "probability": 0.85519
+    },
+    {
+      "start": 19.21,
+      "end": 19.33,
+      "word": " an",
+      "probability": 0.93556
+    },
+    {
+      "start": 19.33,
+      "end": 19.73,
+      "word": " orchestrated",
+      "probability": 0.9573
+    },
+    {
+      "start": 19.73,
+      "end": 20.23,
+      "word": " dance",
+      "probability": 0.9278
+    },
+    {
+      "start": 20.23,
+      "end": 20.53,
+      "word": " called",
+      "probability": 0.88138
+    },
+    {
+      "start": 20.53,
+      "end": 20.63,
+      "word": " the",
+      "probability": 0.77601
+    },
+    {
+      "start": 20.63,
+      "end": 20.83,
+      "word": " cell",
+      "probability": 0.93712
+    },
+    {
+      "start": 20.83,
+      "end": 21.23,
+      "word": " cycle",
+      "probability": 0.97353
+    },
+    {
+      "start": 21.85,
+      "end": 22.31,
+      "word": " the",
+      "probability": 0.58248
+    },
+    {
+      "start": 22.31,
+      "end": 22.55,
+      "word": " cell",
+      "probability": 0.9559
+    },
+    {
+      "start": 23.39,
+      "end": 23.69,
+      "word": " That",
+      "probability": 0.76822
+    },
+    {
+      "start": 23.69,
+      "end": 24.43,
+      "word": " cell",
+      "probability": 0.96089
+    },
+    {
+      "start": 24.43,
+      "end": 24.85,
+      "word": " becomes",
+      "probability": 0.98077
+    },
+    {
+      "start": 24.85,
+      "end": 24.97,
+      "word": " a",
+      "probability": 0.99854
+    },
+    {
+      "start": 24.97,
+      "end": 25.41,
+      "word": " complex",
+      "probability": 0.99931
+    },
+    {
+      "start": 25.41,
+      "end": 26.37,
+      "word": " multicellular",
+      "probability": 0.8234
+    },
+    {
+      "start": 26.37,
+      "end": 26.85,
+      "word": " organism",
+      "probability": 0.97918
+    },
+    {
+      "start": 26.85,
+      "end": 27.43,
+      "word": " just",
+      "probability": 0.74711
+    },
+    {
+      "start": 27.43,
+      "end": 27.63,
+      "word": " like",
+      "probability": 0.99939
+    },
+    {
+      "start": 27.63,
+      "end": 27.91,
+      "word": " every",
+      "probability": 0.98495
+    },
+    {
+      "start": 27.91,
+      "end": 28.25,
+      "word": " single",
+      "probability": 0.99985
+    },
+    {
+      "start": 28.25,
+      "end": 28.51,
+      "word": " person",
+      "probability": 0.9994
+    },
+    {
+      "start": 28.51,
+      "end": 28.73,
+      "word": " in",
+      "probability": 0.99499
+    },
+    {
+      "start": 28.73,
+      "end": 28.85,
+      "word": " this",
+      "probability": 0.9988
+    },
+    {
+      "start": 28.85,
+      "end": 29.07,
+      "word": " room",
+      "probability": 0.99912
+    },
+    {
+      "start": 29.07,
+      "end": 29.39,
+      "word": " and",
+      "probability": 0.85595
+    },
+    {
+      "start": 29.39,
+      "end": 30.19,
+      "word": " And",
+      "probability": 0.38351
+    },
+    {
+      "start": 30.19,
+      "end": 30.33,
+      "word": " this",
+      "probability": 0.98047
+    },
+    {
+      "start": 30.33,
+      "end": 30.69,
+      "word": " process",
+      "probability": 0.99284
+    },
+    {
+      "start": 30.69,
+      "end": 31.07,
+      "word": " is",
+      "probability": 0.994
+    },
+    {
+      "start": 31.07,
+      "end": 31.19,
+      "word": " an",
+      "probability": 0.96409
+    },
+    {
+      "start": 31.19,
+      "end": 31.47,
+      "word": " important",
+      "probability": 0.99895
+    },
+    {
+      "start": 31.47,
+      "end": 32.11,
+      "word": " series",
+      "probability": 0.99469
+    },
+    {
+      "start": 32.11,
+      "end": 32.47,
+      "word": " of",
+      "probability": 0.99701
+    },
+    {
+      "start": 32.47,
+      "end": 33.41,
+      "word": " accelerations",
+      "probability": 0.83678
+    },
+    {
+      "start": 33.41,
+      "end": 33.79,
+      "word": " and",
+      "probability": 0.9879
+    },
+    {
+      "start": 33.79,
+      "end": 34.03,
+      "word": " brakes,",
+      "probability": 0.28784
+    },
+    {
+      "start": 34.75,
+      "end": 34.93,
+      "word": " the",
+      "probability": 0.9671
+    },
+    {
+      "start": 34.93,
+      "end": 35.15,
+      "word": " gas",
+      "probability": 0.97895
+    },
+    {
+      "start": 35.15,
+      "end": 35.41,
+      "word": " to",
+      "probability": 0.98484
+    },
+    {
+      "start": 35.41,
+      "end": 35.63,
+      "word": " go",
+      "probability": 0.99837
+    },
+    {
+      "start": 35.63,
+      "end": 36.25,
+      "word": " and",
+      "probability": 0.745
+    },
+    {
+      "start": 36.25,
+      "end": 36.37,
+      "word": " the",
+      "probability": 0.9846
+    },
+    {
+      "start": 36.37,
+      "end": 36.55,
+      "word": " brake",
+      "probability": 0.93359
+    },
+    {
+      "start": 36.55,
+      "end": 36.89,
+      "word": " pedal",
+      "probability": 0.99424
+    },
+    {
+      "start": 36.89,
+      "end": 37.23,
+      "word": " when",
+      "probability": 0.94881
+    },
+    {
+      "start": 37.23,
+      "end": 37.41,
+      "word": " it's",
+      "probability": 0.96378
+    },
+    {
+      "start": 37.41,
+      "end": 37.55,
+      "word": " time",
+      "probability": 0.99858
+    },
+    {
+      "start": 37.55,
+      "end": 37.71,
+      "word": " to",
+      "probability": 0.99766
+    },
+    {
+      "start": 37.71,
+      "end": 37.95,
+      "word": " stop.",
+      "probability": 0.98339
+    },
+    {
+      "start": 38.73,
+      "end": 39.07,
+      "word": " And",
+      "probability": 0.9536
+    },
+    {
+      "start": 39.07,
+      "end": 39.29,
+      "word": " decades",
+      "probability": 0.98823
+    },
+    {
+      "start": 39.29,
+      "end": 39.67,
+      "word": " ago,",
+      "probability": 0.99366
+    },
+    {
+      "start": 39.67,
+      "end": 39.93,
+      "word": " when",
+      "probability": 0.9828
+    },
+    {
+      "start": 39.93,
+      "end": 40.09,
+      "word": " we",
+      "probability": 0.99735
+    },
+    {
+      "start": 40.09,
+      "end": 40.25,
+      "word": " made",
+      "probability": 0.98128
+    },
+    {
+      "start": 40.25,
+      "end": 40.81,
+      "word": " tremendous",
+      "probability": 0.99779
+    },
+    {
+      "start": 40.81,
+      "end": 41.53,
+      "word": " strides",
+      "probability": 0.99919
+    },
+    {
+      "start": 41.53,
+      "end": 41.83,
+      "word": " in",
+      "probability": 0.96063
+    },
+    {
+      "start": 41.83,
+      "end": 42.53,
+      "word": " understanding",
+      "probability": 0.99448
+    },
+    {
+      "start": 42.53,
+      "end": 42.91,
+      "word": " the",
+      "probability": 0.98821
+    },
+    {
+      "start": 42.91,
+      "end": 43.45,
+      "word": " molecules",
+      "probability": 0.99911
+    },
+    {
+      "start": 43.45,
+      "end": 43.93,
+      "word": " involved",
+      "probability": 0.99474
+    },
+    {
+      "start": 43.93,
+      "end": 44.37,
+      "word": " in",
+      "probability": 0.99571
+    },
+    {
+      "start": 44.37,
+      "end": 44.51,
+      "word": " the",
+      "probability": 0.94139
+    },
+    {
+      "start": 44.51,
+      "end": 44.69,
+      "word": " cell",
+      "probability": 0.99288
+    },
+    {
+      "start": 44.69,
+      "end": 45.11,
+      "word": " cycle,",
+      "probability": 0.99526
+    },
+    {
+      "start": 45.79,
+      "end": 45.85,
+      "word": " new",
+      "probability": 0.99286
+    },
+    {
+      "start": 45.85,
+      "end": 46.23,
+      "word": " cancer",
+      "probability": 0.99924
+    },
+    {
+      "start": 46.23,
+      "end": 46.67,
+      "word": " drugs,",
+      "probability": 0.97001
+    },
+    {
+      "start": 47.25,
+      "end": 47.45,
+      "word": " and",
+      "probability": 0.99715
+    },
+    {
+      "start": 47.45,
+      "end": 47.59,
+      "word": " a",
+      "probability": 0.95315
+    },
+    {
+      "start": 47.59,
+      "end": 47.93,
+      "word": " deeper",
+      "probability": 0.99144
+    },
+    {
+      "start": 47.93,
+      "end": 48.69,
+      "word": " understanding",
+      "probability": 0.99203
+    },
+    {
+      "start": 48.69,
+      "end": 49.19,
+      "word": " of",
+      "probability": 0.99677
+    },
+    {
+      "start": 49.19,
+      "end": 49.33,
+      "word": " our",
+      "probability": 0.99835
+    },
+    {
+      "start": 49.33,
+      "end": 49.53,
+      "word": " own",
+      "probability": 0.99178
+    },
+    {
+      "start": 49.53,
+      "end": 49.91,
+      "word": " growth",
+      "probability": 0.99903
+    },
+    {
+      "start": 49.91,
+      "end": 50.25,
+      "word": " and",
+      "probability": 0.98341
+    },
+    {
+      "start": 50.25,
+      "end": 50.49,
+      "word": " development",
+      "probability": 0.99552
+    },
+    {
+      "start": 50.49,
+      "end": 51.19,
+      "word": " from",
+      "probability": 0.97982
+    },
+    {
+      "start": 51.19,
+      "end": 51.53,
+      "word": " children",
+      "probability": 0.99665
+    },
+    {
+      "start": 51.53,
+      "end": 51.77,
+      "word": " to",
+      "probability": 0.98258
+    },
+    {
+      "start": 51.77,
+      "end": 52.09,
+      "word": " adulthood",
+      "probability": 0.99335
+    },
+    {
+      "start": 52.09,
+      "end": 53.63,
+      "word": " falling.",
+      "probability": 0.26867
+    },
+    {
+      "start": 53.63,
+      "end": 54.51,
+      "word": " And",
+      "probability": 0.37928
+    },
+    {
+      "start": 54.51,
+      "end": 55.63,
+      "word": " while",
+      "probability": 0.96254
+    },
+    {
+      "start": 55.63,
+      "end": 55.85,
+      "word": " we've",
+      "probability": 0.91502
+    },
+    {
+      "start": 55.85,
+      "end": 55.97,
+      "word": " made",
+      "probability": 0.99681
+    },
+    {
+      "start": 55.97,
+      "end": 56.41,
+      "word": " tremendous",
+      "probability": 0.93948
+    },
+    {
+      "start": 56.41,
+      "end": 56.75,
+      "word": " strides",
+      "probability": 0.99568
+    },
+    {
+      "start": 56.75,
+      "end": 57.25,
+      "word": " since",
+      "probability": 0.99062
+    },
+    {
+      "start": 57.25,
+      "end": 57.57,
+      "word": " then,",
+      "probability": 0.99109
+    },
+    {
+      "start": 57.77,
+      "end": 57.79,
+      "word": " we",
+      "probability": 0.99549
+    },
+    {
+      "start": 57.79,
+      "end": 57.89,
+      "word": " are",
+      "probability": 0.91477
+    },
+    {
+      "start": 57.89,
+      "end": 58.37,
+      "word": " constantly",
+      "probability": 0.99853
+    },
+    {
+      "start": 58.37,
+      "end": 58.93,
+      "word": " learning",
+      "probability": 0.99792
+    },
+    {
+      "start": 58.93,
+      "end": 59.23,
+      "word": " new",
+      "probability": 0.99358
+    },
+    {
+      "start": 59.23,
+      "end": 59.67,
+      "word": " things",
+      "probability": 0.99718
+    },
+    {
+      "start": 59.67,
+      "end": 60.01,
+      "word": " about",
+      "probability": 0.99574
+    },
+    {
+      "start": 60.01,
+      "end": 60.59,
+      "word": " fundamental",
+      "probability": 0.9834
+    },
+    {
+      "start": 60.59,
+      "end": 61.37,
+      "word": " processes",
+      "probability": 0.99665
+    },
+    {
+      "start": 61.37,
+      "end": 61.99,
+      "word": " that",
+      "probability": 0.99499
+    },
+    {
+      "start": 61.99,
+      "end": 62.33,
+      "word": " govern",
+      "probability": 0.99859
+    },
+    {
+      "start": 62.33,
+      "end": 62.77,
+      "word": " all",
+      "probability": 0.99441
+    },
+    {
+      "start": 62.77,
+      "end": 63.29,
+      "word": " life.",
+      "probability": 0.97856
+    },
+    {
+      "start": 64.11,
+      "end": 64.15,
+      "word": " And",
+      "probability": 0.90657
+    },
+    {
+      "start": 64.15,
+      "end": 64.29,
+      "word": " so",
+      "probability": 0.99082
+    },
+    {
+      "start": 64.29,
+      "end": 64.45,
+      "word": " my",
+      "probability": 0.90405
+    },
+    {
+      "start": 64.45,
+      "end": 64.81,
+      "word": " lab,",
+      "probability": 0.95484
+    },
+    {
+      "start": 64.89,
+      "end": 65.19,
+      "word": " funded",
+      "probability": 0.63566
+    },
+    {
+      "start": 65.19,
+      "end": 65.45,
+      "word": " by",
+      "probability": 0.99849
+    },
+    {
+      "start": 65.45,
+      "end": 65.61,
+      "word": " the",
+      "probability": 0.98458
+    },
+    {
+      "start": 65.61,
+      "end": 65.91,
+      "word": " NIH,",
+      "probability": 0.99088
+    },
+    {
+      "start": 66.39,
+      "end": 66.83,
+      "word": " studies",
+      "probability": 0.99064
+    },
+    {
+      "start": 66.83,
+      "end": 67.05,
+      "word": " the",
+      "probability": 0.77411
+    },
+    {
+      "start": 67.05,
+      "end": 67.59,
+      "word": " relationship",
+      "probability": 0.97588
+    },
+    {
+      "start": 67.59,
+      "end": 68.03,
+      "word": " between",
+      "probability": 0.99686
+    },
+    {
+      "start": 68.03,
+      "end": 68.93,
+      "word": " scaffolds",
+      "probability": 0.82889
+    },
+    {
+      "start": 68.93,
+      "end": 69.21,
+      "word": " that",
+      "probability": 0.98523
+    },
+    {
+      "start": 69.21,
+      "end": 69.55,
+      "word": " hold",
+      "probability": 0.99447
+    },
+    {
+      "start": 69.55,
+      "end": 69.77,
+      "word": " your",
+      "probability": 0.99501
+    },
+    {
+      "start": 69.77,
+      "end": 70.11,
+      "word": " DNA",
+      "probability": 0.99812
+    },
+    {
+      "start": 70.11,
+      "end": 70.61,
+      "word": " together",
+      "probability": 0.99892
+    },
+    {
+      "start": 70.61,
+      "end": 70.85,
+      "word": " and",
+      "probability": 0.95744
+    },
+    {
+      "start": 70.85,
+      "end": 71.09,
+      "word": " protect",
+      "probability": 0.91555
+    },
+    {
+      "start": 71.09,
+      "end": 71.41,
+      "word": " it,",
+      "probability": 0.997
+    },
+    {
+      "start": 71.79,
+      "end": 72.15,
+      "word": " proteins",
+      "probability": 0.89409
+    },
+    {
+      "start": 72.15,
+      "end": 72.49,
+      "word": " called",
+      "probability": 0.99312
+    },
+    {
+      "start": 72.49,
+      "end": 73.11,
+      "word": " histones,",
+      "probability": 0.9179
+    },
+    {
+      "start": 73.69,
+      "end": 73.91,
+      "word": " and",
+      "probability": 0.9743
+    },
+    {
+      "start": 73.91,
+      "end": 74.15,
+      "word": " these",
+      "probability": 0.99699
+    },
+    {
+      "start": 74.15,
+      "end": 74.51,
+      "word": " break",
+      "probability": 0.65908
+    },
+    {
+      "start": 74.51,
+      "end": 75.03,
+      "word": "-hills.",
+      "probability": 0.21763
+    },
+    {
+      "start": 75.67,
+      "end": 76.33,
+      "word": " When",
+      "probability": 0.99637
+    },
+    {
+      "start": 76.33,
+      "end": 76.71,
+      "word": " the",
+      "probability": 0.9975
+    },
+    {
+      "start": 76.71,
+      "end": 76.93,
+      "word": " cell",
+      "probability": 0.9935
+    },
+    {
+      "start": 76.93,
+      "end": 77.31,
+      "word": " grows,",
+      "probability": 0.99492
+    },
+    {
+      "start": 78.05,
+      "end": 78.19,
+      "word": " the",
+      "probability": 0.99742
+    },
+    {
+      "start": 78.19,
+      "end": 78.71,
+      "word": " scaffold",
+      "probability": 0.99636
+    },
+    {
+      "start": 78.71,
+      "end": 79.01,
+      "word": " holds",
+      "probability": 0.99806
+    },
+    {
+      "start": 79.01,
+      "end": 79.31,
+      "word": " tight",
+      "probability": 0.99078
+    },
+    {
+      "start": 79.31,
+      "end": 79.61,
+      "word": " to",
+      "probability": 0.99222
+    },
+    {
+      "start": 79.61,
+      "end": 79.67,
+      "word": " the",
+      "probability": 0.99749
+    },
+    {
+      "start": 79.67,
+      "end": 79.95,
+      "word": " DNA,",
+      "probability": 0.99964
+    },
+    {
+      "start": 80.65,
+      "end": 80.85,
+      "word": " and",
+      "probability": 0.99775
+    },
+    {
+      "start": 80.85,
+      "end": 80.93,
+      "word": " the",
+      "probability": 0.99886
+    },
+    {
+      "start": 80.93,
+      "end": 81.11,
+      "word": " break",
+      "probability": 0.9891
+    },
+    {
+      "start": 81.11,
+      "end": 81.37,
+      "word": " has",
+      "probability": 0.99898
+    },
+    {
+      "start": 81.37,
+      "end": 81.59,
+      "word": " to",
+      "probability": 0.99921
+    },
+    {
+      "start": 81.59,
+      "end": 81.69,
+      "word": " be",
+      "probability": 0.99976
+    },
+    {
+      "start": 81.69,
+      "end": 81.89,
+      "word": " on.",
+      "probability": 0.98811
+    },
+    {
+      "start": 81.89,
+      "end": 82.67,
+      "word": " but",
+      "probability": 0.47256
+    },
+    {
+      "start": 82.67,
+      "end": 82.77,
+      "word": " at",
+      "probability": 0.97013
+    },
+    {
+      "start": 82.77,
+      "end": 82.99,
+      "word": " some",
+      "probability": 0.99867
+    },
+    {
+      "start": 82.99,
+      "end": 83.27,
+      "word": " point",
+      "probability": 0.9947
+    },
+    {
+      "start": 83.27,
+      "end": 83.49,
+      "word": " the",
+      "probability": 0.85864
+    },
+    {
+      "start": 83.49,
+      "end": 83.75,
+      "word": " cell",
+      "probability": 0.99727
+    },
+    {
+      "start": 83.75,
+      "end": 84.07,
+      "word": " has",
+      "probability": 0.99425
+    },
+    {
+      "start": 84.07,
+      "end": 84.27,
+      "word": " to",
+      "probability": 0.99428
+    },
+    {
+      "start": 84.27,
+      "end": 84.55,
+      "word": " decide",
+      "probability": 0.9575
+    },
+    {
+      "start": 84.55,
+      "end": 85.53,
+      "word": " that",
+      "probability": 0.97858
+    },
+    {
+      "start": 85.53,
+      "end": 85.61,
+      "word": " the",
+      "probability": 0.99098
+    },
+    {
+      "start": 85.61,
+      "end": 85.85,
+      "word": " grapes",
+      "probability": 0.86873
+    },
+    {
+      "start": 85.85,
+      "end": 86.27,
+      "word": " must",
+      "probability": 0.99809
+    },
+    {
+      "start": 86.27,
+      "end": 86.65,
+      "word": " come",
+      "probability": 0.99768
+    },
+    {
+      "start": 86.65,
+      "end": 86.91,
+      "word": " off",
+      "probability": 0.99619
+    },
+    {
+      "start": 86.91,
+      "end": 87.65,
+      "word": " and",
+      "probability": 0.4147
+    },
+    {
+      "start": 87.65,
+      "end": 87.77,
+      "word": " we",
+      "probability": 0.99473
+    },
+    {
+      "start": 87.77,
+      "end": 88.05,
+      "word": " know",
+      "probability": 0.99891
+    },
+    {
+      "start": 88.05,
+      "end": 88.25,
+      "word": " that",
+      "probability": 0.98344
+    },
+    {
+      "start": 88.25,
+      "end": 88.37,
+      "word": " the",
+      "probability": 0.97592
+    },
+    {
+      "start": 88.37,
+      "end": 88.97,
+      "word": " scaffold",
+      "probability": 0.99478
+    },
+    {
+      "start": 88.97,
+      "end": 89.27,
+      "word": " plays",
+      "probability": 0.99278
+    },
+    {
+      "start": 89.27,
+      "end": 89.43,
+      "word": " an",
+      "probability": 0.97694
+    },
+    {
+      "start": 89.43,
+      "end": 89.83,
+      "word": " important",
+      "probability": 0.99928
+    },
+    {
+      "start": 89.83,
+      "end": 90.27,
+      "word": " but",
+      "probability": 0.87452
+    },
+    {
+      "start": 90.27,
+      "end": 90.59,
+      "word": " still",
+      "probability": 0.99511
+    },
+    {
+      "start": 90.59,
+      "end": 90.87,
+      "word": " very",
+      "probability": 0.9976
+    },
+    {
+      "start": 90.87,
+      "end": 91.49,
+      "word": " puzzling",
+      "probability": 0.99831
+    },
+    {
+      "start": 91.49,
+      "end": 92.03,
+      "word": " role",
+      "probability": 0.99769
+    },
+    {
+      "start": 92.03,
+      "end": 92.73,
+      "word": " in",
+      "probability": 0.99528
+    },
+    {
+      "start": 92.73,
+      "end": 92.89,
+      "word": " that",
+      "probability": 0.99513
+    },
+    {
+      "start": 92.89,
+      "end": 93.29,
+      "word": " decision",
+      "probability": 0.99951
+    },
+    {
+      "start": 93.29,
+      "end": 94.15,
+      "word": " and",
+      "probability": 0.96418
+    },
+    {
+      "start": 94.15,
+      "end": 94.25,
+      "word": " the",
+      "probability": 0.99152
+    },
+    {
+      "start": 94.25,
+      "end": 94.61,
+      "word": " process",
+      "probability": 0.99842
+    },
+    {
+      "start": 94.61,
+      "end": 94.83,
+      "word": " that",
+      "probability": 0.97992
+    },
+    {
+      "start": 94.83,
+      "end": 95.23,
+      "word": " follows.",
+      "probability": 0.99769
+    },
+    {
+      "start": 96.07,
+      "end": 96.45,
+      "word": " So",
+      "probability": 0.9257
+    },
+    {
+      "start": 96.45,
+      "end": 96.61,
+      "word": " my",
+      "probability": 0.89205
+    },
+    {
+      "start": 96.61,
+      "end": 96.85,
+      "word": " work",
+      "probability": 0.99834
+    },
+    {
+      "start": 96.85,
+      "end": 97.05,
+      "word": " will",
+      "probability": 0.99296
+    },
+    {
+      "start": 97.05,
+      "end": 97.57,
+      "word": " hopefully",
+      "probability": 0.9705
+    },
+    {
+      "start": 97.57,
+      "end": 98.01,
+      "word": " help",
+      "probability": 0.99353
+    },
+    {
+      "start": 98.01,
+      "end": 98.19,
+      "word": " us",
+      "probability": 0.99797
+    },
+    {
+      "start": 98.19,
+      "end": 98.75,
+      "word": " understand",
+      "probability": 0.99341
+    },
+    {
+      "start": 98.75,
+      "end": 99.19,
+      "word": " these",
+      "probability": 0.98865
+    },
+    {
+      "start": 99.19,
+      "end": 99.81,
+      "word": " relationships",
+      "probability": 0.99853
+    },
+    {
+      "start": 99.81,
+      "end": 100.47,
+      "word": " that",
+      "probability": 0.99679
+    },
+    {
+      "start": 100.47,
+      "end": 101.01,
+      "word": " regulate",
+      "probability": 0.99575
+    },
+    {
+      "start": 101.01,
+      "end": 101.89,
+      "word": " cells",
+      "probability": 0.99111
+    },
+    {
+      "start": 101.89,
+      "end": 102.97,
+      "word": " and",
+      "probability": 0.86989
+    },
+    {
+      "start": 102.97,
+      "end": 103.53,
+      "word": " if",
+      "probability": 0.8964
+    },
+    {
+      "start": 103.53,
+      "end": 103.73,
+      "word": " that",
+      "probability": 0.97825
+    },
+    {
+      "start": 103.73,
+      "end": 103.93,
+      "word": " is",
+      "probability": 0.94938
+    },
+    {
+      "start": 103.93,
+      "end": 104.67,
+      "word": " dysregulated",
+      "probability": 0.92658
+    },
+    {
+      "start": 104.67,
+      "end": 105.45,
+      "word": " causes",
+      "probability": 0.48042
+    },
+    {
+      "start": 105.45,
+      "end": 105.97,
+      "word": " diseases",
+      "probability": 0.98957
+    },
+    {
+      "start": 105.97,
+      "end": 106.65,
+      "word": " lung",
+      "probability": 0.01378
+    },
+    {
+      "start": 106.65,
+      "end": 107.05,
+      "word": " cancers.",
+      "probability": 0.67602
+    },
+    {
+      "start": 107.53,
+      "end": 107.87,
+      "word": " Thank",
+      "probability": 0.9545
+    },
+    {
+      "start": 107.87,
+      "end": 108.05,
+      "word": " you.",
+      "probability": 0.98006
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.75,
+      "end": 8.09,
+      "text": " Hello everybody, my name is Eric Alpert, and I am a freshman into graduate student at Dartmouth, where my lab studies how cells"
+    },
+    {
+      "start": 8.09,
+      "end": 11.09,
+      "text": " Decide when to grow and when to divide"
+    },
+    {
+      "start": 11.79,
+      "end": 21.23,
+      "text": " So as we all can appreciate life begins as a single cell that cell grows and divides again and again in an orchestrated dance called the cell cycle"
+    },
+    {
+      "start": 21.85,
+      "end": 22.55,
+      "text": " the cell"
+    },
+    {
+      "start": 23.39,
+      "end": 29.39,
+      "text": " That cell becomes a complex multicellular organism just like every single person in this room and"
+    },
+    {
+      "start": 29.39,
+      "end": 37.95,
+      "text": " And this process is an important series of accelerations and brakes, the gas to go and the brake pedal when it's time to stop."
+    },
+    {
+      "start": 38.73,
+      "end": 45.11,
+      "text": " And decades ago, when we made tremendous strides in understanding the molecules involved in the cell cycle,"
+    },
+    {
+      "start": 45.79,
+      "end": 53.63,
+      "text": " new cancer drugs, and a deeper understanding of our own growth and development from children to adulthood falling."
+    },
+    {
+      "start": 53.63,
+      "end": 59.67,
+      "text": " And while we've made tremendous strides since then, we are constantly learning new things"
+    },
+    {
+      "start": 59.67,
+      "end": 63.29,
+      "text": " about fundamental processes that govern all life."
+    },
+    {
+      "start": 64.11,
+      "end": 69.55,
+      "text": " And so my lab, funded by the NIH, studies the relationship between scaffolds that hold"
+    },
+    {
+      "start": 69.55,
+      "end": 75.03,
+      "text": " your DNA together and protect it, proteins called histones, and these break-hills."
+    },
+    {
+      "start": 75.67,
+      "end": 81.89,
+      "text": " When the cell grows, the scaffold holds tight to the DNA, and the break has to be on."
+    },
+    {
+      "start": 81.89,
+      "end": 88.05,
+      "text": " but at some point the cell has to decide that the grapes must come off and we know"
+    },
+    {
+      "start": 88.05,
+      "end": 93.29,
+      "text": " that the scaffold plays an important but still very puzzling role in that decision"
+    },
+    {
+      "start": 93.29,
+      "end": 99.19,
+      "text": " and the process that follows. So my work will hopefully help us understand these"
+    },
+    {
+      "start": 99.19,
+      "end": 105.97,
+      "text": " relationships that regulate cells and if that is dysregulated causes diseases"
+    },
+    {
+      "start": 105.97,
+      "end": 108.05,
+      "text": " lung cancers. Thank you."
+    }
+  ],
+  "created_at": "2026-12-07T13:26:32.276291+08:00"
+}

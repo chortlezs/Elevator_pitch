@@ -1,0 +1,102 @@
+{
+  "id": "V19",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you probably don't spend that much time daily thinking about the health of cattle.",
+      "occurrence": 0,
+      "reason": "you直接谈观众日常注意。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "附带评论",
+      "quote": "I'm going to take a random guess and say that you probably don't spend that much time daily thinking about the health of cattle.",
+      "occurrence": 0,
+      "reason": "对听众兴趣的调侃也在设定问题，是否暂离主线的旁语需核。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "I'm here to tell you that this is actually an incredibly important problem",
+      "occurrence": 0,
+      "reason": "you向听众解释重要性。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "manual inspection, where farmers basically just spend hours per day looking at their animals, trying to assess their condition.",
+      "occurrence": 0,
+      "reason": "解释人工检查形式。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "as you can imagine, this subjective process can't really catch health issues",
+      "occurrence": 0,
+      "reason": "you邀请理解人工检查局限。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "as you can imagine, this subjective process can't really catch health issues",
+      "occurrence": 0,
+      "reason": "邀请听众推想后果。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "a subcutaneous sensor board that goes underneath the skin of cattle at the base of their ear.",
+      "occurrence": 0,
+      "reason": "用位置释义皮下传感器。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "physiological signals like heart rate, breathing rate, blood oxygen, and temperature",
+      "occurrence": 0,
+      "reason": "列举生理信号。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "bovine respiratory disease, which is the most common and costly cattle health issue.",
+      "occurrence": 0,
+      "reason": "解释疾病在目标领域的所指/地位，定义较宽待核。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we hope that you're as excited about Nexa as we",
+      "occurrence": 0,
+      "reason": "you直接面向听众情绪。",
+      "uncertain": false
+    }
+  ],
+  "notes": "结尾截断；希望回答问题是邀约而非直接提问，未补造问句。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "修订附带评论：对听众兴趣的调侃也在设定问题，是否暂离主线的旁语需核。"
+    ],
+    "review_note": "重读全文；随意猜听众是否关心牛是主线引入同时关系评论，旁语改不确定；疾病成本最大并非完整定义仍不确定。"
+  },
+  "cross_review": {
+    "note": "重读全文；随意猜听众是否关心牛是主线引入同时关系评论，旁语改不确定；疾病成本最大并非完整定义仍不确定。 交叉查看A本稿全部意见后，按原文调整了2项范围/功能/不确定说明。 当前保留举例、定义、指令、观众指称、附带评论；2处仍待确认。",
+    "changes": [
+      "同标签完整分句范围统一：观众指称",
+      "同标签完整分句范围统一：指令"
+    ]
+  }
+}

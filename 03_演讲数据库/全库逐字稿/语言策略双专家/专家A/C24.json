@@ -1,0 +1,56 @@
+{
+  "id": "C24",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "附带评论",
+      "quote": "okay enough about this I think",
+      "occurrence": 0,
+      "reason": "以口语评论中断自述，转向听众关心的贡献。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "what can I bring to your company",
+      "occurrence": 0,
+      "reason": "用设问聚焦对雇主的价值。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "what can I bring to your company",
+      "occurrence": 0,
+      "reason": "your指向雇主听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "I collaborated with my team to create a lot of engaging tick tocks some of them go viral and have almost half a million views",
+      "occurrence": 0,
+      "reason": "用具体短视频经验说明创作能力。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "I want to tell you that I'm so excited about this opportunity",
+      "occurrence": 0,
+      "reason": "直接向听众表达求职态度。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "I want to show you why my last employee called me indispensable",
+      "occurrence": 0,
+      "reason": "you指向潜在雇主。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

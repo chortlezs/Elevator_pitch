@@ -1,0 +1,1215 @@
+{
+  "video_id": "A15",
+  "audio_sha256": "ef5f39dee546c87bee9f13cda1641bca1a1a287bf86547e396a206ca2edb8223",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 9.39,
+      "end": 9.91,
+      "word": " My",
+      "probability": 0.8402
+    },
+    {
+      "start": 9.91,
+      "end": 10.21,
+      "word": " laces",
+      "probability": 0.88817
+    },
+    {
+      "start": 10.21,
+      "end": 10.49,
+      "word": " may",
+      "probability": 0.9947
+    },
+    {
+      "start": 10.49,
+      "end": 10.77,
+      "word": " look",
+      "probability": 0.99354
+    },
+    {
+      "start": 10.77,
+      "end": 11.13,
+      "word": " knotted,",
+      "probability": 0.92041
+    },
+    {
+      "start": 11.45,
+      "end": 11.53,
+      "word": " but",
+      "probability": 0.99286
+    },
+    {
+      "start": 11.53,
+      "end": 11.65,
+      "word": " they",
+      "probability": 0.97782
+    },
+    {
+      "start": 11.65,
+      "end": 11.77,
+      "word": " can",
+      "probability": 0.9947
+    },
+    {
+      "start": 11.77,
+      "end": 11.99,
+      "word": " still",
+      "probability": 0.99354
+    },
+    {
+      "start": 11.99,
+      "end": 12.15,
+      "word": " be",
+      "probability": 0.99828
+    },
+    {
+      "start": 12.15,
+      "end": 12.39,
+      "word": " easily",
+      "probability": 0.99818
+    },
+    {
+      "start": 12.39,
+      "end": 12.77,
+      "word": " undone.",
+      "probability": 0.99721
+    },
+    {
+      "start": 13.25,
+      "end": 13.27,
+      "word": " But",
+      "probability": 0.98141
+    },
+    {
+      "start": 13.27,
+      "end": 13.37,
+      "word": " if",
+      "probability": 0.9677
+    },
+    {
+      "start": 13.37,
+      "end": 13.51,
+      "word": " I",
+      "probability": 0.99308
+    },
+    {
+      "start": 13.51,
+      "end": 13.75,
+      "word": " fuse",
+      "probability": 0.97
+    },
+    {
+      "start": 13.75,
+      "end": 13.93,
+      "word": " the",
+      "probability": 0.99536
+    },
+    {
+      "start": 13.93,
+      "end": 14.07,
+      "word": " ends",
+      "probability": 0.69738
+    },
+    {
+      "start": 14.07,
+      "end": 14.23,
+      "word": " to",
+      "probability": 0.99319
+    },
+    {
+      "start": 14.23,
+      "end": 14.39,
+      "word": " form",
+      "probability": 0.99642
+    },
+    {
+      "start": 14.39,
+      "end": 14.53,
+      "word": " a",
+      "probability": 0.99701
+    },
+    {
+      "start": 14.53,
+      "end": 14.73,
+      "word": " closed",
+      "probability": 0.99434
+    },
+    {
+      "start": 14.73,
+      "end": 15.07,
+      "word": " loop,",
+      "probability": 0.94981
+    },
+    {
+      "start": 15.15,
+      "end": 15.47,
+      "word": " now",
+      "probability": 0.93754
+    },
+    {
+      "start": 15.47,
+      "end": 15.63,
+      "word": " it",
+      "probability": 0.93061
+    },
+    {
+      "start": 15.63,
+      "end": 15.89,
+      "word": " can't",
+      "probability": 0.99518
+    },
+    {
+      "start": 15.89,
+      "end": 15.97,
+      "word": " be",
+      "probability": 0.99538
+    },
+    {
+      "start": 15.97,
+      "end": 16.35,
+      "word": " untied",
+      "probability": 0.96191
+    },
+    {
+      "start": 16.35,
+      "end": 16.53,
+      "word": " without",
+      "probability": 0.99687
+    },
+    {
+      "start": 16.53,
+      "end": 16.93,
+      "word": " cutting.",
+      "probability": 0.99857
+    },
+    {
+      "start": 17.31,
+      "end": 17.49,
+      "word": " This",
+      "probability": 0.9514
+    },
+    {
+      "start": 17.49,
+      "end": 17.67,
+      "word": " is",
+      "probability": 0.99171
+    },
+    {
+      "start": 17.67,
+      "end": 17.81,
+      "word": " a",
+      "probability": 0.99074
+    },
+    {
+      "start": 17.81,
+      "end": 18.13,
+      "word": " mathematical",
+      "probability": 0.99554
+    },
+    {
+      "start": 18.13,
+      "end": 18.73,
+      "word": " knot,",
+      "probability": 0.91595
+    },
+    {
+      "start": 18.93,
+      "end": 19.05,
+      "word": " a",
+      "probability": 0.99282
+    },
+    {
+      "start": 19.05,
+      "end": 19.21,
+      "word": " tangled",
+      "probability": 0.97004
+    },
+    {
+      "start": 19.21,
+      "end": 19.63,
+      "word": " loop",
+      "probability": 0.99669
+    },
+    {
+      "start": 19.63,
+      "end": 19.81,
+      "word": " that",
+      "probability": 0.99373
+    },
+    {
+      "start": 19.81,
+      "end": 20.03,
+      "word": " lives",
+      "probability": 0.9987
+    },
+    {
+      "start": 20.03,
+      "end": 20.17,
+      "word": " in",
+      "probability": 0.99895
+    },
+    {
+      "start": 20.17,
+      "end": 20.51,
+      "word": " 3D",
+      "probability": 0.878
+    },
+    {
+      "start": 20.51,
+      "end": 20.75,
+      "word": " space.",
+      "probability": 0.98849
+    },
+    {
+      "start": 21.23,
+      "end": 21.37,
+      "word": " These",
+      "probability": 0.99044
+    },
+    {
+      "start": 21.37,
+      "end": 21.53,
+      "word": " are",
+      "probability": 0.9981
+    },
+    {
+      "start": 21.53,
+      "end": 21.71,
+      "word": " just",
+      "probability": 0.99265
+    },
+    {
+      "start": 21.71,
+      "end": 21.87,
+      "word": " the",
+      "probability": 0.99213
+    },
+    {
+      "start": 21.87,
+      "end": 22.27,
+      "word": " simplest",
+      "probability": 0.93362
+    },
+    {
+      "start": 22.27,
+      "end": 22.59,
+      "word": " of",
+      "probability": 0.96958
+    },
+    {
+      "start": 22.59,
+      "end": 22.77,
+      "word": " knots,",
+      "probability": 0.86923
+    },
+    {
+      "start": 22.95,
+      "end": 23.19,
+      "word": " living",
+      "probability": 0.98715
+    },
+    {
+      "start": 23.19,
+      "end": 23.43,
+      "word": " in",
+      "probability": 0.9965
+    },
+    {
+      "start": 23.43,
+      "end": 23.55,
+      "word": " the",
+      "probability": 0.99105
+    },
+    {
+      "start": 23.55,
+      "end": 24.01,
+      "word": " infinitely",
+      "probability": 0.99393
+    },
+    {
+      "start": 24.01,
+      "end": 24.41,
+      "word": " tangled",
+      "probability": 0.98448
+    },
+    {
+      "start": 24.41,
+      "end": 24.97,
+      "word": " universe",
+      "probability": 0.9736
+    },
+    {
+      "start": 24.97,
+      "end": 25.29,
+      "word": " of",
+      "probability": 0.9972
+    },
+    {
+      "start": 25.29,
+      "end": 25.49,
+      "word": " knot",
+      "probability": 0.97488
+    },
+    {
+      "start": 25.49,
+      "end": 25.73,
+      "word": " theory.",
+      "probability": 0.99752
+    },
+    {
+      "start": 26.21,
+      "end": 26.31,
+      "word": " To",
+      "probability": 0.99174
+    },
+    {
+      "start": 26.31,
+      "end": 26.59,
+      "word": " understand",
+      "probability": 0.99782
+    },
+    {
+      "start": 26.59,
+      "end": 27.07,
+      "word": " knots",
+      "probability": 0.96239
+    },
+    {
+      "start": 27.07,
+      "end": 27.41,
+      "word": " more",
+      "probability": 0.94747
+    },
+    {
+      "start": 27.41,
+      "end": 27.67,
+      "word": " deeply,",
+      "probability": 0.99851
+    },
+    {
+      "start": 28.29,
+      "end": 28.75,
+      "word": " mathematicians",
+      "probability": 0.993
+    },
+    {
+      "start": 28.75,
+      "end": 28.89,
+      "word": " use",
+      "probability": 0.9836
+    },
+    {
+      "start": 28.89,
+      "end": 29.21,
+      "word": " tools",
+      "probability": 0.98955
+    },
+    {
+      "start": 29.21,
+      "end": 29.55,
+      "word": " called",
+      "probability": 0.993
+    },
+    {
+      "start": 29.55,
+      "end": 30.21,
+      "word": " invariance,",
+      "probability": 0.64856
+    },
+    {
+      "start": 30.35,
+      "end": 30.41,
+      "word": " which",
+      "probability": 0.99832
+    },
+    {
+      "start": 30.41,
+      "end": 30.53,
+      "word": " are",
+      "probability": 0.9989
+    },
+    {
+      "start": 30.53,
+      "end": 30.87,
+      "word": " properties",
+      "probability": 0.99674
+    },
+    {
+      "start": 30.87,
+      "end": 31.29,
+      "word": " that",
+      "probability": 0.99802
+    },
+    {
+      "start": 31.29,
+      "end": 31.49,
+      "word": " stay",
+      "probability": 0.99029
+    },
+    {
+      "start": 31.49,
+      "end": 31.63,
+      "word": " the",
+      "probability": 0.9984
+    },
+    {
+      "start": 31.63,
+      "end": 31.81,
+      "word": " same",
+      "probability": 0.99881
+    },
+    {
+      "start": 31.81,
+      "end": 32.01,
+      "word": " no",
+      "probability": 0.82171
+    },
+    {
+      "start": 32.01,
+      "end": 32.25,
+      "word": " matter",
+      "probability": 0.9992
+    },
+    {
+      "start": 32.25,
+      "end": 32.57,
+      "word": " what",
+      "probability": 0.98433
+    },
+    {
+      "start": 32.57,
+      "end": 32.75,
+      "word": " the",
+      "probability": 0.99196
+    },
+    {
+      "start": 32.75,
+      "end": 32.93,
+      "word": " knot",
+      "probability": 0.99816
+    },
+    {
+      "start": 32.93,
+      "end": 33.21,
+      "word": " looks",
+      "probability": 0.99538
+    },
+    {
+      "start": 33.21,
+      "end": 33.51,
+      "word": " like.",
+      "probability": 0.99638
+    },
+    {
+      "start": 33.79,
+      "end": 34.13,
+      "word": " Invariance",
+      "probability": 0.64921
+    },
+    {
+      "start": 34.13,
+      "end": 34.23,
+      "word": " can",
+      "probability": 0.99609
+    },
+    {
+      "start": 34.23,
+      "end": 34.37,
+      "word": " be",
+      "probability": 0.99862
+    },
+    {
+      "start": 34.37,
+      "end": 34.47,
+      "word": " in",
+      "probability": 0.99426
+    },
+    {
+      "start": 34.47,
+      "end": 34.73,
+      "word": " various",
+      "probability": 0.99909
+    },
+    {
+      "start": 34.73,
+      "end": 35.09,
+      "word": " forms,",
+      "probability": 0.98446
+    },
+    {
+      "start": 35.09,
+      "end": 35.41,
+      "word": " such",
+      "probability": 0.99861
+    },
+    {
+      "start": 35.41,
+      "end": 35.71,
+      "word": " as",
+      "probability": 0.99797
+    },
+    {
+      "start": 35.71,
+      "end": 35.85,
+      "word": " a",
+      "probability": 0.69541
+    },
+    {
+      "start": 35.85,
+      "end": 36.17,
+      "word": " number,",
+      "probability": 0.99271
+    },
+    {
+      "start": 36.45,
+      "end": 36.69,
+      "word": " equations,",
+      "probability": 0.99059
+    },
+    {
+      "start": 37.23,
+      "end": 37.31,
+      "word": " and",
+      "probability": 0.99827
+    },
+    {
+      "start": 37.31,
+      "end": 37.57,
+      "word": " pictures.",
+      "probability": 0.98935
+    },
+    {
+      "start": 37.57,
+      "end": 38.03,
+      "word": " One",
+      "probability": 0.64677
+    },
+    {
+      "start": 38.03,
+      "end": 38.17,
+      "word": " of",
+      "probability": 0.99716
+    },
+    {
+      "start": 38.17,
+      "end": 38.27,
+      "word": " the",
+      "probability": 0.99453
+    },
+    {
+      "start": 38.27,
+      "end": 38.43,
+      "word": " most",
+      "probability": 0.99278
+    },
+    {
+      "start": 38.43,
+      "end": 39.11,
+      "word": " powerful",
+      "probability": 0.99446
+    },
+    {
+      "start": 39.11,
+      "end": 39.73,
+      "word": " invariants",
+      "probability": 0.77232
+    },
+    {
+      "start": 39.73,
+      "end": 39.91,
+      "word": " comes",
+      "probability": 0.98265
+    },
+    {
+      "start": 39.91,
+      "end": 40.11,
+      "word": " in",
+      "probability": 0.99587
+    },
+    {
+      "start": 40.11,
+      "end": 40.17,
+      "word": " a",
+      "probability": 0.99365
+    },
+    {
+      "start": 40.17,
+      "end": 40.53,
+      "word": " package",
+      "probability": 0.99749
+    },
+    {
+      "start": 40.53,
+      "end": 41.01,
+      "word": " called",
+      "probability": 0.99385
+    },
+    {
+      "start": 41.01,
+      "end": 41.43,
+      "word": " not",
+      "probability": 0.18054
+    },
+    {
+      "start": 41.43,
+      "end": 41.77,
+      "word": "-flur",
+      "probability": 0.49626
+    },
+    {
+      "start": 41.77,
+      "end": 42.23,
+      "word": " homology.",
+      "probability": 0.70192
+    },
+    {
+      "start": 42.55,
+      "end": 42.81,
+      "word": " Not",
+      "probability": 0.87056
+    },
+    {
+      "start": 42.81,
+      "end": 42.99,
+      "word": "-flur",
+      "probability": 0.8772
+    },
+    {
+      "start": 42.99,
+      "end": 43.49,
+      "word": " homology",
+      "probability": 0.96785
+    },
+    {
+      "start": 43.49,
+      "end": 43.67,
+      "word": " is",
+      "probability": 0.96249
+    },
+    {
+      "start": 43.67,
+      "end": 43.75,
+      "word": " a",
+      "probability": 0.99483
+    },
+    {
+      "start": 43.75,
+      "end": 44.01,
+      "word": " machine.",
+      "probability": 0.99706
+    },
+    {
+      "start": 44.61,
+      "end": 44.65,
+      "word": " It",
+      "probability": 0.96134
+    },
+    {
+      "start": 44.65,
+      "end": 44.89,
+      "word": " takes",
+      "probability": 0.99688
+    },
+    {
+      "start": 44.89,
+      "end": 45.03,
+      "word": " its",
+      "probability": 0.40533
+    },
+    {
+      "start": 45.03,
+      "end": 45.43,
+      "word": " input,",
+      "probability": 0.99428
+    },
+    {
+      "start": 45.61,
+      "end": 45.67,
+      "word": " a",
+      "probability": 0.98119
+    },
+    {
+      "start": 45.67,
+      "end": 46.03,
+      "word": " Hagar",
+      "probability": 0.61145
+    },
+    {
+      "start": 46.03,
+      "end": 46.31,
+      "word": " diagram,",
+      "probability": 0.96232
+    },
+    {
+      "start": 46.77,
+      "end": 46.83,
+      "word": " which",
+      "probability": 0.97409
+    },
+    {
+      "start": 46.83,
+      "end": 46.95,
+      "word": " is",
+      "probability": 0.99786
+    },
+    {
+      "start": 46.95,
+      "end": 47.07,
+      "word": " a",
+      "probability": 0.96458
+    },
+    {
+      "start": 47.07,
+      "end": 47.29,
+      "word": " special",
+      "probability": 0.99706
+    },
+    {
+      "start": 47.29,
+      "end": 47.67,
+      "word": " picture",
+      "probability": 0.99555
+    },
+    {
+      "start": 47.67,
+      "end": 47.83,
+      "word": " of",
+      "probability": 0.98574
+    },
+    {
+      "start": 47.83,
+      "end": 47.91,
+      "word": " the",
+      "probability": 0.99587
+    },
+    {
+      "start": 47.91,
+      "end": 48.11,
+      "word": " knot,",
+      "probability": 0.7493
+    },
+    {
+      "start": 48.37,
+      "end": 48.53,
+      "word": " and",
+      "probability": 0.98594
+    },
+    {
+      "start": 48.53,
+      "end": 48.81,
+      "word": " produces",
+      "probability": 0.98889
+    },
+    {
+      "start": 48.81,
+      "end": 49.23,
+      "word": " the",
+      "probability": 0.99243
+    },
+    {
+      "start": 49.23,
+      "end": 49.75,
+      "word": " infinity",
+      "probability": 0.7407
+    },
+    {
+      "start": 49.75,
+      "end": 50.17,
+      "word": " not",
+      "probability": 0.31445
+    },
+    {
+      "start": 50.17,
+      "end": 50.51,
+      "word": "-flur",
+      "probability": 0.97864
+    },
+    {
+      "start": 50.51,
+      "end": 50.85,
+      "word": " complex,",
+      "probability": 0.99256
+    },
+    {
+      "start": 51.25,
+      "end": 51.31,
+      "word": " or",
+      "probability": 0.99432
+    },
+    {
+      "start": 51.31,
+      "end": 51.77,
+      "word": " CFK",
+      "probability": 0.86444
+    },
+    {
+      "start": 51.77,
+      "end": 51.99,
+      "word": " infinity.",
+      "probability": 0.64509
+    },
+    {
+      "start": 52.67,
+      "end": 52.95,
+      "word": " This",
+      "probability": 0.99015
+    },
+    {
+      "start": 52.95,
+      "end": 53.25,
+      "word": " is",
+      "probability": 0.99352
+    },
+    {
+      "start": 53.25,
+      "end": 53.37,
+      "word": " the",
+      "probability": 0.88239
+    },
+    {
+      "start": 53.37,
+      "end": 53.93,
+      "word": " invariant,",
+      "probability": 0.99186
+    },
+    {
+      "start": 54.11,
+      "end": 54.27,
+      "word": " a",
+      "probability": 0.98809
+    },
+    {
+      "start": 54.27,
+      "end": 54.99,
+      "word": " multilayered",
+      "probability": 0.8439
+    },
+    {
+      "start": 54.99,
+      "end": 55.63,
+      "word": " algebraic",
+      "probability": 0.97536
+    },
+    {
+      "start": 55.63,
+      "end": 56.05,
+      "word": " structure.",
+      "probability": 0.99794
+    },
+    {
+      "start": 56.35,
+      "end": 56.47,
+      "word": " I",
+      "probability": 0.99339
+    },
+    {
+      "start": 56.47,
+      "end": 56.79,
+      "word": " simplify",
+      "probability": 0.99039
+    },
+    {
+      "start": 56.79,
+      "end": 57.69,
+      "word": " CFK",
+      "probability": 0.74968
+    },
+    {
+      "start": 57.69,
+      "end": 57.93,
+      "word": " in",
+      "probability": 0.85201
+    },
+    {
+      "start": 57.93,
+      "end": 58.09,
+      "word": " my",
+      "probability": 0.99835
+    },
+    {
+      "start": 58.09,
+      "end": 58.43,
+      "word": " research",
+      "probability": 0.99901
+    },
+    {
+      "start": 58.43,
+      "end": 58.79,
+      "word": " using",
+      "probability": 0.96164
+    },
+    {
+      "start": 58.79,
+      "end": 58.97,
+      "word": " a",
+      "probability": 0.99545
+    },
+    {
+      "start": 58.97,
+      "end": 59.23,
+      "word": " method",
+      "probability": 0.99928
+    },
+    {
+      "start": 59.23,
+      "end": 59.57,
+      "word": " called",
+      "probability": 0.99441
+    },
+    {
+      "start": 59.57,
+      "end": 59.87,
+      "word": " persistence,",
+      "probability": 0.82568
+    },
+    {
+      "start": 60.63,
+      "end": 60.81,
+      "word": " a",
+      "probability": 0.99499
+    },
+    {
+      "start": 60.81,
+      "end": 60.99,
+      "word": " kind",
+      "probability": 0.98246
+    },
+    {
+      "start": 60.99,
+      "end": 61.15,
+      "word": " of",
+      "probability": 0.99865
+    },
+    {
+      "start": 61.15,
+      "end": 61.37,
+      "word": " scanner",
+      "probability": 0.99779
+    },
+    {
+      "start": 61.37,
+      "end": 61.71,
+      "word": " that",
+      "probability": 0.99772
+    },
+    {
+      "start": 61.71,
+      "end": 61.89,
+      "word": " extracts",
+      "probability": 0.99253
+    },
+    {
+      "start": 61.89,
+      "end": 62.45,
+      "word": " only",
+      "probability": 0.99258
+    },
+    {
+      "start": 62.45,
+      "end": 62.65,
+      "word": " the",
+      "probability": 0.99814
+    },
+    {
+      "start": 62.65,
+      "end": 62.99,
+      "word": " essential",
+      "probability": 0.98019
+    },
+    {
+      "start": 62.99,
+      "end": 63.57,
+      "word": " patterns.",
+      "probability": 0.39918
+    },
+    {
+      "start": 63.57,
+      "end": 64.05,
+      "word": " The",
+      "probability": 0.84666
+    },
+    {
+      "start": 64.05,
+      "end": 64.21,
+      "word": " goal",
+      "probability": 0.98842
+    },
+    {
+      "start": 64.21,
+      "end": 64.43,
+      "word": " is",
+      "probability": 0.98533
+    },
+    {
+      "start": 64.43,
+      "end": 64.57,
+      "word": " to",
+      "probability": 0.98338
+    },
+    {
+      "start": 64.57,
+      "end": 64.75,
+      "word": " use",
+      "probability": 0.99718
+    },
+    {
+      "start": 64.75,
+      "end": 64.85,
+      "word": " this",
+      "probability": 0.99599
+    },
+    {
+      "start": 64.85,
+      "end": 65.19,
+      "word": " method",
+      "probability": 0.99864
+    },
+    {
+      "start": 65.19,
+      "end": 65.39,
+      "word": " to",
+      "probability": 0.98866
+    },
+    {
+      "start": 65.39,
+      "end": 65.53,
+      "word": " find",
+      "probability": 0.99749
+    },
+    {
+      "start": 65.53,
+      "end": 65.71,
+      "word": " a",
+      "probability": 0.99529
+    },
+    {
+      "start": 65.71,
+      "end": 65.97,
+      "word": " formal",
+      "probability": 0.99869
+    },
+    {
+      "start": 65.97,
+      "end": 66.43,
+      "word": " classification",
+      "probability": 0.99878
+    },
+    {
+      "start": 66.43,
+      "end": 67.01,
+      "word": " of",
+      "probability": 0.99809
+    },
+    {
+      "start": 67.01,
+      "end": 67.17,
+      "word": " this",
+      "probability": 0.99011
+    },
+    {
+      "start": 67.17,
+      "end": 67.49,
+      "word": " powerful",
+      "probability": 0.9976
+    },
+    {
+      "start": 67.49,
+      "end": 68.13,
+      "word": " invariant",
+      "probability": 0.89948
+    },
+    {
+      "start": 68.13,
+      "end": 68.67,
+      "word": " CFK",
+      "probability": 0.87791
+    },
+    {
+      "start": 68.67,
+      "end": 69.19,
+      "word": " infinity.",
+      "probability": 0.69939
+    }
+  ],
+  "segments": [
+    {
+      "start": 9.39,
+      "end": 12.77,
+      "text": " My laces may look knotted, but they can still be easily undone."
+    },
+    {
+      "start": 13.25,
+      "end": 16.93,
+      "text": " But if I fuse the ends to form a closed loop, now it can't be untied without cutting."
+    },
+    {
+      "start": 17.31,
+      "end": 20.75,
+      "text": " This is a mathematical knot, a tangled loop that lives in 3D space."
+    },
+    {
+      "start": 21.23,
+      "end": 25.73,
+      "text": " These are just the simplest of knots, living in the infinitely tangled universe of knot theory."
+    },
+    {
+      "start": 26.21,
+      "end": 30.21,
+      "text": " To understand knots more deeply, mathematicians use tools called invariance,"
+    },
+    {
+      "start": 30.35,
+      "end": 33.51,
+      "text": " which are properties that stay the same no matter what the knot looks like."
+    },
+    {
+      "start": 33.79,
+      "end": 37.57,
+      "text": " Invariance can be in various forms, such as a number, equations, and pictures."
+    },
+    {
+      "start": 37.57,
+      "end": 42.23,
+      "text": " One of the most powerful invariants comes in a package called not-flur homology."
+    },
+    {
+      "start": 42.55,
+      "end": 44.01,
+      "text": " Not-flur homology is a machine."
+    },
+    {
+      "start": 44.61,
+      "end": 48.81,
+      "text": " It takes its input, a Hagar diagram, which is a special picture of the knot, and produces"
+    },
+    {
+      "start": 48.81,
+      "end": 51.99,
+      "text": " the infinity not-flur complex, or CFK infinity."
+    },
+    {
+      "start": 52.67,
+      "end": 56.05,
+      "text": " This is the invariant, a multilayered algebraic structure."
+    },
+    {
+      "start": 56.35,
+      "end": 61.71,
+      "text": " I simplify CFK in my research using a method called persistence, a kind of scanner that"
+    },
+    {
+      "start": 61.71,
+      "end": 63.57,
+      "text": " extracts only the essential patterns."
+    },
+    {
+      "start": 63.57,
+      "end": 69.19,
+      "text": " The goal is to use this method to find a formal classification of this powerful invariant CFK infinity."
+    }
+  ],
+  "created_at": "2026-12-07T13:23:47.236503+08:00"
+}

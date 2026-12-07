@@ -1,0 +1,73 @@
+{
+  "id": "V22",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Hello everyone.",
+      "occurrence": 0,
+      "reason": "称呼全体听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you put by that you install next to your pool pump",
+      "occurrence": 0,
+      "reason": "you/your将观众代入泳池拥有者。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "how to rebalance your pool.",
+      "occurrence": 0,
+      "reason": "your联系观众泳池。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "managing your own pool should be easy, reliable, and affordable.",
+      "occurrence": 0,
+      "reason": "your直接向拥有者说话。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "thank you so much for your time",
+      "occurrence": 0,
+      "reason": "向观众致谢。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "vote for us and help us make a splash in the pool industry.",
+      "occurrence": 0,
+      "reason": "请求投票支持。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "再次致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "重读全文；用户you代入与投票指令不同层功能均保留；50%比较未足以推重述，不加。"
+  },
+  "cross_review": {
+    "note": "重读全文；用户you代入与投票指令不同层功能均保留；50%比较未足以推重述，不加。 交叉查看A本稿全部意见后，本稿未发现需要采纳的额外标签或范围修改。 当前保留指令、观众指称；0处仍待确认。",
+    "changes": []
+  }
+}

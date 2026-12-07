@@ -1,0 +1,48 @@
+{
+  "id": "V49",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we have all been on a self-loathing journey",
+      "occurrence": 0,
+      "reason": "we all将疫情经历共享给观众，词义错识严重。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "the most vulnerable, including women and children.",
+      "occurrence": 0,
+      "reason": "以女性儿童说明脆弱群体。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Greenbasket makes you stay home most with your fruits and vegetables",
+      "occurrence": 0,
+      "reason": "you/your直接面向居家用户，文本严重错识。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "stay home, stay safe, and let us take the risk.",
+      "occurrence": 0,
+      "reason": "要求居家、由服务承担配送风险。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "致谢观众。",
+      "uncertain": false
+    }
+  ],
+  "notes": "标题Traza与正文Greenbasket不一致，ASR明显失真，不能据文本判定营养或技术事实；只保留可辨资源。"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "C31",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "the buom those massive underwater Cliffs",
+      "occurrence": 0,
+      "reason": "解释所指水下地形，词名错识。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "tell and engaging stories for you",
+      "occurrence": 0,
+      "reason": "you直接面向观看者。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "thanks for your consideration",
+      "occurrence": 0,
+      "reason": "your向招聘者致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": "歌词片段与口播并存，缩写全称缺失不补造。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "重读全文；thanks for watching中省略you不强加指称；buom同位释义错识保持不确定，for you是受众。"
+  }
+}

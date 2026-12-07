@@ -1,0 +1,194 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=c4EZtyHzxxA",
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.56,
+      "end": 6.08,
+      "text": "UT's campus is huge and for most"
+    },
+    {
+      "start": 2.879,
+      "end": 9.28,
+      "text": "students getting around is easy but for"
+    },
+    {
+      "start": 6.08,
+      "end": 11.2,
+      "text": "wheelchair users it's a different story"
+    },
+    {
+      "start": 9.28,
+      "end": 14.599,
+      "text": "ever tried finding an accessible"
+    },
+    {
+      "start": 11.2,
+      "end": 16.68,
+      "text": "entrance yeah good luck Google Maps and"
+    },
+    {
+      "start": 14.599,
+      "end": 19.08,
+      "text": "Apple Maps will take you somewhere but"
+    },
+    {
+      "start": 16.68,
+      "end": 21.119,
+      "text": "rarely to the right spot and when they"
+    },
+    {
+      "start": 19.08,
+      "end": 23.279,
+      "text": "do the entrance feels less like a"
+    },
+    {
+      "start": 21.119,
+      "end": 26.359,
+      "text": "doorway and more like a hidden level in"
+    },
+    {
+      "start": 23.279,
+      "end": 29.72,
+      "text": "a video game tucked away and impossible"
+    },
+    {
+      "start": 26.359,
+      "end": 32.719,
+      "text": "to find that's where able comes in hi"
+    },
+    {
+      "start": 29.72,
+      "end": 34.92,
+      "text": "I'm s foils and I'm an English major but"
+    },
+    {
+      "start": 32.719,
+      "end": 36.96,
+      "text": "I'm completing research within the"
+    },
+    {
+      "start": 34.92,
+      "end": 38.68,
+      "text": "Digital Arts and Media bridging"
+    },
+    {
+      "start": 36.96,
+      "end": 40.719,
+      "text": "disciplines program inspired by my"
+    },
+    {
+      "start": 38.68,
+      "end": 43.6,
+      "text": "sister a wheelchair user and the"
+    },
+    {
+      "start": 40.719,
+      "end": 45.719,
+      "text": "limitations of traditional map apps my"
+    },
+    {
+      "start": 43.6,
+      "end": 49.16,
+      "text": "research project focuses on creating a"
+    },
+    {
+      "start": 45.719,
+      "end": 51.879,
+      "text": "revolutionary interface using 360°"
+    },
+    {
+      "start": 49.16,
+      "end": 54.6,
+      "text": "Imaging it provides clear GPS guided"
+    },
+    {
+      "start": 51.879,
+      "end": 57.719,
+      "text": "directions to accessible"
+    },
+    {
+      "start": 54.6,
+      "end": 60.039,
+      "text": "entrances accessibility isn't one size"
+    },
+    {
+      "start": 57.719,
+      "end": 62.719,
+      "text": "fits all a ramp might work for one"
+    },
+    {
+      "start": 60.039,
+      "end": 65.199,
+      "text": "person but be impossible for another the"
+    },
+    {
+      "start": 62.719,
+      "end": 67.88,
+      "text": "only way to truly prepare for obstacles"
+    },
+    {
+      "start": 65.199,
+      "end": 70.32,
+      "text": "ahead of time is through real immersive"
+    },
+    {
+      "start": 67.88,
+      "end": 73.799,
+      "text": "visuals that's why able doesn't just use"
+    },
+    {
+      "start": 70.32,
+      "end": 76.56,
+      "text": "symbols on a map it provides actual 360°"
+    },
+    {
+      "start": 73.799,
+      "end": 79.32,
+      "text": "views of entrances and Pathways with"
+    },
+    {
+      "start": 76.56,
+      "end": 81.079,
+      "text": "able students can see every curb incline"
+    },
+    {
+      "start": 79.32,
+      "end": 83.159,
+      "text": "or obstruction before they even leave"
+    },
+    {
+      "start": 81.079,
+      "end": 85.84,
+      "text": "home it doesn't just guide you to an"
+    },
+    {
+      "start": 83.159,
+      "end": 89.98,
+      "text": "accessible entrance it helps you see"
+    },
+    {
+      "start": 85.84,
+      "end": 95.98,
+      "text": "it a in"
+    },
+    {
+      "start": 89.98,
+      "end": 95.98,
+      "text": "[Music]"
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=c4EZtyHzxxA",
+  "caption_type": "自动字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:18.857690+08:00",
+  "source_page": "https://www.youtube.com/watch?v=c4EZtyHzxxA",
+  "video_metadata": {
+    "title": "ABLE: an accessibility mapping interface",
+    "author": "Devon Voyles",
+    "lengthSeconds": "97",
+    "videoId": "c4EZtyHzxxA"
+  }
+}

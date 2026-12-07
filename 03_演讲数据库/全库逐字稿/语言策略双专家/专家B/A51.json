@@ -1,0 +1,24 @@
+{
+  "id": "A51",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Every year we produce over 400 million tons of plastic waste.",
+      "occurrence": 0,
+      "reason": "we将垃圾产生与共同社会相连。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "so even you could do [music] it at home.",
+      "occurrence": 0,
+      "reason": "you直接将技术可及性联系观众。",
+      "uncertain": false
+    }
+  ],
+  "notes": "at USF we为学校研究共同体，未认定当前听众都属于。"
+}

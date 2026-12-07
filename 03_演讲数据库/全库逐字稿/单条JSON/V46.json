@@ -1,0 +1,147 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "Kaltura 平台字幕（制作方式未标明） / 公开播放器 · https://www.play.mdx.ac.uk/media/Rachel%2BBakhach%2B-%2BCaseMaster/1_nvqa7obz/411068722",
+  "language": "en_gb",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.44,
+      "text": "For law students,"
+    },
+    {
+      "start": 1.44,
+      "end": 3.92,
+      "text": "the main challenge is not understanding"
+    },
+    {
+      "start": 3.92,
+      "end": 6.12,
+      "text": "the law because students already"
+    },
+    {
+      "start": 6.12,
+      "end": 9.44,
+      "text": "have access to case summaries to AI."
+    },
+    {
+      "start": 9.44,
+      "end": 12.44,
+      "text": "The real challenge is remembering"
+    },
+    {
+      "start": 12.44,
+      "end": 14.8,
+      "text": "cases and law students"
+    },
+    {
+      "start": 14.8,
+      "end": 16.8,
+      "text": "have hundreds of cases to remember,"
+    },
+    {
+      "start": 16.8,
+      "end": 19.52,
+      "text": "yet most of the revision methods"
+    },
+    {
+      "start": 19.52,
+      "end": 20.92,
+      "text": "still rely on passive"
+    },
+    {
+      "start": 20.92,
+      "end": 22.6,
+      "text": "reading and memorization."
+    },
+    {
+      "start": 22.6,
+      "end": 24.96,
+      "text": "That's why I'm building case master,"
+    },
+    {
+      "start": 24.96,
+      "end": 27.76,
+      "text": "an active recall platform that will help"
+    },
+    {
+      "start": 27.76,
+      "end": 29.6,
+      "text": "students master case law"
+    },
+    {
+      "start": 29.6,
+      "end": 30.96,
+      "text": "through interactive and"
+    },
+    {
+      "start": 30.96,
+      "end": 32.64,
+      "text": "exam focused practise."
+    },
+    {
+      "start": 32.64,
+      "end": 36.16,
+      "text": "So instead of helping students read more,"
+    },
+    {
+      "start": 36.16,
+      "end": 40.04,
+      "text": "case master will help them remember more."
+    },
+    {
+      "start": 40.04,
+      "end": 42.36,
+      "text": "The demand is already there."
+    },
+    {
+      "start": 42.36,
+      "end": 44.44,
+      "text": "86% of the students"
+    },
+    {
+      "start": 44.44,
+      "end": 45.96,
+      "text": "surveyed said a tool like"
+    },
+    {
+      "start": 45.96,
+      "end": 47.76,
+      "text": "this would be extremely useful,"
+    },
+    {
+      "start": 47.76,
+      "end": 49.4,
+      "text": "and 20 students already"
+    },
+    {
+      "start": 49.4,
+      "end": 51.64,
+      "text": "signed up for early access."
+    },
+    {
+      "start": 51.64,
+      "end": 55.4,
+      "text": "So today, I'm seeking 5,000 pounds to build"
+    },
+    {
+      "start": 55.4,
+      "end": 57.4,
+      "text": "the a MVP and transform"
+    },
+    {
+      "start": 57.4,
+      "end": 60.52,
+      "text": "the way law students learn case law."
+    }
+  ],
+  "video_url": "https://www.play.mdx.ac.uk/media/Rachel%2BBakhach%2B-%2BCaseMaster/1_nvqa7obz/411068722",
+  "caption_type": "平台字幕，人工/自动未确认",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:45:30.844553+08:00",
+  "video_metadata": {
+    "title": "Rachel Bakhach - CaseMaster",
+    "duration": 60,
+    "id": "1_nvqa7obz"
+  }
+}

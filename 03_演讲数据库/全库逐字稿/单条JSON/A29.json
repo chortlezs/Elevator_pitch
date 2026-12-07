@@ -1,0 +1,289 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=v_nfTREEHo0",
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.52,
+      "end": 4.759,
+      "text": "the food we eat the air we breathe the"
+    },
+    {
+      "start": 2.52,
+      "end": 7.439,
+      "text": "medicine we use to heal these critical"
+    },
+    {
+      "start": 4.759,
+      "end": 9.599,
+      "text": "aspects of Life depend on biodiversity"
+    },
+    {
+      "start": 7.439,
+      "end": 11.719,
+      "text": "take salamanders for instance although"
+    },
+    {
+      "start": 9.599,
+      "end": 13.519,
+      "text": "they are rarely seen hidden away under"
+    },
+    {
+      "start": 11.719,
+      "end": 15.879,
+      "text": "rocks and in caves they're important"
+    },
+    {
+      "start": 13.519,
+      "end": 18.6,
+      "text": "members of our ecosystems contributing"
+    },
+    {
+      "start": 15.879,
+      "end": 20.519,
+      "text": "to nutrient cycling decomposition rates"
+    },
+    {
+      "start": 18.6,
+      "end": 21.64,
+      "text": "medical research and indications of"
+    },
+    {
+      "start": 20.519,
+      "end": 24.119,
+      "text": "Environmental"
+    },
+    {
+      "start": 21.64,
+      "end": 26.279,
+      "text": "Quality one intriguing question emerges"
+    },
+    {
+      "start": 24.119,
+      "end": 27.92,
+      "text": "from their ecological significance how"
+    },
+    {
+      "start": 26.279,
+      "end": 30.56,
+      "text": "have the salamanders deep in the caves"
+    },
+    {
+      "start": 27.92,
+      "end": 33.079,
+      "text": "of Texas adapted to their dark"
+    },
+    {
+      "start": 30.56,
+      "end": 35.079,
+      "text": "habitats cave delant salamanders have"
+    },
+    {
+      "start": 33.079,
+      "end": 37.16,
+      "text": "lost their eyes gained hide in senses"
+    },
+    {
+      "start": 35.079,
+      "end": 38.48,
+      "text": "and adapted to Eternal Darkness through"
+    },
+    {
+      "start": 37.16,
+      "end": 40.44,
+      "text": "conversion"
+    },
+    {
+      "start": 38.48,
+      "end": 42.52,
+      "text": "Evolution we've been studying these"
+    },
+    {
+      "start": 40.44,
+      "end": 45.16,
+      "text": "adaptations at the molecular"
+    },
+    {
+      "start": 42.52,
+      "end": 47.079,
+      "text": "level this isn't just a salamander story"
+    },
+    {
+      "start": 45.16,
+      "end": 49.079,
+      "text": "it's a window into the resilience of"
+    },
+    {
+      "start": 47.079,
+      "end": 51.559,
+      "text": "Life how it evolves to overcome the"
+    },
+    {
+      "start": 49.079,
+      "end": 54.079,
+      "text": "challenges of an extreme"
+    },
+    {
+      "start": 51.559,
+      "end": 55.96,
+      "text": "environment we collected RNA from 20"
+    },
+    {
+      "start": 54.079,
+      "end": 58.16,
+      "text": "salamander species including cave and"
+    },
+    {
+      "start": 55.96,
+      "end": 60.48,
+      "text": "surface dwellers using computational"
+    },
+    {
+      "start": 58.16,
+      "end": 62.399,
+      "text": "pipelines we assembled their RNA frag"
+    },
+    {
+      "start": 60.48,
+      "end": 64.36,
+      "text": "and annotated them to identify genes"
+    },
+    {
+      "start": 62.399,
+      "end": 66.479,
+      "text": "associate with Subterranean"
+    },
+    {
+      "start": 64.36,
+      "end": 68.08,
+      "text": "characteristics next we use another"
+    },
+    {
+      "start": 66.479,
+      "end": 70.68,
+      "text": "automated pipeline to detect"
+    },
+    {
+      "start": 68.08,
+      "end": 73.88,
+      "text": "evolutionary hotpots the genes under"
+    },
+    {
+      "start": 70.68,
+      "end": 76.6,
+      "text": "positive selection by Evolution to drive"
+    },
+    {
+      "start": 73.88,
+      "end": 79.04,
+      "text": "change as undergrads new to research and"
+    },
+    {
+      "start": 76.6,
+      "end": 80.88,
+      "text": "computational biology we faced a steep"
+    },
+    {
+      "start": 79.04,
+      "end": 82.96,
+      "text": "learning curve in maneuvering the Linux"
+    },
+    {
+      "start": 80.88,
+      "end": 85.64,
+      "text": "command line troubleshooting pipelines"
+    },
+    {
+      "start": 82.96,
+      "end": 88.0,
+      "text": "and adapting programs we thank Dr Tom"
+    },
+    {
+      "start": 85.64,
+      "end": 91.119,
+      "text": "devit peer mentors and UT's Computing"
+    },
+    {
+      "start": 88.0,
+      "end": 93.119,
+      "text": "facility staff on their guidance"
+    },
+    {
+      "start": 91.119,
+      "end": 94.759,
+      "text": "this work isn't just about salamanders"
+    },
+    {
+      "start": 93.119,
+      "end": 97.2,
+      "text": "by revealing how the environment can"
+    },
+    {
+      "start": 94.759,
+      "end": 99.399,
+      "text": "drive adaptation we can better protect"
+    },
+    {
+      "start": 97.2,
+      "end": 101.84,
+      "text": "endangered species and changing climates"
+    },
+    {
+      "start": 99.399,
+      "end": 103.92,
+      "text": "in humans we can unlock insights about"
+    },
+    {
+      "start": 101.84,
+      "end": 105.96,
+      "text": "Vision disorders limb generation and"
+    },
+    {
+      "start": 103.92,
+      "end": 108.159,
+      "text": "crano facial"
+    },
+    {
+      "start": 105.96,
+      "end": 110.759,
+      "text": "abnormalities evolution is Nature's"
+    },
+    {
+      "start": 108.159,
+      "end": 113.399,
+      "text": "greatest innovator and biodiversity is"
+    },
+    {
+      "start": 110.759,
+      "end": 115.64,
+      "text": "nature itself studies like this help us"
+    },
+    {
+      "start": 113.399,
+      "end": 117.84,
+      "text": "contribute to safeguards for not only"
+    },
+    {
+      "start": 115.64,
+      "end": 121.84,
+      "text": "our small local salamanders but the"
+    },
+    {
+      "start": 117.84,
+      "end": 121.84,
+      "text": "entirety of our natural heritage"
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=v_nfTREEHo0",
+  "caption_type": "自动字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:13.227214+08:00",
+  "source_page": "https://www.youtube.com/watch?v=v_nfTREEHo0",
+  "video_metadata": {
+    "title": "From Light to Darkness: How Salamanders Adapted to Life Underground (Texas Research Showdown)",
+    "author": "Rhea Lazar",
+    "lengthSeconds": "121",
+    "videoId": "v_nfTREEHo0"
+  }
+}

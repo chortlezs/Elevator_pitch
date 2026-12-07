@@ -1,0 +1,32 @@
+{
+  "id": "V34",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "one in four of us face mental ill health every day.",
+      "occurrence": 0,
+      "reason": "us把英国听众纳入心理健康群体。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Invest in Ok(ish) and change how we care for each other",
+      "occurrence": 0,
+      "reason": "请求听众投资并改变支持方式。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "how we care for each other",
+      "occurrence": 0,
+      "reason": "we将听众纳入彼此关怀。",
+      "uncertain": false
+    }
+  ],
+  "notes": "卡片上的you got this是引文，不当讲者对当前听众指称。个人经历为项目动机，不当旁语。"
+}

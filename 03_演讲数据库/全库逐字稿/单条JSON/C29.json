@@ -1,0 +1,154 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=K7jNhuzrn6c",
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.64,
+      "end": 6.64,
+      "text": "hi my name is Alex Reed I'm 25 years old"
+    },
+    {
+      "start": 4.72,
+      "end": 8.679,
+      "text": "from Kingston Ontario Canada snow is"
+    },
+    {
+      "start": 6.64,
+      "end": 10.2,
+      "text": "deep here folks so excuse wobbling I"
+    },
+    {
+      "start": 8.679,
+      "end": 12.28,
+      "text": "wasn't really sure what job I'd do so I"
+    },
+    {
+      "start": 10.2,
+      "end": 15.679,
+      "text": "graduated from high school went straight"
+    },
+    {
+      "start": 12.28,
+      "end": 18.48,
+      "text": "in University on the old job career path"
+    },
+    {
+      "start": 15.679,
+      "end": 20.4,
+      "text": "and then took off on a journey and the"
+    },
+    {
+      "start": 18.48,
+      "end": 23.4,
+      "text": "purpose of the trip was not necessarily"
+    },
+    {
+      "start": 20.4,
+      "end": 25.08,
+      "text": "to travel but to film absolutely"
+    },
+    {
+      "start": 23.4,
+      "end": 27.279,
+      "text": "everything running in the back in the"
+    },
+    {
+      "start": 25.08,
+      "end": 29.519,
+      "text": "open ranges natural know 9 months of"
+    },
+    {
+      "start": 27.279,
+      "end": 31.48,
+      "text": "traveling 9 months since we left the"
+    },
+    {
+      "start": 29.519,
+      "end": 33.6,
+      "text": "country since turned the trip into the"
+    },
+    {
+      "start": 31.48,
+      "end": 37.12,
+      "text": "documentary film The ovie I'm a"
+    },
+    {
+      "start": 33.6,
+      "end": 40.559,
+      "text": "filmmaker a traveler and I love to write"
+    },
+    {
+      "start": 37.12,
+      "end": 42.36,
+      "text": "to explore be curious adventurous and"
+    },
+    {
+      "start": 40.559,
+      "end": 43.879,
+      "text": "try new things the Great barer Reef is"
+    },
+    {
+      "start": 42.36,
+      "end": 45.44,
+      "text": "located off the Northeast Coast of"
+    },
+    {
+      "start": 43.879,
+      "end": 47.44,
+      "text": "Queensland Australia it's composed of"
+    },
+    {
+      "start": 45.44,
+      "end": 49.28,
+      "text": "over 900 islands and for me to have the"
+    },
+    {
+      "start": 47.44,
+      "end": 51.719,
+      "text": "opportunity to live on Hamilton Island"
+    },
+    {
+      "start": 49.28,
+      "end": 54.239,
+      "text": "for 6 months to explore one of the most"
+    },
+    {
+      "start": 51.719,
+      "end": 55.719,
+      "text": "magnificent natural structures to have"
+    },
+    {
+      "start": 54.239,
+      "end": 57.44,
+      "text": "this opportunity would be absolutely"
+    },
+    {
+      "start": 55.719,
+      "end": 58.879,
+      "text": "amazing thank you for your consideration"
+    },
+    {
+      "start": 57.44,
+      "end": 61.879,
+      "text": "and I hope to see you on Hamilton Allen"
+    },
+    {
+      "start": 58.879,
+      "end": 61.879,
+      "text": "soon"
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=K7jNhuzrn6c",
+  "caption_type": "自动字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:38.136071+08:00",
+  "source_page": "https://www.youtube.com/watch?v=K7jNhuzrn6c",
+  "video_metadata": {
+    "title": "Island Reef Job (The Best Job in the World) - Application",
+    "author": "Alexander Reid",
+    "lengthSeconds": "60",
+    "videoId": "K7jNhuzrn6c"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "V45",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "You wake up on Saturday morning, you want to go somewhere, somewhere calm, comfortable, but 2 hours later, you're still scrolling through reviews",
+      "occurrence": 0,
+      "reason": "you将听众置于找舒适地点情境。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "How does this place actually feel?",
+      "occurrence": 0,
+      "reason": "问题为设想使用者内心话，同时可引导当前听众，需语境确认。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "Will it be loud, crowded, overwhelming, or calm enough to stay?",
+      "occurrence": 0,
+      "reason": "延续设想使用者内心问题，当前听众参与功能并非唯一。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "this is not a Saturday inconvenience. It is every outing, every journey, and every decision.",
+      "occurrence": 0,
+      "reason": "把周六不便扩展为持续障碍是意义再阐释，也可能增加关于目标群体的新信息。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "致谢观众。",
+      "uncertain": false
+    }
+  ],
+  "notes": "想象场景未用比拟对象解释技术，不自动类比。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "修订提问：问题为设想使用者内心话，同时可引导当前听众，需语境确认。",
+      "修订提问：延续设想使用者内心问题，当前听众参与功能并非唯一。",
+      "修订重述：把周六不便扩展为持续障碍是意义再阐释，也可能增加关于目标群体的新信息。"
+    ],
+    "review_note": "重读全文；两个疑问嵌于想象使用者思考，仍可能引发当前听众代入，保留但标边界；日常外出重述不确定。"
+  }
+}

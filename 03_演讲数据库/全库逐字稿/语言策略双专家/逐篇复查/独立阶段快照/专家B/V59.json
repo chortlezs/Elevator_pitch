@@ -1,0 +1,29 @@
+{
+  "id": "V59",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "As an incoming college student, wouldn't it be nice to know exactly what you want to do with your life?",
+      "occurrence": 0,
+      "reason": "以反问引发大学生生涯需求。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "what you want to do with your life?",
+      "occurrence": 0,
+      "reason": "you/your使观众代入未来学生。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "重读全文；开头让听众代入新生可保留问句及指称，融资为明示目的但无直接祈使，不强加指令。"
+  }
+}

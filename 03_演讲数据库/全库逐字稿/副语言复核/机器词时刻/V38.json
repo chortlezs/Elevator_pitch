@@ -1,0 +1,908 @@
+{
+  "video_id": "V38",
+  "audio_sha256": "d4ffdb7e3543ae3ede1b1e2eb9aa18fd791372003ef46423b178bbacef30712d",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.14,
+      "end": 0.6,
+      "word": " Hi",
+      "probability": 0.66831
+    },
+    {
+      "start": 0.6,
+      "end": 0.84,
+      "word": " everyone,",
+      "probability": 0.77406
+    },
+    {
+      "start": 1.3,
+      "end": 1.58,
+      "word": " I'm",
+      "probability": 0.90269
+    },
+    {
+      "start": 1.58,
+      "end": 1.9,
+      "word": " Faiza.",
+      "probability": 0.22254
+    },
+    {
+      "start": 2.32,
+      "end": 2.6,
+      "word": " As",
+      "probability": 0.96759
+    },
+    {
+      "start": 2.6,
+      "end": 2.68,
+      "word": " a",
+      "probability": 0.9785
+    },
+    {
+      "start": 2.68,
+      "end": 2.92,
+      "word": " university",
+      "probability": 0.8424
+    },
+    {
+      "start": 2.92,
+      "end": 3.54,
+      "word": " student,",
+      "probability": 0.99673
+    },
+    {
+      "start": 3.82,
+      "end": 3.94,
+      "word": " I",
+      "probability": 0.9965
+    },
+    {
+      "start": 3.94,
+      "end": 4.22,
+      "word": " noticed",
+      "probability": 0.90753
+    },
+    {
+      "start": 4.22,
+      "end": 4.62,
+      "word": " that",
+      "probability": 0.98495
+    },
+    {
+      "start": 4.62,
+      "end": 4.9,
+      "word": " after",
+      "probability": 0.9763
+    },
+    {
+      "start": 4.9,
+      "end": 5.24,
+      "word": " 6",
+      "probability": 0.95861
+    },
+    {
+      "start": 5.24,
+      "end": 5.42,
+      "word": " p",
+      "probability": 0.31532
+    },
+    {
+      "start": 5.42,
+      "end": 5.66,
+      "word": ".m.",
+      "probability": 0.9979
+    },
+    {
+      "start": 5.86,
+      "end": 5.92,
+      "word": " and",
+      "probability": 0.80834
+    },
+    {
+      "start": 5.92,
+      "end": 6.4,
+      "word": " sometimes",
+      "probability": 0.96304
+    },
+    {
+      "start": 6.4,
+      "end": 6.72,
+      "word": " even",
+      "probability": 0.97528
+    },
+    {
+      "start": 6.72,
+      "end": 7.1,
+      "word": " earlier,",
+      "probability": 0.99651
+    },
+    {
+      "start": 7.62,
+      "end": 7.84,
+      "word": " most",
+      "probability": 0.9884
+    },
+    {
+      "start": 7.84,
+      "end": 8.06,
+      "word": " coffee",
+      "probability": 0.99345
+    },
+    {
+      "start": 8.06,
+      "end": 8.42,
+      "word": " shops",
+      "probability": 0.99789
+    },
+    {
+      "start": 8.42,
+      "end": 8.72,
+      "word": " on",
+      "probability": 0.99363
+    },
+    {
+      "start": 8.72,
+      "end": 8.84,
+      "word": " the",
+      "probability": 0.9612
+    },
+    {
+      "start": 8.84,
+      "end": 9.2,
+      "word": " campuses",
+      "probability": 0.93379
+    },
+    {
+      "start": 9.2,
+      "end": 9.6,
+      "word": " are",
+      "probability": 0.99675
+    },
+    {
+      "start": 9.6,
+      "end": 9.86,
+      "word": " closed.",
+      "probability": 0.94903
+    },
+    {
+      "start": 10.7,
+      "end": 10.78,
+      "word": " But",
+      "probability": 0.96059
+    },
+    {
+      "start": 10.78,
+      "end": 11.24,
+      "word": " we",
+      "probability": 0.79869
+    },
+    {
+      "start": 11.24,
+      "end": 11.56,
+      "word": " still",
+      "probability": 0.99501
+    },
+    {
+      "start": 11.56,
+      "end": 11.94,
+      "word": " need",
+      "probability": 0.99373
+    },
+    {
+      "start": 11.94,
+      "end": 12.36,
+      "word": " some",
+      "probability": 0.9731
+    },
+    {
+      "start": 12.36,
+      "end": 12.88,
+      "word": " coffee,",
+      "probability": 0.95757
+    },
+    {
+      "start": 13.3,
+      "end": 13.72,
+      "word": " matcha",
+      "probability": 0.71145
+    },
+    {
+      "start": 13.72,
+      "end": 13.92,
+      "word": " or",
+      "probability": 0.69126
+    },
+    {
+      "start": 13.92,
+      "end": 14.46,
+      "word": " protein",
+      "probability": 0.86055
+    },
+    {
+      "start": 14.46,
+      "end": 14.9,
+      "word": " shake",
+      "probability": 0.89867
+    },
+    {
+      "start": 14.9,
+      "end": 15.16,
+      "word": " when",
+      "probability": 0.87958
+    },
+    {
+      "start": 15.16,
+      "end": 15.4,
+      "word": " we're",
+      "probability": 0.7223
+    },
+    {
+      "start": 15.4,
+      "end": 15.76,
+      "word": " studying",
+      "probability": 0.99857
+    },
+    {
+      "start": 15.76,
+      "end": 16.0,
+      "word": " in",
+      "probability": 0.97355
+    },
+    {
+      "start": 16.0,
+      "end": 16.16,
+      "word": " the",
+      "probability": 0.99129
+    },
+    {
+      "start": 16.16,
+      "end": 16.72,
+      "word": " library.",
+      "probability": 0.96526
+    },
+    {
+      "start": 17.66,
+      "end": 17.84,
+      "word": " That's",
+      "probability": 0.98696
+    },
+    {
+      "start": 17.84,
+      "end": 18.0,
+      "word": " why",
+      "probability": 0.99061
+    },
+    {
+      "start": 18.0,
+      "end": 18.34,
+      "word": " I",
+      "probability": 0.99213
+    },
+    {
+      "start": 18.34,
+      "end": 18.68,
+      "word": " created",
+      "probability": 0.97621
+    },
+    {
+      "start": 18.68,
+      "end": 19.04,
+      "word": " after.",
+      "probability": 0.49394
+    },
+    {
+      "start": 19.7,
+      "end": 20.04,
+      "word": " After",
+      "probability": 0.97828
+    },
+    {
+      "start": 20.04,
+      "end": 20.28,
+      "word": " is",
+      "probability": 0.98749
+    },
+    {
+      "start": 20.28,
+      "end": 20.4,
+      "word": " a",
+      "probability": 0.95553
+    },
+    {
+      "start": 20.4,
+      "end": 20.6,
+      "word": " smart",
+      "probability": 0.96429
+    },
+    {
+      "start": 20.6,
+      "end": 20.92,
+      "word": " self",
+      "probability": 0.95718
+    },
+    {
+      "start": 20.92,
+      "end": 21.4,
+      "word": "-service",
+      "probability": 0.76693
+    },
+    {
+      "start": 21.4,
+      "end": 22.16,
+      "word": " for",
+      "probability": 0.81934
+    },
+    {
+      "start": 22.16,
+      "end": 22.34,
+      "word": " the",
+      "probability": 0.98271
+    },
+    {
+      "start": 22.34,
+      "end": 22.76,
+      "word": " students.",
+      "probability": 0.99216
+    },
+    {
+      "start": 23.38,
+      "end": 23.58,
+      "word": " There",
+      "probability": 0.98303
+    },
+    {
+      "start": 23.58,
+      "end": 23.68,
+      "word": " are",
+      "probability": 0.387
+    },
+    {
+      "start": 23.68,
+      "end": 23.88,
+      "word": " some",
+      "probability": 0.92462
+    },
+    {
+      "start": 23.88,
+      "end": 24.14,
+      "word": " three",
+      "probability": 0.62006
+    },
+    {
+      "start": 24.14,
+      "end": 24.42,
+      "word": " tabs,",
+      "probability": 0.61585
+    },
+    {
+      "start": 24.84,
+      "end": 25.14,
+      "word": " coffee,",
+      "probability": 0.96168
+    },
+    {
+      "start": 25.46,
+      "end": 25.9,
+      "word": " matcha",
+      "probability": 0.99743
+    },
+    {
+      "start": 25.9,
+      "end": 26.2,
+      "word": " and",
+      "probability": 0.15809
+    },
+    {
+      "start": 26.2,
+      "end": 26.46,
+      "word": " protein",
+      "probability": 0.72332
+    },
+    {
+      "start": 26.46,
+      "end": 26.84,
+      "word": " shake.",
+      "probability": 0.98133
+    },
+    {
+      "start": 27.38,
+      "end": 27.9,
+      "word": " Students",
+      "probability": 0.94804
+    },
+    {
+      "start": 27.9,
+      "end": 28.44,
+      "word": " simply",
+      "probability": 0.87258
+    },
+    {
+      "start": 28.44,
+      "end": 28.8,
+      "word": " scan",
+      "probability": 0.97116
+    },
+    {
+      "start": 28.8,
+      "end": 28.96,
+      "word": " a",
+      "probability": 0.98587
+    },
+    {
+      "start": 28.96,
+      "end": 29.12,
+      "word": " QR",
+      "probability": 0.99717
+    },
+    {
+      "start": 29.12,
+      "end": 29.62,
+      "word": " code,",
+      "probability": 0.99178
+    },
+    {
+      "start": 29.7,
+      "end": 29.92,
+      "word": " pay",
+      "probability": 0.84277
+    },
+    {
+      "start": 29.92,
+      "end": 30.18,
+      "word": " through",
+      "probability": 0.77122
+    },
+    {
+      "start": 30.18,
+      "end": 30.34,
+      "word": " the",
+      "probability": 0.96143
+    },
+    {
+      "start": 30.34,
+      "end": 30.52,
+      "word": " after",
+      "probability": 0.76342
+    },
+    {
+      "start": 30.52,
+      "end": 30.88,
+      "word": " app",
+      "probability": 0.77774
+    },
+    {
+      "start": 30.88,
+      "end": 31.22,
+      "word": " and",
+      "probability": 0.63457
+    },
+    {
+      "start": 31.22,
+      "end": 31.6,
+      "word": " enjoy",
+      "probability": 0.9917
+    },
+    {
+      "start": 31.6,
+      "end": 31.88,
+      "word": " their",
+      "probability": 0.93234
+    },
+    {
+      "start": 31.88,
+      "end": 32.18,
+      "word": " drink",
+      "probability": 0.97168
+    },
+    {
+      "start": 32.18,
+      "end": 32.44,
+      "word": " in",
+      "probability": 0.99016
+    },
+    {
+      "start": 32.44,
+      "end": 32.76,
+      "word": " seconds",
+      "probability": 0.97023
+    },
+    {
+      "start": 32.76,
+      "end": 33.3,
+      "word": " in",
+      "probability": 0.70164
+    },
+    {
+      "start": 33.3,
+      "end": 33.52,
+      "word": " their",
+      "probability": 0.99192
+    },
+    {
+      "start": 33.52,
+      "end": 34.18,
+      "word": " campuses.",
+      "probability": 0.95964
+    },
+    {
+      "start": 34.88,
+      "end": 35.1,
+      "word": " They",
+      "probability": 0.98821
+    },
+    {
+      "start": 35.1,
+      "end": 35.26,
+      "word": " can",
+      "probability": 0.99636
+    },
+    {
+      "start": 35.26,
+      "end": 35.48,
+      "word": " also",
+      "probability": 0.98844
+    },
+    {
+      "start": 35.48,
+      "end": 35.74,
+      "word": " choose",
+      "probability": 0.98764
+    },
+    {
+      "start": 35.74,
+      "end": 35.9,
+      "word": " a",
+      "probability": 0.99274
+    },
+    {
+      "start": 35.9,
+      "end": 36.1,
+      "word": " monthly",
+      "probability": 0.99895
+    },
+    {
+      "start": 36.1,
+      "end": 36.72,
+      "word": " membership",
+      "probability": 0.99912
+    },
+    {
+      "start": 37.28,
+      "end": 37.58,
+      "word": " for",
+      "probability": 0.98624
+    },
+    {
+      "start": 37.58,
+      "end": 38.32,
+      "word": " some",
+      "probability": 0.98326
+    },
+    {
+      "start": 38.32,
+      "end": 38.86,
+      "word": " special",
+      "probability": 0.98377
+    },
+    {
+      "start": 38.86,
+      "end": 39.26,
+      "word": " offers.",
+      "probability": 0.9677
+    },
+    {
+      "start": 39.94,
+      "end": 40.12,
+      "word": " We're",
+      "probability": 0.85055
+    },
+    {
+      "start": 40.12,
+      "end": 40.42,
+      "word": " starting",
+      "probability": 0.99626
+    },
+    {
+      "start": 40.42,
+      "end": 40.92,
+      "word": " on",
+      "probability": 0.9916
+    },
+    {
+      "start": 40.92,
+      "end": 41.22,
+      "word": " university",
+      "probability": 0.80071
+    },
+    {
+      "start": 41.22,
+      "end": 41.9,
+      "word": " campuses,",
+      "probability": 0.99792
+    },
+    {
+      "start": 42.46,
+      "end": 42.6,
+      "word": " but",
+      "probability": 0.99549
+    },
+    {
+      "start": 42.6,
+      "end": 42.9,
+      "word": " our",
+      "probability": 0.98004
+    },
+    {
+      "start": 42.9,
+      "end": 43.2,
+      "word": " region",
+      "probability": 0.7576
+    },
+    {
+      "start": 43.2,
+      "end": 43.5,
+      "word": " goes",
+      "probability": 0.99713
+    },
+    {
+      "start": 43.5,
+      "end": 43.88,
+      "word": " far",
+      "probability": 0.99438
+    },
+    {
+      "start": 43.88,
+      "end": 44.4,
+      "word": " beyond",
+      "probability": 0.99639
+    },
+    {
+      "start": 44.4,
+      "end": 44.7,
+      "word": " that.",
+      "probability": 0.99742
+    },
+    {
+      "start": 45.3,
+      "end": 45.6,
+      "word": " After",
+      "probability": 0.90679
+    },
+    {
+      "start": 45.6,
+      "end": 45.88,
+      "word": " has",
+      "probability": 0.86544
+    },
+    {
+      "start": 45.88,
+      "end": 46.02,
+      "word": " a",
+      "probability": 0.7867
+    },
+    {
+      "start": 46.02,
+      "end": 46.32,
+      "word": " potential",
+      "probability": 0.99874
+    },
+    {
+      "start": 46.32,
+      "end": 47.28,
+      "word": " to",
+      "probability": 0.99279
+    },
+    {
+      "start": 47.28,
+      "end": 47.56,
+      "word": " become",
+      "probability": 0.99564
+    },
+    {
+      "start": 47.56,
+      "end": 47.76,
+      "word": " a",
+      "probability": 0.99667
+    },
+    {
+      "start": 47.76,
+      "end": 48.06,
+      "word": " daily",
+      "probability": 0.99428
+    },
+    {
+      "start": 48.06,
+      "end": 48.44,
+      "word": " habit",
+      "probability": 0.98699
+    },
+    {
+      "start": 48.44,
+      "end": 48.82,
+      "word": " in",
+      "probability": 0.80884
+    },
+    {
+      "start": 48.82,
+      "end": 48.94,
+      "word": " the",
+      "probability": 0.99682
+    },
+    {
+      "start": 48.94,
+      "end": 49.24,
+      "word": " office,",
+      "probability": 0.96949
+    },
+    {
+      "start": 49.24,
+      "end": 50.02,
+      "word": " gyms,",
+      "probability": 0.9894
+    },
+    {
+      "start": 50.28,
+      "end": 50.62,
+      "word": " airports",
+      "probability": 0.99784
+    },
+    {
+      "start": 50.62,
+      "end": 51.02,
+      "word": " and",
+      "probability": 0.54381
+    },
+    {
+      "start": 51.02,
+      "end": 51.28,
+      "word": " other",
+      "probability": 0.90289
+    },
+    {
+      "start": 51.28,
+      "end": 51.58,
+      "word": " busy",
+      "probability": 0.97595
+    },
+    {
+      "start": 51.58,
+      "end": 52.08,
+      "word": " spaces,",
+      "probability": 0.99687
+    },
+    {
+      "start": 52.18,
+      "end": 52.78,
+      "word": " wherever",
+      "probability": 0.97541
+    },
+    {
+      "start": 52.78,
+      "end": 53.32,
+      "word": " people",
+      "probability": 0.99125
+    },
+    {
+      "start": 53.32,
+      "end": 54.34,
+      "word": " want",
+      "probability": 0.79112
+    },
+    {
+      "start": 54.34,
+      "end": 54.6,
+      "word": " a",
+      "probability": 0.60732
+    },
+    {
+      "start": 54.6,
+      "end": 54.96,
+      "word": " coffee.",
+      "probability": 0.99646
+    },
+    {
+      "start": 55.86,
+      "end": 56.08,
+      "word": " mixed",
+      "probability": 0.58898
+    },
+    {
+      "start": 56.08,
+      "end": 56.46,
+      "word": " quality",
+      "probability": 0.87414
+    },
+    {
+      "start": 56.46,
+      "end": 56.82,
+      "word": " drinks",
+      "probability": 0.99471
+    },
+    {
+      "start": 56.82,
+      "end": 57.3,
+      "word": " available,",
+      "probability": 0.93642
+    },
+    {
+      "start": 57.64,
+      "end": 57.82,
+      "word": " whenever",
+      "probability": 0.99083
+    },
+    {
+      "start": 57.82,
+      "end": 58.38,
+      "word": " people",
+      "probability": 0.99398
+    },
+    {
+      "start": 58.38,
+      "end": 58.64,
+      "word": " need",
+      "probability": 0.98916
+    },
+    {
+      "start": 58.64,
+      "end": 58.9,
+      "word": " them.",
+      "probability": 0.97769
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.14,
+      "end": 6.4,
+      "text": " Hi everyone, I'm Faiza. As a university student, I noticed that after 6 p.m. and sometimes"
+    },
+    {
+      "start": 6.4,
+      "end": 12.88,
+      "text": " even earlier, most coffee shops on the campuses are closed. But we still need some coffee,"
+    },
+    {
+      "start": 13.3,
+      "end": 19.04,
+      "text": " matcha or protein shake when we're studying in the library. That's why I created after."
+    },
+    {
+      "start": 19.7,
+      "end": 25.9,
+      "text": " After is a smart self-service for the students. There are some three tabs, coffee, matcha"
+    },
+    {
+      "start": 25.9,
+      "end": 31.6,
+      "text": " and protein shake. Students simply scan a QR code, pay through the after app and enjoy"
+    },
+    {
+      "start": 31.6,
+      "end": 36.72,
+      "text": " their drink in seconds in their campuses. They can also choose a monthly membership"
+    },
+    {
+      "start": 37.28,
+      "end": 43.5,
+      "text": " for some special offers. We're starting on university campuses, but our region goes"
+    },
+    {
+      "start": 43.5,
+      "end": 50.62,
+      "text": " far beyond that. After has a potential to become a daily habit in the office, gyms, airports"
+    },
+    {
+      "start": 50.62,
+      "end": 54.96,
+      "text": " and other busy spaces, wherever people want a coffee."
+    },
+    {
+      "start": 55.86,
+      "end": 58.9,
+      "text": " After mixed quality drinks available, whenever people need them."
+    }
+  ],
+  "created_at": "2026-12-07T13:29:47.719924+08:00"
+}

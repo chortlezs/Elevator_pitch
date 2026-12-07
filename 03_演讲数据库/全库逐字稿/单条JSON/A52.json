@@ -1,0 +1,179 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=8YbA7sr3qZ0",
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.88,
+      "end": 8.64,
+      "text": "Hello, my name is Oliver Dilly and I'm"
+    },
+    {
+      "start": 6.48,
+      "end": 10.56,
+      "text": "an undergraduate researcher at the LAM2P"
+    },
+    {
+      "start": 8.64,
+      "end": 11.72,
+      "text": "Lab at the University of South Florida."
+    },
+    {
+      "start": 10.56,
+      "end": 13.68,
+      "text": "The goal of my research is to find"
+    },
+    {
+      "start": 11.72,
+      "end": 15.52,
+      "text": "better ways to repel water without using"
+    },
+    {
+      "start": 13.68,
+      "end": 17.28,
+      "text": "forever chemicals. These chemicals have"
+    },
+    {
+      "start": 15.52,
+      "end": 18.34,
+      "text": "been used in nonstick pans and a variety"
+    },
+    {
+      "start": 17.28,
+      "end": 18.44,
+      "text": "of other products"
+    },
+    {
+      "start": 18.34,
+      "end": 19.84,
+      "text": ">> [music]"
+    },
+    {
+      "start": 18.44,
+      "end": 21.12,
+      "text": ">> and they're known to cause cancer and"
+    },
+    {
+      "start": 19.84,
+      "end": 23.48,
+      "text": "persist in the environment for up to"
+    },
+    {
+      "start": 21.12,
+      "end": 25.4,
+      "text": "centuries. My lab's research proposes an"
+    },
+    {
+      "start": 23.48,
+      "end": 26.2,
+      "text": "alternative to these chemicals using two"
+    },
+    {
+      "start": 25.4,
+      "end": 26.36,
+      "text": "separate steps."
+    },
+    {
+      "start": 26.2,
+      "end": 27.96,
+      "text": ">> [music]"
+    },
+    {
+      "start": 26.36,
+      "end": 30.28,
+      "text": ">> The first being laser texturing and the"
+    },
+    {
+      "start": 27.96,
+      "end": 32.04,
+      "text": "second being chemical treatment."
+    },
+    {
+      "start": 30.28,
+      "end": 33.68,
+      "text": "In laser texturing, an extremely precise"
+    },
+    {
+      "start": 32.04,
+      "end": 35.24,
+      "text": "laser is used to create a microstructure"
+    },
+    {
+      "start": 33.68,
+      "end": 36.76,
+      "text": "on the surface. To do this, we use a"
+    },
+    {
+      "start": 35.24,
+      "end": 38.04,
+      "text": "software hooked to the laser to draw the"
+    },
+    {
+      "start": 36.76,
+      "end": 40.6,
+      "text": "exact pattern that the laser will"
+    },
+    {
+      "start": 38.04,
+      "end": 40.6,
+      "text": "engrave."
+    },
+    {
+      "start": 41.36,
+      "end": 44.4,
+      "text": "In chemical treatment, we first mix two"
+    },
+    {
+      "start": 42.88,
+      "end": 46.0,
+      "text": "batches of chemicals and separately"
+    },
+    {
+      "start": 44.4,
+      "end": 47.72,
+      "text": "immerse two engraved [music] samples,"
+    },
+    {
+      "start": 46.0,
+      "end": 49.2,
+      "text": "one with a forever chemical and one"
+    },
+    {
+      "start": 47.72,
+      "end": 52.64,
+      "text": "without. This shows our surface can"
+    },
+    {
+      "start": 49.2,
+      "end": 52.64,
+      "text": "compete with forever chemicals."
+    },
+    {
+      "start": 53.04,
+      "end": 56.28,
+      "text": "Through my research [music] at USF, I"
+    },
+    {
+      "start": 54.4,
+      "end": 60.32,
+      "text": "hope to better the entirety of humanity"
+    },
+    {
+      "start": 56.28,
+      "end": 60.32,
+      "text": "through my one small step. Thank you."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=8YbA7sr3qZ0",
+  "caption_type": "自动字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:26.399838+08:00",
+  "source_page": "https://www.youtube.com/watch?v=8YbA7sr3qZ0",
+  "video_metadata": {
+    "title": "Oliver Dilly, Mechanical and Aerospace Engineering",
+    "author": "",
+    "lengthSeconds": "61",
+    "videoId": "8YbA7sr3qZ0"
+  }
+}

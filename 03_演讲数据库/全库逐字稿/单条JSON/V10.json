@@ -1,0 +1,144 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=JpLO2xa4UpU",
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.02,
+      "end": 4.34,
+      "text": "hello my name is"
+    },
+    {
+      "start": 9.78,
+      "end": 15.24,
+      "text": "according to the journal advancement"
+    },
+    {
+      "start": 11.88,
+      "end": 18.18,
+      "text": "here 160 million people suffer from"
+    },
+    {
+      "start": 15.24,
+      "end": 21.06,
+      "text": "chronic homes each year worldwide that's"
+    },
+    {
+      "start": 18.18,
+      "end": 23.22,
+      "text": "a big problem what are Chronicles these"
+    },
+    {
+      "start": 21.06,
+      "end": 24.96,
+      "text": "homes can happen anywhere in your body"
+    },
+    {
+      "start": 23.22,
+      "end": 27.06,
+      "text": "and they don't heal"
+    },
+    {
+      "start": 24.96,
+      "end": 29.039,
+      "text": "it could be post-surgical it could be"
+    },
+    {
+      "start": 27.06,
+      "end": 31.619,
+      "text": "from a cut or it could be as simple as a"
+    },
+    {
+      "start": 29.039,
+      "end": 33.78,
+      "text": "blister from your shoe the current stand"
+    },
+    {
+      "start": 31.619,
+      "end": 35.76,
+      "text": "of care included keeping the womb clean"
+    },
+    {
+      "start": 33.78,
+      "end": 38.76,
+      "text": "applying medication and dressings"
+    },
+    {
+      "start": 35.76,
+      "end": 42.12,
+      "text": "meaning they just put a nice Band-Aid on"
+    },
+    {
+      "start": 38.76,
+      "end": 45.059,
+      "text": "it costs over 97 billion a year"
+    },
+    {
+      "start": 42.12,
+      "end": 48.6,
+      "text": "what if you can monitor these needs with"
+    },
+    {
+      "start": 45.059,
+      "end": 51.18,
+      "text": "a smart wound patch this is real they"
+    },
+    {
+      "start": 48.6,
+      "end": 53.7,
+      "text": "can detect protein biomarkers in your"
+    },
+    {
+      "start": 51.18,
+      "end": 55.739,
+      "text": "body that indicate inflammation and"
+    },
+    {
+      "start": 53.7,
+      "end": 58.14,
+      "text": "deliver medication"
+    },
+    {
+      "start": 55.739,
+      "end": 61.14,
+      "text": "the current Solutions candidate can"
+    },
+    {
+      "start": 58.14,
+      "end": 64.68,
+      "text": "honor pH and temperature ours is better"
+    },
+    {
+      "start": 61.14,
+      "end": 67.14,
+      "text": "because it can detect infection in real"
+    },
+    {
+      "start": 64.68,
+      "end": 69.0,
+      "text": "time deliver medication and send"
+    },
+    {
+      "start": 67.14,
+      "end": 72.38,
+      "text": "information to a smart device"
+    },
+    {
+      "start": 69.0,
+      "end": 72.38,
+      "text": "it's not that's a big idea"
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=JpLO2xa4UpU",
+  "caption_type": "自动字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:45.075222+08:00",
+  "source_page": "https://www.youtube.com/watch?v=JpLO2xa4UpU",
+  "video_metadata": {
+    "title": "2nd Place UT Tyler 2021 Big Idea Pitch",
+    "author": "ETX Launchpad",
+    "lengthSeconds": "71",
+    "videoId": "JpLO2xa4UpU"
+  }
+}

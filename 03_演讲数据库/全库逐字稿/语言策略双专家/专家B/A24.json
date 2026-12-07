@@ -1,0 +1,64 @@
+{
+  "id": "A24",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "What makes an athlete excel in their sport?",
+      "occurrence": 0,
+      "reason": "开场向听众设问。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "Is it training, determination… or something deeper?",
+      "occurrence": 0,
+      "reason": "给出备选解释邀请思考。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "the tiny architects of life itself—our genes.",
+      "occurrence": 0,
+      "reason": "以生命建筑师解释基因作用。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "our genes.",
+      "occurrence": 0,
+      "reason": "our涵盖听众的基因。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "Why this population?",
+      "occurrence": 0,
+      "reason": "自问自答解释样本选择。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "how our genetics influence not only our inherited traits but also how they adapt and change throughout our lives.",
+      "occurrence": 0,
+      "reason": "our将研究意义回接共同生命经验。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you for watching!",
+      "occurrence": 0,
+      "reason": "致谢听众。",
+      "uncertain": false
+    }
+  ],
+  "notes": "do athletes问句在my research focuses后明确表述研究问题，未与面向听众的设问混同。"
+}

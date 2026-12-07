@@ -1,0 +1,1742 @@
+{
+  "video_id": "V18",
+  "audio_sha256": "4b659f7e4b77b987df0357bdcad7f5b98d49638670be1774de1e1fe0ef1b3df4",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 3.79,
+      "end": 4.35,
+      "word": " Imagine",
+      "probability": 0.83734
+    },
+    {
+      "start": 4.35,
+      "end": 4.85,
+      "word": " struggling",
+      "probability": 0.95841
+    },
+    {
+      "start": 4.85,
+      "end": 5.17,
+      "word": " to",
+      "probability": 0.99502
+    },
+    {
+      "start": 5.17,
+      "end": 5.33,
+      "word": " lift",
+      "probability": 0.99621
+    },
+    {
+      "start": 5.33,
+      "end": 5.49,
+      "word": " a",
+      "probability": 0.62764
+    },
+    {
+      "start": 5.49,
+      "end": 5.77,
+      "word": " glass,",
+      "probability": 0.99551
+    },
+    {
+      "start": 6.23,
+      "end": 6.39,
+      "word": " tie",
+      "probability": 0.21334
+    },
+    {
+      "start": 6.39,
+      "end": 6.51,
+      "word": " your",
+      "probability": 0.97231
+    },
+    {
+      "start": 6.51,
+      "end": 6.89,
+      "word": " shoes,",
+      "probability": 0.99859
+    },
+    {
+      "start": 7.31,
+      "end": 7.45,
+      "word": " or",
+      "probability": 0.99312
+    },
+    {
+      "start": 7.45,
+      "end": 7.65,
+      "word": " even",
+      "probability": 0.99248
+    },
+    {
+      "start": 7.65,
+      "end": 7.91,
+      "word": " just",
+      "probability": 0.98668
+    },
+    {
+      "start": 7.91,
+      "end": 8.09,
+      "word": " reach",
+      "probability": 0.99688
+    },
+    {
+      "start": 8.09,
+      "end": 8.39,
+      "word": " something",
+      "probability": 0.99802
+    },
+    {
+      "start": 8.39,
+      "end": 8.59,
+      "word": " on",
+      "probability": 0.99699
+    },
+    {
+      "start": 8.59,
+      "end": 8.69,
+      "word": " the",
+      "probability": 0.99489
+    },
+    {
+      "start": 8.69,
+      "end": 8.93,
+      "word": " shelf.",
+      "probability": 0.9958
+    },
+    {
+      "start": 9.49,
+      "end": 9.69,
+      "word": " For",
+      "probability": 0.98103
+    },
+    {
+      "start": 9.69,
+      "end": 9.89,
+      "word": " most",
+      "probability": 0.99692
+    },
+    {
+      "start": 9.89,
+      "end": 10.05,
+      "word": " of",
+      "probability": 0.99719
+    },
+    {
+      "start": 10.05,
+      "end": 10.21,
+      "word": " us,",
+      "probability": 0.99534
+    },
+    {
+      "start": 10.33,
+      "end": 10.45,
+      "word": " these",
+      "probability": 0.99565
+    },
+    {
+      "start": 10.45,
+      "end": 10.59,
+      "word": " are",
+      "probability": 0.99625
+    },
+    {
+      "start": 10.59,
+      "end": 11.03,
+      "word": " thoughtless,",
+      "probability": 0.98639
+    },
+    {
+      "start": 11.33,
+      "end": 11.53,
+      "word": " everyday",
+      "probability": 0.97356
+    },
+    {
+      "start": 11.53,
+      "end": 11.97,
+      "word": " movements.",
+      "probability": 0.98808
+    },
+    {
+      "start": 12.75,
+      "end": 12.87,
+      "word": " for",
+      "probability": 0.96644
+    },
+    {
+      "start": 12.87,
+      "end": 13.11,
+      "word": " someone",
+      "probability": 0.97508
+    },
+    {
+      "start": 13.11,
+      "end": 13.31,
+      "word": " with",
+      "probability": 0.99492
+    },
+    {
+      "start": 13.31,
+      "end": 13.39,
+      "word": " a",
+      "probability": 0.44184
+    },
+    {
+      "start": 13.39,
+      "end": 13.57,
+      "word": " torn",
+      "probability": 0.30424
+    },
+    {
+      "start": 13.57,
+      "end": 14.05,
+      "word": " rotator",
+      "probability": 0.95063
+    },
+    {
+      "start": 14.05,
+      "end": 14.31,
+      "word": " cuff,",
+      "probability": 0.99853
+    },
+    {
+      "start": 14.73,
+      "end": 14.85,
+      "word": " they",
+      "probability": 0.99738
+    },
+    {
+      "start": 14.85,
+      "end": 15.05,
+      "word": " become",
+      "probability": 0.96656
+    },
+    {
+      "start": 15.05,
+      "end": 15.51,
+      "word": " painful",
+      "probability": 0.99398
+    },
+    {
+      "start": 15.51,
+      "end": 15.73,
+      "word": " and",
+      "probability": 0.9611
+    },
+    {
+      "start": 15.73,
+      "end": 15.99,
+      "word": " daunting",
+      "probability": 0.99944
+    },
+    {
+      "start": 15.99,
+      "end": 16.51,
+      "word": " challenges.",
+      "probability": 0.99846
+    },
+    {
+      "start": 17.43,
+      "end": 17.59,
+      "word": " We",
+      "probability": 0.57485
+    },
+    {
+      "start": 17.59,
+      "end": 17.79,
+      "word": " watched",
+      "probability": 0.9859
+    },
+    {
+      "start": 17.79,
+      "end": 17.97,
+      "word": " a",
+      "probability": 0.88915
+    },
+    {
+      "start": 17.97,
+      "end": 18.15,
+      "word": " friend",
+      "probability": 0.99619
+    },
+    {
+      "start": 18.15,
+      "end": 18.35,
+      "word": " go",
+      "probability": 0.99036
+    },
+    {
+      "start": 18.35,
+      "end": 18.53,
+      "word": " through",
+      "probability": 0.97021
+    },
+    {
+      "start": 18.53,
+      "end": 18.85,
+      "word": " this.",
+      "probability": 0.84058
+    },
+    {
+      "start": 19.19,
+      "end": 19.27,
+      "word": " He",
+      "probability": 0.95357
+    },
+    {
+      "start": 19.27,
+      "end": 19.65,
+      "word": " experienced",
+      "probability": 0.99478
+    },
+    {
+      "start": 19.65,
+      "end": 19.87,
+      "word": " a",
+      "probability": 0.87906
+    },
+    {
+      "start": 19.87,
+      "end": 20.03,
+      "word": " brutal",
+      "probability": 0.26685
+    },
+    {
+      "start": 20.03,
+      "end": 20.43,
+      "word": " recovery",
+      "probability": 0.78512
+    },
+    {
+      "start": 20.43,
+      "end": 20.79,
+      "word": " period",
+      "probability": 0.99249
+    },
+    {
+      "start": 20.79,
+      "end": 20.97,
+      "word": " during",
+      "probability": 0.59275
+    },
+    {
+      "start": 20.97,
+      "end": 21.17,
+      "word": " which",
+      "probability": 0.98031
+    },
+    {
+      "start": 21.17,
+      "end": 21.31,
+      "word": " his",
+      "probability": 0.97741
+    },
+    {
+      "start": 21.31,
+      "end": 21.67,
+      "word": " rotator",
+      "probability": 0.69158
+    },
+    {
+      "start": 21.67,
+      "end": 21.89,
+      "word": " cuff",
+      "probability": 0.99754
+    },
+    {
+      "start": 21.89,
+      "end": 22.13,
+      "word": " returned",
+      "probability": 0.15537
+    },
+    {
+      "start": 22.13,
+      "end": 22.69,
+      "word": " after",
+      "probability": 0.44535
+    },
+    {
+      "start": 22.69,
+      "end": 22.95,
+      "word": " serving.",
+      "probability": 0.32306
+    },
+    {
+      "start": 23.51,
+      "end": 23.71,
+      "word": " In",
+      "probability": 0.29998
+    },
+    {
+      "start": 23.71,
+      "end": 23.85,
+      "word": " during",
+      "probability": 0.70716
+    },
+    {
+      "start": 23.85,
+      "end": 24.21,
+      "word": " chronic",
+      "probability": 0.98734
+    },
+    {
+      "start": 24.21,
+      "end": 24.51,
+      "word": " pain,",
+      "probability": 0.99972
+    },
+    {
+      "start": 24.79,
+      "end": 24.99,
+      "word": " stiffness,",
+      "probability": 0.99279
+    },
+    {
+      "start": 25.41,
+      "end": 25.47,
+      "word": " and",
+      "probability": 0.99579
+    },
+    {
+      "start": 25.47,
+      "end": 25.69,
+      "word": " loss",
+      "probability": 0.9745
+    },
+    {
+      "start": 25.69,
+      "end": 25.87,
+      "word": " of",
+      "probability": 0.95326
+    },
+    {
+      "start": 25.87,
+      "end": 26.07,
+      "word": " independence,",
+      "probability": 0.39994
+    },
+    {
+      "start": 26.79,
+      "end": 26.81,
+      "word": " he",
+      "probability": 0.95654
+    },
+    {
+      "start": 26.81,
+      "end": 27.09,
+      "word": " struggled",
+      "probability": 0.96359
+    },
+    {
+      "start": 27.09,
+      "end": 27.33,
+      "word": " with",
+      "probability": 0.90896
+    },
+    {
+      "start": 27.33,
+      "end": 27.43,
+      "word": " daily",
+      "probability": 0.95189
+    },
+    {
+      "start": 27.43,
+      "end": 27.79,
+      "word": " tasks",
+      "probability": 0.98092
+    },
+    {
+      "start": 27.79,
+      "end": 28.05,
+      "word": " and",
+      "probability": 0.57335
+    },
+    {
+      "start": 28.05,
+      "end": 28.13,
+      "word": " his",
+      "probability": 0.80235
+    },
+    {
+      "start": 28.13,
+      "end": 28.29,
+      "word": " shoulder",
+      "probability": 0.21975
+    },
+    {
+      "start": 28.29,
+      "end": 28.59,
+      "word": " pain",
+      "probability": 0.98762
+    },
+    {
+      "start": 28.59,
+      "end": 28.95,
+      "word": " after",
+      "probability": 0.96729
+    },
+    {
+      "start": 28.95,
+      "end": 29.15,
+      "word": " return,",
+      "probability": 0.10682
+    },
+    {
+      "start": 29.75,
+      "end": 29.89,
+      "word": " made",
+      "probability": 0.94497
+    },
+    {
+      "start": 29.89,
+      "end": 29.99,
+      "word": " him",
+      "probability": 0.98762
+    },
+    {
+      "start": 29.99,
+      "end": 30.27,
+      "word": " unable",
+      "probability": 0.9959
+    },
+    {
+      "start": 30.27,
+      "end": 30.51,
+      "word": " to",
+      "probability": 0.99822
+    },
+    {
+      "start": 30.51,
+      "end": 30.71,
+      "word": " stay",
+      "probability": 0.99378
+    },
+    {
+      "start": 30.71,
+      "end": 30.87,
+      "word": " at",
+      "probability": 0.26879
+    },
+    {
+      "start": 30.87,
+      "end": 30.95,
+      "word": " his",
+      "probability": 0.99263
+    },
+    {
+      "start": 30.95,
+      "end": 31.21,
+      "word": " previous",
+      "probability": 0.22089
+    },
+    {
+      "start": 31.21,
+      "end": 31.41,
+      "word": " job",
+      "probability": 0.98706
+    },
+    {
+      "start": 31.41,
+      "end": 31.57,
+      "word": " or",
+      "probability": 0.20968
+    },
+    {
+      "start": 31.57,
+      "end": 31.83,
+      "word": " just",
+      "probability": 0.70288
+    },
+    {
+      "start": 31.83,
+      "end": 32.01,
+      "word": " through",
+      "probability": 0.41116
+    },
+    {
+      "start": 32.01,
+      "end": 32.39,
+      "word": " his",
+      "probability": 0.99785
+    },
+    {
+      "start": 32.39,
+      "end": 33.59,
+      "word": " Sadly,",
+      "probability": 0.24095
+    },
+    {
+      "start": 34.03,
+      "end": 34.23,
+      "word": " history",
+      "probability": 0.86639
+    },
+    {
+      "start": 34.23,
+      "end": 34.61,
+      "word": " is",
+      "probability": 0.96179
+    },
+    {
+      "start": 34.61,
+      "end": 34.77,
+      "word": " far",
+      "probability": 0.99433
+    },
+    {
+      "start": 34.77,
+      "end": 34.93,
+      "word": " from",
+      "probability": 0.99182
+    },
+    {
+      "start": 34.93,
+      "end": 35.17,
+      "word": " unique.",
+      "probability": 0.95151
+    },
+    {
+      "start": 35.85,
+      "end": 36.01,
+      "word": " Every",
+      "probability": 0.94727
+    },
+    {
+      "start": 36.01,
+      "end": 36.25,
+      "word": " year,",
+      "probability": 0.9773
+    },
+    {
+      "start": 36.41,
+      "end": 36.53,
+      "word": " over",
+      "probability": 0.97396
+    },
+    {
+      "start": 36.53,
+      "end": 36.79,
+      "word": " 4",
+      "probability": 0.99203
+    },
+    {
+      "start": 36.79,
+      "end": 37.35,
+      "word": ".5",
+      "probability": 0.9897
+    },
+    {
+      "start": 37.35,
+      "end": 37.57,
+      "word": " million",
+      "probability": 0.98929
+    },
+    {
+      "start": 37.57,
+      "end": 38.01,
+      "word": " people",
+      "probability": 0.97178
+    },
+    {
+      "start": 38.01,
+      "end": 38.19,
+      "word": " are",
+      "probability": 0.98935
+    },
+    {
+      "start": 38.19,
+      "end": 38.61,
+      "word": " diagnosed",
+      "probability": 0.99323
+    },
+    {
+      "start": 38.61,
+      "end": 38.95,
+      "word": " with",
+      "probability": 0.99825
+    },
+    {
+      "start": 38.95,
+      "end": 39.27,
+      "word": " rotary",
+      "probability": 0.77384
+    },
+    {
+      "start": 39.27,
+      "end": 39.49,
+      "word": " cuff",
+      "probability": 0.96725
+    },
+    {
+      "start": 39.49,
+      "end": 39.81,
+      "word": " tears.",
+      "probability": 0.9596
+    },
+    {
+      "start": 40.45,
+      "end": 40.57,
+      "word": " Of",
+      "probability": 0.96165
+    },
+    {
+      "start": 40.57,
+      "end": 40.79,
+      "word": " these,",
+      "probability": 0.98048
+    },
+    {
+      "start": 41.01,
+      "end": 41.19,
+      "word": " approximately",
+      "probability": 0.99639
+    },
+    {
+      "start": 41.19,
+      "end": 41.73,
+      "word": " 20",
+      "probability": 0.97631
+    },
+    {
+      "start": 41.73,
+      "end": 42.15,
+      "word": "%",
+      "probability": 0.82815
+    },
+    {
+      "start": 42.15,
+      "end": 42.31,
+      "word": " will",
+      "probability": 0.99308
+    },
+    {
+      "start": 42.31,
+      "end": 42.49,
+      "word": " see",
+      "probability": 0.98689
+    },
+    {
+      "start": 42.49,
+      "end": 42.57,
+      "word": " a",
+      "probability": 0.98992
+    },
+    {
+      "start": 42.57,
+      "end": 42.91,
+      "word": " retayer",
+      "probability": 0.72537
+    },
+    {
+      "start": 42.91,
+      "end": 43.17,
+      "word": " within",
+      "probability": 0.98254
+    },
+    {
+      "start": 43.17,
+      "end": 43.35,
+      "word": " a",
+      "probability": 0.9948
+    },
+    {
+      "start": 43.35,
+      "end": 43.49,
+      "word": " year",
+      "probability": 0.97529
+    },
+    {
+      "start": 43.49,
+      "end": 43.59,
+      "word": " of",
+      "probability": 0.83486
+    },
+    {
+      "start": 43.59,
+      "end": 43.95,
+      "word": " surgery,",
+      "probability": 0.99809
+    },
+    {
+      "start": 44.37,
+      "end": 44.73,
+      "word": " incurring",
+      "probability": 0.92203
+    },
+    {
+      "start": 44.73,
+      "end": 44.91,
+      "word": " an",
+      "probability": 0.95526
+    },
+    {
+      "start": 44.91,
+      "end": 45.37,
+      "word": " unnecessary",
+      "probability": 0.98114
+    },
+    {
+      "start": 45.37,
+      "end": 46.01,
+      "word": " $17",
+      "probability": 0.89472
+    },
+    {
+      "start": 46.01,
+      "end": 46.51,
+      "word": ",000",
+      "probability": 0.97218
+    },
+    {
+      "start": 46.51,
+      "end": 47.21,
+      "word": " procedure.",
+      "probability": 0.81605
+    },
+    {
+      "start": 47.75,
+      "end": 48.21,
+      "word": " That's",
+      "probability": 0.93498
+    },
+    {
+      "start": 48.21,
+      "end": 48.39,
+      "word": " why",
+      "probability": 0.99917
+    },
+    {
+      "start": 48.39,
+      "end": 48.61,
+      "word": " we",
+      "probability": 0.99549
+    },
+    {
+      "start": 48.61,
+      "end": 48.85,
+      "word": " found",
+      "probability": 0.65413
+    },
+    {
+      "start": 48.85,
+      "end": 49.01,
+      "word": " the",
+      "probability": 0.61694
+    },
+    {
+      "start": 49.01,
+      "end": 49.29,
+      "word": " Amova",
+      "probability": 0.3039
+    },
+    {
+      "start": 49.29,
+      "end": 49.59,
+      "word": " cuff,",
+      "probability": 0.52459
+    },
+    {
+      "start": 50.03,
+      "end": 50.21,
+      "word": " a",
+      "probability": 0.98825
+    },
+    {
+      "start": 50.21,
+      "end": 50.67,
+      "word": " revolutionary",
+      "probability": 0.98471
+    },
+    {
+      "start": 50.67,
+      "end": 51.67,
+      "word": " implantable",
+      "probability": 0.9201
+    },
+    {
+      "start": 51.67,
+      "end": 52.07,
+      "word": " system",
+      "probability": 0.99728
+    },
+    {
+      "start": 52.07,
+      "end": 52.35,
+      "word": " to",
+      "probability": 0.8761
+    },
+    {
+      "start": 52.35,
+      "end": 52.63,
+      "word": " prevent",
+      "probability": 0.99619
+    },
+    {
+      "start": 52.63,
+      "end": 53.13,
+      "word": " rotator",
+      "probability": 0.86323
+    },
+    {
+      "start": 53.13,
+      "end": 53.45,
+      "word": " cuff",
+      "probability": 0.99881
+    },
+    {
+      "start": 53.45,
+      "end": 53.91,
+      "word": " retears",
+      "probability": 0.68241
+    },
+    {
+      "start": 53.91,
+      "end": 54.17,
+      "word": " from",
+      "probability": 0.99495
+    },
+    {
+      "start": 54.17,
+      "end": 54.43,
+      "word": " occurring",
+      "probability": 0.94951
+    },
+    {
+      "start": 54.43,
+      "end": 54.71,
+      "word": " after",
+      "probability": 0.96828
+    },
+    {
+      "start": 54.71,
+      "end": 55.15,
+      "word": " surgery.",
+      "probability": 0.98839
+    },
+    {
+      "start": 55.61,
+      "end": 56.19,
+      "word": " Unlike",
+      "probability": 0.93199
+    },
+    {
+      "start": 56.19,
+      "end": 56.59,
+      "word": " traditional",
+      "probability": 0.99277
+    },
+    {
+      "start": 56.59,
+      "end": 57.25,
+      "word": " slings,",
+      "probability": 0.79985
+    },
+    {
+      "start": 57.61,
+      "end": 57.73,
+      "word": " our",
+      "probability": 0.86294
+    },
+    {
+      "start": 57.73,
+      "end": 58.03,
+      "word": " seizure",
+      "probability": 0.09406
+    },
+    {
+      "start": 58.03,
+      "end": 58.35,
+      "word": "-based",
+      "probability": 0.84777
+    },
+    {
+      "start": 58.35,
+      "end": 58.71,
+      "word": " advice",
+      "probability": 0.98396
+    },
+    {
+      "start": 58.71,
+      "end": 59.19,
+      "word": " acts",
+      "probability": 0.97543
+    },
+    {
+      "start": 59.19,
+      "end": 59.41,
+      "word": " as",
+      "probability": 0.99295
+    },
+    {
+      "start": 59.41,
+      "end": 59.51,
+      "word": " an",
+      "probability": 0.98852
+    },
+    {
+      "start": 59.51,
+      "end": 59.81,
+      "word": " internal",
+      "probability": 0.99823
+    },
+    {
+      "start": 59.81,
+      "end": 60.15,
+      "word": " support",
+      "probability": 0.99525
+    },
+    {
+      "start": 60.15,
+      "end": 60.67,
+      "word": " system,",
+      "probability": 0.99944
+    },
+    {
+      "start": 60.67,
+      "end": 61.37,
+      "word": " preserving",
+      "probability": 0.19141
+    },
+    {
+      "start": 61.37,
+      "end": 61.67,
+      "word": " the",
+      "probability": 0.89987
+    },
+    {
+      "start": 61.67,
+      "end": 61.97,
+      "word": " integrity",
+      "probability": 0.99931
+    },
+    {
+      "start": 61.97,
+      "end": 62.33,
+      "word": " of",
+      "probability": 0.99619
+    },
+    {
+      "start": 62.33,
+      "end": 62.45,
+      "word": " the",
+      "probability": 0.98655
+    },
+    {
+      "start": 62.45,
+      "end": 62.61,
+      "word": " repair",
+      "probability": 0.98705
+    },
+    {
+      "start": 62.61,
+      "end": 63.01,
+      "word": " site",
+      "probability": 0.98621
+    },
+    {
+      "start": 63.01,
+      "end": 63.45,
+      "word": " while",
+      "probability": 0.9333
+    },
+    {
+      "start": 63.45,
+      "end": 63.81,
+      "word": " gradually",
+      "probability": 0.9962
+    },
+    {
+      "start": 63.81,
+      "end": 64.25,
+      "word": " restoring",
+      "probability": 0.99625
+    },
+    {
+      "start": 64.25,
+      "end": 64.51,
+      "word": " region",
+      "probability": 0.39219
+    },
+    {
+      "start": 64.51,
+      "end": 64.83,
+      "word": " motion.",
+      "probability": 0.95849
+    },
+    {
+      "start": 65.43,
+      "end": 65.57,
+      "word": " It's",
+      "probability": 0.83935
+    },
+    {
+      "start": 65.57,
+      "end": 66.19,
+      "word": " biodegradable,",
+      "probability": 0.96156
+    },
+    {
+      "start": 66.47,
+      "end": 66.71,
+      "word": " customizable,",
+      "probability": 0.99548
+    },
+    {
+      "start": 67.35,
+      "end": 67.37,
+      "word": " and",
+      "probability": 0.98026
+    },
+    {
+      "start": 67.37,
+      "end": 67.61,
+      "word": " follows",
+      "probability": 0.991
+    },
+    {
+      "start": 67.61,
+      "end": 67.85,
+      "word": " a",
+      "probability": 0.97268
+    },
+    {
+      "start": 67.85,
+      "end": 68.11,
+      "word": " state",
+      "probability": 0.97677
+    },
+    {
+      "start": 68.11,
+      "end": 68.89,
+      "word": "-structured",
+      "probability": 0.89687
+    },
+    {
+      "start": 68.89,
+      "end": 69.35,
+      "word": " rehabilitation",
+      "probability": 0.95267
+    },
+    {
+      "start": 69.75,
+      "end": 70.03,
+      "word": " protocol,",
+      "probability": 0.98874
+    },
+    {
+      "start": 70.61,
+      "end": 70.89,
+      "word": " allowing",
+      "probability": 0.99872
+    },
+    {
+      "start": 70.89,
+      "end": 71.23,
+      "word": " 20",
+      "probability": 0.97438
+    },
+    {
+      "start": 71.23,
+      "end": 71.49,
+      "word": " degrees",
+      "probability": 0.89978
+    },
+    {
+      "start": 71.49,
+      "end": 71.69,
+      "word": " of",
+      "probability": 0.99335
+    },
+    {
+      "start": 71.69,
+      "end": 71.89,
+      "word": " motion",
+      "probability": 0.99865
+    },
+    {
+      "start": 71.89,
+      "end": 72.07,
+      "word": " at",
+      "probability": 0.99666
+    },
+    {
+      "start": 72.07,
+      "end": 72.21,
+      "word": " two",
+      "probability": 0.65552
+    },
+    {
+      "start": 72.21,
+      "end": 72.39,
+      "word": " weeks,",
+      "probability": 0.9628
+    },
+    {
+      "start": 73.01,
+      "end": 73.05,
+      "word": " 40",
+      "probability": 0.97805
+    },
+    {
+      "start": 73.05,
+      "end": 73.31,
+      "word": " degrees",
+      "probability": 0.99684
+    },
+    {
+      "start": 73.31,
+      "end": 73.55,
+      "word": " of",
+      "probability": 0.92856
+    },
+    {
+      "start": 73.55,
+      "end": 73.79,
+      "word": " motion",
+      "probability": 0.99759
+    },
+    {
+      "start": 73.79,
+      "end": 74.15,
+      "word": " at",
+      "probability": 0.96584
+    },
+    {
+      "start": 74.15,
+      "end": 74.43,
+      "word": " four",
+      "probability": 0.91232
+    },
+    {
+      "start": 74.43,
+      "end": 74.65,
+      "word": " weeks,",
+      "probability": 0.99815
+    },
+    {
+      "start": 74.91,
+      "end": 74.93,
+      "word": " and",
+      "probability": 0.99817
+    },
+    {
+      "start": 74.93,
+      "end": 75.21,
+      "word": " 60",
+      "probability": 0.98717
+    },
+    {
+      "start": 75.21,
+      "end": 75.59,
+      "word": " degrees",
+      "probability": 0.99775
+    },
+    {
+      "start": 75.59,
+      "end": 75.87,
+      "word": " at",
+      "probability": 0.99584
+    },
+    {
+      "start": 75.87,
+      "end": 76.07,
+      "word": " six",
+      "probability": 0.98945
+    },
+    {
+      "start": 76.07,
+      "end": 76.31,
+      "word": " weeks.",
+      "probability": 0.99812
+    },
+    {
+      "start": 76.91,
+      "end": 77.23,
+      "word": " Our",
+      "probability": 0.43208
+    },
+    {
+      "start": 77.23,
+      "end": 77.45,
+      "word": " device",
+      "probability": 0.94767
+    },
+    {
+      "start": 77.45,
+      "end": 77.63,
+      "word": " is",
+      "probability": 0.9963
+    },
+    {
+      "start": 77.63,
+      "end": 77.89,
+      "word": " easy",
+      "probability": 0.98378
+    },
+    {
+      "start": 77.89,
+      "end": 78.11,
+      "word": " to",
+      "probability": 0.99635
+    },
+    {
+      "start": 78.11,
+      "end": 78.43,
+      "word": " integrate",
+      "probability": 0.98833
+    },
+    {
+      "start": 78.43,
+      "end": 78.71,
+      "word": " with",
+      "probability": 0.78365
+    },
+    {
+      "start": 78.71,
+      "end": 78.85,
+      "word": " an",
+      "probability": 0.92949
+    },
+    {
+      "start": 78.85,
+      "end": 79.05,
+      "word": " existing",
+      "probability": 0.99261
+    },
+    {
+      "start": 79.05,
+      "end": 79.45,
+      "word": " surgical",
+      "probability": 0.17501
+    },
+    {
+      "start": 79.45,
+      "end": 79.85,
+      "word": " flow.",
+      "probability": 0.97385
+    },
+    {
+      "start": 80.31,
+      "end": 80.71,
+      "word": " Costing",
+      "probability": 0.56538
+    },
+    {
+      "start": 80.71,
+      "end": 80.95,
+      "word": " only",
+      "probability": 0.99654
+    },
+    {
+      "start": 80.95,
+      "end": 81.07,
+      "word": " an",
+      "probability": 0.80047
+    },
+    {
+      "start": 81.07,
+      "end": 81.49,
+      "word": " additional",
+      "probability": 0.99955
+    },
+    {
+      "start": 81.49,
+      "end": 81.77,
+      "word": " five",
+      "probability": 0.86865
+    },
+    {
+      "start": 81.77,
+      "end": 82.01,
+      "word": " to",
+      "probability": 0.9784
+    },
+    {
+      "start": 82.01,
+      "end": 82.15,
+      "word": " ten",
+      "probability": 0.33659
+    },
+    {
+      "start": 82.15,
+      "end": 82.45,
+      "word": " minutes",
+      "probability": 0.99898
+    },
+    {
+      "start": 82.45,
+      "end": 82.75,
+      "word": " instead",
+      "probability": 0.42622
+    },
+    {
+      "start": 82.75,
+      "end": 83.01,
+      "word": " of",
+      "probability": 0.99615
+    },
+    {
+      "start": 83.01,
+      "end": 83.11,
+      "word": " an",
+      "probability": 0.95384
+    },
+    {
+      "start": 83.11,
+      "end": 83.39,
+      "word": " entire",
+      "probability": 0.98921
+    },
+    {
+      "start": 83.39,
+      "end": 83.81,
+      "word": " second",
+      "probability": 0.34721
+    },
+    {
+      "start": 83.81,
+      "end": 84.27,
+      "word": " operation.",
+      "probability": 0.99763
+    },
+    {
+      "start": 85.11,
+      "end": 85.39,
+      "word": " Using",
+      "probability": 0.99648
+    },
+    {
+      "start": 85.39,
+      "end": 85.63,
+      "word": " existing",
+      "probability": 0.98881
+    },
+    {
+      "start": 85.63,
+      "end": 86.03,
+      "word": " art",
+      "probability": 0.16304
+    },
+    {
+      "start": 86.03,
+      "end": 86.25,
+      "word": "-discover",
+      "probability": 0.15788
+    },
+    {
+      "start": 86.25,
+      "end": 86.69,
+      "word": " tools,",
+      "probability": 0.98926
+    },
+    {
+      "start": 86.69,
+      "end": 87.27,
+      "word": " we",
+      "probability": 0.99515
+    },
+    {
+      "start": 87.27,
+      "end": 87.45,
+      "word": " implant",
+      "probability": 0.70925
+    },
+    {
+      "start": 87.45,
+      "end": 87.73,
+      "word": " our",
+      "probability": 0.9251
+    },
+    {
+      "start": 87.73,
+      "end": 88.03,
+      "word": " device",
+      "probability": 0.80319
+    },
+    {
+      "start": 88.03,
+      "end": 88.25,
+      "word": " on",
+      "probability": 0.94658
+    },
+    {
+      "start": 88.25,
+      "end": 88.35,
+      "word": " the",
+      "probability": 0.99261
+    },
+    {
+      "start": 88.35,
+      "end": 88.69,
+      "word": " underside",
+      "probability": 0.10481
+    },
+    {
+      "start": 88.69,
+      "end": 88.93,
+      "word": " of",
+      "probability": 0.99611
+    },
+    {
+      "start": 88.93,
+      "end": 89.01,
+      "word": " the",
+      "probability": 0.98592
+    },
+    {
+      "start": 89.01,
+      "end": 89.23,
+      "word": " shoulder",
+      "probability": 0.99745
+    },
+    {
+      "start": 89.23,
+      "end": 89.63,
+      "word": " to",
+      "probability": 0.96923
+    },
+    {
+      "start": 89.63,
+      "end": 89.87,
+      "word": " apply",
+      "probability": 0.99835
+    },
+    {
+      "start": 89.87,
+      "end": 90.19,
+      "word": " time",
+      "probability": 0.98321
+    },
+    {
+      "start": 90.19,
+      "end": 90.53,
+      "word": "-dependent",
+      "probability": 0.86544
+    },
+    {
+      "start": 90.53,
+      "end": 91.01,
+      "word": " tension",
+      "probability": 0.97645
+    },
+    {
+      "start": 91.01,
+      "end": 91.57,
+      "word": " to",
+      "probability": 0.99015
+    },
+    {
+      "start": 91.57,
+      "end": 91.87,
+      "word": " counter",
+      "probability": 0.96166
+    },
+    {
+      "start": 91.87,
+      "end": 92.43,
+      "word": "-abduction",
+      "probability": 0.61413
+    },
+    {
+      "start": 92.43,
+      "end": 92.83,
+      "word": " during",
+      "probability": 0.99451
+    },
+    {
+      "start": 92.83,
+      "end": 93.21,
+      "word": " recovery.",
+      "probability": 0.97426
+    },
+    {
+      "start": 94.13,
+      "end": 94.37,
+      "word": " With",
+      "probability": 0.9949
+    },
+    {
+      "start": 94.37,
+      "end": 94.49,
+      "word": " the",
+      "probability": 0.74621
+    },
+    {
+      "start": 94.49,
+      "end": 94.63,
+      "word": " robot",
+      "probability": 0.29397
+    },
+    {
+      "start": 94.63,
+      "end": 94.89,
+      "word": " cap,",
+      "probability": 0.11895
+    },
+    {
+      "start": 95.13,
+      "end": 95.33,
+      "word": " we're",
+      "probability": 0.95891
+    },
+    {
+      "start": 95.33,
+      "end": 95.47,
+      "word": " helping",
+      "probability": 0.91086
+    },
+    {
+      "start": 95.47,
+      "end": 95.81,
+      "word": " patients",
+      "probability": 0.99145
+    },
+    {
+      "start": 95.81,
+      "end": 96.11,
+      "word": " heal",
+      "probability": 0.91592
+    },
+    {
+      "start": 96.11,
+      "end": 96.35,
+      "word": " right",
+      "probability": 0.97836
+    },
+    {
+      "start": 96.35,
+      "end": 96.61,
+      "word": " the",
+      "probability": 0.98569
+    },
+    {
+      "start": 96.61,
+      "end": 96.81,
+      "word": " first",
+      "probability": 0.99828
+    },
+    {
+      "start": 96.81,
+      "end": 97.07,
+      "word": " time.",
+      "probability": 0.99874
+    }
+  ],
+  "segments": [
+    {
+      "start": 3.79,
+      "end": 8.93,
+      "text": " Imagine struggling to lift a glass, tie your shoes, or even just reach something on the shelf."
+    },
+    {
+      "start": 9.49,
+      "end": 11.97,
+      "text": " For most of us, these are thoughtless, everyday movements."
+    },
+    {
+      "start": 12.75,
+      "end": 16.51,
+      "text": " But for someone with a torn rotator cuff, they become painful and daunting challenges."
+    },
+    {
+      "start": 17.43,
+      "end": 18.85,
+      "text": " We watched a friend go through this."
+    },
+    {
+      "start": 19.19,
+      "end": 22.95,
+      "text": " He experienced a brutal recovery period during which his rotator cuff returned after serving."
+    },
+    {
+      "start": 23.51,
+      "end": 26.07,
+      "text": " In during chronic pain, stiffness, and loss of independence,"
+    },
+    {
+      "start": 26.79,
+      "end": 29.15,
+      "text": " he struggled with daily tasks and his shoulder pain after return,"
+    },
+    {
+      "start": 29.75,
+      "end": 32.39,
+      "text": " made him unable to stay at his previous job or just through his homework."
+    },
+    {
+      "start": 32.39,
+      "end": 38.95,
+      "text": " Sadly, history is far from unique. Every year, over 4.5 million people are diagnosed with"
+    },
+    {
+      "start": 38.95,
+      "end": 43.95,
+      "text": " rotary cuff tears. Of these, approximately 20% will see a retayer within a year of surgery,"
+    },
+    {
+      "start": 44.37,
+      "end": 47.21,
+      "text": " incurring an unnecessary $17,000 procedure."
+    },
+    {
+      "start": 47.75,
+      "end": 53.45,
+      "text": " That's why we found the Amova cuff, a revolutionary implantable system to prevent rotator cuff"
+    },
+    {
+      "start": 53.45,
+      "end": 55.15,
+      "text": " retears from occurring after surgery."
+    },
+    {
+      "start": 55.61,
+      "end": 60.67,
+      "text": " Unlike traditional slings, our seizure-based advice acts as an internal support system,"
+    },
+    {
+      "start": 60.67,
+      "end": 64.51,
+      "text": " preserving the integrity of the repair site while gradually restoring region"
+    },
+    {
+      "start": 64.51,
+      "end": 69.35,
+      "text": " motion. It's biodegradable, customizable, and follows a state-structured rehabilitation"
+    },
+    {
+      "start": 69.75,
+      "end": 74.43,
+      "text": " protocol, allowing 20 degrees of motion at two weeks, 40 degrees of motion at four"
+    },
+    {
+      "start": 74.43,
+      "end": 78.85,
+      "text": " weeks, and 60 degrees at six weeks. Our device is easy to integrate with an"
+    },
+    {
+      "start": 78.85,
+      "end": 83.01,
+      "text": " existing surgical flow. Costing only an additional five to ten minutes instead of"
+    },
+    {
+      "start": 83.01,
+      "end": 87.73,
+      "text": " an entire second operation. Using existing art-discover tools, we implant our"
+    },
+    {
+      "start": 87.73,
+      "end": 92.43,
+      "text": " device on the underside of the shoulder to apply time-dependent tension to counter-abduction"
+    },
+    {
+      "start": 92.43,
+      "end": 97.07,
+      "text": " during recovery. With the robot cap, we're helping patients heal right the first time."
+    }
+  ],
+  "created_at": "2026-12-07T13:29:02.278148+08:00"
+}

@@ -1,0 +1,112 @@
+{
+  "id": "A01",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "That is how much single use plastics we discard every year.",
+      "occurrence": 0,
+      "reason": "将开场160 million tons落实为年度塑料废弃量。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "single use plastics we discard every year",
+      "occurrence": 0,
+      "reason": "we将听众纳入塑料使用者。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "These plastics come back to us in the form of microplastics and infiltrate our food chain.",
+      "occurrence": 0,
+      "reason": "us/our将危害联系到讲者与听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "What if these plastics can be used to form another critical to solve another critical mineral challenge?",
+      "occurrence": 0,
+      "reason": "假设问句引导思考塑料的新用途。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "How many of us use smartphones?",
+      "occurrence": 0,
+      "reason": "邀请听众虚拟回应。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "How many of us use smartphones?",
+      "occurrence": 0,
+      "reason": "us包括当前听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "everyday gadgets from smartphones and laptops to clean energy alternatives like electric vehicles",
+      "occurrence": 0,
+      "reason": "以手机、电脑、电车说明电池应用范围。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "forcing us to rely entirely on imports, making us the world's largest importer.",
+      "occurrence": 0,
+      "reason": "以国家共同体us纳入本地听众，指向有语境依赖。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "metal catalysts like iron and nickel",
+      "occurrence": 0,
+      "reason": "铁镍是金属催化剂实例。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "The next time you eat or drink from a plastic container",
+      "occurrence": 0,
+      "reason": "you将塑料容器经验交给听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "remember it's a battery waiting to be built.",
+      "occurrence": 0,
+      "reason": "要求听众记住废塑料转电池的联系。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "it's a battery waiting to be built",
+      "occurrence": 0,
+      "reason": "将废塑料重新想象为尚未制成的电池，边界近于修辞比喻。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "you直接致谢听众。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

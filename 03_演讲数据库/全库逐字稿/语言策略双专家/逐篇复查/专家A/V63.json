@@ -1,0 +1,67 @@
+{
+  "id": "V63",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Let's face it",
+      "occurrence": 0,
+      "reason": "邀请听众正视性别理解差异。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Let's face it",
+      "occurrence": 0,
+      "reason": "let us将听众纳入共同认识。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "诉诸共享知识",
+      "quote": "sometimes men just don't understand women and that's okay.",
+      "occurrence": 0,
+      "reason": "将男女理解差异呈现为共同可承认经验。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "We don't expect you to all the time",
+      "occurrence": 0,
+      "reason": "you直接称呼男性听众，we指女性群体。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "an iPhone app for us, understood us better.",
+      "occurrence": 0,
+      "reason": "us指女性群体，可能包括现场女性但受众指向不足。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "附带评论",
+      "quote": "and it's because well, women like technology too.",
+      "occurrence": 0,
+      "reason": "交叉复核采纳：用轻松旁评呼应刻板印象；同时是核心定位，边界待核。",
+      "uncertain": true
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "V63：复读本篇与B独立结果后，参考B并复核全文后补附带评论候选：and it's because well, women like technology too.（不确定）。仍有2处依角色、字幕或分类边界待确认。",
+    "changes": [
+      "参考B并复核全文后补附带评论候选：and it's because well, women like technology too.（不确定）"
+    ]
+  }
+}

@@ -1,0 +1,1187 @@
+{
+  "video_id": "A47",
+  "audio_sha256": "05156c9c287f8cabb1e96a9cc8a3b63d5707a038ec8ceddf792be6da2332b912",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 3.04,
+      "end": 3.52,
+      "word": " My",
+      "probability": 0.71784
+    },
+    {
+      "start": 3.52,
+      "end": 3.62,
+      "word": " name",
+      "probability": 0.9862
+    },
+    {
+      "start": 3.62,
+      "end": 3.76,
+      "word": " is",
+      "probability": 0.9865
+    },
+    {
+      "start": 3.76,
+      "end": 4.02,
+      "word": " Anya",
+      "probability": 0.84391
+    },
+    {
+      "start": 4.02,
+      "end": 4.32,
+      "word": " Deep.",
+      "probability": 0.26553
+    },
+    {
+      "start": 4.7,
+      "end": 4.8,
+      "word": " I",
+      "probability": 0.99439
+    },
+    {
+      "start": 4.8,
+      "end": 5.1,
+      "word": " am",
+      "probability": 0.94058
+    },
+    {
+      "start": 5.1,
+      "end": 5.2,
+      "word": " a",
+      "probability": 0.97499
+    },
+    {
+      "start": 5.2,
+      "end": 5.46,
+      "word": " major",
+      "probability": 0.9633
+    },
+    {
+      "start": 5.46,
+      "end": 5.7,
+      "word": " in",
+      "probability": 0.99521
+    },
+    {
+      "start": 5.7,
+      "end": 5.96,
+      "word": " dance",
+      "probability": 0.9723
+    },
+    {
+      "start": 5.96,
+      "end": 6.44,
+      "word": " and",
+      "probability": 0.85169
+    },
+    {
+      "start": 6.44,
+      "end": 6.54,
+      "word": " a",
+      "probability": 0.43583
+    },
+    {
+      "start": 6.54,
+      "end": 6.7,
+      "word": " minor",
+      "probability": 0.99823
+    },
+    {
+      "start": 6.7,
+      "end": 7.08,
+      "word": " in",
+      "probability": 0.64872
+    },
+    {
+      "start": 7.08,
+      "end": 7.24,
+      "word": " marketing.",
+      "probability": 0.2176
+    },
+    {
+      "start": 7.7,
+      "end": 8.18,
+      "word": " The",
+      "probability": 0.8417
+    },
+    {
+      "start": 8.18,
+      "end": 8.38,
+      "word": " purpose",
+      "probability": 0.99477
+    },
+    {
+      "start": 8.38,
+      "end": 8.58,
+      "word": " of",
+      "probability": 0.99678
+    },
+    {
+      "start": 8.58,
+      "end": 8.68,
+      "word": " my",
+      "probability": 0.99751
+    },
+    {
+      "start": 8.68,
+      "end": 9.0,
+      "word": " research",
+      "probability": 0.99935
+    },
+    {
+      "start": 9.0,
+      "end": 9.26,
+      "word": " is",
+      "probability": 0.99374
+    },
+    {
+      "start": 9.26,
+      "end": 9.3,
+      "word": " to",
+      "probability": 0.97522
+    },
+    {
+      "start": 9.3,
+      "end": 9.56,
+      "word": " investigate",
+      "probability": 0.99663
+    },
+    {
+      "start": 9.56,
+      "end": 9.94,
+      "word": " how",
+      "probability": 0.99771
+    },
+    {
+      "start": 9.94,
+      "end": 10.12,
+      "word": " stage",
+      "probability": 0.98447
+    },
+    {
+      "start": 10.12,
+      "end": 10.42,
+      "word": " lighting",
+      "probability": 0.9937
+    },
+    {
+      "start": 10.42,
+      "end": 10.66,
+      "word": " can",
+      "probability": 0.99836
+    },
+    {
+      "start": 10.66,
+      "end": 10.88,
+      "word": " produce",
+      "probability": 0.99042
+    },
+    {
+      "start": 10.88,
+      "end": 11.38,
+      "word": " captivating",
+      "probability": 0.99856
+    },
+    {
+      "start": 11.38,
+      "end": 11.74,
+      "word": " visual",
+      "probability": 0.99575
+    },
+    {
+      "start": 11.74,
+      "end": 12.1,
+      "word": " effects",
+      "probability": 0.98899
+    },
+    {
+      "start": 12.1,
+      "end": 12.78,
+      "word": " and",
+      "probability": 0.84402
+    },
+    {
+      "start": 12.78,
+      "end": 12.9,
+      "word": " can",
+      "probability": 0.98956
+    },
+    {
+      "start": 12.9,
+      "end": 13.12,
+      "word": " enhance",
+      "probability": 0.99979
+    },
+    {
+      "start": 13.12,
+      "end": 13.4,
+      "word": " dance",
+      "probability": 0.99649
+    },
+    {
+      "start": 13.4,
+      "end": 13.9,
+      "word": " choreography.",
+      "probability": 0.99798
+    },
+    {
+      "start": 14.32,
+      "end": 14.38,
+      "word": " I'm",
+      "probability": 0.9488
+    },
+    {
+      "start": 14.38,
+      "end": 14.58,
+      "word": " using",
+      "probability": 0.99936
+    },
+    {
+      "start": 14.58,
+      "end": 14.76,
+      "word": " art",
+      "probability": 0.52298
+    },
+    {
+      "start": 14.76,
+      "end": 14.98,
+      "word": " space",
+      "probability": 0.95443
+    },
+    {
+      "start": 14.98,
+      "end": 15.38,
+      "word": " research",
+      "probability": 0.99606
+    },
+    {
+      "start": 15.38,
+      "end": 15.58,
+      "word": " as",
+      "probability": 0.99662
+    },
+    {
+      "start": 15.58,
+      "end": 15.7,
+      "word": " my",
+      "probability": 0.99387
+    },
+    {
+      "start": 15.7,
+      "end": 16.0,
+      "word": " methodology",
+      "probability": 0.99898
+    },
+    {
+      "start": 16.0,
+      "end": 16.4,
+      "word": " which",
+      "probability": 0.46277
+    },
+    {
+      "start": 16.4,
+      "end": 16.54,
+      "word": " is",
+      "probability": 0.97373
+    },
+    {
+      "start": 16.54,
+      "end": 16.78,
+      "word": " appropriate",
+      "probability": 0.99438
+    },
+    {
+      "start": 16.78,
+      "end": 17.1,
+      "word": " for",
+      "probability": 0.99821
+    },
+    {
+      "start": 17.1,
+      "end": 17.22,
+      "word": " my",
+      "probability": 0.99527
+    },
+    {
+      "start": 17.22,
+      "end": 17.52,
+      "word": " major",
+      "probability": 0.9969
+    },
+    {
+      "start": 17.52,
+      "end": 18.14,
+      "word": " as",
+      "probability": 0.88564
+    },
+    {
+      "start": 18.14,
+      "end": 18.2,
+      "word": " I",
+      "probability": 0.98783
+    },
+    {
+      "start": 18.2,
+      "end": 18.46,
+      "word": " explore",
+      "probability": 0.99901
+    },
+    {
+      "start": 18.46,
+      "end": 18.78,
+      "word": " working",
+      "probability": 0.99137
+    },
+    {
+      "start": 18.78,
+      "end": 19.04,
+      "word": " against",
+      "probability": 0.99473
+    },
+    {
+      "start": 19.04,
+      "end": 19.44,
+      "word": " anticipated",
+      "probability": 0.90046
+    },
+    {
+      "start": 19.44,
+      "end": 19.86,
+      "word": " norms",
+      "probability": 0.99867
+    },
+    {
+      "start": 19.86,
+      "end": 20.06,
+      "word": " and",
+      "probability": 0.67148
+    },
+    {
+      "start": 20.06,
+      "end": 20.24,
+      "word": " dance.",
+      "probability": 0.98878
+    },
+    {
+      "start": 21.0,
+      "end": 21.28,
+      "word": " To",
+      "probability": 0.75549
+    },
+    {
+      "start": 21.28,
+      "end": 21.52,
+      "word": " conduct",
+      "probability": 0.99884
+    },
+    {
+      "start": 21.52,
+      "end": 21.7,
+      "word": " this",
+      "probability": 0.99545
+    },
+    {
+      "start": 21.7,
+      "end": 21.96,
+      "word": " research",
+      "probability": 0.99737
+    },
+    {
+      "start": 21.96,
+      "end": 22.18,
+      "word": " I",
+      "probability": 0.77948
+    },
+    {
+      "start": 22.18,
+      "end": 22.28,
+      "word": " started",
+      "probability": 0.98448
+    },
+    {
+      "start": 22.28,
+      "end": 22.52,
+      "word": " with",
+      "probability": 0.99756
+    },
+    {
+      "start": 22.52,
+      "end": 22.72,
+      "word": " various",
+      "probability": 0.99597
+    },
+    {
+      "start": 22.72,
+      "end": 23.22,
+      "word": " choreographic",
+      "probability": 0.96371
+    },
+    {
+      "start": 23.22,
+      "end": 23.5,
+      "word": " and",
+      "probability": 0.94316
+    },
+    {
+      "start": 23.5,
+      "end": 24.18,
+      "word": " improvisational",
+      "probability": 0.99614
+    },
+    {
+      "start": 24.18,
+      "end": 24.42,
+      "word": " labs,",
+      "probability": 0.99662
+    },
+    {
+      "start": 24.98,
+      "end": 25.22,
+      "word": " weekly",
+      "probability": 0.99734
+    },
+    {
+      "start": 25.22,
+      "end": 25.86,
+      "word": " rehearsals,",
+      "probability": 0.99796
+    },
+    {
+      "start": 26.08,
+      "end": 26.24,
+      "word": " peer",
+      "probability": 0.20468
+    },
+    {
+      "start": 26.24,
+      "end": 26.34,
+      "word": "-to",
+      "probability": 0.76676
+    },
+    {
+      "start": 26.34,
+      "end": 26.6,
+      "word": "-wafing",
+      "probability": 0.61444
+    },
+    {
+      "start": 26.6,
+      "end": 26.82,
+      "word": " sessions",
+      "probability": 0.99926
+    },
+    {
+      "start": 26.82,
+      "end": 27.34,
+      "word": " and",
+      "probability": 0.53094
+    },
+    {
+      "start": 27.34,
+      "end": 27.46,
+      "word": " work",
+      "probability": 0.94932
+    },
+    {
+      "start": 27.46,
+      "end": 27.58,
+      "word": " in",
+      "probability": 0.83195
+    },
+    {
+      "start": 27.58,
+      "end": 27.82,
+      "word": " progress",
+      "probability": 0.9866
+    },
+    {
+      "start": 27.82,
+      "end": 28.3,
+      "word": " showings",
+      "probability": 0.93634
+    },
+    {
+      "start": 28.3,
+      "end": 28.56,
+      "word": " and",
+      "probability": 0.48611
+    },
+    {
+      "start": 28.56,
+      "end": 28.68,
+      "word": " I'm",
+      "probability": 0.93086
+    },
+    {
+      "start": 28.68,
+      "end": 28.86,
+      "word": " looking",
+      "probability": 0.99376
+    },
+    {
+      "start": 28.86,
+      "end": 29.12,
+      "word": " forward",
+      "probability": 0.99634
+    },
+    {
+      "start": 29.12,
+      "end": 29.24,
+      "word": " to",
+      "probability": 0.99614
+    },
+    {
+      "start": 29.24,
+      "end": 29.56,
+      "word": " presenting",
+      "probability": 0.98827
+    },
+    {
+      "start": 29.56,
+      "end": 29.78,
+      "word": " at",
+      "probability": 0.80669
+    },
+    {
+      "start": 29.78,
+      "end": 29.9,
+      "word": " the",
+      "probability": 0.97197
+    },
+    {
+      "start": 29.9,
+      "end": 30.06,
+      "word": " student",
+      "probability": 0.49544
+    },
+    {
+      "start": 30.06,
+      "end": 30.36,
+      "word": " dance",
+      "probability": 0.98773
+    },
+    {
+      "start": 30.36,
+      "end": 30.56,
+      "word": " concert",
+      "probability": 0.99796
+    },
+    {
+      "start": 30.56,
+      "end": 30.88,
+      "word": " this",
+      "probability": 0.9957
+    },
+    {
+      "start": 30.88,
+      "end": 31.1,
+      "word": " fall.",
+      "probability": 0.95595
+    },
+    {
+      "start": 31.1,
+      "end": 31.54,
+      "word": " I",
+      "probability": 0.85263
+    },
+    {
+      "start": 31.54,
+      "end": 31.68,
+      "word": " am",
+      "probability": 0.95713
+    },
+    {
+      "start": 31.68,
+      "end": 31.74,
+      "word": " in",
+      "probability": 0.98213
+    },
+    {
+      "start": 31.74,
+      "end": 31.82,
+      "word": " the",
+      "probability": 0.99482
+    },
+    {
+      "start": 31.82,
+      "end": 32.1,
+      "word": " process",
+      "probability": 0.99581
+    },
+    {
+      "start": 32.1,
+      "end": 32.36,
+      "word": " of",
+      "probability": 0.99488
+    },
+    {
+      "start": 32.36,
+      "end": 32.64,
+      "word": " collaborating",
+      "probability": 0.95508
+    },
+    {
+      "start": 32.64,
+      "end": 32.94,
+      "word": " with",
+      "probability": 0.99781
+    },
+    {
+      "start": 32.94,
+      "end": 33.02,
+      "word": " the",
+      "probability": 0.63278
+    },
+    {
+      "start": 33.02,
+      "end": 33.16,
+      "word": " lighting",
+      "probability": 0.88154
+    },
+    {
+      "start": 33.16,
+      "end": 33.48,
+      "word": " designer,",
+      "probability": 0.9941
+    },
+    {
+      "start": 34.22,
+      "end": 34.32,
+      "word": " which",
+      "probability": 0.97892
+    },
+    {
+      "start": 34.32,
+      "end": 34.4,
+      "word": " will",
+      "probability": 0.99017
+    },
+    {
+      "start": 34.4,
+      "end": 34.56,
+      "word": " give",
+      "probability": 0.99067
+    },
+    {
+      "start": 34.56,
+      "end": 34.68,
+      "word": " me",
+      "probability": 0.97996
+    },
+    {
+      "start": 34.68,
+      "end": 34.94,
+      "word": " insight",
+      "probability": 0.99928
+    },
+    {
+      "start": 34.94,
+      "end": 35.24,
+      "word": " into",
+      "probability": 0.99307
+    },
+    {
+      "start": 35.24,
+      "end": 35.32,
+      "word": " the",
+      "probability": 0.99094
+    },
+    {
+      "start": 35.32,
+      "end": 35.62,
+      "word": " technical",
+      "probability": 0.99567
+    },
+    {
+      "start": 35.62,
+      "end": 35.88,
+      "word": " side",
+      "probability": 0.95444
+    },
+    {
+      "start": 35.88,
+      "end": 36.02,
+      "word": " of",
+      "probability": 0.99657
+    },
+    {
+      "start": 36.02,
+      "end": 36.2,
+      "word": " lighting",
+      "probability": 0.9151
+    },
+    {
+      "start": 36.2,
+      "end": 36.46,
+      "word": " design",
+      "probability": 0.99601
+    },
+    {
+      "start": 36.46,
+      "end": 36.92,
+      "word": " tailored",
+      "probability": 0.83781
+    },
+    {
+      "start": 36.92,
+      "end": 37.24,
+      "word": " to",
+      "probability": 0.99646
+    },
+    {
+      "start": 37.24,
+      "end": 37.32,
+      "word": " the",
+      "probability": 0.98059
+    },
+    {
+      "start": 37.32,
+      "end": 37.58,
+      "word": " dynamics",
+      "probability": 0.99207
+    },
+    {
+      "start": 37.58,
+      "end": 37.86,
+      "word": " of",
+      "probability": 0.9971
+    },
+    {
+      "start": 37.86,
+      "end": 37.98,
+      "word": " dance.",
+      "probability": 0.94302
+    },
+    {
+      "start": 38.6,
+      "end": 38.72,
+      "word": " My",
+      "probability": 0.69203
+    },
+    {
+      "start": 38.72,
+      "end": 39.02,
+      "word": " research",
+      "probability": 0.99247
+    },
+    {
+      "start": 39.02,
+      "end": 39.2,
+      "word": " is",
+      "probability": 0.99586
+    },
+    {
+      "start": 39.2,
+      "end": 39.36,
+      "word": " leading",
+      "probability": 0.99408
+    },
+    {
+      "start": 39.36,
+      "end": 39.54,
+      "word": " me",
+      "probability": 0.9789
+    },
+    {
+      "start": 39.54,
+      "end": 39.68,
+      "word": " to",
+      "probability": 0.9971
+    },
+    {
+      "start": 39.68,
+      "end": 39.98,
+      "word": " understand",
+      "probability": 0.98482
+    },
+    {
+      "start": 39.98,
+      "end": 40.88,
+      "word": " that",
+      "probability": 0.97807
+    },
+    {
+      "start": 40.88,
+      "end": 41.08,
+      "word": " lighting",
+      "probability": 0.95721
+    },
+    {
+      "start": 41.08,
+      "end": 41.26,
+      "word": " is",
+      "probability": 0.99866
+    },
+    {
+      "start": 41.26,
+      "end": 41.5,
+      "word": " crucial",
+      "probability": 0.99908
+    },
+    {
+      "start": 41.5,
+      "end": 41.7,
+      "word": " in",
+      "probability": 0.96498
+    },
+    {
+      "start": 41.7,
+      "end": 41.82,
+      "word": " defining",
+      "probability": 0.9917
+    },
+    {
+      "start": 41.82,
+      "end": 42.4,
+      "word": " environment",
+      "probability": 0.99558
+    },
+    {
+      "start": 42.4,
+      "end": 42.64,
+      "word": " for",
+      "probability": 0.99571
+    },
+    {
+      "start": 42.64,
+      "end": 42.8,
+      "word": " dance,",
+      "probability": 0.97577
+    },
+    {
+      "start": 43.16,
+      "end": 43.26,
+      "word": " manipulating",
+      "probability": 0.98219
+    },
+    {
+      "start": 43.26,
+      "end": 43.96,
+      "word": " focus,",
+      "probability": 0.99814
+    },
+    {
+      "start": 44.48,
+      "end": 44.7,
+      "word": " mood,",
+      "probability": 0.99476
+    },
+    {
+      "start": 44.9,
+      "end": 44.92,
+      "word": " and",
+      "probability": 0.99588
+    },
+    {
+      "start": 44.92,
+      "end": 45.16,
+      "word": " rhythm",
+      "probability": 0.99922
+    },
+    {
+      "start": 45.16,
+      "end": 45.42,
+      "word": " to",
+      "probability": 0.98496
+    },
+    {
+      "start": 45.42,
+      "end": 45.62,
+      "word": " reinforce",
+      "probability": 0.99216
+    },
+    {
+      "start": 45.62,
+      "end": 46.12,
+      "word": " movement",
+      "probability": 0.99261
+    },
+    {
+      "start": 46.12,
+      "end": 46.44,
+      "word": " intent.",
+      "probability": 0.89812
+    },
+    {
+      "start": 47.18,
+      "end": 47.66,
+      "word": " Infestigations",
+      "probability": 0.57245
+    },
+    {
+      "start": 47.66,
+      "end": 47.86,
+      "word": " like",
+      "probability": 0.99138
+    },
+    {
+      "start": 47.86,
+      "end": 48.0,
+      "word": " this",
+      "probability": 0.96427
+    },
+    {
+      "start": 48.0,
+      "end": 48.16,
+      "word": " are",
+      "probability": 0.99671
+    },
+    {
+      "start": 48.16,
+      "end": 48.44,
+      "word": " valuable",
+      "probability": 0.99391
+    },
+    {
+      "start": 48.44,
+      "end": 48.68,
+      "word": " to",
+      "probability": 0.99622
+    },
+    {
+      "start": 48.68,
+      "end": 48.76,
+      "word": " the",
+      "probability": 0.98649
+    },
+    {
+      "start": 48.76,
+      "end": 48.94,
+      "word": " dance",
+      "probability": 0.99036
+    },
+    {
+      "start": 48.94,
+      "end": 49.16,
+      "word": " world",
+      "probability": 0.99766
+    },
+    {
+      "start": 49.16,
+      "end": 49.84,
+      "word": " because",
+      "probability": 0.82103
+    },
+    {
+      "start": 49.84,
+      "end": 49.96,
+      "word": " they",
+      "probability": 0.77051
+    },
+    {
+      "start": 49.96,
+      "end": 50.16,
+      "word": " expand",
+      "probability": 0.96958
+    },
+    {
+      "start": 50.16,
+      "end": 50.44,
+      "word": " how",
+      "probability": 0.9959
+    },
+    {
+      "start": 50.44,
+      "end": 50.58,
+      "word": " dance",
+      "probability": 0.992
+    },
+    {
+      "start": 50.58,
+      "end": 50.78,
+      "word": " can",
+      "probability": 0.99721
+    },
+    {
+      "start": 50.78,
+      "end": 50.88,
+      "word": " be",
+      "probability": 0.99728
+    },
+    {
+      "start": 50.88,
+      "end": 51.32,
+      "word": " experienced,",
+      "probability": 0.98842
+    },
+    {
+      "start": 52.1,
+      "end": 52.16,
+      "word": " merging",
+      "probability": 0.8935
+    },
+    {
+      "start": 52.16,
+      "end": 52.48,
+      "word": " lighting",
+      "probability": 0.99286
+    },
+    {
+      "start": 52.48,
+      "end": 52.9,
+      "word": " technology",
+      "probability": 0.9829
+    },
+    {
+      "start": 52.9,
+      "end": 53.24,
+      "word": " with",
+      "probability": 0.99743
+    },
+    {
+      "start": 53.24,
+      "end": 53.7,
+      "word": " choreography",
+      "probability": 0.98835
+    },
+    {
+      "start": 53.7,
+      "end": 53.92,
+      "word": " to",
+      "probability": 0.99225
+    },
+    {
+      "start": 53.92,
+      "end": 54.1,
+      "word": " create",
+      "probability": 0.99783
+    },
+    {
+      "start": 54.1,
+      "end": 54.36,
+      "word": " immersive",
+      "probability": 0.9955
+    },
+    {
+      "start": 54.36,
+      "end": 54.74,
+      "word": " and",
+      "probability": 0.96787
+    },
+    {
+      "start": 54.74,
+      "end": 55.06,
+      "word": " innovative",
+      "probability": 0.99208
+    },
+    {
+      "start": 55.06,
+      "end": 55.7,
+      "word": " audience",
+      "probability": 0.95198
+    },
+    {
+      "start": 55.7,
+      "end": 56.2,
+      "word": " experiences.",
+      "probability": 0.98954
+    },
+    {
+      "start": 57.36,
+      "end": 57.44,
+      "word": " Thank",
+      "probability": 0.99336
+    },
+    {
+      "start": 57.44,
+      "end": 57.6,
+      "word": " you",
+      "probability": 0.99673
+    },
+    {
+      "start": 57.6,
+      "end": 57.7,
+      "word": " for",
+      "probability": 0.99704
+    },
+    {
+      "start": 57.7,
+      "end": 57.98,
+      "word": " considering",
+      "probability": 0.99719
+    },
+    {
+      "start": 57.98,
+      "end": 58.2,
+      "word": " my",
+      "probability": 0.99724
+    },
+    {
+      "start": 58.2,
+      "end": 58.56,
+      "word": " research.",
+      "probability": 0.99937
+    }
+  ],
+  "segments": [
+    {
+      "start": 3.04,
+      "end": 7.24,
+      "text": " My name is Anya Deep. I am a major in dance and a minor in marketing."
+    },
+    {
+      "start": 7.7,
+      "end": 13.9,
+      "text": " The purpose of my research is to investigate how stage lighting can produce captivating visual effects and can enhance dance choreography."
+    },
+    {
+      "start": 14.32,
+      "end": 20.24,
+      "text": " I'm using art space research as my methodology which is appropriate for my major as I explore working against anticipated norms and dance."
+    },
+    {
+      "start": 21.0,
+      "end": 28.3,
+      "text": " To conduct this research I started with various choreographic and improvisational labs, weekly rehearsals, peer-to-wafing sessions and work in progress showings"
+    },
+    {
+      "start": 28.3,
+      "end": 31.1,
+      "text": " and I'm looking forward to presenting at the student dance concert this fall."
+    },
+    {
+      "start": 31.1,
+      "end": 34.94,
+      "text": " I am in the process of collaborating with the lighting designer, which will give me insight"
+    },
+    {
+      "start": 34.94,
+      "end": 37.98,
+      "text": " into the technical side of lighting design tailored to the dynamics of dance."
+    },
+    {
+      "start": 38.6,
+      "end": 42.4,
+      "text": " My research is leading me to understand that lighting is crucial in defining the environment"
+    },
+    {
+      "start": 42.4,
+      "end": 46.44,
+      "text": " for dance, manipulating focus, mood, and rhythm to reinforce movement intent."
+    },
+    {
+      "start": 47.18,
+      "end": 50.58,
+      "text": " Infestigations like this are valuable to the dance world because they expand how dance"
+    },
+    {
+      "start": 50.58,
+      "end": 54.74,
+      "text": " can be experienced, merging lighting technology with choreography to create immersive and"
+    },
+    {
+      "start": 54.74,
+      "end": 56.2,
+      "text": " innovative audience experiences."
+    },
+    {
+      "start": 57.36,
+      "end": 58.56,
+      "text": " Thank you for considering my research."
+    }
+  ],
+  "created_at": "2026-12-07T13:26:10.852618+08:00"
+}

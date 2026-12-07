@@ -1,0 +1,16 @@
+{
+  "id": "A47",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "thank you for considering my research",
+      "occurrence": 0,
+      "reason": "直接向听众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": "其余内容为研究目标方法与意义，未明显使用四类阐释；作品/舞蹈画面须独立核验。"
+}

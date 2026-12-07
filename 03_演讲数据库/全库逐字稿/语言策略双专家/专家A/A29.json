@@ -1,0 +1,72 @@
+{
+  "id": "A29",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "the food we eat the air we breathe the medicine we use to heal",
+      "occurrence": 0,
+      "reason": "以we联系听众生活对生物多样性的依赖。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "take salamanders for instance",
+      "occurrence": 0,
+      "reason": "以蝾螈说明生物多样性价值。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "take salamanders for instance",
+      "occurrence": 0,
+      "reason": "邀请听众考虑蝾螈实例。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "our ecosystems",
+      "occurrence": 0,
+      "reason": "our将听众纳入共同生态环境。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "evolutionary hotpots the genes under positive selection by Evolution to drive change",
+      "occurrence": 0,
+      "reason": "解释进化热点的所指，hotpots错识。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we can better protect endangered species and changing climates",
+      "occurrence": 0,
+      "reason": "we从研究转向共同保护的行动者，边界待核。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we can unlock insights about Vision disorders limb generation and crano facial abnormalities",
+      "occurrence": 0,
+      "reason": "we泛指人类获益群体，听众包含其中。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "not only our small local salamanders but the entirety of our natural heritage",
+      "occurrence": 0,
+      "reason": "our将保护价值联系听众共同遗产。",
+      "uncertain": false
+    }
+  ],
+  "notes": "嵌入研究问题以陈述提出，未额外标为面向听众提问。"
+}

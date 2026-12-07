@@ -1,0 +1,45 @@
+{
+  "id": "V52",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "You may wonder what Parkas is.",
+      "occurrence": 0,
+      "reason": "模拟听众询问项目所指。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "You may wonder what Parkas is.",
+      "occurrence": 0,
+      "reason": "you直接面向观众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "This is a movable clinic that is designed to deliver health care services and to dust it for alternative beneficiaries.",
+      "occurrence": 0,
+      "reason": "说明Parkers为移动诊所，可作命名释义，也近普通方案介绍，字幕有错识。",
+      "uncertain": true
+    }
+  ],
+  "notes": "医疗术语与受益群体ASR失真，未补写。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "修订定义：说明Parkers为移动诊所，可作命名释义，也近普通方案介绍，字幕有错识。"
+    ],
+    "review_note": "重读全文；you may wonder是间接设问，仍可引发虚拟回应；movable clinic为所指解释但产品定义边界不确定。"
+  },
+  "cross_review": {
+    "note": "重读全文；you may wonder是间接设问，仍可引发虚拟回应；movable clinic为所指解释但产品定义边界不确定。 交叉查看A本稿全部意见后，按原文调整了1项范围/功能/不确定说明。 当前保留定义、提问、观众指称；1处仍待确认。",
+    "changes": [
+      "同标签完整分句范围统一：定义"
+    ]
+  }
+}

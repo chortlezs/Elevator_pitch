@@ -1,0 +1,159 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=YbyBZfbhyOI",
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.25,
+      "end": 5.634,
+      "text": "- A restaurant is only\nas good as its bathroom."
+    },
+    {
+      "start": 5.634,
+      "end": 6.957,
+      "text": "The adage is alive and well"
+    },
+    {
+      "start": 6.957,
+      "end": 9.124,
+      "text": "in today's ever more\ncustomer focused world."
+    },
+    {
+      "start": 9.124,
+      "end": 11.861,
+      "text": "Yet, we find dirty\nsinks, empty towel racks,"
+    },
+    {
+      "start": 11.861,
+      "end": 14.521,
+      "text": "and trash in the\nrestaurants across the U.S."
+    },
+    {
+      "start": 14.521,
+      "end": 15.354,
+      "text": "My solution?"
+    },
+    {
+      "start": 15.354,
+      "end": 17.222,
+      "text": "The Sink 2.0."
+    },
+    {
+      "start": 17.222,
+      "end": 19.031,
+      "text": "Inspired by the waste, maintenance,"
+    },
+    {
+      "start": 19.031,
+      "end": 20.752,
+      "text": "and grunge of traditional washed dishes,"
+    },
+    {
+      "start": 20.752,
+      "end": 23.904,
+      "text": "the Sink 2.0 eliminates the\nneed for separate towels,"
+    },
+    {
+      "start": 23.904,
+      "end": 26.569,
+      "text": "soap dispensers, sinks, and trash cans."
+    },
+    {
+      "start": 26.569,
+      "end": 28.257,
+      "text": "It works by simply\nplacing your hands inside"
+    },
+    {
+      "start": 28.257,
+      "end": 30.518,
+      "text": "and letting water and\nsoap just clean your hands"
+    },
+    {
+      "start": 30.518,
+      "end": 31.861,
+      "text": "and drying with an air jet"
+    },
+    {
+      "start": 31.861,
+      "end": 34.193,
+      "text": "similar to Dyson's Airblade technology."
+    },
+    {
+      "start": 34.193,
+      "end": 37.646,
+      "text": "What sets the Sink 2.0\napart is its design."
+    },
+    {
+      "start": 37.646,
+      "end": 40.884,
+      "text": "Integrating five pieces into\none lowers costs dramatically,"
+    },
+    {
+      "start": 40.884,
+      "end": 42.436,
+      "text": "allows for better user experience,"
+    },
+    {
+      "start": 42.436,
+      "end": 44.543,
+      "text": "and eliminates nearly all mess."
+    },
+    {
+      "start": 44.543,
+      "end": 45.486,
+      "text": "By selling these stations"
+    },
+    {
+      "start": 45.486,
+      "end": 46.998,
+      "text": "to the 1,200 plus Dayton restaurants"
+    },
+    {
+      "start": 46.998,
+      "end": 48.319,
+      "text": "where I've conducted 100 plus hours"
+    },
+    {
+      "start": 48.319,
+      "end": 50.395,
+      "text": "of primary and secondary research,"
+    },
+    {
+      "start": 50.395,
+      "end": 53.496,
+      "text": "and expanding to the\n22,000 Ohio restaurants,"
+    },
+    {
+      "start": 53.496,
+      "end": 56.675,
+      "text": "I guarantee a 10x return\non a $100,000 investment"
+    },
+    {
+      "start": 56.675,
+      "end": 58.04,
+      "text": "within 5 years."
+    },
+    {
+      "start": 58.04,
+      "end": 60.634,
+      "text": "It's not every day someone\ninnovates the bathroom."
+    },
+    {
+      "start": 60.634,
+      "end": 61.467,
+      "text": "Sink 2.0."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=YbyBZfbhyOI",
+  "caption_type": "人工字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:54.561233+08:00",
+  "source_page": "https://www.youtube.com/watch?v=YbyBZfbhyOI",
+  "video_metadata": {
+    "title": "Sink 2.0 - 2017 Elevator Pitch Winner, University of Dayton Flyer Pitch",
+    "author": "University of Dayton",
+    "lengthSeconds": "63",
+    "videoId": "YbyBZfbhyOI"
+  }
+}

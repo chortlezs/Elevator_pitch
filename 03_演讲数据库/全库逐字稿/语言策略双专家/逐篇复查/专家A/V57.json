@@ -1,0 +1,49 @@
+{
+  "id": "V57",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "Wouldn't it be nice if fisherman didn't have to buy a lure of every type of fish they wanna catch?",
+      "occurrence": 0,
+      "reason": "反问引发对通用鱼饵需求的认同。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "retail chains such as Gander Mountain and Field and Stream.",
+      "occurrence": 0,
+      "reason": "以两连锁店说明零售渠道。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "Why go fishing for lures when you could go fishing with a Shake-N-Bait.",
+      "occurrence": 0,
+      "reason": "反问劝说听众购买通用鱼饵。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you could go fishing with a Shake-N-Bait.",
+      "occurrence": 0,
+      "reason": "you将使用收益指向听众。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "V57：与B对照本篇全文后，保留提问、举例、观众指称；相关原句与当前听众或被解释内容的关系可辨。",
+    "changes": []
+  }
+}

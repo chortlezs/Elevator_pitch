@@ -1,0 +1,1853 @@
+{
+  "video_id": "A33",
+  "audio_sha256": "a02415533e860f36fd16647e810365ef0e8468e78f2ebe68ea481cf852e8392d",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.38,
+      "word": " You",
+      "probability": 0.25082
+    },
+    {
+      "start": 0.38,
+      "end": 0.5,
+      "word": " know,",
+      "probability": 0.98409
+    },
+    {
+      "start": 0.72,
+      "end": 0.84,
+      "word": " I",
+      "probability": 0.99311
+    },
+    {
+      "start": 0.84,
+      "end": 1.0,
+      "word": " just",
+      "probability": 0.9608
+    },
+    {
+      "start": 1.0,
+      "end": 1.5,
+      "word": " wanted",
+      "probability": 0.99341
+    },
+    {
+      "start": 1.5,
+      "end": 1.68,
+      "word": " to",
+      "probability": 0.99688
+    },
+    {
+      "start": 1.68,
+      "end": 1.86,
+      "word": " tell",
+      "probability": 0.99641
+    },
+    {
+      "start": 1.86,
+      "end": 2.06,
+      "word": " you",
+      "probability": 0.99284
+    },
+    {
+      "start": 2.06,
+      "end": 2.28,
+      "word": " that",
+      "probability": 0.97723
+    },
+    {
+      "start": 2.28,
+      "end": 2.48,
+      "word": " it",
+      "probability": 0.20064
+    },
+    {
+      "start": 2.48,
+      "end": 3.24,
+      "word": " changed",
+      "probability": 0.96912
+    },
+    {
+      "start": 3.24,
+      "end": 3.48,
+      "word": " my",
+      "probability": 0.99834
+    },
+    {
+      "start": 3.48,
+      "end": 3.74,
+      "word": " life.",
+      "probability": 0.99825
+    },
+    {
+      "start": 11.48,
+      "end": 11.64,
+      "word": " We",
+      "probability": 0.82171
+    },
+    {
+      "start": 11.64,
+      "end": 11.9,
+      "word": " are",
+      "probability": 0.98258
+    },
+    {
+      "start": 11.9,
+      "end": 11.98,
+      "word": " an",
+      "probability": 0.99044
+    },
+    {
+      "start": 11.98,
+      "end": 12.54,
+      "word": " interdisciplinary",
+      "probability": 0.98557
+    },
+    {
+      "start": 12.54,
+      "end": 13.14,
+      "word": " team",
+      "probability": 0.99834
+    },
+    {
+      "start": 13.14,
+      "end": 13.3,
+      "word": " of",
+      "probability": 0.99244
+    },
+    {
+      "start": 13.3,
+      "end": 13.46,
+      "word": " four",
+      "probability": 0.94691
+    },
+    {
+      "start": 13.46,
+      "end": 13.86,
+      "word": " students",
+      "probability": 0.99772
+    },
+    {
+      "start": 13.86,
+      "end": 14.16,
+      "word": " who",
+      "probability": 0.98711
+    },
+    {
+      "start": 14.16,
+      "end": 14.4,
+      "word": " received",
+      "probability": 0.96527
+    },
+    {
+      "start": 14.4,
+      "end": 14.68,
+      "word": " the",
+      "probability": 0.98368
+    },
+    {
+      "start": 14.68,
+      "end": 15.18,
+      "word": " President's",
+      "probability": 0.8514
+    },
+    {
+      "start": 15.18,
+      "end": 15.4,
+      "word": " Award",
+      "probability": 0.84062
+    },
+    {
+      "start": 15.4,
+      "end": 15.64,
+      "word": " for",
+      "probability": 0.99718
+    },
+    {
+      "start": 15.64,
+      "end": 15.8,
+      "word": " Global",
+      "probability": 0.94357
+    },
+    {
+      "start": 15.8,
+      "end": 16.2,
+      "word": " Learning.",
+      "probability": 0.98321
+    },
+    {
+      "start": 17.08,
+      "end": 17.16,
+      "word": " We",
+      "probability": 0.99509
+    },
+    {
+      "start": 17.16,
+      "end": 17.32,
+      "word": " aim",
+      "probability": 0.98466
+    },
+    {
+      "start": 17.32,
+      "end": 17.48,
+      "word": " to",
+      "probability": 0.99615
+    },
+    {
+      "start": 17.48,
+      "end": 17.66,
+      "word": " answer",
+      "probability": 0.99815
+    },
+    {
+      "start": 17.66,
+      "end": 17.86,
+      "word": " the",
+      "probability": 0.99713
+    },
+    {
+      "start": 17.86,
+      "end": 18.22,
+      "word": " question,",
+      "probability": 0.99759
+    },
+    {
+      "start": 18.68,
+      "end": 18.76,
+      "word": " and",
+      "probability": 0.60297
+    },
+    {
+      "start": 18.76,
+      "end": 18.96,
+      "word": " what",
+      "probability": 0.95458
+    },
+    {
+      "start": 18.96,
+      "end": 19.36,
+      "word": " ways",
+      "probability": 0.98994
+    },
+    {
+      "start": 19.36,
+      "end": 19.62,
+      "word": " is",
+      "probability": 0.98783
+    },
+    {
+      "start": 19.62,
+      "end": 19.88,
+      "word": " urban",
+      "probability": 0.93811
+    },
+    {
+      "start": 19.88,
+      "end": 20.14,
+      "word": " agriculture",
+      "probability": 0.99711
+    },
+    {
+      "start": 20.14,
+      "end": 20.86,
+      "word": " supported,",
+      "probability": 0.98492
+    },
+    {
+      "start": 21.46,
+      "end": 21.52,
+      "word": " and",
+      "probability": 0.9968
+    },
+    {
+      "start": 21.52,
+      "end": 21.7,
+      "word": " how",
+      "probability": 0.99685
+    },
+    {
+      "start": 21.7,
+      "end": 21.88,
+      "word": " does",
+      "probability": 0.98621
+    },
+    {
+      "start": 21.88,
+      "end": 21.98,
+      "word": " it",
+      "probability": 0.99632
+    },
+    {
+      "start": 21.98,
+      "end": 22.24,
+      "word": " impact",
+      "probability": 0.99545
+    },
+    {
+      "start": 22.24,
+      "end": 22.68,
+      "word": " people",
+      "probability": 0.99691
+    },
+    {
+      "start": 22.68,
+      "end": 22.94,
+      "word": " in",
+      "probability": 0.77841
+    },
+    {
+      "start": 22.94,
+      "end": 23.18,
+      "word": " Austin",
+      "probability": 0.97198
+    },
+    {
+      "start": 23.18,
+      "end": 23.68,
+      "word": " and",
+      "probability": 0.96023
+    },
+    {
+      "start": 23.68,
+      "end": 24.26,
+      "word": " Orson's",
+      "probability": 0.68096
+    },
+    {
+      "start": 24.26,
+      "end": 24.86,
+      "word": " Scandinavia?",
+      "probability": 0.80321
+    },
+    {
+      "start": 25.3,
+      "end": 25.82,
+      "word": " As",
+      "probability": 0.96334
+    },
+    {
+      "start": 25.82,
+      "end": 25.96,
+      "word": " we",
+      "probability": 0.99914
+    },
+    {
+      "start": 25.96,
+      "end": 26.22,
+      "word": " began",
+      "probability": 0.96759
+    },
+    {
+      "start": 26.22,
+      "end": 26.42,
+      "word": " our",
+      "probability": 0.99542
+    },
+    {
+      "start": 26.42,
+      "end": 26.6,
+      "word": " field",
+      "probability": 0.99537
+    },
+    {
+      "start": 26.6,
+      "end": 27.02,
+      "word": " research",
+      "probability": 0.99887
+    },
+    {
+      "start": 27.02,
+      "end": 27.24,
+      "word": " here",
+      "probability": 0.99133
+    },
+    {
+      "start": 27.24,
+      "end": 27.38,
+      "word": " in",
+      "probability": 0.9935
+    },
+    {
+      "start": 27.38,
+      "end": 27.6,
+      "word": " Austin",
+      "probability": 0.99629
+    },
+    {
+      "start": 27.6,
+      "end": 27.88,
+      "word": " by",
+      "probability": 0.9513
+    },
+    {
+      "start": 27.88,
+      "end": 28.24,
+      "word": " visiting",
+      "probability": 0.99952
+    },
+    {
+      "start": 28.24,
+      "end": 28.62,
+      "word": " various",
+      "probability": 0.99513
+    },
+    {
+      "start": 28.62,
+      "end": 29.06,
+      "word": " locations",
+      "probability": 0.99527
+    },
+    {
+      "start": 29.06,
+      "end": 29.56,
+      "word": " and",
+      "probability": 0.98544
+    },
+    {
+      "start": 29.56,
+      "end": 29.88,
+      "word": " talking",
+      "probability": 0.99665
+    },
+    {
+      "start": 29.88,
+      "end": 30.06,
+      "word": " to",
+      "probability": 0.99475
+    },
+    {
+      "start": 30.06,
+      "end": 30.38,
+      "word": " community",
+      "probability": 0.99709
+    },
+    {
+      "start": 30.38,
+      "end": 30.92,
+      "word": " members,",
+      "probability": 0.99949
+    },
+    {
+      "start": 31.44,
+      "end": 31.64,
+      "word": " we",
+      "probability": 0.99632
+    },
+    {
+      "start": 31.64,
+      "end": 31.8,
+      "word": " found",
+      "probability": 0.99118
+    },
+    {
+      "start": 31.8,
+      "end": 31.98,
+      "word": " that",
+      "probability": 0.97135
+    },
+    {
+      "start": 31.98,
+      "end": 32.18,
+      "word": " urban",
+      "probability": 0.9985
+    },
+    {
+      "start": 32.18,
+      "end": 32.74,
+      "word": " agriculture",
+      "probability": 0.99941
+    },
+    {
+      "start": 32.74,
+      "end": 33.1,
+      "word": " is",
+      "probability": 0.99705
+    },
+    {
+      "start": 33.1,
+      "end": 33.36,
+      "word": " mutually",
+      "probability": 0.97748
+    },
+    {
+      "start": 33.36,
+      "end": 34.06,
+      "word": " structured",
+      "probability": 0.99597
+    },
+    {
+      "start": 34.06,
+      "end": 34.38,
+      "word": " and",
+      "probability": 0.97584
+    },
+    {
+      "start": 34.38,
+      "end": 34.58,
+      "word": " relies",
+      "probability": 0.99974
+    },
+    {
+      "start": 34.58,
+      "end": 34.74,
+      "word": " lies",
+      "probability": 0.17273
+    },
+    {
+      "start": 34.74,
+      "end": 34.86,
+      "word": " on",
+      "probability": 0.98331
+    },
+    {
+      "start": 34.86,
+      "end": 35.02,
+      "word": " municipal",
+      "probability": 0.89334
+    },
+    {
+      "start": 35.02,
+      "end": 35.74,
+      "word": " support,",
+      "probability": 0.96439
+    },
+    {
+      "start": 36.2,
+      "end": 36.5,
+      "word": " increasing",
+      "probability": 0.9872
+    },
+    {
+      "start": 36.5,
+      "end": 36.92,
+      "word": " social",
+      "probability": 0.94167
+    },
+    {
+      "start": 36.92,
+      "end": 37.52,
+      "word": " resilience.",
+      "probability": 0.99072
+    },
+    {
+      "start": 38.06,
+      "end": 38.22,
+      "word": " This",
+      "probability": 0.69925
+    },
+    {
+      "start": 38.22,
+      "end": 38.42,
+      "word": " was",
+      "probability": 0.98732
+    },
+    {
+      "start": 38.42,
+      "end": 39.22,
+      "word": " exemplified",
+      "probability": 0.97079
+    },
+    {
+      "start": 39.22,
+      "end": 39.5,
+      "word": " at",
+      "probability": 0.94719
+    },
+    {
+      "start": 39.5,
+      "end": 39.62,
+      "word": " the",
+      "probability": 0.48809
+    },
+    {
+      "start": 39.62,
+      "end": 39.92,
+      "word": " Colley",
+      "probability": 0.24247
+    },
+    {
+      "start": 39.92,
+      "end": 40.38,
+      "word": "-Grierle",
+      "probability": 0.32241
+    },
+    {
+      "start": 40.38,
+      "end": 40.56,
+      "word": " Senior",
+      "probability": 0.75592
+    },
+    {
+      "start": 40.56,
+      "end": 40.94,
+      "word": " Activity",
+      "probability": 0.97668
+    },
+    {
+      "start": 40.94,
+      "end": 41.44,
+      "word": " Center.",
+      "probability": 0.71544
+    },
+    {
+      "start": 42.06,
+      "end": 42.12,
+      "word": " The",
+      "probability": 0.95371
+    },
+    {
+      "start": 42.12,
+      "end": 42.28,
+      "word": " City",
+      "probability": 0.43679
+    },
+    {
+      "start": 42.28,
+      "end": 42.5,
+      "word": " of",
+      "probability": 0.99542
+    },
+    {
+      "start": 42.5,
+      "end": 42.86,
+      "word": " Austin",
+      "probability": 0.84019
+    },
+    {
+      "start": 42.86,
+      "end": 43.18,
+      "word": " provides",
+      "probability": 0.98732
+    },
+    {
+      "start": 43.18,
+      "end": 43.6,
+      "word": " funds",
+      "probability": 0.99292
+    },
+    {
+      "start": 43.6,
+      "end": 43.86,
+      "word": " for",
+      "probability": 0.99435
+    },
+    {
+      "start": 43.86,
+      "end": 43.98,
+      "word": " their",
+      "probability": 0.96848
+    },
+    {
+      "start": 43.98,
+      "end": 44.32,
+      "word": " programs",
+      "probability": 0.98014
+    },
+    {
+      "start": 44.32,
+      "end": 44.86,
+      "word": " and",
+      "probability": 0.87821
+    },
+    {
+      "start": 44.86,
+      "end": 45.1,
+      "word": " external",
+      "probability": 0.99837
+    },
+    {
+      "start": 45.1,
+      "end": 45.58,
+      "word": " players",
+      "probability": 0.99034
+    },
+    {
+      "start": 45.58,
+      "end": 46.02,
+      "word": " like",
+      "probability": 0.80403
+    },
+    {
+      "start": 46.02,
+      "end": 46.14,
+      "word": " the",
+      "probability": 0.9619
+    },
+    {
+      "start": 46.14,
+      "end": 46.28,
+      "word": " St.",
+      "probability": 0.90352
+    },
+    {
+      "start": 46.42,
+      "end": 46.58,
+      "word": " Davis",
+      "probability": 0.5773
+    },
+    {
+      "start": 46.58,
+      "end": 46.92,
+      "word": " Foundation",
+      "probability": 0.95793
+    },
+    {
+      "start": 46.92,
+      "end": 47.6,
+      "word": " helps",
+      "probability": 0.81604
+    },
+    {
+      "start": 47.6,
+      "end": 48.0,
+      "word": " fill",
+      "probability": 0.99748
+    },
+    {
+      "start": 48.0,
+      "end": 48.2,
+      "word": " in",
+      "probability": 0.93784
+    },
+    {
+      "start": 48.2,
+      "end": 48.3,
+      "word": " the",
+      "probability": 0.97349
+    },
+    {
+      "start": 48.3,
+      "end": 48.48,
+      "word": " gaps.",
+      "probability": 0.99766
+    },
+    {
+      "start": 49.16,
+      "end": 49.2,
+      "word": " In",
+      "probability": 0.9548
+    },
+    {
+      "start": 49.2,
+      "end": 49.42,
+      "word": " turn,",
+      "probability": 0.99757
+    },
+    {
+      "start": 49.9,
+      "end": 49.98,
+      "word": " these",
+      "probability": 0.68238
+    },
+    {
+      "start": 49.98,
+      "end": 50.3,
+      "word": " senior",
+      "probability": 0.62443
+    },
+    {
+      "start": 50.3,
+      "end": 50.46,
+      "word": " are",
+      "probability": 0.45037
+    },
+    {
+      "start": 50.46,
+      "end": 50.74,
+      "word": " benefited",
+      "probability": 0.57853
+    },
+    {
+      "start": 50.74,
+      "end": 51.02,
+      "word": " by",
+      "probability": 0.98322
+    },
+    {
+      "start": 51.02,
+      "end": 51.52,
+      "word": " participating",
+      "probability": 0.93435
+    },
+    {
+      "start": 51.52,
+      "end": 51.98,
+      "word": " in",
+      "probability": 0.99571
+    },
+    {
+      "start": 51.98,
+      "end": 52.06,
+      "word": " a",
+      "probability": 0.84334
+    },
+    {
+      "start": 52.06,
+      "end": 52.48,
+      "word": " uniting",
+      "probability": 0.97748
+    },
+    {
+      "start": 52.48,
+      "end": 53.08,
+      "word": " activity",
+      "probability": 0.98843
+    },
+    {
+      "start": 53.08,
+      "end": 53.74,
+      "word": " that",
+      "probability": 0.99273
+    },
+    {
+      "start": 53.74,
+      "end": 54.18,
+      "word": " beautifies",
+      "probability": 0.9925
+    },
+    {
+      "start": 54.18,
+      "end": 54.4,
+      "word": " their",
+      "probability": 0.99342
+    },
+    {
+      "start": 54.4,
+      "end": 54.68,
+      "word": " space",
+      "probability": 0.99356
+    },
+    {
+      "start": 54.68,
+      "end": 55.16,
+      "word": " and",
+      "probability": 0.97453
+    },
+    {
+      "start": 55.16,
+      "end": 55.42,
+      "word": " provides",
+      "probability": 0.95977
+    },
+    {
+      "start": 55.42,
+      "end": 55.74,
+      "word": " them",
+      "probability": 0.98541
+    },
+    {
+      "start": 55.74,
+      "end": 55.92,
+      "word": " with",
+      "probability": 0.99254
+    },
+    {
+      "start": 55.92,
+      "end": 56.14,
+      "word": " fresh",
+      "probability": 0.98872
+    },
+    {
+      "start": 56.14,
+      "end": 56.52,
+      "word": " produce.",
+      "probability": 0.99861
+    },
+    {
+      "start": 57.62,
+      "end": 58.22,
+      "word": " Additionally,",
+      "probability": 0.99146
+    },
+    {
+      "start": 58.56,
+      "end": 58.92,
+      "word": " volunteering",
+      "probability": 0.99836
+    },
+    {
+      "start": 58.92,
+      "end": 59.44,
+      "word": " at",
+      "probability": 0.99463
+    },
+    {
+      "start": 59.44,
+      "end": 59.52,
+      "word": " the",
+      "probability": 0.93812
+    },
+    {
+      "start": 59.52,
+      "end": 59.7,
+      "word": " Central",
+      "probability": 0.91848
+    },
+    {
+      "start": 59.7,
+      "end": 60.02,
+      "word": " Texas",
+      "probability": 0.98678
+    },
+    {
+      "start": 60.02,
+      "end": 60.26,
+      "word": " Food",
+      "probability": 0.3483
+    },
+    {
+      "start": 60.26,
+      "end": 60.52,
+      "word": " Bank",
+      "probability": 0.93382
+    },
+    {
+      "start": 60.52,
+      "end": 61.0,
+      "word": " and",
+      "probability": 0.79799
+    },
+    {
+      "start": 61.0,
+      "end": 61.08,
+      "word": " the",
+      "probability": 0.63073
+    },
+    {
+      "start": 61.08,
+      "end": 61.34,
+      "word": " Festival",
+      "probability": 0.73794
+    },
+    {
+      "start": 61.34,
+      "end": 61.74,
+      "word": " Beach",
+      "probability": 0.96303
+    },
+    {
+      "start": 61.74,
+      "end": 61.98,
+      "word": " Food",
+      "probability": 0.23163
+    },
+    {
+      "start": 61.98,
+      "end": 62.06,
+      "word": " with",
+      "probability": 0.03414
+    },
+    {
+      "start": 62.06,
+      "end": 62.3,
+      "word": " forests,",
+      "probability": 0.29557
+    },
+    {
+      "start": 62.7,
+      "end": 63.02,
+      "word": " displayed",
+      "probability": 0.97767
+    },
+    {
+      "start": 63.02,
+      "end": 63.6,
+      "word": " how",
+      "probability": 0.24196
+    },
+    {
+      "start": 63.6,
+      "end": 63.96,
+      "word": " community",
+      "probability": 0.93148
+    },
+    {
+      "start": 63.96,
+      "end": 64.36,
+      "word": " is",
+      "probability": 0.97757
+    },
+    {
+      "start": 64.36,
+      "end": 64.6,
+      "word": " built",
+      "probability": 0.88039
+    },
+    {
+      "start": 64.6,
+      "end": 64.96,
+      "word": " through",
+      "probability": 0.97792
+    },
+    {
+      "start": 64.96,
+      "end": 65.34,
+      "word": " service.",
+      "probability": 0.97023
+    },
+    {
+      "start": 65.9,
+      "end": 66.06,
+      "word": " At",
+      "probability": 0.97928
+    },
+    {
+      "start": 66.06,
+      "end": 66.14,
+      "word": " a",
+      "probability": 0.89858
+    },
+    {
+      "start": 66.14,
+      "end": 66.28,
+      "word": " foot",
+      "probability": 0.62054
+    },
+    {
+      "start": 66.28,
+      "end": 66.54,
+      "word": " bank,",
+      "probability": 0.78792
+    },
+    {
+      "start": 66.82,
+      "end": 66.88,
+      "word": " we",
+      "probability": 0.99287
+    },
+    {
+      "start": 66.88,
+      "end": 67.04,
+      "word": " took",
+      "probability": 0.9872
+    },
+    {
+      "start": 67.04,
+      "end": 67.28,
+      "word": " part",
+      "probability": 0.99758
+    },
+    {
+      "start": 67.28,
+      "end": 67.54,
+      "word": " in",
+      "probability": 0.99401
+    },
+    {
+      "start": 67.54,
+      "end": 67.72,
+      "word": " what",
+      "probability": 0.99523
+    },
+    {
+      "start": 67.72,
+      "end": 67.96,
+      "word": " felt",
+      "probability": 0.91476
+    },
+    {
+      "start": 67.96,
+      "end": 68.2,
+      "word": " like",
+      "probability": 0.99769
+    },
+    {
+      "start": 68.2,
+      "end": 68.3,
+      "word": " an",
+      "probability": 0.98863
+    },
+    {
+      "start": 68.3,
+      "end": 68.6,
+      "word": " expensive",
+      "probability": 0.95631
+    },
+    {
+      "start": 68.6,
+      "end": 69.26,
+      "word": " operation",
+      "probability": 0.98256
+    },
+    {
+      "start": 69.26,
+      "end": 70.02,
+      "word": " yielding",
+      "probability": 0.90511
+    },
+    {
+      "start": 70.02,
+      "end": 70.56,
+      "word": " tangible",
+      "probability": 0.9593
+    },
+    {
+      "start": 70.56,
+      "end": 71.04,
+      "word": " results.",
+      "probability": 0.62243
+    },
+    {
+      "start": 71.78,
+      "end": 71.9,
+      "word": " At",
+      "probability": 0.98945
+    },
+    {
+      "start": 71.9,
+      "end": 72.02,
+      "word": " a",
+      "probability": 0.97947
+    },
+    {
+      "start": 72.02,
+      "end": 72.1,
+      "word": " foot",
+      "probability": 0.9833
+    },
+    {
+      "start": 72.1,
+      "end": 72.44,
+      "word": " forest,",
+      "probability": 0.98029
+    },
+    {
+      "start": 72.8,
+      "end": 72.86,
+      "word": " we",
+      "probability": 0.99783
+    },
+    {
+      "start": 72.86,
+      "end": 73.12,
+      "word": " connected",
+      "probability": 0.83412
+    },
+    {
+      "start": 73.12,
+      "end": 73.42,
+      "word": " with",
+      "probability": 0.9953
+    },
+    {
+      "start": 73.42,
+      "end": 73.66,
+      "word": " peers",
+      "probability": 0.7093
+    },
+    {
+      "start": 73.66,
+      "end": 73.98,
+      "word": " and",
+      "probability": 0.9057
+    },
+    {
+      "start": 73.98,
+      "end": 74.08,
+      "word": " the",
+      "probability": 0.87124
+    },
+    {
+      "start": 74.08,
+      "end": 74.28,
+      "word": " land,",
+      "probability": 0.93399
+    },
+    {
+      "start": 74.62,
+      "end": 74.92,
+      "word": " creating",
+      "probability": 0.99647
+    },
+    {
+      "start": 74.92,
+      "end": 75.28,
+      "word": " strong",
+      "probability": 0.96093
+    },
+    {
+      "start": 75.28,
+      "end": 75.58,
+      "word": " bounds",
+      "probability": 0.91895
+    },
+    {
+      "start": 75.58,
+      "end": 75.88,
+      "word": " with",
+      "probability": 0.9951
+    },
+    {
+      "start": 75.88,
+      "end": 76.1,
+      "word": " both.",
+      "probability": 0.99657
+    },
+    {
+      "start": 76.68,
+      "end": 77.04,
+      "word": " When",
+      "probability": 0.47178
+    },
+    {
+      "start": 77.04,
+      "end": 77.3,
+      "word": " speaking",
+      "probability": 0.99895
+    },
+    {
+      "start": 77.3,
+      "end": 77.58,
+      "word": " with",
+      "probability": 0.99905
+    },
+    {
+      "start": 77.58,
+      "end": 78.02,
+      "word": " volunteers,",
+      "probability": 0.98724
+    },
+    {
+      "start": 78.12,
+      "end": 78.5,
+      "word": " we",
+      "probability": 0.99865
+    },
+    {
+      "start": 78.5,
+      "end": 78.74,
+      "word": " discovered",
+      "probability": 0.99844
+    },
+    {
+      "start": 78.74,
+      "end": 79.18,
+      "word": " that",
+      "probability": 0.99739
+    },
+    {
+      "start": 79.18,
+      "end": 79.44,
+      "word": " at",
+      "probability": 0.91458
+    },
+    {
+      "start": 79.44,
+      "end": 79.64,
+      "word": " both",
+      "probability": 0.99427
+    },
+    {
+      "start": 79.64,
+      "end": 80.16,
+      "word": " places,",
+      "probability": 0.99869
+    },
+    {
+      "start": 80.46,
+      "end": 80.54,
+      "word": " a",
+      "probability": 0.99832
+    },
+    {
+      "start": 80.54,
+      "end": 80.82,
+      "word": " strong",
+      "probability": 0.99945
+    },
+    {
+      "start": 80.82,
+      "end": 81.1,
+      "word": " sense",
+      "probability": 0.99941
+    },
+    {
+      "start": 81.1,
+      "end": 81.32,
+      "word": " of",
+      "probability": 0.99951
+    },
+    {
+      "start": 81.32,
+      "end": 81.6,
+      "word": " community",
+      "probability": 0.99888
+    },
+    {
+      "start": 81.6,
+      "end": 82.12,
+      "word": " and",
+      "probability": 0.98952
+    },
+    {
+      "start": 82.12,
+      "end": 82.48,
+      "word": " appreciation",
+      "probability": 0.99865
+    },
+    {
+      "start": 82.48,
+      "end": 83.1,
+      "word": " for",
+      "probability": 0.9969
+    },
+    {
+      "start": 83.1,
+      "end": 83.22,
+      "word": " the",
+      "probability": 0.99796
+    },
+    {
+      "start": 83.22,
+      "end": 83.44,
+      "word": " social",
+      "probability": 0.99876
+    },
+    {
+      "start": 83.44,
+      "end": 84.0,
+      "word": " aspect",
+      "probability": 0.99649
+    },
+    {
+      "start": 84.0,
+      "end": 84.5,
+      "word": " behind",
+      "probability": 0.99658
+    },
+    {
+      "start": 84.5,
+      "end": 85.02,
+      "word": " contributing",
+      "probability": 0.99782
+    },
+    {
+      "start": 85.02,
+      "end": 85.34,
+      "word": " was",
+      "probability": 0.65151
+    },
+    {
+      "start": 85.34,
+      "end": 85.58,
+      "word": " felt.",
+      "probability": 0.99649
+    },
+    {
+      "start": 86.44,
+      "end": 86.58,
+      "word": " Many",
+      "probability": 0.99752
+    },
+    {
+      "start": 86.58,
+      "end": 86.76,
+      "word": " of",
+      "probability": 0.99826
+    },
+    {
+      "start": 86.76,
+      "end": 86.96,
+      "word": " them",
+      "probability": 0.99817
+    },
+    {
+      "start": 86.96,
+      "end": 87.18,
+      "word": " had",
+      "probability": 0.90509
+    },
+    {
+      "start": 87.18,
+      "end": 87.38,
+      "word": " been",
+      "probability": 0.99191
+    },
+    {
+      "start": 87.38,
+      "end": 87.74,
+      "word": " volunteering",
+      "probability": 0.99899
+    },
+    {
+      "start": 87.74,
+      "end": 88.14,
+      "word": " at",
+      "probability": 0.9969
+    },
+    {
+      "start": 88.14,
+      "end": 88.28,
+      "word": " these",
+      "probability": 0.99462
+    },
+    {
+      "start": 88.28,
+      "end": 88.5,
+      "word": " places",
+      "probability": 0.99908
+    },
+    {
+      "start": 88.5,
+      "end": 88.94,
+      "word": " for",
+      "probability": 0.99661
+    },
+    {
+      "start": 88.94,
+      "end": 89.14,
+      "word": " over",
+      "probability": 0.99954
+    },
+    {
+      "start": 89.14,
+      "end": 89.36,
+      "word": " a",
+      "probability": 0.99581
+    },
+    {
+      "start": 89.36,
+      "end": 89.56,
+      "word": " year,",
+      "probability": 0.99898
+    },
+    {
+      "start": 89.56,
+      "end": 89.9,
+      "word": " and",
+      "probability": 0.99895
+    },
+    {
+      "start": 89.9,
+      "end": 90.04,
+      "word": " were",
+      "probability": 0.59554
+    },
+    {
+      "start": 90.04,
+      "end": 90.3,
+      "word": " excited",
+      "probability": 0.99819
+    },
+    {
+      "start": 90.3,
+      "end": 90.56,
+      "word": " to",
+      "probability": 0.9994
+    },
+    {
+      "start": 90.56,
+      "end": 90.74,
+      "word": " see",
+      "probability": 0.75448
+    },
+    {
+      "start": 90.74,
+      "end": 91.02,
+      "word": " others'",
+      "probability": 0.88774
+    },
+    {
+      "start": 91.18,
+      "end": 91.42,
+      "word": " interest",
+      "probability": 0.85503
+    },
+    {
+      "start": 91.42,
+      "end": 91.7,
+      "word": " in",
+      "probability": 0.98838
+    },
+    {
+      "start": 91.7,
+      "end": 91.84,
+      "word": " their",
+      "probability": 0.9959
+    },
+    {
+      "start": 91.84,
+      "end": 92.1,
+      "word": " missions.",
+      "probability": 0.99384
+    },
+    {
+      "start": 93.0,
+      "end": 93.02,
+      "word": " This",
+      "probability": 0.98718
+    },
+    {
+      "start": 93.02,
+      "end": 93.3,
+      "word": " social",
+      "probability": 0.99043
+    },
+    {
+      "start": 93.3,
+      "end": 93.92,
+      "word": " mobilization",
+      "probability": 0.98071
+    },
+    {
+      "start": 93.92,
+      "end": 94.64,
+      "word": " allows",
+      "probability": 0.9953
+    },
+    {
+      "start": 94.64,
+      "end": 94.88,
+      "word": " these",
+      "probability": 0.98836
+    },
+    {
+      "start": 94.88,
+      "end": 95.2,
+      "word": " organizations",
+      "probability": 0.98155
+    },
+    {
+      "start": 95.6,
+      "end": 95.92,
+      "word": " to",
+      "probability": 0.99865
+    },
+    {
+      "start": 95.92,
+      "end": 96.28,
+      "word": " expand",
+      "probability": 0.99902
+    },
+    {
+      "start": 96.28,
+      "end": 96.6,
+      "word": " their",
+      "probability": 0.99853
+    },
+    {
+      "start": 96.6,
+      "end": 97.04,
+      "word": " outreach",
+      "probability": 0.99384
+    },
+    {
+      "start": 97.04,
+      "end": 97.48,
+      "word": " and",
+      "probability": 0.99296
+    },
+    {
+      "start": 97.48,
+      "end": 97.92,
+      "word": " impact.",
+      "probability": 0.99843
+    },
+    {
+      "start": 98.7,
+      "end": 98.8,
+      "word": " Our",
+      "probability": 0.99302
+    },
+    {
+      "start": 98.8,
+      "end": 98.96,
+      "word": " next",
+      "probability": 0.99919
+    },
+    {
+      "start": 98.96,
+      "end": 99.32,
+      "word": " step",
+      "probability": 0.99884
+    },
+    {
+      "start": 99.32,
+      "end": 99.6,
+      "word": " is",
+      "probability": 0.99487
+    },
+    {
+      "start": 99.6,
+      "end": 99.76,
+      "word": " to",
+      "probability": 0.99881
+    },
+    {
+      "start": 99.76,
+      "end": 100.04,
+      "word": " travel",
+      "probability": 0.99849
+    },
+    {
+      "start": 100.04,
+      "end": 100.24,
+      "word": " to",
+      "probability": 0.99881
+    },
+    {
+      "start": 100.24,
+      "end": 100.96,
+      "word": " Scandinavia",
+      "probability": 0.96709
+    },
+    {
+      "start": 100.96,
+      "end": 101.18,
+      "word": " this",
+      "probability": 0.99589
+    },
+    {
+      "start": 101.18,
+      "end": 101.5,
+      "word": " summer",
+      "probability": 0.98994
+    },
+    {
+      "start": 101.5,
+      "end": 101.78,
+      "word": " to",
+      "probability": 0.97656
+    },
+    {
+      "start": 101.78,
+      "end": 101.94,
+      "word": " see",
+      "probability": 0.99939
+    },
+    {
+      "start": 101.94,
+      "end": 102.12,
+      "word": " how",
+      "probability": 0.99894
+    },
+    {
+      "start": 102.12,
+      "end": 102.3,
+      "word": " their",
+      "probability": 0.99766
+    },
+    {
+      "start": 102.3,
+      "end": 102.6,
+      "word": " community",
+      "probability": 0.99084
+    },
+    {
+      "start": 102.6,
+      "end": 103.08,
+      "word": " agriculture",
+      "probability": 0.96739
+    },
+    {
+      "start": 103.08,
+      "end": 103.82,
+      "word": " system",
+      "probability": 0.98847
+    },
+    {
+      "start": 103.82,
+      "end": 104.2,
+      "word": " and",
+      "probability": 0.98499
+    },
+    {
+      "start": 104.2,
+      "end": 104.6,
+      "word": " impacts",
+      "probability": 0.8241
+    },
+    {
+      "start": 104.6,
+      "end": 104.92,
+      "word": " differ",
+      "probability": 0.99748
+    },
+    {
+      "start": 104.92,
+      "end": 105.28,
+      "word": " from",
+      "probability": 0.99874
+    },
+    {
+      "start": 105.28,
+      "end": 105.5,
+      "word": " ours.",
+      "probability": 0.99634
+    },
+    {
+      "start": 106.06,
+      "end": 106.16,
+      "word": " Stay",
+      "probability": 0.98256
+    },
+    {
+      "start": 106.16,
+      "end": 106.58,
+      "word": " tuned!",
+      "probability": 0.99573
+    },
+    {
+      "start": 107.2,
+      "end": 107.54,
+      "word": " See",
+      "probability": 0.70832
+    },
+    {
+      "start": 107.54,
+      "end": 108.04,
+      "word": " plants",
+      "probability": 0.48176
+    },
+    {
+      "start": 108.04,
+      "end": 108.26,
+      "word": " can",
+      "probability": 0.98221
+    },
+    {
+      "start": 108.26,
+      "end": 108.62,
+      "word": " change",
+      "probability": 0.98628
+    },
+    {
+      "start": 108.62,
+      "end": 108.86,
+      "word": " lives.",
+      "probability": 0.99217
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.74,
+      "text": " You know, I just wanted to tell you that it changed my life."
+    },
+    {
+      "start": 11.48,
+      "end": 15.8,
+      "text": " We are an interdisciplinary team of four students who received the President's Award for Global"
+    },
+    {
+      "start": 15.8,
+      "end": 16.2,
+      "text": " Learning."
+    },
+    {
+      "start": 17.08,
+      "end": 21.88,
+      "text": " We aim to answer the question, and what ways is urban agriculture supported, and how does"
+    },
+    {
+      "start": 21.88,
+      "end": 24.86,
+      "text": " it impact people in Austin and Orson's Scandinavia?"
+    },
+    {
+      "start": 25.3,
+      "end": 29.88,
+      "text": " As we began our field research here in Austin by visiting various locations and talking"
+    },
+    {
+      "start": 29.88,
+      "end": 34.58,
+      "text": " to community members, we found that urban agriculture is mutually structured and relies"
+    },
+    {
+      "start": 34.58,
+      "end": 37.52,
+      "text": " lies on municipal support, increasing social resilience."
+    },
+    {
+      "start": 38.06,
+      "end": 41.44,
+      "text": " This was exemplified at the Colley-Grierle Senior Activity Center."
+    },
+    {
+      "start": 42.06,
+      "end": 46.28,
+      "text": " The City of Austin provides funds for their programs and external players like the St."
+    },
+    {
+      "start": 46.42,
+      "end": 48.48,
+      "text": " Davis Foundation helps fill in the gaps."
+    },
+    {
+      "start": 49.16,
+      "end": 54.4,
+      "text": " In turn, these senior are benefited by participating in a uniting activity that beautifies their"
+    },
+    {
+      "start": 54.4,
+      "end": 56.52,
+      "text": " space and provides them with fresh produce."
+    },
+    {
+      "start": 57.62,
+      "end": 61.98,
+      "text": " Additionally, volunteering at the Central Texas Food Bank and the Festival Beach Food"
+    },
+    {
+      "start": 61.98,
+      "end": 65.34,
+      "text": " with forests, displayed how community is built through service."
+    },
+    {
+      "start": 65.9,
+      "end": 70.56,
+      "text": " At a foot bank, we took part in what felt like an expensive operation yielding tangible"
+    },
+    {
+      "start": 70.56,
+      "end": 71.04,
+      "text": " results."
+    },
+    {
+      "start": 71.78,
+      "end": 76.1,
+      "text": " At a foot forest, we connected with peers and the land, creating strong bounds with both."
+    },
+    {
+      "start": 76.68,
+      "end": 81.6,
+      "text": " When speaking with volunteers, we discovered that at both places, a strong sense of community"
+    },
+    {
+      "start": 81.6,
+      "end": 85.58,
+      "text": " and appreciation for the social aspect behind contributing was felt."
+    },
+    {
+      "start": 86.44,
+      "end": 90.56,
+      "text": " Many of them had been volunteering at these places for over a year, and were excited to"
+    },
+    {
+      "start": 90.56,
+      "end": 95.2,
+      "text": " see others' interest in their missions. This social mobilization allows these organizations"
+    },
+    {
+      "start": 95.6,
+      "end": 101.5,
+      "text": " to expand their outreach and impact. Our next step is to travel to Scandinavia this summer"
+    },
+    {
+      "start": 101.5,
+      "end": 106.58,
+      "text": " to see how their community agriculture system and impacts differ from ours. Stay tuned!"
+    },
+    {
+      "start": 107.2,
+      "end": 108.86,
+      "text": " See plants can change lives."
+    }
+  ],
+  "created_at": "2026-12-07T13:25:13.271231+08:00"
+}

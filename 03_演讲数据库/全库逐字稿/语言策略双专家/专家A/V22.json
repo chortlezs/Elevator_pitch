@@ -1,0 +1,64 @@
+{
+  "id": "V22",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Hello everyone.",
+      "occurrence": 0,
+      "reason": "直接称呼听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you put by that you install next to your pool pump",
+      "occurrence": 0,
+      "reason": "you/your使听众代入泳池设备使用。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "how to rebalance your pool.",
+      "occurrence": 0,
+      "reason": "your指向泳池拥有者听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "managing your own pool should be easy, reliable, and affordable.",
+      "occurrence": 0,
+      "reason": "your将价值指向听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "thank you so much for your time",
+      "occurrence": 0,
+      "reason": "感谢听众时间。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "vote for us and help us make a splash in the pool industry.",
+      "occurrence": 0,
+      "reason": "请求听众投票支持。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "向听众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

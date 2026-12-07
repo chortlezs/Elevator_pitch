@@ -1,0 +1,39 @@
+{
+  "id": "V62",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "It's like a match.com for friends.",
+      "occurrence": 0,
+      "reason": "用交友配对网站解释旅行伙伴匹配平台。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Register online for free, tell us about yourself, your ideal travel partners, and where you wanna go.",
+      "occurrence": 0,
+      "reason": "祈使句是在向当前听众邀请注册，还是代入用户流程演示，语境边界待核。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "yourself, your ideal travel partners, and where you wanna go.",
+      "occurrence": 0,
+      "reason": "yourself/your/you将操作指向听众。",
+      "uncertain": false
+    }
+  ],
+  "notes": "our travel experts为公司团队，已排除听众指称。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "保留候选并标不确定：祈使句是在向当前听众邀请注册，还是代入用户流程演示，语境边界待核。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

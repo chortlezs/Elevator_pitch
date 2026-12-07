@@ -1,0 +1,16 @@
+{
+  "id": "V36",
+  "expert": "A",
+  "status": "done",
+  "annotations": [],
+  "notes": "主线为创业经历、服务方案及愿景，未有明确阐释既有概念的四类策略；无直接听众参与形式。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "V36：与B对照本篇全文后，保持无明确命中：主线自述/研究或产品事实未形成足够的九类功能证据。",
+    "changes": []
+  }
+}

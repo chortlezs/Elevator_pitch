@@ -1,0 +1,169 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=xx-KF5L443w",
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.32,
+      "end": 3.919,
+      "text": "Good morning. I'm Joshua Crips, the new"
+    },
+    {
+      "start": 2.159,
+      "end": 6.16,
+      "text": "caretaker for Hamilton Island. Let's"
+    },
+    {
+      "start": 3.919,
+      "end": 8.08,
+      "text": "start with some questions. Josh, tell us"
+    },
+    {
+      "start": 6.16,
+      "end": 9.44,
+      "text": "about your first few days on the island."
+    },
+    {
+      "start": 8.08,
+      "end": 12.0,
+      "text": "They've been a real whirlwind. I've been"
+    },
+    {
+      "start": 9.44,
+      "end": 14.559,
+      "text": "stung by a box jellyfish and a dingo ate"
+    },
+    {
+      "start": 12.0,
+      "end": 16.32,
+      "text": "my baby carrots."
+    },
+    {
+      "start": 14.559,
+      "end": 18.0,
+      "text": "What did Tourism Queensland pick you for"
+    },
+    {
+      "start": 16.32,
+      "end": 20.08,
+      "text": "this job? Well, like some other"
+    },
+    {
+      "start": 18.0,
+      "end": 22.24,
+      "text": "applicants. I'm personable and outgoing,"
+    },
+    {
+      "start": 20.08,
+      "end": 23.92,
+      "text": "energetic, funloving, and adventuresome."
+    },
+    {
+      "start": 22.24,
+      "end": 25.92,
+      "text": "But I stand even farther out from the"
+    },
+    {
+      "start": 23.92,
+      "end": 27.92,
+      "text": "crowd. I'm a pro photographer and it's"
+    },
+    {
+      "start": 25.92,
+      "end": 29.599,
+      "text": "my passion to create breathtaking images"
+    },
+    {
+      "start": 27.92,
+      "end": 30.24,
+      "text": "of nature and to make people want to"
+    },
+    {
+      "start": 29.599,
+      "end": 32.16,
+      "text": "travel."
+    },
+    {
+      "start": 30.24,
+      "end": 34.48,
+      "text": "Tourism Queensland knew I could bring"
+    },
+    {
+      "start": 32.16,
+      "end": 36.559,
+      "text": "those skills to play here at the reef."
+    },
+    {
+      "start": 34.48,
+      "end": 38.399,
+      "text": "What else? I love to tell travel"
+    },
+    {
+      "start": 36.559,
+      "end": 41.04,
+      "text": "stories. And that's when the walrus"
+    },
+    {
+      "start": 38.399,
+      "end": 42.559,
+      "text": "leapt out of the bushes."
+    },
+    {
+      "start": 41.04,
+      "end": 44.0,
+      "text": "Having been in adventures around the"
+    },
+    {
+      "start": 42.559,
+      "end": 46.0,
+      "text": "globe, I know how to tell the world"
+    },
+    {
+      "start": 44.0,
+      "end": 48.079,
+      "text": "about my time here on the reef to talk"
+    },
+    {
+      "start": 46.0,
+      "end": 51.76,
+      "text": "about the great moments and the"
+    },
+    {
+      "start": 48.079,
+      "end": 53.68,
+      "text": "adventures with enthusiasm and humor. In"
+    },
+    {
+      "start": 51.76,
+      "end": 55.28,
+      "text": "short, Tourism Queens knew I could show"
+    },
+    {
+      "start": 53.68,
+      "end": 57.52,
+      "text": "off Hamilton Island and the rest of the"
+    },
+    {
+      "start": 55.28,
+      "end": 60.719,
+      "text": "Great Barrier Reef in the most enticing"
+    },
+    {
+      "start": 57.52,
+      "end": 60.719,
+      "text": "and attractive way possible."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=xx-KF5L443w",
+  "caption_type": "自动字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:37.386366+08:00",
+  "source_page": "https://www.youtube.com/watch?v=xx-KF5L443w",
+  "video_metadata": {
+    "title": "Joshua Cripps Best Job in the World Video Application",
+    "author": "Joshua Cripps Photo Education",
+    "lengthSeconds": "59",
+    "videoId": "xx-KF5L443w"
+  }
+}

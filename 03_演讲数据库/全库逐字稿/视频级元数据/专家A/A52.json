@@ -1,0 +1,55 @@
+{
+  "id": "A52",
+  "expert": "A",
+  "status": "done",
+  "fields": {
+    "purpose": {
+      "value": "介绍无永久化学品的疏水表面研究",
+      "status": "supported",
+      "evidence": "逐字稿：“The goal of my research is to find better ways to repel water”",
+      "source": "共同逐字稿 A52；https://www.youtube.com/watch?v=8YbA7sr3qZ0",
+      "alternatives": []
+    },
+    "audience_type": {
+      "value": "普通听众",
+      "status": "inferred",
+      "evidence": "依跨学科赛事/研究传播背景推测目标听众，未核对实际专业背景。",
+      "source": "既有来源记录：https://www.usf.edu/engineering/news/2026/reu-video-challenge-winners.aspx；原视频：https://www.youtube.com/watch?v=8YbA7sr3qZ0",
+      "alternatives": []
+    },
+    "audience_size": {
+      "value": null,
+      "status": "uncertain",
+      "evidence": "未取得原交流人数、场地或听众画面证据；公开上传不代表原听众规模。",
+      "source": "既有来源记录：https://www.usf.edu/engineering/news/2026/reu-video-challenge-winners.aspx；原视频：https://www.youtube.com/watch?v=8YbA7sr3qZ0",
+      "alternatives": [
+        "单人",
+        "小规模",
+        "大规模"
+      ]
+    },
+    "context": {
+      "value": "竞赛",
+      "status": "supported",
+      "evidence": "现有材料形式/赛事名单：“真实竞赛演讲／单人作品”；USF Engineering 官方获奖报道的 YouTube 嵌入视频。",
+      "source": "既有来源记录：https://www.usf.edu/engineering/news/2026/reu-video-challenge-winners.aspx；原视频：https://www.youtube.com/watch?v=8YbA7sr3qZ0",
+      "alternatives": []
+    },
+    "duration": {
+      "value": 61.0,
+      "status": "supported",
+      "evidence": "复用既有视频时长：61秒 · 原视频平台播放器元数据；可能包含片头片尾，净演讲起止未人工划定。",
+      "source": "数据库整片时长秒及其时长依据；https://www.youtube.com/watch?v=8YbA7sr3qZ0",
+      "alternatives": [],
+      "scope": "video_runtime"
+    },
+    "format": {
+      "value": "预录视频",
+      "status": "supported",
+      "evidence": "缓存描述明确Research Video Challenge作品。",
+      "source": "既有来源记录：https://www.usf.edu/engineering/news/2026/reu-video-challenge-winners.aspx；原视频：https://www.youtube.com/watch?v=8YbA7sr3qZ0",
+      "alternatives": []
+    }
+  },
+  "notes": "依据现有逐字稿与来源记录判读，本轮未播放视频或重新访问来源；未知项保留。"
+}

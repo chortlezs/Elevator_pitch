@@ -1,0 +1,29 @@
+{
+  "id": "C15",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "CORE, which is an organization that um trains communities to be able to recognize and um uh recognize and reverse opioid overdoses.",
+      "occurrence": 0,
+      "reason": "解释CORE组织所指和工作。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "thank you for your time",
+      "occurrence": 0,
+      "reason": "直接感谢听众时间。",
+      "uncertain": false
+    }
+  ],
+  "notes": "片头准备指令和对话非正式演讲，未纳入。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

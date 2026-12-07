@@ -1,0 +1,27 @@
+{
+  "id": "V08",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "As in real life, the patients parameters will be visible on the anesthetic monitor and will be changing constantly based on the choices made by the user.",
+      "occurrence": 0,
+      "reason": "以真实手术监测对应模拟患者参数变化，属于熟悉过程类比候选；也可能仅陈述仿真保真度。",
+      "uncertain": true
+    }
+  ],
+  "notes": "主要为产品功能和模拟操作流程的第三人称陈述；Welcome to...无显式听众称呼，四类阐释关系不明显。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "补记真实操作参照的类比候选，保留边界。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "V08：与B对照本篇全文后，保留类比；相关原句与当前听众或被解释内容的关系可辨。其中1处原不确定继续待核。",
+    "changes": []
+  }
+}

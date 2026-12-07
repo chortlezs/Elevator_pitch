@@ -1,0 +1,32 @@
+{
+  "id": "C01",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "Not only do I work full-time in the financial industry, but I also run a business on the side and I flip helps.",
+      "occurrence": 0,
+      "reason": "以同时全职、经营副业说明多任务能力。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "I want you to call me.",
+      "occurrence": 0,
+      "reason": "you直接指向潜在雇主。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "I want you to call me.",
+      "occurrence": 0,
+      "reason": "明确邀请听众来电。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

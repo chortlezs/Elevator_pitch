@@ -1,0 +1,119 @@
+1
+00:00:00,000 --> 00:00:01,440
+For law students,
+
+2
+00:00:01,440 --> 00:00:03,920
+the main challenge
+is not understanding
+
+3
+00:00:03,920 --> 00:00:06,120
+the law because
+students already
+
+4
+00:00:06,120 --> 00:00:09,440
+have access to case
+summaries to AI.
+
+5
+00:00:09,440 --> 00:00:12,440
+The real challenge
+is remembering
+
+6
+00:00:12,440 --> 00:00:14,800
+cases and law students
+
+7
+00:00:14,800 --> 00:00:16,800
+have hundreds of
+cases to remember,
+
+8
+00:00:16,800 --> 00:00:19,520
+yet most of the
+revision methods
+
+9
+00:00:19,520 --> 00:00:20,920
+still rely on passive
+
+10
+00:00:20,920 --> 00:00:22,600
+reading and memorization.
+
+11
+00:00:22,600 --> 00:00:24,960
+That's why I'm
+building case master,
+
+12
+00:00:24,960 --> 00:00:27,760
+an active recall
+platform that will help
+
+13
+00:00:27,760 --> 00:00:29,600
+students master case law
+
+14
+00:00:29,600 --> 00:00:30,960
+through interactive and
+
+15
+00:00:30,960 --> 00:00:32,640
+exam focused practise.
+
+16
+00:00:32,640 --> 00:00:36,160
+So instead of helping
+students read more,
+
+17
+00:00:36,160 --> 00:00:40,040
+case master will help
+them remember more.
+
+18
+00:00:40,040 --> 00:00:42,360
+The demand is
+already there.
+
+19
+00:00:42,360 --> 00:00:44,440
+86% of the students
+
+20
+00:00:44,440 --> 00:00:45,960
+surveyed said a tool like
+
+21
+00:00:45,960 --> 00:00:47,760
+this would be
+extremely useful,
+
+22
+00:00:47,760 --> 00:00:49,400
+and 20 students already
+
+23
+00:00:49,400 --> 00:00:51,640
+signed up for
+early access.
+
+24
+00:00:51,640 --> 00:00:55,400
+So today, I'm seeking
+5,000 pounds to build
+
+25
+00:00:55,400 --> 00:00:57,400
+the a MVP and transform
+
+26
+00:00:57,400 --> 00:01:00,520
+the way law students
+learn case law.
+

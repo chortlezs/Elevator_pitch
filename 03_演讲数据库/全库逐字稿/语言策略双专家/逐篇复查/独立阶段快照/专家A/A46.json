@@ -1,0 +1,143 @@
+{
+  "id": "A46",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Right now we are making and as well as running some of the most power-hungry machines that the humanity has ever seen",
+      "occurrence": 0,
+      "reason": "we指共同社会的AI能源使用。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "some of the most power-hungry machines that the humanity has ever seen, AI data centers and the cloud.",
+      "occurrence": 0,
+      "reason": "以数据中心和云例证高能耗机器。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "You might have different views on AI.",
+      "occurrence": 0,
+      "reason": "直接承认听众观点。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "附带评论",
+      "quote": "I love it personally.",
+      "occurrence": 0,
+      "reason": "短暂插入个人AI偏好以经营与听众关系。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "You might be surprised that 15% of the energy that's used in this It's just wasted transferring the electricity around the grid.",
+      "occurrence": 0,
+      "reason": "预判听众对能耗数字的反应。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "That's equivalent to around six million households electricity needs",
+      "occurrence": 0,
+      "reason": "将能耗比例转述为家庭用电数量尺度。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "附带评论",
+      "quote": "It looks pretty under UV, but yeah.",
+      "occurrence": 0,
+      "reason": "插入对样品外观的轻松评论。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Imagine you are making a cake, which is sealed, and you use $10,000 of raw material, and then you open up and found out, OK, it got burnt or it got cracked.",
+      "occurrence": 0,
+      "reason": "要求听众代入高成本烘焙失败情境。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you are making a cake, which is sealed, and you use $10,000 of raw material, and then you open up and found out",
+      "occurrence": 0,
+      "reason": "you将听众置入类比情境。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "Imagine you are making a cake, which is sealed, and you use $10,000 of raw material, and then you open up and found out, OK, it got burnt or it got cracked.",
+      "occurrence": 0,
+      "reason": "延展烘焙情境解释封闭晶体制备缺陷。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "secret ingredients that are used, like the porous sulfide plate or serum oxide pinch.",
+      "occurrence": 0,
+      "reason": "列举添加剂，专有词错识待核。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "I go small like make a muffin in a small scale oven as well as a small scale crucible.",
+      "occurrence": 0,
+      "reason": "以小松饼比喻小尺度试验。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "this recipe, it's like a grandmas recipe.",
+      "occurrence": 0,
+      "reason": "以传承食谱说明工艺沿袭已久却缺机制理解。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "Better crystals means more adoptability",
+      "occurrence": 0,
+      "reason": "将晶体改进转为应用价值。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "different fields, like electric vehicles, AI",
+      "occurrence": 0,
+      "reason": "以电动车和AI说明应用领域。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you for listening.",
+      "occurrence": 0,
+      "reason": "向听众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "删除重复类比计数：该句为后续完整蛋糕情境的引入，保留后续展开事件。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

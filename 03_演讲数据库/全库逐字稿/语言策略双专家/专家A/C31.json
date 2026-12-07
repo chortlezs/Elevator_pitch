@@ -1,0 +1,24 @@
+{
+  "id": "C31",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "tell and engaging stories for you",
+      "occurrence": 0,
+      "reason": "you指向听众的传播受益。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "thanks for your consideration",
+      "occurrence": 0,
+      "reason": "直接感谢听众考虑。",
+      "uncertain": false
+    }
+  ],
+  "notes": "韵文式自述含姓名/地理和缩写错识；gbr/wh a展开不明，未虚构定义。"
+}

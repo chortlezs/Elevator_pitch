@@ -1,0 +1,23 @@
+{
+  "id": "A12",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "ceux en plein milieu de carrière, donc âgés entre 46 et 55 ans",
+      "occurrence": 0,
+      "reason": "用年龄范围澄清职业生涯中期的所指。",
+      "uncertain": false
+    }
+  ],
+  "notes": "法语逐字稿；后续研究问句也可视作研究问题，保留功能语境供复核。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "删除提问：该句紧接下一阶段博士研究计划，现有上下文更支持报告研究问题，未充分指向当前听众。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

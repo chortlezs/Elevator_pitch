@@ -1,0 +1,149 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=5KUz0p6RDTk",
+  "language": "en",
+  "segments": [
+    {
+      "start": 2.879,
+      "end": 7.24,
+      "text": "hello I'm Melissa long and I am a dance"
+    },
+    {
+      "start": 4.839,
+      "end": 9.04,
+      "text": "major my creative research investigation"
+    },
+    {
+      "start": 7.24,
+      "end": 10.599,
+      "text": "has aimed to explore the relationship"
+    },
+    {
+      "start": 9.04,
+      "end": 12.799,
+      "text": "between movement and poetry through a"
+    },
+    {
+      "start": 10.599,
+      "end": 14.719,
+      "text": "choreographic process centered on a poem"
+    },
+    {
+      "start": 12.799,
+      "end": 16.56,
+      "text": "about body image which I'm excited to"
+    },
+    {
+      "start": 14.719,
+      "end": 19.16,
+      "text": "show at the student dance concert this"
+    },
+    {
+      "start": 16.56,
+      "end": 21.199,
+      "text": "fall by translating the emotive power of"
+    },
+    {
+      "start": 19.16,
+      "end": 23.0,
+      "text": "the poem into dance my project has"
+    },
+    {
+      "start": 21.199,
+      "end": 25.0,
+      "text": "sought to illuminate the complexities of"
+    },
+    {
+      "start": 23.0,
+      "end": 27.599,
+      "text": "body image and engage audiences on a"
+    },
+    {
+      "start": 25.0,
+      "end": 30.32,
+      "text": "deeper level my data collection included"
+    },
+    {
+      "start": 27.599,
+      "end": 32.8,
+      "text": "choreographic workshops researcher notes"
+    },
+    {
+      "start": 30.32,
+      "end": 34.36,
+      "text": "video footage and debriefing sessions"
+    },
+    {
+      "start": 32.8,
+      "end": 36.16,
+      "text": "some of my initial findings have"
+    },
+    {
+      "start": 34.36,
+      "end": 38.76,
+      "text": "indicated that poetry serves as a"
+    },
+    {
+      "start": 36.16,
+      "end": 40.719,
+      "text": "powerful Catalyst for movement two key"
+    },
+    {
+      "start": 38.76,
+      "end": 43.12,
+      "text": "themes that emerged included emotional"
+    },
+    {
+      "start": 40.719,
+      "end": 45.559,
+      "text": "resonance conveying the nuances present"
+    },
+    {
+      "start": 43.12,
+      "end": 47.64,
+      "text": "in the poem and collaboration in"
+    },
+    {
+      "start": 45.559,
+      "end": 49.559,
+      "text": "connection with dancer feedback through"
+    },
+    {
+      "start": 47.64,
+      "end": 51.44,
+      "text": "this investigation I aim to demonstrate"
+    },
+    {
+      "start": 49.559,
+      "end": 53.76,
+      "text": "how dance can authentically embody the"
+    },
+    {
+      "start": 51.44,
+      "end": 55.64,
+      "text": "complexities of poetic themes enriching"
+    },
+    {
+      "start": 53.76,
+      "end": 60.8,
+      "text": "both art forms and offering insights"
+    },
+    {
+      "start": 55.64,
+      "end": 60.8,
+      "text": "into The Human Experience thank you"
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=5KUz0p6RDTk",
+  "caption_type": "自动字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:25.220058+08:00",
+  "source_page": "https://www.youtube.com/watch?v=5KUz0p6RDTk",
+  "video_metadata": {
+    "title": "Melissa Long",
+    "author": "Utah Tech University Research Office",
+    "lengthSeconds": "65",
+    "videoId": "5KUz0p6RDTk"
+  }
+}

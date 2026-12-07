@@ -1,0 +1,80 @@
+{
+  "id": "V19",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you probably don't spend that much time daily thinking about the health of cattle.",
+      "occurrence": 0,
+      "reason": "直接揣测听众日常关注。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "I'm here to tell you that this is actually an incredibly important problem",
+      "occurrence": 0,
+      "reason": "you直接接收问题说明。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "manual inspection, where farmers basically just spend hours per day looking at their animals, trying to assess their condition.",
+      "occurrence": 0,
+      "reason": "解释人工检查方式。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "as you can imagine, this subjective process can't really catch health issues",
+      "occurrence": 0,
+      "reason": "you邀请听众推想限制。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "as you can imagine, this subjective process can't really catch health issues",
+      "occurrence": 0,
+      "reason": "引导推想人工检查的不足。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "a subcutaneous sensor board that goes underneath the skin of cattle at the base of their ear.",
+      "occurrence": 0,
+      "reason": "说明皮下传感板位置，作为subcutaneous的通俗解释。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "physiological signals like heart rate, breathing rate, blood oxygen, and temperature",
+      "occurrence": 0,
+      "reason": "以心率等说明生理信号。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "bovine respiratory disease, which is the most common and costly cattle health issue.",
+      "occurrence": 0,
+      "reason": "用关系从句解释疾病所指重要特征。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we hope that you're as excited about Nexa as we",
+      "occurrence": 0,
+      "reason": "you直接联系听众态度。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

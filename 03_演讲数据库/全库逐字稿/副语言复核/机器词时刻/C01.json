@@ -1,0 +1,800 @@
+{
+  "video_id": "C01",
+  "audio_sha256": "8bc9362beea17e71a09b318d6ebf77ca29090dd84abc3bf6adc0728aa7a6eef2",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 6.93,
+      "end": 7.45,
+      "word": " I'm",
+      "probability": 0.90205
+    },
+    {
+      "start": 7.45,
+      "end": 7.61,
+      "word": " Jonathan",
+      "probability": 0.88436
+    },
+    {
+      "start": 7.61,
+      "end": 8.13,
+      "word": " Hearst,",
+      "probability": 0.68125
+    },
+    {
+      "start": 8.27,
+      "end": 8.73,
+      "word": " professional,",
+      "probability": 0.4143
+    },
+    {
+      "start": 8.99,
+      "end": 9.01,
+      "word": " an",
+      "probability": 0.63029
+    },
+    {
+      "start": 9.01,
+      "end": 9.25,
+      "word": " athlete,",
+      "probability": 0.99877
+    },
+    {
+      "start": 9.57,
+      "end": 9.59,
+      "word": " a",
+      "probability": 0.94814
+    },
+    {
+      "start": 9.59,
+      "end": 9.89,
+      "word": " musician,",
+      "probability": 0.99902
+    },
+    {
+      "start": 10.37,
+      "end": 10.41,
+      "word": " and",
+      "probability": 0.97605
+    },
+    {
+      "start": 10.41,
+      "end": 10.49,
+      "word": " an",
+      "probability": 0.98445
+    },
+    {
+      "start": 10.49,
+      "end": 10.71,
+      "word": " MBA",
+      "probability": 0.98258
+    },
+    {
+      "start": 10.71,
+      "end": 11.13,
+      "word": " student",
+      "probability": 0.98916
+    },
+    {
+      "start": 11.13,
+      "end": 11.39,
+      "word": " now.",
+      "probability": 0.70533
+    },
+    {
+      "start": 11.87,
+      "end": 12.07,
+      "word": " I've",
+      "probability": 0.89786
+    },
+    {
+      "start": 12.07,
+      "end": 12.11,
+      "word": " been",
+      "probability": 0.99672
+    },
+    {
+      "start": 12.11,
+      "end": 12.27,
+      "word": " working",
+      "probability": 0.99852
+    },
+    {
+      "start": 12.27,
+      "end": 12.39,
+      "word": " in",
+      "probability": 0.9754
+    },
+    {
+      "start": 12.39,
+      "end": 12.47,
+      "word": " the",
+      "probability": 0.99624
+    },
+    {
+      "start": 12.47,
+      "end": 12.75,
+      "word": " financial",
+      "probability": 0.99784
+    },
+    {
+      "start": 12.75,
+      "end": 13.09,
+      "word": " industry",
+      "probability": 0.99747
+    },
+    {
+      "start": 13.09,
+      "end": 13.37,
+      "word": " for",
+      "probability": 0.99548
+    },
+    {
+      "start": 13.37,
+      "end": 13.47,
+      "word": " the",
+      "probability": 0.99696
+    },
+    {
+      "start": 13.47,
+      "end": 13.59,
+      "word": " last",
+      "probability": 0.99663
+    },
+    {
+      "start": 13.59,
+      "end": 13.89,
+      "word": " four",
+      "probability": 0.91764
+    },
+    {
+      "start": 13.89,
+      "end": 14.15,
+      "word": " years,",
+      "probability": 0.99891
+    },
+    {
+      "start": 14.15,
+      "end": 14.67,
+      "word": " helping",
+      "probability": 0.99661
+    },
+    {
+      "start": 14.67,
+      "end": 14.85,
+      "word": " my",
+      "probability": 0.99512
+    },
+    {
+      "start": 14.85,
+      "end": 15.11,
+      "word": " clients",
+      "probability": 0.99775
+    },
+    {
+      "start": 15.11,
+      "end": 15.37,
+      "word": " meet",
+      "probability": 0.99115
+    },
+    {
+      "start": 15.37,
+      "end": 15.55,
+      "word": " their",
+      "probability": 0.99887
+    },
+    {
+      "start": 15.55,
+      "end": 15.71,
+      "word": " needs.",
+      "probability": 0.99878
+    },
+    {
+      "start": 16.59,
+      "end": 16.79,
+      "word": " Over",
+      "probability": 0.99204
+    },
+    {
+      "start": 16.79,
+      "end": 16.99,
+      "word": " that",
+      "probability": 0.99386
+    },
+    {
+      "start": 16.99,
+      "end": 17.23,
+      "word": " time",
+      "probability": 0.99765
+    },
+    {
+      "start": 17.23,
+      "end": 17.43,
+      "word": " I've",
+      "probability": 0.77957
+    },
+    {
+      "start": 17.43,
+      "end": 17.55,
+      "word": " learned",
+      "probability": 0.97454
+    },
+    {
+      "start": 17.55,
+      "end": 17.67,
+      "word": " a",
+      "probability": 0.99635
+    },
+    {
+      "start": 17.67,
+      "end": 17.85,
+      "word": " few",
+      "probability": 0.99933
+    },
+    {
+      "start": 17.85,
+      "end": 18.09,
+      "word": " important",
+      "probability": 0.99427
+    },
+    {
+      "start": 18.09,
+      "end": 18.43,
+      "word": " things",
+      "probability": 0.99544
+    },
+    {
+      "start": 18.43,
+      "end": 18.59,
+      "word": " about",
+      "probability": 0.98742
+    },
+    {
+      "start": 18.59,
+      "end": 18.95,
+      "word": " myself.",
+      "probability": 0.99795
+    },
+    {
+      "start": 19.57,
+      "end": 19.69,
+      "word": " Number",
+      "probability": 0.8951
+    },
+    {
+      "start": 19.69,
+      "end": 19.99,
+      "word": " one,",
+      "probability": 0.92223
+    },
+    {
+      "start": 20.45,
+      "end": 20.63,
+      "word": " I'm",
+      "probability": 0.99532
+    },
+    {
+      "start": 20.63,
+      "end": 20.83,
+      "word": " very",
+      "probability": 0.99442
+    },
+    {
+      "start": 20.83,
+      "end": 21.01,
+      "word": " competitive.",
+      "probability": 0.99923
+    },
+    {
+      "start": 21.63,
+      "end": 21.75,
+      "word": " I've",
+      "probability": 0.68324
+    },
+    {
+      "start": 21.75,
+      "end": 21.97,
+      "word": " always",
+      "probability": 0.99893
+    },
+    {
+      "start": 21.97,
+      "end": 22.17,
+      "word": " strived",
+      "probability": 0.83617
+    },
+    {
+      "start": 22.17,
+      "end": 22.41,
+      "word": " to",
+      "probability": 0.99724
+    },
+    {
+      "start": 22.41,
+      "end": 22.51,
+      "word": " do",
+      "probability": 0.9768
+    },
+    {
+      "start": 22.51,
+      "end": 22.61,
+      "word": " my",
+      "probability": 0.99489
+    },
+    {
+      "start": 22.61,
+      "end": 22.87,
+      "word": " absolute",
+      "probability": 0.99256
+    },
+    {
+      "start": 22.87,
+      "end": 23.29,
+      "word": " best",
+      "probability": 0.99877
+    },
+    {
+      "start": 23.29,
+      "end": 23.43,
+      "word": " at",
+      "probability": 0.96227
+    },
+    {
+      "start": 23.43,
+      "end": 23.63,
+      "word": " every",
+      "probability": 0.99711
+    },
+    {
+      "start": 23.63,
+      "end": 23.87,
+      "word": " task",
+      "probability": 0.97109
+    },
+    {
+      "start": 23.87,
+      "end": 24.01,
+      "word": " I",
+      "probability": 0.97971
+    },
+    {
+      "start": 24.01,
+      "end": 24.13,
+      "word": " have.",
+      "probability": 0.96454
+    },
+    {
+      "start": 24.59,
+      "end": 24.99,
+      "word": " Number",
+      "probability": 0.99012
+    },
+    {
+      "start": 24.99,
+      "end": 25.33,
+      "word": " two,",
+      "probability": 0.99273
+    },
+    {
+      "start": 25.71,
+      "end": 25.93,
+      "word": " I'm",
+      "probability": 0.99748
+    },
+    {
+      "start": 25.93,
+      "end": 26.01,
+      "word": " a",
+      "probability": 0.99504
+    },
+    {
+      "start": 26.01,
+      "end": 26.21,
+      "word": " strong",
+      "probability": 0.99737
+    },
+    {
+      "start": 26.21,
+      "end": 26.53,
+      "word": " leader",
+      "probability": 0.99794
+    },
+    {
+      "start": 26.53,
+      "end": 27.13,
+      "word": " and",
+      "probability": 0.56118
+    },
+    {
+      "start": 27.13,
+      "end": 27.29,
+      "word": " I",
+      "probability": 0.98158
+    },
+    {
+      "start": 27.29,
+      "end": 27.45,
+      "word": " work",
+      "probability": 0.99724
+    },
+    {
+      "start": 27.45,
+      "end": 27.63,
+      "word": " well",
+      "probability": 0.99838
+    },
+    {
+      "start": 27.63,
+      "end": 27.81,
+      "word": " in",
+      "probability": 0.80872
+    },
+    {
+      "start": 27.81,
+      "end": 27.97,
+      "word": " team,",
+      "probability": 0.9436
+    },
+    {
+      "start": 28.25,
+      "end": 28.35,
+      "word": " which",
+      "probability": 0.99749
+    },
+    {
+      "start": 28.35,
+      "end": 28.47,
+      "word": " I",
+      "probability": 0.99768
+    },
+    {
+      "start": 28.47,
+      "end": 28.61,
+      "word": " feel",
+      "probability": 0.99793
+    },
+    {
+      "start": 28.61,
+      "end": 28.77,
+      "word": " is",
+      "probability": 0.99472
+    },
+    {
+      "start": 28.77,
+      "end": 28.91,
+      "word": " pretty",
+      "probability": 0.98439
+    },
+    {
+      "start": 28.91,
+      "end": 29.15,
+      "word": " unique.",
+      "probability": 0.99576
+    },
+    {
+      "start": 29.89,
+      "end": 29.93,
+      "word": " And",
+      "probability": 0.91223
+    },
+    {
+      "start": 29.93,
+      "end": 30.05,
+      "word": " number",
+      "probability": 0.93823
+    },
+    {
+      "start": 30.05,
+      "end": 30.41,
+      "word": " three,",
+      "probability": 0.99495
+    },
+    {
+      "start": 30.85,
+      "end": 30.93,
+      "word": " I'm",
+      "probability": 0.99861
+    },
+    {
+      "start": 30.93,
+      "end": 31.17,
+      "word": " very",
+      "probability": 0.9988
+    },
+    {
+      "start": 31.17,
+      "end": 31.39,
+      "word": " good",
+      "probability": 0.99937
+    },
+    {
+      "start": 31.39,
+      "end": 31.49,
+      "word": " at",
+      "probability": 0.999
+    },
+    {
+      "start": 31.49,
+      "end": 31.63,
+      "word": " multi",
+      "probability": 0.42311
+    },
+    {
+      "start": 31.63,
+      "end": 32.01,
+      "word": "-tasking.",
+      "probability": 0.8112
+    },
+    {
+      "start": 32.33,
+      "end": 32.61,
+      "word": " Not",
+      "probability": 0.99253
+    },
+    {
+      "start": 32.61,
+      "end": 32.75,
+      "word": " only",
+      "probability": 0.99977
+    },
+    {
+      "start": 32.75,
+      "end": 32.91,
+      "word": " do",
+      "probability": 0.99814
+    },
+    {
+      "start": 32.91,
+      "end": 33.01,
+      "word": " I",
+      "probability": 0.99729
+    },
+    {
+      "start": 33.01,
+      "end": 33.15,
+      "word": " work",
+      "probability": 0.99856
+    },
+    {
+      "start": 33.15,
+      "end": 33.33,
+      "word": " full",
+      "probability": 0.99515
+    },
+    {
+      "start": 33.33,
+      "end": 33.51,
+      "word": "-time",
+      "probability": 0.747
+    },
+    {
+      "start": 33.51,
+      "end": 33.63,
+      "word": " in",
+      "probability": 0.99467
+    },
+    {
+      "start": 33.63,
+      "end": 33.71,
+      "word": " the",
+      "probability": 0.99899
+    },
+    {
+      "start": 33.71,
+      "end": 33.99,
+      "word": " financial",
+      "probability": 0.99907
+    },
+    {
+      "start": 33.99,
+      "end": 34.51,
+      "word": " industry,",
+      "probability": 0.99911
+    },
+    {
+      "start": 34.73,
+      "end": 34.99,
+      "word": " but",
+      "probability": 0.99775
+    },
+    {
+      "start": 34.99,
+      "end": 35.07,
+      "word": " I",
+      "probability": 0.98554
+    },
+    {
+      "start": 35.07,
+      "end": 35.23,
+      "word": " also",
+      "probability": 0.99763
+    },
+    {
+      "start": 35.23,
+      "end": 35.45,
+      "word": " run",
+      "probability": 0.9966
+    },
+    {
+      "start": 35.45,
+      "end": 35.51,
+      "word": " a",
+      "probability": 0.99909
+    },
+    {
+      "start": 35.51,
+      "end": 35.73,
+      "word": " business",
+      "probability": 0.99939
+    },
+    {
+      "start": 35.73,
+      "end": 35.97,
+      "word": " on",
+      "probability": 0.99649
+    },
+    {
+      "start": 35.97,
+      "end": 36.07,
+      "word": " the",
+      "probability": 0.99454
+    },
+    {
+      "start": 36.07,
+      "end": 36.31,
+      "word": " side",
+      "probability": 0.99785
+    },
+    {
+      "start": 36.31,
+      "end": 36.75,
+      "word": " and",
+      "probability": 0.64604
+    },
+    {
+      "start": 36.75,
+      "end": 36.85,
+      "word": " I",
+      "probability": 0.83625
+    },
+    {
+      "start": 36.85,
+      "end": 37.03,
+      "word": " flip",
+      "probability": 0.90257
+    },
+    {
+      "start": 37.03,
+      "end": 37.23,
+      "word": " homes.",
+      "probability": 0.11364
+    },
+    {
+      "start": 37.85,
+      "end": 38.07,
+      "word": " My",
+      "probability": 0.99133
+    },
+    {
+      "start": 38.07,
+      "end": 38.19,
+      "word": " name",
+      "probability": 0.99321
+    },
+    {
+      "start": 38.19,
+      "end": 38.31,
+      "word": " is",
+      "probability": 0.73806
+    },
+    {
+      "start": 38.31,
+      "end": 38.49,
+      "word": " Jonathan",
+      "probability": 0.94813
+    },
+    {
+      "start": 38.49,
+      "end": 38.89,
+      "word": " Hurst",
+      "probability": 0.54952
+    },
+    {
+      "start": 38.89,
+      "end": 39.17,
+      "word": " and",
+      "probability": 0.69165
+    },
+    {
+      "start": 39.17,
+      "end": 39.25,
+      "word": " I",
+      "probability": 0.99079
+    },
+    {
+      "start": 39.25,
+      "end": 39.39,
+      "word": " want",
+      "probability": 0.99698
+    },
+    {
+      "start": 39.39,
+      "end": 39.55,
+      "word": " you",
+      "probability": 0.99755
+    },
+    {
+      "start": 39.55,
+      "end": 39.65,
+      "word": " to",
+      "probability": 0.99884
+    },
+    {
+      "start": 39.65,
+      "end": 39.79,
+      "word": " call",
+      "probability": 0.99294
+    },
+    {
+      "start": 39.79,
+      "end": 39.95,
+      "word": " me.",
+      "probability": 0.99676
+    }
+  ],
+  "segments": [
+    {
+      "start": 6.93,
+      "end": 11.39,
+      "text": " I'm Jonathan Hearst, professional, an athlete, a musician, and an MBA student now."
+    },
+    {
+      "start": 11.87,
+      "end": 15.11,
+      "text": " I've been working in the financial industry for the last four years, helping my clients"
+    },
+    {
+      "start": 15.11,
+      "end": 15.71,
+      "text": " meet their needs."
+    },
+    {
+      "start": 16.59,
+      "end": 18.95,
+      "text": " Over that time I've learned a few important things about myself."
+    },
+    {
+      "start": 19.57,
+      "end": 21.01,
+      "text": " Number one, I'm very competitive."
+    },
+    {
+      "start": 21.63,
+      "end": 24.13,
+      "text": " I've always strived to do my absolute best at every task I have."
+    },
+    {
+      "start": 24.59,
+      "end": 29.15,
+      "text": " Number two, I'm a strong leader and I work well in a team, which I feel is pretty unique."
+    },
+    {
+      "start": 29.89,
+      "end": 32.01,
+      "text": " And number three, I'm very good at multi-tasking."
+    },
+    {
+      "start": 32.33,
+      "end": 36.31,
+      "text": " Not only do I work full-time in the financial industry, but I also run a business on the side"
+    },
+    {
+      "start": 36.31,
+      "end": 39.95,
+      "text": " and I flip homes. My name is Jonathan Hurst and I want you to call me."
+    }
+  ],
+  "created_at": "2026-12-07T13:26:40.705632+08:00"
+}

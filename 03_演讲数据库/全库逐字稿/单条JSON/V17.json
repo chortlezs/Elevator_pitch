@@ -1,0 +1,163 @@
+{
+  "status": "本地自动转写，待人工逐字校听",
+  "source": "公开可访问音轨 / faster-whisper small 本地转写 · https://www.youtube.com/watch?v=cf6pSK3HxqI",
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.91,
+      "end": 7.91,
+      "text": "Every 5 minutes, a shoulder dystocia birth occurs in the United States."
+    },
+    {
+      "start": 7.91,
+      "end": 12.59,
+      "text": "Shoulder dystocia is a condition during vaginal childbirth, where the infant's head is delivered"
+    },
+    {
+      "start": 12.59,
+      "end": 17.91,
+      "text": "but fails to advance due to the impact of its shoulders on the maternal pubic bones."
+    },
+    {
+      "start": 17.91,
+      "end": 22.59,
+      "text": "This is a life-threatening emergency, where the current treatment can result in maternal"
+    },
+    {
+      "start": 22.59,
+      "end": 27.87,
+      "text": "postpartum hemorrhage, neonatal fractures, and routinely costs the medical system"
+    },
+    {
+      "start": 27.87,
+      "end": 30.75,
+      "text": "up to $28 billion annually."
+    },
+    {
+      "start": 32.03,
+      "end": 34.79,
+      "text": "Current treatment involves a variety of hand maneuvers"
+    },
+    {
+      "start": 34.79,
+      "end": 36.73,
+      "text": "which are highly subjective and dependent"
+    },
+    {
+      "start": 36.73,
+      "end": 38.23,
+      "text": "on physician's skill."
+    },
+    {
+      "start": 38.23,
+      "end": 40.27,
+      "text": "The most commonly used maneuver fails"
+    },
+    {
+      "start": 40.27,
+      "end": 44.71,
+      "text": "to resolve a shoulder dystocia 58% of the time."
+    },
+    {
+      "start": 44.71,
+      "end": 46.27,
+      "text": "Our customer development has revealed"
+    },
+    {
+      "start": 46.27,
+      "end": 49.31,
+      "text": "that over 88% of clinicians surveyed"
+    },
+    {
+      "start": 49.31,
+      "end": 53.35,
+      "text": "classify shoulder dystocia as a top three birth emergency."
+    },
+    {
+      "start": 53.35,
+      "end": 55.99,
+      "text": "Specifically, obstetricians are most likely"
+    },
+    {
+      "start": 55.99,
+      "end": 61.43,
+      "text": "need an intervention due to high litigation rates and the inability to easily maneuver a mother"
+    },
+    {
+      "start": 61.43,
+      "end": 67.43,
+      "text": "with an epidural during delivery. This is why Everest Medical has decided to take a"
+    },
+    {
+      "start": 67.43,
+      "end": 71.67,
+      "text": "preventative approach to healthcare and provide a standardized solution to the treatment of"
+    },
+    {
+      "start": 71.67,
+      "end": 77.11,
+      "text": "shoulder dystocia. We have created Embrace, a single-use device that resolves a shoulder"
+    },
+    {
+      "start": 77.11,
+      "end": 82.07,
+      "text": "dystocia by extending the reach of the physician to gently swaddle the baby into"
+    },
+    {
+      "start": 82.07,
+      "end": 87.99,
+      "text": "the correct position for a safe delivery. Since shoulder dystocia is an unpredictable condition,"
+    },
+    {
+      "start": 87.99,
+      "end": 92.95,
+      "text": "we at Everest Medical foresee a future in which every obstetric hospital maintains an inventory of"
+    },
+    {
+      "start": 92.95,
+      "end": 99.35,
+      "text": "embrace, ready to intervene when needed. This gives us a $360 million total available market"
+    },
+    {
+      "start": 99.35,
+      "end": 104.47,
+      "text": "in the United States only for a single use device. Our plan is to first target key opinion"
+    },
+    {
+      "start": 104.47,
+      "end": 109.35,
+      "text": "leaders at high volume obstetric teaching hospitals to ensure proper use of embrace,"
+    },
+    {
+      "start": 109.35,
+      "end": 114.87,
+      "text": "giving a serviceable obtainable market of $30 million within our first few years on the market."
+    },
+    {
+      "start": 115.91,
+      "end": 120.55,
+      "text": "Please contact us if you're interested in hearing more. Together we can embrace the future of"
+    },
+    {
+      "start": 120.55,
+      "end": 121.99,
+      "text": "Shoulder Dystocia treatment."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=cf6pSK3HxqI",
+  "caption_type": "本地ASR",
+  "review_status": "未逐字校听；不得当作已校对字幕",
+  "timing": "模型句段时间（非词级；未经强制对齐）",
+  "retrieved_at": "2026-12-07T11:52:45.472962+08:00",
+  "video_metadata": {
+    "title": "Everest Medical - BigBang! Pitch Video",
+    "author": "Maddie M",
+    "duration": 122,
+    "id": "cf6pSK3HxqI"
+  },
+  "transcription_scope": {
+    "start": 0,
+    "end": 122.229875,
+    "description": "完整公开视频音轨"
+  }
+}

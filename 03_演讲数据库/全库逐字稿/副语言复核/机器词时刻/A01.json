@@ -1,0 +1,1835 @@
+{
+  "video_id": "A01",
+  "audio_sha256": "4ddbb534e09ebac8b9b5328118304c254619f222ca00b0d5208ae998d38f702a",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 5.39,
+      "end": 5.99,
+      "word": " 160",
+      "probability": 0.45395
+    },
+    {
+      "start": 5.99,
+      "end": 7.09,
+      "word": " million",
+      "probability": 0.88317
+    },
+    {
+      "start": 7.09,
+      "end": 7.43,
+      "word": " tons.",
+      "probability": 0.64177
+    },
+    {
+      "start": 8.17,
+      "end": 8.47,
+      "word": " That",
+      "probability": 0.93999
+    },
+    {
+      "start": 8.47,
+      "end": 8.65,
+      "word": " is",
+      "probability": 0.95634
+    },
+    {
+      "start": 8.65,
+      "end": 8.85,
+      "word": " how",
+      "probability": 0.99581
+    },
+    {
+      "start": 8.85,
+      "end": 9.03,
+      "word": " much",
+      "probability": 0.98971
+    },
+    {
+      "start": 9.03,
+      "end": 9.25,
+      "word": " single",
+      "probability": 0.9757
+    },
+    {
+      "start": 9.25,
+      "end": 9.51,
+      "word": "-use",
+      "probability": 0.90213
+    },
+    {
+      "start": 9.51,
+      "end": 9.81,
+      "word": " plastics",
+      "probability": 0.98165
+    },
+    {
+      "start": 9.81,
+      "end": 10.13,
+      "word": " we",
+      "probability": 0.97945
+    },
+    {
+      "start": 10.13,
+      "end": 10.35,
+      "word": " discard",
+      "probability": 0.99395
+    },
+    {
+      "start": 10.35,
+      "end": 10.87,
+      "word": " every",
+      "probability": 0.99061
+    },
+    {
+      "start": 10.87,
+      "end": 11.17,
+      "word": " year,",
+      "probability": 0.99905
+    },
+    {
+      "start": 11.51,
+      "end": 11.75,
+      "word": " out",
+      "probability": 0.99155
+    },
+    {
+      "start": 11.75,
+      "end": 11.93,
+      "word": " of",
+      "probability": 0.9954
+    },
+    {
+      "start": 11.93,
+      "end": 12.11,
+      "word": " which",
+      "probability": 0.9987
+    },
+    {
+      "start": 12.11,
+      "end": 12.47,
+      "word": " only",
+      "probability": 0.72944
+    },
+    {
+      "start": 12.47,
+      "end": 12.79,
+      "word": " 12",
+      "probability": 0.96378
+    },
+    {
+      "start": 12.79,
+      "end": 13.31,
+      "word": "%",
+      "probability": 0.74111
+    },
+    {
+      "start": 13.31,
+      "end": 13.59,
+      "word": " gets",
+      "probability": 0.89329
+    },
+    {
+      "start": 13.59,
+      "end": 13.99,
+      "word": " recycled.",
+      "probability": 0.99805
+    },
+    {
+      "start": 14.71,
+      "end": 14.73,
+      "word": " A",
+      "probability": 0.98663
+    },
+    {
+      "start": 14.73,
+      "end": 15.15,
+      "word": " staggering",
+      "probability": 0.57244
+    },
+    {
+      "start": 15.15,
+      "end": 15.61,
+      "word": " 75",
+      "probability": 0.99846
+    },
+    {
+      "start": 15.61,
+      "end": 16.49,
+      "word": "%",
+      "probability": 0.91584
+    },
+    {
+      "start": 16.49,
+      "end": 16.95,
+      "word": " reaches",
+      "probability": 0.99533
+    },
+    {
+      "start": 16.95,
+      "end": 17.25,
+      "word": " the",
+      "probability": 0.99667
+    },
+    {
+      "start": 17.25,
+      "end": 17.75,
+      "word": " landfills",
+      "probability": 0.95108
+    },
+    {
+      "start": 17.75,
+      "end": 18.11,
+      "word": " and",
+      "probability": 0.98942
+    },
+    {
+      "start": 18.11,
+      "end": 18.25,
+      "word": " the",
+      "probability": 0.99013
+    },
+    {
+      "start": 18.25,
+      "end": 18.43,
+      "word": " oceans.",
+      "probability": 0.99736
+    },
+    {
+      "start": 19.17,
+      "end": 19.29,
+      "word": " Here's",
+      "probability": 0.97445
+    },
+    {
+      "start": 19.29,
+      "end": 19.41,
+      "word": " the",
+      "probability": 0.93562
+    },
+    {
+      "start": 19.41,
+      "end": 19.55,
+      "word": " scary",
+      "probability": 0.99679
+    },
+    {
+      "start": 19.55,
+      "end": 19.85,
+      "word": " part.",
+      "probability": 0.99836
+    },
+    {
+      "start": 20.45,
+      "end": 20.87,
+      "word": " plastics",
+      "probability": 0.99328
+    },
+    {
+      "start": 20.87,
+      "end": 21.43,
+      "word": " come",
+      "probability": 0.98885
+    },
+    {
+      "start": 21.43,
+      "end": 21.75,
+      "word": " back",
+      "probability": 0.99827
+    },
+    {
+      "start": 21.75,
+      "end": 21.99,
+      "word": " to",
+      "probability": 0.99698
+    },
+    {
+      "start": 21.99,
+      "end": 22.17,
+      "word": " us",
+      "probability": 0.99811
+    },
+    {
+      "start": 22.17,
+      "end": 22.47,
+      "word": " in",
+      "probability": 0.95847
+    },
+    {
+      "start": 22.47,
+      "end": 22.57,
+      "word": " the",
+      "probability": 0.99584
+    },
+    {
+      "start": 22.57,
+      "end": 22.77,
+      "word": " form",
+      "probability": 0.99946
+    },
+    {
+      "start": 22.77,
+      "end": 22.91,
+      "word": " of",
+      "probability": 0.99739
+    },
+    {
+      "start": 22.91,
+      "end": 23.63,
+      "word": " microplastic",
+      "probability": 0.82503
+    },
+    {
+      "start": 23.63,
+      "end": 24.01,
+      "word": " and",
+      "probability": 0.96882
+    },
+    {
+      "start": 24.01,
+      "end": 24.43,
+      "word": " infiltrate",
+      "probability": 0.99296
+    },
+    {
+      "start": 24.43,
+      "end": 25.05,
+      "word": " our",
+      "probability": 0.9876
+    },
+    {
+      "start": 25.05,
+      "end": 25.23,
+      "word": " food",
+      "probability": 0.99305
+    },
+    {
+      "start": 25.23,
+      "end": 25.45,
+      "word": " chain.",
+      "probability": 0.99849
+    },
+    {
+      "start": 26.09,
+      "end": 26.23,
+      "word": " What",
+      "probability": 0.98792
+    },
+    {
+      "start": 26.23,
+      "end": 26.39,
+      "word": " if",
+      "probability": 0.95039
+    },
+    {
+      "start": 26.39,
+      "end": 26.59,
+      "word": " these",
+      "probability": 0.99548
+    },
+    {
+      "start": 26.59,
+      "end": 26.97,
+      "word": " plastics",
+      "probability": 0.99512
+    },
+    {
+      "start": 26.97,
+      "end": 27.43,
+      "word": " can",
+      "probability": 0.99739
+    },
+    {
+      "start": 27.43,
+      "end": 27.59,
+      "word": " be",
+      "probability": 0.99808
+    },
+    {
+      "start": 27.59,
+      "end": 27.85,
+      "word": " used",
+      "probability": 0.99917
+    },
+    {
+      "start": 27.85,
+      "end": 28.33,
+      "word": " to",
+      "probability": 0.99556
+    },
+    {
+      "start": 28.33,
+      "end": 28.63,
+      "word": " form",
+      "probability": 0.98465
+    },
+    {
+      "start": 28.63,
+      "end": 29.19,
+      "word": " another",
+      "probability": 0.96254
+    },
+    {
+      "start": 29.19,
+      "end": 29.49,
+      "word": " critical",
+      "probability": 0.97996
+    },
+    {
+      "start": 29.49,
+      "end": 29.79,
+      "word": " mineral",
+      "probability": 0.9918
+    },
+    {
+      "start": 29.79,
+      "end": 30.11,
+      "word": " to",
+      "probability": 0.40372
+    },
+    {
+      "start": 30.11,
+      "end": 30.35,
+      "word": " solve",
+      "probability": 0.32386
+    },
+    {
+      "start": 30.35,
+      "end": 30.69,
+      "word": " another",
+      "probability": 0.88518
+    },
+    {
+      "start": 30.69,
+      "end": 31.01,
+      "word": " critical",
+      "probability": 0.97522
+    },
+    {
+      "start": 31.01,
+      "end": 31.31,
+      "word": " mineral",
+      "probability": 0.98725
+    },
+    {
+      "start": 31.31,
+      "end": 31.63,
+      "word": " challenge.",
+      "probability": 0.91784
+    },
+    {
+      "start": 32.83,
+      "end": 32.99,
+      "word": " How",
+      "probability": 0.90033
+    },
+    {
+      "start": 32.99,
+      "end": 33.13,
+      "word": " many",
+      "probability": 0.98802
+    },
+    {
+      "start": 33.13,
+      "end": 33.27,
+      "word": " of",
+      "probability": 0.98018
+    },
+    {
+      "start": 33.27,
+      "end": 33.41,
+      "word": " us",
+      "probability": 0.93685
+    },
+    {
+      "start": 33.41,
+      "end": 33.57,
+      "word": " use",
+      "probability": 0.97119
+    },
+    {
+      "start": 33.57,
+      "end": 34.03,
+      "word": " smartphones?",
+      "probability": 0.60872
+    },
+    {
+      "start": 34.65,
+      "end": 35.13,
+      "word": " Lithium",
+      "probability": 0.90163
+    },
+    {
+      "start": 35.13,
+      "end": 35.29,
+      "word": " ion",
+      "probability": 0.71745
+    },
+    {
+      "start": 35.29,
+      "end": 35.65,
+      "word": " batteries",
+      "probability": 0.98644
+    },
+    {
+      "start": 35.65,
+      "end": 36.15,
+      "word": " powering",
+      "probability": 0.94577
+    },
+    {
+      "start": 36.15,
+      "end": 36.71,
+      "word": " everyday",
+      "probability": 0.82662
+    },
+    {
+      "start": 36.71,
+      "end": 37.07,
+      "word": " gadgets",
+      "probability": 0.98167
+    },
+    {
+      "start": 37.07,
+      "end": 37.53,
+      "word": " from",
+      "probability": 0.85977
+    },
+    {
+      "start": 37.53,
+      "end": 37.95,
+      "word": " smartphones",
+      "probability": 0.68176
+    },
+    {
+      "start": 37.95,
+      "end": 38.31,
+      "word": " and",
+      "probability": 0.87974
+    },
+    {
+      "start": 38.31,
+      "end": 38.59,
+      "word": " laptops",
+      "probability": 0.99735
+    },
+    {
+      "start": 38.59,
+      "end": 39.01,
+      "word": " to",
+      "probability": 0.95995
+    },
+    {
+      "start": 39.01,
+      "end": 39.19,
+      "word": " clean",
+      "probability": 0.98657
+    },
+    {
+      "start": 39.19,
+      "end": 39.49,
+      "word": " energy",
+      "probability": 0.94131
+    },
+    {
+      "start": 39.49,
+      "end": 40.11,
+      "word": " alternatives",
+      "probability": 0.99103
+    },
+    {
+      "start": 40.11,
+      "end": 40.47,
+      "word": " like",
+      "probability": 0.90598
+    },
+    {
+      "start": 40.47,
+      "end": 40.77,
+      "word": " electric",
+      "probability": 0.99149
+    },
+    {
+      "start": 40.77,
+      "end": 41.23,
+      "word": " vehicles",
+      "probability": 0.99412
+    },
+    {
+      "start": 41.23,
+      "end": 42.05,
+      "word": " heavily",
+      "probability": 0.65748
+    },
+    {
+      "start": 42.05,
+      "end": 42.31,
+      "word": " depend",
+      "probability": 0.95123
+    },
+    {
+      "start": 42.31,
+      "end": 42.57,
+      "word": " on",
+      "probability": 0.99617
+    },
+    {
+      "start": 42.57,
+      "end": 42.97,
+      "word": " graphite.",
+      "probability": 0.99078
+    },
+    {
+      "start": 43.41,
+      "end": 43.65,
+      "word": " The",
+      "probability": 0.98236
+    },
+    {
+      "start": 43.65,
+      "end": 43.83,
+      "word": " United",
+      "probability": 0.94163
+    },
+    {
+      "start": 43.83,
+      "end": 44.27,
+      "word": " States",
+      "probability": 0.99453
+    },
+    {
+      "start": 44.27,
+      "end": 44.61,
+      "word": " currently",
+      "probability": 0.99023
+    },
+    {
+      "start": 44.61,
+      "end": 44.97,
+      "word": " has",
+      "probability": 0.99628
+    },
+    {
+      "start": 44.97,
+      "end": 45.29,
+      "word": " no",
+      "probability": 0.99409
+    },
+    {
+      "start": 45.29,
+      "end": 45.65,
+      "word": " active",
+      "probability": 0.97021
+    },
+    {
+      "start": 45.65,
+      "end": 45.97,
+      "word": " domestic",
+      "probability": 0.98875
+    },
+    {
+      "start": 45.97,
+      "end": 46.63,
+      "word": " graphite",
+      "probability": 0.99428
+    },
+    {
+      "start": 46.63,
+      "end": 46.89,
+      "word": " mines",
+      "probability": 0.76627
+    },
+    {
+      "start": 46.89,
+      "end": 47.55,
+      "word": " forcing",
+      "probability": 0.7235
+    },
+    {
+      "start": 47.55,
+      "end": 47.87,
+      "word": " us",
+      "probability": 0.99853
+    },
+    {
+      "start": 47.87,
+      "end": 48.03,
+      "word": " to",
+      "probability": 0.99518
+    },
+    {
+      "start": 48.03,
+      "end": 48.27,
+      "word": " rely",
+      "probability": 0.99842
+    },
+    {
+      "start": 48.27,
+      "end": 48.77,
+      "word": " entirely",
+      "probability": 0.86466
+    },
+    {
+      "start": 48.77,
+      "end": 49.79,
+      "word": " on",
+      "probability": 0.98746
+    },
+    {
+      "start": 49.79,
+      "end": 50.21,
+      "word": " making",
+      "probability": 0.8217
+    },
+    {
+      "start": 50.21,
+      "end": 50.57,
+      "word": " us",
+      "probability": 0.98964
+    },
+    {
+      "start": 50.57,
+      "end": 50.83,
+      "word": " the",
+      "probability": 0.97417
+    },
+    {
+      "start": 50.83,
+      "end": 51.23,
+      "word": " world's",
+      "probability": 0.98352
+    },
+    {
+      "start": 51.23,
+      "end": 51.55,
+      "word": " largest",
+      "probability": 0.99958
+    },
+    {
+      "start": 51.55,
+      "end": 52.01,
+      "word": " importer.",
+      "probability": 0.73851
+    },
+    {
+      "start": 52.89,
+      "end": 53.01,
+      "word": " Now",
+      "probability": 0.97789
+    },
+    {
+      "start": 53.01,
+      "end": 53.43,
+      "word": " this",
+      "probability": 0.56597
+    },
+    {
+      "start": 53.43,
+      "end": 53.65,
+      "word": " is",
+      "probability": 0.99358
+    },
+    {
+      "start": 53.65,
+      "end": 53.89,
+      "word": " where",
+      "probability": 0.99415
+    },
+    {
+      "start": 53.89,
+      "end": 54.27,
+      "word": " my",
+      "probability": 0.99092
+    },
+    {
+      "start": 54.27,
+      "end": 54.69,
+      "word": " research",
+      "probability": 0.99867
+    },
+    {
+      "start": 54.69,
+      "end": 55.11,
+      "word": " makes",
+      "probability": 0.9962
+    },
+    {
+      "start": 55.11,
+      "end": 55.31,
+      "word": " a",
+      "probability": 0.98961
+    },
+    {
+      "start": 55.31,
+      "end": 55.57,
+      "word": " difference.",
+      "probability": 0.9979
+    },
+    {
+      "start": 56.25,
+      "end": 56.49,
+      "word": " I",
+      "probability": 0.97751
+    },
+    {
+      "start": 56.49,
+      "end": 57.03,
+      "word": " upcycle",
+      "probability": 0.74557
+    },
+    {
+      "start": 57.03,
+      "end": 57.45,
+      "word": " waste",
+      "probability": 0.40481
+    },
+    {
+      "start": 57.45,
+      "end": 57.99,
+      "word": " plastics",
+      "probability": 0.97555
+    },
+    {
+      "start": 57.99,
+      "end": 58.49,
+      "word": " into",
+      "probability": 0.82313
+    },
+    {
+      "start": 58.49,
+      "end": 59.15,
+      "word": " graphite",
+      "probability": 0.99314
+    },
+    {
+      "start": 59.15,
+      "end": 59.67,
+      "word": " using",
+      "probability": 0.96705
+    },
+    {
+      "start": 59.67,
+      "end": 59.83,
+      "word": " using",
+      "probability": 0.18006
+    },
+    {
+      "start": 59.83,
+      "end": 60.31,
+      "word": " Grafenic",
+      "probability": 0.3799
+    },
+    {
+      "start": 60.31,
+      "end": 60.69,
+      "word": " additives",
+      "probability": 0.64393
+    },
+    {
+      "start": 60.69,
+      "end": 61.53,
+      "word": " for",
+      "probability": 0.94622
+    },
+    {
+      "start": 61.53,
+      "end": 62.13,
+      "word": " lithium",
+      "probability": 0.73941
+    },
+    {
+      "start": 62.13,
+      "end": 62.45,
+      "word": " ion",
+      "probability": 0.42686
+    },
+    {
+      "start": 62.45,
+      "end": 62.69,
+      "word": " batteries.",
+      "probability": 0.93732
+    },
+    {
+      "start": 63.59,
+      "end": 63.75,
+      "word": " I",
+      "probability": 0.98108
+    },
+    {
+      "start": 63.75,
+      "end": 63.93,
+      "word": " mix",
+      "probability": 0.74701
+    },
+    {
+      "start": 63.93,
+      "end": 64.19,
+      "word": " my",
+      "probability": 0.98875
+    },
+    {
+      "start": 64.19,
+      "end": 64.35,
+      "word": " waste",
+      "probability": 0.65445
+    },
+    {
+      "start": 64.35,
+      "end": 64.67,
+      "word": " plastics",
+      "probability": 0.95249
+    },
+    {
+      "start": 64.67,
+      "end": 65.11,
+      "word": " with",
+      "probability": 0.99265
+    },
+    {
+      "start": 65.11,
+      "end": 65.27,
+      "word": " the",
+      "probability": 0.97868
+    },
+    {
+      "start": 65.27,
+      "end": 65.73,
+      "word": " Grafenic",
+      "probability": 0.98395
+    },
+    {
+      "start": 65.73,
+      "end": 66.05,
+      "word": " additives",
+      "probability": 0.96279
+    },
+    {
+      "start": 66.05,
+      "end": 66.57,
+      "word": " and",
+      "probability": 0.95063
+    },
+    {
+      "start": 66.57,
+      "end": 66.77,
+      "word": " heat",
+      "probability": 0.98895
+    },
+    {
+      "start": 66.77,
+      "end": 66.99,
+      "word": " them",
+      "probability": 0.99661
+    },
+    {
+      "start": 66.99,
+      "end": 67.15,
+      "word": " all",
+      "probability": 0.89721
+    },
+    {
+      "start": 67.15,
+      "end": 67.43,
+      "word": " together.",
+      "probability": 0.99788
+    },
+    {
+      "start": 68.03,
+      "end": 68.17,
+      "word": " The",
+      "probability": 0.97017
+    },
+    {
+      "start": 68.17,
+      "end": 68.69,
+      "word": " Grafenic",
+      "probability": 0.99128
+    },
+    {
+      "start": 68.69,
+      "end": 69.15,
+      "word": " additives",
+      "probability": 0.98766
+    },
+    {
+      "start": 69.15,
+      "end": 69.81,
+      "word": " present",
+      "probability": 0.94081
+    },
+    {
+      "start": 69.81,
+      "end": 70.45,
+      "word": " help",
+      "probability": 0.90271
+    },
+    {
+      "start": 70.45,
+      "end": 70.83,
+      "word": " guide",
+      "probability": 0.99485
+    },
+    {
+      "start": 70.83,
+      "end": 71.03,
+      "word": " the",
+      "probability": 0.99583
+    },
+    {
+      "start": 71.03,
+      "end": 71.31,
+      "word": " carbon",
+      "probability": 0.93775
+    },
+    {
+      "start": 71.31,
+      "end": 71.81,
+      "word": " atoms",
+      "probability": 0.99673
+    },
+    {
+      "start": 72.13,
+      "end": 72.47,
+      "word": " from",
+      "probability": 0.98932
+    },
+    {
+      "start": 72.47,
+      "end": 72.69,
+      "word": " the",
+      "probability": 0.99273
+    },
+    {
+      "start": 72.69,
+      "end": 73.07,
+      "word": " waste",
+      "probability": 0.98157
+    },
+    {
+      "start": 73.07,
+      "end": 73.45,
+      "word": " plastic",
+      "probability": 0.97053
+    },
+    {
+      "start": 73.45,
+      "end": 73.97,
+      "word": " to",
+      "probability": 0.97924
+    },
+    {
+      "start": 73.97,
+      "end": 74.19,
+      "word": " form",
+      "probability": 0.99596
+    },
+    {
+      "start": 74.19,
+      "end": 74.85,
+      "word": " perfect",
+      "probability": 0.93989
+    },
+    {
+      "start": 74.85,
+      "end": 75.15,
+      "word": " flat",
+      "probability": 0.98561
+    },
+    {
+      "start": 75.15,
+      "end": 75.49,
+      "word": " sheets",
+      "probability": 0.96797
+    },
+    {
+      "start": 75.49,
+      "end": 75.97,
+      "word": " that",
+      "probability": 0.95055
+    },
+    {
+      "start": 75.97,
+      "end": 76.15,
+      "word": " can",
+      "probability": 0.99727
+    },
+    {
+      "start": 76.15,
+      "end": 76.29,
+      "word": " be",
+      "probability": 0.9948
+    },
+    {
+      "start": 76.29,
+      "end": 76.49,
+      "word": " stacked",
+      "probability": 0.96657
+    },
+    {
+      "start": 76.49,
+      "end": 76.95,
+      "word": " on",
+      "probability": 0.99388
+    },
+    {
+      "start": 76.95,
+      "end": 77.13,
+      "word": " top",
+      "probability": 0.99467
+    },
+    {
+      "start": 77.13,
+      "end": 77.31,
+      "word": " of",
+      "probability": 0.98616
+    },
+    {
+      "start": 77.31,
+      "end": 77.49,
+      "word": " one",
+      "probability": 0.99519
+    },
+    {
+      "start": 77.49,
+      "end": 77.73,
+      "word": " another.",
+      "probability": 0.98104
+    },
+    {
+      "start": 78.23,
+      "end": 78.41,
+      "word": " This",
+      "probability": 0.98124
+    },
+    {
+      "start": 78.41,
+      "end": 78.75,
+      "word": " structure",
+      "probability": 0.99699
+    },
+    {
+      "start": 78.75,
+      "end": 79.31,
+      "word": " is",
+      "probability": 0.994
+    },
+    {
+      "start": 79.31,
+      "end": 79.55,
+      "word": " what",
+      "probability": 0.99807
+    },
+    {
+      "start": 79.55,
+      "end": 79.99,
+      "word": " makes",
+      "probability": 0.99419
+    },
+    {
+      "start": 79.99,
+      "end": 80.55,
+      "word": " graphite",
+      "probability": 0.59779
+    },
+    {
+      "start": 80.55,
+      "end": 81.07,
+      "word": " valuable",
+      "probability": 0.97927
+    },
+    {
+      "start": 81.07,
+      "end": 81.59,
+      "word": " for",
+      "probability": 0.99792
+    },
+    {
+      "start": 81.59,
+      "end": 81.77,
+      "word": " batteries.",
+      "probability": 0.98391
+    },
+    {
+      "start": 82.49,
+      "end": 82.73,
+      "word": " Unlike",
+      "probability": 0.99649
+    },
+    {
+      "start": 82.73,
+      "end": 83.09,
+      "word": " other",
+      "probability": 0.98925
+    },
+    {
+      "start": 83.09,
+      "end": 83.49,
+      "word": " synthetic",
+      "probability": 0.9964
+    },
+    {
+      "start": 83.49,
+      "end": 84.07,
+      "word": " graphite",
+      "probability": 0.96883
+    },
+    {
+      "start": 84.07,
+      "end": 84.35,
+      "word": " production",
+      "probability": 0.99202
+    },
+    {
+      "start": 84.35,
+      "end": 84.91,
+      "word": " processes",
+      "probability": 0.98969
+    },
+    {
+      "start": 84.91,
+      "end": 85.31,
+      "word": " that",
+      "probability": 0.96155
+    },
+    {
+      "start": 85.31,
+      "end": 85.51,
+      "word": " use",
+      "probability": 0.56274
+    },
+    {
+      "start": 85.51,
+      "end": 85.93,
+      "word": " metal",
+      "probability": 0.99459
+    },
+    {
+      "start": 85.93,
+      "end": 86.59,
+      "word": " catalysts",
+      "probability": 0.50523
+    },
+    {
+      "start": 86.59,
+      "end": 86.93,
+      "word": " like",
+      "probability": 0.88008
+    },
+    {
+      "start": 86.93,
+      "end": 87.17,
+      "word": " iron",
+      "probability": 0.90367
+    },
+    {
+      "start": 87.17,
+      "end": 87.39,
+      "word": " and",
+      "probability": 0.98247
+    },
+    {
+      "start": 87.39,
+      "end": 87.67,
+      "word": " nickel,",
+      "probability": 0.99665
+    },
+    {
+      "start": 87.67,
+      "end": 88.19,
+      "word": " my",
+      "probability": 0.05684
+    },
+    {
+      "start": 88.19,
+      "end": 88.61,
+      "word": " process",
+      "probability": 0.92875
+    },
+    {
+      "start": 88.61,
+      "end": 89.07,
+      "word": " uses",
+      "probability": 0.94623
+    },
+    {
+      "start": 89.07,
+      "end": 89.89,
+      "word": " graphiniic",
+      "probability": 0.39817
+    },
+    {
+      "start": 89.89,
+      "end": 90.09,
+      "word": " additives",
+      "probability": 0.9919
+    },
+    {
+      "start": 90.09,
+      "end": 90.65,
+      "word": " that",
+      "probability": 0.96939
+    },
+    {
+      "start": 90.65,
+      "end": 90.75,
+      "word": " are",
+      "probability": 0.99146
+    },
+    {
+      "start": 90.75,
+      "end": 91.23,
+      "word": " structurally",
+      "probability": 0.99908
+    },
+    {
+      "start": 91.23,
+      "end": 91.67,
+      "word": " similar",
+      "probability": 0.99728
+    },
+    {
+      "start": 91.67,
+      "end": 92.13,
+      "word": " to",
+      "probability": 0.9932
+    },
+    {
+      "start": 92.13,
+      "end": 92.23,
+      "word": " the",
+      "probability": 0.99775
+    },
+    {
+      "start": 92.23,
+      "end": 92.53,
+      "word": " final",
+      "probability": 0.99701
+    },
+    {
+      "start": 92.53,
+      "end": 92.79,
+      "word": " product",
+      "probability": 0.9897
+    },
+    {
+      "start": 92.79,
+      "end": 93.31,
+      "word": " graphite",
+      "probability": 0.99318
+    },
+    {
+      "start": 93.31,
+      "end": 93.63,
+      "word": " itself.",
+      "probability": 0.9936
+    },
+    {
+      "start": 94.17,
+      "end": 94.27,
+      "word": " So,",
+      "probability": 0.95378
+    },
+    {
+      "start": 94.55,
+      "end": 94.77,
+      "word": " no",
+      "probability": 0.99149
+    },
+    {
+      "start": 94.77,
+      "end": 95.17,
+      "word": " expensive",
+      "probability": 0.97699
+    },
+    {
+      "start": 95.17,
+      "end": 95.57,
+      "word": " downstream",
+      "probability": 0.98798
+    },
+    {
+      "start": 95.57,
+      "end": 96.27,
+      "word": " purification",
+      "probability": 0.82712
+    },
+    {
+      "start": 96.27,
+      "end": 96.65,
+      "word": " steps",
+      "probability": 0.98735
+    },
+    {
+      "start": 96.65,
+      "end": 97.01,
+      "word": " needed.",
+      "probability": 0.98573
+    },
+    {
+      "start": 97.87,
+      "end": 98.11,
+      "word": " On",
+      "probability": 0.98811
+    },
+    {
+      "start": 98.11,
+      "end": 98.23,
+      "word": " the",
+      "probability": 0.99888
+    },
+    {
+      "start": 98.23,
+      "end": 98.35,
+      "word": " other",
+      "probability": 0.9976
+    },
+    {
+      "start": 98.35,
+      "end": 98.65,
+      "word": " hand,",
+      "probability": 0.99743
+    },
+    {
+      "start": 98.85,
+      "end": 99.21,
+      "word": " traditional",
+      "probability": 0.98432
+    },
+    {
+      "start": 99.21,
+      "end": 99.65,
+      "word": " synthetic",
+      "probability": 0.90837
+    },
+    {
+      "start": 99.65,
+      "end": 100.21,
+      "word": " graphite",
+      "probability": 0.9989
+    },
+    {
+      "start": 100.21,
+      "end": 100.53,
+      "word": " starts",
+      "probability": 0.98636
+    },
+    {
+      "start": 100.53,
+      "end": 100.81,
+      "word": " with",
+      "probability": 0.99724
+    },
+    {
+      "start": 100.81,
+      "end": 101.21,
+      "word": " petroleum",
+      "probability": 0.98348
+    },
+    {
+      "start": 101.21,
+      "end": 101.71,
+      "word": " coke,",
+      "probability": 0.83019
+    },
+    {
+      "start": 101.85,
+      "end": 101.95,
+      "word": " which",
+      "probability": 0.99817
+    },
+    {
+      "start": 101.95,
+      "end": 102.13,
+      "word": " costs",
+      "probability": 0.8828
+    },
+    {
+      "start": 102.13,
+      "end": 102.87,
+      "word": " $700",
+      "probability": 0.82946
+    },
+    {
+      "start": 102.87,
+      "end": 103.51,
+      "word": " per",
+      "probability": 0.97554
+    },
+    {
+      "start": 103.51,
+      "end": 103.79,
+      "word": " metric",
+      "probability": 0.99432
+    },
+    {
+      "start": 103.79,
+      "end": 104.03,
+      "word": " ton,",
+      "probability": 0.86251
+    },
+    {
+      "start": 104.19,
+      "end": 104.53,
+      "word": " whereas",
+      "probability": 0.97635
+    },
+    {
+      "start": 104.53,
+      "end": 104.85,
+      "word": " my",
+      "probability": 0.96921
+    },
+    {
+      "start": 104.85,
+      "end": 105.21,
+      "word": " starting",
+      "probability": 0.9784
+    },
+    {
+      "start": 105.21,
+      "end": 105.65,
+      "word": " material",
+      "probability": 0.99251
+    },
+    {
+      "start": 105.65,
+      "end": 105.95,
+      "word": " waste",
+      "probability": 0.40144
+    },
+    {
+      "start": 105.95,
+      "end": 106.43,
+      "word": " plastic",
+      "probability": 0.99163
+    },
+    {
+      "start": 106.43,
+      "end": 106.89,
+      "word": " costs",
+      "probability": 0.89533
+    },
+    {
+      "start": 106.89,
+      "end": 107.35,
+      "word": " nothing.",
+      "probability": 0.99698
+    },
+    {
+      "start": 107.87,
+      "end": 108.13,
+      "word": " This",
+      "probability": 0.99626
+    },
+    {
+      "start": 108.13,
+      "end": 108.55,
+      "word": " isn't",
+      "probability": 0.9961
+    },
+    {
+      "start": 108.55,
+      "end": 108.91,
+      "word": " just",
+      "probability": 0.99946
+    },
+    {
+      "start": 108.91,
+      "end": 109.37,
+      "word": " recycling,",
+      "probability": 0.99915
+    },
+    {
+      "start": 109.79,
+      "end": 110.03,
+      "word": " but",
+      "probability": 0.9992
+    },
+    {
+      "start": 110.03,
+      "end": 110.85,
+      "word": " upcycling",
+      "probability": 0.94754
+    },
+    {
+      "start": 110.85,
+      "end": 111.17,
+      "word": " at",
+      "probability": 0.90564
+    },
+    {
+      "start": 111.17,
+      "end": 111.33,
+      "word": " its",
+      "probability": 0.93558
+    },
+    {
+      "start": 111.33,
+      "end": 111.61,
+      "word": " finest.",
+      "probability": 0.99666
+    },
+    {
+      "start": 112.43,
+      "end": 112.63,
+      "word": " The",
+      "probability": 0.97458
+    },
+    {
+      "start": 112.63,
+      "end": 112.81,
+      "word": " next",
+      "probability": 0.9996
+    },
+    {
+      "start": 112.81,
+      "end": 113.17,
+      "word": " time",
+      "probability": 0.99907
+    },
+    {
+      "start": 113.17,
+      "end": 113.57,
+      "word": " you",
+      "probability": 0.81295
+    },
+    {
+      "start": 113.57,
+      "end": 113.85,
+      "word": " eat",
+      "probability": 0.99801
+    },
+    {
+      "start": 113.85,
+      "end": 114.13,
+      "word": " or",
+      "probability": 0.97574
+    },
+    {
+      "start": 114.13,
+      "end": 114.33,
+      "word": " drink",
+      "probability": 0.99977
+    },
+    {
+      "start": 114.33,
+      "end": 114.59,
+      "word": " from",
+      "probability": 0.99757
+    },
+    {
+      "start": 114.59,
+      "end": 114.67,
+      "word": " a",
+      "probability": 0.99513
+    },
+    {
+      "start": 114.67,
+      "end": 114.87,
+      "word": " plastic",
+      "probability": 0.99858
+    },
+    {
+      "start": 114.87,
+      "end": 115.25,
+      "word": " container,",
+      "probability": 0.99917
+    },
+    {
+      "start": 115.25,
+      "end": 115.53,
+      "word": " container.",
+      "probability": 0.07173
+    },
+    {
+      "start": 115.95,
+      "end": 116.25,
+      "word": " Remember,",
+      "probability": 0.96271
+    },
+    {
+      "start": 116.71,
+      "end": 116.91,
+      "word": " it's",
+      "probability": 0.969
+    },
+    {
+      "start": 116.91,
+      "end": 116.97,
+      "word": " a",
+      "probability": 0.98538
+    },
+    {
+      "start": 116.97,
+      "end": 117.31,
+      "word": " battery",
+      "probability": 0.94689
+    },
+    {
+      "start": 117.31,
+      "end": 117.93,
+      "word": " waiting",
+      "probability": 0.97908
+    },
+    {
+      "start": 117.93,
+      "end": 118.17,
+      "word": " to",
+      "probability": 0.993
+    },
+    {
+      "start": 118.17,
+      "end": 118.29,
+      "word": " be",
+      "probability": 0.98899
+    },
+    {
+      "start": 118.29,
+      "end": 118.53,
+      "word": " built.",
+      "probability": 0.9528
+    },
+    {
+      "start": 118.91,
+      "end": 119.15,
+      "word": " Thank",
+      "probability": 0.99469
+    },
+    {
+      "start": 119.15,
+      "end": 119.35,
+      "word": " you.",
+      "probability": 0.98926
+    }
+  ],
+  "segments": [
+    {
+      "start": 5.39,
+      "end": 12.11,
+      "text": " 160 million tons. That is how much single-use plastics we discard every year, out of which"
+    },
+    {
+      "start": 12.11,
+      "end": 19.29,
+      "text": " only 12% gets recycled. A staggering 75% reaches the landfills and the oceans. Here's"
+    },
+    {
+      "start": 19.29,
+      "end": 24.43,
+      "text": " the scary part. These plastics come back to us in the form of microplastic and infiltrate"
+    },
+    {
+      "start": 24.43,
+      "end": 30.11,
+      "text": " our food chain. What if these plastics can be used to form another critical mineral to"
+    },
+    {
+      "start": 30.11,
+      "end": 35.29,
+      "text": " solve another critical mineral challenge. How many of us use smartphones? Lithium ion"
+    },
+    {
+      "start": 35.29,
+      "end": 40.47,
+      "text": " batteries powering everyday gadgets from smartphones and laptops to clean energy alternatives like"
+    },
+    {
+      "start": 40.47,
+      "end": 45.97,
+      "text": " electric vehicles heavily depend on graphite. The United States currently has no active domestic"
+    },
+    {
+      "start": 45.97,
+      "end": 52.01,
+      "text": " graphite mines forcing us to rely entirely on imports making us the world's largest importer."
+    },
+    {
+      "start": 52.89,
+      "end": 59.67,
+      "text": " Now this is where my research makes a difference. I upcycle waste plastics into graphite using"
+    },
+    {
+      "start": 59.67,
+      "end": 62.69,
+      "text": " using Grafenic additives for lithium ion batteries."
+    },
+    {
+      "start": 63.59,
+      "end": 66.05,
+      "text": " I mix my waste plastics with the Grafenic additives"
+    },
+    {
+      "start": 66.05,
+      "end": 67.43,
+      "text": " and heat them all together."
+    },
+    {
+      "start": 68.03,
+      "end": 71.81,
+      "text": " The Grafenic additives present help guide the carbon atoms"
+    },
+    {
+      "start": 72.13,
+      "end": 75.49,
+      "text": " from the waste plastic to form perfect flat sheets"
+    },
+    {
+      "start": 75.49,
+      "end": 77.73,
+      "text": " that can be stacked on top of one another."
+    },
+    {
+      "start": 78.23,
+      "end": 81.77,
+      "text": " This structure is what makes graphite valuable for batteries."
+    },
+    {
+      "start": 82.49,
+      "end": 84.91,
+      "text": " Unlike other synthetic graphite production processes"
+    },
+    {
+      "start": 84.91,
+      "end": 87.67,
+      "text": " that use metal catalysts like iron and nickel,"
+    },
+    {
+      "start": 87.67,
+      "end": 93.63,
+      "text": " my process uses graphiniic additives that are structurally similar to the final product graphite itself."
+    },
+    {
+      "start": 94.17,
+      "end": 97.01,
+      "text": " So, no expensive downstream purification steps needed."
+    },
+    {
+      "start": 97.87,
+      "end": 101.71,
+      "text": " On the other hand, traditional synthetic graphite starts with petroleum coke,"
+    },
+    {
+      "start": 101.85,
+      "end": 107.35,
+      "text": " which costs $700 per metric ton, whereas my starting material waste plastic costs nothing."
+    },
+    {
+      "start": 107.87,
+      "end": 111.61,
+      "text": " This isn't just recycling, but upcycling at its finest."
+    },
+    {
+      "start": 112.43,
+      "end": 115.25,
+      "text": " The next time you eat or drink from a plastic container,"
+    },
+    {
+      "start": 115.25,
+      "end": 119.35,
+      "text": " container. Remember, it's a battery waiting to be built. Thank you."
+    }
+  ],
+  "created_at": "2026-12-07T13:21:52.660815+08:00"
+}

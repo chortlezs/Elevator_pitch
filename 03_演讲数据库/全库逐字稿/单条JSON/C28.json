@@ -1,0 +1,89 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=Vnb3MRqF1Vk",
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.12,
+      "end": 4.24,
+      "text": "my name is Greg Snell and I have the"
+    },
+    {
+      "start": 2.6,
+      "end": 5.759,
+      "text": "best job in the world I'm a small"
+    },
+    {
+      "start": 4.24,
+      "end": 8.12,
+      "text": "group's Adventure tour leader in the"
+    },
+    {
+      "start": 5.759,
+      "end": 10.04,
+      "text": "southern cone region of South America"
+    },
+    {
+      "start": 8.12,
+      "end": 11.96,
+      "text": "however it's time for a change from the"
+    },
+    {
+      "start": 10.04,
+      "end": 13.639,
+      "text": "Canadian rocky mountains I learned early"
+    },
+    {
+      "start": 11.96,
+      "end": 15.2,
+      "text": "on how to manage Wildlife I'm a"
+    },
+    {
+      "start": 13.639,
+      "end": 17.199,
+      "text": "caretaker at heart and have some pretty"
+    },
+    {
+      "start": 15.2,
+      "end": 20.0,
+      "text": "serious ambition to be a baby penguin"
+    },
+    {
+      "start": 17.199,
+      "end": 21.92,
+      "text": "supervisor at SeaWorld when I grow up as"
+    },
+    {
+      "start": 20.0,
+      "end": 24.599,
+      "text": "a Patty certified diet master I"
+    },
+    {
+      "start": 21.92,
+      "end": 27.16,
+      "text": "absolutely love the ocean and I bet"
+    },
+    {
+      "start": 24.599,
+      "end": 32.32,
+      "text": "Kangaroos and drop bears will grow on me"
+    },
+    {
+      "start": 27.16,
+      "end": 32.32,
+      "text": "too Australia let's do this s"
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=Vnb3MRqF1Vk",
+  "caption_type": "自动字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:37.207333+08:00",
+  "source_page": "https://www.youtube.com/watch?v=Vnb3MRqF1Vk",
+  "video_metadata": {
+    "title": "Best Job in the World Application - Wildlife Caretaker",
+    "author": "Greg Snell",
+    "lengthSeconds": "30",
+    "videoId": "Vnb3MRqF1Vk"
+  }
+}

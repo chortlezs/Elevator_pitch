@@ -1,0 +1,64 @@
+{
+  "id": "A38",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we have great confidence that CO2 emissions are responsible for man-made climate change but there's still a lot about climate change that we don't know",
+      "occurrence": 0,
+      "reason": "we将听众纳入人类尚不理解的气候问题。 交叉复核：we可能指气候科研共同体，也可能以共同立场纳入听众；需语境核实。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "this means that the amount of CO2 we measured today in a milliony old ice core may not literally correspond to the amount of CO2 in the atmosphere a million years ago",
+      "occurrence": 0,
+      "reason": "阐明扩散对冰芯CO2指标意义的影响。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "the diffusion model is a piece of code that uses some fancy math to calculate the amount of CO2 presentence in an ice core at each time step",
+      "occurrence": 0,
+      "reason": "定义本研究中的扩散模型。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we can have better confidence in what our past climate was like and even better confidence in what our future climate might be like",
+      "occurrence": 0,
+      "reason": "our将气候过去未来联系听众共同处境。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "thanks for watching",
+      "occurrence": 0,
+      "reason": "直接观看者致谢省略you，听众指称范围的操作边界经双方讨论后仍保留不确定。",
+      "uncertain": true
+    }
+  ],
+  "notes": "you diffuses明显疑CO2错识，排除听众指称；研究实施we不计听众指称。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "补标片尾观看者指称。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "A38：复读本篇与B独立结果后，与B核对同一观众指称功能，统一为完整分句原文范围。；采纳B提示，保留观众指称边界/证据不确定。；与B核对同一观众指称功能，统一为完整分句原文范围。。仍有2处依角色、字幕或分类边界待确认。",
+    "changes": [
+      "与B核对同一观众指称功能，统一为完整分句原文范围。",
+      "采纳B提示，保留观众指称边界/证据不确定。",
+      "与B核对同一观众指称功能，统一为完整分句原文范围。",
+      "与B讨论后撤回诉诸共享知识：we have great confidence that CO2 emissions are ；不满足明确阐释/当前听众功能或为重复范围。"
+    ]
+  }
+}

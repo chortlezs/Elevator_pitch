@@ -1,0 +1,2137 @@
+{
+  "video_id": "A38",
+  "audio_sha256": "c58bd702fe26aba7f3347953baa83cd7e370f77dfd50f01567a56e93611c385f",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.59,
+      "end": 1.13,
+      "word": " The",
+      "probability": 0.69893
+    },
+    {
+      "start": 1.13,
+      "end": 1.43,
+      "word": " Earth",
+      "probability": 0.6339
+    },
+    {
+      "start": 1.43,
+      "end": 1.93,
+      "word": " is",
+      "probability": 0.99025
+    },
+    {
+      "start": 1.93,
+      "end": 2.23,
+      "word": " warming.",
+      "probability": 0.92908
+    },
+    {
+      "start": 2.95,
+      "end": 2.97,
+      "word": " We",
+      "probability": 0.98991
+    },
+    {
+      "start": 2.97,
+      "end": 3.07,
+      "word": " have",
+      "probability": 0.98723
+    },
+    {
+      "start": 3.07,
+      "end": 3.31,
+      "word": " great",
+      "probability": 0.74737
+    },
+    {
+      "start": 3.31,
+      "end": 3.77,
+      "word": " confidence",
+      "probability": 0.90301
+    },
+    {
+      "start": 3.77,
+      "end": 3.97,
+      "word": " at",
+      "probability": 0.27686
+    },
+    {
+      "start": 3.97,
+      "end": 4.41,
+      "word": " CO2",
+      "probability": 0.9671
+    },
+    {
+      "start": 4.41,
+      "end": 4.65,
+      "word": " emissions",
+      "probability": 0.97477
+    },
+    {
+      "start": 4.65,
+      "end": 5.11,
+      "word": " or",
+      "probability": 0.8152
+    },
+    {
+      "start": 5.11,
+      "end": 5.23,
+      "word": " if",
+      "probability": 0.61078
+    },
+    {
+      "start": 5.23,
+      "end": 5.57,
+      "word": " responsible",
+      "probability": 0.94774
+    },
+    {
+      "start": 5.57,
+      "end": 5.95,
+      "word": " for",
+      "probability": 0.99483
+    },
+    {
+      "start": 5.95,
+      "end": 5.99,
+      "word": " a",
+      "probability": 0.77874
+    },
+    {
+      "start": 5.99,
+      "end": 6.15,
+      "word": " man",
+      "probability": 0.52334
+    },
+    {
+      "start": 6.15,
+      "end": 6.37,
+      "word": "-made",
+      "probability": 0.58327
+    },
+    {
+      "start": 6.37,
+      "end": 6.61,
+      "word": " climate",
+      "probability": 0.99444
+    },
+    {
+      "start": 6.61,
+      "end": 7.01,
+      "word": " change.",
+      "probability": 0.99937
+    },
+    {
+      "start": 7.55,
+      "end": 7.75,
+      "word": " But",
+      "probability": 0.96834
+    },
+    {
+      "start": 7.75,
+      "end": 7.91,
+      "word": " there's",
+      "probability": 0.85815
+    },
+    {
+      "start": 7.91,
+      "end": 8.13,
+      "word": " still",
+      "probability": 0.99641
+    },
+    {
+      "start": 8.13,
+      "end": 8.27,
+      "word": " a",
+      "probability": 0.99806
+    },
+    {
+      "start": 8.27,
+      "end": 8.47,
+      "word": " level",
+      "probability": 0.58695
+    },
+    {
+      "start": 8.47,
+      "end": 8.55,
+      "word": " of",
+      "probability": 0.97295
+    },
+    {
+      "start": 8.55,
+      "end": 8.77,
+      "word": " climate",
+      "probability": 0.99888
+    },
+    {
+      "start": 8.77,
+      "end": 9.21,
+      "word": " change",
+      "probability": 0.9973
+    },
+    {
+      "start": 9.21,
+      "end": 9.33,
+      "word": " that",
+      "probability": 0.98065
+    },
+    {
+      "start": 9.33,
+      "end": 9.47,
+      "word": " we",
+      "probability": 0.98486
+    },
+    {
+      "start": 9.47,
+      "end": 9.81,
+      "word": " don't",
+      "probability": 0.99456
+    },
+    {
+      "start": 9.81,
+      "end": 10.07,
+      "word": " know.",
+      "probability": 0.99765
+    },
+    {
+      "start": 10.71,
+      "end": 11.19,
+      "word": " Scientists",
+      "probability": 0.98765
+    },
+    {
+      "start": 11.19,
+      "end": 11.43,
+      "word": " can",
+      "probability": 0.99702
+    },
+    {
+      "start": 11.43,
+      "end": 11.77,
+      "word": " estimate",
+      "probability": 0.99443
+    },
+    {
+      "start": 11.77,
+      "end": 12.15,
+      "word": " how",
+      "probability": 0.9923
+    },
+    {
+      "start": 12.15,
+      "end": 12.29,
+      "word": " hot",
+      "probability": 0.61555
+    },
+    {
+      "start": 12.29,
+      "end": 12.41,
+      "word": " the",
+      "probability": 0.98032
+    },
+    {
+      "start": 12.41,
+      "end": 12.65,
+      "word": " Earth",
+      "probability": 0.84644
+    },
+    {
+      "start": 12.65,
+      "end": 12.87,
+      "word": " was",
+      "probability": 0.99814
+    },
+    {
+      "start": 12.87,
+      "end": 13.07,
+      "word": " in",
+      "probability": 0.9821
+    },
+    {
+      "start": 13.07,
+      "end": 13.15,
+      "word": " the",
+      "probability": 0.99864
+    },
+    {
+      "start": 13.15,
+      "end": 13.47,
+      "word": " past",
+      "probability": 0.99847
+    },
+    {
+      "start": 13.47,
+      "end": 14.13,
+      "word": " by",
+      "probability": 0.85267
+    },
+    {
+      "start": 14.13,
+      "end": 14.47,
+      "word": " measuring",
+      "probability": 0.69621
+    },
+    {
+      "start": 14.47,
+      "end": 14.61,
+      "word": " the",
+      "probability": 0.99595
+    },
+    {
+      "start": 14.61,
+      "end": 14.69,
+      "word": " amount",
+      "probability": 0.98767
+    },
+    {
+      "start": 14.69,
+      "end": 14.85,
+      "word": " of",
+      "probability": 0.99718
+    },
+    {
+      "start": 14.85,
+      "end": 15.27,
+      "word": " CO2",
+      "probability": 0.99597
+    },
+    {
+      "start": 15.27,
+      "end": 15.59,
+      "word": " trapped",
+      "probability": 0.99567
+    },
+    {
+      "start": 15.59,
+      "end": 15.97,
+      "word": " in",
+      "probability": 0.9948
+    },
+    {
+      "start": 15.97,
+      "end": 16.13,
+      "word": " very",
+      "probability": 0.95425
+    },
+    {
+      "start": 16.13,
+      "end": 16.45,
+      "word": " old",
+      "probability": 0.97829
+    },
+    {
+      "start": 16.45,
+      "end": 16.73,
+      "word": " ice",
+      "probability": 0.94847
+    },
+    {
+      "start": 16.73,
+      "end": 17.05,
+      "word": " cores.",
+      "probability": 0.99316
+    },
+    {
+      "start": 17.71,
+      "end": 17.89,
+      "word": " But",
+      "probability": 0.98853
+    },
+    {
+      "start": 17.89,
+      "end": 18.01,
+      "word": " there's",
+      "probability": 0.96614
+    },
+    {
+      "start": 18.01,
+      "end": 18.23,
+      "word": " still",
+      "probability": 0.99765
+    },
+    {
+      "start": 18.23,
+      "end": 18.35,
+      "word": " a",
+      "probability": 0.99438
+    },
+    {
+      "start": 18.35,
+      "end": 18.55,
+      "word": " big",
+      "probability": 0.99094
+    },
+    {
+      "start": 18.55,
+      "end": 18.97,
+      "word": " problem.",
+      "probability": 0.99797
+    },
+    {
+      "start": 19.73,
+      "end": 19.85,
+      "word": " Over",
+      "probability": 0.97975
+    },
+    {
+      "start": 19.85,
+      "end": 20.33,
+      "word": " time,",
+      "probability": 0.99481
+    },
+    {
+      "start": 20.69,
+      "end": 20.83,
+      "word": " the",
+      "probability": 0.99707
+    },
+    {
+      "start": 20.83,
+      "end": 20.95,
+      "word": " amount",
+      "probability": 0.99124
+    },
+    {
+      "start": 20.95,
+      "end": 21.11,
+      "word": " of",
+      "probability": 0.99745
+    },
+    {
+      "start": 21.11,
+      "end": 21.45,
+      "word": " CO2",
+      "probability": 0.99735
+    },
+    {
+      "start": 21.45,
+      "end": 21.65,
+      "word": " in",
+      "probability": 0.97147
+    },
+    {
+      "start": 21.65,
+      "end": 21.71,
+      "word": " a",
+      "probability": 0.9707
+    },
+    {
+      "start": 21.71,
+      "end": 21.83,
+      "word": " given",
+      "probability": 0.9846
+    },
+    {
+      "start": 21.83,
+      "end": 22.05,
+      "word": " region",
+      "probability": 0.99531
+    },
+    {
+      "start": 22.05,
+      "end": 22.29,
+      "word": " in",
+      "probability": 0.9144
+    },
+    {
+      "start": 22.29,
+      "end": 22.35,
+      "word": " an",
+      "probability": 0.92958
+    },
+    {
+      "start": 22.35,
+      "end": 22.51,
+      "word": " ice",
+      "probability": 0.99299
+    },
+    {
+      "start": 22.51,
+      "end": 22.81,
+      "word": " core",
+      "probability": 0.98933
+    },
+    {
+      "start": 22.81,
+      "end": 23.29,
+      "word": " can",
+      "probability": 0.98448
+    },
+    {
+      "start": 23.29,
+      "end": 23.63,
+      "word": " change",
+      "probability": 0.99748
+    },
+    {
+      "start": 23.63,
+      "end": 24.13,
+      "word": " due",
+      "probability": 0.94226
+    },
+    {
+      "start": 24.13,
+      "end": 24.23,
+      "word": " to",
+      "probability": 0.99911
+    },
+    {
+      "start": 24.23,
+      "end": 24.29,
+      "word": " a",
+      "probability": 0.98716
+    },
+    {
+      "start": 24.29,
+      "end": 24.59,
+      "word": " process",
+      "probability": 0.9966
+    },
+    {
+      "start": 24.59,
+      "end": 24.89,
+      "word": " called",
+      "probability": 0.99628
+    },
+    {
+      "start": 24.89,
+      "end": 25.23,
+      "word": " diffusion.",
+      "probability": 0.97986
+    },
+    {
+      "start": 26.03,
+      "end": 26.35,
+      "word": " This",
+      "probability": 0.97608
+    },
+    {
+      "start": 26.35,
+      "end": 26.55,
+      "word": " means",
+      "probability": 0.99814
+    },
+    {
+      "start": 26.55,
+      "end": 26.77,
+      "word": " that",
+      "probability": 0.86413
+    },
+    {
+      "start": 26.77,
+      "end": 26.85,
+      "word": " the",
+      "probability": 0.99023
+    },
+    {
+      "start": 26.85,
+      "end": 26.95,
+      "word": " amount",
+      "probability": 0.99654
+    },
+    {
+      "start": 26.95,
+      "end": 27.03,
+      "word": " of",
+      "probability": 0.99595
+    },
+    {
+      "start": 27.03,
+      "end": 27.39,
+      "word": " CO2",
+      "probability": 0.99732
+    },
+    {
+      "start": 27.39,
+      "end": 27.49,
+      "word": " we",
+      "probability": 0.85723
+    },
+    {
+      "start": 27.49,
+      "end": 27.73,
+      "word": " measure",
+      "probability": 0.45963
+    },
+    {
+      "start": 27.73,
+      "end": 28.07,
+      "word": " today",
+      "probability": 0.9918
+    },
+    {
+      "start": 28.07,
+      "end": 28.69,
+      "word": " in",
+      "probability": 0.8531
+    },
+    {
+      "start": 28.69,
+      "end": 28.77,
+      "word": " the",
+      "probability": 0.7009
+    },
+    {
+      "start": 28.77,
+      "end": 28.87,
+      "word": " million",
+      "probability": 0.44372
+    },
+    {
+      "start": 28.87,
+      "end": 29.05,
+      "word": "-year",
+      "probability": 0.85205
+    },
+    {
+      "start": 29.05,
+      "end": 29.13,
+      "word": "-old",
+      "probability": 0.92161
+    },
+    {
+      "start": 29.13,
+      "end": 29.41,
+      "word": " ice",
+      "probability": 0.9353
+    },
+    {
+      "start": 29.41,
+      "end": 29.73,
+      "word": " core.",
+      "probability": 0.9854
+    },
+    {
+      "start": 29.73,
+      "end": 30.51,
+      "word": " not",
+      "probability": 0.42601
+    },
+    {
+      "start": 30.51,
+      "end": 30.79,
+      "word": " literally",
+      "probability": 0.41301
+    },
+    {
+      "start": 30.79,
+      "end": 31.15,
+      "word": " correspond",
+      "probability": 0.91726
+    },
+    {
+      "start": 31.15,
+      "end": 31.57,
+      "word": " to",
+      "probability": 0.94874
+    },
+    {
+      "start": 31.57,
+      "end": 31.63,
+      "word": " the",
+      "probability": 0.93942
+    },
+    {
+      "start": 31.63,
+      "end": 32.31,
+      "word": " NOPCO2",
+      "probability": 0.46953
+    },
+    {
+      "start": 32.31,
+      "end": 32.85,
+      "word": " in",
+      "probability": 0.90667
+    },
+    {
+      "start": 32.85,
+      "end": 32.93,
+      "word": " the",
+      "probability": 0.9827
+    },
+    {
+      "start": 32.93,
+      "end": 33.39,
+      "word": " atmosphere",
+      "probability": 0.95775
+    },
+    {
+      "start": 33.39,
+      "end": 33.91,
+      "word": " a",
+      "probability": 0.91226
+    },
+    {
+      "start": 33.91,
+      "end": 34.07,
+      "word": " million",
+      "probability": 0.97864
+    },
+    {
+      "start": 34.07,
+      "end": 34.39,
+      "word": " years",
+      "probability": 0.9979
+    },
+    {
+      "start": 34.39,
+      "end": 34.65,
+      "word": " ago.",
+      "probability": 0.98871
+    },
+    {
+      "start": 35.59,
+      "end": 35.99,
+      "word": " For",
+      "probability": 0.94318
+    },
+    {
+      "start": 35.99,
+      "end": 36.17,
+      "word": " my",
+      "probability": 0.81731
+    },
+    {
+      "start": 36.17,
+      "end": 36.49,
+      "word": " project,",
+      "probability": 0.98389
+    },
+    {
+      "start": 36.79,
+      "end": 37.17,
+      "word": " I",
+      "probability": 0.99756
+    },
+    {
+      "start": 37.17,
+      "end": 37.45,
+      "word": " created",
+      "probability": 0.98526
+    },
+    {
+      "start": 37.45,
+      "end": 37.67,
+      "word": " a",
+      "probability": 0.99653
+    },
+    {
+      "start": 37.67,
+      "end": 37.93,
+      "word": " diffusion",
+      "probability": 0.98345
+    },
+    {
+      "start": 37.93,
+      "end": 38.29,
+      "word": " model",
+      "probability": 0.99638
+    },
+    {
+      "start": 38.29,
+      "end": 38.61,
+      "word": " that",
+      "probability": 0.98055
+    },
+    {
+      "start": 38.61,
+      "end": 38.73,
+      "word": " can",
+      "probability": 0.92589
+    },
+    {
+      "start": 38.73,
+      "end": 38.95,
+      "word": " tell",
+      "probability": 0.97335
+    },
+    {
+      "start": 38.95,
+      "end": 39.09,
+      "word": " us",
+      "probability": 0.97001
+    },
+    {
+      "start": 39.09,
+      "end": 39.23,
+      "word": " how",
+      "probability": 0.99657
+    },
+    {
+      "start": 39.23,
+      "end": 39.35,
+      "word": " much",
+      "probability": 0.99787
+    },
+    {
+      "start": 39.35,
+      "end": 39.53,
+      "word": " diffusion",
+      "probability": 0.95024
+    },
+    {
+      "start": 39.53,
+      "end": 39.77,
+      "word": " it",
+      "probability": 0.21405
+    },
+    {
+      "start": 39.77,
+      "end": 40.05,
+      "word": " alters",
+      "probability": 0.98584
+    },
+    {
+      "start": 40.05,
+      "end": 40.39,
+      "word": " the",
+      "probability": 0.86006
+    },
+    {
+      "start": 40.39,
+      "end": 41.07,
+      "word": " NOPCO2",
+      "probability": 0.96365
+    },
+    {
+      "start": 41.07,
+      "end": 41.31,
+      "word": " in",
+      "probability": 0.9478
+    },
+    {
+      "start": 41.31,
+      "end": 41.39,
+      "word": " an",
+      "probability": 0.83788
+    },
+    {
+      "start": 41.39,
+      "end": 41.59,
+      "word": " ice",
+      "probability": 0.68589
+    },
+    {
+      "start": 41.59,
+      "end": 41.91,
+      "word": " core",
+      "probability": 0.93031
+    },
+    {
+      "start": 41.91,
+      "end": 42.51,
+      "word": " over",
+      "probability": 0.95335
+    },
+    {
+      "start": 42.51,
+      "end": 42.71,
+      "word": " the",
+      "probability": 0.77262
+    },
+    {
+      "start": 42.71,
+      "end": 42.95,
+      "word": " span",
+      "probability": 0.9908
+    },
+    {
+      "start": 42.95,
+      "end": 43.09,
+      "word": " of",
+      "probability": 0.97655
+    },
+    {
+      "start": 43.09,
+      "end": 43.23,
+      "word": " 1",
+      "probability": 0.99304
+    },
+    {
+      "start": 43.23,
+      "end": 43.63,
+      "word": ".5",
+      "probability": 0.99462
+    },
+    {
+      "start": 43.63,
+      "end": 43.79,
+      "word": " million",
+      "probability": 0.98371
+    },
+    {
+      "start": 43.79,
+      "end": 44.17,
+      "word": " years.",
+      "probability": 0.9854
+    },
+    {
+      "start": 44.91,
+      "end": 45.03,
+      "word": " The",
+      "probability": 0.98414
+    },
+    {
+      "start": 45.03,
+      "end": 45.23,
+      "word": " diffusion",
+      "probability": 0.90208
+    },
+    {
+      "start": 45.23,
+      "end": 45.47,
+      "word": " model",
+      "probability": 0.9362
+    },
+    {
+      "start": 45.47,
+      "end": 45.65,
+      "word": " is",
+      "probability": 0.94468
+    },
+    {
+      "start": 45.65,
+      "end": 45.67,
+      "word": " a",
+      "probability": 0.97214
+    },
+    {
+      "start": 45.67,
+      "end": 45.93,
+      "word": " piece",
+      "probability": 0.99894
+    },
+    {
+      "start": 45.93,
+      "end": 46.07,
+      "word": " of",
+      "probability": 0.99328
+    },
+    {
+      "start": 46.07,
+      "end": 46.33,
+      "word": " code",
+      "probability": 0.96596
+    },
+    {
+      "start": 46.33,
+      "end": 46.57,
+      "word": " that",
+      "probability": 0.98095
+    },
+    {
+      "start": 46.57,
+      "end": 46.71,
+      "word": " uses",
+      "probability": 0.97502
+    },
+    {
+      "start": 46.71,
+      "end": 46.95,
+      "word": " some",
+      "probability": 0.9592
+    },
+    {
+      "start": 46.95,
+      "end": 47.23,
+      "word": " fancy",
+      "probability": 0.99855
+    },
+    {
+      "start": 47.23,
+      "end": 47.55,
+      "word": " math",
+      "probability": 0.99636
+    },
+    {
+      "start": 47.55,
+      "end": 48.05,
+      "word": " to",
+      "probability": 0.98619
+    },
+    {
+      "start": 48.05,
+      "end": 48.47,
+      "word": " calculate",
+      "probability": 0.99322
+    },
+    {
+      "start": 48.47,
+      "end": 48.75,
+      "word": " the",
+      "probability": 0.9913
+    },
+    {
+      "start": 48.75,
+      "end": 49.41,
+      "word": " NOPCO2",
+      "probability": 0.98368
+    },
+    {
+      "start": 49.41,
+      "end": 49.65,
+      "word": " presence",
+      "probability": 0.69767
+    },
+    {
+      "start": 49.65,
+      "end": 50.03,
+      "word": " in",
+      "probability": 0.97788
+    },
+    {
+      "start": 50.03,
+      "end": 50.15,
+      "word": " an",
+      "probability": 0.94157
+    },
+    {
+      "start": 50.15,
+      "end": 50.33,
+      "word": " ice",
+      "probability": 0.95824
+    },
+    {
+      "start": 50.33,
+      "end": 50.65,
+      "word": " core",
+      "probability": 0.996
+    },
+    {
+      "start": 50.65,
+      "end": 51.09,
+      "word": " at",
+      "probability": 0.97998
+    },
+    {
+      "start": 51.09,
+      "end": 51.31,
+      "word": " each",
+      "probability": 0.99301
+    },
+    {
+      "start": 51.31,
+      "end": 51.61,
+      "word": " time",
+      "probability": 0.98405
+    },
+    {
+      "start": 51.61,
+      "end": 51.93,
+      "word": " step.",
+      "probability": 0.95678
+    },
+    {
+      "start": 52.67,
+      "end": 53.09,
+      "word": " There",
+      "probability": 0.98018
+    },
+    {
+      "start": 53.09,
+      "end": 53.17,
+      "word": " are",
+      "probability": 0.99646
+    },
+    {
+      "start": 53.17,
+      "end": 53.37,
+      "word": " two",
+      "probability": 0.96386
+    },
+    {
+      "start": 53.37,
+      "end": 53.71,
+      "word": " factors",
+      "probability": 0.9989
+    },
+    {
+      "start": 53.71,
+      "end": 54.03,
+      "word": " that",
+      "probability": 0.99673
+    },
+    {
+      "start": 54.03,
+      "end": 54.17,
+      "word": " can",
+      "probability": 0.99078
+    },
+    {
+      "start": 54.17,
+      "end": 54.49,
+      "word": " alter",
+      "probability": 0.99292
+    },
+    {
+      "start": 54.49,
+      "end": 54.81,
+      "word": " how",
+      "probability": 0.98946
+    },
+    {
+      "start": 54.81,
+      "end": 54.97,
+      "word": " much",
+      "probability": 0.99673
+    },
+    {
+      "start": 54.97,
+      "end": 55.11,
+      "word": " use",
+      "probability": 0.08758
+    },
+    {
+      "start": 55.11,
+      "end": 55.23,
+      "word": " it",
+      "probability": 0.74088
+    },
+    {
+      "start": 55.23,
+      "end": 55.71,
+      "word": " diffuses,",
+      "probability": 0.71048
+    },
+    {
+      "start": 56.09,
+      "end": 56.61,
+      "word": " how",
+      "probability": 0.98984
+    },
+    {
+      "start": 56.61,
+      "end": 56.81,
+      "word": " fast",
+      "probability": 0.93922
+    },
+    {
+      "start": 56.81,
+      "end": 57.05,
+      "word": " the",
+      "probability": 0.93311
+    },
+    {
+      "start": 57.05,
+      "end": 57.23,
+      "word": " ice",
+      "probability": 0.98586
+    },
+    {
+      "start": 57.23,
+      "end": 57.45,
+      "word": " flows",
+      "probability": 0.98026
+    },
+    {
+      "start": 57.45,
+      "end": 57.67,
+      "word": " to",
+      "probability": 0.9265
+    },
+    {
+      "start": 57.67,
+      "end": 58.03,
+      "word": " surface",
+      "probability": 0.25664
+    },
+    {
+      "start": 58.03,
+      "end": 58.29,
+      "word": " from",
+      "probability": 0.96793
+    },
+    {
+      "start": 58.29,
+      "end": 58.41,
+      "word": " underground",
+      "probability": 0.95098
+    },
+    {
+      "start": 58.41,
+      "end": 59.39,
+      "word": " and",
+      "probability": 0.61193
+    },
+    {
+      "start": 59.39,
+      "end": 59.53,
+      "word": " how",
+      "probability": 0.96805
+    },
+    {
+      "start": 59.53,
+      "end": 59.79,
+      "word": " fast",
+      "probability": 0.99133
+    },
+    {
+      "start": 59.79,
+      "end": 60.01,
+      "word": " the",
+      "probability": 0.9647
+    },
+    {
+      "start": 60.01,
+      "end": 60.17,
+      "word": " ice",
+      "probability": 0.92108
+    },
+    {
+      "start": 60.17,
+      "end": 60.53,
+      "word": " thins.",
+      "probability": 0.61096
+    },
+    {
+      "start": 61.01,
+      "end": 61.45,
+      "word": " There's",
+      "probability": 0.74976
+    },
+    {
+      "start": 61.45,
+      "end": 61.69,
+      "word": " another",
+      "probability": 0.96628
+    },
+    {
+      "start": 61.69,
+      "end": 62.07,
+      "word": " problem",
+      "probability": 0.99441
+    },
+    {
+      "start": 62.07,
+      "end": 62.33,
+      "word": " though.",
+      "probability": 0.7349
+    },
+    {
+      "start": 62.87,
+      "end": 63.07,
+      "word": " In",
+      "probability": 0.94584
+    },
+    {
+      "start": 63.07,
+      "end": 63.13,
+      "word": " the",
+      "probability": 0.97548
+    },
+    {
+      "start": 63.13,
+      "end": 63.25,
+      "word": " region",
+      "probability": 0.26493
+    },
+    {
+      "start": 63.25,
+      "end": 63.41,
+      "word": " of",
+      "probability": 0.97279
+    },
+    {
+      "start": 63.41,
+      "end": 63.83,
+      "word": " Antarctica",
+      "probability": 0.64186
+    },
+    {
+      "start": 63.83,
+      "end": 64.07,
+      "word": " that",
+      "probability": 0.93815
+    },
+    {
+      "start": 64.07,
+      "end": 64.15,
+      "word": " I",
+      "probability": 0.98941
+    },
+    {
+      "start": 64.15,
+      "end": 64.39,
+      "word": " study,",
+      "probability": 0.84454
+    },
+    {
+      "start": 64.93,
+      "end": 65.05,
+      "word": " we",
+      "probability": 0.97571
+    },
+    {
+      "start": 65.05,
+      "end": 65.31,
+      "word": " don't",
+      "probability": 0.96685
+    },
+    {
+      "start": 65.31,
+      "end": 65.57,
+      "word": " know",
+      "probability": 0.96753
+    },
+    {
+      "start": 65.57,
+      "end": 65.75,
+      "word": " how",
+      "probability": 0.99289
+    },
+    {
+      "start": 65.75,
+      "end": 66.15,
+      "word": " fast",
+      "probability": 0.98832
+    },
+    {
+      "start": 66.15,
+      "end": 66.43,
+      "word": " the",
+      "probability": 0.97756
+    },
+    {
+      "start": 66.43,
+      "end": 66.65,
+      "word": " ice",
+      "probability": 0.98888
+    },
+    {
+      "start": 66.65,
+      "end": 66.85,
+      "word": " flows",
+      "probability": 0.87449
+    },
+    {
+      "start": 66.85,
+      "end": 67.05,
+      "word": " to",
+      "probability": 0.78155
+    },
+    {
+      "start": 67.05,
+      "end": 67.13,
+      "word": " the",
+      "probability": 0.99067
+    },
+    {
+      "start": 67.13,
+      "end": 67.45,
+      "word": " surface",
+      "probability": 0.99716
+    },
+    {
+      "start": 67.45,
+      "end": 68.09,
+      "word": " and",
+      "probability": 0.71044
+    },
+    {
+      "start": 68.09,
+      "end": 68.29,
+      "word": " how",
+      "probability": 0.98036
+    },
+    {
+      "start": 68.29,
+      "end": 68.59,
+      "word": " fast",
+      "probability": 0.99628
+    },
+    {
+      "start": 68.59,
+      "end": 68.81,
+      "word": " the",
+      "probability": 0.98725
+    },
+    {
+      "start": 68.81,
+      "end": 69.03,
+      "word": " ice",
+      "probability": 0.99314
+    },
+    {
+      "start": 69.03,
+      "end": 69.37,
+      "word": " thins.",
+      "probability": 0.95638
+    },
+    {
+      "start": 69.95,
+      "end": 70.25,
+      "word": " To",
+      "probability": 0.97947
+    },
+    {
+      "start": 70.25,
+      "end": 70.35,
+      "word": " get",
+      "probability": 0.99497
+    },
+    {
+      "start": 70.35,
+      "end": 70.57,
+      "word": " around",
+      "probability": 0.98217
+    },
+    {
+      "start": 70.57,
+      "end": 70.89,
+      "word": " this,",
+      "probability": 0.97476
+    },
+    {
+      "start": 71.29,
+      "end": 71.49,
+      "word": " I",
+      "probability": 0.99313
+    },
+    {
+      "start": 71.49,
+      "end": 71.75,
+      "word": " modeled",
+      "probability": 0.49283
+    },
+    {
+      "start": 71.75,
+      "end": 72.13,
+      "word": " CO2",
+      "probability": 0.82785
+    },
+    {
+      "start": 72.13,
+      "end": 72.47,
+      "word": " diffusion",
+      "probability": 0.99062
+    },
+    {
+      "start": 72.47,
+      "end": 72.81,
+      "word": " in",
+      "probability": 0.94326
+    },
+    {
+      "start": 72.81,
+      "end": 73.01,
+      "word": " different",
+      "probability": 0.98464
+    },
+    {
+      "start": 73.01,
+      "end": 73.41,
+      "word": " possible",
+      "probability": 0.99236
+    },
+    {
+      "start": 73.41,
+      "end": 73.75,
+      "word": " flow",
+      "probability": 0.92664
+    },
+    {
+      "start": 73.75,
+      "end": 73.97,
+      "word": " scenarios",
+      "probability": 0.40487
+    },
+    {
+      "start": 73.97,
+      "end": 75.01,
+      "word": " and",
+      "probability": 0.96399
+    },
+    {
+      "start": 75.01,
+      "end": 75.29,
+      "word": " thinning",
+      "probability": 0.98999
+    },
+    {
+      "start": 75.29,
+      "end": 75.73,
+      "word": " scenarios.",
+      "probability": 0.99621
+    },
+    {
+      "start": 76.25,
+      "end": 76.55,
+      "word": " As",
+      "probability": 0.98992
+    },
+    {
+      "start": 76.55,
+      "end": 76.63,
+      "word": " a",
+      "probability": 0.99682
+    },
+    {
+      "start": 76.63,
+      "end": 76.93,
+      "word": " result,",
+      "probability": 0.99931
+    },
+    {
+      "start": 77.43,
+      "end": 77.55,
+      "word": " this",
+      "probability": 0.93317
+    },
+    {
+      "start": 77.55,
+      "end": 77.69,
+      "word": " new",
+      "probability": 0.98012
+    },
+    {
+      "start": 77.69,
+      "end": 77.93,
+      "word": " model",
+      "probability": 0.99227
+    },
+    {
+      "start": 77.93,
+      "end": 78.13,
+      "word": " gives",
+      "probability": 0.9926
+    },
+    {
+      "start": 78.13,
+      "end": 78.33,
+      "word": " us",
+      "probability": 0.98153
+    },
+    {
+      "start": 78.33,
+      "end": 78.49,
+      "word": " an",
+      "probability": 0.97575
+    },
+    {
+      "start": 78.49,
+      "end": 78.75,
+      "word": " idea",
+      "probability": 0.9985
+    },
+    {
+      "start": 78.75,
+      "end": 79.03,
+      "word": " of",
+      "probability": 0.94564
+    },
+    {
+      "start": 79.03,
+      "end": 79.19,
+      "word": " how",
+      "probability": 0.99758
+    },
+    {
+      "start": 79.19,
+      "end": 79.45,
+      "word": " much",
+      "probability": 0.99758
+    },
+    {
+      "start": 79.45,
+      "end": 79.57,
+      "word": " we",
+      "probability": 0.99241
+    },
+    {
+      "start": 79.57,
+      "end": 79.65,
+      "word": " should",
+      "probability": 0.97731
+    },
+    {
+      "start": 79.65,
+      "end": 79.93,
+      "word": " expect",
+      "probability": 0.98926
+    },
+    {
+      "start": 79.93,
+      "end": 80.45,
+      "word": " CO2",
+      "probability": 0.99362
+    },
+    {
+      "start": 80.45,
+      "end": 80.65,
+      "word": " to",
+      "probability": 0.99144
+    },
+    {
+      "start": 80.65,
+      "end": 81.01,
+      "word": " change",
+      "probability": 0.99816
+    },
+    {
+      "start": 81.01,
+      "end": 81.59,
+      "word": " in",
+      "probability": 0.91931
+    },
+    {
+      "start": 81.59,
+      "end": 81.77,
+      "word": " different",
+      "probability": 0.94245
+    },
+    {
+      "start": 81.77,
+      "end": 82.01,
+      "word": " possible",
+      "probability": 0.9754
+    },
+    {
+      "start": 82.01,
+      "end": 82.45,
+      "word": " flow",
+      "probability": 0.98216
+    },
+    {
+      "start": 82.45,
+      "end": 82.79,
+      "word": " and",
+      "probability": 0.79499
+    },
+    {
+      "start": 82.79,
+      "end": 83.09,
+      "word": " thinning",
+      "probability": 0.99897
+    },
+    {
+      "start": 83.09,
+      "end": 83.49,
+      "word": " scenarios.",
+      "probability": 0.99197
+    },
+    {
+      "start": 83.49,
+      "end": 83.65,
+      "word": " videos.",
+      "probability": 0.67815
+    },
+    {
+      "start": 84.99,
+      "end": 85.13,
+      "word": " This",
+      "probability": 0.86428
+    },
+    {
+      "start": 85.13,
+      "end": 85.39,
+      "word": " research",
+      "probability": 0.87504
+    },
+    {
+      "start": 85.39,
+      "end": 85.59,
+      "word": " is",
+      "probability": 0.85851
+    },
+    {
+      "start": 85.59,
+      "end": 85.63,
+      "word": " a",
+      "probability": 0.68605
+    },
+    {
+      "start": 85.63,
+      "end": 85.79,
+      "word": " step",
+      "probability": 0.98977
+    },
+    {
+      "start": 85.79,
+      "end": 86.17,
+      "word": " forward",
+      "probability": 0.99401
+    },
+    {
+      "start": 86.17,
+      "end": 86.35,
+      "word": " in",
+      "probability": 0.93163
+    },
+    {
+      "start": 86.35,
+      "end": 86.87,
+      "word": " interpreting",
+      "probability": 0.97117
+    },
+    {
+      "start": 86.87,
+      "end": 87.17,
+      "word": " very",
+      "probability": 0.93894
+    },
+    {
+      "start": 87.17,
+      "end": 87.49,
+      "word": " old",
+      "probability": 0.92593
+    },
+    {
+      "start": 87.49,
+      "end": 87.93,
+      "word": " CO2",
+      "probability": 0.94587
+    },
+    {
+      "start": 87.93,
+      "end": 88.17,
+      "word": " climate",
+      "probability": 0.97473
+    },
+    {
+      "start": 88.17,
+      "end": 88.47,
+      "word": " data.",
+      "probability": 0.9891
+    },
+    {
+      "start": 89.09,
+      "end": 89.23,
+      "word": " By",
+      "probability": 0.98723
+    },
+    {
+      "start": 89.23,
+      "end": 89.51,
+      "word": " knowing",
+      "probability": 0.98715
+    },
+    {
+      "start": 89.51,
+      "end": 89.77,
+      "word": " how",
+      "probability": 0.99378
+    },
+    {
+      "start": 89.77,
+      "end": 89.91,
+      "word": " much",
+      "probability": 0.98072
+    },
+    {
+      "start": 89.91,
+      "end": 90.19,
+      "word": " diffusion",
+      "probability": 0.74692
+    },
+    {
+      "start": 90.19,
+      "end": 90.49,
+      "word": " can",
+      "probability": 0.7592
+    },
+    {
+      "start": 90.49,
+      "end": 90.73,
+      "word": " change",
+      "probability": 0.96397
+    },
+    {
+      "start": 90.73,
+      "end": 91.03,
+      "word": " the",
+      "probability": 0.75688
+    },
+    {
+      "start": 91.03,
+      "end": 91.15,
+      "word": " above",
+      "probability": 0.12166
+    },
+    {
+      "start": 91.15,
+      "end": 91.53,
+      "word": " CO2",
+      "probability": 0.99418
+    },
+    {
+      "start": 91.53,
+      "end": 91.83,
+      "word": " in",
+      "probability": 0.65318
+    },
+    {
+      "start": 91.83,
+      "end": 91.95,
+      "word": " the",
+      "probability": 0.81784
+    },
+    {
+      "start": 91.95,
+      "end": 92.07,
+      "word": " ice",
+      "probability": 0.78529
+    },
+    {
+      "start": 92.07,
+      "end": 92.41,
+      "word": " core,",
+      "probability": 0.94418
+    },
+    {
+      "start": 92.87,
+      "end": 93.05,
+      "word": " we",
+      "probability": 0.96949
+    },
+    {
+      "start": 93.05,
+      "end": 93.17,
+      "word": " can",
+      "probability": 0.97815
+    },
+    {
+      "start": 93.17,
+      "end": 93.37,
+      "word": " have",
+      "probability": 0.98818
+    },
+    {
+      "start": 93.37,
+      "end": 93.67,
+      "word": " better",
+      "probability": 0.92752
+    },
+    {
+      "start": 93.67,
+      "end": 94.15,
+      "word": " confidence",
+      "probability": 0.99798
+    },
+    {
+      "start": 94.15,
+      "end": 94.47,
+      "word": " in",
+      "probability": 0.96519
+    },
+    {
+      "start": 94.47,
+      "end": 94.65,
+      "word": " what",
+      "probability": 0.95547
+    },
+    {
+      "start": 94.65,
+      "end": 94.77,
+      "word": " our",
+      "probability": 0.98704
+    },
+    {
+      "start": 94.77,
+      "end": 94.97,
+      "word": " past",
+      "probability": 0.96373
+    },
+    {
+      "start": 94.97,
+      "end": 95.19,
+      "word": " climate",
+      "probability": 0.92819
+    },
+    {
+      "start": 95.19,
+      "end": 95.43,
+      "word": " was",
+      "probability": 0.98664
+    },
+    {
+      "start": 95.43,
+      "end": 95.69,
+      "word": " like,",
+      "probability": 0.99471
+    },
+    {
+      "start": 96.25,
+      "end": 96.35,
+      "word": " and",
+      "probability": 0.99002
+    },
+    {
+      "start": 96.35,
+      "end": 96.63,
+      "word": " even",
+      "probability": 0.9845
+    },
+    {
+      "start": 96.63,
+      "end": 96.87,
+      "word": " better",
+      "probability": 0.98837
+    },
+    {
+      "start": 96.87,
+      "end": 97.37,
+      "word": " confidence",
+      "probability": 0.98848
+    },
+    {
+      "start": 97.37,
+      "end": 97.91,
+      "word": " in",
+      "probability": 0.56188
+    },
+    {
+      "start": 97.91,
+      "end": 98.05,
+      "word": " what",
+      "probability": 0.96496
+    },
+    {
+      "start": 98.05,
+      "end": 98.13,
+      "word": " our",
+      "probability": 0.99113
+    },
+    {
+      "start": 98.13,
+      "end": 98.31,
+      "word": " future",
+      "probability": 0.99714
+    },
+    {
+      "start": 98.31,
+      "end": 98.57,
+      "word": " climate",
+      "probability": 0.99634
+    },
+    {
+      "start": 98.57,
+      "end": 98.89,
+      "word": " might",
+      "probability": 0.98645
+    },
+    {
+      "start": 98.89,
+      "end": 99.11,
+      "word": " be",
+      "probability": 0.99326
+    },
+    {
+      "start": 99.11,
+      "end": 99.37,
+      "word": " like.",
+      "probability": 0.9951
+    },
+    {
+      "start": 100.11,
+      "end": 100.41,
+      "word": " Signing",
+      "probability": 0.89768
+    },
+    {
+      "start": 100.41,
+      "end": 100.59,
+      "word": " off,",
+      "probability": 0.66926
+    },
+    {
+      "start": 100.81,
+      "end": 100.99,
+      "word": " chinom",
+      "probability": 0.26053
+    },
+    {
+      "start": 100.99,
+      "end": 101.17,
+      "word": " so,",
+      "probability": 0.29287
+    },
+    {
+      "start": 101.63,
+      "end": 101.67,
+      "word": " the",
+      "probability": 0.8855
+    },
+    {
+      "start": 101.67,
+      "end": 101.81,
+      "word": " physics",
+      "probability": 0.63722
+    },
+    {
+      "start": 101.81,
+      "end": 102.07,
+      "word": " major",
+      "probability": 0.3239
+    },
+    {
+      "start": 102.07,
+      "end": 102.43,
+      "word": " then",
+      "probability": 0.26383
+    },
+    {
+      "start": 102.43,
+      "end": 102.61,
+      "word": " called",
+      "probability": 0.66761
+    },
+    {
+      "start": 102.61,
+      "end": 102.75,
+      "word": " it",
+      "probability": 0.60026
+    },
+    {
+      "start": 102.75,
+      "end": 102.97,
+      "word": " natural",
+      "probability": 0.6822
+    },
+    {
+      "start": 102.97,
+      "end": 103.21,
+      "word": " sciences.",
+      "probability": 0.98061
+    },
+    {
+      "start": 104.49,
+      "end": 104.61,
+      "word": " Thanks",
+      "probability": 0.98444
+    },
+    {
+      "start": 104.61,
+      "end": 104.75,
+      "word": " for",
+      "probability": 0.99747
+    },
+    {
+      "start": 104.75,
+      "end": 105.09,
+      "word": " watching!",
+      "probability": 0.99857
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.59,
+      "end": 7.01,
+      "text": " The Earth is warming. We have great confidence at CO2 emissions or if responsible for a man-made climate change."
+    },
+    {
+      "start": 7.55,
+      "end": 10.07,
+      "text": " But there's still a level of climate change that we don't know."
+    },
+    {
+      "start": 10.71,
+      "end": 17.05,
+      "text": " Scientists can estimate how hot the Earth was in the past by measuring the amount of CO2 trapped in very old ice cores."
+    },
+    {
+      "start": 17.71,
+      "end": 25.23,
+      "text": " But there's still a big problem. Over time, the amount of CO2 in a given region in an ice core can change due to a process called diffusion."
+    },
+    {
+      "start": 26.03,
+      "end": 29.73,
+      "text": " This means that the amount of CO2 we measure today in the million-year-old ice core."
+    },
+    {
+      "start": 29.73,
+      "end": 34.65,
+      "text": " not literally correspond to the NOPCO2 in the atmosphere a million years ago."
+    },
+    {
+      "start": 35.59,
+      "end": 40.05,
+      "text": " For my project, I created a diffusion model that can tell us how much diffusion it alters"
+    },
+    {
+      "start": 40.05,
+      "end": 44.17,
+      "text": " the NOPCO2 in an ice core over the span of 1.5 million years."
+    },
+    {
+      "start": 44.91,
+      "end": 49.41,
+      "text": " The diffusion model is a piece of code that uses some fancy math to calculate the NOPCO2"
+    },
+    {
+      "start": 49.41,
+      "end": 51.93,
+      "text": " presence in an ice core at each time step."
+    },
+    {
+      "start": 52.67,
+      "end": 57.67,
+      "text": " There are two factors that can alter how much use it diffuses, how fast the ice flows to"
+    },
+    {
+      "start": 57.67,
+      "end": 62.33,
+      "text": " surface from underground and how fast the ice thins. There's another problem though."
+    },
+    {
+      "start": 62.87,
+      "end": 67.13,
+      "text": " In the region of Antarctica that I study, we don't know how fast the ice flows to the"
+    },
+    {
+      "start": 67.13,
+      "end": 73.01,
+      "text": " surface and how fast the ice thins. To get around this, I modeled CO2 diffusion in different"
+    },
+    {
+      "start": 73.01,
+      "end": 78.75,
+      "text": " possible flow scenarios and thinning scenarios. As a result, this new model gives us an idea"
+    },
+    {
+      "start": 78.75,
+      "end": 83.49,
+      "text": " of how much we should expect CO2 to change in different possible flow and thinning scenarios."
+    },
+    {
+      "start": 83.49,
+      "end": 83.65,
+      "text": " videos."
+    },
+    {
+      "start": 84.99,
+      "end": 88.47,
+      "text": " This research is a step forward in interpreting very old CO2 climate data."
+    },
+    {
+      "start": 89.09,
+      "end": 93.67,
+      "text": " By knowing how much diffusion can change the above CO2 in the ice core, we can have better"
+    },
+    {
+      "start": 93.67,
+      "end": 98.31,
+      "text": " confidence in what our past climate was like, and even better confidence in what our future"
+    },
+    {
+      "start": 98.31,
+      "end": 99.37,
+      "text": " climate might be like."
+    },
+    {
+      "start": 100.11,
+      "end": 103.21,
+      "text": " Signing off, chinom so, the physics major then called it natural sciences."
+    },
+    {
+      "start": 104.49,
+      "end": 105.09,
+      "text": " Thanks for watching!"
+    }
+  ],
+  "created_at": "2026-12-07T13:25:31.350983+08:00"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "V18",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Imagine struggling to lift a glass, tie your shoes, or even just reach something on the shelf.",
+      "occurrence": 0,
+      "reason": "要求听众想象日常运动受限。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "tie your shoes",
+      "occurrence": 0,
+      "reason": "your使听众代入体验。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "For most of us, these are thoughtless, everyday movements.",
+      "occurrence": 0,
+      "reason": "us将听众纳入日常动作群体。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "诉诸共享知识",
+      "quote": "For most of us, these are thoughtless, everyday movements.",
+      "occurrence": 0,
+      "reason": "将这些动作的轻松日常性呈现为共同经验。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "lift a glass, tie your shoes, or even just reach something on the shelf.",
+      "occurrence": 0,
+      "reason": "以拿杯、系鞋和伸手取物说明肩袖损伤影响的日常动作。",
+      "uncertain": false
+    }
+  ],
+  "notes": "朋友经历直接支撑研究动机，不当旁语；二次手术费用为新增后果信息，未硬标重述；片尾截断。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "补标日常动作实例，而非将想象场景自动类比。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "V18：与B对照本篇全文后，保留指令、观众指称、诉诸共享知识、举例；相关原句与当前听众或被解释内容的关系可辨。",
+    "changes": []
+  }
+}

@@ -1,0 +1,58 @@
+WEBVTT
+
+00:00:09.680 --> 00:00:13.120
+My laces may look knotted, but 
+they can still be easily undone.
+
+00:00:13.120 --> 00:00:17.360
+But, if I fuse the ends to form a closed 
+loop, now it can’t be untied without cutting.
+
+00:00:17.360 --> 00:00:21.200
+This is a mathematical knot — a tangled 
+loop that lives in 3-dimensional space.
+
+00:00:21.200 --> 00:00:26.160
+These are just the simplest of knots living in 
+the infinitely tangled universe of knot theory.
+
+00:00:26.160 --> 00:00:30.240
+To understand knots more deeply, 
+mathematicians use tools called invariants,
+
+00:00:30.240 --> 00:00:33.680
+which are properties that stay the 
+same no matter how the knot looks.
+
+00:00:33.680 --> 00:00:37.920
+Invariants can be in various forms such 
+as a number, equations and pictures.
+
+00:00:37.920 --> 00:00:42.640
+One of the most powerful invariants comes 
+in a package called knot Floer homology.
+
+00:00:42.640 --> 00:00:47.840
+Knot floer homology is a machine — it takes as 
+input a Heegaard diagram —a special picture of
+
+00:00:47.840 --> 00:00:52.800
+the knot — and produces the infinity 
+knot Floer complex, or CFK infinity.
+
+00:00:52.800 --> 00:00:56.320
+This is the invariant — a 
+multilayered, algebraic structure.
+
+00:00:56.320 --> 00:01:01.760
+I simplify CFK in my research using a method 
+called persistence — a kind of scanner that
+
+00:01:01.760 --> 00:01:05.440
+extracts only essential patterns.
+ 
+The goal is to use this method to
+
+00:01:05.440 --> 00:01:09.840
+find a formal classification of this 
+powerful invariant, CFK infinity.

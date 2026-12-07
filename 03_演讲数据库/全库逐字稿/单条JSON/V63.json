@@ -1,0 +1,129 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=dqIEE-g_-Uc",
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.35,
+      "end": 6.6,
+      "text": "- Let's face it, sometimes men just don't"
+    },
+    {
+      "start": 6.6,
+      "end": 8.27,
+      "text": "understand women and that's okay."
+    },
+    {
+      "start": 8.27,
+      "end": 10.67,
+      "text": "We don't expect you to\nall the time but it would"
+    },
+    {
+      "start": 10.67,
+      "end": 13.46,
+      "text": "be nice if a male who is\ndeveloping an iPhone app"
+    },
+    {
+      "start": 13.46,
+      "end": 15.8,
+      "text": "for us, understood us better."
+    },
+    {
+      "start": 15.8,
+      "end": 19.07,
+      "text": "Ten million female iPhone\nusers have repeatedly"
+    },
+    {
+      "start": 19.07,
+      "end": 20.95,
+      "text": "shown interest in the app market"
+    },
+    {
+      "start": 20.95,
+      "end": 22.403,
+      "text": "but there are two problems here."
+    },
+    {
+      "start": 22.403,
+      "end": 25.32,
+      "text": "One, not a lot of apps exist for women"
+    },
+    {
+      "start": 25.32,
+      "end": 27.94,
+      "text": "and two the apps that do\nexist, kind of fall short"
+    },
+    {
+      "start": 27.94,
+      "end": 29.68,
+      "text": "of the mark and that's mainly because"
+    },
+    {
+      "start": 29.68,
+      "end": 31.67,
+      "text": "men are developing them."
+    },
+    {
+      "start": 31.67,
+      "end": 34.237,
+      "text": "So our team, we believe\nthat we can connect with"
+    },
+    {
+      "start": 34.237,
+      "end": 38.83,
+      "text": "this dissatisfied and\nunder targeted market"
+    },
+    {
+      "start": 38.83,
+      "end": 43.44,
+      "text": "to bring very tailored apps,\nspecifically for women."
+    },
+    {
+      "start": 43.44,
+      "end": 46.5,
+      "text": "We're seeking a 100,000\ndollar investment in exchange"
+    },
+    {
+      "start": 46.5,
+      "end": 50.28,
+      "text": "for a 25 percent stake in\nequity and a 10X return."
+    },
+    {
+      "start": 50.28,
+      "end": 52.85,
+      "text": "We'll roll out one app\nquarterly, starting from six"
+    },
+    {
+      "start": 52.85,
+      "end": 55.1,
+      "text": "months from the initial investment."
+    },
+    {
+      "start": 55.1,
+      "end": 58.89,
+      "text": "We expect break even to\noccur by the end of year one."
+    },
+    {
+      "start": 58.89,
+      "end": 62.43,
+      "text": "We're MissApp, we're\ndesigning for women and it's"
+    },
+    {
+      "start": 62.43,
+      "end": 64.833,
+      "text": "because well, women like technology too."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=dqIEE-g_-Uc",
+  "caption_type": "人工字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:56.508024+08:00",
+  "source_page": "https://www.youtube.com/watch?v=dqIEE-g_-Uc",
+  "video_metadata": {
+    "title": "2010 Elevator Pitch Winner - Katie Sunday",
+    "author": "University of Dayton",
+    "lengthSeconds": "65",
+    "videoId": "dqIEE-g_-Uc"
+  }
+}

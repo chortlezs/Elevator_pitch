@@ -1,0 +1,1720 @@
+{
+  "video_id": "V04",
+  "audio_sha256": "f988c37d7a18f1d27a4583e10826fbdbb4761734f4ecb211b9ab369998bb6ec6",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 3.34,
+      "end": 3.84,
+      "word": " Hey,",
+      "probability": 0.69066
+    },
+    {
+      "start": 4.26,
+      "end": 4.58,
+      "word": " I'm",
+      "probability": 0.98626
+    },
+    {
+      "start": 4.58,
+      "end": 4.7,
+      "word": " Ricky,",
+      "probability": 0.72726
+    },
+    {
+      "start": 5.04,
+      "end": 5.56,
+      "word": " founder",
+      "probability": 0.82439
+    },
+    {
+      "start": 5.56,
+      "end": 5.98,
+      "word": " and",
+      "probability": 0.94634
+    },
+    {
+      "start": 5.98,
+      "end": 6.38,
+      "word": " CEO",
+      "probability": 0.99559
+    },
+    {
+      "start": 6.38,
+      "end": 6.8,
+      "word": " of",
+      "probability": 0.99079
+    },
+    {
+      "start": 6.8,
+      "end": 7.14,
+      "word": " Headshot",
+      "probability": 0.87389
+    },
+    {
+      "start": 7.14,
+      "end": 7.32,
+      "word": " X.",
+      "probability": 0.64312
+    },
+    {
+      "start": 7.78,
+      "end": 8.08,
+      "word": " Now,",
+      "probability": 0.96322
+    },
+    {
+      "start": 8.4,
+      "end": 8.6,
+      "word": " with",
+      "probability": 0.98346
+    },
+    {
+      "start": 8.6,
+      "end": 8.88,
+      "word": " six",
+      "probability": 0.72198
+    },
+    {
+      "start": 8.88,
+      "end": 9.08,
+      "word": " years",
+      "probability": 0.98958
+    },
+    {
+      "start": 9.08,
+      "end": 9.3,
+      "word": " of",
+      "probability": 0.99775
+    },
+    {
+      "start": 9.3,
+      "end": 9.5,
+      "word": " boxing",
+      "probability": 0.97426
+    },
+    {
+      "start": 9.5,
+      "end": 10.08,
+      "word": " experience,",
+      "probability": 0.99104
+    },
+    {
+      "start": 10.46,
+      "end": 10.54,
+      "word": " I",
+      "probability": 0.99124
+    },
+    {
+      "start": 10.54,
+      "end": 10.76,
+      "word": " know",
+      "probability": 0.99844
+    },
+    {
+      "start": 10.76,
+      "end": 10.96,
+      "word": " there",
+      "probability": 0.98175
+    },
+    {
+      "start": 10.96,
+      "end": 11.1,
+      "word": " is",
+      "probability": 0.96061
+    },
+    {
+      "start": 11.1,
+      "end": 11.22,
+      "word": " a",
+      "probability": 0.99148
+    },
+    {
+      "start": 11.22,
+      "end": 11.46,
+      "word": " growing",
+      "probability": 0.9991
+    },
+    {
+      "start": 11.46,
+      "end": 12.08,
+      "word": " awareness",
+      "probability": 0.99941
+    },
+    {
+      "start": 12.08,
+      "end": 12.3,
+      "word": " of",
+      "probability": 0.99656
+    },
+    {
+      "start": 12.3,
+      "end": 12.46,
+      "word": " brain",
+      "probability": 0.97867
+    },
+    {
+      "start": 12.46,
+      "end": 12.92,
+      "word": " safety",
+      "probability": 0.98941
+    },
+    {
+      "start": 12.92,
+      "end": 13.26,
+      "word": " in",
+      "probability": 0.9065
+    },
+    {
+      "start": 13.26,
+      "end": 13.54,
+      "word": " combat",
+      "probability": 0.32592
+    },
+    {
+      "start": 13.54,
+      "end": 14.02,
+      "word": " sports.",
+      "probability": 0.98863
+    },
+    {
+      "start": 14.38,
+      "end": 14.66,
+      "word": " However,",
+      "probability": 0.99675
+    },
+    {
+      "start": 14.94,
+      "end": 15.36,
+      "word": " there",
+      "probability": 0.99701
+    },
+    {
+      "start": 15.36,
+      "end": 15.54,
+      "word": " is",
+      "probability": 0.96205
+    },
+    {
+      "start": 15.54,
+      "end": 15.78,
+      "word": " currently",
+      "probability": 0.92895
+    },
+    {
+      "start": 15.78,
+      "end": 16.36,
+      "word": " no",
+      "probability": 0.99693
+    },
+    {
+      "start": 16.36,
+      "end": 16.8,
+      "word": " effective",
+      "probability": 0.97458
+    },
+    {
+      "start": 16.8,
+      "end": 17.2,
+      "word": " way",
+      "probability": 0.9988
+    },
+    {
+      "start": 17.2,
+      "end": 17.38,
+      "word": " to",
+      "probability": 0.9989
+    },
+    {
+      "start": 17.38,
+      "end": 17.66,
+      "word": " detect",
+      "probability": 0.99941
+    },
+    {
+      "start": 17.66,
+      "end": 18.02,
+      "word": " potential",
+      "probability": 0.96597
+    },
+    {
+      "start": 18.02,
+      "end": 18.46,
+      "word": " brain",
+      "probability": 0.99887
+    },
+    {
+      "start": 18.46,
+      "end": 18.84,
+      "word": " injuries",
+      "probability": 0.98936
+    },
+    {
+      "start": 18.84,
+      "end": 19.22,
+      "word": " in",
+      "probability": 0.99141
+    },
+    {
+      "start": 19.22,
+      "end": 19.38,
+      "word": " these",
+      "probability": 0.96547
+    },
+    {
+      "start": 19.38,
+      "end": 19.7,
+      "word": " sports.",
+      "probability": 0.99505
+    },
+    {
+      "start": 20.4,
+      "end": 20.72,
+      "word": " That's",
+      "probability": 0.99421
+    },
+    {
+      "start": 20.72,
+      "end": 20.86,
+      "word": " why",
+      "probability": 0.99886
+    },
+    {
+      "start": 20.86,
+      "end": 21.06,
+      "word": " we",
+      "probability": 0.99833
+    },
+    {
+      "start": 21.06,
+      "end": 21.28,
+      "word": " built",
+      "probability": 0.93742
+    },
+    {
+      "start": 21.28,
+      "end": 21.7,
+      "word": " Headshot",
+      "probability": 0.96025
+    },
+    {
+      "start": 21.7,
+      "end": 21.94,
+      "word": " X,",
+      "probability": 0.99002
+    },
+    {
+      "start": 22.5,
+      "end": 22.76,
+      "word": " and",
+      "probability": 0.99648
+    },
+    {
+      "start": 22.76,
+      "end": 23.02,
+      "word": " here",
+      "probability": 0.99596
+    },
+    {
+      "start": 23.02,
+      "end": 23.42,
+      "word": " is",
+      "probability": 0.96368
+    },
+    {
+      "start": 23.42,
+      "end": 23.58,
+      "word": " what",
+      "probability": 0.96385
+    },
+    {
+      "start": 23.58,
+      "end": 23.68,
+      "word": " it",
+      "probability": 0.99642
+    },
+    {
+      "start": 23.68,
+      "end": 23.86,
+      "word": " does.",
+      "probability": 0.91197
+    },
+    {
+      "start": 25.1,
+      "end": 25.66,
+      "word": " Hi,",
+      "probability": 0.64791
+    },
+    {
+      "start": 25.94,
+      "end": 26.22,
+      "word": " I'm",
+      "probability": 0.99485
+    },
+    {
+      "start": 26.22,
+      "end": 26.48,
+      "word": " Andrew,",
+      "probability": 0.94049
+    },
+    {
+      "start": 26.84,
+      "end": 27.52,
+      "word": " and",
+      "probability": 0.96888
+    },
+    {
+      "start": 27.52,
+      "end": 28.26,
+      "word": " I'm",
+      "probability": 0.99458
+    },
+    {
+      "start": 28.26,
+      "end": 28.34,
+      "word": " a",
+      "probability": 0.98813
+    },
+    {
+      "start": 28.34,
+      "end": 28.52,
+      "word": " developer",
+      "probability": 0.91898
+    },
+    {
+      "start": 28.52,
+      "end": 28.9,
+      "word": " for",
+      "probability": 0.9937
+    },
+    {
+      "start": 28.9,
+      "end": 29.18,
+      "word": " Headshot",
+      "probability": 0.99196
+    },
+    {
+      "start": 29.18,
+      "end": 29.42,
+      "word": " X.",
+      "probability": 0.97197
+    },
+    {
+      "start": 29.86,
+      "end": 30.02,
+      "word": " We",
+      "probability": 0.99114
+    },
+    {
+      "start": 30.02,
+      "end": 30.14,
+      "word": " built",
+      "probability": 0.96151
+    },
+    {
+      "start": 30.14,
+      "end": 30.3,
+      "word": " a",
+      "probability": 0.96613
+    },
+    {
+      "start": 30.3,
+      "end": 30.54,
+      "word": " smart",
+      "probability": 0.86495
+    },
+    {
+      "start": 30.54,
+      "end": 31.0,
+      "word": " headgear",
+      "probability": 0.89761
+    },
+    {
+      "start": 31.0,
+      "end": 31.26,
+      "word": " device",
+      "probability": 0.99933
+    },
+    {
+      "start": 31.26,
+      "end": 31.8,
+      "word": " that",
+      "probability": 0.22069
+    },
+    {
+      "start": 31.8,
+      "end": 31.92,
+      "word": " use",
+      "probability": 0.57473
+    },
+    {
+      "start": 31.92,
+      "end": 32.38,
+      "word": " impact",
+      "probability": 0.65975
+    },
+    {
+      "start": 32.38,
+      "end": 32.72,
+      "word": " sensing",
+      "probability": 0.97444
+    },
+    {
+      "start": 32.72,
+      "end": 33.16,
+      "word": " technology",
+      "probability": 0.98418
+    },
+    {
+      "start": 33.16,
+      "end": 33.58,
+      "word": " to",
+      "probability": 0.98533
+    },
+    {
+      "start": 33.58,
+      "end": 33.9,
+      "word": " track",
+      "probability": 0.99623
+    },
+    {
+      "start": 33.9,
+      "end": 34.22,
+      "word": " and",
+      "probability": 0.99122
+    },
+    {
+      "start": 34.22,
+      "end": 34.64,
+      "word": " measure",
+      "probability": 0.99559
+    },
+    {
+      "start": 34.64,
+      "end": 34.9,
+      "word": " the",
+      "probability": 0.99087
+    },
+    {
+      "start": 34.9,
+      "end": 35.06,
+      "word": " G",
+      "probability": 0.55102
+    },
+    {
+      "start": 35.06,
+      "end": 35.36,
+      "word": "-forces",
+      "probability": 0.9067
+    },
+    {
+      "start": 35.36,
+      "end": 35.72,
+      "word": " of",
+      "probability": 0.98806
+    },
+    {
+      "start": 35.72,
+      "end": 35.84,
+      "word": " the",
+      "probability": 0.78745
+    },
+    {
+      "start": 35.84,
+      "end": 36.2,
+      "word": " impacts",
+      "probability": 0.68274
+    },
+    {
+      "start": 36.2,
+      "end": 36.64,
+      "word": " the",
+      "probability": 0.71294
+    },
+    {
+      "start": 36.64,
+      "end": 37.16,
+      "word": " Boxer",
+      "probability": 0.78598
+    },
+    {
+      "start": 37.16,
+      "end": 37.42,
+      "word": " receives",
+      "probability": 0.99543
+    },
+    {
+      "start": 37.42,
+      "end": 37.7,
+      "word": " to",
+      "probability": 0.60091
+    },
+    {
+      "start": 37.7,
+      "end": 37.86,
+      "word": " their",
+      "probability": 0.98552
+    },
+    {
+      "start": 37.86,
+      "end": 38.04,
+      "word": " head.",
+      "probability": 0.98951
+    },
+    {
+      "start": 38.9,
+      "end": 38.94,
+      "word": " We",
+      "probability": 0.98209
+    },
+    {
+      "start": 38.94,
+      "end": 39.1,
+      "word": " then",
+      "probability": 0.98819
+    },
+    {
+      "start": 39.1,
+      "end": 39.36,
+      "word": " send",
+      "probability": 0.98443
+    },
+    {
+      "start": 39.36,
+      "end": 39.62,
+      "word": " this",
+      "probability": 0.99135
+    },
+    {
+      "start": 39.62,
+      "end": 39.82,
+      "word": " data",
+      "probability": 0.99721
+    },
+    {
+      "start": 39.82,
+      "end": 40.18,
+      "word": " to",
+      "probability": 0.99104
+    },
+    {
+      "start": 40.18,
+      "end": 40.3,
+      "word": " our",
+      "probability": 0.97874
+    },
+    {
+      "start": 40.3,
+      "end": 40.64,
+      "word": " companion",
+      "probability": 0.99667
+    },
+    {
+      "start": 40.64,
+      "end": 41.04,
+      "word": " app",
+      "probability": 0.88902
+    },
+    {
+      "start": 41.04,
+      "end": 41.66,
+      "word": " where",
+      "probability": 0.46618
+    },
+    {
+      "start": 41.66,
+      "end": 41.72,
+      "word": " a",
+      "probability": 0.75138
+    },
+    {
+      "start": 41.72,
+      "end": 42.18,
+      "word": " Boxer,",
+      "probability": 0.96537
+    },
+    {
+      "start": 42.3,
+      "end": 42.64,
+      "word": " parent,",
+      "probability": 0.97099
+    },
+    {
+      "start": 43.04,
+      "end": 43.12,
+      "word": " or",
+      "probability": 0.99761
+    },
+    {
+      "start": 43.12,
+      "end": 43.22,
+      "word": " a",
+      "probability": 0.98673
+    },
+    {
+      "start": 43.22,
+      "end": 43.46,
+      "word": " coach",
+      "probability": 0.96666
+    },
+    {
+      "start": 43.46,
+      "end": 43.66,
+      "word": " can",
+      "probability": 0.97614
+    },
+    {
+      "start": 43.66,
+      "end": 43.98,
+      "word": " analyze",
+      "probability": 0.98823
+    },
+    {
+      "start": 43.98,
+      "end": 44.28,
+      "word": " the",
+      "probability": 0.93772
+    },
+    {
+      "start": 44.28,
+      "end": 44.58,
+      "word": " information",
+      "probability": 0.9978
+    },
+    {
+      "start": 44.58,
+      "end": 45.06,
+      "word": " and",
+      "probability": 0.98643
+    },
+    {
+      "start": 45.06,
+      "end": 45.28,
+      "word": " determine",
+      "probability": 0.99328
+    },
+    {
+      "start": 45.28,
+      "end": 45.64,
+      "word": " the",
+      "probability": 0.99616
+    },
+    {
+      "start": 45.64,
+      "end": 45.96,
+      "word": " risk",
+      "probability": 0.9856
+    },
+    {
+      "start": 45.96,
+      "end": 46.36,
+      "word": " of",
+      "probability": 0.82336
+    },
+    {
+      "start": 46.36,
+      "end": 46.62,
+      "word": " brain",
+      "probability": 0.99024
+    },
+    {
+      "start": 46.62,
+      "end": 46.9,
+      "word": " injury.",
+      "probability": 0.99891
+    },
+    {
+      "start": 47.72,
+      "end": 47.78,
+      "word": " Now",
+      "probability": 0.97353
+    },
+    {
+      "start": 47.78,
+      "end": 48.0,
+      "word": " why",
+      "probability": 0.45788
+    },
+    {
+      "start": 48.0,
+      "end": 48.14,
+      "word": " is",
+      "probability": 0.98842
+    },
+    {
+      "start": 48.14,
+      "end": 48.26,
+      "word": " this",
+      "probability": 0.99716
+    },
+    {
+      "start": 48.26,
+      "end": 48.56,
+      "word": " important?",
+      "probability": 0.99625
+    },
+    {
+      "start": 49.02,
+      "end": 49.14,
+      "word": " Let's",
+      "probability": 0.98085
+    },
+    {
+      "start": 49.14,
+      "end": 49.28,
+      "word": " find",
+      "probability": 0.99818
+    },
+    {
+      "start": 49.28,
+      "end": 49.46,
+      "word": " out.",
+      "probability": 0.99932
+    },
+    {
+      "start": 51.78,
+      "end": 52.28,
+      "word": " Now,",
+      "probability": 0.89911
+    },
+    {
+      "start": 52.72,
+      "end": 52.96,
+      "word": " our",
+      "probability": 0.99678
+    },
+    {
+      "start": 52.96,
+      "end": 53.24,
+      "word": " solution",
+      "probability": 0.99672
+    },
+    {
+      "start": 53.24,
+      "end": 53.68,
+      "word": " is",
+      "probability": 0.99816
+    },
+    {
+      "start": 53.68,
+      "end": 54.02,
+      "word": " important",
+      "probability": 0.99692
+    },
+    {
+      "start": 54.02,
+      "end": 54.62,
+      "word": " because",
+      "probability": 0.94608
+    },
+    {
+      "start": 54.62,
+      "end": 54.78,
+      "word": " a",
+      "probability": 0.64423
+    },
+    {
+      "start": 54.78,
+      "end": 55.08,
+      "word": " short",
+      "probability": 0.98609
+    },
+    {
+      "start": 55.08,
+      "end": 55.44,
+      "word": " rest",
+      "probability": 0.44224
+    },
+    {
+      "start": 55.44,
+      "end": 56.12,
+      "word": " can",
+      "probability": 0.99427
+    },
+    {
+      "start": 56.12,
+      "end": 56.26,
+      "word": " be",
+      "probability": 0.99936
+    },
+    {
+      "start": 56.26,
+      "end": 56.38,
+      "word": " the",
+      "probability": 0.9972
+    },
+    {
+      "start": 56.38,
+      "end": 56.7,
+      "word": " difference",
+      "probability": 0.98922
+    },
+    {
+      "start": 56.7,
+      "end": 57.02,
+      "word": " between",
+      "probability": 0.99565
+    },
+    {
+      "start": 57.02,
+      "end": 57.24,
+      "word": " a",
+      "probability": 0.99587
+    },
+    {
+      "start": 57.24,
+      "end": 57.54,
+      "word": " small",
+      "probability": 0.97904
+    },
+    {
+      "start": 57.54,
+      "end": 57.82,
+      "word": " setback",
+      "probability": 0.98769
+    },
+    {
+      "start": 57.82,
+      "end": 58.5,
+      "word": " and",
+      "probability": 0.99085
+    },
+    {
+      "start": 58.5,
+      "end": 58.62,
+      "word": " a",
+      "probability": 0.93852
+    },
+    {
+      "start": 58.62,
+      "end": 59.0,
+      "word": " lifelong",
+      "probability": 0.97485
+    },
+    {
+      "start": 59.0,
+      "end": 59.66,
+      "word": " condition.",
+      "probability": 0.99646
+    },
+    {
+      "start": 60.34,
+      "end": 60.48,
+      "word": " At",
+      "probability": 0.9942
+    },
+    {
+      "start": 60.48,
+      "end": 60.9,
+      "word": " Headshot",
+      "probability": 0.60696
+    },
+    {
+      "start": 60.9,
+      "end": 61.12,
+      "word": " X,",
+      "probability": 0.33244
+    },
+    {
+      "start": 61.44,
+      "end": 61.72,
+      "word": " we",
+      "probability": 0.99594
+    },
+    {
+      "start": 61.72,
+      "end": 62.02,
+      "word": " believe",
+      "probability": 0.99905
+    },
+    {
+      "start": 62.02,
+      "end": 62.24,
+      "word": " you",
+      "probability": 0.97993
+    },
+    {
+      "start": 62.24,
+      "end": 62.58,
+      "word": " shouldn't",
+      "probability": 0.77785
+    },
+    {
+      "start": 62.58,
+      "end": 62.74,
+      "word": " have",
+      "probability": 0.97311
+    },
+    {
+      "start": 62.74,
+      "end": 62.9,
+      "word": " to",
+      "probability": 0.9797
+    },
+    {
+      "start": 62.9,
+      "end": 63.08,
+      "word": " put",
+      "probability": 0.95934
+    },
+    {
+      "start": 63.08,
+      "end": 63.24,
+      "word": " your",
+      "probability": 0.95979
+    },
+    {
+      "start": 63.24,
+      "end": 63.56,
+      "word": " future",
+      "probability": 0.98965
+    },
+    {
+      "start": 63.56,
+      "end": 63.96,
+      "word": " at",
+      "probability": 0.97124
+    },
+    {
+      "start": 63.96,
+      "end": 64.34,
+      "word": " risk",
+      "probability": 0.94734
+    },
+    {
+      "start": 64.34,
+      "end": 64.9,
+      "word": " to",
+      "probability": 0.90447
+    },
+    {
+      "start": 64.9,
+      "end": 65.14,
+      "word": " follow",
+      "probability": 0.98365
+    },
+    {
+      "start": 65.14,
+      "end": 65.42,
+      "word": " your",
+      "probability": 0.97563
+    },
+    {
+      "start": 65.42,
+      "end": 65.78,
+      "word": " dreams.",
+      "probability": 0.92734
+    },
+    {
+      "start": 66.24,
+      "end": 66.66,
+      "word": " you",
+      "probability": 0.45108
+    },
+    {
+      "start": 66.66,
+      "end": 66.76,
+      "word": " may",
+      "probability": 0.97332
+    },
+    {
+      "start": 66.76,
+      "end": 66.92,
+      "word": " be",
+      "probability": 0.98388
+    },
+    {
+      "start": 66.92,
+      "end": 67.24,
+      "word": " asking,",
+      "probability": 0.99353
+    },
+    {
+      "start": 67.58,
+      "end": 67.94,
+      "word": " whose",
+      "probability": 0.6982
+    },
+    {
+      "start": 67.94,
+      "end": 68.22,
+      "word": " future",
+      "probability": 0.9828
+    },
+    {
+      "start": 68.22,
+      "end": 68.54,
+      "word": " is",
+      "probability": 0.96093
+    },
+    {
+      "start": 68.54,
+      "end": 68.66,
+      "word": " at",
+      "probability": 0.98593
+    },
+    {
+      "start": 68.66,
+      "end": 69.06,
+      "word": " risk?",
+      "probability": 0.99681
+    },
+    {
+      "start": 71.15,
+      "end": 71.47,
+      "word": " Well,",
+      "probability": 0.95211
+    },
+    {
+      "start": 71.89,
+      "end": 73.43,
+      "word": " headshot",
+      "probability": 0.66891
+    },
+    {
+      "start": 73.43,
+      "end": 73.75,
+      "word": " ex",
+      "probability": 0.10317
+    },
+    {
+      "start": 73.75,
+      "end": 74.33,
+      "word": "-benefits",
+      "probability": 0.81257
+    },
+    {
+      "start": 74.33,
+      "end": 74.47,
+      "word": " not",
+      "probability": 0.94616
+    },
+    {
+      "start": 74.47,
+      "end": 74.75,
+      "word": " just",
+      "probability": 0.98785
+    },
+    {
+      "start": 74.75,
+      "end": 75.21,
+      "word": " athletes,",
+      "probability": 0.98645
+    },
+    {
+      "start": 75.65,
+      "end": 75.71,
+      "word": " but",
+      "probability": 0.99499
+    },
+    {
+      "start": 75.71,
+      "end": 75.91,
+      "word": " also",
+      "probability": 0.95668
+    },
+    {
+      "start": 75.91,
+      "end": 76.41,
+      "word": " coaches,",
+      "probability": 0.98752
+    },
+    {
+      "start": 76.71,
+      "end": 76.89,
+      "word": " teams,",
+      "probability": 0.97708
+    },
+    {
+      "start": 77.17,
+      "end": 77.19,
+      "word": " and",
+      "probability": 0.9905
+    },
+    {
+      "start": 77.19,
+      "end": 77.61,
+      "word": " families.",
+      "probability": 0.97481
+    },
+    {
+      "start": 78.65,
+      "end": 78.73,
+      "word": " Our",
+      "probability": 0.98582
+    },
+    {
+      "start": 78.73,
+      "end": 78.99,
+      "word": " goal",
+      "probability": 0.99864
+    },
+    {
+      "start": 78.99,
+      "end": 79.31,
+      "word": " is",
+      "probability": 0.99645
+    },
+    {
+      "start": 79.31,
+      "end": 79.47,
+      "word": " to",
+      "probability": 0.99608
+    },
+    {
+      "start": 79.47,
+      "end": 79.71,
+      "word": " make",
+      "probability": 0.99123
+    },
+    {
+      "start": 79.71,
+      "end": 80.13,
+      "word": " combat",
+      "probability": 0.9619
+    },
+    {
+      "start": 80.13,
+      "end": 80.55,
+      "word": " sports",
+      "probability": 0.91485
+    },
+    {
+      "start": 80.55,
+      "end": 81.15,
+      "word": " safer",
+      "probability": 0.99806
+    },
+    {
+      "start": 81.15,
+      "end": 81.57,
+      "word": " without",
+      "probability": 0.89572
+    },
+    {
+      "start": 81.57,
+      "end": 81.95,
+      "word": " taking",
+      "probability": 0.99411
+    },
+    {
+      "start": 81.95,
+      "end": 82.27,
+      "word": " away",
+      "probability": 0.99323
+    },
+    {
+      "start": 82.27,
+      "end": 82.49,
+      "word": " the",
+      "probability": 0.99305
+    },
+    {
+      "start": 82.49,
+      "end": 82.89,
+      "word": " intensity",
+      "probability": 0.99668
+    },
+    {
+      "start": 82.89,
+      "end": 83.23,
+      "word": " of",
+      "probability": 0.99555
+    },
+    {
+      "start": 83.23,
+      "end": 83.37,
+      "word": " the",
+      "probability": 0.99141
+    },
+    {
+      "start": 83.37,
+      "end": 83.61,
+      "word": " fight.",
+      "probability": 0.99436
+    },
+    {
+      "start": 84.61,
+      "end": 84.81,
+      "word": " We",
+      "probability": 0.4856
+    },
+    {
+      "start": 84.81,
+      "end": 85.15,
+      "word": " know",
+      "probability": 0.97826
+    },
+    {
+      "start": 85.15,
+      "end": 85.43,
+      "word": " what's",
+      "probability": 0.68686
+    },
+    {
+      "start": 85.43,
+      "end": 85.77,
+      "word": " working",
+      "probability": 0.99456
+    },
+    {
+      "start": 85.77,
+      "end": 86.43,
+      "word": " because",
+      "probability": 0.5497
+    },
+    {
+      "start": 86.43,
+      "end": 86.91,
+      "word": " we've",
+      "probability": 0.94937
+    },
+    {
+      "start": 86.91,
+      "end": 87.09,
+      "word": " already",
+      "probability": 0.98898
+    },
+    {
+      "start": 87.09,
+      "end": 87.35,
+      "word": " built",
+      "probability": 0.97539
+    },
+    {
+      "start": 87.35,
+      "end": 87.57,
+      "word": " up",
+      "probability": 0.97771
+    },
+    {
+      "start": 87.57,
+      "end": 87.63,
+      "word": " a",
+      "probability": 0.93807
+    },
+    {
+      "start": 87.63,
+      "end": 88.09,
+      "word": " waitlist",
+      "probability": 0.62424
+    },
+    {
+      "start": 88.09,
+      "end": 88.27,
+      "word": " of",
+      "probability": 0.91845
+    },
+    {
+      "start": 88.27,
+      "end": 88.57,
+      "word": " over",
+      "probability": 0.99255
+    },
+    {
+      "start": 88.57,
+      "end": 88.97,
+      "word": " 30",
+      "probability": 0.8804
+    },
+    {
+      "start": 88.97,
+      "end": 89.51,
+      "word": " boxes",
+      "probability": 0.74493
+    },
+    {
+      "start": 89.51,
+      "end": 90.11,
+      "word": " eager",
+      "probability": 0.9586
+    },
+    {
+      "start": 90.11,
+      "end": 90.33,
+      "word": " to",
+      "probability": 0.99577
+    },
+    {
+      "start": 90.33,
+      "end": 90.59,
+      "word": " try",
+      "probability": 0.99384
+    },
+    {
+      "start": 90.59,
+      "end": 90.79,
+      "word": " our",
+      "probability": 0.97778
+    },
+    {
+      "start": 90.79,
+      "end": 91.15,
+      "word": " prototype.",
+      "probability": 0.83839
+    },
+    {
+      "start": 91.15,
+      "end": 92.43,
+      "word": " real",
+      "probability": 0.5138
+    },
+    {
+      "start": 92.43,
+      "end": 92.73,
+      "word": " athletes",
+      "probability": 0.97598
+    },
+    {
+      "start": 92.73,
+      "end": 93.15,
+      "word": " are",
+      "probability": 0.98159
+    },
+    {
+      "start": 93.15,
+      "end": 93.47,
+      "word": " asking",
+      "probability": 0.98985
+    },
+    {
+      "start": 93.47,
+      "end": 93.69,
+      "word": " for",
+      "probability": 0.98501
+    },
+    {
+      "start": 93.69,
+      "end": 93.81,
+      "word": " the",
+      "probability": 0.76762
+    },
+    {
+      "start": 93.81,
+      "end": 94.25,
+      "word": " solution",
+      "probability": 0.9901
+    },
+    {
+      "start": 94.25,
+      "end": 94.59,
+      "word": " right",
+      "probability": 0.96423
+    },
+    {
+      "start": 94.59,
+      "end": 95.01,
+      "word": " now.",
+      "probability": 0.99631
+    },
+    {
+      "start": 96.47,
+      "end": 96.71,
+      "word": " We're",
+      "probability": 0.82416
+    },
+    {
+      "start": 96.71,
+      "end": 96.91,
+      "word": " combining",
+      "probability": 0.98708
+    },
+    {
+      "start": 96.91,
+      "end": 97.93,
+      "word": " innovation,",
+      "probability": 0.86323
+    },
+    {
+      "start": 98.33,
+      "end": 98.39,
+      "word": " rural",
+      "probability": 0.22292
+    },
+    {
+      "start": 98.39,
+      "end": 98.85,
+      "word": " testing,",
+      "probability": 0.86901
+    },
+    {
+      "start": 99.69,
+      "end": 99.71,
+      "word": " and",
+      "probability": 0.99221
+    },
+    {
+      "start": 99.71,
+      "end": 100.21,
+      "word": " athlete",
+      "probability": 0.97348
+    },
+    {
+      "start": 100.21,
+      "end": 100.75,
+      "word": " feedback",
+      "probability": 0.99422
+    },
+    {
+      "start": 100.75,
+      "end": 101.13,
+      "word": " to",
+      "probability": 0.9783
+    },
+    {
+      "start": 101.13,
+      "end": 101.33,
+      "word": " make",
+      "probability": 0.99547
+    },
+    {
+      "start": 101.33,
+      "end": 101.55,
+      "word": " this",
+      "probability": 0.98606
+    },
+    {
+      "start": 101.55,
+      "end": 101.95,
+      "word": " product",
+      "probability": 0.97103
+    },
+    {
+      "start": 102.17,
+      "end": 102.57,
+      "word": " the",
+      "probability": 0.92026
+    },
+    {
+      "start": 102.57,
+      "end": 102.79,
+      "word": " new",
+      "probability": 0.97316
+    },
+    {
+      "start": 102.79,
+      "end": 103.25,
+      "word": " standard",
+      "probability": 0.94749
+    },
+    {
+      "start": 103.25,
+      "end": 103.71,
+      "word": " in",
+      "probability": 0.94495
+    },
+    {
+      "start": 103.71,
+      "end": 103.95,
+      "word": " safety",
+      "probability": 0.83251
+    },
+    {
+      "start": 103.95,
+      "end": 104.39,
+      "word": " gear.",
+      "probability": 0.99811
+    },
+    {
+      "start": 105.35,
+      "end": 106.15,
+      "word": " This",
+      "probability": 0.97363
+    },
+    {
+      "start": 106.15,
+      "end": 106.31,
+      "word": " is",
+      "probability": 0.99215
+    },
+    {
+      "start": 106.31,
+      "end": 106.83,
+      "word": " Headshot",
+      "probability": 0.77589
+    },
+    {
+      "start": 106.83,
+      "end": 107.11,
+      "word": " X,",
+      "probability": 0.42183
+    },
+    {
+      "start": 107.69,
+      "end": 107.95,
+      "word": " protecting",
+      "probability": 0.97963
+    },
+    {
+      "start": 107.95,
+      "end": 108.53,
+      "word": " athletes",
+      "probability": 0.9939
+    },
+    {
+      "start": 108.53,
+      "end": 109.19,
+      "word": " one",
+      "probability": 0.62333
+    },
+    {
+      "start": 109.19,
+      "end": 109.55,
+      "word": " round",
+      "probability": 0.99351
+    },
+    {
+      "start": 109.55,
+      "end": 109.79,
+      "word": " at",
+      "probability": 0.99132
+    },
+    {
+      "start": 109.79,
+      "end": 109.89,
+      "word": " a",
+      "probability": 0.99559
+    },
+    {
+      "start": 109.89,
+      "end": 110.21,
+      "word": " time.",
+      "probability": 0.99922
+    }
+  ],
+  "segments": [
+    {
+      "start": 3.34,
+      "end": 7.32,
+      "text": " Hey, I'm Ricky, founder and CEO of Headshot X."
+    },
+    {
+      "start": 7.78,
+      "end": 10.08,
+      "text": " Now, with six years of boxing experience,"
+    },
+    {
+      "start": 10.46,
+      "end": 12.08,
+      "text": " I know there is a growing awareness"
+    },
+    {
+      "start": 12.08,
+      "end": 14.02,
+      "text": " of brain safety in combat sports."
+    },
+    {
+      "start": 14.38,
+      "end": 17.2,
+      "text": " However, there is currently no effective way"
+    },
+    {
+      "start": 17.2,
+      "end": 19.7,
+      "text": " to detect potential brain injuries in these sports."
+    },
+    {
+      "start": 20.4,
+      "end": 21.94,
+      "text": " That's why we built Headshot X,"
+    },
+    {
+      "start": 22.5,
+      "end": 23.86,
+      "text": " and here is what it does."
+    },
+    {
+      "start": 25.1,
+      "end": 29.42,
+      "text": " Hi, I'm Andrew, and I'm a developer for Headshot X."
+    },
+    {
+      "start": 29.86,
+      "end": 31.26,
+      "text": " We built a smart headgear device"
+    },
+    {
+      "start": 31.26,
+      "end": 35.84,
+      "text": " that use impact sensing technology to track and measure the G-forces of the"
+    },
+    {
+      "start": 35.84,
+      "end": 40.64,
+      "text": " impacts the Boxer receives to their head. We then send this data to our companion"
+    },
+    {
+      "start": 40.64,
+      "end": 45.28,
+      "text": " app where a Boxer, a parent, or a coach can analyze the information and determine"
+    },
+    {
+      "start": 45.28,
+      "end": 52.96,
+      "text": " the risk of brain injury. Now why is this important? Let's find out. Now, our"
+    },
+    {
+      "start": 52.96,
+      "end": 57.24,
+      "text": " solution is important because a short rest can be the difference between a"
+    },
+    {
+      "start": 57.24,
+      "end": 62.24,
+      "text": " small setback and a lifelong condition. At Headshot X, we believe you"
+    },
+    {
+      "start": 62.24,
+      "end": 65.78,
+      "text": " you shouldn't have to put your future at risk to follow your dreams."
+    },
+    {
+      "start": 66.24,
+      "end": 69.06,
+      "text": " Now you may be asking, whose future is at risk?"
+    },
+    {
+      "start": 71.15,
+      "end": 77.61,
+      "text": " Well, headshot ex-benefits not just athletes, but also coaches, teams, and families."
+    },
+    {
+      "start": 78.65,
+      "end": 83.61,
+      "text": " Our goal is to make combat sports safer without taking away the intensity of the fight."
+    },
+    {
+      "start": 84.61,
+      "end": 90.11,
+      "text": " We know what's working because we've already built up a waitlist of over 30 boxes eager"
+    },
+    {
+      "start": 90.11,
+      "end": 91.15,
+      "text": " to try our prototype."
+    },
+    {
+      "start": 91.15,
+      "end": 95.01,
+      "text": " real athletes are asking for the solution right now."
+    },
+    {
+      "start": 96.47,
+      "end": 101.95,
+      "text": " We're combining innovation, rural testing, and athlete feedback to make this product"
+    },
+    {
+      "start": 102.17,
+      "end": 104.39,
+      "text": " the new standard in safety gear."
+    },
+    {
+      "start": 105.35,
+      "end": 110.21,
+      "text": " This is Headshot X, protecting athletes one round at a time."
+    }
+  ],
+  "created_at": "2026-12-07T13:28:12.643147+08:00"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "V12",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "It's a cold night and you're at your son's football game.",
+      "occurrence": 0,
+      "reason": "you/your让听众代入球场家长。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you realize these bleachers are so cold",
+      "occurrence": 0,
+      "reason": "you维持听众寒冷场景。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "your mobile device.",
+      "occurrence": 0,
+      "reason": "your将充电功能联系听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Don't let frost bite your buns.",
+      "occurrence": 0,
+      "reason": "以幽默劝告激励购买。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "your buns.",
+      "occurrence": 0,
+      "reason": "your直接指听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Get the Hot Seat.",
+      "occurrence": 0,
+      "reason": "要求购买。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "It's a cold night and you're at your son's football game. After the first quarter you realize these bleachers are so cold, my butt is numb.",
+      "occurrence": 0,
+      "reason": "以熟悉观赛情境展开产品要解决的问题；其为开场而非既有单位阐释，保留边界。",
+      "uncertain": true
+    }
+  ],
+  "notes": "冷球场情境为问题开场而非阐释前文的类比，不自动标类比；产品构造说明不强作术语定义。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "增补类比：以熟悉观赛情境展开产品要解决的问题；其为开场而非既有单位阐释，保留边界。"
+    ],
+    "review_note": "重读全文；开头寒夜场景解释需求，按延展情境类比可作候选；融资需要明确但受众实际专业未核。"
+  },
+  "cross_review": {
+    "note": "重读全文；开头寒夜场景解释需求，按延展情境类比可作候选；融资需要明确但受众实际专业未核。 交叉查看A本稿全部意见后，本稿未发现需要采纳的额外标签或范围修改。 当前保留指令、类比、观众指称；1处仍待确认。",
+    "changes": []
+  }
+}

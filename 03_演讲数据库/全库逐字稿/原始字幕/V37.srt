@@ -1,0 +1,149 @@
+1
+00:00:00,000 --> 00:00:02,480
+Hi, my name is Saif Al Meqbel,
+
+2
+00:00:02,480 --> 00:00:04,635
+and I'm presenting FairShare to you today.
+
+3
+00:00:04,635 --> 00:00:06,110
+What if I told you
+
+4
+00:00:06,110 --> 00:00:07,590
+that universities
+are graduating
+
+5
+00:00:07,590 --> 00:00:09,350
+students with
+degrees but without
+
+6
+00:00:09,350 --> 00:00:10,310
+a clear understanding of
+
+7
+00:00:10,310 --> 00:00:11,870
+their real world skills?
+
+8
+00:00:11,870 --> 00:00:14,270
+In most universities,
+group work
+
+9
+00:00:14,270 --> 00:00:16,950
+accounts for about 40%
+of a student's grade.
+
+10
+00:00:16,950 --> 00:00:18,670
+But when one person
+does all the work
+
+11
+00:00:18,670 --> 00:00:20,270
+and everyone gets
+the same grade,
+
+12
+00:00:20,270 --> 00:00:21,550
+that's both a grading
+
+13
+00:00:21,550 --> 00:00:23,310
+issue and a
+fairness issue.
+
+14
+00:00:23,310 --> 00:00:25,310
+FairShare fixes that.
+
+15
+00:00:25,310 --> 00:00:27,390
+My platform uses
+AI to track
+
+16
+00:00:27,390 --> 00:00:28,630
+individual contributions
+
+17
+00:00:28,630 --> 00:00:29,950
+in real time and gives
+
+18
+00:00:29,950 --> 00:00:32,870
+lecturers an exportable
+analytics PDF report
+
+19
+00:00:32,870 --> 00:00:34,390
+they can use to grade each
+
+20
+00:00:34,390 --> 00:00:36,310
+student on what
+they actually did.
+
+21
+00:00:36,310 --> 00:00:38,030
+It gives students
+actionable
+
+22
+00:00:38,030 --> 00:00:39,110
+feedback on what they've
+
+23
+00:00:39,110 --> 00:00:40,270
+done so it can
+prepare them
+
+24
+00:00:40,270 --> 00:00:42,195
+for life after university.
+
+25
+00:00:42,195 --> 00:00:45,040
+The website is running
+and functional at
+
+26
+00:00:45,040 --> 00:00:48,480
+https://fairsharework.space
+
+27
+00:00:48,480 --> 00:00:51,200
+and I'm raising £25,000
+
+28
+00:00:51,200 --> 00:00:52,440
+to secure our
+
+29
+00:00:52,440 --> 00:00:54,320
+first pilot with
+the university.
+
+30
+00:00:54,320 --> 00:00:56,600
+I lived this problem.
+Now I'm working
+
+31
+00:00:56,600 --> 00:00:58,200
+towards helping the
+future generation
+
+32
+00:00:58,200 --> 00:00:59,520
+to never experience
+it again.
+
+33
+00:00:59,520 --> 00:01:01,000
+Thank you.
+

@@ -1,0 +1,175 @@
+WEBVTT
+
+00:00:04.080 --> 00:00:06.960
+You might think that disposing this
+
+00:00:05.359 --> 00:00:08.559
+coffee cup might be an easy thing to do.
+
+00:00:06.960 --> 00:00:10.719
+Just dump it into recycling once you're
+
+00:00:08.559 --> 00:00:12.240
+done, but that's not true. The cup goes
+
+00:00:10.719 --> 00:00:14.240
+to compost while the lid goes to
+
+00:00:12.240 --> 00:00:15.920
+landfill. This is a commonly used item
+
+00:00:14.240 --> 00:00:17.600
+and yet not too many people know how to
+
+00:00:15.920 --> 00:00:20.080
+dispose it correctly. So, you can
+
+00:00:17.600 --> 00:00:22.000
+imagine when 292 million tons of waste
+
+00:00:20.080 --> 00:00:24.240
+is generated in this country every year,
+
+00:00:22.000 --> 00:00:26.320
+why only 30% of it is disposed of
+
+00:00:24.240 --> 00:00:27.840
+correctly? At Certify, this is the
+
+00:00:26.320 --> 00:00:29.439
+problem that we want to solve. So,
+
+00:00:27.840 --> 00:00:31.199
+Cortify introduces a smart device that
+
+00:00:29.439 --> 00:00:33.280
+clips onto any trash can and uses the
+
+00:00:31.199 --> 00:00:34.880
+YOLO V8 object detection algorithm for
+
+00:00:33.280 --> 00:00:37.120
+real-time waste sorting. This reduces
+
+00:00:34.880 --> 00:00:38.960
+contamination and lowers disposal costs,
+
+00:00:37.120 --> 00:00:41.200
+which simplifies recycling. It is
+
+00:00:38.960 --> 00:00:42.960
+equipped with an ESP32 camera for image
+
+00:00:41.200 --> 00:00:44.879
+processing and a rechargeable module.
+
+00:00:42.960 --> 00:00:46.480
+Plus, it's affordable and adaptable for
+
+00:00:44.879 --> 00:00:48.559
+extensive use in various locations such
+
+00:00:46.480 --> 00:00:50.879
+as universities, businesses, and
+
+00:00:48.559 --> 00:00:52.879
+schools. Right. So when schools and
+
+00:00:50.879 --> 00:00:54.160
+universities use our dynamic attachable,
+
+00:00:52.879 --> 00:00:57.039
+they get the benefit of providing
+
+00:00:54.160 --> 00:00:58.559
+students with applicable waste disposal
+
+00:00:57.039 --> 00:01:00.559
+education. This helps reduce
+
+00:00:58.559 --> 00:01:02.480
+contamination and also prevents the
+
+00:01:00.559 --> 00:01:04.479
+fines that they have to pay when waste
+
+00:01:02.480 --> 00:01:05.840
+disposing correctly. This greatly helps
+
+00:01:04.479 --> 00:01:07.119
+waste management companies and local
+
+00:01:05.840 --> 00:01:08.920
+governments that spend millions of
+
+00:01:07.119 --> 00:01:11.119
+dollars every year just dealing with the
+
+00:01:08.920 --> 00:01:13.040
+contamination. After talking to several
+
+00:01:11.119 --> 00:01:15.360
+stakeholders such as the ex director of
+
+00:01:13.040 --> 00:01:17.360
+YOLO waste management facility and other
+
+00:01:15.360 --> 00:01:19.439
+waste management facilities, we have
+
+00:01:17.360 --> 00:01:21.200
+identified four beneficiaries. Our first
+
+00:01:19.439 --> 00:01:23.280
+beneficiary is made waste management
+
+00:01:21.200 --> 00:01:25.200
+facilities. Our second beneficiary is
+
+00:01:23.280 --> 00:01:27.119
+local and state governments. Our third
+
+00:01:25.200 --> 00:01:28.799
+beneficiary is schools and universities
+
+00:01:27.119 --> 00:01:30.240
+where the system will be implemented.
+
+00:01:28.799 --> 00:01:32.960
+And our fourth beneficiary is
+
+00:01:30.240 --> 00:01:35.520
+commercialized spaces such as malls. Our
+
+00:01:32.960 --> 00:01:38.600
+product retails at $39.99 with an annual
+
+00:01:35.520 --> 00:01:40.640
+lifetime value for a customer at
+
+00:01:38.600 --> 00:01:42.880
+$9,700. And we have a monthly
+
+00:01:40.640 --> 00:01:45.920
+subscription plan of $30 a month to
+
+00:01:42.880 --> 00:01:47.439
+manage these cameras and systems online.
+
+00:01:45.920 --> 00:01:49.200
+So let's give a demonstration of how
+
+00:01:47.439 --> 00:01:51.200
+this product works. When I approach a
+
+00:01:49.200 --> 00:01:53.119
+trash can, the camera will detect that
+
+00:01:51.200 --> 00:01:54.799
+this is a coffee cup with the lid. It
+
+00:01:53.119 --> 00:01:59.079
+will tell me to throw the lid in
+
+00:01:54.799 --> 00:01:59.079
+composting and the cup in recycling.

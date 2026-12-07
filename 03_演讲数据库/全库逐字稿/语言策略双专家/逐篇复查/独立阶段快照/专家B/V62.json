@@ -1,0 +1,56 @@
+{
+  "id": "V62",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "no major travel provider addresses the social aspect of travel: not Orbitz, not Expedia, not Travelocity.",
+      "occurrence": 0,
+      "reason": "列举大旅行平台说明社交缺口。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "It's like a match.com for friends.",
+      "occurrence": 0,
+      "reason": "用熟悉配对网站解释旅友匹配。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Register online for free, tell us about yourself, your ideal travel partners, and where you wanna go.",
+      "occurrence": 0,
+      "reason": "注册流程以祈使呈现，可引导听众想象使用，也可能只演示操作，不等同明确当前行动要求。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "yourself, your ideal travel partners, and where you wanna go.",
+      "occurrence": 0,
+      "reason": "your/you直接面向观众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Make Friends, Go Places!",
+      "occurrence": 0,
+      "reason": "品牌口号为祈使形式，但实际听众指令功能较弱，保留待核。",
+      "uncertain": true
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "修订指令：注册流程以祈使呈现，可引导听众想象使用，也可能只演示操作，不等同明确当前行动要求。",
+      "修订指令：品牌口号为祈使形式，但实际听众指令功能较弱，保留待核。"
+    ],
+    "review_note": "重读全文；match.com类比与旅行公司例证明确，注册语句为产品使用引导而未必现场请求，标指令不确定；口号祈使也有边界。"
+  }
+}

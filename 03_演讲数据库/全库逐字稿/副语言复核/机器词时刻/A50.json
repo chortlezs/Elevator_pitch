@@ -1,0 +1,975 @@
+{
+  "video_id": "A50",
+  "audio_sha256": "8332c55177944bbd32f3ed65c47be84c900ae30a7bda8ec7cd1ce04bc0be749d",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 7.66,
+      "end": 7.86,
+      "word": " We",
+      "probability": 0.53515
+    },
+    {
+      "start": 7.86,
+      "end": 8.12,
+      "word": " chose",
+      "probability": 0.98323
+    },
+    {
+      "start": 8.12,
+      "end": 8.44,
+      "word": " bats",
+      "probability": 0.95847
+    },
+    {
+      "start": 8.44,
+      "end": 9.0,
+      "word": " because",
+      "probability": 0.91817
+    },
+    {
+      "start": 9.0,
+      "end": 9.3,
+      "word": " bats",
+      "probability": 0.98771
+    },
+    {
+      "start": 9.3,
+      "end": 9.54,
+      "word": " are",
+      "probability": 0.99344
+    },
+    {
+      "start": 9.54,
+      "end": 9.68,
+      "word": " just",
+      "probability": 0.96562
+    },
+    {
+      "start": 9.68,
+      "end": 9.88,
+      "word": " super",
+      "probability": 0.99521
+    },
+    {
+      "start": 9.88,
+      "end": 10.38,
+      "word": " interesting.",
+      "probability": 0.99138
+    },
+    {
+      "start": 10.9,
+      "end": 11.1,
+      "word": " all",
+      "probability": 0.99906
+    },
+    {
+      "start": 11.1,
+      "end": 11.34,
+      "word": " around",
+      "probability": 0.99843
+    },
+    {
+      "start": 11.34,
+      "end": 12.02,
+      "word": " southern",
+      "probability": 0.61454
+    },
+    {
+      "start": 12.02,
+      "end": 12.24,
+      "word": " Utah",
+      "probability": 0.98102
+    },
+    {
+      "start": 12.24,
+      "end": 13.18,
+      "word": " and",
+      "probability": 0.40739
+    },
+    {
+      "start": 13.18,
+      "end": 13.3,
+      "word": " they're",
+      "probability": 0.80453
+    },
+    {
+      "start": 13.3,
+      "end": 13.42,
+      "word": " just",
+      "probability": 0.99541
+    },
+    {
+      "start": 13.42,
+      "end": 13.6,
+      "word": " really",
+      "probability": 0.99486
+    },
+    {
+      "start": 13.6,
+      "end": 13.86,
+      "word": " cool",
+      "probability": 0.99891
+    },
+    {
+      "start": 13.86,
+      "end": 14.04,
+      "word": " little",
+      "probability": 0.99003
+    },
+    {
+      "start": 14.04,
+      "end": 14.3,
+      "word": " creatures.",
+      "probability": 0.96439
+    },
+    {
+      "start": 15.0,
+      "end": 15.14,
+      "word": " So",
+      "probability": 0.88771
+    },
+    {
+      "start": 15.14,
+      "end": 15.26,
+      "word": " what",
+      "probability": 0.93846
+    },
+    {
+      "start": 15.26,
+      "end": 15.42,
+      "word": " we're",
+      "probability": 0.99659
+    },
+    {
+      "start": 15.42,
+      "end": 15.76,
+      "word": " studying",
+      "probability": 0.99923
+    },
+    {
+      "start": 15.76,
+      "end": 16.12,
+      "word": " is",
+      "probability": 0.99126
+    },
+    {
+      "start": 16.12,
+      "end": 16.32,
+      "word": " the",
+      "probability": 0.99915
+    },
+    {
+      "start": 16.32,
+      "end": 16.94,
+      "word": " prevalence",
+      "probability": 0.99638
+    },
+    {
+      "start": 16.94,
+      "end": 17.34,
+      "word": " of",
+      "probability": 0.99831
+    },
+    {
+      "start": 17.34,
+      "end": 17.54,
+      "word": " different",
+      "probability": 0.97312
+    },
+    {
+      "start": 17.54,
+      "end": 17.8,
+      "word": " species",
+      "probability": 0.99583
+    },
+    {
+      "start": 17.8,
+      "end": 18.62,
+      "word": " down",
+      "probability": 0.5581
+    },
+    {
+      "start": 18.62,
+      "end": 18.82,
+      "word": " here",
+      "probability": 0.99691
+    },
+    {
+      "start": 18.82,
+      "end": 18.9,
+      "word": " in",
+      "probability": 0.9901
+    },
+    {
+      "start": 18.9,
+      "end": 19.04,
+      "word": " southern",
+      "probability": 0.97017
+    },
+    {
+      "start": 19.04,
+      "end": 19.36,
+      "word": " Utah.",
+      "probability": 0.99527
+    },
+    {
+      "start": 20.8,
+      "end": 21.28,
+      "word": " Methodology",
+      "probability": 0.94079
+    },
+    {
+      "start": 21.28,
+      "end": 21.72,
+      "word": " for",
+      "probability": 0.87725
+    },
+    {
+      "start": 21.72,
+      "end": 21.94,
+      "word": " our",
+      "probability": 0.9971
+    },
+    {
+      "start": 21.94,
+      "end": 22.28,
+      "word": " study",
+      "probability": 0.99878
+    },
+    {
+      "start": 22.28,
+      "end": 22.88,
+      "word": " is",
+      "probability": 0.96094
+    },
+    {
+      "start": 22.88,
+      "end": 23.4,
+      "word": " we",
+      "probability": 0.76214
+    },
+    {
+      "start": 23.4,
+      "end": 23.52,
+      "word": " set",
+      "probability": 0.98859
+    },
+    {
+      "start": 23.52,
+      "end": 23.62,
+      "word": " out",
+      "probability": 0.98128
+    },
+    {
+      "start": 23.62,
+      "end": 23.76,
+      "word": " nine",
+      "probability": 0.89645
+    },
+    {
+      "start": 23.76,
+      "end": 24.16,
+      "word": " sites",
+      "probability": 0.95495
+    },
+    {
+      "start": 24.16,
+      "end": 24.52,
+      "word": " before",
+      "probability": 0.98315
+    },
+    {
+      "start": 24.52,
+      "end": 24.74,
+      "word": " we",
+      "probability": 0.99537
+    },
+    {
+      "start": 24.74,
+      "end": 24.94,
+      "word": " started",
+      "probability": 0.91084
+    },
+    {
+      "start": 24.94,
+      "end": 25.26,
+      "word": " taking",
+      "probability": 0.99433
+    },
+    {
+      "start": 25.26,
+      "end": 25.52,
+      "word": " data.",
+      "probability": 0.99355
+    },
+    {
+      "start": 26.18,
+      "end": 26.52,
+      "word": " six",
+      "probability": 0.96664
+    },
+    {
+      "start": 26.52,
+      "end": 26.68,
+      "word": " of",
+      "probability": 0.99795
+    },
+    {
+      "start": 26.68,
+      "end": 26.76,
+      "word": " those",
+      "probability": 0.99399
+    },
+    {
+      "start": 26.76,
+      "end": 27.0,
+      "word": " sites",
+      "probability": 0.99482
+    },
+    {
+      "start": 27.0,
+      "end": 27.34,
+      "word": " are",
+      "probability": 0.99708
+    },
+    {
+      "start": 27.34,
+      "end": 27.6,
+      "word": " urban",
+      "probability": 0.98607
+    },
+    {
+      "start": 27.6,
+      "end": 27.78,
+      "word": " areas.",
+      "probability": 0.99644
+    },
+    {
+      "start": 28.36,
+      "end": 28.46,
+      "word": " Three",
+      "probability": 0.98907
+    },
+    {
+      "start": 28.46,
+      "end": 28.56,
+      "word": " of",
+      "probability": 0.99729
+    },
+    {
+      "start": 28.56,
+      "end": 28.68,
+      "word": " them",
+      "probability": 0.99908
+    },
+    {
+      "start": 28.68,
+      "end": 28.94,
+      "word": " are",
+      "probability": 0.99692
+    },
+    {
+      "start": 28.94,
+      "end": 29.18,
+      "word": " in",
+      "probability": 0.97433
+    },
+    {
+      "start": 29.18,
+      "end": 29.32,
+      "word": " rural",
+      "probability": 0.58589
+    },
+    {
+      "start": 29.32,
+      "end": 29.72,
+      "word": " areas.",
+      "probability": 0.9994
+    },
+    {
+      "start": 30.58,
+      "end": 30.62,
+      "word": " I",
+      "probability": 0.60785
+    },
+    {
+      "start": 30.62,
+      "end": 30.72,
+      "word": " guess",
+      "probability": 0.45298
+    },
+    {
+      "start": 30.72,
+      "end": 30.9,
+      "word": " what",
+      "probability": 0.98294
+    },
+    {
+      "start": 30.9,
+      "end": 31.0,
+      "word": " we",
+      "probability": 0.99844
+    },
+    {
+      "start": 31.0,
+      "end": 31.16,
+      "word": " do",
+      "probability": 0.9993
+    },
+    {
+      "start": 31.16,
+      "end": 31.42,
+      "word": " is",
+      "probability": 0.98998
+    },
+    {
+      "start": 31.42,
+      "end": 31.54,
+      "word": " we",
+      "probability": 0.96786
+    },
+    {
+      "start": 31.54,
+      "end": 31.72,
+      "word": " show",
+      "probability": 0.99755
+    },
+    {
+      "start": 31.72,
+      "end": 31.9,
+      "word": " up",
+      "probability": 0.99851
+    },
+    {
+      "start": 31.9,
+      "end": 32.16,
+      "word": " 30",
+      "probability": 0.82315
+    },
+    {
+      "start": 32.16,
+      "end": 32.36,
+      "word": " minutes",
+      "probability": 0.99473
+    },
+    {
+      "start": 32.36,
+      "end": 32.64,
+      "word": " after",
+      "probability": 0.99616
+    },
+    {
+      "start": 32.64,
+      "end": 32.82,
+      "word": " sunset",
+      "probability": 0.99629
+    },
+    {
+      "start": 32.82,
+      "end": 33.66,
+      "word": " and",
+      "probability": 0.84477
+    },
+    {
+      "start": 33.66,
+      "end": 33.76,
+      "word": " we",
+      "probability": 0.98952
+    },
+    {
+      "start": 33.76,
+      "end": 33.88,
+      "word": " record",
+      "probability": 0.99425
+    },
+    {
+      "start": 33.88,
+      "end": 34.16,
+      "word": " for",
+      "probability": 0.99398
+    },
+    {
+      "start": 34.16,
+      "end": 34.38,
+      "word": " 30",
+      "probability": 0.94038
+    },
+    {
+      "start": 34.38,
+      "end": 34.74,
+      "word": " minutes.",
+      "probability": 0.99935
+    },
+    {
+      "start": 34.74,
+      "end": 35.5,
+      "word": " And",
+      "probability": 0.39091
+    },
+    {
+      "start": 35.5,
+      "end": 36.42,
+      "word": " as",
+      "probability": 0.88447
+    },
+    {
+      "start": 36.42,
+      "end": 36.54,
+      "word": " you",
+      "probability": 0.99721
+    },
+    {
+      "start": 36.54,
+      "end": 36.6,
+      "word": " can",
+      "probability": 0.99731
+    },
+    {
+      "start": 36.6,
+      "end": 36.72,
+      "word": " see",
+      "probability": 0.99585
+    },
+    {
+      "start": 36.72,
+      "end": 36.92,
+      "word": " here,",
+      "probability": 0.96564
+    },
+    {
+      "start": 36.92,
+      "end": 37.04,
+      "word": " we",
+      "probability": 0.99411
+    },
+    {
+      "start": 37.04,
+      "end": 37.2,
+      "word": " take",
+      "probability": 0.98996
+    },
+    {
+      "start": 37.2,
+      "end": 37.46,
+      "word": " the",
+      "probability": 0.98921
+    },
+    {
+      "start": 37.46,
+      "end": 38.54,
+      "word": " echometer",
+      "probability": 0.67211
+    },
+    {
+      "start": 38.54,
+      "end": 38.86,
+      "word": " and",
+      "probability": 0.76896
+    },
+    {
+      "start": 38.86,
+      "end": 38.88,
+      "word": " we",
+      "probability": 0.94061
+    },
+    {
+      "start": 38.88,
+      "end": 39.0,
+      "word": " put",
+      "probability": 0.91894
+    },
+    {
+      "start": 39.0,
+      "end": 39.1,
+      "word": " it",
+      "probability": 0.96151
+    },
+    {
+      "start": 39.1,
+      "end": 39.18,
+      "word": " on",
+      "probability": 0.98472
+    },
+    {
+      "start": 39.18,
+      "end": 39.44,
+      "word": " either",
+      "probability": 0.95798
+    },
+    {
+      "start": 39.44,
+      "end": 39.6,
+      "word": " a",
+      "probability": 0.8323
+    },
+    {
+      "start": 39.6,
+      "end": 39.94,
+      "word": " laptop",
+      "probability": 0.99759
+    },
+    {
+      "start": 39.94,
+      "end": 40.24,
+      "word": " or",
+      "probability": 0.92428
+    },
+    {
+      "start": 40.24,
+      "end": 41.04,
+      "word": " a",
+      "probability": 0.52369
+    },
+    {
+      "start": 41.04,
+      "end": 41.7,
+      "word": " iPad",
+      "probability": 0.58889
+    },
+    {
+      "start": 41.7,
+      "end": 42.12,
+      "word": " or",
+      "probability": 0.97244
+    },
+    {
+      "start": 42.12,
+      "end": 42.38,
+      "word": " phone.",
+      "probability": 0.57509
+    },
+    {
+      "start": 43.04,
+      "end": 43.06,
+      "word": " And",
+      "probability": 0.73748
+    },
+    {
+      "start": 43.06,
+      "end": 43.3,
+      "word": " what",
+      "probability": 0.99337
+    },
+    {
+      "start": 43.3,
+      "end": 43.52,
+      "word": " we've",
+      "probability": 0.83757
+    },
+    {
+      "start": 43.52,
+      "end": 43.66,
+      "word": " found",
+      "probability": 0.99681
+    },
+    {
+      "start": 43.66,
+      "end": 43.88,
+      "word": " so",
+      "probability": 0.99821
+    },
+    {
+      "start": 43.88,
+      "end": 44.18,
+      "word": " far",
+      "probability": 0.99966
+    },
+    {
+      "start": 44.18,
+      "end": 44.76,
+      "word": " is",
+      "probability": 0.97438
+    },
+    {
+      "start": 44.76,
+      "end": 45.12,
+      "word": " the",
+      "probability": 0.99048
+    },
+    {
+      "start": 45.12,
+      "end": 45.64,
+      "word": " most",
+      "probability": 0.99898
+    },
+    {
+      "start": 45.64,
+      "end": 46.06,
+      "word": " prevalent",
+      "probability": 0.98983
+    },
+    {
+      "start": 46.06,
+      "end": 46.56,
+      "word": " species",
+      "probability": 0.99856
+    },
+    {
+      "start": 46.56,
+      "end": 47.08,
+      "word": " of",
+      "probability": 0.99681
+    },
+    {
+      "start": 47.08,
+      "end": 47.34,
+      "word": " bats.",
+      "probability": 0.99455
+    },
+    {
+      "start": 47.94,
+      "end": 47.96,
+      "word": " At",
+      "probability": 0.99376
+    },
+    {
+      "start": 47.96,
+      "end": 48.1,
+      "word": " the",
+      "probability": 0.99493
+    },
+    {
+      "start": 48.1,
+      "end": 48.28,
+      "word": " time",
+      "probability": 0.99956
+    },
+    {
+      "start": 48.28,
+      "end": 48.46,
+      "word": " we",
+      "probability": 0.85649
+    },
+    {
+      "start": 48.46,
+      "end": 48.6,
+      "word": " do",
+      "probability": 0.99846
+    },
+    {
+      "start": 48.6,
+      "end": 48.72,
+      "word": " our",
+      "probability": 0.99665
+    },
+    {
+      "start": 48.72,
+      "end": 49.04,
+      "word": " recordings",
+      "probability": 0.99523
+    },
+    {
+      "start": 49.04,
+      "end": 49.62,
+      "word": " are",
+      "probability": 0.91
+    },
+    {
+      "start": 49.62,
+      "end": 50.42,
+      "word": " canyon",
+      "probability": 0.51121
+    },
+    {
+      "start": 50.42,
+      "end": 50.84,
+      "word": " bats,",
+      "probability": 0.99211
+    },
+    {
+      "start": 52.18,
+      "end": 52.36,
+      "word": " free",
+      "probability": 0.24137
+    },
+    {
+      "start": 52.36,
+      "end": 52.52,
+      "word": "-tailed",
+      "probability": 0.60757
+    },
+    {
+      "start": 52.52,
+      "end": 52.84,
+      "word": " bats",
+      "probability": 0.99635
+    },
+    {
+      "start": 52.84,
+      "end": 53.18,
+      "word": " and",
+      "probability": 0.48668
+    },
+    {
+      "start": 53.18,
+      "end": 53.32,
+      "word": " Mexican",
+      "probability": 0.94857
+    },
+    {
+      "start": 53.32,
+      "end": 53.78,
+      "word": " free",
+      "probability": 0.92803
+    },
+    {
+      "start": 53.78,
+      "end": 53.92,
+      "word": "-tailed",
+      "probability": 0.9877
+    },
+    {
+      "start": 53.92,
+      "end": 54.2,
+      "word": " bats.",
+      "probability": 0.99686
+    },
+    {
+      "start": 54.82,
+      "end": 55.06,
+      "word": " And",
+      "probability": 0.97659
+    },
+    {
+      "start": 55.06,
+      "end": 55.22,
+      "word": " we",
+      "probability": 0.99819
+    },
+    {
+      "start": 55.22,
+      "end": 55.38,
+      "word": " have",
+      "probability": 0.99862
+    },
+    {
+      "start": 55.38,
+      "end": 55.6,
+      "word": " not",
+      "probability": 0.99797
+    },
+    {
+      "start": 55.6,
+      "end": 56.0,
+      "word": " found",
+      "probability": 0.99906
+    },
+    {
+      "start": 56.0,
+      "end": 56.2,
+      "word": " a",
+      "probability": 0.99432
+    },
+    {
+      "start": 56.2,
+      "end": 56.56,
+      "word": " correlation",
+      "probability": 0.99936
+    },
+    {
+      "start": 56.56,
+      "end": 57.14,
+      "word": " between",
+      "probability": 0.99867
+    },
+    {
+      "start": 57.14,
+      "end": 57.66,
+      "word": " the",
+      "probability": 0.98022
+    },
+    {
+      "start": 57.66,
+      "end": 57.88,
+      "word": " time",
+      "probability": 0.99741
+    },
+    {
+      "start": 57.88,
+      "end": 58.08,
+      "word": " of",
+      "probability": 0.99886
+    },
+    {
+      "start": 58.08,
+      "end": 58.3,
+      "word": " year",
+      "probability": 0.77903
+    },
+    {
+      "start": 58.3,
+      "end": 59.18,
+      "word": " and",
+      "probability": 0.99259
+    },
+    {
+      "start": 59.18,
+      "end": 59.36,
+      "word": " the",
+      "probability": 0.99738
+    },
+    {
+      "start": 59.36,
+      "end": 59.6,
+      "word": " bat",
+      "probability": 0.99287
+    },
+    {
+      "start": 59.6,
+      "end": 59.96,
+      "word": " prevalence.",
+      "probability": 0.96729
+    }
+  ],
+  "segments": [
+    {
+      "start": 7.66,
+      "end": 14.3,
+      "text": " We chose bats because bats are just super interesting. They're all around southern Utah and they're just really cool little creatures."
+    },
+    {
+      "start": 15.0,
+      "end": 19.36,
+      "text": " So what we're studying is the prevalence of different species down here in southern Utah."
+    },
+    {
+      "start": 20.8,
+      "end": 25.52,
+      "text": " Methodology for our study is we set out nine sites before we started taking data."
+    },
+    {
+      "start": 26.18,
+      "end": 29.72,
+      "text": " And six of those sites are urban areas. Three of them are in rural areas."
+    },
+    {
+      "start": 30.58,
+      "end": 34.74,
+      "text": " I guess what we do is we show up 30 minutes after sunset and we record for 30 minutes."
+    },
+    {
+      "start": 34.74,
+      "end": 42.38,
+      "text": " And as you can see here, we take the echometer and we put it on either a laptop or a iPad or phone."
+    },
+    {
+      "start": 43.04,
+      "end": 47.34,
+      "text": " And what we've found so far is the most prevalent species of bats."
+    },
+    {
+      "start": 47.94,
+      "end": 54.2,
+      "text": " At the time we do our recordings are canyon bats, big free-tailed bats and Mexican free-tailed bats."
+    },
+    {
+      "start": 54.82,
+      "end": 59.96,
+      "text": " And we have not found a correlation between the time of year and the bat prevalence."
+    }
+  ],
+  "created_at": "2026-12-07T13:26:19.023818+08:00"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "V49",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we have all been on a self-loathing journey that has caused several people to lose their lives, left many disadvantaged and others restricted.",
+      "occurrence": 0,
+      "reason": "we all将听众纳入疫情共同经历，关键词错识。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "the most vulnerable, including women and children.",
+      "occurrence": 0,
+      "reason": "用妇女儿童说明脆弱人群。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Greenbasket makes you stay home most with your fruits and vegetables",
+      "occurrence": 0,
+      "reason": "you/your面向潜在用户，句意严重错识。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "stay home, stay safe, and let us take the risk.",
+      "occurrence": 0,
+      "reason": "邀请听众留家并由平台承担配送风险。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "向听众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": "逐字稿错识密集，标题与内容品牌不一致；仅保留可辨功能，不作确定内容事实。"
+}

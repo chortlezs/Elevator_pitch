@@ -1,0 +1,37 @@
+{
+  "id": "V37",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "I'm presenting FairShare to you today.",
+      "occurrence": 0,
+      "reason": "直接指向观看听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "What if I told you that universities are graduating students with degrees but without a clear understanding of their real world skills?",
+      "occurrence": 0,
+      "reason": "以假设问句引出学历与技能脱节。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "What if I told you that universities are graduating students with degrees but without a clear understanding of their real world skills?",
+      "occurrence": 0,
+      "reason": "you直接纳入听众。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

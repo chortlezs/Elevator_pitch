@@ -1,0 +1,47 @@
+{
+  "id": "V38",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Hi, everyone.",
+      "occurrence": 0,
+      "reason": "称呼所有听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we still need some coffee, Macha or a protein shake when you're studying in the library.",
+      "occurrence": 0,
+      "reason": "we/you将学生听众纳入夜间饮品需求。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "the office, gyms, airports, and other busy spaces",
+      "occurrence": 0,
+      "reason": "以办公室健身房机场说明未来可拓展的忙碌场所。",
+      "uncertain": false
+    }
+  ],
+  "notes": "students scan等第三人称流程不算当前听众指令。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "删除举例：咖啡抹茶蛋白饮是产品清单，没有明确一般内容阐释关系。",
+      "增补举例：以办公室健身房机场说明未来可拓展的忙碌场所。"
+    ],
+    "review_note": "重读全文；饮品列表是实际提供产品，不明确阐释一般概念，撤下举例；补场所扩展示例。"
+  },
+  "cross_review": {
+    "note": "重读全文；饮品列表是实际提供产品，不明确阐释一般概念，撤下举例；补场所扩展示例。 交叉查看A本稿全部意见后，按原文调整了2项范围/功能/不确定说明。 当前保留举例、观众指称；1处仍待确认。",
+    "changes": [
+      "交叉核对后保留双方任一未消除的不确定：观众指称",
+      "同标签完整分句范围统一：举例"
+    ]
+  }
+}

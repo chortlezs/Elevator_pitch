@@ -1,0 +1,43 @@
+{
+  "id": "C28",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "附带评论",
+      "quote": "have some pretty serious ambition to be a baby penguin supervisor at SeaWorld when I grow up",
+      "occurrence": 0,
+      "reason": "职业申请中幽默志向可仍属自我推介主线，是否旁语需语气语境，保留待确认。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Australia let's do this",
+      "occurrence": 0,
+      "reason": "以澳大利亚拟称目标受众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Australia let's do this",
+      "occurrence": 0,
+      "reason": "邀请目标受众共同开始冒险。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "保留候选并标不确定：职业申请中幽默志向可仍属自我推介主线，是否旁语需语气语境，保留待确认。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "C28：与B对照本篇全文后，保留附带评论、观众指称、指令；相关原句与当前听众或被解释内容的关系可辨。其中1处原不确定继续待核。",
+    "changes": []
+  }
+}

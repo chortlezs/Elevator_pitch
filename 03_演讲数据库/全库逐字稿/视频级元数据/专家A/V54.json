@@ -1,0 +1,55 @@
+{
+  "id": "V54",
+  "expert": "A",
+  "status": "done",
+  "fields": {
+    "purpose": {
+      "value": "推介学校鲜食配餐与降低成本的模式",
+      "status": "supported",
+      "evidence": "逐字稿：“we provide ingredient packages directly from local farmers”",
+      "source": "共同逐字稿 V54；https://www.youtube.com/watch?v=4GZSxRvfWoI",
+      "alternatives": []
+    },
+    "audience_type": {
+      "value": "有一定专业知识的非专家",
+      "status": "inferred",
+      "evidence": "创新/商业推介竞赛背景，推测受众具营养发展或商业知识但非每一项目的技术专家；未核实际名单。",
+      "source": "既有来源记录：https://sightandlife.org/resource-hub/playlists/elevator-pitch-contest；原视频：https://www.youtube.com/watch?v=4GZSxRvfWoI",
+      "alternatives": []
+    },
+    "audience_size": {
+      "value": null,
+      "status": "uncertain",
+      "evidence": "未取得原交流人数、场地或听众画面证据；公开上传不代表原听众规模。",
+      "source": "既有来源记录：https://sightandlife.org/resource-hub/playlists/elevator-pitch-contest；原视频：https://www.youtube.com/watch?v=4GZSxRvfWoI",
+      "alternatives": [
+        "单人",
+        "小规模",
+        "大规模"
+      ]
+    },
+    "context": {
+      "value": "竞赛",
+      "status": "supported",
+      "evidence": "现有材料形式/赛事名单：“Pandemic-Proof Innovations 公开一分钟参赛作品”；官方播放列表提供单个演讲作品及实际长度；同一参赛者较长的访谈/获奖视频未重复收录。",
+      "source": "既有来源记录：https://sightandlife.org/resource-hub/playlists/elevator-pitch-contest；原视频：https://www.youtube.com/watch?v=4GZSxRvfWoI",
+      "alternatives": []
+    },
+    "duration": {
+      "value": 68.0,
+      "status": "supported",
+      "evidence": "复用既有视频时长：68秒 · 原视频平台播放器元数据；可能包含片头片尾，净演讲起止未人工划定。",
+      "source": "数据库整片时长秒及其时长依据；https://www.youtube.com/watch?v=4GZSxRvfWoI",
+      "alternatives": [],
+      "scope": "video_runtime"
+    },
+    "format": {
+      "value": "预录视频",
+      "status": "inferred",
+      "evidence": "当前短片与缓存另行邀请观看五分钟直播相区分，推测为预录投稿；不能将未来直播当成本条线上实时。",
+      "source": "既有来源记录：https://sightandlife.org/resource-hub/playlists/elevator-pitch-contest；原视频：https://www.youtube.com/watch?v=4GZSxRvfWoI",
+      "alternatives": []
+    }
+  },
+  "notes": "依据现有逐字稿与来源记录判读，本轮未播放视频或重新访问来源；未知项保留。"
+}

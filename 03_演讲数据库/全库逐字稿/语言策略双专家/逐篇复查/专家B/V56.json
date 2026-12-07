@@ -1,0 +1,75 @@
+{
+  "id": "V56",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "after you factor in the price of the uber",
+      "occurrence": 0,
+      "reason": "泛指you邀请听众算入交通费。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "imagine the fruit of the Month Club but at the beginning of every month rather than fruit you receive toiletries",
+      "occurrence": 0,
+      "reason": "要求听众想象订阅模式。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "imagine the fruit of the Month Club but at the beginning of every month rather than fruit you receive toiletries",
+      "occurrence": 0,
+      "reason": "以每月水果订阅解释每月洗护用品订阅。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you receive toiletries",
+      "occurrence": 0,
+      "reason": "you代入订阅用户。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "toiletries things like shampoo or soap or deodorant",
+      "occurrence": 0,
+      "reason": "洗发水、肥皂、除臭剂说明用品类别。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "I can tell you that it is much needed and an underserved market",
+      "occurrence": 0,
+      "reason": "you直接面向听众保证需求。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "thank you",
+      "occurrence": 0,
+      "reason": "向观众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "重读全文；果篮月订类比和洗护用品例证明确；计算价格的you可能泛指认知操作，保留指称但不当指令。"
+  },
+  "cross_review": {
+    "note": "重读全文；果篮月订类比和洗护用品例证明确；计算价格的you可能泛指认知操作，保留指称但不当指令。 交叉查看A本稿全部意见后，按原文调整了1项范围/功能/不确定说明。 当前保留举例、指令、类比、观众指称；0处仍待确认。",
+    "changes": [
+      "同标签完整分句范围统一：指令"
+    ]
+  }
+}

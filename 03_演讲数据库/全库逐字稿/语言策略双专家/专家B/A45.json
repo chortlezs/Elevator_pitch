@@ -1,0 +1,104 @@
+{
+  "id": "A45",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Take a moment... and think about the last plastic bottle you threw away.",
+      "occurrence": 0,
+      "reason": "引导回忆刚丢弃的塑料瓶。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "the last plastic bottle you threw away.",
+      "occurrence": 0,
+      "reason": "you指听众经历。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "When you dropped it into a recycling bin, you probably felt good, like most people, because we've all been told the same story.",
+      "occurrence": 0,
+      "reason": "you/we将回收经验共同化。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "诉诸共享知识",
+      "quote": "we've all been told the same story. Put the plastic into a recycling bin and it will become a new plastic again.",
+      "occurrence": 0,
+      "reason": "将回收叙事呈现为大家熟知的说法。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "Imagine making a photocopy of a photocopy each time quality is lost.",
+      "occurrence": 0,
+      "reason": "用复印质量递减解释机械回收降级。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Imagine making a photocopy of a photocopy each time quality is lost.",
+      "occurrence": 0,
+      "reason": "要求听众想象复印。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "What if the plastic didn't have to die?",
+      "occurrence": 0,
+      "reason": "设问引出化学回收。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "What if we could give it a new life over and over without sacrificing the quality?",
+      "occurrence": 0,
+      "reason": "假设问题引导未来可能性。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "What if we could give it a new life over and over without sacrificing the quality?",
+      "occurrence": 0,
+      "reason": "we邀听众共同设想。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "PET is the most common plastic used in beverage models.",
+      "occurrence": 0,
+      "reason": "对PET给通俗所指说明，models疑bottles。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Imagine a future where yesterday's body will become tomorrow's bottle",
+      "occurrence": 0,
+      "reason": "邀请听众想象循环经济前景，body疑错识。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "致谢当前听众。",
+      "uncertain": false
+    }
+  ],
+  "notes": "By the way后的PET解释推进概念理解，不因为提示语就标附带评论；回收传说中的Put是被引用说法，未编码为当前指令。"
+}

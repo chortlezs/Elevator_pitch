@@ -1,0 +1,2063 @@
+{
+  "video_id": "A43",
+  "audio_sha256": "bf92dbabd951f833101eba8fe9f65b6c84d1a119d483e235e094244760f3b7bb",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 3.28,
+      "end": 3.76,
+      "word": " Hello,",
+      "probability": 0.88947
+    },
+    {
+      "start": 3.76,
+      "end": 4.08,
+      "word": " my",
+      "probability": 0.97712
+    },
+    {
+      "start": 4.08,
+      "end": 4.22,
+      "word": " name",
+      "probability": 0.99886
+    },
+    {
+      "start": 4.22,
+      "end": 4.46,
+      "word": " is",
+      "probability": 0.99455
+    },
+    {
+      "start": 4.46,
+      "end": 4.66,
+      "word": " Rahul",
+      "probability": 0.56843
+    },
+    {
+      "start": 4.66,
+      "end": 5.22,
+      "word": " Rajadari",
+      "probability": 0.47648
+    },
+    {
+      "start": 5.22,
+      "end": 5.72,
+      "word": " Murugan",
+      "probability": 0.42215
+    },
+    {
+      "start": 5.72,
+      "end": 5.92,
+      "word": " and",
+      "probability": 0.62778
+    },
+    {
+      "start": 5.92,
+      "end": 6.12,
+      "word": " I'm",
+      "probability": 0.86079
+    },
+    {
+      "start": 6.12,
+      "end": 6.18,
+      "word": " a",
+      "probability": 0.99615
+    },
+    {
+      "start": 6.18,
+      "end": 6.36,
+      "word": " third",
+      "probability": 0.92205
+    },
+    {
+      "start": 6.36,
+      "end": 6.52,
+      "word": " year",
+      "probability": 0.94364
+    },
+    {
+      "start": 6.52,
+      "end": 6.96,
+      "word": " Biomedical",
+      "probability": 0.63197
+    },
+    {
+      "start": 6.96,
+      "end": 7.24,
+      "word": " Engineering",
+      "probability": 0.88624
+    },
+    {
+      "start": 7.24,
+      "end": 7.66,
+      "word": " student",
+      "probability": 0.94468
+    },
+    {
+      "start": 7.66,
+      "end": 8.0,
+      "word": " at",
+      "probability": 0.99482
+    },
+    {
+      "start": 8.0,
+      "end": 8.12,
+      "word": " the",
+      "probability": 0.98448
+    },
+    {
+      "start": 8.12,
+      "end": 8.34,
+      "word": " Kalka",
+      "probability": 0.19097
+    },
+    {
+      "start": 8.34,
+      "end": 8.64,
+      "word": " School",
+      "probability": 0.83461
+    },
+    {
+      "start": 8.64,
+      "end": 8.86,
+      "word": " of",
+      "probability": 0.99862
+    },
+    {
+      "start": 8.86,
+      "end": 9.16,
+      "word": " Engineering",
+      "probability": 0.9832
+    },
+    {
+      "start": 9.16,
+      "end": 9.54,
+      "word": " at",
+      "probability": 0.99052
+    },
+    {
+      "start": 9.54,
+      "end": 9.68,
+      "word": " the",
+      "probability": 0.98698
+    },
+    {
+      "start": 9.68,
+      "end": 9.94,
+      "word": " University",
+      "probability": 0.99517
+    },
+    {
+      "start": 9.94,
+      "end": 10.18,
+      "word": " of",
+      "probability": 0.99911
+    },
+    {
+      "start": 10.18,
+      "end": 10.38,
+      "word": " Texas",
+      "probability": 0.9903
+    },
+    {
+      "start": 10.38,
+      "end": 10.72,
+      "word": " at",
+      "probability": 0.90019
+    },
+    {
+      "start": 10.72,
+      "end": 10.9,
+      "word": " Austin.",
+      "probability": 0.99506
+    },
+    {
+      "start": 11.56,
+      "end": 11.78,
+      "word": " My",
+      "probability": 0.99442
+    },
+    {
+      "start": 11.78,
+      "end": 12.1,
+      "word": " research",
+      "probability": 0.99675
+    },
+    {
+      "start": 12.1,
+      "end": 12.6,
+      "word": " focuses",
+      "probability": 0.99219
+    },
+    {
+      "start": 12.6,
+      "end": 12.96,
+      "word": " on",
+      "probability": 0.99922
+    },
+    {
+      "start": 12.96,
+      "end": 13.34,
+      "word": " modeling",
+      "probability": 0.9277
+    },
+    {
+      "start": 13.34,
+      "end": 13.68,
+      "word": " how",
+      "probability": 0.99648
+    },
+    {
+      "start": 13.68,
+      "end": 14.22,
+      "word": " cancerous",
+      "probability": 0.90204
+    },
+    {
+      "start": 14.22,
+      "end": 14.38,
+      "word": " tumors,",
+      "probability": 0.98936
+    },
+    {
+      "start": 14.44,
+      "end": 15.12,
+      "word": " which",
+      "probability": 0.99829
+    },
+    {
+      "start": 15.12,
+      "end": 15.26,
+      "word": " are",
+      "probability": 0.94053
+    },
+    {
+      "start": 15.26,
+      "end": 15.42,
+      "word": " put",
+      "probability": 0.99926
+    },
+    {
+      "start": 15.42,
+      "end": 15.62,
+      "word": " into",
+      "probability": 0.99416
+    },
+    {
+      "start": 15.62,
+      "end": 15.86,
+      "word": " life",
+      "probability": 0.47473
+    },
+    {
+      "start": 15.86,
+      "end": 16.14,
+      "word": " mice,",
+      "probability": 0.99053
+    },
+    {
+      "start": 16.14,
+      "end": 16.86,
+      "word": " respond",
+      "probability": 0.99368
+    },
+    {
+      "start": 16.86,
+      "end": 17.3,
+      "word": " to",
+      "probability": 0.99947
+    },
+    {
+      "start": 17.3,
+      "end": 17.38,
+      "word": " a",
+      "probability": 0.99909
+    },
+    {
+      "start": 17.38,
+      "end": 17.6,
+      "word": " certain",
+      "probability": 0.99703
+    },
+    {
+      "start": 17.6,
+      "end": 17.86,
+      "word": " medication",
+      "probability": 0.99543
+    },
+    {
+      "start": 17.86,
+      "end": 18.58,
+      "word": " combination,",
+      "probability": 0.98746
+    },
+    {
+      "start": 19.3,
+      "end": 19.82,
+      "word": " pectylotexal",
+      "probability": 0.47404
+    },
+    {
+      "start": 19.82,
+      "end": 20.0,
+      "word": " and",
+      "probability": 0.97149
+    },
+    {
+      "start": 20.0,
+      "end": 20.64,
+      "word": " carboplating.",
+      "probability": 0.42037
+    },
+    {
+      "start": 21.28,
+      "end": 21.46,
+      "word": " I",
+      "probability": 0.998
+    },
+    {
+      "start": 21.46,
+      "end": 21.64,
+      "word": " chose",
+      "probability": 0.94072
+    },
+    {
+      "start": 21.64,
+      "end": 21.82,
+      "word": " to",
+      "probability": 0.99851
+    },
+    {
+      "start": 21.82,
+      "end": 21.96,
+      "word": " get",
+      "probability": 0.9987
+    },
+    {
+      "start": 21.96,
+      "end": 22.22,
+      "word": " involved",
+      "probability": 0.99943
+    },
+    {
+      "start": 22.22,
+      "end": 22.48,
+      "word": " in",
+      "probability": 0.99536
+    },
+    {
+      "start": 22.48,
+      "end": 22.6,
+      "word": " this",
+      "probability": 0.99844
+    },
+    {
+      "start": 22.6,
+      "end": 22.86,
+      "word": " because",
+      "probability": 0.98477
+    },
+    {
+      "start": 22.86,
+      "end": 23.04,
+      "word": " of",
+      "probability": 0.99418
+    },
+    {
+      "start": 23.04,
+      "end": 23.18,
+      "word": " my",
+      "probability": 0.99812
+    },
+    {
+      "start": 23.18,
+      "end": 23.44,
+      "word": " skills",
+      "probability": 0.99616
+    },
+    {
+      "start": 23.44,
+      "end": 23.64,
+      "word": " in",
+      "probability": 0.98721
+    },
+    {
+      "start": 23.64,
+      "end": 23.84,
+      "word": " computational",
+      "probability": 0.83553
+    },
+    {
+      "start": 23.84,
+      "end": 24.62,
+      "word": " engineering",
+      "probability": 0.99782
+    },
+    {
+      "start": 24.62,
+      "end": 25.26,
+      "word": " and",
+      "probability": 0.91418
+    },
+    {
+      "start": 25.26,
+      "end": 25.4,
+      "word": " my",
+      "probability": 0.9961
+    },
+    {
+      "start": 25.4,
+      "end": 25.68,
+      "word": " passion",
+      "probability": 0.99657
+    },
+    {
+      "start": 25.68,
+      "end": 25.92,
+      "word": " for",
+      "probability": 0.99894
+    },
+    {
+      "start": 25.92,
+      "end": 26.48,
+      "word": " oncology.",
+      "probability": 0.98868
+    },
+    {
+      "start": 27.16,
+      "end": 27.66,
+      "word": " Cancer",
+      "probability": 0.31787
+    },
+    {
+      "start": 27.66,
+      "end": 28.06,
+      "word": " research",
+      "probability": 0.81667
+    },
+    {
+      "start": 28.06,
+      "end": 28.3,
+      "word": " is",
+      "probability": 0.99095
+    },
+    {
+      "start": 28.3,
+      "end": 28.4,
+      "word": " an",
+      "probability": 0.98978
+    },
+    {
+      "start": 28.4,
+      "end": 28.62,
+      "word": " ongoing",
+      "probability": 0.97722
+    },
+    {
+      "start": 28.62,
+      "end": 29.12,
+      "word": " mission",
+      "probability": 0.99407
+    },
+    {
+      "start": 29.12,
+      "end": 29.38,
+      "word": " and",
+      "probability": 0.63122
+    },
+    {
+      "start": 29.38,
+      "end": 29.52,
+      "word": " I",
+      "probability": 0.98714
+    },
+    {
+      "start": 29.52,
+      "end": 29.68,
+      "word": " want",
+      "probability": 0.94224
+    },
+    {
+      "start": 29.68,
+      "end": 29.78,
+      "word": " to",
+      "probability": 0.9975
+    },
+    {
+      "start": 29.78,
+      "end": 29.9,
+      "word": " be",
+      "probability": 0.99636
+    },
+    {
+      "start": 29.9,
+      "end": 30.0,
+      "word": " a",
+      "probability": 0.8902
+    },
+    {
+      "start": 30.0,
+      "end": 30.16,
+      "word": " part",
+      "probability": 0.99887
+    },
+    {
+      "start": 30.16,
+      "end": 30.3,
+      "word": " of",
+      "probability": 0.99455
+    },
+    {
+      "start": 30.3,
+      "end": 30.5,
+      "word": " that",
+      "probability": 0.98744
+    },
+    {
+      "start": 30.5,
+      "end": 30.76,
+      "word": " by",
+      "probability": 0.93451
+    },
+    {
+      "start": 30.76,
+      "end": 31.12,
+      "word": " making",
+      "probability": 0.95811
+    },
+    {
+      "start": 31.12,
+      "end": 31.54,
+      "word": " groundbreaking",
+      "probability": 0.98936
+    },
+    {
+      "start": 31.54,
+      "end": 32.44,
+      "word": " progress",
+      "probability": 0.99972
+    },
+    {
+      "start": 32.44,
+      "end": 32.9,
+      "word": " in",
+      "probability": 0.97866
+    },
+    {
+      "start": 32.9,
+      "end": 33.02,
+      "word": " this",
+      "probability": 0.94507
+    },
+    {
+      "start": 33.02,
+      "end": 33.18,
+      "word": " vast",
+      "probability": 0.45122
+    },
+    {
+      "start": 33.18,
+      "end": 33.54,
+      "word": " field",
+      "probability": 0.99749
+    },
+    {
+      "start": 33.54,
+      "end": 33.68,
+      "word": " at",
+      "probability": 0.4357
+    },
+    {
+      "start": 33.68,
+      "end": 33.82,
+      "word": " the",
+      "probability": 0.99666
+    },
+    {
+      "start": 33.82,
+      "end": 33.94,
+      "word": " unknown.",
+      "probability": 0.63875
+    },
+    {
+      "start": 35.24,
+      "end": 35.54,
+      "word": " Baylor",
+      "probability": 0.99003
+    },
+    {
+      "start": 35.54,
+      "end": 35.96,
+      "word": " College",
+      "probability": 0.97528
+    },
+    {
+      "start": 35.96,
+      "end": 36.1,
+      "word": " of",
+      "probability": 0.99796
+    },
+    {
+      "start": 36.1,
+      "end": 36.24,
+      "word": " Medicine",
+      "probability": 0.97395
+    },
+    {
+      "start": 36.24,
+      "end": 36.88,
+      "word": " scientists",
+      "probability": 0.70985
+    },
+    {
+      "start": 36.88,
+      "end": 37.26,
+      "word": " injected",
+      "probability": 0.99151
+    },
+    {
+      "start": 37.26,
+      "end": 37.76,
+      "word": " breast",
+      "probability": 0.99015
+    },
+    {
+      "start": 37.76,
+      "end": 38.04,
+      "word": " cancer",
+      "probability": 0.99173
+    },
+    {
+      "start": 38.04,
+      "end": 38.48,
+      "word": " patient",
+      "probability": 0.47188
+    },
+    {
+      "start": 38.48,
+      "end": 38.88,
+      "word": " cells",
+      "probability": 0.97383
+    },
+    {
+      "start": 38.88,
+      "end": 39.42,
+      "word": " into",
+      "probability": 0.99436
+    },
+    {
+      "start": 39.42,
+      "end": 39.7,
+      "word": " live",
+      "probability": 0.9672
+    },
+    {
+      "start": 39.7,
+      "end": 39.96,
+      "word": " mice.",
+      "probability": 0.94525
+    },
+    {
+      "start": 40.56,
+      "end": 40.72,
+      "word": " They",
+      "probability": 0.99457
+    },
+    {
+      "start": 40.72,
+      "end": 40.92,
+      "word": " sent",
+      "probability": 0.98676
+    },
+    {
+      "start": 40.92,
+      "end": 41.12,
+      "word": " my",
+      "probability": 0.98936
+    },
+    {
+      "start": 41.12,
+      "end": 41.42,
+      "word": " principal",
+      "probability": 0.86714
+    },
+    {
+      "start": 41.42,
+      "end": 42.04,
+      "word": " investigator",
+      "probability": 0.99156
+    },
+    {
+      "start": 42.04,
+      "end": 42.24,
+      "word": " and",
+      "probability": 0.76021
+    },
+    {
+      "start": 42.24,
+      "end": 42.38,
+      "word": " I",
+      "probability": 0.94274
+    },
+    {
+      "start": 42.38,
+      "end": 42.5,
+      "word": " the",
+      "probability": 0.57982
+    },
+    {
+      "start": 42.5,
+      "end": 42.68,
+      "word": " raw",
+      "probability": 0.93018
+    },
+    {
+      "start": 42.68,
+      "end": 42.96,
+      "word": " data,",
+      "probability": 0.99762
+    },
+    {
+      "start": 43.04,
+      "end": 43.48,
+      "word": " which",
+      "probability": 0.99678
+    },
+    {
+      "start": 43.48,
+      "end": 43.72,
+      "word": " contained",
+      "probability": 0.56984
+    },
+    {
+      "start": 43.72,
+      "end": 44.06,
+      "word": " the",
+      "probability": 0.98608
+    },
+    {
+      "start": 44.06,
+      "end": 44.22,
+      "word": " tumor",
+      "probability": 0.9532
+    },
+    {
+      "start": 44.22,
+      "end": 44.56,
+      "word": " volume",
+      "probability": 0.97582
+    },
+    {
+      "start": 44.56,
+      "end": 44.86,
+      "word": " measurements",
+      "probability": 0.99269
+    },
+    {
+      "start": 44.86,
+      "end": 45.44,
+      "word": " of",
+      "probability": 0.99627
+    },
+    {
+      "start": 45.44,
+      "end": 45.58,
+      "word": " these",
+      "probability": 0.9857
+    },
+    {
+      "start": 45.58,
+      "end": 45.82,
+      "word": " mice.",
+      "probability": 0.96836
+    },
+    {
+      "start": 46.44,
+      "end": 46.82,
+      "word": " First,",
+      "probability": 0.99234
+    },
+    {
+      "start": 47.04,
+      "end": 47.34,
+      "word": " we",
+      "probability": 0.9481
+    },
+    {
+      "start": 47.34,
+      "end": 47.38,
+      "word": " have",
+      "probability": 0.5874
+    },
+    {
+      "start": 47.38,
+      "end": 47.48,
+      "word": " to",
+      "probability": 0.98915
+    },
+    {
+      "start": 47.48,
+      "end": 47.64,
+      "word": " run",
+      "probability": 0.99878
+    },
+    {
+      "start": 47.64,
+      "end": 47.76,
+      "word": " a",
+      "probability": 0.99524
+    },
+    {
+      "start": 47.76,
+      "end": 48.06,
+      "word": " bunch",
+      "probability": 0.9982
+    },
+    {
+      "start": 48.06,
+      "end": 48.18,
+      "word": " of",
+      "probability": 0.99958
+    },
+    {
+      "start": 48.18,
+      "end": 48.34,
+      "word": " mathematical",
+      "probability": 0.9394
+    },
+    {
+      "start": 48.34,
+      "end": 49.06,
+      "word": " models",
+      "probability": 0.99603
+    },
+    {
+      "start": 49.06,
+      "end": 49.32,
+      "word": " to",
+      "probability": 0.99754
+    },
+    {
+      "start": 49.32,
+      "end": 49.48,
+      "word": " figure",
+      "probability": 0.99891
+    },
+    {
+      "start": 49.48,
+      "end": 49.72,
+      "word": " out",
+      "probability": 0.99664
+    },
+    {
+      "start": 49.72,
+      "end": 49.98,
+      "word": " which",
+      "probability": 0.9982
+    },
+    {
+      "start": 49.98,
+      "end": 50.28,
+      "word": " one",
+      "probability": 0.99199
+    },
+    {
+      "start": 50.28,
+      "end": 50.6,
+      "word": " actually",
+      "probability": 0.99349
+    },
+    {
+      "start": 50.6,
+      "end": 51.0,
+      "word": " applies",
+      "probability": 0.98581
+    },
+    {
+      "start": 51.0,
+      "end": 51.28,
+      "word": " to",
+      "probability": 0.99552
+    },
+    {
+      "start": 51.28,
+      "end": 51.38,
+      "word": " the",
+      "probability": 0.99484
+    },
+    {
+      "start": 51.38,
+      "end": 51.56,
+      "word": " trend",
+      "probability": 0.98798
+    },
+    {
+      "start": 51.56,
+      "end": 51.74,
+      "word": " of",
+      "probability": 0.9893
+    },
+    {
+      "start": 51.74,
+      "end": 51.86,
+      "word": " the",
+      "probability": 0.9788
+    },
+    {
+      "start": 51.86,
+      "end": 52.06,
+      "word": " tumor",
+      "probability": 0.99377
+    },
+    {
+      "start": 52.06,
+      "end": 52.32,
+      "word": " growth.",
+      "probability": 0.99953
+    },
+    {
+      "start": 52.32,
+      "end": 52.46,
+      "word": " growth.",
+      "probability": 0.06216
+    },
+    {
+      "start": 53.6,
+      "end": 53.92,
+      "word": " It",
+      "probability": 0.94325
+    },
+    {
+      "start": 53.92,
+      "end": 54.1,
+      "word": " turned",
+      "probability": 0.96164
+    },
+    {
+      "start": 54.1,
+      "end": 54.24,
+      "word": " out",
+      "probability": 0.99341
+    },
+    {
+      "start": 54.24,
+      "end": 54.38,
+      "word": " to",
+      "probability": 0.99751
+    },
+    {
+      "start": 54.38,
+      "end": 54.5,
+      "word": " be",
+      "probability": 0.99784
+    },
+    {
+      "start": 54.5,
+      "end": 54.6,
+      "word": " the",
+      "probability": 0.9494
+    },
+    {
+      "start": 54.6,
+      "end": 54.9,
+      "word": " logistic",
+      "probability": 0.9376
+    },
+    {
+      "start": 54.9,
+      "end": 55.24,
+      "word": " model,",
+      "probability": 0.99745
+    },
+    {
+      "start": 55.6,
+      "end": 55.62,
+      "word": " which",
+      "probability": 0.99243
+    },
+    {
+      "start": 55.62,
+      "end": 55.8,
+      "word": " had",
+      "probability": 0.9916
+    },
+    {
+      "start": 55.8,
+      "end": 55.88,
+      "word": " a",
+      "probability": 0.98769
+    },
+    {
+      "start": 55.88,
+      "end": 56.06,
+      "word": " pretty",
+      "probability": 0.97537
+    },
+    {
+      "start": 56.06,
+      "end": 56.32,
+      "word": " strong",
+      "probability": 0.98371
+    },
+    {
+      "start": 56.32,
+      "end": 56.74,
+      "word": " correlation",
+      "probability": 0.9974
+    },
+    {
+      "start": 56.74,
+      "end": 57.14,
+      "word": " of",
+      "probability": 0.98297
+    },
+    {
+      "start": 57.14,
+      "end": 57.34,
+      "word": " 0",
+      "probability": 0.96289
+    },
+    {
+      "start": 57.34,
+      "end": 58.0,
+      "word": ".78.",
+      "probability": 0.98982
+    },
+    {
+      "start": 58.62,
+      "end": 59.02,
+      "word": " Then",
+      "probability": 0.9835
+    },
+    {
+      "start": 59.02,
+      "end": 59.3,
+      "word": " we",
+      "probability": 0.59434
+    },
+    {
+      "start": 59.3,
+      "end": 59.52,
+      "word": " added",
+      "probability": 0.99819
+    },
+    {
+      "start": 59.52,
+      "end": 59.76,
+      "word": " a",
+      "probability": 0.98852
+    },
+    {
+      "start": 59.76,
+      "end": 60.02,
+      "word": " treatment",
+      "probability": 0.98805
+    },
+    {
+      "start": 60.02,
+      "end": 60.32,
+      "word": " term",
+      "probability": 0.98722
+    },
+    {
+      "start": 60.32,
+      "end": 60.5,
+      "word": " to",
+      "probability": 0.98956
+    },
+    {
+      "start": 60.5,
+      "end": 60.62,
+      "word": " the",
+      "probability": 0.95152
+    },
+    {
+      "start": 60.62,
+      "end": 60.94,
+      "word": " logistic",
+      "probability": 0.9918
+    },
+    {
+      "start": 60.94,
+      "end": 61.38,
+      "word": " equation,",
+      "probability": 0.99781
+    },
+    {
+      "start": 61.9,
+      "end": 62.06,
+      "word": " since",
+      "probability": 0.99389
+    },
+    {
+      "start": 62.06,
+      "end": 62.3,
+      "word": " the",
+      "probability": 0.99507
+    },
+    {
+      "start": 62.3,
+      "end": 62.48,
+      "word": " mice",
+      "probability": 0.99212
+    },
+    {
+      "start": 62.48,
+      "end": 62.66,
+      "word": " were",
+      "probability": 0.99345
+    },
+    {
+      "start": 62.66,
+      "end": 62.84,
+      "word": " given",
+      "probability": 0.99502
+    },
+    {
+      "start": 62.84,
+      "end": 63.2,
+      "word": " medicine",
+      "probability": 0.98224
+    },
+    {
+      "start": 63.2,
+      "end": 63.46,
+      "word": " to",
+      "probability": 0.97783
+    },
+    {
+      "start": 63.46,
+      "end": 63.82,
+      "word": " control",
+      "probability": 0.995
+    },
+    {
+      "start": 63.82,
+      "end": 63.98,
+      "word": " the",
+      "probability": 0.97408
+    },
+    {
+      "start": 63.98,
+      "end": 64.28,
+      "word": " tumor",
+      "probability": 0.95927
+    },
+    {
+      "start": 64.28,
+      "end": 64.54,
+      "word": " and",
+      "probability": 0.8034
+    },
+    {
+      "start": 64.54,
+      "end": 64.7,
+      "word": " not",
+      "probability": 0.97691
+    },
+    {
+      "start": 64.7,
+      "end": 64.84,
+      "word": " just",
+      "probability": 0.98729
+    },
+    {
+      "start": 64.84,
+      "end": 65.02,
+      "word": " left",
+      "probability": 0.92994
+    },
+    {
+      "start": 65.02,
+      "end": 65.22,
+      "word": " to",
+      "probability": 0.44069
+    },
+    {
+      "start": 65.22,
+      "end": 65.38,
+      "word": " die.",
+      "probability": 0.98995
+    },
+    {
+      "start": 65.82,
+      "end": 66.3,
+      "word": " At",
+      "probability": 0.99253
+    },
+    {
+      "start": 66.3,
+      "end": 66.44,
+      "word": " this",
+      "probability": 0.99885
+    },
+    {
+      "start": 66.44,
+      "end": 66.72,
+      "word": " point,",
+      "probability": 0.99786
+    },
+    {
+      "start": 66.72,
+      "end": 66.9,
+      "word": " we",
+      "probability": 0.99854
+    },
+    {
+      "start": 66.9,
+      "end": 67.44,
+      "word": " evaluated",
+      "probability": 0.99813
+    },
+    {
+      "start": 67.44,
+      "end": 67.68,
+      "word": " how",
+      "probability": 0.99754
+    },
+    {
+      "start": 67.68,
+      "end": 67.86,
+      "word": " well",
+      "probability": 0.98808
+    },
+    {
+      "start": 67.86,
+      "end": 68.0,
+      "word": " the",
+      "probability": 0.99033
+    },
+    {
+      "start": 68.0,
+      "end": 68.42,
+      "word": " logistic",
+      "probability": 0.99385
+    },
+    {
+      "start": 68.42,
+      "end": 68.82,
+      "word": " plus",
+      "probability": 0.96597
+    },
+    {
+      "start": 68.82,
+      "end": 69.42,
+      "word": " treatment",
+      "probability": 0.98665
+    },
+    {
+      "start": 69.42,
+      "end": 69.88,
+      "word": " equations",
+      "probability": 0.55049
+    },
+    {
+      "start": 69.88,
+      "end": 70.36,
+      "word": " performed,",
+      "probability": 0.76326
+    },
+    {
+      "start": 70.98,
+      "end": 71.06,
+      "word": " and",
+      "probability": 0.99611
+    },
+    {
+      "start": 71.06,
+      "end": 71.14,
+      "word": " it",
+      "probability": 0.9887
+    },
+    {
+      "start": 71.14,
+      "end": 71.24,
+      "word": " was",
+      "probability": 0.94325
+    },
+    {
+      "start": 71.24,
+      "end": 71.46,
+      "word": " still",
+      "probability": 0.99674
+    },
+    {
+      "start": 71.46,
+      "end": 71.56,
+      "word": " a",
+      "probability": 0.99367
+    },
+    {
+      "start": 71.56,
+      "end": 71.78,
+      "word": " pretty",
+      "probability": 0.99597
+    },
+    {
+      "start": 71.78,
+      "end": 72.0,
+      "word": " solid",
+      "probability": 0.99946
+    },
+    {
+      "start": 72.0,
+      "end": 72.28,
+      "word": " 0",
+      "probability": 0.98604
+    },
+    {
+      "start": 72.28,
+      "end": 72.92,
+      "word": ".73.",
+      "probability": 0.99398
+    },
+    {
+      "start": 74.2,
+      "end": 74.68,
+      "word": " Now",
+      "probability": 0.97507
+    },
+    {
+      "start": 74.68,
+      "end": 75.02,
+      "word": " we",
+      "probability": 0.33259
+    },
+    {
+      "start": 75.02,
+      "end": 75.26,
+      "word": " started",
+      "probability": 0.99379
+    },
+    {
+      "start": 75.26,
+      "end": 75.96,
+      "word": " pondering",
+      "probability": 0.99809
+    },
+    {
+      "start": 75.96,
+      "end": 76.14,
+      "word": " that",
+      "probability": 0.99245
+    },
+    {
+      "start": 76.14,
+      "end": 76.38,
+      "word": " maybe",
+      "probability": 0.98421
+    },
+    {
+      "start": 76.38,
+      "end": 76.62,
+      "word": " we",
+      "probability": 0.99717
+    },
+    {
+      "start": 76.62,
+      "end": 76.76,
+      "word": " can",
+      "probability": 0.86139
+    },
+    {
+      "start": 76.76,
+      "end": 77.06,
+      "word": " actually",
+      "probability": 0.98038
+    },
+    {
+      "start": 77.06,
+      "end": 77.46,
+      "word": " predict",
+      "probability": 0.99933
+    },
+    {
+      "start": 77.46,
+      "end": 77.76,
+      "word": " whether",
+      "probability": 0.99036
+    },
+    {
+      "start": 77.76,
+      "end": 78.0,
+      "word": " the",
+      "probability": 0.99785
+    },
+    {
+      "start": 78.0,
+      "end": 78.34,
+      "word": " medication",
+      "probability": 0.99497
+    },
+    {
+      "start": 78.34,
+      "end": 78.72,
+      "word": " would",
+      "probability": 0.99517
+    },
+    {
+      "start": 78.72,
+      "end": 79.06,
+      "word": " actually",
+      "probability": 0.52141
+    },
+    {
+      "start": 79.06,
+      "end": 79.34,
+      "word": " work",
+      "probability": 0.99011
+    },
+    {
+      "start": 79.34,
+      "end": 79.58,
+      "word": " or",
+      "probability": 0.95821
+    },
+    {
+      "start": 79.58,
+      "end": 79.76,
+      "word": " not",
+      "probability": 0.99899
+    },
+    {
+      "start": 79.76,
+      "end": 79.98,
+      "word": " for",
+      "probability": 0.98195
+    },
+    {
+      "start": 79.98,
+      "end": 80.14,
+      "word": " any",
+      "probability": 0.99761
+    },
+    {
+      "start": 80.14,
+      "end": 80.34,
+      "word": " given",
+      "probability": 0.96036
+    },
+    {
+      "start": 80.34,
+      "end": 80.68,
+      "word": " patient,",
+      "probability": 0.99715
+    },
+    {
+      "start": 81.2,
+      "end": 81.38,
+      "word": " which",
+      "probability": 0.99835
+    },
+    {
+      "start": 81.38,
+      "end": 81.52,
+      "word": " would",
+      "probability": 0.99846
+    },
+    {
+      "start": 81.52,
+      "end": 81.8,
+      "word": " really",
+      "probability": 0.99351
+    },
+    {
+      "start": 81.8,
+      "end": 82.04,
+      "word": " help",
+      "probability": 0.99825
+    },
+    {
+      "start": 82.04,
+      "end": 82.48,
+      "word": " scientists",
+      "probability": 0.98672
+    },
+    {
+      "start": 82.48,
+      "end": 82.68,
+      "word": " and",
+      "probability": 0.99326
+    },
+    {
+      "start": 82.68,
+      "end": 82.96,
+      "word": " doctors",
+      "probability": 0.9602
+    },
+    {
+      "start": 82.96,
+      "end": 83.26,
+      "word": " treat",
+      "probability": 0.98677
+    },
+    {
+      "start": 83.26,
+      "end": 83.52,
+      "word": " cancer",
+      "probability": 0.99923
+    },
+    {
+      "start": 83.52,
+      "end": 83.92,
+      "word": " patients",
+      "probability": 0.9977
+    },
+    {
+      "start": 83.92,
+      "end": 84.2,
+      "word": " as",
+      "probability": 0.99402
+    },
+    {
+      "start": 84.2,
+      "end": 84.38,
+      "word": " best",
+      "probability": 0.99753
+    },
+    {
+      "start": 84.38,
+      "end": 84.58,
+      "word": " as",
+      "probability": 0.9969
+    },
+    {
+      "start": 84.58,
+      "end": 84.96,
+      "word": " possible.",
+      "probability": 0.99842
+    },
+    {
+      "start": 85.82,
+      "end": 86.1,
+      "word": " So",
+      "probability": 0.92457
+    },
+    {
+      "start": 86.1,
+      "end": 86.32,
+      "word": " using",
+      "probability": 0.74643
+    },
+    {
+      "start": 86.32,
+      "end": 86.64,
+      "word": " about",
+      "probability": 0.99775
+    },
+    {
+      "start": 86.64,
+      "end": 86.94,
+      "word": " four",
+      "probability": 0.89522
+    },
+    {
+      "start": 86.94,
+      "end": 87.14,
+      "word": " weeks",
+      "probability": 0.99865
+    },
+    {
+      "start": 87.14,
+      "end": 87.3,
+      "word": " of",
+      "probability": 0.99894
+    },
+    {
+      "start": 87.3,
+      "end": 87.48,
+      "word": " data",
+      "probability": 0.99811
+    },
+    {
+      "start": 87.48,
+      "end": 87.72,
+      "word": " to",
+      "probability": 0.99801
+    },
+    {
+      "start": 87.72,
+      "end": 87.94,
+      "word": " create",
+      "probability": 0.99784
+    },
+    {
+      "start": 87.94,
+      "end": 88.06,
+      "word": " a",
+      "probability": 0.99897
+    },
+    {
+      "start": 88.06,
+      "end": 88.26,
+      "word": " predictive",
+      "probability": 0.99316
+    },
+    {
+      "start": 88.26,
+      "end": 88.76,
+      "word": " model,",
+      "probability": 0.99954
+    },
+    {
+      "start": 88.84,
+      "end": 89.38,
+      "word": " we",
+      "probability": 0.9985
+    },
+    {
+      "start": 89.38,
+      "end": 89.5,
+      "word": " were",
+      "probability": 0.99759
+    },
+    {
+      "start": 89.5,
+      "end": 89.76,
+      "word": " actually",
+      "probability": 0.98232
+    },
+    {
+      "start": 89.76,
+      "end": 90.04,
+      "word": " able",
+      "probability": 0.99972
+    },
+    {
+      "start": 90.04,
+      "end": 90.24,
+      "word": " to",
+      "probability": 0.99956
+    },
+    {
+      "start": 90.24,
+      "end": 90.56,
+      "word": " predict",
+      "probability": 0.99975
+    },
+    {
+      "start": 90.56,
+      "end": 90.92,
+      "word": " whether",
+      "probability": 0.99658
+    },
+    {
+      "start": 90.92,
+      "end": 91.3,
+      "word": " this",
+      "probability": 0.90288
+    },
+    {
+      "start": 91.3,
+      "end": 91.48,
+      "word": " drug",
+      "probability": 0.99985
+    },
+    {
+      "start": 91.48,
+      "end": 91.86,
+      "word": " combination",
+      "probability": 0.99797
+    },
+    {
+      "start": 91.86,
+      "end": 92.46,
+      "word": " would",
+      "probability": 0.99375
+    },
+    {
+      "start": 92.46,
+      "end": 92.68,
+      "word": " cure",
+      "probability": 0.97783
+    },
+    {
+      "start": 92.68,
+      "end": 92.92,
+      "word": " the",
+      "probability": 0.99867
+    },
+    {
+      "start": 92.92,
+      "end": 93.18,
+      "word": " patient",
+      "probability": 0.99537
+    },
+    {
+      "start": 93.18,
+      "end": 93.42,
+      "word": " or",
+      "probability": 0.98913
+    },
+    {
+      "start": 93.42,
+      "end": 93.64,
+      "word": " not",
+      "probability": 0.99981
+    },
+    {
+      "start": 93.64,
+      "end": 93.84,
+      "word": " within",
+      "probability": 0.98267
+    },
+    {
+      "start": 93.84,
+      "end": 94.16,
+      "word": " 18",
+      "probability": 0.97482
+    },
+    {
+      "start": 94.16,
+      "end": 94.64,
+      "word": " days.",
+      "probability": 0.99851
+    },
+    {
+      "start": 95.22,
+      "end": 95.46,
+      "word": " This",
+      "probability": 0.99748
+    },
+    {
+      "start": 95.46,
+      "end": 95.74,
+      "word": " allows",
+      "probability": 0.99604
+    },
+    {
+      "start": 95.74,
+      "end": 96.1,
+      "word": " changes",
+      "probability": 0.97796
+    },
+    {
+      "start": 96.1,
+      "end": 96.42,
+      "word": " to",
+      "probability": 0.99927
+    },
+    {
+      "start": 96.42,
+      "end": 96.56,
+      "word": " be",
+      "probability": 0.99955
+    },
+    {
+      "start": 96.56,
+      "end": 96.78,
+      "word": " made",
+      "probability": 0.99947
+    },
+    {
+      "start": 96.78,
+      "end": 96.98,
+      "word": " in",
+      "probability": 0.99857
+    },
+    {
+      "start": 96.98,
+      "end": 97.08,
+      "word": " the",
+      "probability": 0.99775
+    },
+    {
+      "start": 97.08,
+      "end": 97.32,
+      "word": " treatment",
+      "probability": 0.99843
+    },
+    {
+      "start": 97.32,
+      "end": 97.6,
+      "word": " plan",
+      "probability": 0.84724
+    },
+    {
+      "start": 97.6,
+      "end": 97.8,
+      "word": " as",
+      "probability": 0.98055
+    },
+    {
+      "start": 97.8,
+      "end": 97.98,
+      "word": " soon",
+      "probability": 0.99975
+    },
+    {
+      "start": 97.98,
+      "end": 98.12,
+      "word": " as",
+      "probability": 0.99976
+    },
+    {
+      "start": 98.12,
+      "end": 98.52,
+      "word": " possible.",
+      "probability": 0.99973
+    },
+    {
+      "start": 99.42,
+      "end": 99.48,
+      "word": " Can",
+      "probability": 0.9948
+    },
+    {
+      "start": 99.48,
+      "end": 99.62,
+      "word": " you",
+      "probability": 0.99917
+    },
+    {
+      "start": 99.62,
+      "end": 99.98,
+      "word": " imagine",
+      "probability": 0.99963
+    },
+    {
+      "start": 99.98,
+      "end": 100.12,
+      "word": " a",
+      "probability": 0.99806
+    },
+    {
+      "start": 100.12,
+      "end": 100.3,
+      "word": " world",
+      "probability": 0.99801
+    },
+    {
+      "start": 100.3,
+      "end": 100.52,
+      "word": " where",
+      "probability": 0.9973
+    },
+    {
+      "start": 100.52,
+      "end": 100.78,
+      "word": " doctors",
+      "probability": 0.99858
+    },
+    {
+      "start": 100.78,
+      "end": 101.08,
+      "word": " could",
+      "probability": 0.90714
+    },
+    {
+      "start": 101.08,
+      "end": 101.4,
+      "word": " identify",
+      "probability": 0.99716
+    },
+    {
+      "start": 101.4,
+      "end": 102.06,
+      "word": " if",
+      "probability": 0.98208
+    },
+    {
+      "start": 102.06,
+      "end": 102.18,
+      "word": " a",
+      "probability": 0.99645
+    },
+    {
+      "start": 102.18,
+      "end": 102.56,
+      "word": " patient",
+      "probability": 0.9996
+    },
+    {
+      "start": 102.56,
+      "end": 102.72,
+      "word": " can",
+      "probability": 0.82859
+    },
+    {
+      "start": 102.72,
+      "end": 102.84,
+      "word": " be",
+      "probability": 0.99611
+    },
+    {
+      "start": 102.84,
+      "end": 103.08,
+      "word": " cured",
+      "probability": 0.99758
+    },
+    {
+      "start": 103.08,
+      "end": 103.22,
+      "word": " or",
+      "probability": 0.96227
+    },
+    {
+      "start": 103.22,
+      "end": 103.44,
+      "word": " not",
+      "probability": 0.99929
+    },
+    {
+      "start": 103.44,
+      "end": 103.62,
+      "word": " in",
+      "probability": 0.94544
+    },
+    {
+      "start": 103.62,
+      "end": 103.8,
+      "word": " just",
+      "probability": 0.97166
+    },
+    {
+      "start": 103.8,
+      "end": 104.08,
+      "word": " about",
+      "probability": 0.98976
+    },
+    {
+      "start": 104.08,
+      "end": 104.34,
+      "word": " two",
+      "probability": 0.92566
+    },
+    {
+      "start": 104.34,
+      "end": 104.64,
+      "word": " weeks.",
+      "probability": 0.9993
+    },
+    {
+      "start": 106.42,
+      "end": 106.6,
+      "word": " Thank",
+      "probability": 0.98812
+    },
+    {
+      "start": 106.6,
+      "end": 106.74,
+      "word": " you",
+      "probability": 0.99644
+    },
+    {
+      "start": 106.74,
+      "end": 106.86,
+      "word": " for",
+      "probability": 0.99213
+    },
+    {
+      "start": 106.86,
+      "end": 106.96,
+      "word": " your",
+      "probability": 0.9909
+    },
+    {
+      "start": 106.96,
+      "end": 107.18,
+      "word": " time.",
+      "probability": 0.98387
+    }
+  ],
+  "segments": [
+    {
+      "start": 3.28,
+      "end": 10.9,
+      "text": " Hello, my name is Rahul Rajadari Murugan and I'm a third year Biomedical Engineering student at the Kalka School of Engineering at the University of Texas at Austin."
+    },
+    {
+      "start": 11.56,
+      "end": 18.58,
+      "text": " My research focuses on modeling how cancerous tumors, which are put into life mice, respond to a certain medication combination,"
+    },
+    {
+      "start": 19.3,
+      "end": 20.64,
+      "text": " pectylotexal and carboplating."
+    },
+    {
+      "start": 21.28,
+      "end": 26.48,
+      "text": " I chose to get involved in this because of my skills in computational engineering and my passion for oncology."
+    },
+    {
+      "start": 27.16,
+      "end": 33.94,
+      "text": " Cancer research is an ongoing mission and I want to be a part of that by making groundbreaking progress in this vast field at the unknown."
+    },
+    {
+      "start": 35.24,
+      "end": 39.96,
+      "text": " Baylor College of Medicine scientists injected breast cancer patient cells into live mice."
+    },
+    {
+      "start": 40.56,
+      "end": 45.82,
+      "text": " They sent my principal investigator and I the raw data, which contained the tumor volume measurements of these mice."
+    },
+    {
+      "start": 46.44,
+      "end": 52.32,
+      "text": " First, we have to run a bunch of mathematical models to figure out which one actually applies to the trend of the tumor growth."
+    },
+    {
+      "start": 52.32,
+      "end": 58.0,
+      "text": " growth. It turned out to be the logistic model, which had a pretty strong correlation of 0.78."
+    },
+    {
+      "start": 58.62,
+      "end": 63.2,
+      "text": " Then we added a treatment term to the logistic equation, since the mice were given medicine"
+    },
+    {
+      "start": 63.2,
+      "end": 68.42,
+      "text": " to control the tumor and not just left to die. At this point, we evaluated how well the logistic"
+    },
+    {
+      "start": 68.42,
+      "end": 72.92,
+      "text": " plus treatment equations performed, and it was still a pretty solid 0.73."
+    },
+    {
+      "start": 74.2,
+      "end": 78.72,
+      "text": " Now we started pondering that maybe we can actually predict whether the medication would"
+    },
+    {
+      "start": 78.72,
+      "end": 82.96,
+      "text": " actually work or not for any given patient, which would really help scientists and doctors"
+    },
+    {
+      "start": 82.96,
+      "end": 87.94,
+      "text": " treat cancer patients as best as possible. So using about four weeks of data to create"
+    },
+    {
+      "start": 87.94,
+      "end": 92.46,
+      "text": " a predictive model, we were actually able to predict whether this drug combination would"
+    },
+    {
+      "start": 92.46,
+      "end": 97.32,
+      "text": " cure the patient or not within 18 days. This allows changes to be made in the treatment"
+    },
+    {
+      "start": 97.32,
+      "end": 102.56,
+      "text": " plan as soon as possible. Can you imagine a world where doctors could identify if a patient"
+    },
+    {
+      "start": 102.56,
+      "end": 107.18,
+      "text": " can be cured or not in just about two weeks. Thank you for your time."
+    }
+  ],
+  "created_at": "2026-12-07T13:25:50.775276+08:00"
+}

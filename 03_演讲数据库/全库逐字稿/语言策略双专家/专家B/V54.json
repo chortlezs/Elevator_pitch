@@ -1,0 +1,16 @@
+{
+  "id": "V54",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "This way we provide a wider variety of fresher ingredients more affordably and more conveniently.",
+      "occurrence": 0,
+      "reason": "将直供配料模式重述为种类、新鲜度、价格和便利收益。",
+      "uncertain": false
+    }
+  ],
+  "notes": "主要为创业方案和亲历问题，不将所有经历当附带评论或举例。"
+}

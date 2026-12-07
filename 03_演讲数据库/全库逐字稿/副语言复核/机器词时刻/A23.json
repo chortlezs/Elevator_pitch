@@ -1,0 +1,2035 @@
+{
+  "video_id": "A23",
+  "audio_sha256": "4c399f382bbff168dcefd11ede8192a048ea794aa61df52a86ced13fef2039c3",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 1.16,
+      "word": " Around",
+      "probability": 0.61131
+    },
+    {
+      "start": 1.16,
+      "end": 1.52,
+      "word": " 4",
+      "probability": 0.87262
+    },
+    {
+      "start": 1.52,
+      "end": 1.72,
+      "word": " million",
+      "probability": 0.8978
+    },
+    {
+      "start": 1.72,
+      "end": 2.22,
+      "word": " people",
+      "probability": 0.99505
+    },
+    {
+      "start": 2.22,
+      "end": 2.48,
+      "word": " like",
+      "probability": 0.8922
+    },
+    {
+      "start": 2.48,
+      "end": 2.94,
+      "word": " access",
+      "probability": 0.7639
+    },
+    {
+      "start": 2.94,
+      "end": 3.26,
+      "word": " to",
+      "probability": 0.99675
+    },
+    {
+      "start": 3.26,
+      "end": 3.54,
+      "word": " remote",
+      "probability": 0.99754
+    },
+    {
+      "start": 3.54,
+      "end": 3.82,
+      "word": " and",
+      "probability": 0.98974
+    },
+    {
+      "start": 3.82,
+      "end": 4.14,
+      "word": " affordable",
+      "probability": 0.984
+    },
+    {
+      "start": 4.14,
+      "end": 4.62,
+      "word": " diagnostic",
+      "probability": 0.98782
+    },
+    {
+      "start": 4.62,
+      "end": 5.46,
+      "word": " testing,",
+      "probability": 0.99691
+    },
+    {
+      "start": 5.78,
+      "end": 6.26,
+      "word": " especially",
+      "probability": 0.98239
+    },
+    {
+      "start": 6.26,
+      "end": 6.7,
+      "word": " in",
+      "probability": 0.99654
+    },
+    {
+      "start": 6.7,
+      "end": 6.92,
+      "word": " Sub",
+      "probability": 0.7275
+    },
+    {
+      "start": 6.92,
+      "end": 7.1,
+      "word": "-Saharan",
+      "probability": 0.91441
+    },
+    {
+      "start": 7.1,
+      "end": 7.7,
+      "word": " Africa",
+      "probability": 0.99473
+    },
+    {
+      "start": 7.7,
+      "end": 8.1,
+      "word": " and",
+      "probability": 0.97274
+    },
+    {
+      "start": 8.1,
+      "end": 8.34,
+      "word": " Southeast",
+      "probability": 0.94206
+    },
+    {
+      "start": 8.34,
+      "end": 8.92,
+      "word": " Asia,",
+      "probability": 0.99724
+    },
+    {
+      "start": 9.28,
+      "end": 9.68,
+      "word": " where",
+      "probability": 0.96073
+    },
+    {
+      "start": 9.68,
+      "end": 9.92,
+      "word": " millions",
+      "probability": 0.99827
+    },
+    {
+      "start": 9.92,
+      "end": 10.2,
+      "word": " of",
+      "probability": 0.99848
+    },
+    {
+      "start": 10.2,
+      "end": 10.38,
+      "word": " lives",
+      "probability": 0.99569
+    },
+    {
+      "start": 10.38,
+      "end": 10.74,
+      "word": " hang",
+      "probability": 0.99862
+    },
+    {
+      "start": 10.74,
+      "end": 10.92,
+      "word": " in",
+      "probability": 0.99566
+    },
+    {
+      "start": 10.92,
+      "end": 11.2,
+      "word": " balance",
+      "probability": 0.98128
+    },
+    {
+      "start": 11.2,
+      "end": 11.8,
+      "word": " while",
+      "probability": 0.97764
+    },
+    {
+      "start": 11.8,
+      "end": 12.14,
+      "word": " grappling",
+      "probability": 0.9972
+    },
+    {
+      "start": 12.14,
+      "end": 12.44,
+      "word": " with",
+      "probability": 0.99878
+    },
+    {
+      "start": 12.44,
+      "end": 12.52,
+      "word": " the",
+      "probability": 0.57246
+    },
+    {
+      "start": 12.52,
+      "end": 12.78,
+      "word": " deadly",
+      "probability": 0.99367
+    },
+    {
+      "start": 12.78,
+      "end": 13.24,
+      "word": " crisis",
+      "probability": 0.98766
+    },
+    {
+      "start": 13.24,
+      "end": 13.84,
+      "word": " malaria.",
+      "probability": 0.52615
+    },
+    {
+      "start": 14.98,
+      "end": 15.06,
+      "word": " The",
+      "probability": 0.98211
+    },
+    {
+      "start": 15.06,
+      "end": 15.38,
+      "word": " combination",
+      "probability": 0.99688
+    },
+    {
+      "start": 15.38,
+      "end": 15.7,
+      "word": " of",
+      "probability": 0.99927
+    },
+    {
+      "start": 15.7,
+      "end": 15.96,
+      "word": " limited",
+      "probability": 0.99764
+    },
+    {
+      "start": 15.96,
+      "end": 16.42,
+      "word": " resources",
+      "probability": 0.99759
+    },
+    {
+      "start": 16.42,
+      "end": 16.78,
+      "word": " and",
+      "probability": 0.98617
+    },
+    {
+      "start": 16.78,
+      "end": 17.5,
+      "word": " overpopulation",
+      "probability": 0.98113
+    },
+    {
+      "start": 17.5,
+      "end": 18.42,
+      "word": " underscores",
+      "probability": 0.98272
+    },
+    {
+      "start": 18.42,
+      "end": 18.92,
+      "word": " the",
+      "probability": 0.99732
+    },
+    {
+      "start": 18.92,
+      "end": 19.1,
+      "word": " urgent",
+      "probability": 0.9997
+    },
+    {
+      "start": 19.1,
+      "end": 19.5,
+      "word": " need",
+      "probability": 0.99892
+    },
+    {
+      "start": 19.5,
+      "end": 19.8,
+      "word": " for",
+      "probability": 0.99796
+    },
+    {
+      "start": 19.8,
+      "end": 20.3,
+      "word": " improved",
+      "probability": 0.98813
+    },
+    {
+      "start": 20.3,
+      "end": 20.66,
+      "word": " diagnostic",
+      "probability": 0.99796
+    },
+    {
+      "start": 20.66,
+      "end": 21.44,
+      "word": " accessibility.",
+      "probability": 0.99233
+    },
+    {
+      "start": 22.34,
+      "end": 22.84,
+      "word": " Malaria,",
+      "probability": 0.95562
+    },
+    {
+      "start": 23.14,
+      "end": 23.32,
+      "word": " caused",
+      "probability": 0.99689
+    },
+    {
+      "start": 23.32,
+      "end": 23.56,
+      "word": " by",
+      "probability": 0.99761
+    },
+    {
+      "start": 23.56,
+      "end": 24.1,
+      "word": " Plasmodium",
+      "probability": 0.77474
+    },
+    {
+      "start": 24.1,
+      "end": 24.38,
+      "word": " parasites",
+      "probability": 0.84518
+    },
+    {
+      "start": 24.38,
+      "end": 24.88,
+      "word": " spread",
+      "probability": 0.99117
+    },
+    {
+      "start": 24.88,
+      "end": 25.04,
+      "word": " by",
+      "probability": 0.97883
+    },
+    {
+      "start": 25.04,
+      "end": 25.28,
+      "word": " mosquitoes,",
+      "probability": 0.94383
+    },
+    {
+      "start": 26.08,
+      "end": 26.2,
+      "word": " is",
+      "probability": 0.99769
+    },
+    {
+      "start": 26.2,
+      "end": 26.48,
+      "word": " often",
+      "probability": 0.99891
+    },
+    {
+      "start": 26.48,
+      "end": 26.78,
+      "word": " diagnosed",
+      "probability": 0.99865
+    },
+    {
+      "start": 26.78,
+      "end": 27.2,
+      "word": " through",
+      "probability": 0.9146
+    },
+    {
+      "start": 27.2,
+      "end": 27.42,
+      "word": " blood",
+      "probability": 0.91105
+    },
+    {
+      "start": 27.42,
+      "end": 28.12,
+      "word": " microscopy,",
+      "probability": 0.99509
+    },
+    {
+      "start": 28.6,
+      "end": 28.76,
+      "word": " which",
+      "probability": 0.98959
+    },
+    {
+      "start": 28.76,
+      "end": 28.98,
+      "word": " requires",
+      "probability": 0.99484
+    },
+    {
+      "start": 28.98,
+      "end": 29.38,
+      "word": " expensive",
+      "probability": 0.98684
+    },
+    {
+      "start": 29.38,
+      "end": 29.86,
+      "word": " equipment",
+      "probability": 0.99966
+    },
+    {
+      "start": 29.86,
+      "end": 30.16,
+      "word": " and",
+      "probability": 0.99117
+    },
+    {
+      "start": 30.16,
+      "end": 30.36,
+      "word": " trained",
+      "probability": 0.78264
+    },
+    {
+      "start": 30.36,
+      "end": 30.7,
+      "word": " personnel,",
+      "probability": 0.99092
+    },
+    {
+      "start": 31.24,
+      "end": 31.48,
+      "word": " taking",
+      "probability": 0.99716
+    },
+    {
+      "start": 31.48,
+      "end": 31.72,
+      "word": " 2",
+      "probability": 0.45469
+    },
+    {
+      "start": 31.72,
+      "end": 32.02,
+      "word": "-3",
+      "probability": 0.77907
+    },
+    {
+      "start": 32.02,
+      "end": 32.26,
+      "word": " days",
+      "probability": 0.99231
+    },
+    {
+      "start": 32.26,
+      "end": 32.58,
+      "word": " for",
+      "probability": 0.99073
+    },
+    {
+      "start": 32.58,
+      "end": 32.86,
+      "word": " results.",
+      "probability": 0.99098
+    },
+    {
+      "start": 33.7,
+      "end": 33.84,
+      "word": " Like",
+      "probability": 0.91416
+    },
+    {
+      "start": 33.84,
+      "end": 34.44,
+      "word": " microscopy,",
+      "probability": 0.99821
+    },
+    {
+      "start": 34.52,
+      "end": 34.72,
+      "word": " PCR",
+      "probability": 0.98484
+    },
+    {
+      "start": 34.72,
+      "end": 35.22,
+      "word": " offers",
+      "probability": 0.99851
+    },
+    {
+      "start": 35.22,
+      "end": 35.42,
+      "word": " high",
+      "probability": 0.99007
+    },
+    {
+      "start": 35.42,
+      "end": 35.8,
+      "word": " accuracy",
+      "probability": 0.99833
+    },
+    {
+      "start": 35.8,
+      "end": 36.2,
+      "word": " but",
+      "probability": 0.65114
+    },
+    {
+      "start": 36.2,
+      "end": 36.3,
+      "word": " has",
+      "probability": 0.86787
+    },
+    {
+      "start": 36.3,
+      "end": 36.56,
+      "word": " similar",
+      "probability": 0.97941
+    },
+    {
+      "start": 36.56,
+      "end": 37.08,
+      "word": " limitations.",
+      "probability": 0.99884
+    },
+    {
+      "start": 38.04,
+      "end": 38.3,
+      "word": " Rapid",
+      "probability": 0.91622
+    },
+    {
+      "start": 38.3,
+      "end": 38.68,
+      "word": " diagnostic",
+      "probability": 0.94373
+    },
+    {
+      "start": 38.68,
+      "end": 39.22,
+      "word": " tests",
+      "probability": 0.99015
+    },
+    {
+      "start": 39.22,
+      "end": 39.6,
+      "word": " provide",
+      "probability": 0.97745
+    },
+    {
+      "start": 39.6,
+      "end": 40.08,
+      "word": " results",
+      "probability": 0.99681
+    },
+    {
+      "start": 40.08,
+      "end": 40.36,
+      "word": " in",
+      "probability": 0.99353
+    },
+    {
+      "start": 40.36,
+      "end": 40.66,
+      "word": " 15",
+      "probability": 0.97994
+    },
+    {
+      "start": 40.66,
+      "end": 40.94,
+      "word": " minutes",
+      "probability": 0.98177
+    },
+    {
+      "start": 40.94,
+      "end": 41.54,
+      "word": " and",
+      "probability": 0.88571
+    },
+    {
+      "start": 41.54,
+      "end": 41.66,
+      "word": " are",
+      "probability": 0.97315
+    },
+    {
+      "start": 41.66,
+      "end": 41.82,
+      "word": " more",
+      "probability": 0.99761
+    },
+    {
+      "start": 41.82,
+      "end": 42.16,
+      "word": " affordable,",
+      "probability": 0.99535
+    },
+    {
+      "start": 42.8,
+      "end": 42.9,
+      "word": " but",
+      "probability": 0.9937
+    },
+    {
+      "start": 42.9,
+      "end": 43.0,
+      "word": " they",
+      "probability": 0.94804
+    },
+    {
+      "start": 43.0,
+      "end": 43.24,
+      "word": " detect",
+      "probability": 0.99863
+    },
+    {
+      "start": 43.24,
+      "end": 43.82,
+      "word": " antigens",
+      "probability": 0.95559
+    },
+    {
+      "start": 43.82,
+      "end": 44.08,
+      "word": " rather",
+      "probability": 0.97361
+    },
+    {
+      "start": 44.08,
+      "end": 44.38,
+      "word": " than",
+      "probability": 0.99761
+    },
+    {
+      "start": 44.38,
+      "end": 44.46,
+      "word": " the",
+      "probability": 0.96211
+    },
+    {
+      "start": 44.46,
+      "end": 44.74,
+      "word": " parasites",
+      "probability": 0.56627
+    },
+    {
+      "start": 44.74,
+      "end": 45.18,
+      "word": " DNA,",
+      "probability": 0.51415
+    },
+    {
+      "start": 45.84,
+      "end": 46.22,
+      "word": " making",
+      "probability": 0.99656
+    },
+    {
+      "start": 46.22,
+      "end": 46.46,
+      "word": " them",
+      "probability": 0.99757
+    },
+    {
+      "start": 46.46,
+      "end": 46.82,
+      "word": " relatively",
+      "probability": 0.99588
+    },
+    {
+      "start": 46.82,
+      "end": 47.38,
+      "word": " inaccurate.",
+      "probability": 0.99723
+    },
+    {
+      "start": 48.4,
+      "end": 48.7,
+      "word": " Our",
+      "probability": 0.98527
+    },
+    {
+      "start": 48.7,
+      "end": 49.06,
+      "word": " project",
+      "probability": 0.98136
+    },
+    {
+      "start": 49.06,
+      "end": 49.5,
+      "word": " uses",
+      "probability": 0.99404
+    },
+    {
+      "start": 49.5,
+      "end": 49.74,
+      "word": " loop",
+      "probability": 0.40722
+    },
+    {
+      "start": 49.74,
+      "end": 50.04,
+      "word": "-mediated",
+      "probability": 0.80694
+    },
+    {
+      "start": 50.04,
+      "end": 50.54,
+      "word": " isothermal",
+      "probability": 0.91708
+    },
+    {
+      "start": 50.54,
+      "end": 51.2,
+      "word": " amplification",
+      "probability": 0.9674
+    },
+    {
+      "start": 51.2,
+      "end": 51.66,
+      "word": " or",
+      "probability": 0.80674
+    },
+    {
+      "start": 51.66,
+      "end": 51.88,
+      "word": " lamp,",
+      "probability": 0.1538
+    },
+    {
+      "start": 52.24,
+      "end": 52.46,
+      "word": " which",
+      "probability": 0.99901
+    },
+    {
+      "start": 52.46,
+      "end": 52.94,
+      "word": " amplifies",
+      "probability": 0.99125
+    },
+    {
+      "start": 52.94,
+      "end": 53.1,
+      "word": " DNA",
+      "probability": 0.99103
+    },
+    {
+      "start": 53.1,
+      "end": 53.38,
+      "word": " at",
+      "probability": 0.99668
+    },
+    {
+      "start": 53.38,
+      "end": 53.46,
+      "word": " a",
+      "probability": 0.99506
+    },
+    {
+      "start": 53.46,
+      "end": 53.66,
+      "word": " single",
+      "probability": 0.99739
+    },
+    {
+      "start": 53.66,
+      "end": 53.98,
+      "word": " temperature",
+      "probability": 0.92343
+    },
+    {
+      "start": 53.98,
+      "end": 54.46,
+      "word": " using",
+      "probability": 0.97582
+    },
+    {
+      "start": 54.46,
+      "end": 54.6,
+      "word": " a",
+      "probability": 0.84334
+    },
+    {
+      "start": 54.6,
+      "end": 54.78,
+      "word": " strand",
+      "probability": 0.95894
+    },
+    {
+      "start": 54.78,
+      "end": 55.36,
+      "word": "-displacing",
+      "probability": 0.84964
+    },
+    {
+      "start": 55.36,
+      "end": 55.74,
+      "word": " DNA",
+      "probability": 0.97878
+    },
+    {
+      "start": 55.74,
+      "end": 56.44,
+      "word": " polymerase.",
+      "probability": 0.90384
+    },
+    {
+      "start": 56.44,
+      "end": 57.06,
+      "word": " The",
+      "probability": 0.50847
+    },
+    {
+      "start": 57.06,
+      "end": 57.24,
+      "word": " test",
+      "probability": 0.92476
+    },
+    {
+      "start": 57.24,
+      "end": 57.56,
+      "word": " is",
+      "probability": 0.99534
+    },
+    {
+      "start": 57.56,
+      "end": 57.8,
+      "word": " pH",
+      "probability": 0.81146
+    },
+    {
+      "start": 57.8,
+      "end": 58.22,
+      "word": "-based,",
+      "probability": 0.69864
+    },
+    {
+      "start": 58.64,
+      "end": 58.84,
+      "word": " where",
+      "probability": 0.97926
+    },
+    {
+      "start": 58.84,
+      "end": 58.96,
+      "word": " the",
+      "probability": 0.99566
+    },
+    {
+      "start": 58.96,
+      "end": 59.4,
+      "word": " DNA's",
+      "probability": 0.96153
+    },
+    {
+      "start": 59.4,
+      "end": 59.82,
+      "word": " acidity",
+      "probability": 0.9968
+    },
+    {
+      "start": 59.82,
+      "end": 60.08,
+      "word": " causes",
+      "probability": 0.67724
+    },
+    {
+      "start": 60.08,
+      "end": 60.32,
+      "word": " a",
+      "probability": 0.74127
+    },
+    {
+      "start": 60.32,
+      "end": 60.54,
+      "word": " color",
+      "probability": 0.84032
+    },
+    {
+      "start": 60.54,
+      "end": 60.82,
+      "word": " change",
+      "probability": 0.99461
+    },
+    {
+      "start": 60.82,
+      "end": 61.12,
+      "word": " in",
+      "probability": 0.9929
+    },
+    {
+      "start": 61.12,
+      "end": 61.2,
+      "word": " the",
+      "probability": 0.98956
+    },
+    {
+      "start": 61.2,
+      "end": 61.64,
+      "word": " solution.",
+      "probability": 0.99937
+    },
+    {
+      "start": 62.38,
+      "end": 62.64,
+      "word": " Lamp",
+      "probability": 0.46613
+    },
+    {
+      "start": 62.64,
+      "end": 62.94,
+      "word": " is",
+      "probability": 0.99472
+    },
+    {
+      "start": 62.94,
+      "end": 63.18,
+      "word": " highly",
+      "probability": 0.99837
+    },
+    {
+      "start": 63.18,
+      "end": 63.68,
+      "word": " sensitive,",
+      "probability": 0.98804
+    },
+    {
+      "start": 63.82,
+      "end": 64.26,
+      "word": " requires",
+      "probability": 0.99172
+    },
+    {
+      "start": 64.26,
+      "end": 64.58,
+      "word": " no",
+      "probability": 0.98665
+    },
+    {
+      "start": 64.58,
+      "end": 64.82,
+      "word": " medical",
+      "probability": 0.99852
+    },
+    {
+      "start": 64.82,
+      "end": 65.24,
+      "word": " personnel,",
+      "probability": 0.99443
+    },
+    {
+      "start": 65.98,
+      "end": 66.0,
+      "word": " and",
+      "probability": 0.99466
+    },
+    {
+      "start": 66.0,
+      "end": 66.24,
+      "word": " provides",
+      "probability": 0.99197
+    },
+    {
+      "start": 66.24,
+      "end": 66.64,
+      "word": " results",
+      "probability": 0.99843
+    },
+    {
+      "start": 66.64,
+      "end": 66.86,
+      "word": " in",
+      "probability": 0.84022
+    },
+    {
+      "start": 66.86,
+      "end": 66.96,
+      "word": " as",
+      "probability": 0.99554
+    },
+    {
+      "start": 66.96,
+      "end": 67.14,
+      "word": " little",
+      "probability": 0.97694
+    },
+    {
+      "start": 67.14,
+      "end": 67.38,
+      "word": " as",
+      "probability": 0.99803
+    },
+    {
+      "start": 67.38,
+      "end": 67.6,
+      "word": " 30",
+      "probability": 0.97368
+    },
+    {
+      "start": 67.6,
+      "end": 67.9,
+      "word": " minutes",
+      "probability": 0.99032
+    },
+    {
+      "start": 68.24,
+      "end": 68.5,
+      "word": " at",
+      "probability": 0.52988
+    },
+    {
+      "start": 68.5,
+      "end": 68.58,
+      "word": " a",
+      "probability": 0.99111
+    },
+    {
+      "start": 68.58,
+      "end": 68.76,
+      "word": " lower",
+      "probability": 0.99866
+    },
+    {
+      "start": 68.76,
+      "end": 69.1,
+      "word": " cost",
+      "probability": 0.99281
+    },
+    {
+      "start": 69.1,
+      "end": 69.36,
+      "word": " than",
+      "probability": 0.99051
+    },
+    {
+      "start": 69.36,
+      "end": 69.62,
+      "word": " many",
+      "probability": 0.9842
+    },
+    {
+      "start": 69.62,
+      "end": 69.86,
+      "word": " current",
+      "probability": 0.99706
+    },
+    {
+      "start": 69.86,
+      "end": 70.22,
+      "word": " tests.",
+      "probability": 0.99217
+    },
+    {
+      "start": 71.22,
+      "end": 71.34,
+      "word": " We",
+      "probability": 0.9952
+    },
+    {
+      "start": 71.34,
+      "end": 71.56,
+      "word": " focus",
+      "probability": 0.98375
+    },
+    {
+      "start": 71.56,
+      "end": 71.8,
+      "word": " on",
+      "probability": 0.99807
+    },
+    {
+      "start": 71.8,
+      "end": 71.92,
+      "word": " the",
+      "probability": 0.99439
+    },
+    {
+      "start": 71.92,
+      "end": 72.04,
+      "word": " P",
+      "probability": 0.67927
+    },
+    {
+      "start": 72.04,
+      "end": 72.5,
+      "word": "-VEX",
+      "probability": 0.37285
+    },
+    {
+      "start": 72.5,
+      "end": 72.74,
+      "word": " train",
+      "probability": 0.48832
+    },
+    {
+      "start": 72.74,
+      "end": 73.1,
+      "word": " because",
+      "probability": 0.83554
+    },
+    {
+      "start": 73.1,
+      "end": 73.28,
+      "word": " it",
+      "probability": 0.99711
+    },
+    {
+      "start": 73.28,
+      "end": 73.36,
+      "word": " has",
+      "probability": 0.96633
+    },
+    {
+      "start": 73.36,
+      "end": 73.5,
+      "word": " a",
+      "probability": 0.99189
+    },
+    {
+      "start": 73.5,
+      "end": 73.66,
+      "word": " high",
+      "probability": 0.95694
+    },
+    {
+      "start": 73.66,
+      "end": 73.98,
+      "word": " genetic",
+      "probability": 0.8016
+    },
+    {
+      "start": 73.98,
+      "end": 74.46,
+      "word": " variability",
+      "probability": 0.99788
+    },
+    {
+      "start": 75.08,
+      "end": 75.34,
+      "word": " and",
+      "probability": 0.88691
+    },
+    {
+      "start": 75.34,
+      "end": 75.58,
+      "word": " dormant",
+      "probability": 0.99633
+    },
+    {
+      "start": 75.58,
+      "end": 75.84,
+      "word": " liver",
+      "probability": 0.99319
+    },
+    {
+      "start": 75.84,
+      "end": 76.18,
+      "word": " stage,",
+      "probability": 0.98908
+    },
+    {
+      "start": 76.54,
+      "end": 77.0,
+      "word": " allowing",
+      "probability": 0.99905
+    },
+    {
+      "start": 77.0,
+      "end": 77.3,
+      "word": " fatal",
+      "probability": 0.99238
+    },
+    {
+      "start": 77.3,
+      "end": 77.84,
+      "word": " symptoms",
+      "probability": 0.99948
+    },
+    {
+      "start": 77.84,
+      "end": 78.2,
+      "word": " to",
+      "probability": 0.99645
+    },
+    {
+      "start": 78.2,
+      "end": 78.74,
+      "word": " resurface",
+      "probability": 0.99408
+    },
+    {
+      "start": 78.74,
+      "end": 79.0,
+      "word": " unexpectedly.",
+      "probability": 0.99884
+    },
+    {
+      "start": 80.14,
+      "end": 80.54,
+      "word": " So",
+      "probability": 0.97534
+    },
+    {
+      "start": 80.54,
+      "end": 80.7,
+      "word": " how",
+      "probability": 0.69691
+    },
+    {
+      "start": 80.7,
+      "end": 81.02,
+      "word": " exactly",
+      "probability": 0.98407
+    },
+    {
+      "start": 81.02,
+      "end": 81.46,
+      "word": " does",
+      "probability": 0.99845
+    },
+    {
+      "start": 81.46,
+      "end": 81.7,
+      "word": " lamp",
+      "probability": 0.91758
+    },
+    {
+      "start": 81.7,
+      "end": 81.98,
+      "word": " work?",
+      "probability": 0.88262
+    },
+    {
+      "start": 82.64,
+      "end": 82.86,
+      "word": " After",
+      "probability": 0.9916
+    },
+    {
+      "start": 82.86,
+      "end": 83.08,
+      "word": " someone",
+      "probability": 0.98339
+    },
+    {
+      "start": 83.08,
+      "end": 83.48,
+      "word": " spits",
+      "probability": 0.98206
+    },
+    {
+      "start": 83.48,
+      "end": 83.72,
+      "word": " into",
+      "probability": 0.9916
+    },
+    {
+      "start": 83.72,
+      "end": 83.86,
+      "word": " a",
+      "probability": 0.96572
+    },
+    {
+      "start": 83.86,
+      "end": 84.04,
+      "word": " tube",
+      "probability": 0.9981
+    },
+    {
+      "start": 84.04,
+      "end": 84.32,
+      "word": " that",
+      "probability": 0.9892
+    },
+    {
+      "start": 84.32,
+      "end": 84.46,
+      "word": " is",
+      "probability": 0.98952
+    },
+    {
+      "start": 84.46,
+      "end": 84.62,
+      "word": " pre",
+      "probability": 0.91701
+    },
+    {
+      "start": 84.62,
+      "end": 84.82,
+      "word": "-filled",
+      "probability": 0.84619
+    },
+    {
+      "start": 84.82,
+      "end": 85.04,
+      "word": " with",
+      "probability": 0.75147
+    },
+    {
+      "start": 85.04,
+      "end": 85.5,
+      "word": " primers",
+      "probability": 0.96761
+    },
+    {
+      "start": 85.5,
+      "end": 85.7,
+      "word": " and",
+      "probability": 0.94492
+    },
+    {
+      "start": 85.7,
+      "end": 85.78,
+      "word": " a",
+      "probability": 0.98581
+    },
+    {
+      "start": 85.78,
+      "end": 85.96,
+      "word": " pink",
+      "probability": 0.98179
+    },
+    {
+      "start": 85.96,
+      "end": 86.18,
+      "word": " liquid",
+      "probability": 0.90315
+    },
+    {
+      "start": 86.18,
+      "end": 86.62,
+      "word": " called",
+      "probability": 0.95178
+    },
+    {
+      "start": 86.62,
+      "end": 86.82,
+      "word": " master",
+      "probability": 0.13557
+    },
+    {
+      "start": 86.82,
+      "end": 87.12,
+      "word": " mix,",
+      "probability": 0.81942
+    },
+    {
+      "start": 87.58,
+      "end": 87.84,
+      "word": " the",
+      "probability": 0.96002
+    },
+    {
+      "start": 87.84,
+      "end": 88.2,
+      "word": " primers",
+      "probability": 0.99455
+    },
+    {
+      "start": 88.2,
+      "end": 88.44,
+      "word": " find",
+      "probability": 0.99139
+    },
+    {
+      "start": 88.44,
+      "end": 88.78,
+      "word": " viral",
+      "probability": 0.99161
+    },
+    {
+      "start": 88.78,
+      "end": 89.1,
+      "word": " DNA",
+      "probability": 0.96175
+    },
+    {
+      "start": 89.1,
+      "end": 89.46,
+      "word": " in",
+      "probability": 0.96329
+    },
+    {
+      "start": 89.46,
+      "end": 89.52,
+      "word": " the",
+      "probability": 0.95615
+    },
+    {
+      "start": 89.52,
+      "end": 89.7,
+      "word": " saliva.",
+      "probability": 0.99624
+    },
+    {
+      "start": 90.7,
+      "end": 90.82,
+      "word": " You",
+      "probability": 0.96765
+    },
+    {
+      "start": 90.82,
+      "end": 90.94,
+      "word": " can",
+      "probability": 0.99811
+    },
+    {
+      "start": 90.94,
+      "end": 91.08,
+      "word": " think",
+      "probability": 0.99315
+    },
+    {
+      "start": 91.08,
+      "end": 91.22,
+      "word": " of",
+      "probability": 0.98823
+    },
+    {
+      "start": 91.22,
+      "end": 91.58,
+      "word": " primers",
+      "probability": 0.99842
+    },
+    {
+      "start": 91.58,
+      "end": 91.78,
+      "word": " as",
+      "probability": 0.99713
+    },
+    {
+      "start": 91.78,
+      "end": 91.98,
+      "word": " little",
+      "probability": 0.99716
+    },
+    {
+      "start": 91.98,
+      "end": 92.2,
+      "word": " puzzle",
+      "probability": 0.99828
+    },
+    {
+      "start": 92.2,
+      "end": 92.58,
+      "word": " pieces",
+      "probability": 0.99884
+    },
+    {
+      "start": 92.58,
+      "end": 92.82,
+      "word": " that",
+      "probability": 0.99194
+    },
+    {
+      "start": 92.82,
+      "end": 92.92,
+      "word": " are",
+      "probability": 0.99571
+    },
+    {
+      "start": 92.92,
+      "end": 93.18,
+      "word": " snapping",
+      "probability": 0.98457
+    },
+    {
+      "start": 93.18,
+      "end": 93.66,
+      "word": " into",
+      "probability": 0.9842
+    },
+    {
+      "start": 93.66,
+      "end": 94.04,
+      "word": " complementary",
+      "probability": 0.58247
+    },
+    {
+      "start": 94.04,
+      "end": 94.62,
+      "word": " pieces.",
+      "probability": 0.99813
+    },
+    {
+      "start": 95.52,
+      "end": 95.8,
+      "word": " After",
+      "probability": 0.9938
+    },
+    {
+      "start": 95.8,
+      "end": 95.96,
+      "word": " the",
+      "probability": 0.99687
+    },
+    {
+      "start": 95.96,
+      "end": 96.16,
+      "word": " tube",
+      "probability": 0.98676
+    },
+    {
+      "start": 96.16,
+      "end": 96.42,
+      "word": " goes",
+      "probability": 0.99796
+    },
+    {
+      "start": 96.42,
+      "end": 96.7,
+      "word": " into",
+      "probability": 0.99665
+    },
+    {
+      "start": 96.7,
+      "end": 96.88,
+      "word": " a",
+      "probability": 0.99474
+    },
+    {
+      "start": 96.88,
+      "end": 97.06,
+      "word": " warm",
+      "probability": 0.99685
+    },
+    {
+      "start": 97.06,
+      "end": 97.32,
+      "word": " water",
+      "probability": 0.99641
+    },
+    {
+      "start": 97.32,
+      "end": 97.62,
+      "word": " bath,",
+      "probability": 0.98083
+    },
+    {
+      "start": 98.02,
+      "end": 98.12,
+      "word": " the",
+      "probability": 0.99691
+    },
+    {
+      "start": 98.12,
+      "end": 98.32,
+      "word": " master",
+      "probability": 0.97017
+    },
+    {
+      "start": 98.32,
+      "end": 98.58,
+      "word": " mix",
+      "probability": 0.99343
+    },
+    {
+      "start": 98.58,
+      "end": 98.98,
+      "word": " causes",
+      "probability": 0.99746
+    },
+    {
+      "start": 98.98,
+      "end": 99.18,
+      "word": " the",
+      "probability": 0.99236
+    },
+    {
+      "start": 99.18,
+      "end": 99.4,
+      "word": " liquid",
+      "probability": 0.99871
+    },
+    {
+      "start": 99.4,
+      "end": 99.72,
+      "word": " to",
+      "probability": 0.99828
+    },
+    {
+      "start": 99.72,
+      "end": 99.96,
+      "word": " change",
+      "probability": 0.99909
+    },
+    {
+      "start": 99.96,
+      "end": 100.22,
+      "word": " color",
+      "probability": 0.91426
+    },
+    {
+      "start": 100.22,
+      "end": 100.54,
+      "word": " from",
+      "probability": 0.99831
+    },
+    {
+      "start": 100.54,
+      "end": 100.66,
+      "word": " pink",
+      "probability": 0.99907
+    },
+    {
+      "start": 100.66,
+      "end": 100.86,
+      "word": " to",
+      "probability": 0.99612
+    },
+    {
+      "start": 100.86,
+      "end": 101.04,
+      "word": " yellow,",
+      "probability": 0.99944
+    },
+    {
+      "start": 101.46,
+      "end": 101.78,
+      "word": " indicating",
+      "probability": 0.99928
+    },
+    {
+      "start": 101.78,
+      "end": 102.32,
+      "word": " infection.",
+      "probability": 0.99508
+    },
+    {
+      "start": 103.24,
+      "end": 103.42,
+      "word": " After",
+      "probability": 0.99626
+    },
+    {
+      "start": 103.42,
+      "end": 103.62,
+      "word": " two",
+      "probability": 0.92516
+    },
+    {
+      "start": 103.62,
+      "end": 103.88,
+      "word": " years",
+      "probability": 0.99932
+    },
+    {
+      "start": 103.88,
+      "end": 104.18,
+      "word": " of",
+      "probability": 0.99933
+    },
+    {
+      "start": 104.18,
+      "end": 104.52,
+      "word": " research",
+      "probability": 0.9985
+    },
+    {
+      "start": 104.52,
+      "end": 104.74,
+      "word": " with",
+      "probability": 0.99663
+    },
+    {
+      "start": 104.74,
+      "end": 104.86,
+      "word": " the",
+      "probability": 0.99402
+    },
+    {
+      "start": 104.86,
+      "end": 105.1,
+      "word": " DIY",
+      "probability": 0.98105
+    },
+    {
+      "start": 105.1,
+      "end": 105.82,
+      "word": " Diagnostics",
+      "probability": 0.92327
+    },
+    {
+      "start": 105.82,
+      "end": 106.1,
+      "word": " Lab,",
+      "probability": 0.61094
+    },
+    {
+      "start": 106.46,
+      "end": 106.62,
+      "word": " we've",
+      "probability": 0.97704
+    },
+    {
+      "start": 106.62,
+      "end": 106.86,
+      "word": " optimized",
+      "probability": 0.99016
+    },
+    {
+      "start": 106.86,
+      "end": 107.14,
+      "word": " the",
+      "probability": 0.95541
+    },
+    {
+      "start": 107.14,
+      "end": 107.34,
+      "word": " ratio",
+      "probability": 0.98869
+    },
+    {
+      "start": 107.34,
+      "end": 107.56,
+      "word": " of",
+      "probability": 0.91797
+    },
+    {
+      "start": 107.56,
+      "end": 107.8,
+      "word": " master",
+      "probability": 0.92383
+    },
+    {
+      "start": 107.8,
+      "end": 107.96,
+      "word": " mix",
+      "probability": 0.98028
+    },
+    {
+      "start": 107.96,
+      "end": 108.6,
+      "word": " primers,",
+      "probability": 0.86733
+    },
+    {
+      "start": 109.1,
+      "end": 109.18,
+      "word": " and",
+      "probability": 0.99764
+    },
+    {
+      "start": 109.18,
+      "end": 109.38,
+      "word": " water",
+      "probability": 0.99928
+    },
+    {
+      "start": 109.38,
+      "end": 109.98,
+      "word": " to",
+      "probability": 0.91594
+    },
+    {
+      "start": 109.98,
+      "end": 110.26,
+      "word": " detect",
+      "probability": 0.99964
+    },
+    {
+      "start": 110.26,
+      "end": 110.86,
+      "word": " pethivax",
+      "probability": 0.45704
+    },
+    {
+      "start": 110.86,
+      "end": 111.04,
+      "word": " in",
+      "probability": 0.37921
+    },
+    {
+      "start": 111.04,
+      "end": 111.28,
+      "word": " saliva.",
+      "probability": 0.99759
+    },
+    {
+      "start": 111.28,
+      "end": 112.12,
+      "word": " While",
+      "probability": 0.09815
+    },
+    {
+      "start": 112.12,
+      "end": 112.3,
+      "word": " malaria",
+      "probability": 0.91567
+    },
+    {
+      "start": 112.3,
+      "end": 112.78,
+      "word": " remains",
+      "probability": 0.99792
+    },
+    {
+      "start": 112.78,
+      "end": 112.92,
+      "word": " a",
+      "probability": 0.99679
+    },
+    {
+      "start": 112.92,
+      "end": 113.1,
+      "word": " global",
+      "probability": 0.98971
+    },
+    {
+      "start": 113.1,
+      "end": 113.64,
+      "word": " challenge,",
+      "probability": 0.99803
+    },
+    {
+      "start": 113.8,
+      "end": 113.9,
+      "word": " efforts",
+      "probability": 0.99954
+    },
+    {
+      "start": 113.9,
+      "end": 114.12,
+      "word": " like",
+      "probability": 0.99782
+    },
+    {
+      "start": 114.12,
+      "end": 114.28,
+      "word": " this",
+      "probability": 0.99658
+    },
+    {
+      "start": 114.28,
+      "end": 114.48,
+      "word": " aim",
+      "probability": 0.99375
+    },
+    {
+      "start": 114.48,
+      "end": 114.64,
+      "word": " to",
+      "probability": 0.99807
+    },
+    {
+      "start": 114.64,
+      "end": 114.9,
+      "word": " enhance",
+      "probability": 0.99908
+    },
+    {
+      "start": 114.9,
+      "end": 115.44,
+      "word": " diagnostic",
+      "probability": 0.99216
+    },
+    {
+      "start": 115.44,
+      "end": 116.18,
+      "word": " accessibility",
+      "probability": 0.99491
+    },
+    {
+      "start": 116.64,
+      "end": 116.9,
+      "word": " and",
+      "probability": 0.87776
+    },
+    {
+      "start": 116.9,
+      "end": 117.16,
+      "word": " improve",
+      "probability": 0.99152
+    },
+    {
+      "start": 117.16,
+      "end": 117.62,
+      "word": " outcomes",
+      "probability": 0.99815
+    },
+    {
+      "start": 117.62,
+      "end": 118.32,
+      "word": " worldwide.",
+      "probability": 0.99224
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.26,
+      "text": " Around 4 million people like access to remote and affordable diagnostic testing, especially"
+    },
+    {
+      "start": 6.26,
+      "end": 12.14,
+      "text": " in Sub-Saharan Africa and Southeast Asia, where millions of lives hang in balance while grappling"
+    },
+    {
+      "start": 12.14,
+      "end": 13.84,
+      "text": " with the deadly crisis malaria."
+    },
+    {
+      "start": 14.98,
+      "end": 19.8,
+      "text": " The combination of limited resources and overpopulation underscores the urgent need for"
+    },
+    {
+      "start": 19.8,
+      "end": 21.44,
+      "text": " improved diagnostic accessibility."
+    },
+    {
+      "start": 22.34,
+      "end": 27.2,
+      "text": " Malaria, caused by Plasmodium parasites spread by mosquitoes, is often diagnosed through"
+    },
+    {
+      "start": 27.2,
+      "end": 32.86,
+      "text": " blood microscopy, which requires expensive equipment and trained personnel, taking 2-3 days for results."
+    },
+    {
+      "start": 33.7,
+      "end": 39.22,
+      "text": " Like microscopy, PCR offers high accuracy but has similar limitations. Rapid diagnostic tests"
+    },
+    {
+      "start": 39.22,
+      "end": 44.74,
+      "text": " provide results in 15 minutes and are more affordable, but they detect antigens rather than the parasites"
+    },
+    {
+      "start": 44.74,
+      "end": 51.88,
+      "text": " DNA, making them relatively inaccurate. Our project uses loop-mediated isothermal amplification or lamp,"
+    },
+    {
+      "start": 52.24,
+      "end": 56.44,
+      "text": " which amplifies DNA at a single temperature using a strand-displacing DNA polymerase."
+    },
+    {
+      "start": 56.44,
+      "end": 59.82,
+      "text": " The test is pH-based, where the DNA's acidity"
+    },
+    {
+      "start": 59.82,
+      "end": 61.64,
+      "text": " causes a color change in the solution."
+    },
+    {
+      "start": 62.38,
+      "end": 65.24,
+      "text": " Lamp is highly sensitive, requires no medical personnel,"
+    },
+    {
+      "start": 65.98,
+      "end": 67.9,
+      "text": " and provides results in as little as 30 minutes"
+    },
+    {
+      "start": 68.24,
+      "end": 70.22,
+      "text": " at a lower cost than many current tests."
+    },
+    {
+      "start": 71.22,
+      "end": 72.74,
+      "text": " We focus on the P-VEX train"
+    },
+    {
+      "start": 72.74,
+      "end": 74.46,
+      "text": " because it has a high genetic variability"
+    },
+    {
+      "start": 75.08,
+      "end": 76.18,
+      "text": " and dormant liver stage,"
+    },
+    {
+      "start": 76.54,
+      "end": 79.0,
+      "text": " allowing fatal symptoms to resurface unexpectedly."
+    },
+    {
+      "start": 80.14,
+      "end": 81.98,
+      "text": " So how exactly does lamp work?"
+    },
+    {
+      "start": 82.64,
+      "end": 84.82,
+      "text": " After someone spits into a tube that is pre-filled"
+    },
+    {
+      "start": 84.82,
+      "end": 89.7,
+      "text": " with primers and a pink liquid called master mix, the primers find viral DNA in the saliva."
+    },
+    {
+      "start": 90.7,
+      "end": 94.62,
+      "text": " You can think of primers as little puzzle pieces that are snapping into complementary pieces."
+    },
+    {
+      "start": 95.52,
+      "end": 100.22,
+      "text": " After the tube goes into a warm water bath, the master mix causes the liquid to change color"
+    },
+    {
+      "start": 100.22,
+      "end": 106.1,
+      "text": " from pink to yellow, indicating infection. After two years of research with the DIY Diagnostics Lab,"
+    },
+    {
+      "start": 106.46,
+      "end": 111.28,
+      "text": " we've optimized the ratio of master mix primers, buffer, and water to detect pethivax in saliva."
+    },
+    {
+      "start": 111.28,
+      "end": 116.18,
+      "text": " While malaria remains a global challenge, efforts like this aim to enhance diagnostic accessibility"
+    },
+    {
+      "start": 116.64,
+      "end": 118.32,
+      "text": " and improve outcomes worldwide."
+    }
+  ],
+  "created_at": "2026-12-07T13:23:55.049267+08:00"
+}

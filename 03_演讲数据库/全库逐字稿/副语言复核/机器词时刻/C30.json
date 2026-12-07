@@ -1,0 +1,1266 @@
+{
+  "video_id": "C30",
+  "audio_sha256": "735c5a48556bf423acd026e04d8e4329a53d4729e74f1ff0fea1ce93123c03e8",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.08,
+      "end": 0.5,
+      "word": " Good",
+      "probability": 0.54441
+    },
+    {
+      "start": 0.5,
+      "end": 0.7,
+      "word": " morning.",
+      "probability": 0.88098
+    },
+    {
+      "start": 1.1,
+      "end": 1.2,
+      "word": " I'm",
+      "probability": 0.99167
+    },
+    {
+      "start": 1.2,
+      "end": 1.36,
+      "word": " Joshua",
+      "probability": 0.69522
+    },
+    {
+      "start": 1.36,
+      "end": 1.88,
+      "word": " Cripps,",
+      "probability": 0.62034
+    },
+    {
+      "start": 1.92,
+      "end": 1.94,
+      "word": " the",
+      "probability": 0.48395
+    },
+    {
+      "start": 1.94,
+      "end": 2.06,
+      "word": " new",
+      "probability": 0.98761
+    },
+    {
+      "start": 2.06,
+      "end": 2.4,
+      "word": " caretaker",
+      "probability": 0.91303
+    },
+    {
+      "start": 2.4,
+      "end": 2.68,
+      "word": " for",
+      "probability": 0.98389
+    },
+    {
+      "start": 2.68,
+      "end": 2.9,
+      "word": " Hamilton",
+      "probability": 0.9651
+    },
+    {
+      "start": 2.9,
+      "end": 3.26,
+      "word": " Island.",
+      "probability": 0.9421
+    },
+    {
+      "start": 3.66,
+      "end": 3.9,
+      "word": " Let's",
+      "probability": 0.99229
+    },
+    {
+      "start": 3.9,
+      "end": 4.02,
+      "word": " start",
+      "probability": 0.8915
+    },
+    {
+      "start": 4.02,
+      "end": 4.2,
+      "word": " with",
+      "probability": 0.99583
+    },
+    {
+      "start": 4.2,
+      "end": 4.32,
+      "word": " some",
+      "probability": 0.99673
+    },
+    {
+      "start": 4.32,
+      "end": 4.58,
+      "word": " questions.",
+      "probability": 0.99817
+    },
+    {
+      "start": 5.38,
+      "end": 5.74,
+      "word": " Josh",
+      "probability": 0.96718
+    },
+    {
+      "start": 5.74,
+      "end": 5.98,
+      "word": " tells",
+      "probability": 0.36128
+    },
+    {
+      "start": 5.98,
+      "end": 6.16,
+      "word": " us",
+      "probability": 0.67958
+    },
+    {
+      "start": 6.16,
+      "end": 6.3,
+      "word": " about",
+      "probability": 0.81932
+    },
+    {
+      "start": 6.3,
+      "end": 6.4,
+      "word": " your",
+      "probability": 0.97255
+    },
+    {
+      "start": 6.4,
+      "end": 6.66,
+      "word": " first",
+      "probability": 0.99548
+    },
+    {
+      "start": 6.66,
+      "end": 6.78,
+      "word": " few",
+      "probability": 0.99755
+    },
+    {
+      "start": 6.78,
+      "end": 6.96,
+      "word": " days",
+      "probability": 0.99855
+    },
+    {
+      "start": 6.96,
+      "end": 7.14,
+      "word": " on",
+      "probability": 0.99302
+    },
+    {
+      "start": 7.14,
+      "end": 7.26,
+      "word": " the",
+      "probability": 0.98503
+    },
+    {
+      "start": 7.26,
+      "end": 7.48,
+      "word": " island.",
+      "probability": 0.82977
+    },
+    {
+      "start": 8.16,
+      "end": 8.28,
+      "word": " They've",
+      "probability": 0.80345
+    },
+    {
+      "start": 8.28,
+      "end": 8.34,
+      "word": " been",
+      "probability": 0.99592
+    },
+    {
+      "start": 8.34,
+      "end": 8.44,
+      "word": " a",
+      "probability": 0.9971
+    },
+    {
+      "start": 8.44,
+      "end": 8.62,
+      "word": " real",
+      "probability": 0.99811
+    },
+    {
+      "start": 8.62,
+      "end": 8.88,
+      "word": " whirlwind.",
+      "probability": 0.97808
+    },
+    {
+      "start": 9.32,
+      "end": 9.34,
+      "word": " I've",
+      "probability": 0.99441
+    },
+    {
+      "start": 9.34,
+      "end": 9.48,
+      "word": " been",
+      "probability": 0.99378
+    },
+    {
+      "start": 9.48,
+      "end": 9.58,
+      "word": " stunned",
+      "probability": 0.89574
+    },
+    {
+      "start": 9.58,
+      "end": 9.84,
+      "word": " by",
+      "probability": 0.99615
+    },
+    {
+      "start": 9.84,
+      "end": 9.92,
+      "word": " a",
+      "probability": 0.85431
+    },
+    {
+      "start": 9.92,
+      "end": 10.04,
+      "word": " box",
+      "probability": 0.76162
+    },
+    {
+      "start": 10.04,
+      "end": 10.54,
+      "word": " jellyfish",
+      "probability": 0.9607
+    },
+    {
+      "start": 10.54,
+      "end": 11.3,
+      "word": " and",
+      "probability": 0.54489
+    },
+    {
+      "start": 11.3,
+      "end": 11.38,
+      "word": " a",
+      "probability": 0.89507
+    },
+    {
+      "start": 11.38,
+      "end": 11.72,
+      "word": " dingo",
+      "probability": 0.82818
+    },
+    {
+      "start": 11.72,
+      "end": 11.86,
+      "word": " ate",
+      "probability": 0.9819
+    },
+    {
+      "start": 11.86,
+      "end": 12.0,
+      "word": " my",
+      "probability": 0.99191
+    },
+    {
+      "start": 12.0,
+      "end": 12.28,
+      "word": " baby",
+      "probability": 0.99163
+    },
+    {
+      "start": 12.28,
+      "end": 12.58,
+      "word": " carrots.",
+      "probability": 0.98155
+    },
+    {
+      "start": 14.34,
+      "end": 14.78,
+      "word": " Wanted",
+      "probability": 0.39434
+    },
+    {
+      "start": 14.78,
+      "end": 15.1,
+      "word": " tourism",
+      "probability": 0.93082
+    },
+    {
+      "start": 15.1,
+      "end": 15.46,
+      "word": " queens",
+      "probability": 0.93199
+    },
+    {
+      "start": 15.46,
+      "end": 15.66,
+      "word": " on",
+      "probability": 0.42442
+    },
+    {
+      "start": 15.66,
+      "end": 15.98,
+      "word": " picky",
+      "probability": 0.5679
+    },
+    {
+      "start": 15.98,
+      "end": 16.06,
+      "word": " you",
+      "probability": 0.65519
+    },
+    {
+      "start": 16.06,
+      "end": 16.18,
+      "word": " for",
+      "probability": 0.9939
+    },
+    {
+      "start": 16.18,
+      "end": 16.34,
+      "word": " this",
+      "probability": 0.99779
+    },
+    {
+      "start": 16.34,
+      "end": 16.56,
+      "word": " job.",
+      "probability": 0.89003
+    },
+    {
+      "start": 17.36,
+      "end": 17.42,
+      "word": " We'll",
+      "probability": 0.829
+    },
+    {
+      "start": 17.42,
+      "end": 17.54,
+      "word": " like",
+      "probability": 0.98728
+    },
+    {
+      "start": 17.54,
+      "end": 17.72,
+      "word": " some",
+      "probability": 0.99792
+    },
+    {
+      "start": 17.72,
+      "end": 17.96,
+      "word": " other",
+      "probability": 0.99267
+    },
+    {
+      "start": 17.96,
+      "end": 18.3,
+      "word": " applicants.",
+      "probability": 0.9908
+    },
+    {
+      "start": 18.66,
+      "end": 18.74,
+      "word": " I'm",
+      "probability": 0.73761
+    },
+    {
+      "start": 18.74,
+      "end": 19.2,
+      "word": " personable",
+      "probability": 0.94078
+    },
+    {
+      "start": 19.2,
+      "end": 19.42,
+      "word": " and",
+      "probability": 0.62993
+    },
+    {
+      "start": 19.42,
+      "end": 19.58,
+      "word": " outgoing,",
+      "probability": 0.98781
+    },
+    {
+      "start": 20.14,
+      "end": 20.28,
+      "word": " energetic,",
+      "probability": 0.99952
+    },
+    {
+      "start": 20.56,
+      "end": 20.86,
+      "word": " fun,",
+      "probability": 0.99906
+    },
+    {
+      "start": 20.94,
+      "end": 21.16,
+      "word": " loving",
+      "probability": 0.99787
+    },
+    {
+      "start": 21.16,
+      "end": 21.38,
+      "word": " and",
+      "probability": 0.75214
+    },
+    {
+      "start": 21.38,
+      "end": 22.02,
+      "word": " adventuresome.",
+      "probability": 0.80003
+    },
+    {
+      "start": 22.34,
+      "end": 22.42,
+      "word": " But",
+      "probability": 0.89968
+    },
+    {
+      "start": 22.42,
+      "end": 22.52,
+      "word": " I",
+      "probability": 0.98184
+    },
+    {
+      "start": 22.52,
+      "end": 22.7,
+      "word": " stand",
+      "probability": 0.99105
+    },
+    {
+      "start": 22.7,
+      "end": 22.98,
+      "word": " even",
+      "probability": 0.98035
+    },
+    {
+      "start": 22.98,
+      "end": 23.2,
+      "word": " farther",
+      "probability": 0.9911
+    },
+    {
+      "start": 23.2,
+      "end": 23.52,
+      "word": " out",
+      "probability": 0.99265
+    },
+    {
+      "start": 23.52,
+      "end": 23.7,
+      "word": " from",
+      "probability": 0.99525
+    },
+    {
+      "start": 23.7,
+      "end": 23.82,
+      "word": " the",
+      "probability": 0.99822
+    },
+    {
+      "start": 23.82,
+      "end": 24.0,
+      "word": " crowd.",
+      "probability": 0.99823
+    },
+    {
+      "start": 24.38,
+      "end": 24.54,
+      "word": " I'm",
+      "probability": 0.99307
+    },
+    {
+      "start": 24.54,
+      "end": 24.6,
+      "word": " a",
+      "probability": 0.99552
+    },
+    {
+      "start": 24.6,
+      "end": 24.84,
+      "word": " pro",
+      "probability": 0.97555
+    },
+    {
+      "start": 24.84,
+      "end": 25.38,
+      "word": "-photographer",
+      "probability": 0.77635
+    },
+    {
+      "start": 25.38,
+      "end": 25.68,
+      "word": " and",
+      "probability": 0.81113
+    },
+    {
+      "start": 25.68,
+      "end": 25.82,
+      "word": " it's",
+      "probability": 0.99416
+    },
+    {
+      "start": 25.82,
+      "end": 25.96,
+      "word": " my",
+      "probability": 0.99861
+    },
+    {
+      "start": 25.96,
+      "end": 26.44,
+      "word": " passion",
+      "probability": 0.9985
+    },
+    {
+      "start": 26.44,
+      "end": 26.64,
+      "word": " to",
+      "probability": 0.99564
+    },
+    {
+      "start": 26.64,
+      "end": 26.82,
+      "word": " create",
+      "probability": 0.97703
+    },
+    {
+      "start": 26.82,
+      "end": 27.34,
+      "word": " breathtaking",
+      "probability": 0.96421
+    },
+    {
+      "start": 27.34,
+      "end": 27.76,
+      "word": " images",
+      "probability": 0.9994
+    },
+    {
+      "start": 27.76,
+      "end": 28.0,
+      "word": " of",
+      "probability": 0.99889
+    },
+    {
+      "start": 28.0,
+      "end": 28.22,
+      "word": " nature",
+      "probability": 0.99539
+    },
+    {
+      "start": 28.22,
+      "end": 28.54,
+      "word": " and",
+      "probability": 0.97887
+    },
+    {
+      "start": 28.54,
+      "end": 28.66,
+      "word": " to",
+      "probability": 0.97366
+    },
+    {
+      "start": 28.66,
+      "end": 28.84,
+      "word": " make",
+      "probability": 0.99913
+    },
+    {
+      "start": 28.84,
+      "end": 29.18,
+      "word": " people",
+      "probability": 0.99954
+    },
+    {
+      "start": 29.18,
+      "end": 29.38,
+      "word": " want",
+      "probability": 0.91293
+    },
+    {
+      "start": 29.38,
+      "end": 29.48,
+      "word": " to",
+      "probability": 0.18142
+    },
+    {
+      "start": 29.48,
+      "end": 29.82,
+      "word": " travel.",
+      "probability": 0.83371
+    },
+    {
+      "start": 30.2,
+      "end": 30.46,
+      "word": " Tourism",
+      "probability": 0.07216
+    },
+    {
+      "start": 30.46,
+      "end": 30.9,
+      "word": " Queens",
+      "probability": 0.49237
+    },
+    {
+      "start": 30.9,
+      "end": 31.18,
+      "word": " are",
+      "probability": 0.3786
+    },
+    {
+      "start": 31.18,
+      "end": 31.38,
+      "word": " new.",
+      "probability": 0.98566
+    },
+    {
+      "start": 31.58,
+      "end": 31.7,
+      "word": " could",
+      "probability": 0.69705
+    },
+    {
+      "start": 31.7,
+      "end": 31.92,
+      "word": " bring",
+      "probability": 0.99344
+    },
+    {
+      "start": 31.92,
+      "end": 32.18,
+      "word": " no",
+      "probability": 0.79489
+    },
+    {
+      "start": 32.18,
+      "end": 32.44,
+      "word": " skills",
+      "probability": 0.98817
+    },
+    {
+      "start": 32.44,
+      "end": 32.7,
+      "word": " to",
+      "probability": 0.99456
+    },
+    {
+      "start": 32.7,
+      "end": 32.94,
+      "word": " play",
+      "probability": 0.99529
+    },
+    {
+      "start": 32.94,
+      "end": 33.42,
+      "word": " here",
+      "probability": 0.92683
+    },
+    {
+      "start": 33.42,
+      "end": 33.54,
+      "word": " at",
+      "probability": 0.93601
+    },
+    {
+      "start": 33.54,
+      "end": 33.64,
+      "word": " the",
+      "probability": 0.89705
+    },
+    {
+      "start": 33.64,
+      "end": 33.82,
+      "word": " reef.",
+      "probability": 0.43157
+    },
+    {
+      "start": 34.38,
+      "end": 34.6,
+      "word": " What",
+      "probability": 0.93471
+    },
+    {
+      "start": 34.6,
+      "end": 34.76,
+      "word": " else?",
+      "probability": 0.99489
+    },
+    {
+      "start": 35.34,
+      "end": 35.46,
+      "word": " I",
+      "probability": 0.96058
+    },
+    {
+      "start": 35.46,
+      "end": 35.64,
+      "word": " love",
+      "probability": 0.53318
+    },
+    {
+      "start": 35.64,
+      "end": 35.92,
+      "word": " to",
+      "probability": 0.99324
+    },
+    {
+      "start": 35.92,
+      "end": 36.1,
+      "word": " tell",
+      "probability": 0.99305
+    },
+    {
+      "start": 36.1,
+      "end": 36.32,
+      "word": " travel",
+      "probability": 0.98484
+    },
+    {
+      "start": 36.32,
+      "end": 36.7,
+      "word": " stories,",
+      "probability": 0.99866
+    },
+    {
+      "start": 37.28,
+      "end": 37.38,
+      "word": " and",
+      "probability": 0.97359
+    },
+    {
+      "start": 37.38,
+      "end": 37.66,
+      "word": " that's",
+      "probability": 0.99244
+    },
+    {
+      "start": 37.66,
+      "end": 37.78,
+      "word": " when",
+      "probability": 0.9939
+    },
+    {
+      "start": 37.78,
+      "end": 37.88,
+      "word": " the",
+      "probability": 0.95016
+    },
+    {
+      "start": 37.88,
+      "end": 38.26,
+      "word": " walrus",
+      "probability": 0.73813
+    },
+    {
+      "start": 38.26,
+      "end": 38.54,
+      "word": " leapt",
+      "probability": 0.95984
+    },
+    {
+      "start": 38.54,
+      "end": 38.88,
+      "word": " out",
+      "probability": 0.99888
+    },
+    {
+      "start": 38.88,
+      "end": 39.02,
+      "word": " of",
+      "probability": 0.99069
+    },
+    {
+      "start": 39.02,
+      "end": 39.14,
+      "word": " the",
+      "probability": 0.99547
+    },
+    {
+      "start": 39.14,
+      "end": 39.34,
+      "word": " bushes.",
+      "probability": 0.99291
+    },
+    {
+      "start": 40.64,
+      "end": 41.08,
+      "word": " Having",
+      "probability": 0.31218
+    },
+    {
+      "start": 41.08,
+      "end": 41.52,
+      "word": " been",
+      "probability": 0.98243
+    },
+    {
+      "start": 41.52,
+      "end": 41.66,
+      "word": " adventures",
+      "probability": 0.43899
+    },
+    {
+      "start": 41.66,
+      "end": 42.3,
+      "word": " around",
+      "probability": 0.99337
+    },
+    {
+      "start": 42.3,
+      "end": 42.5,
+      "word": " the",
+      "probability": 0.99844
+    },
+    {
+      "start": 42.5,
+      "end": 42.64,
+      "word": " globe,",
+      "probability": 0.99494
+    },
+    {
+      "start": 42.64,
+      "end": 43.02,
+      "word": " I",
+      "probability": 0.9971
+    },
+    {
+      "start": 43.02,
+      "end": 43.18,
+      "word": " know",
+      "probability": 0.99884
+    },
+    {
+      "start": 43.18,
+      "end": 43.34,
+      "word": " how",
+      "probability": 0.99709
+    },
+    {
+      "start": 43.34,
+      "end": 43.46,
+      "word": " to",
+      "probability": 0.9982
+    },
+    {
+      "start": 43.46,
+      "end": 43.62,
+      "word": " tell",
+      "probability": 0.99772
+    },
+    {
+      "start": 43.62,
+      "end": 43.74,
+      "word": " the",
+      "probability": 0.99501
+    },
+    {
+      "start": 43.74,
+      "end": 43.88,
+      "word": " world",
+      "probability": 0.99611
+    },
+    {
+      "start": 43.88,
+      "end": 44.12,
+      "word": " about",
+      "probability": 0.99806
+    },
+    {
+      "start": 44.12,
+      "end": 44.3,
+      "word": " my",
+      "probability": 0.99491
+    },
+    {
+      "start": 44.3,
+      "end": 44.6,
+      "word": " time",
+      "probability": 0.9986
+    },
+    {
+      "start": 44.6,
+      "end": 44.86,
+      "word": " here",
+      "probability": 0.97765
+    },
+    {
+      "start": 44.86,
+      "end": 45.02,
+      "word": " on",
+      "probability": 0.96561
+    },
+    {
+      "start": 45.02,
+      "end": 45.14,
+      "word": " the",
+      "probability": 0.83451
+    },
+    {
+      "start": 45.14,
+      "end": 45.32,
+      "word": " reef,",
+      "probability": 0.91531
+    },
+    {
+      "start": 45.62,
+      "end": 45.76,
+      "word": " to",
+      "probability": 0.99368
+    },
+    {
+      "start": 45.76,
+      "end": 45.92,
+      "word": " talk",
+      "probability": 0.99858
+    },
+    {
+      "start": 45.92,
+      "end": 46.14,
+      "word": " about",
+      "probability": 0.99851
+    },
+    {
+      "start": 46.14,
+      "end": 46.3,
+      "word": " the",
+      "probability": 0.98781
+    },
+    {
+      "start": 46.3,
+      "end": 46.56,
+      "word": " great",
+      "probability": 0.96331
+    },
+    {
+      "start": 46.56,
+      "end": 46.96,
+      "word": " moments",
+      "probability": 0.99658
+    },
+    {
+      "start": 46.96,
+      "end": 47.36,
+      "word": " and",
+      "probability": 0.88579
+    },
+    {
+      "start": 47.36,
+      "end": 47.58,
+      "word": " the",
+      "probability": 0.94281
+    },
+    {
+      "start": 47.58,
+      "end": 48.44,
+      "word": " adventures",
+      "probability": 0.99145
+    },
+    {
+      "start": 48.44,
+      "end": 48.86,
+      "word": " with",
+      "probability": 0.98877
+    },
+    {
+      "start": 48.86,
+      "end": 49.46,
+      "word": " enthusiasm",
+      "probability": 0.99178
+    },
+    {
+      "start": 49.98,
+      "end": 50.2,
+      "word": " and",
+      "probability": 0.98755
+    },
+    {
+      "start": 50.2,
+      "end": 50.52,
+      "word": " humor.",
+      "probability": 0.97961
+    },
+    {
+      "start": 51.66,
+      "end": 51.72,
+      "word": " In",
+      "probability": 0.99014
+    },
+    {
+      "start": 51.72,
+      "end": 51.98,
+      "word": " short,",
+      "probability": 0.99845
+    },
+    {
+      "start": 52.3,
+      "end": 52.34,
+      "word": " tourism",
+      "probability": 0.90297
+    },
+    {
+      "start": 52.34,
+      "end": 52.72,
+      "word": " Queens",
+      "probability": 0.85658
+    },
+    {
+      "start": 52.72,
+      "end": 52.94,
+      "word": " are",
+      "probability": 0.78127
+    },
+    {
+      "start": 52.94,
+      "end": 53.12,
+      "word": " new.",
+      "probability": 0.99595
+    },
+    {
+      "start": 53.36,
+      "end": 53.38,
+      "word": " I",
+      "probability": 0.99758
+    },
+    {
+      "start": 53.38,
+      "end": 53.54,
+      "word": " could",
+      "probability": 0.96612
+    },
+    {
+      "start": 53.54,
+      "end": 53.72,
+      "word": " show",
+      "probability": 0.98012
+    },
+    {
+      "start": 53.72,
+      "end": 53.84,
+      "word": " off",
+      "probability": 0.91637
+    },
+    {
+      "start": 53.84,
+      "end": 54.16,
+      "word": " Hamilton",
+      "probability": 0.94827
+    },
+    {
+      "start": 54.16,
+      "end": 54.5,
+      "word": " Island",
+      "probability": 0.97222
+    },
+    {
+      "start": 54.5,
+      "end": 54.7,
+      "word": " and",
+      "probability": 0.88152
+    },
+    {
+      "start": 54.7,
+      "end": 54.78,
+      "word": " the",
+      "probability": 0.99554
+    },
+    {
+      "start": 54.78,
+      "end": 54.98,
+      "word": " rest",
+      "probability": 0.9981
+    },
+    {
+      "start": 54.98,
+      "end": 55.18,
+      "word": " of",
+      "probability": 0.98006
+    },
+    {
+      "start": 55.18,
+      "end": 55.28,
+      "word": " the",
+      "probability": 0.98232
+    },
+    {
+      "start": 55.28,
+      "end": 55.48,
+      "word": " Great",
+      "probability": 0.77959
+    },
+    {
+      "start": 55.48,
+      "end": 55.68,
+      "word": " Barrier",
+      "probability": 0.96811
+    },
+    {
+      "start": 55.68,
+      "end": 56.04,
+      "word": " Reef",
+      "probability": 0.99472
+    },
+    {
+      "start": 56.04,
+      "end": 56.46,
+      "word": " and",
+      "probability": 0.56679
+    },
+    {
+      "start": 56.46,
+      "end": 56.54,
+      "word": " the",
+      "probability": 0.92633
+    },
+    {
+      "start": 56.54,
+      "end": 56.74,
+      "word": " most",
+      "probability": 0.99337
+    },
+    {
+      "start": 56.74,
+      "end": 57.44,
+      "word": " enticing",
+      "probability": 0.99769
+    },
+    {
+      "start": 57.44,
+      "end": 57.68,
+      "word": " and",
+      "probability": 0.99128
+    },
+    {
+      "start": 57.68,
+      "end": 57.96,
+      "word": " attractive",
+      "probability": 0.99842
+    },
+    {
+      "start": 57.96,
+      "end": 58.36,
+      "word": " way",
+      "probability": 0.99528
+    },
+    {
+      "start": 58.36,
+      "end": 58.74,
+      "word": " possible.",
+      "probability": 0.98357
+    },
+    {
+      "start": 58.74,
+      "end": 58.84,
+      "word": " a",
+      "probability": 0.11382
+    },
+    {
+      "start": 58.84,
+      "end": 58.96,
+      "word": " ball.",
+      "probability": 0.28982
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 4.58,
+      "text": " Good morning. I'm Joshua Cripps, the new caretaker for Hamilton Island. Let's start with some questions."
+    },
+    {
+      "start": 5.38,
+      "end": 8.88,
+      "text": " Josh tells us about your first few days on the island. They've been a real whirlwind."
+    },
+    {
+      "start": 9.32,
+      "end": 12.58,
+      "text": " I've been stunned by a box jellyfish and a dingo ate my baby carrots."
+    },
+    {
+      "start": 14.34,
+      "end": 18.3,
+      "text": " Wanted tourism queens on picky you for this job. We'll like some other applicants."
+    },
+    {
+      "start": 18.66,
+      "end": 22.02,
+      "text": " I'm personable and outgoing, energetic, fun, loving and adventuresome."
+    },
+    {
+      "start": 22.34,
+      "end": 29.38,
+      "text": " But I stand even farther out from the crowd. I'm a pro-photographer and it's my passion to create breathtaking images of nature and to make people want"
+    },
+    {
+      "start": 29.38,
+      "end": 29.82,
+      "text": " to travel."
+    },
+    {
+      "start": 30.2,
+      "end": 31.38,
+      "text": " Tourism Queens are new."
+    },
+    {
+      "start": 31.58,
+      "end": 33.82,
+      "text": " I could bring no skills to play here at the reef."
+    },
+    {
+      "start": 34.38,
+      "end": 34.76,
+      "text": " What else?"
+    },
+    {
+      "start": 35.34,
+      "end": 39.34,
+      "text": " I love to tell travel stories, and that's when the walrus leapt out of the bushes."
+    },
+    {
+      "start": 40.64,
+      "end": 44.6,
+      "text": " Having been adventures around the globe, I know how to tell the world about my time"
+    },
+    {
+      "start": 44.6,
+      "end": 49.46,
+      "text": " here on the reef, to talk about the great moments and the adventures with enthusiasm"
+    },
+    {
+      "start": 49.98,
+      "end": 50.52,
+      "text": " and humor."
+    },
+    {
+      "start": 51.66,
+      "end": 53.12,
+      "text": " In short, tourism Queens are new."
+    },
+    {
+      "start": 53.36,
+      "end": 56.74,
+      "text": " I could show off Hamilton Island and the rest of the Great Barrier Reef and the most"
+    },
+    {
+      "start": 56.74,
+      "end": 58.74,
+      "text": " enticing and attractive way possible."
+    },
+    {
+      "start": 58.74,
+      "end": 58.96,
+      "text": " It's a ball."
+    }
+  ],
+  "created_at": "2026-12-07T13:27:42.175272+08:00"
+}

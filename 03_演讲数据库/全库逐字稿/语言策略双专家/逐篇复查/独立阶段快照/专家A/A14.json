@@ -1,0 +1,135 @@
+{
+  "id": "A14",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "Have you ever thought about how long you sit each day?",
+      "occurrence": 0,
+      "reason": "邀请听众反思久坐时长。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Have you ever thought about how long you sit each day?",
+      "occurrence": 0,
+      "reason": "you将问题指向听众日常。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "it’s over nine and a half hours — more than we sleep.",
+      "occurrence": 0,
+      "reason": "用睡眠时长参照重新呈现久坐九个半小时的尺度。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "more than we sleep.",
+      "occurrence": 0,
+      "reason": "we将听众纳入日常作息比较。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "costing our economy billions each year.",
+      "occurrence": 0,
+      "reason": "our指加拿大国家共同体，是否实际包含原听众需场合证据。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "We weren’t made to sit this much — and our chairs weren’t made to help us.",
+      "occurrence": 0,
+      "reason": "we/our/us共同指向久坐人群和听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "most of us don’t even notice we’re slouching…",
+      "occurrence": 0,
+      "reason": "us/we将听众纳入未觉察姿势的人群。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "a smart haptic chair that acts like a gentle coach.",
+      "occurrence": 0,
+      "reason": "以温和教练解释智能座椅的提醒角色。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "It senses how you sit — and when your posture slips, it gives a soft vibration to remind you.",
+      "occurrence": 0,
+      "reason": "you/your让听众代入使用体验。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "If you’ve been sitting too long, it nudges you to stand, stretch, and reset.",
+      "occurrence": 0,
+      "reason": "you让听众代入久坐后的提醒。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "it learns your habits, becoming more personalized",
+      "occurrence": 0,
+      "reason": "your指向听众个性化体验。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "like a wellness companion built right into your chair.",
+      "occurrence": 0,
+      "reason": "用健康伙伴形象解释座椅持续个性化支持。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "like a wellness companion built right into your chair.",
+      "occurrence": 0,
+      "reason": "your将座椅联系听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "maybe it’s time our chairs did more than just support us.",
+      "occurrence": 0,
+      "reason": "our/us共同指向讲者与听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Maybe they should care for us too.",
+      "occurrence": 0,
+      "reason": "us将结尾愿景联系听众。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "保留候选并标不确定：our指加拿大国家共同体，是否实际包含原听众需场合证据。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

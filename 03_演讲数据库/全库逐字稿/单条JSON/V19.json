@@ -1,0 +1,294 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=iW9SKcza27Y",
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 5.2,
+      "text": "Hey, I'm Zarif, co-founder and CEO of"
+    },
+    {
+      "start": 3.12,
+      "end": 7.12,
+      "text": "Nexa. Now, I'm going to take a random"
+    },
+    {
+      "start": 5.2,
+      "end": 9.36,
+      "text": "guess and say that you probably don't"
+    },
+    {
+      "start": 7.12,
+      "end": 12.0,
+      "text": "spend that much time daily thinking"
+    },
+    {
+      "start": 9.36,
+      "end": 13.679,
+      "text": "about the health of cattle. But I'm here"
+    },
+    {
+      "start": 12.0,
+      "end": 16.0,
+      "text": "to tell you that this is actually an"
+    },
+    {
+      "start": 13.679,
+      "end": 19.72,
+      "text": "incredibly important problem because"
+    },
+    {
+      "start": 16.0,
+      "end": 22.88,
+      "text": "worldwide farmers lose more than $350"
+    },
+    {
+      "start": 19.72,
+      "end": 27.119,
+      "text": "billion to livestock health issues. Now,"
+    },
+    {
+      "start": 22.88,
+      "end": 29.119,
+      "text": "here in the US, 70 to 90% of farms"
+    },
+    {
+      "start": 27.119,
+      "end": 31.279,
+      "text": "monitor their cattle health through"
+    },
+    {
+      "start": 29.119,
+      "end": 33.52,
+      "text": "manual inspection, where farmers"
+    },
+    {
+      "start": 31.279,
+      "end": 35.36,
+      "text": "basically just spend hours per day"
+    },
+    {
+      "start": 33.52,
+      "end": 37.28,
+      "text": "looking at their animals, trying to"
+    },
+    {
+      "start": 35.36,
+      "end": 40.079,
+      "text": "assess their condition. And as you can"
+    },
+    {
+      "start": 37.28,
+      "end": 42.399,
+      "text": "imagine, this subjective process can't"
+    },
+    {
+      "start": 40.079,
+      "end": 44.079,
+      "text": "really catch health issues until they"
+    },
+    {
+      "start": 42.399,
+      "end": 46.64,
+      "text": "already start spreading through a herd"
+    },
+    {
+      "start": 44.079,
+      "end": 48.48,
+      "text": "and causing massive losses. An existing"
+    },
+    {
+      "start": 46.64,
+      "end": 50.8,
+      "text": "technology to monitor cattle health"
+    },
+    {
+      "start": 48.48,
+      "end": 53.68,
+      "text": "takes a form of wearable collars and ear"
+    },
+    {
+      "start": 50.8,
+      "end": 56.079,
+      "text": "tags. And because they sit outside"
+    },
+    {
+      "start": 53.68,
+      "end": 57.76,
+      "text": "thick, impenetrable animal skin, they"
+    },
+    {
+      "start": 56.079,
+      "end": 60.719,
+      "text": "don't really collect any useful health"
+    },
+    {
+      "start": 57.76,
+      "end": 62.719,
+      "text": "metrics. So, enter Nexa. We're building"
+    },
+    {
+      "start": 60.719,
+      "end": 64.64,
+      "text": "injectable microchips to monitor the"
+    },
+    {
+      "start": 62.719,
+      "end": 67.439,
+      "text": "health of cattle so that we can save"
+    },
+    {
+      "start": 64.64,
+      "end": 69.52,
+      "text": "farmers time and money. The core of our"
+    },
+    {
+      "start": 67.439,
+      "end": 72.32,
+      "text": "system is a subcutaneous sensor board"
+    },
+    {
+      "start": 69.52,
+      "end": 74.24,
+      "text": "that goes underneath the skin of cattle"
+    },
+    {
+      "start": 72.32,
+      "end": 76.4,
+      "text": "at the base of their ear. And because"
+    },
+    {
+      "start": 74.24,
+      "end": 78.72,
+      "text": "it's subcutaneous, our hardware can"
+    },
+    {
+      "start": 76.4,
+      "end": 80.64,
+      "text": "collect highfidelity data that can lead"
+    },
+    {
+      "start": 78.72,
+      "end": 82.799,
+      "text": "to actionable insights. We're starting"
+    },
+    {
+      "start": 80.64,
+      "end": 84.72,
+      "text": "with nearrealtime physiological signals"
+    },
+    {
+      "start": 82.799,
+      "end": 86.64,
+      "text": "like heart rate, breathing rate, blood"
+    },
+    {
+      "start": 84.72,
+      "end": 88.96,
+      "text": "oxygen, and temperature that will use to"
+    },
+    {
+      "start": 86.64,
+      "end": 90.72,
+      "text": "do automated early detection of bovine"
+    },
+    {
+      "start": 88.96,
+      "end": 93.6,
+      "text": "respiratory disease, which is the most"
+    },
+    {
+      "start": 90.72,
+      "end": 95.439,
+      "text": "common and costly cattle health issue."
+    },
+    {
+      "start": 93.6,
+      "end": 97.68,
+      "text": "We estimate that just this first version"
+    },
+    {
+      "start": 95.439,
+      "end": 100.24,
+      "text": "of our product can increase profits for"
+    },
+    {
+      "start": 97.68,
+      "end": 103.28,
+      "text": "an average large cattle operation by up"
+    },
+    {
+      "start": 100.24,
+      "end": 105.36,
+      "text": "to 15% while also cutting down on the"
+    },
+    {
+      "start": 103.28,
+      "end": 107.04,
+      "text": "time that farmers have to spend manually"
+    },
+    {
+      "start": 105.36,
+      "end": 108.799,
+      "text": "checking up on their animals. In the"
+    },
+    {
+      "start": 107.04,
+      "end": 110.64,
+      "text": "future, we'll collect even more data and"
+    },
+    {
+      "start": 108.799,
+      "end": 112.799,
+      "text": "detect a wider variety of cattle health"
+    },
+    {
+      "start": 110.64,
+      "end": 114.64,
+      "text": "issues. So, right now, we're hard at"
+    },
+    {
+      "start": 112.799,
+      "end": 117.119,
+      "text": "work getting our already patent pending"
+    },
+    {
+      "start": 114.64,
+      "end": 119.6,
+      "text": "technology ready for planned animal"
+    },
+    {
+      "start": 117.119,
+      "end": 122.0,
+      "text": "trials at Calpaly Pomona over this"
+    },
+    {
+      "start": 119.6,
+      "end": 123.439,
+      "text": "upcoming summer 2025. We'd love to"
+    },
+    {
+      "start": 122.0,
+      "end": 127.36,
+      "text": "answer any questions and we hope that"
+    },
+    {
+      "start": 123.439,
+      "end": 127.36,
+      "text": "you're as excited about Nexa as we"
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=iW9SKcza27Y",
+  "caption_type": "自动字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:48.938140+08:00",
+  "source_page": "https://www.youtube.com/watch?v=iW9SKcza27Y",
+  "video_metadata": {
+    "title": "Pitch Video - Nexa Labs",
+    "author": "Zarif Azher",
+    "lengthSeconds": "126",
+    "videoId": "iW9SKcza27Y"
+  }
+}

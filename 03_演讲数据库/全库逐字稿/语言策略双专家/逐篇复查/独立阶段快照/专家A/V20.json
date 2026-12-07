@@ -1,0 +1,71 @@
+{
+  "id": "V20",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Filipinos are known for our hospitality.",
+      "occurrence": 0,
+      "reason": "our以菲律宾共同体联系听众，现场群体不明。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "诉诸共享知识",
+      "quote": "Filipinos are known for our hospitality.",
+      "occurrence": 0,
+      "reason": "将菲律宾人好客呈现为公认认识。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "Traditional relieved food like instant noodles",
+      "occurrence": 0,
+      "reason": "以方便面例证救灾食品。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "How do we achieve this?",
+      "occurrence": 0,
+      "reason": "设问引出分销策略。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "partner with us and join our mission",
+      "occurrence": 0,
+      "reason": "邀请听众合作加入使命。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "our nation",
+      "occurrence": 0,
+      "reason": "our以共同国家身份联系目标听众，具体受众待核。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you very much.",
+      "occurrence": 0,
+      "reason": "直接感谢听众。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "删除旁语：灾害来访比喻引入后续救灾食品主线，不能仅因幽默就认作暂离命题。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

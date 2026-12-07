@@ -1,0 +1,24 @@
+{
+  "id": "V43",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "we are not just creating jewellery, we're creating livelihoods, personality, and income opportunities.",
+      "occurrence": 0,
+      "reason": "将珠宝业务转述为生计、个性与收入的实际意义。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "向听众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

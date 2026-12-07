@@ -1,0 +1,40 @@
+{
+  "id": "V41",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we're paying for the cure when prevention is right there.",
+      "occurrence": 0,
+      "reason": "we将学校社会成本共同化。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "age appropriate cinematic films from a stranger offering the lift through a stranger messaging them online.",
+      "occurrence": 0,
+      "reason": "以搭便车与网络陌生消息说明安全场景。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Help me make safety a reflex, not a memory.",
+      "occurrence": 0,
+      "reason": "请求听众支持安全训练。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Work for safe story for every child deserves to be safe.",
+      "occurrence": 0,
+      "reason": "字幕Work疑Vote，可能为支持请求，需校听。",
+      "uncertain": true
+    }
+  ],
+  "notes": ""
+}

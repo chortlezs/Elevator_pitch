@@ -1,0 +1,35 @@
+{
+  "id": "V43",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "we are not just creating jewellery, we're creating livelihoods, personality, and income opportunities.",
+      "occurrence": 0,
+      "reason": "总结商业社会价值，是否重述既述意义或宣传口号有边界。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "向听众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "保留候选并标不确定：总结商业社会价值，是否重述既述意义或宣传口号有边界。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "V43：与B对照本篇全文后，保留重述、观众指称；相关原句与当前听众或被解释内容的关系可辨。其中1处原不确定继续待核。",
+    "changes": []
+  }
+}

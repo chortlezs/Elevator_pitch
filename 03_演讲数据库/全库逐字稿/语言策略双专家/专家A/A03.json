@@ -1,0 +1,176 @@
+{
+  "id": "A03",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "So we all love cookies, right?",
+      "occurrence": 0,
+      "reason": "以反问寻求听众认同并引出双关。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "So we all love cookies, right?",
+      "occurrence": 0,
+      "reason": "包容性we将听众纳入共同喜好。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "诉诸共享知识",
+      "quote": "So we all love cookies, right?",
+      "occurrence": 0,
+      "reason": "把喜欢饼干呈现为共同经验。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "the only kind we almost always reject are the digital ones.",
+      "occurrence": 0,
+      "reason": "we联系听众对网络cookie的共同体验。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "in today's chronically online world, data is our true currency.",
+      "occurrence": 0,
+      "reason": "our将数据价值联系讲者与听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "a true random number generator. Essentially, the devices that convert natural, unpredictable chaos into zeros, random zeros and ones.",
+      "occurrence": 0,
+      "reason": "以工作机制解释真随机数生成器。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "like using flickering of lava lamps in a San Francisco headquartered or lithography patterned complicated circuit.",
+      "occurrence": 0,
+      "reason": "列举当前随机数生成技术；字幕技术名词不清。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "these nanotubes are nano magnets that can host these whirlpools of magnetic dipoles.",
+      "occurrence": 0,
+      "reason": "解释纳米管的磁性结构。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "You can see over there.",
+      "occurrence": 0,
+      "reason": "指向正在观看示意内容的听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "You can see over there.",
+      "occurrence": 0,
+      "reason": "引导听众观看指定位置。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "with microwaves, you can actually push these whirlpools or vortices into a magnetic storm",
+      "occurrence": 0,
+      "reason": "将听众置于想象操作过程。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "So how are you going to detect them and then convert them into zeros and ones?",
+      "occurrence": 0,
+      "reason": "用问句引导听众思考检测问题。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "So how are you going to detect them and then convert them into zeros and ones?",
+      "occurrence": 0,
+      "reason": "you邀请听众设想解决任务。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "附带评论",
+      "quote": "You heard it right.",
+      "occurrence": 0,
+      "reason": "短暂停下技术说明，以对听众的口语评论建立关系。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "You heard it right.",
+      "occurrence": 0,
+      "reason": "直接对听众的听闻作评论。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "Diamond, but very tiny.",
+      "occurrence": 0,
+      "reason": "把纳米金刚石用普通尺度语言再表达。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "You shine a green laser at it, and it shines back at you with a red light.",
+      "occurrence": 0,
+      "reason": "邀请听众代入激光照射过程。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "as you can see, it's extremely nonlinear.",
+      "occurrence": 0,
+      "reason": "you将听众作为图示观察者。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "as you can see, it's extremely nonlinear.",
+      "occurrence": 0,
+      "reason": "指引听众注意图示中的非线性。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you have captured the random number generator djinn in a bottle that will futureproof your data.",
+      "occurrence": 0,
+      "reason": "you/your将结果利益指向听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "明确向听众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

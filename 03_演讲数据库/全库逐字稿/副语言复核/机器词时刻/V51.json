@@ -1,0 +1,1013 @@
+{
+  "video_id": "V51",
+  "audio_sha256": "652ea9be285e49798a5d83c845d34c686c0ce870b99beb2a5a10ff0e101a3b55",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 15.47,
+      "end": 16.03,
+      "word": " My",
+      "probability": 0.76491
+    },
+    {
+      "start": 16.03,
+      "end": 16.19,
+      "word": " name",
+      "probability": 0.99085
+    },
+    {
+      "start": 16.19,
+      "end": 16.43,
+      "word": " is",
+      "probability": 0.99609
+    },
+    {
+      "start": 16.43,
+      "end": 16.59,
+      "word": " Prince",
+      "probability": 0.35583
+    },
+    {
+      "start": 16.59,
+      "end": 16.87,
+      "word": " Abu",
+      "probability": 0.41595
+    },
+    {
+      "start": 16.87,
+      "end": 17.11,
+      "word": " Ghri",
+      "probability": 0.52301
+    },
+    {
+      "start": 17.11,
+      "end": 17.29,
+      "word": " and",
+      "probability": 0.65222
+    },
+    {
+      "start": 17.29,
+      "end": 17.41,
+      "word": " I",
+      "probability": 0.98867
+    },
+    {
+      "start": 17.41,
+      "end": 17.59,
+      "word": " work",
+      "probability": 0.83189
+    },
+    {
+      "start": 17.59,
+      "end": 17.77,
+      "word": " with",
+      "probability": 0.98628
+    },
+    {
+      "start": 17.77,
+      "end": 17.85,
+      "word": " the",
+      "probability": 0.90816
+    },
+    {
+      "start": 17.85,
+      "end": 18.11,
+      "word": " president",
+      "probability": 0.24486
+    },
+    {
+      "start": 18.11,
+      "end": 18.47,
+      "word": " and",
+      "probability": 0.78314
+    },
+    {
+      "start": 18.47,
+      "end": 18.67,
+      "word": " primary",
+      "probability": 0.49009
+    },
+    {
+      "start": 18.67,
+      "end": 19.05,
+      "word": " health",
+      "probability": 0.89855
+    },
+    {
+      "start": 19.05,
+      "end": 19.33,
+      "word": " care",
+      "probability": 0.99552
+    },
+    {
+      "start": 19.33,
+      "end": 19.83,
+      "word": " in",
+      "probability": 0.58718
+    },
+    {
+      "start": 19.83,
+      "end": 20.05,
+      "word": " Northern",
+      "probability": 0.2931
+    },
+    {
+      "start": 20.05,
+      "end": 20.45,
+      "word": " Ghana.",
+      "probability": 0.98654
+    },
+    {
+      "start": 20.95,
+      "end": 21.01,
+      "word": " My",
+      "probability": 0.26932
+    },
+    {
+      "start": 21.01,
+      "end": 21.33,
+      "word": " nutrition",
+      "probability": 0.96254
+    },
+    {
+      "start": 21.33,
+      "end": 21.69,
+      "word": " is",
+      "probability": 0.99297
+    },
+    {
+      "start": 21.69,
+      "end": 21.77,
+      "word": " a",
+      "probability": 0.74387
+    },
+    {
+      "start": 21.77,
+      "end": 21.93,
+      "word": " major",
+      "probability": 0.92675
+    },
+    {
+      "start": 21.93,
+      "end": 22.23,
+      "word": " challenge",
+      "probability": 0.74015
+    },
+    {
+      "start": 22.23,
+      "end": 22.53,
+      "word": " in",
+      "probability": 0.99147
+    },
+    {
+      "start": 22.53,
+      "end": 22.65,
+      "word": " this",
+      "probability": 0.99022
+    },
+    {
+      "start": 22.65,
+      "end": 22.87,
+      "word": " part",
+      "probability": 0.99482
+    },
+    {
+      "start": 22.87,
+      "end": 23.09,
+      "word": " of",
+      "probability": 0.99805
+    },
+    {
+      "start": 23.09,
+      "end": 23.21,
+      "word": " the",
+      "probability": 0.9721
+    },
+    {
+      "start": 23.21,
+      "end": 23.53,
+      "word": " country.",
+      "probability": 0.99578
+    },
+    {
+      "start": 24.19,
+      "end": 24.21,
+      "word": " And",
+      "probability": 0.79117
+    },
+    {
+      "start": 24.21,
+      "end": 24.35,
+      "word": " the",
+      "probability": 0.96077
+    },
+    {
+      "start": 24.35,
+      "end": 24.55,
+      "word": " onset",
+      "probability": 0.99828
+    },
+    {
+      "start": 24.55,
+      "end": 24.83,
+      "word": " of",
+      "probability": 0.99196
+    },
+    {
+      "start": 24.83,
+      "end": 24.95,
+      "word": " the",
+      "probability": 0.78074
+    },
+    {
+      "start": 24.95,
+      "end": 25.21,
+      "word": " COVID",
+      "probability": 0.94369
+    },
+    {
+      "start": 25.21,
+      "end": 25.61,
+      "word": "-19",
+      "probability": 0.98409
+    },
+    {
+      "start": 25.61,
+      "end": 25.83,
+      "word": " week",
+      "probability": 0.46966
+    },
+    {
+      "start": 25.83,
+      "end": 26.25,
+      "word": " disrupted",
+      "probability": 0.92318
+    },
+    {
+      "start": 26.25,
+      "end": 27.11,
+      "word": " supply",
+      "probability": 0.99002
+    },
+    {
+      "start": 27.11,
+      "end": 27.63,
+      "word": " chains,",
+      "probability": 0.95528
+    },
+    {
+      "start": 28.39,
+      "end": 28.59,
+      "word": " effective",
+      "probability": 0.19557
+    },
+    {
+      "start": 28.59,
+      "end": 28.97,
+      "word": " food",
+      "probability": 0.82734
+    },
+    {
+      "start": 28.97,
+      "end": 29.57,
+      "word": " supplementation",
+      "probability": 0.98253
+    },
+    {
+      "start": 29.57,
+      "end": 30.09,
+      "word": " programs",
+      "probability": 0.95029
+    },
+    {
+      "start": 30.09,
+      "end": 30.47,
+      "word": " in",
+      "probability": 0.9932
+    },
+    {
+      "start": 30.47,
+      "end": 30.63,
+      "word": " this",
+      "probability": 0.98483
+    },
+    {
+      "start": 30.63,
+      "end": 31.13,
+      "word": " area,",
+      "probability": 0.99786
+    },
+    {
+      "start": 31.65,
+      "end": 31.67,
+      "word": " and",
+      "probability": 0.76139
+    },
+    {
+      "start": 31.67,
+      "end": 31.81,
+      "word": " now",
+      "probability": 0.26298
+    },
+    {
+      "start": 31.81,
+      "end": 31.99,
+      "word": " there",
+      "probability": 0.45499
+    },
+    {
+      "start": 31.99,
+      "end": 32.17,
+      "word": " is",
+      "probability": 0.34972
+    },
+    {
+      "start": 32.17,
+      "end": 32.29,
+      "word": " a",
+      "probability": 0.43083
+    },
+    {
+      "start": 32.29,
+      "end": 32.51,
+      "word": " waste",
+      "probability": 0.20276
+    },
+    {
+      "start": 32.51,
+      "end": 32.73,
+      "word": " in",
+      "probability": 0.43466
+    },
+    {
+      "start": 32.73,
+      "end": 32.83,
+      "word": " the",
+      "probability": 0.97925
+    },
+    {
+      "start": 32.83,
+      "end": 33.15,
+      "word": " nutrition",
+      "probability": 0.81744
+    },
+    {
+      "start": 33.15,
+      "end": 33.43,
+      "word": " institutions",
+      "probability": 0.20818
+    },
+    {
+      "start": 33.43,
+      "end": 33.91,
+      "word": " of",
+      "probability": 0.94386
+    },
+    {
+      "start": 33.91,
+      "end": 34.21,
+      "word": " children",
+      "probability": 0.98651
+    },
+    {
+      "start": 34.21,
+      "end": 34.49,
+      "word": " under",
+      "probability": 0.98693
+    },
+    {
+      "start": 34.49,
+      "end": 34.85,
+      "word": " five",
+      "probability": 0.64519
+    },
+    {
+      "start": 34.85,
+      "end": 35.55,
+      "word": " in",
+      "probability": 0.91001
+    },
+    {
+      "start": 35.55,
+      "end": 35.87,
+      "word": " Northern",
+      "probability": 0.98841
+    },
+    {
+      "start": 35.87,
+      "end": 36.29,
+      "word": " Ghana.",
+      "probability": 0.99901
+    },
+    {
+      "start": 37.35,
+      "end": 37.91,
+      "word": " Despite",
+      "probability": 0.98309
+    },
+    {
+      "start": 37.91,
+      "end": 38.23,
+      "word": " these",
+      "probability": 0.86794
+    },
+    {
+      "start": 38.23,
+      "end": 38.77,
+      "word": " challenges,",
+      "probability": 0.99405
+    },
+    {
+      "start": 39.07,
+      "end": 39.11,
+      "word": " central",
+      "probability": 0.74615
+    },
+    {
+      "start": 39.11,
+      "end": 39.63,
+      "word": " government",
+      "probability": 0.9488
+    },
+    {
+      "start": 39.63,
+      "end": 39.99,
+      "word": " and",
+      "probability": 0.96361
+    },
+    {
+      "start": 39.99,
+      "end": 40.15,
+      "word": " donor",
+      "probability": 0.45213
+    },
+    {
+      "start": 40.15,
+      "end": 40.63,
+      "word": " support",
+      "probability": 0.98732
+    },
+    {
+      "start": 40.63,
+      "end": 41.21,
+      "word": " for",
+      "probability": 0.9358
+    },
+    {
+      "start": 41.21,
+      "end": 41.41,
+      "word": " food",
+      "probability": 0.97943
+    },
+    {
+      "start": 41.41,
+      "end": 42.05,
+      "word": " supplementation",
+      "probability": 0.8738
+    },
+    {
+      "start": 42.05,
+      "end": 42.57,
+      "word": " programs",
+      "probability": 0.97408
+    },
+    {
+      "start": 42.57,
+      "end": 42.83,
+      "word": " are",
+      "probability": 0.77481
+    },
+    {
+      "start": 42.83,
+      "end": 43.03,
+      "word": " doing",
+      "probability": 0.93001
+    },
+    {
+      "start": 43.03,
+      "end": 43.55,
+      "word": " over",
+      "probability": 0.58726
+    },
+    {
+      "start": 43.55,
+      "end": 43.85,
+      "word": " the",
+      "probability": 0.98489
+    },
+    {
+      "start": 43.85,
+      "end": 44.11,
+      "word": " years",
+      "probability": 0.99457
+    },
+    {
+      "start": 44.11,
+      "end": 44.69,
+      "word": " and",
+      "probability": 0.61316
+    },
+    {
+      "start": 44.69,
+      "end": 44.83,
+      "word": " in",
+      "probability": 0.67559
+    },
+    {
+      "start": 44.83,
+      "end": 45.03,
+      "word": " many",
+      "probability": 0.51936
+    },
+    {
+      "start": 45.03,
+      "end": 45.81,
+      "word": " communities,",
+      "probability": 0.94859
+    },
+    {
+      "start": 46.27,
+      "end": 46.57,
+      "word": " non",
+      "probability": 0.88767
+    },
+    {
+      "start": 46.57,
+      "end": 47.15,
+      "word": "-existent.",
+      "probability": 0.91315
+    },
+    {
+      "start": 47.95,
+      "end": 48.23,
+      "word": " Our",
+      "probability": 0.98839
+    },
+    {
+      "start": 48.23,
+      "end": 48.55,
+      "word": " innovation",
+      "probability": 0.99142
+    },
+    {
+      "start": 48.55,
+      "end": 49.57,
+      "word": " is",
+      "probability": 0.98201
+    },
+    {
+      "start": 49.57,
+      "end": 49.89,
+      "word": " therefore",
+      "probability": 0.71391
+    },
+    {
+      "start": 49.89,
+      "end": 50.17,
+      "word": " to",
+      "probability": 0.99238
+    },
+    {
+      "start": 50.17,
+      "end": 50.47,
+      "word": " ensure",
+      "probability": 0.98705
+    },
+    {
+      "start": 50.47,
+      "end": 50.71,
+      "word": " that",
+      "probability": 0.66495
+    },
+    {
+      "start": 50.71,
+      "end": 50.93,
+      "word": " rural",
+      "probability": 0.52361
+    },
+    {
+      "start": 50.93,
+      "end": 51.47,
+      "word": " clinics",
+      "probability": 0.99805
+    },
+    {
+      "start": 51.47,
+      "end": 52.27,
+      "word": " are",
+      "probability": 0.99079
+    },
+    {
+      "start": 52.27,
+      "end": 52.55,
+      "word": " less",
+      "probability": 0.99631
+    },
+    {
+      "start": 52.55,
+      "end": 53.09,
+      "word": " dependent",
+      "probability": 0.96542
+    },
+    {
+      "start": 53.09,
+      "end": 53.47,
+      "word": " on",
+      "probability": 0.99322
+    },
+    {
+      "start": 53.47,
+      "end": 53.67,
+      "word": " central",
+      "probability": 0.93392
+    },
+    {
+      "start": 53.67,
+      "end": 54.11,
+      "word": " government",
+      "probability": 0.95611
+    },
+    {
+      "start": 54.11,
+      "end": 55.01,
+      "word": " and",
+      "probability": 0.93448
+    },
+    {
+      "start": 55.01,
+      "end": 55.21,
+      "word": " do",
+      "probability": 0.89024
+    },
+    {
+      "start": 55.21,
+      "end": 55.35,
+      "word": " not",
+      "probability": 0.99171
+    },
+    {
+      "start": 55.35,
+      "end": 55.77,
+      "word": " support",
+      "probability": 0.99489
+    },
+    {
+      "start": 55.77,
+      "end": 56.05,
+      "word": " for",
+      "probability": 0.90434
+    },
+    {
+      "start": 56.05,
+      "end": 56.27,
+      "word": " their",
+      "probability": 0.93171
+    },
+    {
+      "start": 56.27,
+      "end": 56.89,
+      "word": " food",
+      "probability": 0.9413
+    },
+    {
+      "start": 56.89,
+      "end": 57.43,
+      "word": " supplementation",
+      "probability": 0.89399
+    },
+    {
+      "start": 57.43,
+      "end": 58.27,
+      "word": " programs",
+      "probability": 0.80232
+    },
+    {
+      "start": 58.27,
+      "end": 59.11,
+      "word": " by",
+      "probability": 0.89928
+    },
+    {
+      "start": 59.11,
+      "end": 59.77,
+      "word": " providing",
+      "probability": 0.99383
+    },
+    {
+      "start": 59.77,
+      "end": 60.03,
+      "word": " them",
+      "probability": 0.9943
+    },
+    {
+      "start": 60.03,
+      "end": 60.23,
+      "word": " with",
+      "probability": 0.9849
+    },
+    {
+      "start": 60.23,
+      "end": 60.47,
+      "word": " simple",
+      "probability": 0.93797
+    },
+    {
+      "start": 60.47,
+      "end": 60.97,
+      "word": " food",
+      "probability": 0.98663
+    },
+    {
+      "start": 60.97,
+      "end": 61.47,
+      "word": " processing",
+      "probability": 0.98811
+    },
+    {
+      "start": 61.47,
+      "end": 61.85,
+      "word": " plan,",
+      "probability": 0.7777
+    },
+    {
+      "start": 62.43,
+      "end": 62.59,
+      "word": " which",
+      "probability": 0.99229
+    },
+    {
+      "start": 62.59,
+      "end": 62.77,
+      "word": " is",
+      "probability": 0.99647
+    },
+    {
+      "start": 62.77,
+      "end": 62.99,
+      "word": " made",
+      "probability": 0.99798
+    },
+    {
+      "start": 62.99,
+      "end": 63.21,
+      "word": " up",
+      "probability": 0.96307
+    },
+    {
+      "start": 63.21,
+      "end": 63.41,
+      "word": " of",
+      "probability": 0.99723
+    },
+    {
+      "start": 63.41,
+      "end": 63.51,
+      "word": " a",
+      "probability": 0.98438
+    },
+    {
+      "start": 63.51,
+      "end": 63.79,
+      "word": " grinding",
+      "probability": 0.75865
+    },
+    {
+      "start": 63.79,
+      "end": 64.13,
+      "word": " mill",
+      "probability": 0.63263
+    },
+    {
+      "start": 64.13,
+      "end": 64.67,
+      "word": " and",
+      "probability": 0.90977
+    },
+    {
+      "start": 64.67,
+      "end": 64.79,
+      "word": " a",
+      "probability": 0.94205
+    },
+    {
+      "start": 64.79,
+      "end": 65.07,
+      "word": " packaging",
+      "probability": 0.96317
+    },
+    {
+      "start": 65.07,
+      "end": 65.67,
+      "word": " machine",
+      "probability": 0.99834
+    },
+    {
+      "start": 65.67,
+      "end": 66.25,
+      "word": " to",
+      "probability": 0.83413
+    },
+    {
+      "start": 66.25,
+      "end": 66.57,
+      "word": " ensure",
+      "probability": 0.99729
+    },
+    {
+      "start": 66.57,
+      "end": 66.89,
+      "word": " that",
+      "probability": 0.96614
+    },
+    {
+      "start": 66.89,
+      "end": 67.03,
+      "word": " the",
+      "probability": 0.95998
+    },
+    {
+      "start": 67.03,
+      "end": 67.37,
+      "word": " clinics",
+      "probability": 0.99875
+    },
+    {
+      "start": 67.37,
+      "end": 67.65,
+      "word": " are",
+      "probability": 0.99719
+    },
+    {
+      "start": 67.65,
+      "end": 67.95,
+      "word": " able",
+      "probability": 0.99942
+    },
+    {
+      "start": 67.95,
+      "end": 68.53,
+      "word": " to",
+      "probability": 0.998
+    },
+    {
+      "start": 68.53,
+      "end": 68.99,
+      "word": " produce",
+      "probability": 0.99649
+    },
+    {
+      "start": 68.99,
+      "end": 69.37,
+      "word": " their",
+      "probability": 0.99734
+    },
+    {
+      "start": 69.37,
+      "end": 69.67,
+      "word": " own",
+      "probability": 0.97483
+    },
+    {
+      "start": 69.67,
+      "end": 69.97,
+      "word": " food",
+      "probability": 0.99559
+    },
+    {
+      "start": 69.97,
+      "end": 70.25,
+      "word": " supplements",
+      "probability": 0.97153
+    },
+    {
+      "start": 70.25,
+      "end": 71.07,
+      "word": " for",
+      "probability": 0.96262
+    },
+    {
+      "start": 71.07,
+      "end": 71.27,
+      "word": " their",
+      "probability": 0.99721
+    },
+    {
+      "start": 71.27,
+      "end": 71.55,
+      "word": " own",
+      "probability": 0.99321
+    },
+    {
+      "start": 71.55,
+      "end": 71.91,
+      "word": " programs",
+      "probability": 0.96998
+    },
+    {
+      "start": 71.91,
+      "end": 72.69,
+      "word": " in",
+      "probability": 0.40858
+    },
+    {
+      "start": 72.69,
+      "end": 72.97,
+      "word": " these",
+      "probability": 0.75092
+    },
+    {
+      "start": 72.97,
+      "end": 73.25,
+      "word": " rural",
+      "probability": 0.52519
+    },
+    {
+      "start": 73.25,
+      "end": 73.85,
+      "word": " communities.",
+      "probability": 0.97432
+    },
+    {
+      "start": 74.57,
+      "end": 74.63,
+      "word": " Thank",
+      "probability": 0.99225
+    },
+    {
+      "start": 74.63,
+      "end": 74.89,
+      "word": " you.",
+      "probability": 0.99446
+    }
+  ],
+  "segments": [
+    {
+      "start": 15.47,
+      "end": 20.45,
+      "text": " My name is Prince Abu Ghri and I work with the president and primary health care in Northern Ghana."
+    },
+    {
+      "start": 20.95,
+      "end": 23.53,
+      "text": " My nutrition is a major challenge in this part of the country."
+    },
+    {
+      "start": 24.19,
+      "end": 27.63,
+      "text": " And the onset of the COVID-19 week disrupted supply chains,"
+    },
+    {
+      "start": 28.39,
+      "end": 31.13,
+      "text": " effective food supplementation programs in this area,"
+    },
+    {
+      "start": 31.65,
+      "end": 36.29,
+      "text": " and now there is a waste in the nutrition institutions of children under five in Northern Ghana."
+    },
+    {
+      "start": 37.35,
+      "end": 40.63,
+      "text": " Despite these challenges, central government and donor support"
+    },
+    {
+      "start": 40.63,
+      "end": 44.11,
+      "text": " for food supplementation programs are doing over the years"
+    },
+    {
+      "start": 44.11,
+      "end": 47.15,
+      "text": " and in many communities, non-existent."
+    },
+    {
+      "start": 47.95,
+      "end": 53.67,
+      "text": " Our innovation is therefore to ensure that rural clinics are less dependent on central"
+    },
+    {
+      "start": 53.67,
+      "end": 60.03,
+      "text": " government and do not support for their food supplementation programs by providing them"
+    },
+    {
+      "start": 60.03,
+      "end": 65.67,
+      "text": " with simple food processing plan, which is made up of a grinding mill and a packaging machine"
+    },
+    {
+      "start": 65.67,
+      "end": 71.91,
+      "text": " to ensure that the clinics are able to produce their own food supplements for their own programs"
+    },
+    {
+      "start": 71.91,
+      "end": 74.89,
+      "text": " in these rural communities. Thank you."
+    }
+  ],
+  "created_at": "2026-12-07T13:29:58.081660+08:00"
+}

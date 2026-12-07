@@ -1,0 +1,24 @@
+{
+  "id": "A49",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "emotional resonance conveying the nuances present in the poem",
+      "occurrence": 0,
+      "reason": "同位解释情感共鸣在项目中的含义。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "thank you",
+      "occurrence": 0,
+      "reason": "向听众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

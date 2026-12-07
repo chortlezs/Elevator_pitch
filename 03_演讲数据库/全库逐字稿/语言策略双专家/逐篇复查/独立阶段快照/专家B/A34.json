@@ -1,0 +1,77 @@
+{
+  "id": "A34",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "how important was guilt to the ancient Roman Empire and how has it changed over time",
+      "occurrence": 0,
+      "reason": "开场设问邀请思考历史心理。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "while we don't have time machines that can take us back to these ancient societies what we do have is their text",
+      "occurrence": 0,
+      "reason": "we/us将听众置于共同认识条件。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "constructs like individuality religiosity guilt and shame",
+      "occurrence": 0,
+      "reason": "列举心理构念。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you might have seen something like this if you've taken a personality type test or maybe even as part of a work interview",
+      "occurrence": 0,
+      "reason": "you唤起听众问卷经验。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "诉诸共享知识",
+      "quote": "you might have seen something like this if you've taken a personality type test or maybe even as part of a work interview",
+      "occurrence": 0,
+      "reason": "借可能共享的测评经历解释问卷。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "a metric called CCR this involves calculating the similarity between a text and a questionnaire question to understand the relevance of the text to a certain construct",
+      "occurrence": 0,
+      "reason": "命名并解释CCR度量。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "free form content like social media and essays",
+      "occurrence": 0,
+      "reason": "举例自由形式文本。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "Advanced computational Techniques like fine-tuning with contrast of learning hierarchical retrieval and optimizing code for attack supercomputers",
+      "occurrence": 0,
+      "reason": "以具体方法说明计算技术。",
+      "uncertain": false
+    }
+  ],
+  "notes": "团队研究we与公共人类we按语境区分；take us back的时间机器不直接是解释性类比。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "重读全文；问卷经验面向听众，技术方法例子与CCR释义成立；时光机器仅缺失条件，未补类比。"
+  }
+}

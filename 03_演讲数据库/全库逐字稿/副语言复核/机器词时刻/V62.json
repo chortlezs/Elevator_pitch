@@ -1,0 +1,1061 @@
+{
+  "video_id": "V62",
+  "audio_sha256": "4d82b72713ff84b4675ea8534b60dafb3ea22e8ddcb5fdceb97a4d02741171e5",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 7.6,
+      "end": 8.04,
+      "word": " Two",
+      "probability": 0.73514
+    },
+    {
+      "start": 8.04,
+      "end": 8.3,
+      "word": "-thirds",
+      "probability": 0.7491
+    },
+    {
+      "start": 8.3,
+      "end": 8.46,
+      "word": " of",
+      "probability": 0.996
+    },
+    {
+      "start": 8.46,
+      "end": 8.66,
+      "word": " adults",
+      "probability": 0.99387
+    },
+    {
+      "start": 8.66,
+      "end": 9.0,
+      "word": " think",
+      "probability": 0.98746
+    },
+    {
+      "start": 9.0,
+      "end": 9.16,
+      "word": " that",
+      "probability": 0.97656
+    },
+    {
+      "start": 9.16,
+      "end": 9.54,
+      "word": " traveling",
+      "probability": 0.8648
+    },
+    {
+      "start": 9.54,
+      "end": 9.8,
+      "word": " would",
+      "probability": 0.59996
+    },
+    {
+      "start": 9.8,
+      "end": 9.9,
+      "word": " be",
+      "probability": 0.99777
+    },
+    {
+      "start": 9.9,
+      "end": 9.98,
+      "word": " a",
+      "probability": 0.99538
+    },
+    {
+      "start": 9.98,
+      "end": 10.2,
+      "word": " fun",
+      "probability": 0.9968
+    },
+    {
+      "start": 10.2,
+      "end": 10.48,
+      "word": " way",
+      "probability": 0.99936
+    },
+    {
+      "start": 10.48,
+      "end": 10.6,
+      "word": " to",
+      "probability": 0.99807
+    },
+    {
+      "start": 10.6,
+      "end": 10.76,
+      "word": " make",
+      "probability": 0.99695
+    },
+    {
+      "start": 10.76,
+      "end": 11.1,
+      "word": " friends,",
+      "probability": 0.99581
+    },
+    {
+      "start": 11.46,
+      "end": 11.7,
+      "word": " yet",
+      "probability": 0.96897
+    },
+    {
+      "start": 11.7,
+      "end": 12.02,
+      "word": " no",
+      "probability": 0.96599
+    },
+    {
+      "start": 12.02,
+      "end": 12.42,
+      "word": " major",
+      "probability": 0.99329
+    },
+    {
+      "start": 12.42,
+      "end": 12.84,
+      "word": " travel",
+      "probability": 0.98357
+    },
+    {
+      "start": 12.84,
+      "end": 13.24,
+      "word": " provider",
+      "probability": 0.998
+    },
+    {
+      "start": 13.24,
+      "end": 13.78,
+      "word": " addresses",
+      "probability": 0.98531
+    },
+    {
+      "start": 13.78,
+      "end": 13.98,
+      "word": " the",
+      "probability": 0.99622
+    },
+    {
+      "start": 13.98,
+      "end": 14.26,
+      "word": " social",
+      "probability": 0.99497
+    },
+    {
+      "start": 14.26,
+      "end": 14.64,
+      "word": " aspect",
+      "probability": 0.99457
+    },
+    {
+      "start": 14.64,
+      "end": 14.9,
+      "word": " of",
+      "probability": 0.99838
+    },
+    {
+      "start": 14.9,
+      "end": 15.1,
+      "word": " travel.",
+      "probability": 0.9956
+    },
+    {
+      "start": 15.7,
+      "end": 15.88,
+      "word": " Not",
+      "probability": 0.98952
+    },
+    {
+      "start": 15.88,
+      "end": 16.14,
+      "word": " orbits,",
+      "probability": 0.95205
+    },
+    {
+      "start": 16.68,
+      "end": 16.86,
+      "word": " not",
+      "probability": 0.99187
+    },
+    {
+      "start": 16.86,
+      "end": 17.24,
+      "word": " Expedia,",
+      "probability": 0.78002
+    },
+    {
+      "start": 17.72,
+      "end": 18.02,
+      "word": " not",
+      "probability": 0.96973
+    },
+    {
+      "start": 18.02,
+      "end": 18.66,
+      "word": " Travelocity.",
+      "probability": 0.71543
+    },
+    {
+      "start": 19.14,
+      "end": 19.52,
+      "word": " Travel",
+      "probability": 0.96014
+    },
+    {
+      "start": 19.52,
+      "end": 19.9,
+      "word": " Blender",
+      "probability": 0.69244
+    },
+    {
+      "start": 19.9,
+      "end": 20.18,
+      "word": " does.",
+      "probability": 0.94933
+    },
+    {
+      "start": 20.7,
+      "end": 20.84,
+      "word": " It's",
+      "probability": 0.98282
+    },
+    {
+      "start": 20.84,
+      "end": 20.94,
+      "word": " like",
+      "probability": 0.99423
+    },
+    {
+      "start": 20.94,
+      "end": 21.04,
+      "word": " a",
+      "probability": 0.97805
+    },
+    {
+      "start": 21.04,
+      "end": 21.18,
+      "word": " match",
+      "probability": 0.5807
+    },
+    {
+      "start": 21.18,
+      "end": 21.7,
+      "word": ".com",
+      "probability": 0.91075
+    },
+    {
+      "start": 21.7,
+      "end": 21.94,
+      "word": " for",
+      "probability": 0.9704
+    },
+    {
+      "start": 21.94,
+      "end": 22.2,
+      "word": " friends.",
+      "probability": 0.93643
+    },
+    {
+      "start": 23.24,
+      "end": 23.52,
+      "word": " online",
+      "probability": 0.9831
+    },
+    {
+      "start": 23.52,
+      "end": 23.8,
+      "word": " for",
+      "probability": 0.99308
+    },
+    {
+      "start": 23.8,
+      "end": 24.08,
+      "word": " free,",
+      "probability": 0.99318
+    },
+    {
+      "start": 24.48,
+      "end": 24.66,
+      "word": " tell",
+      "probability": 0.9801
+    },
+    {
+      "start": 24.66,
+      "end": 24.82,
+      "word": " us",
+      "probability": 0.99856
+    },
+    {
+      "start": 24.82,
+      "end": 25.0,
+      "word": " about",
+      "probability": 0.99809
+    },
+    {
+      "start": 25.0,
+      "end": 25.38,
+      "word": " yourself,",
+      "probability": 0.99427
+    },
+    {
+      "start": 25.8,
+      "end": 25.86,
+      "word": " your",
+      "probability": 0.97412
+    },
+    {
+      "start": 25.86,
+      "end": 26.08,
+      "word": " ideal",
+      "probability": 0.99591
+    },
+    {
+      "start": 26.08,
+      "end": 26.34,
+      "word": " travel",
+      "probability": 0.95542
+    },
+    {
+      "start": 26.34,
+      "end": 26.72,
+      "word": " partners,",
+      "probability": 0.97656
+    },
+    {
+      "start": 27.14,
+      "end": 27.32,
+      "word": " and",
+      "probability": 0.99839
+    },
+    {
+      "start": 27.32,
+      "end": 27.44,
+      "word": " where",
+      "probability": 0.99756
+    },
+    {
+      "start": 27.44,
+      "end": 27.54,
+      "word": " you",
+      "probability": 0.99767
+    },
+    {
+      "start": 27.54,
+      "end": 27.66,
+      "word": " want",
+      "probability": 0.88388
+    },
+    {
+      "start": 27.66,
+      "end": 27.76,
+      "word": " to",
+      "probability": 0.99792
+    },
+    {
+      "start": 27.76,
+      "end": 27.92,
+      "word": " go.",
+      "probability": 0.99924
+    },
+    {
+      "start": 28.58,
+      "end": 28.74,
+      "word": " Then",
+      "probability": 0.98645
+    },
+    {
+      "start": 28.74,
+      "end": 28.86,
+      "word": " our",
+      "probability": 0.83987
+    },
+    {
+      "start": 28.86,
+      "end": 29.16,
+      "word": " unique",
+      "probability": 0.98849
+    },
+    {
+      "start": 29.16,
+      "end": 29.54,
+      "word": " matching",
+      "probability": 0.94631
+    },
+    {
+      "start": 29.54,
+      "end": 30.1,
+      "word": " software",
+      "probability": 0.99791
+    },
+    {
+      "start": 30.1,
+      "end": 30.62,
+      "word": " generates",
+      "probability": 0.99794
+    },
+    {
+      "start": 30.62,
+      "end": 30.82,
+      "word": " the",
+      "probability": 0.9983
+    },
+    {
+      "start": 30.82,
+      "end": 31.12,
+      "word": " perfect",
+      "probability": 0.99688
+    },
+    {
+      "start": 31.12,
+      "end": 31.34,
+      "word": " blend",
+      "probability": 0.98625
+    },
+    {
+      "start": 31.34,
+      "end": 31.48,
+      "word": " of",
+      "probability": 0.99877
+    },
+    {
+      "start": 31.48,
+      "end": 31.68,
+      "word": " travel",
+      "probability": 0.97548
+    },
+    {
+      "start": 31.68,
+      "end": 32.04,
+      "word": " partners,",
+      "probability": 0.99618
+    },
+    {
+      "start": 32.44,
+      "end": 32.76,
+      "word": " and",
+      "probability": 0.99551
+    },
+    {
+      "start": 32.76,
+      "end": 32.82,
+      "word": " our",
+      "probability": 0.9966
+    },
+    {
+      "start": 32.82,
+      "end": 33.1,
+      "word": " travel",
+      "probability": 0.93771
+    },
+    {
+      "start": 33.1,
+      "end": 33.38,
+      "word": " experts",
+      "probability": 0.99837
+    },
+    {
+      "start": 33.38,
+      "end": 33.8,
+      "word": " create",
+      "probability": 0.99527
+    },
+    {
+      "start": 33.8,
+      "end": 33.98,
+      "word": " an",
+      "probability": 0.99232
+    },
+    {
+      "start": 33.98,
+      "end": 34.38,
+      "word": " unforgettable",
+      "probability": 0.99461
+    },
+    {
+      "start": 34.38,
+      "end": 34.9,
+      "word": " custom",
+      "probability": 0.98774
+    },
+    {
+      "start": 34.9,
+      "end": 35.28,
+      "word": " trip.",
+      "probability": 0.99489
+    },
+    {
+      "start": 35.28,
+      "end": 36.1,
+      "word": " Our",
+      "probability": 0.495
+    },
+    {
+      "start": 36.1,
+      "end": 36.36,
+      "word": " revenue",
+      "probability": 0.93535
+    },
+    {
+      "start": 36.36,
+      "end": 36.64,
+      "word": " comes",
+      "probability": 0.99007
+    },
+    {
+      "start": 36.64,
+      "end": 36.82,
+      "word": " from",
+      "probability": 0.99382
+    },
+    {
+      "start": 36.82,
+      "end": 37.1,
+      "word": " commissions",
+      "probability": 0.85811
+    },
+    {
+      "start": 37.1,
+      "end": 37.34,
+      "word": " on",
+      "probability": 0.9839
+    },
+    {
+      "start": 37.34,
+      "end": 37.5,
+      "word": " trip",
+      "probability": 0.84507
+    },
+    {
+      "start": 37.5,
+      "end": 37.74,
+      "word": " sales.",
+      "probability": 0.99534
+    },
+    {
+      "start": 38.7,
+      "end": 38.86,
+      "word": " Our",
+      "probability": 0.9945
+    },
+    {
+      "start": 38.86,
+      "end": 39.16,
+      "word": " target",
+      "probability": 0.95953
+    },
+    {
+      "start": 39.16,
+      "end": 39.36,
+      "word": " is",
+      "probability": 0.99764
+    },
+    {
+      "start": 39.36,
+      "end": 39.46,
+      "word": " the",
+      "probability": 0.98259
+    },
+    {
+      "start": 39.46,
+      "end": 39.8,
+      "word": " 68",
+      "probability": 0.96975
+    },
+    {
+      "start": 39.8,
+      "end": 40.26,
+      "word": "%",
+      "probability": 0.68825
+    },
+    {
+      "start": 40.26,
+      "end": 40.42,
+      "word": " of",
+      "probability": 0.98899
+    },
+    {
+      "start": 40.42,
+      "end": 40.62,
+      "word": " adults",
+      "probability": 0.99537
+    },
+    {
+      "start": 40.62,
+      "end": 41.28,
+      "word": " 30",
+      "probability": 0.44306
+    },
+    {
+      "start": 41.28,
+      "end": 41.44,
+      "word": " to",
+      "probability": 0.77963
+    },
+    {
+      "start": 41.44,
+      "end": 41.82,
+      "word": " 44",
+      "probability": 0.98746
+    },
+    {
+      "start": 41.82,
+      "end": 42.38,
+      "word": " who",
+      "probability": 0.93292
+    },
+    {
+      "start": 42.38,
+      "end": 42.52,
+      "word": " go",
+      "probability": 0.99383
+    },
+    {
+      "start": 42.52,
+      "end": 42.62,
+      "word": " on",
+      "probability": 0.99848
+    },
+    {
+      "start": 42.62,
+      "end": 42.76,
+      "word": " vacation",
+      "probability": 0.99841
+    },
+    {
+      "start": 42.76,
+      "end": 43.2,
+      "word": " each",
+      "probability": 0.9965
+    },
+    {
+      "start": 43.2,
+      "end": 43.46,
+      "word": " year.",
+      "probability": 0.99838
+    },
+    {
+      "start": 44.1,
+      "end": 44.32,
+      "word": " Those",
+      "probability": 0.98341
+    },
+    {
+      "start": 44.32,
+      "end": 44.46,
+      "word": " who",
+      "probability": 0.96863
+    },
+    {
+      "start": 44.46,
+      "end": 44.92,
+      "word": " don't",
+      "probability": 0.99339
+    },
+    {
+      "start": 44.92,
+      "end": 45.08,
+      "word": " the",
+      "probability": 0.99441
+    },
+    {
+      "start": 45.08,
+      "end": 45.36,
+      "word": " bar",
+      "probability": 0.90793
+    },
+    {
+      "start": 45.36,
+      "end": 45.76,
+      "word": " scene",
+      "probability": 0.89845
+    },
+    {
+      "start": 45.76,
+      "end": 46.0,
+      "word": " or",
+      "probability": 0.83684
+    },
+    {
+      "start": 46.0,
+      "end": 46.24,
+      "word": " rec",
+      "probability": 0.77603
+    },
+    {
+      "start": 46.24,
+      "end": 46.54,
+      "word": " leagues.",
+      "probability": 0.95773
+    },
+    {
+      "start": 47.16,
+      "end": 47.42,
+      "word": " They",
+      "probability": 0.99076
+    },
+    {
+      "start": 47.42,
+      "end": 47.62,
+      "word": " want",
+      "probability": 0.93476
+    },
+    {
+      "start": 47.62,
+      "end": 47.74,
+      "word": " to",
+      "probability": 0.99884
+    },
+    {
+      "start": 47.74,
+      "end": 47.9,
+      "word": " meet",
+      "probability": 0.99925
+    },
+    {
+      "start": 47.9,
+      "end": 48.16,
+      "word": " people",
+      "probability": 0.99928
+    },
+    {
+      "start": 48.16,
+      "end": 48.4,
+      "word": " doing",
+      "probability": 0.99552
+    },
+    {
+      "start": 48.4,
+      "end": 48.68,
+      "word": " things",
+      "probability": 0.99628
+    },
+    {
+      "start": 48.68,
+      "end": 48.86,
+      "word": " they",
+      "probability": 0.97953
+    },
+    {
+      "start": 48.86,
+      "end": 49.18,
+      "word": " already",
+      "probability": 0.99697
+    },
+    {
+      "start": 49.18,
+      "end": 49.66,
+      "word": " like",
+      "probability": 0.99535
+    },
+    {
+      "start": 49.66,
+      "end": 50.24,
+      "word": " where",
+      "probability": 0.55755
+    },
+    {
+      "start": 50.24,
+      "end": 50.38,
+      "word": " they",
+      "probability": 0.99742
+    },
+    {
+      "start": 50.38,
+      "end": 50.8,
+      "word": " already",
+      "probability": 0.98889
+    },
+    {
+      "start": 50.8,
+      "end": 51.22,
+      "word": " spend",
+      "probability": 0.97264
+    },
+    {
+      "start": 51.22,
+      "end": 51.38,
+      "word": " their",
+      "probability": 0.99279
+    },
+    {
+      "start": 51.38,
+      "end": 51.72,
+      "word": " time",
+      "probability": 0.99929
+    },
+    {
+      "start": 51.72,
+      "end": 52.08,
+      "word": " and",
+      "probability": 0.99657
+    },
+    {
+      "start": 52.08,
+      "end": 52.34,
+      "word": " money.",
+      "probability": 0.99921
+    },
+    {
+      "start": 53.04,
+      "end": 53.26,
+      "word": " With",
+      "probability": 0.99755
+    },
+    {
+      "start": 53.26,
+      "end": 53.36,
+      "word": " a",
+      "probability": 0.95141
+    },
+    {
+      "start": 53.36,
+      "end": 53.62,
+      "word": " $50",
+      "probability": 0.90812
+    },
+    {
+      "start": 53.62,
+      "end": 53.96,
+      "word": ",000",
+      "probability": 0.98784
+    },
+    {
+      "start": 53.96,
+      "end": 54.66,
+      "word": " investment",
+      "probability": 0.99239
+    },
+    {
+      "start": 54.66,
+      "end": 55.2,
+      "word": " travel",
+      "probability": 0.19005
+    },
+    {
+      "start": 55.2,
+      "end": 55.48,
+      "word": " blender",
+      "probability": 0.74237
+    },
+    {
+      "start": 55.48,
+      "end": 55.74,
+      "word": " can",
+      "probability": 0.99331
+    },
+    {
+      "start": 55.74,
+      "end": 55.84,
+      "word": " be",
+      "probability": 0.99883
+    },
+    {
+      "start": 55.84,
+      "end": 56.04,
+      "word": " cash",
+      "probability": 0.99505
+    },
+    {
+      "start": 56.04,
+      "end": 56.26,
+      "word": " flow",
+      "probability": 0.48602
+    },
+    {
+      "start": 56.26,
+      "end": 56.64,
+      "word": " positive",
+      "probability": 0.93711
+    },
+    {
+      "start": 56.64,
+      "end": 56.9,
+      "word": " in",
+      "probability": 0.97664
+    },
+    {
+      "start": 56.9,
+      "end": 57.14,
+      "word": " 16",
+      "probability": 0.97396
+    },
+    {
+      "start": 57.14,
+      "end": 57.54,
+      "word": " months.",
+      "probability": 0.99342
+    },
+    {
+      "start": 58.36,
+      "end": 58.48,
+      "word": " We",
+      "probability": 0.99559
+    },
+    {
+      "start": 58.48,
+      "end": 58.72,
+      "word": " estimate",
+      "probability": 0.99642
+    },
+    {
+      "start": 58.72,
+      "end": 59.3,
+      "word": " 18",
+      "probability": 0.98594
+    },
+    {
+      "start": 59.3,
+      "end": 59.64,
+      "word": " fold",
+      "probability": 0.8354
+    },
+    {
+      "start": 59.64,
+      "end": 59.96,
+      "word": " investor",
+      "probability": 0.95749
+    },
+    {
+      "start": 59.96,
+      "end": 60.14,
+      "word": " to",
+      "probability": 0.46346
+    },
+    {
+      "start": 60.14,
+      "end": 60.44,
+      "word": " return",
+      "probability": 0.40217
+    },
+    {
+      "start": 60.44,
+      "end": 60.66,
+      "word": " by",
+      "probability": 0.93592
+    },
+    {
+      "start": 60.66,
+      "end": 60.9,
+      "word": " year",
+      "probability": 0.79687
+    },
+    {
+      "start": 60.9,
+      "end": 61.22,
+      "word": " five.",
+      "probability": 0.72972
+    },
+    {
+      "start": 62.04,
+      "end": 62.14,
+      "word": " We're",
+      "probability": 0.83567
+    },
+    {
+      "start": 62.14,
+      "end": 62.38,
+      "word": " Travel",
+      "probability": 0.36271
+    },
+    {
+      "start": 62.38,
+      "end": 62.8,
+      "word": " Blender.",
+      "probability": 0.74457
+    },
+    {
+      "start": 63.24,
+      "end": 63.28,
+      "word": " Make",
+      "probability": 0.99246
+    },
+    {
+      "start": 63.28,
+      "end": 63.58,
+      "word": " friends.",
+      "probability": 0.9479
+    },
+    {
+      "start": 64.18,
+      "end": 64.24,
+      "word": " Go",
+      "probability": 0.98996
+    },
+    {
+      "start": 64.24,
+      "end": 64.48,
+      "word": " places!",
+      "probability": 0.78141
+    }
+  ],
+  "segments": [
+    {
+      "start": 7.6,
+      "end": 11.1,
+      "text": " Two-thirds of adults think that traveling would be a fun way to make friends,"
+    },
+    {
+      "start": 11.46,
+      "end": 15.1,
+      "text": " yet no major travel provider addresses the social aspect of travel."
+    },
+    {
+      "start": 15.7,
+      "end": 18.66,
+      "text": " Not orbits, not Expedia, not Travelocity."
+    },
+    {
+      "start": 19.14,
+      "end": 22.2,
+      "text": " Travel Blender does. It's like a match.com for friends."
+    },
+    {
+      "start": 23.24,
+      "end": 26.72,
+      "text": " Register online for free, tell us about yourself, your ideal travel partners,"
+    },
+    {
+      "start": 27.14,
+      "end": 32.04,
+      "text": " and where you want to go. Then our unique matching software generates the perfect blend of travel partners,"
+    },
+    {
+      "start": 32.44,
+      "end": 35.28,
+      "text": " and our travel experts create an unforgettable custom trip."
+    },
+    {
+      "start": 35.28,
+      "end": 40.42,
+      "text": " Our revenue comes from commissions on trip sales. Our target is the 68% of"
+    },
+    {
+      "start": 40.42,
+      "end": 45.36,
+      "text": " adults 30 to 44 who go on vacation each year. Those who don't enjoy the bar"
+    },
+    {
+      "start": 45.36,
+      "end": 49.66,
+      "text": " scene or rec leagues. They want to meet people doing things they already like"
+    },
+    {
+      "start": 49.66,
+      "end": 55.2,
+      "text": " where they already spend their time and money. With a $50,000 investment travel"
+    },
+    {
+      "start": 55.2,
+      "end": 59.96,
+      "text": " blender can be cash flow positive in 16 months. We estimate 18 fold investor"
+    },
+    {
+      "start": 59.96,
+      "end": 64.48,
+      "text": " to return by year five. We're Travel Blender. Make friends. Go places!"
+    }
+  ],
+  "created_at": "2026-12-07T13:30:26.445295+08:00"
+}

@@ -1,0 +1,185 @@
+{
+  "id": "A04",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "Have you ever heard of Permafrost?",
+      "occurrence": 0,
+      "reason": "检查听众对概念的熟悉程度。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Have you ever heard of Permafrost?",
+      "occurrence": 0,
+      "reason": "you直接指听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "You might have, but living here in Pennsylvania, it probably doesn't feel like something that matters to you.",
+      "occurrence": 0,
+      "reason": "以听众所在地和相关感连接。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "Permafrost is the frozen ground beneath the Arctic?",
+      "occurrence": 0,
+      "reason": "解释永冻土，问号疑为机器断句。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Now, let's think about this for a moment.",
+      "occurrence": 0,
+      "reason": "要求共同思考。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Now, let's think about this for a moment.",
+      "occurrence": 0,
+      "reason": "let us包括听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "What if I told you that Permafrost could affect all of us, even right here in central Pennsylvania?",
+      "occurrence": 0,
+      "reason": "假设问句引出相关性。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "What if I told you that Permafrost could affect all of us, even right here in central Pennsylvania?",
+      "occurrence": 0,
+      "reason": "you/us将影响指向听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "You might ask me, how is that possible?",
+      "occurrence": 0,
+      "reason": "模拟听众的问题。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "You might ask me, how is that possible?",
+      "occurrence": 0,
+      "reason": "you明确代入听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "to find the answer, we have to travel to the coldest part of art.",
+      "occurrence": 0,
+      "reason": "we邀请共同转向北极场景，但可能只是叙述路线，且字幕art错识。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "Places like Siberia, Alaska and the Arctic",
+      "occurrence": 0,
+      "reason": "以地点实例说明寒冷地区。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "which you could call the true home of Permafrost.",
+      "occurrence": 0,
+      "reason": "you让听众参与命名理解。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "this is definitely something we should be concerned about",
+      "occurrence": 0,
+      "reason": "we将关切共享给听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "this is definitely something we should be concerned about",
+      "occurrence": 0,
+      "reason": "should be concerned提示听众应关注风险。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "And as you can see, it becomes a loop that keeps feeding itself.",
+      "occurrence": 0,
+      "reason": "you直接引导观察。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "And as you can see, it becomes a loop that keeps feeding itself.",
+      "occurrence": 0,
+      "reason": "引导识别正反馈循环。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "maybe it can save our entire planet for the future generation.",
+      "occurrence": 0,
+      "reason": "our表述共同拥有的地球。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "向听众致谢。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "to find the answer, we have to travel to the coldest part of art.",
+      "occurrence": 0,
+      "reason": "引导听众随讲述转向研究地点；字幕与语用需校听。",
+      "uncertain": true
+    }
+  ],
+  "notes": "保留art/first等字幕疑错；研究团队we/our lab排除。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "修订观众指称：we邀请共同转向北极场景，但可能只是叙述路线，且字幕art错识。",
+      "删除提问：引出预测研究任务的嵌入式问题陈述，不足以确定面向听众发问。",
+      "增补指令：引导听众随讲述转向研究地点；字幕与语用需校听。"
+    ],
+    "review_note": "重读全文；研究问题的陈述不自动算听众提问；we have to travel作为引导共同思考保留但需原声。"
+  },
+  "cross_review": {
+    "note": "重读全文；研究问题的陈述不自动算听众提问；we have to travel作为引导共同思考保留但需原声。 交叉查看A本稿全部意见后，按原文调整了3项范围/功能/不确定说明。 当前保留举例、定义、指令、提问、观众指称；2处仍待确认。",
+    "changes": [
+      "同标签完整分句范围统一：观众指称",
+      "同标签完整分句范围统一：指令",
+      "同标签完整分句范围统一：观众指称"
+    ]
+  }
+}

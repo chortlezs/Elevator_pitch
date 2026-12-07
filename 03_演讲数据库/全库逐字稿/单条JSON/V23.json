@@ -1,0 +1,264 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=KHF_8rM082c",
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.16,
+      "end": 4.4,
+      "text": "In a world powered by technology, we're"
+    },
+    {
+      "start": 2.24,
+      "end": 7.52,
+      "text": "still using ineffective tools to teach"
+    },
+    {
+      "start": 4.4,
+      "end": 10.0,
+      "text": "the future generation. 72% of middle"
+    },
+    {
+      "start": 7.52,
+      "end": 12.8,
+      "text": "schoolers feel bored or unchallenged in"
+    },
+    {
+      "start": 10.0,
+      "end": 14.88,
+      "text": "STEM classes. And nearly 80% of parents"
+    },
+    {
+      "start": 12.8,
+      "end": 16.96,
+      "text": "are actively seeking extracurricular"
+    },
+    {
+      "start": 14.88,
+      "end": 18.32,
+      "text": "activities to give their kids the STEM"
+    },
+    {
+      "start": 16.96,
+      "end": 20.4,
+      "text": "engagement that they are missing in"
+    },
+    {
+      "start": 18.32,
+      "end": 23.279,
+      "text": "school. That's why at the Makebox, we"
+    },
+    {
+      "start": 20.4,
+      "end": 25.279,
+      "text": "created Snapbots, a reusable modular"
+    },
+    {
+      "start": 23.279,
+      "end": 28.0,
+      "text": "robotics kit that makes electronics and"
+    },
+    {
+      "start": 25.279,
+      "end": 32.8,
+      "text": "programming fun, intuitive, and totally"
+    },
+    {
+      "start": 28.0,
+      "end": 35.36,
+      "text": "hands-on. Kids can simply snap, program,"
+    },
+    {
+      "start": 32.8,
+      "end": 38.8,
+      "text": "and play. They can follow guided"
+    },
+    {
+      "start": 35.36,
+      "end": 42.48,
+      "text": "instructions to build moodbot, an alarm"
+    },
+    {
+      "start": 38.8,
+      "end": 45.44,
+      "text": "bot, and a music bot, or take it apart,"
+    },
+    {
+      "start": 42.48,
+      "end": 47.44,
+      "text": "remix, and invent their own projects."
+    },
+    {
+      "start": 45.44,
+      "end": 49.92,
+      "text": "Snapbots are designed to nurture future"
+    },
+    {
+      "start": 47.44,
+      "end": 52.32,
+      "text": "innovators and provide everyone with the"
+    },
+    {
+      "start": 49.92,
+      "end": 53.92,
+      "text": "tools to become an engineer. Unlike"
+    },
+    {
+      "start": 52.32,
+      "end": 56.399,
+      "text": "other STEM kits on the market that are"
+    },
+    {
+      "start": 53.92,
+      "end": 59.12,
+      "text": "either too simple, too complex, or just"
+    },
+    {
+      "start": 56.399,
+      "end": 61.12,
+      "text": "collecting dust, Snapbots offers a low"
+    },
+    {
+      "start": 59.12,
+      "end": 63.6,
+      "text": "barrier to entry, and increasing"
+    },
+    {
+      "start": 61.12,
+      "end": 65.68,
+      "text": "complexity as skills develop. Over the"
+    },
+    {
+      "start": 63.6,
+      "end": 68.56,
+      "text": "past 5 years, feedback from summer"
+    },
+    {
+      "start": 65.68,
+      "end": 70.56,
+      "text": "camps, workshops, and surveys has helped"
+    },
+    {
+      "start": 68.56,
+      "end": 72.479,
+      "text": "us shape every stage of Snapot's"
+    },
+    {
+      "start": 70.56,
+      "end": 75.28,
+      "text": "development. Our business model includes"
+    },
+    {
+      "start": 72.479,
+      "end": 77.52,
+      "text": "a starter kit with five smart cubes, an"
+    },
+    {
+      "start": 75.28,
+      "end": 80.0,
+      "text": "online programming platform, optional"
+    },
+    {
+      "start": 77.52,
+      "end": 82.119,
+      "text": "add-on modules, and options for monthly"
+    },
+    {
+      "start": 80.0,
+      "end": 84.08,
+      "text": "subscription or individual project"
+    },
+    {
+      "start": 82.119,
+      "end": 86.479,
+      "text": "instructions. We initially plan to"
+    },
+    {
+      "start": 84.08,
+      "end": 88.56,
+      "text": "target B2B markets, including school"
+    },
+    {
+      "start": 86.479,
+      "end": 91.28,
+      "text": "camps and after school programs to"
+    },
+    {
+      "start": 88.56,
+      "end": 93.84,
+      "text": "validate and refine Snapot's educational"
+    },
+    {
+      "start": 91.28,
+      "end": 97.04,
+      "text": "impact. The educational robotics market"
+    },
+    {
+      "start": 93.84,
+      "end": 100.88,
+      "text": "is rapidly growing from 1.4 billion in"
+    },
+    {
+      "start": 97.04,
+      "end": 102.56,
+      "text": "2023 to nearly 8 billion in 10 years. We"
+    },
+    {
+      "start": 100.88,
+      "end": 104.799,
+      "text": "aim to build strong partnerships in the"
+    },
+    {
+      "start": 102.56,
+      "end": 107.52,
+      "text": "educational sector before expanding into"
+    },
+    {
+      "start": 104.799,
+      "end": 110.24,
+      "text": "the B2C market, bringing Snapots into"
+    },
+    {
+      "start": 107.52,
+      "end": 112.24,
+      "text": "the homes and empowering all parents to"
+    },
+    {
+      "start": 110.24,
+      "end": 114.399,
+      "text": "support their children's learning. At"
+    },
+    {
+      "start": 112.24,
+      "end": 116.72,
+      "text": "the Makebox, we believe in inspiring the"
+    },
+    {
+      "start": 114.399,
+      "end": 118.079,
+      "text": "next generation of innovators. With one"
+    },
+    {
+      "start": 116.72,
+      "end": 121.079,
+      "text": "makebox, there are endless"
+    },
+    {
+      "start": 118.079,
+      "end": 121.079,
+      "text": "possibilities."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=KHF_8rM082c",
+  "caption_type": "自动字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:52.125046+08:00",
+  "source_page": "https://www.youtube.com/watch?v=KHF_8rM082c",
+  "video_metadata": {
+    "title": "Big Bang Submission Video",
+    "author": "kavcreates",
+    "lengthSeconds": "120",
+    "videoId": "KHF_8rM082c"
+  }
+}

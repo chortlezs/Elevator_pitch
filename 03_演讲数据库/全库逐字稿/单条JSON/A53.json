@@ -1,0 +1,164 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=ATwJoHIQdqI",
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.32,
+      "text": "I'm Alim, an engineering student at"
+    },
+    {
+      "start": 1.64,
+      "end": 5.44,
+      "text": "UUSF. One of the hardest problems in"
+    },
+    {
+      "start": 3.32,
+      "end": 7.32,
+      "text": "clean energy is every drop of fuel we"
+    },
+    {
+      "start": 5.44,
+      "end": 8.515,
+      "text": "burn releases carbon. But what if some"
+    },
+    {
+      "start": 7.32,
+      "end": 9.12,
+      "text": "of that carbon is actually renewable"
+    },
+    {
+      "start": 8.515,
+      "end": 10.96,
+      "text": "[music]"
+    },
+    {
+      "start": 9.12,
+      "end": 12.88,
+      "text": "and we just can't measure it? Inside a"
+    },
+    {
+      "start": 10.96,
+      "end": 14.96,
+      "text": "refinery's fluid catalytic cracking"
+    },
+    {
+      "start": 12.88,
+      "end": 16.56,
+      "text": "unit, bio-based feedstocks are blended"
+    },
+    {
+      "start": 14.96,
+      "end": 18.52,
+      "text": "with fossil fuels, but tracking"
+    },
+    {
+      "start": 16.56,
+      "end": 20.4,
+      "text": "renewable carbon requires costly"
+    },
+    {
+      "start": 18.52,
+      "end": 22.76,
+      "text": "radiocarbon testing and it's never"
+    },
+    {
+      "start": 20.4,
+      "end": 24.76,
+      "text": "real-time. So, we built an explainable"
+    },
+    {
+      "start": 22.76,
+      "end": 27.12,
+      "text": "AI soft sensor that predicts [music]"
+    },
+    {
+      "start": 24.76,
+      "end": 29.04,
+      "text": "renewable carbon directly from refinery"
+    },
+    {
+      "start": 27.12,
+      "end": 31.36,
+      "text": "data. Using decision tree segmentation"
+    },
+    {
+      "start": 29.04,
+      "end": 33.52,
+      "text": "and robust regression, the model adapts"
+    },
+    {
+      "start": 31.36,
+      "end": 35.56,
+      "text": "to changing operating conditions instead"
+    },
+    {
+      "start": 33.52,
+      "end": 37.99,
+      "text": "of relying on a single pattern. Trained"
+    },
+    {
+      "start": 35.56,
+      "end": 40.32,
+      "text": "on 16,000 hours of commercial data,"
+    },
+    {
+      "start": 37.99,
+      "end": 42.575,
+      "text": "[music] the model achieved an 0.92 R"
+    },
+    {
+      "start": 40.32,
+      "end": 45.04,
+      "text": "squared, matching real C14 experiments."
+    },
+    {
+      "start": 42.575,
+      "end": 47.08,
+      "text": "[music] Developed with MIT collaborators"
+    },
+    {
+      "start": 45.04,
+      "end": 48.44,
+      "text": "and presented at INFORMS, this work"
+    },
+    {
+      "start": 47.08,
+      "end": 50.64,
+      "text": "shows [music] that if we measure"
+    },
+    {
+      "start": 48.44,
+      "end": 52.64,
+      "text": "renewable carbon in real-time, we can"
+    },
+    {
+      "start": 50.64,
+      "end": 54.4,
+      "text": "transform one of the world's largest"
+    },
+    {
+      "start": 52.64,
+      "end": 57.0,
+      "text": "industries into part of the climate"
+    },
+    {
+      "start": 54.4,
+      "end": 57.0,
+      "text": "solution."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=ATwJoHIQdqI",
+  "caption_type": "自动字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:27.716184+08:00",
+  "source_page": "https://www.youtube.com/watch?v=ATwJoHIQdqI",
+  "video_metadata": {
+    "title": "Alimzhan Kussainov, Industrial and Management Systems Engineering",
+    "author": "",
+    "lengthSeconds": "57",
+    "videoId": "ATwJoHIQdqI"
+  }
+}

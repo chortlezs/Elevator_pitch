@@ -1,0 +1,37 @@
+{
+  "id": "A52",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "In laser texturing, an extremely precise laser is used to create a microstructure on the surface.",
+      "occurrence": 0,
+      "reason": "解释激光纹理化过程。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "向听众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "增补定义：补充解释所谓永久性化学物质的长期环境属性，但含危害陈述，定义边界不确定。"
+    ],
+    "review_note": "重读全文；激光纹理释义成立，补forever chemicals耐久环境属性释义候选，不能当致癌效应已核。"
+  },
+  "cross_review": {
+    "note": "重读全文；激光纹理释义成立，补forever chemicals耐久环境属性释义候选，不能当致癌效应已核。 交叉查看A本稿全部意见后，按原文调整了1项范围/功能/不确定说明。 当前保留定义、观众指称；0处仍待确认。",
+    "changes": [
+      "交叉撤下定义：危害与持久性是物质性质陈述，非充分术语释义。"
+    ]
+  }
+}

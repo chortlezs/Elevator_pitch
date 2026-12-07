@@ -1,0 +1,929 @@
+{
+  "video_id": "V49",
+  "audio_sha256": "0041c337ba67466a88f9bbae159c49f810f3690afc7c44003a28afbadf16280a",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 16.32,
+      "end": 16.76,
+      "word": " My",
+      "probability": 0.83527
+    },
+    {
+      "start": 16.76,
+      "end": 16.9,
+      "word": " name",
+      "probability": 0.96054
+    },
+    {
+      "start": 16.9,
+      "end": 17.06,
+      "word": " is",
+      "probability": 0.99687
+    },
+    {
+      "start": 17.06,
+      "end": 17.4,
+      "word": " Kailak",
+      "probability": 0.09975
+    },
+    {
+      "start": 17.4,
+      "end": 17.66,
+      "word": " Maha,",
+      "probability": 0.11775
+    },
+    {
+      "start": 17.82,
+      "end": 17.86,
+      "word": " who's",
+      "probability": 0.15312
+    },
+    {
+      "start": 17.86,
+      "end": 17.92,
+      "word": " a",
+      "probability": 0.5429
+    },
+    {
+      "start": 17.92,
+      "end": 18.06,
+      "word": " writer,",
+      "probability": 0.1261
+    },
+    {
+      "start": 18.88,
+      "end": 18.92,
+      "word": " and",
+      "probability": 0.68111
+    },
+    {
+      "start": 18.92,
+      "end": 19.06,
+      "word": " I",
+      "probability": 0.25809
+    },
+    {
+      "start": 19.06,
+      "end": 19.14,
+      "word": " just",
+      "probability": 0.32088
+    },
+    {
+      "start": 19.14,
+      "end": 19.28,
+      "word": " wish",
+      "probability": 0.93738
+    },
+    {
+      "start": 19.28,
+      "end": 19.5,
+      "word": " I",
+      "probability": 0.58701
+    },
+    {
+      "start": 19.5,
+      "end": 19.6,
+      "word": " had",
+      "probability": 0.56703
+    },
+    {
+      "start": 19.6,
+      "end": 19.78,
+      "word": " a",
+      "probability": 0.56709
+    },
+    {
+      "start": 19.78,
+      "end": 19.84,
+      "word": " new",
+      "probability": 0.08468
+    },
+    {
+      "start": 19.84,
+      "end": 20.24,
+      "word": " age,",
+      "probability": 0.71447
+    },
+    {
+      "start": 20.24,
+      "end": 20.46,
+      "word": " just",
+      "probability": 0.85552
+    },
+    {
+      "start": 20.46,
+      "end": 20.64,
+      "word": " wish",
+      "probability": 0.99748
+    },
+    {
+      "start": 20.64,
+      "end": 20.78,
+      "word": " I",
+      "probability": 0.98568
+    },
+    {
+      "start": 20.78,
+      "end": 20.84,
+      "word": " had",
+      "probability": 0.87514
+    },
+    {
+      "start": 20.84,
+      "end": 21.0,
+      "word": " a",
+      "probability": 0.4923
+    },
+    {
+      "start": 21.0,
+      "end": 21.08,
+      "word": " tech",
+      "probability": 0.0605
+    },
+    {
+      "start": 21.08,
+      "end": 21.16,
+      "word": " for",
+      "probability": 0.52555
+    },
+    {
+      "start": 21.16,
+      "end": 21.32,
+      "word": " life",
+      "probability": 0.13467
+    },
+    {
+      "start": 21.32,
+      "end": 21.5,
+      "word": " for",
+      "probability": 0.55232
+    },
+    {
+      "start": 21.5,
+      "end": 21.74,
+      "word": " granted.",
+      "probability": 0.40441
+    },
+    {
+      "start": 22.64,
+      "end": 22.68,
+      "word": " For",
+      "probability": 0.59147
+    },
+    {
+      "start": 22.68,
+      "end": 22.82,
+      "word": " good",
+      "probability": 0.22455
+    },
+    {
+      "start": 22.82,
+      "end": 23.06,
+      "word": " nights",
+      "probability": 0.18316
+    },
+    {
+      "start": 23.06,
+      "end": 23.28,
+      "word": " in",
+      "probability": 0.34069
+    },
+    {
+      "start": 23.28,
+      "end": 23.42,
+      "word": " answer",
+      "probability": 0.08451
+    },
+    {
+      "start": 23.42,
+      "end": 23.64,
+      "word": " to",
+      "probability": 0.54841
+    },
+    {
+      "start": 23.64,
+      "end": 23.78,
+      "word": " all",
+      "probability": 0.52104
+    },
+    {
+      "start": 23.78,
+      "end": 23.86,
+      "word": " of",
+      "probability": 0.37633
+    },
+    {
+      "start": 23.86,
+      "end": 24.16,
+      "word": " us,",
+      "probability": 0.23858
+    },
+    {
+      "start": 24.22,
+      "end": 24.26,
+      "word": " I",
+      "probability": 0.67852
+    },
+    {
+      "start": 24.26,
+      "end": 24.4,
+      "word": " feel",
+      "probability": 0.17441
+    },
+    {
+      "start": 24.4,
+      "end": 24.6,
+      "word": " like",
+      "probability": 0.88204
+    },
+    {
+      "start": 24.6,
+      "end": 24.86,
+      "word": " I'm",
+      "probability": 0.40702
+    },
+    {
+      "start": 24.86,
+      "end": 24.98,
+      "word": " doing",
+      "probability": 0.19533
+    },
+    {
+      "start": 24.98,
+      "end": 25.18,
+      "word": " it.",
+      "probability": 0.73324
+    },
+    {
+      "start": 25.64,
+      "end": 25.66,
+      "word": " That",
+      "probability": 0.77913
+    },
+    {
+      "start": 25.66,
+      "end": 25.84,
+      "word": " has",
+      "probability": 0.98033
+    },
+    {
+      "start": 25.84,
+      "end": 26.34,
+      "word": " caused",
+      "probability": 0.60363
+    },
+    {
+      "start": 26.34,
+      "end": 27.28,
+      "word": " several",
+      "probability": 0.99763
+    },
+    {
+      "start": 27.28,
+      "end": 27.66,
+      "word": " people",
+      "probability": 0.98301
+    },
+    {
+      "start": 27.66,
+      "end": 27.94,
+      "word": " to",
+      "probability": 0.99297
+    },
+    {
+      "start": 27.94,
+      "end": 28.12,
+      "word": " lose",
+      "probability": 0.95589
+    },
+    {
+      "start": 28.12,
+      "end": 28.34,
+      "word": " their",
+      "probability": 0.97787
+    },
+    {
+      "start": 28.34,
+      "end": 28.68,
+      "word": " lives,",
+      "probability": 0.64717
+    },
+    {
+      "start": 29.56,
+      "end": 29.92,
+      "word": " many",
+      "probability": 0.57843
+    },
+    {
+      "start": 29.92,
+      "end": 30.22,
+      "word": " disabilities",
+      "probability": 0.09079
+    },
+    {
+      "start": 30.22,
+      "end": 31.32,
+      "word": " and",
+      "probability": 0.68502
+    },
+    {
+      "start": 31.32,
+      "end": 31.66,
+      "word": " others",
+      "probability": 0.48188
+    },
+    {
+      "start": 31.66,
+      "end": 32.06,
+      "word": " restricted.",
+      "probability": 0.91846
+    },
+    {
+      "start": 33.02,
+      "end": 33.46,
+      "word": " The",
+      "probability": 0.41832
+    },
+    {
+      "start": 33.46,
+      "end": 33.72,
+      "word": " two",
+      "probability": 0.80139
+    },
+    {
+      "start": 33.72,
+      "end": 33.96,
+      "word": " experts",
+      "probability": 0.57672
+    },
+    {
+      "start": 33.96,
+      "end": 34.38,
+      "word": " show",
+      "probability": 0.24823
+    },
+    {
+      "start": 34.38,
+      "end": 34.54,
+      "word": " you",
+      "probability": 0.22591
+    },
+    {
+      "start": 34.54,
+      "end": 35.08,
+      "word": " are",
+      "probability": 0.54058
+    },
+    {
+      "start": 35.08,
+      "end": 35.24,
+      "word": " the",
+      "probability": 0.81149
+    },
+    {
+      "start": 35.24,
+      "end": 35.52,
+      "word": " most",
+      "probability": 0.96584
+    },
+    {
+      "start": 35.52,
+      "end": 35.86,
+      "word": " vulnerable,",
+      "probability": 0.72011
+    },
+    {
+      "start": 36.28,
+      "end": 36.5,
+      "word": " including",
+      "probability": 0.99223
+    },
+    {
+      "start": 36.5,
+      "end": 36.9,
+      "word": " women",
+      "probability": 0.47412
+    },
+    {
+      "start": 36.9,
+      "end": 37.26,
+      "word": " who",
+      "probability": 0.50397
+    },
+    {
+      "start": 37.26,
+      "end": 37.46,
+      "word": " were",
+      "probability": 0.36109
+    },
+    {
+      "start": 37.46,
+      "end": 37.64,
+      "word": " not",
+      "probability": 0.75631
+    },
+    {
+      "start": 37.64,
+      "end": 37.86,
+      "word": " forgotten,",
+      "probability": 0.17176
+    },
+    {
+      "start": 38.62,
+      "end": 38.84,
+      "word": " are",
+      "probability": 0.83853
+    },
+    {
+      "start": 38.84,
+      "end": 39.2,
+      "word": " friends,",
+      "probability": 0.66052
+    },
+    {
+      "start": 39.4,
+      "end": 39.48,
+      "word": " like",
+      "probability": 0.2261
+    },
+    {
+      "start": 39.48,
+      "end": 39.88,
+      "word": " us.",
+      "probability": 0.97032
+    },
+    {
+      "start": 40.9,
+      "end": 41.42,
+      "word": " My",
+      "probability": 0.31891
+    },
+    {
+      "start": 41.42,
+      "end": 41.62,
+      "word": " quick,",
+      "probability": 0.41644
+    },
+    {
+      "start": 41.78,
+      "end": 41.9,
+      "word": " my",
+      "probability": 0.60434
+    },
+    {
+      "start": 41.9,
+      "end": 42.04,
+      "word": " quick",
+      "probability": 0.7529
+    },
+    {
+      "start": 42.04,
+      "end": 42.22,
+      "word": " new",
+      "probability": 0.61692
+    },
+    {
+      "start": 42.22,
+      "end": 42.38,
+      "word": " day",
+      "probability": 0.11444
+    },
+    {
+      "start": 42.38,
+      "end": 42.52,
+      "word": " is",
+      "probability": 0.3904
+    },
+    {
+      "start": 42.52,
+      "end": 42.6,
+      "word": " a",
+      "probability": 0.85013
+    },
+    {
+      "start": 42.6,
+      "end": 42.92,
+      "word": " great",
+      "probability": 0.98422
+    },
+    {
+      "start": 42.92,
+      "end": 43.3,
+      "word": " source",
+      "probability": 0.99438
+    },
+    {
+      "start": 43.3,
+      "end": 43.54,
+      "word": " of",
+      "probability": 0.95902
+    },
+    {
+      "start": 43.54,
+      "end": 44.16,
+      "word": " illuminous",
+      "probability": 0.59907
+    },
+    {
+      "start": 44.16,
+      "end": 44.32,
+      "word": " versus",
+      "probability": 0.17457
+    },
+    {
+      "start": 44.32,
+      "end": 45.1,
+      "word": " bulletproof",
+      "probability": 0.8422
+    },
+    {
+      "start": 45.1,
+      "end": 45.6,
+      "word": " against",
+      "probability": 0.86521
+    },
+    {
+      "start": 45.6,
+      "end": 45.9,
+      "word": " this",
+      "probability": 0.47934
+    },
+    {
+      "start": 45.9,
+      "end": 46.44,
+      "word": " pandemic",
+      "probability": 0.9777
+    },
+    {
+      "start": 46.44,
+      "end": 46.62,
+      "word": " in",
+      "probability": 0.64991
+    },
+    {
+      "start": 46.62,
+      "end": 46.76,
+      "word": " this",
+      "probability": 0.95546
+    },
+    {
+      "start": 46.76,
+      "end": 47.02,
+      "word": " triangle.",
+      "probability": 0.25469
+    },
+    {
+      "start": 47.98,
+      "end": 48.5,
+      "word": " Blue",
+      "probability": 0.10326
+    },
+    {
+      "start": 48.5,
+      "end": 48.78,
+      "word": " Bus",
+      "probability": 0.18286
+    },
+    {
+      "start": 48.78,
+      "end": 48.94,
+      "word": " Kit",
+      "probability": 0.30095
+    },
+    {
+      "start": 48.94,
+      "end": 49.88,
+      "word": " makes",
+      "probability": 0.82729
+    },
+    {
+      "start": 49.88,
+      "end": 50.1,
+      "word": " you",
+      "probability": 0.97381
+    },
+    {
+      "start": 50.1,
+      "end": 50.3,
+      "word": " stay",
+      "probability": 0.35933
+    },
+    {
+      "start": 50.3,
+      "end": 50.62,
+      "word": " almost",
+      "probability": 0.26054
+    },
+    {
+      "start": 50.62,
+      "end": 51.1,
+      "word": " with",
+      "probability": 0.24942
+    },
+    {
+      "start": 51.1,
+      "end": 51.34,
+      "word": " our",
+      "probability": 0.8069
+    },
+    {
+      "start": 51.34,
+      "end": 51.62,
+      "word": " fruits",
+      "probability": 0.30284
+    },
+    {
+      "start": 51.62,
+      "end": 51.84,
+      "word": " and",
+      "probability": 0.9931
+    },
+    {
+      "start": 51.84,
+      "end": 52.36,
+      "word": " vegetables",
+      "probability": 0.9954
+    },
+    {
+      "start": 52.36,
+      "end": 52.72,
+      "word": " to",
+      "probability": 0.96939
+    },
+    {
+      "start": 52.72,
+      "end": 52.86,
+      "word": " be",
+      "probability": 0.85097
+    },
+    {
+      "start": 52.86,
+      "end": 53.16,
+      "word": " safely",
+      "probability": 0.91977
+    },
+    {
+      "start": 53.16,
+      "end": 54.34,
+      "word": " without",
+      "probability": 0.49935
+    },
+    {
+      "start": 54.34,
+      "end": 54.62,
+      "word": " a",
+      "probability": 0.94446
+    },
+    {
+      "start": 54.62,
+      "end": 54.98,
+      "word": " hassle.",
+      "probability": 0.96071
+    },
+    {
+      "start": 55.24,
+      "end": 55.28,
+      "word": " Without",
+      "probability": 0.05223
+    },
+    {
+      "start": 55.28,
+      "end": 55.72,
+      "word": " a",
+      "probability": 0.99009
+    },
+    {
+      "start": 55.72,
+      "end": 56.04,
+      "word": " hassle,",
+      "probability": 0.99485
+    },
+    {
+      "start": 56.78,
+      "end": 56.8,
+      "word": " an",
+      "probability": 0.62785
+    },
+    {
+      "start": 56.8,
+      "end": 57.1,
+      "word": " intellectual",
+      "probability": 0.2191
+    },
+    {
+      "start": 57.1,
+      "end": 58.18,
+      "word": " time,",
+      "probability": 0.16226
+    },
+    {
+      "start": 58.46,
+      "end": 59.04,
+      "word": " nutritionist,",
+      "probability": 0.6546
+    },
+    {
+      "start": 59.62,
+      "end": 59.76,
+      "word": " the",
+      "probability": 0.30027
+    },
+    {
+      "start": 59.76,
+      "end": 59.94,
+      "word": " quite",
+      "probability": 0.12872
+    },
+    {
+      "start": 59.94,
+      "end": 60.16,
+      "word": " a",
+      "probability": 0.35552
+    },
+    {
+      "start": 60.16,
+      "end": 60.22,
+      "word": " lot",
+      "probability": 0.71157
+    },
+    {
+      "start": 60.22,
+      "end": 60.36,
+      "word": " of",
+      "probability": 0.98087
+    },
+    {
+      "start": 60.36,
+      "end": 60.5,
+      "word": " your",
+      "probability": 0.48337
+    },
+    {
+      "start": 60.5,
+      "end": 60.7,
+      "word": " home.",
+      "probability": 0.61458
+    },
+    {
+      "start": 61.56,
+      "end": 61.64,
+      "word": " At",
+      "probability": 0.5443
+    },
+    {
+      "start": 61.64,
+      "end": 61.86,
+      "word": " Blue",
+      "probability": 0.94026
+    },
+    {
+      "start": 61.86,
+      "end": 62.1,
+      "word": " Bus",
+      "probability": 0.98922
+    },
+    {
+      "start": 62.1,
+      "end": 62.36,
+      "word": " Kit,",
+      "probability": 0.98435
+    },
+    {
+      "start": 62.96,
+      "end": 63.2,
+      "word": " see,",
+      "probability": 0.58836
+    },
+    {
+      "start": 63.88,
+      "end": 64.16,
+      "word": " home,",
+      "probability": 0.91849
+    },
+    {
+      "start": 64.98,
+      "end": 65.12,
+      "word": " stay",
+      "probability": 0.99764
+    },
+    {
+      "start": 65.12,
+      "end": 65.6,
+      "word": " safe",
+      "probability": 0.99418
+    },
+    {
+      "start": 65.6,
+      "end": 65.96,
+      "word": " and",
+      "probability": 0.36482
+    },
+    {
+      "start": 65.96,
+      "end": 66.08,
+      "word": " let",
+      "probability": 0.93839
+    },
+    {
+      "start": 66.08,
+      "end": 66.24,
+      "word": " us",
+      "probability": 0.86252
+    },
+    {
+      "start": 66.24,
+      "end": 66.44,
+      "word": " take",
+      "probability": 0.92309
+    },
+    {
+      "start": 66.44,
+      "end": 66.68,
+      "word": " those.",
+      "probability": 0.23445
+    },
+    {
+      "start": 67.44,
+      "end": 67.5,
+      "word": " Thank",
+      "probability": 0.99434
+    },
+    {
+      "start": 67.5,
+      "end": 67.74,
+      "word": " you.",
+      "probability": 0.98294
+    }
+  ],
+  "segments": [
+    {
+      "start": 16.32,
+      "end": 21.74,
+      "text": " My name is Kailak Maha, who's a writer, and I just wish I had a new age, and I just wish I had a tech for life for granted."
+    },
+    {
+      "start": 22.64,
+      "end": 25.18,
+      "text": " For good nights in answer to all of us, I feel like I'm doing it."
+    },
+    {
+      "start": 25.64,
+      "end": 28.68,
+      "text": " That has caused several people to lose their lives,"
+    },
+    {
+      "start": 29.56,
+      "end": 32.06,
+      "text": " left many disabilities and others restricted."
+    },
+    {
+      "start": 33.02,
+      "end": 35.86,
+      "text": " The two experts show you are the most vulnerable,"
+    },
+    {
+      "start": 36.28,
+      "end": 39.88,
+      "text": " including women who were not forgotten, are friends, like us."
+    },
+    {
+      "start": 40.9,
+      "end": 45.9,
+      "text": " My quick, my quick new day is a great source of illuminous versus bulletproof against this"
+    },
+    {
+      "start": 45.9,
+      "end": 47.02,
+      "text": " pandemic in this triangle."
+    },
+    {
+      "start": 47.98,
+      "end": 54.34,
+      "text": " Blue Bus Kit makes you stay almost with our fruits and vegetables to be safely without"
+    },
+    {
+      "start": 54.34,
+      "end": 54.98,
+      "text": " a hassle."
+    },
+    {
+      "start": 55.24,
+      "end": 60.7,
+      "text": " Without a hassle, an intellectual time, nutritionist, and the quite a lot of your home."
+    },
+    {
+      "start": 61.56,
+      "end": 66.68,
+      "text": " At Blue Bus Kit, you see, stay home, stay safe and let us take those."
+    },
+    {
+      "start": 67.44,
+      "end": 67.74,
+      "text": " Thank you."
+    }
+  ],
+  "created_at": "2026-12-07T13:29:52.810535+08:00"
+}

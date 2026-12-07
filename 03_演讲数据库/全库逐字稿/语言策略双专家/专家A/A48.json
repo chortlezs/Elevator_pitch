@@ -1,0 +1,32 @@
+{
+  "id": "A48",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "therapeutic effects like as an analgesic anti-inflammatory anti-anxiety",
+      "occurrence": 0,
+      "reason": "以镇痛、抗炎、抗焦虑举例治疗作用。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "a carrier compound known as Chine drate or cage",
+      "occurrence": 0,
+      "reason": "给出载体名称与缩写，化合物名ASR不清。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "simulated in futural conditions like with this diffusion cell",
+      "occurrence": 0,
+      "reason": "以扩散池例证模拟条件；技术短语错识。",
+      "uncertain": true
+    }
+  ],
+  "notes": ""
+}

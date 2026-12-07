@@ -1,0 +1,128 @@
+{
+  "id": "V11",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "what kind of advertising has that kind of exposure time?",
+      "occurrence": 0,
+      "reason": "反问凸显广告曝光优势。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Ladies and gentlemen",
+      "occurrence": 0,
+      "reason": "明确称呼现场听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "your brand",
+      "occurrence": 0,
+      "reason": "your将品牌利益指向客户听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "how does coffee cup advertising work?",
+      "occurrence": 0,
+      "reason": "设问引出商业机制。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "why does someone want to advertise on a coffee cup?",
+      "occurrence": 0,
+      "reason": "设问引出广告需求。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "that person's going to move around like a mobile billboard",
+      "occurrence": 0,
+      "reason": "以移动广告牌解释持杯者的品牌传播作用。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "What's in it for Cup Ad?",
+      "occurrence": 0,
+      "reason": "自问自答引出公司收益。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "what's in it for the coffee stands?",
+      "occurrence": 0,
+      "reason": "自问自答引出咖啡摊收益。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "诉诸共享知识",
+      "quote": "when most people think about coffee stands, they think about Starbucks.",
+      "occurrence": 0,
+      "reason": "诉诸大众把咖啡摊联想到星巴克的共同印象。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "what about the 25,000 coffee stands in this nation that have plain white cups like this?",
+      "occurrence": 0,
+      "reason": "引导听众关注被忽视咖啡摊。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "ladies and gentlemen",
+      "occurrence": 0,
+      "reason": "再次直接称呼听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "What kind of momentum have we started for this company?",
+      "occurrence": 0,
+      "reason": "设问引出增长成果。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "our first customer, overstock.com",
+      "occurrence": 0,
+      "reason": "以首个客户例证合作落地。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "ladies and gentlemen. In fact",
+      "occurrence": 0,
+      "reason": "再次向听众强调成果。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you very much.",
+      "occurrence": 0,
+      "reason": "直接致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

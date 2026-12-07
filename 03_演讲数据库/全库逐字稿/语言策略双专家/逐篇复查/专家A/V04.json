@@ -1,0 +1,67 @@
+{
+  "id": "V04",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "Now, why is this important?",
+      "occurrence": 0,
+      "reason": "设问引出价值。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Let's find out.",
+      "occurrence": 0,
+      "reason": "邀请听众共同理解价值。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Let's find out.",
+      "occurrence": 0,
+      "reason": "let us将听众纳入探索。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you shouldn't have to put your future at risk to follow your dreams.",
+      "occurrence": 0,
+      "reason": "you/your直接联系目标听众未来。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you may be asking",
+      "occurrence": 0,
+      "reason": "显式呈现听众疑问。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "Now, you may be asking, whose future is at risk?",
+      "occurrence": 0,
+      "reason": "代听众发问并解释受益者。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "V04：复读本篇与B独立结果后，与B核对同一提问功能，统一为完整分句原文范围。。其余原句功能有文本依据，未作效果推断。",
+    "changes": [
+      "与B核对同一提问功能，统一为完整分句原文范围。"
+    ]
+  }
+}

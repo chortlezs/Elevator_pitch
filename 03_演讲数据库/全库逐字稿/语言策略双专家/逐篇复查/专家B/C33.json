@@ -1,0 +1,73 @@
+{
+  "id": "C33",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "What's up y'all?",
+      "occurrence": 0,
+      "reason": "yall直接称呼观众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "I'm here to tell you why I'm the best man for the best job in the world.",
+      "occurrence": 0,
+      "reason": "you面向观众推介。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "all kinds of sports from football to volleyball and soccer.",
+      "occurrence": 0,
+      "reason": "以具体球类说明运动爱好。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "for all you single ladies out there",
+      "occurrence": 0,
+      "reason": "直接称呼部分观看者。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "附带评论",
+      "quote": "And for all you single ladies out there, I even love long walks on the beach.",
+      "occurrence": 0,
+      "reason": "插入面向单身女性的玩笑以拉近关系。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "choose me, Andrew Sema, for island caretaker",
+      "occurrence": 0,
+      "reason": "要求选择自己。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "I'll see you on the beautiful beaches of Hamilton Island.",
+      "occurrence": 0,
+      "reason": "you指观众未来见面。",
+      "uncertain": false
+    }
+  ],
+  "notes": "Come to daddy/Hop on为对袋鼠的镜头内呼唤，不当当前听众指令。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "重读全文；单身女士评论偏离职业主线属旁语；袋鼠对话是角色表演不标当前指令；welcome地名不擅加。"
+  },
+  "cross_review": {
+    "note": "重读全文；单身女士评论偏离职业主线属旁语；袋鼠对话是角色表演不标当前指令；welcome地名不擅加。 交叉查看A本稿全部意见后，本稿未发现需要采纳的额外标签或范围修改。 当前保留举例、指令、观众指称、附带评论；0处仍待确认。",
+    "changes": []
+  }
+}

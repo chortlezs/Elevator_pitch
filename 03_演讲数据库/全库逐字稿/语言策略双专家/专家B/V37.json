@@ -1,0 +1,48 @@
+{
+  "id": "V37",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "I'm presenting FairShare to you today.",
+      "occurrence": 0,
+      "reason": "you直接面对听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "What if I told you that universities are graduating students with degrees but without a clear understanding of their real world skills?",
+      "occurrence": 0,
+      "reason": "假设问句引出问题。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "What if I told you that universities are graduating students with degrees but without a clear understanding of their real world skills?",
+      "occurrence": 0,
+      "reason": "you把信息明确交给听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "when one person does all the work and everyone gets the same grade, that's both a grading issue and a fairness issue.",
+      "occurrence": 0,
+      "reason": "以组内一人包办说明贡献评价问题。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "致谢当前听众。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

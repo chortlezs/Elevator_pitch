@@ -1,0 +1,2017 @@
+{
+  "video_id": "A04",
+  "audio_sha256": "f8386095ac5bc77833bc15958894c1b9a77c60ab77d9c85feaccc3c8b1225a04",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 4.78,
+      "end": 5.22,
+      "word": " Have",
+      "probability": 0.44204
+    },
+    {
+      "start": 5.22,
+      "end": 5.38,
+      "word": " you",
+      "probability": 0.99585
+    },
+    {
+      "start": 5.38,
+      "end": 5.62,
+      "word": " ever",
+      "probability": 0.99641
+    },
+    {
+      "start": 5.62,
+      "end": 5.78,
+      "word": " heard",
+      "probability": 0.99097
+    },
+    {
+      "start": 5.78,
+      "end": 5.96,
+      "word": " of",
+      "probability": 0.99173
+    },
+    {
+      "start": 5.96,
+      "end": 6.16,
+      "word": " Parma",
+      "probability": 0.1806
+    },
+    {
+      "start": 6.16,
+      "end": 6.34,
+      "word": " Frost?",
+      "probability": 0.9458
+    },
+    {
+      "start": 6.92,
+      "end": 7.18,
+      "word": " You",
+      "probability": 0.96602
+    },
+    {
+      "start": 7.18,
+      "end": 7.36,
+      "word": " might",
+      "probability": 0.98718
+    },
+    {
+      "start": 7.36,
+      "end": 7.58,
+      "word": " have,",
+      "probability": 0.99101
+    },
+    {
+      "start": 7.86,
+      "end": 8.08,
+      "word": " but",
+      "probability": 0.97445
+    },
+    {
+      "start": 8.08,
+      "end": 8.3,
+      "word": " even",
+      "probability": 0.58885
+    },
+    {
+      "start": 8.3,
+      "end": 8.62,
+      "word": " here",
+      "probability": 0.98065
+    },
+    {
+      "start": 8.62,
+      "end": 8.8,
+      "word": " in",
+      "probability": 0.95428
+    },
+    {
+      "start": 8.8,
+      "end": 9.08,
+      "word": " Pennsylvania,",
+      "probability": 0.99521
+    },
+    {
+      "start": 9.68,
+      "end": 9.8,
+      "word": " it",
+      "probability": 0.97879
+    },
+    {
+      "start": 9.8,
+      "end": 10.04,
+      "word": " probably",
+      "probability": 0.99098
+    },
+    {
+      "start": 10.04,
+      "end": 10.46,
+      "word": " doesn't",
+      "probability": 0.99251
+    },
+    {
+      "start": 10.46,
+      "end": 10.64,
+      "word": " feel",
+      "probability": 0.94068
+    },
+    {
+      "start": 10.64,
+      "end": 10.94,
+      "word": " like",
+      "probability": 0.97436
+    },
+    {
+      "start": 10.94,
+      "end": 11.3,
+      "word": " something",
+      "probability": 0.99284
+    },
+    {
+      "start": 11.3,
+      "end": 11.62,
+      "word": " that",
+      "probability": 0.98841
+    },
+    {
+      "start": 11.62,
+      "end": 11.98,
+      "word": " matters",
+      "probability": 0.99731
+    },
+    {
+      "start": 11.98,
+      "end": 12.2,
+      "word": " to",
+      "probability": 0.99756
+    },
+    {
+      "start": 12.2,
+      "end": 12.34,
+      "word": " you,",
+      "probability": 0.99903
+    },
+    {
+      "start": 12.58,
+      "end": 12.82,
+      "word": " but",
+      "probability": 0.99345
+    },
+    {
+      "start": 12.82,
+      "end": 13.18,
+      "word": " actually,",
+      "probability": 0.97033
+    },
+    {
+      "start": 13.6,
+      "end": 13.76,
+      "word": " it",
+      "probability": 0.99457
+    },
+    {
+      "start": 13.76,
+      "end": 14.0,
+      "word": " does.",
+      "probability": 0.99699
+    },
+    {
+      "start": 14.58,
+      "end": 14.76,
+      "word": " Parma",
+      "probability": 0.97272
+    },
+    {
+      "start": 14.76,
+      "end": 15.04,
+      "word": " Frost",
+      "probability": 0.9804
+    },
+    {
+      "start": 15.04,
+      "end": 15.22,
+      "word": " is",
+      "probability": 0.99575
+    },
+    {
+      "start": 15.22,
+      "end": 15.34,
+      "word": " the",
+      "probability": 0.97257
+    },
+    {
+      "start": 15.34,
+      "end": 15.54,
+      "word": " frozen",
+      "probability": 0.99127
+    },
+    {
+      "start": 15.54,
+      "end": 15.86,
+      "word": " ground",
+      "probability": 0.99395
+    },
+    {
+      "start": 15.86,
+      "end": 16.14,
+      "word": " beneath",
+      "probability": 0.95668
+    },
+    {
+      "start": 16.14,
+      "end": 16.4,
+      "word": " the",
+      "probability": 0.99533
+    },
+    {
+      "start": 16.4,
+      "end": 16.62,
+      "word": " Arctic.",
+      "probability": 0.92227
+    },
+    {
+      "start": 17.24,
+      "end": 17.68,
+      "word": " Now,",
+      "probability": 0.94619
+    },
+    {
+      "start": 17.96,
+      "end": 18.16,
+      "word": " let's",
+      "probability": 0.98991
+    },
+    {
+      "start": 18.16,
+      "end": 18.34,
+      "word": " think",
+      "probability": 0.99691
+    },
+    {
+      "start": 18.34,
+      "end": 18.58,
+      "word": " about",
+      "probability": 0.99701
+    },
+    {
+      "start": 18.58,
+      "end": 18.76,
+      "word": " this",
+      "probability": 0.99046
+    },
+    {
+      "start": 18.76,
+      "end": 18.94,
+      "word": " foreign",
+      "probability": 0.64314
+    },
+    {
+      "start": 18.94,
+      "end": 19.24,
+      "word": " movement.",
+      "probability": 0.56669
+    },
+    {
+      "start": 19.8,
+      "end": 19.88,
+      "word": " What",
+      "probability": 0.99023
+    },
+    {
+      "start": 19.88,
+      "end": 20.1,
+      "word": " if",
+      "probability": 0.90837
+    },
+    {
+      "start": 20.1,
+      "end": 20.22,
+      "word": " I",
+      "probability": 0.9945
+    },
+    {
+      "start": 20.22,
+      "end": 20.4,
+      "word": " told",
+      "probability": 0.99924
+    },
+    {
+      "start": 20.4,
+      "end": 20.54,
+      "word": " you",
+      "probability": 0.99823
+    },
+    {
+      "start": 20.54,
+      "end": 20.74,
+      "word": " that,",
+      "probability": 0.99398
+    },
+    {
+      "start": 21.1,
+      "end": 21.18,
+      "word": " Parma",
+      "probability": 0.96318
+    },
+    {
+      "start": 21.18,
+      "end": 21.44,
+      "word": " Frost",
+      "probability": 0.9726
+    },
+    {
+      "start": 21.44,
+      "end": 21.64,
+      "word": " could",
+      "probability": 0.72419
+    },
+    {
+      "start": 21.64,
+      "end": 21.94,
+      "word": " affect",
+      "probability": 0.97431
+    },
+    {
+      "start": 21.94,
+      "end": 22.42,
+      "word": " all",
+      "probability": 0.99591
+    },
+    {
+      "start": 22.42,
+      "end": 22.64,
+      "word": " of",
+      "probability": 0.99183
+    },
+    {
+      "start": 22.64,
+      "end": 22.94,
+      "word": " us",
+      "probability": 0.99927
+    },
+    {
+      "start": 22.94,
+      "end": 23.34,
+      "word": " even",
+      "probability": 0.66317
+    },
+    {
+      "start": 23.34,
+      "end": 23.6,
+      "word": " right",
+      "probability": 0.99088
+    },
+    {
+      "start": 23.6,
+      "end": 23.86,
+      "word": " here",
+      "probability": 0.99728
+    },
+    {
+      "start": 23.86,
+      "end": 24.06,
+      "word": " in",
+      "probability": 0.95257
+    },
+    {
+      "start": 24.06,
+      "end": 24.26,
+      "word": " Central",
+      "probability": 0.60281
+    },
+    {
+      "start": 24.26,
+      "end": 24.92,
+      "word": " Pennsylvania?",
+      "probability": 0.99659
+    },
+    {
+      "start": 25.6,
+      "end": 25.8,
+      "word": " You",
+      "probability": 0.9931
+    },
+    {
+      "start": 25.8,
+      "end": 25.96,
+      "word": " might",
+      "probability": 0.98032
+    },
+    {
+      "start": 25.96,
+      "end": 26.22,
+      "word": " ask",
+      "probability": 0.99885
+    },
+    {
+      "start": 26.22,
+      "end": 26.52,
+      "word": " me,",
+      "probability": 0.99349
+    },
+    {
+      "start": 26.68,
+      "end": 26.92,
+      "word": " how",
+      "probability": 0.62809
+    },
+    {
+      "start": 26.92,
+      "end": 27.06,
+      "word": " is",
+      "probability": 0.99762
+    },
+    {
+      "start": 27.06,
+      "end": 27.2,
+      "word": " that",
+      "probability": 0.98868
+    },
+    {
+      "start": 27.2,
+      "end": 27.42,
+      "word": " possible?",
+      "probability": 0.9998
+    },
+    {
+      "start": 28.12,
+      "end": 28.2,
+      "word": " Well,",
+      "probability": 0.99217
+    },
+    {
+      "start": 28.48,
+      "end": 28.6,
+      "word": " to",
+      "probability": 0.99573
+    },
+    {
+      "start": 28.6,
+      "end": 28.8,
+      "word": " find",
+      "probability": 0.99861
+    },
+    {
+      "start": 28.8,
+      "end": 28.96,
+      "word": " the",
+      "probability": 0.99691
+    },
+    {
+      "start": 28.96,
+      "end": 29.24,
+      "word": " answer,",
+      "probability": 0.99827
+    },
+    {
+      "start": 29.52,
+      "end": 29.82,
+      "word": " we",
+      "probability": 0.99645
+    },
+    {
+      "start": 29.82,
+      "end": 30.02,
+      "word": " have",
+      "probability": 0.9909
+    },
+    {
+      "start": 30.02,
+      "end": 30.16,
+      "word": " to",
+      "probability": 0.99395
+    },
+    {
+      "start": 30.16,
+      "end": 30.4,
+      "word": " travel",
+      "probability": 0.99934
+    },
+    {
+      "start": 30.4,
+      "end": 30.6,
+      "word": " to",
+      "probability": 0.97675
+    },
+    {
+      "start": 30.6,
+      "end": 30.72,
+      "word": " the",
+      "probability": 0.9979
+    },
+    {
+      "start": 30.72,
+      "end": 31.24,
+      "word": " oldest",
+      "probability": 0.95387
+    },
+    {
+      "start": 31.24,
+      "end": 31.52,
+      "word": " part",
+      "probability": 0.99708
+    },
+    {
+      "start": 31.52,
+      "end": 31.72,
+      "word": " of",
+      "probability": 0.99947
+    },
+    {
+      "start": 31.72,
+      "end": 31.98,
+      "word": " art,",
+      "probability": 0.53699
+    },
+    {
+      "start": 32.42,
+      "end": 32.52,
+      "word": " places",
+      "probability": 0.99742
+    },
+    {
+      "start": 32.52,
+      "end": 32.82,
+      "word": " like",
+      "probability": 0.9981
+    },
+    {
+      "start": 32.82,
+      "end": 33.22,
+      "word": " Siberia,",
+      "probability": 0.98585
+    },
+    {
+      "start": 33.96,
+      "end": 34.06,
+      "word": " Alaska,",
+      "probability": 0.99922
+    },
+    {
+      "start": 34.06,
+      "end": 34.3,
+      "word": " Alaska",
+      "probability": 0.00895
+    },
+    {
+      "start": 34.3,
+      "end": 34.78,
+      "word": " and",
+      "probability": 0.65335
+    },
+    {
+      "start": 34.78,
+      "end": 34.88,
+      "word": " the",
+      "probability": 0.92083
+    },
+    {
+      "start": 34.88,
+      "end": 35.12,
+      "word": " Arctic,",
+      "probability": 0.93738
+    },
+    {
+      "start": 35.6,
+      "end": 35.7,
+      "word": " which",
+      "probability": 0.98496
+    },
+    {
+      "start": 35.7,
+      "end": 35.94,
+      "word": " you",
+      "probability": 0.99576
+    },
+    {
+      "start": 35.94,
+      "end": 36.08,
+      "word": " could",
+      "probability": 0.98351
+    },
+    {
+      "start": 36.08,
+      "end": 36.3,
+      "word": " call",
+      "probability": 0.99411
+    },
+    {
+      "start": 36.3,
+      "end": 36.62,
+      "word": " the",
+      "probability": 0.89099
+    },
+    {
+      "start": 36.62,
+      "end": 36.82,
+      "word": " true",
+      "probability": 0.64694
+    },
+    {
+      "start": 36.82,
+      "end": 37.08,
+      "word": " home",
+      "probability": 0.93697
+    },
+    {
+      "start": 37.08,
+      "end": 37.24,
+      "word": " of",
+      "probability": 0.99254
+    },
+    {
+      "start": 37.24,
+      "end": 37.8,
+      "word": " permafrost.",
+      "probability": 0.7653
+    },
+    {
+      "start": 38.38,
+      "end": 38.7,
+      "word": " These",
+      "probability": 0.91665
+    },
+    {
+      "start": 38.7,
+      "end": 39.12,
+      "word": " regions",
+      "probability": 0.99438
+    },
+    {
+      "start": 39.12,
+      "end": 39.48,
+      "word": " are",
+      "probability": 0.99604
+    },
+    {
+      "start": 39.48,
+      "end": 39.68,
+      "word": " now",
+      "probability": 0.98706
+    },
+    {
+      "start": 39.68,
+      "end": 40.02,
+      "word": " warming,",
+      "probability": 0.98716
+    },
+    {
+      "start": 40.4,
+      "end": 40.7,
+      "word": " four",
+      "probability": 0.8699
+    },
+    {
+      "start": 40.7,
+      "end": 41.0,
+      "word": " times",
+      "probability": 0.99723
+    },
+    {
+      "start": 41.0,
+      "end": 41.38,
+      "word": " faster",
+      "probability": 0.99916
+    },
+    {
+      "start": 41.38,
+      "end": 41.8,
+      "word": " than",
+      "probability": 0.98623
+    },
+    {
+      "start": 41.8,
+      "end": 41.94,
+      "word": " the",
+      "probability": 0.98205
+    },
+    {
+      "start": 41.94,
+      "end": 42.12,
+      "word": " rest",
+      "probability": 0.99623
+    },
+    {
+      "start": 42.12,
+      "end": 42.28,
+      "word": " of",
+      "probability": 0.99871
+    },
+    {
+      "start": 42.28,
+      "end": 42.4,
+      "word": " the",
+      "probability": 0.996
+    },
+    {
+      "start": 42.4,
+      "end": 42.66,
+      "word": " world.",
+      "probability": 0.99681
+    },
+    {
+      "start": 43.18,
+      "end": 43.64,
+      "word": " That's",
+      "probability": 0.97727
+    },
+    {
+      "start": 43.64,
+      "end": 43.96,
+      "word": " enough",
+      "probability": 0.99802
+    },
+    {
+      "start": 43.96,
+      "end": 44.28,
+      "word": " to",
+      "probability": 0.95485
+    },
+    {
+      "start": 44.28,
+      "end": 44.5,
+      "word": " start",
+      "probability": 0.98885
+    },
+    {
+      "start": 44.5,
+      "end": 44.72,
+      "word": " the",
+      "probability": 0.50205
+    },
+    {
+      "start": 44.72,
+      "end": 44.94,
+      "word": " toll,",
+      "probability": 0.32208
+    },
+    {
+      "start": 45.14,
+      "end": 45.24,
+      "word": " and",
+      "probability": 0.99544
+    },
+    {
+      "start": 45.24,
+      "end": 45.42,
+      "word": " this",
+      "probability": 0.99408
+    },
+    {
+      "start": 45.42,
+      "end": 45.52,
+      "word": " is",
+      "probability": 0.96367
+    },
+    {
+      "start": 45.52,
+      "end": 45.8,
+      "word": " definitely",
+      "probability": 0.98983
+    },
+    {
+      "start": 45.8,
+      "end": 46.3,
+      "word": " something",
+      "probability": 0.99779
+    },
+    {
+      "start": 46.3,
+      "end": 46.64,
+      "word": " we",
+      "probability": 0.97773
+    },
+    {
+      "start": 46.64,
+      "end": 46.8,
+      "word": " should",
+      "probability": 0.99621
+    },
+    {
+      "start": 46.8,
+      "end": 47.02,
+      "word": " be",
+      "probability": 0.99849
+    },
+    {
+      "start": 47.02,
+      "end": 47.22,
+      "word": " concerned",
+      "probability": 0.99857
+    },
+    {
+      "start": 47.22,
+      "end": 47.72,
+      "word": " about,",
+      "probability": 0.99848
+    },
+    {
+      "start": 48.02,
+      "end": 48.44,
+      "word": " because",
+      "probability": 0.99795
+    },
+    {
+      "start": 48.44,
+      "end": 49.3,
+      "word": " permafrost",
+      "probability": 0.9956
+    },
+    {
+      "start": 49.3,
+      "end": 49.42,
+      "word": " holds",
+      "probability": 0.98977
+    },
+    {
+      "start": 49.42,
+      "end": 49.74,
+      "word": " about",
+      "probability": 0.97802
+    },
+    {
+      "start": 49.74,
+      "end": 50.26,
+      "word": " 1500",
+      "probability": 0.56568
+    },
+    {
+      "start": 50.26,
+      "end": 50.82,
+      "word": " billion",
+      "probability": 0.95838
+    },
+    {
+      "start": 50.82,
+      "end": 51.1,
+      "word": " tons",
+      "probability": 0.94474
+    },
+    {
+      "start": 51.1,
+      "end": 51.34,
+      "word": " of",
+      "probability": 0.99854
+    },
+    {
+      "start": 51.34,
+      "end": 51.54,
+      "word": " carbon.",
+      "probability": 0.96437
+    },
+    {
+      "start": 52.06,
+      "end": 52.26,
+      "word": " When",
+      "probability": 0.97905
+    },
+    {
+      "start": 52.26,
+      "end": 52.42,
+      "word": " it",
+      "probability": 0.99657
+    },
+    {
+      "start": 52.42,
+      "end": 52.66,
+      "word": " falls,",
+      "probability": 0.17197
+    },
+    {
+      "start": 53.08,
+      "end": 53.2,
+      "word": " this",
+      "probability": 0.85206
+    },
+    {
+      "start": 53.2,
+      "end": 53.42,
+      "word": " trapped",
+      "probability": 0.73166
+    },
+    {
+      "start": 53.42,
+      "end": 53.8,
+      "word": " carbon",
+      "probability": 0.99776
+    },
+    {
+      "start": 53.8,
+      "end": 54.0,
+      "word": " is",
+      "probability": 0.99653
+    },
+    {
+      "start": 54.0,
+      "end": 54.2,
+      "word": " released",
+      "probability": 0.99328
+    },
+    {
+      "start": 54.2,
+      "end": 54.5,
+      "word": " as",
+      "probability": 0.99438
+    },
+    {
+      "start": 54.5,
+      "end": 54.78,
+      "word": " greenhouse",
+      "probability": 0.94669
+    },
+    {
+      "start": 54.78,
+      "end": 55.36,
+      "word": " gases,",
+      "probability": 0.9885
+    },
+    {
+      "start": 55.64,
+      "end": 55.76,
+      "word": " which",
+      "probability": 0.9975
+    },
+    {
+      "start": 55.76,
+      "end": 56.02,
+      "word": " speed",
+      "probability": 0.25987
+    },
+    {
+      "start": 56.02,
+      "end": 56.3,
+      "word": " up",
+      "probability": 0.99224
+    },
+    {
+      "start": 56.3,
+      "end": 56.5,
+      "word": " global",
+      "probability": 0.99773
+    },
+    {
+      "start": 56.5,
+      "end": 56.94,
+      "word": " warming.",
+      "probability": 0.99968
+    },
+    {
+      "start": 57.46,
+      "end": 57.54,
+      "word": " And",
+      "probability": 0.91921
+    },
+    {
+      "start": 57.54,
+      "end": 57.74,
+      "word": " as",
+      "probability": 0.89653
+    },
+    {
+      "start": 57.74,
+      "end": 57.84,
+      "word": " you",
+      "probability": 0.99941
+    },
+    {
+      "start": 57.84,
+      "end": 57.96,
+      "word": " can",
+      "probability": 0.99869
+    },
+    {
+      "start": 57.96,
+      "end": 58.18,
+      "word": " see,",
+      "probability": 0.99767
+    },
+    {
+      "start": 58.38,
+      "end": 58.52,
+      "word": " it",
+      "probability": 0.99803
+    },
+    {
+      "start": 58.52,
+      "end": 58.84,
+      "word": " becomes",
+      "probability": 0.99718
+    },
+    {
+      "start": 58.84,
+      "end": 59.02,
+      "word": " a",
+      "probability": 0.97407
+    },
+    {
+      "start": 59.02,
+      "end": 59.22,
+      "word": " loop",
+      "probability": 0.90825
+    },
+    {
+      "start": 59.22,
+      "end": 59.72,
+      "word": " that",
+      "probability": 0.89232
+    },
+    {
+      "start": 59.72,
+      "end": 59.98,
+      "word": " keeps",
+      "probability": 0.98016
+    },
+    {
+      "start": 59.98,
+      "end": 60.3,
+      "word": " feeding",
+      "probability": 0.87524
+    },
+    {
+      "start": 60.3,
+      "end": 60.7,
+      "word": " itself.",
+      "probability": 0.99701
+    },
+    {
+      "start": 60.7,
+      "end": 60.84,
+      "word": " itself.",
+      "probability": 0.06331
+    },
+    {
+      "start": 61.08,
+      "end": 61.26,
+      "word": " So",
+      "probability": 0.88469
+    },
+    {
+      "start": 61.26,
+      "end": 61.48,
+      "word": " it's",
+      "probability": 0.88793
+    },
+    {
+      "start": 61.48,
+      "end": 61.66,
+      "word": " really",
+      "probability": 0.99359
+    },
+    {
+      "start": 61.66,
+      "end": 61.94,
+      "word": " important",
+      "probability": 0.9843
+    },
+    {
+      "start": 61.94,
+      "end": 62.24,
+      "word": " to",
+      "probability": 0.99362
+    },
+    {
+      "start": 62.24,
+      "end": 62.68,
+      "word": " understand",
+      "probability": 0.9916
+    },
+    {
+      "start": 62.68,
+      "end": 63.06,
+      "word": " what's",
+      "probability": 0.98503
+    },
+    {
+      "start": 63.06,
+      "end": 63.34,
+      "word": " happening",
+      "probability": 0.99908
+    },
+    {
+      "start": 63.34,
+      "end": 63.76,
+      "word": " inside",
+      "probability": 0.95809
+    },
+    {
+      "start": 63.76,
+      "end": 64.32,
+      "word": " permafrost.",
+      "probability": 0.66162
+    },
+    {
+      "start": 64.7,
+      "end": 64.94,
+      "word": " But",
+      "probability": 0.9481
+    },
+    {
+      "start": 64.94,
+      "end": 65.06,
+      "word": " the",
+      "probability": 0.95577
+    },
+    {
+      "start": 65.06,
+      "end": 65.24,
+      "word": " big",
+      "probability": 0.98652
+    },
+    {
+      "start": 65.24,
+      "end": 65.54,
+      "word": " question",
+      "probability": 0.99472
+    },
+    {
+      "start": 65.54,
+      "end": 65.94,
+      "word": " is,",
+      "probability": 0.99753
+    },
+    {
+      "start": 66.18,
+      "end": 66.44,
+      "word": " how",
+      "probability": 0.92814
+    },
+    {
+      "start": 66.44,
+      "end": 66.68,
+      "word": " can",
+      "probability": 0.99436
+    },
+    {
+      "start": 66.68,
+      "end": 66.82,
+      "word": " we",
+      "probability": 0.99513
+    },
+    {
+      "start": 66.82,
+      "end": 67.16,
+      "word": " predict",
+      "probability": 0.99893
+    },
+    {
+      "start": 67.16,
+      "end": 67.94,
+      "word": " permafrost?",
+      "probability": 0.99553
+    },
+    {
+      "start": 68.78,
+      "end": 69.34,
+      "word": " Scientists",
+      "probability": 0.71394
+    },
+    {
+      "start": 69.34,
+      "end": 69.78,
+      "word": " see",
+      "probability": 0.55896
+    },
+    {
+      "start": 69.78,
+      "end": 69.88,
+      "word": " you",
+      "probability": 0.80236
+    },
+    {
+      "start": 69.88,
+      "end": 70.18,
+      "word": " satellites",
+      "probability": 0.89743
+    },
+    {
+      "start": 70.18,
+      "end": 70.62,
+      "word": " to",
+      "probability": 0.98056
+    },
+    {
+      "start": 70.62,
+      "end": 70.8,
+      "word": " monitor",
+      "probability": 0.99037
+    },
+    {
+      "start": 70.8,
+      "end": 71.46,
+      "word": " permafrost",
+      "probability": 0.88942
+    },
+    {
+      "start": 71.46,
+      "end": 71.7,
+      "word": " by",
+      "probability": 0.97811
+    },
+    {
+      "start": 71.7,
+      "end": 72.06,
+      "word": " sending",
+      "probability": 0.96806
+    },
+    {
+      "start": 72.06,
+      "end": 72.52,
+      "word": " electromagnetic",
+      "probability": 0.97026
+    },
+    {
+      "start": 72.52,
+      "end": 73.18,
+      "word": " signals",
+      "probability": 0.99245
+    },
+    {
+      "start": 73.18,
+      "end": 73.38,
+      "word": " to",
+      "probability": 0.96424
+    },
+    {
+      "start": 73.38,
+      "end": 73.5,
+      "word": " the",
+      "probability": 0.99017
+    },
+    {
+      "start": 73.5,
+      "end": 73.74,
+      "word": " ground",
+      "probability": 0.99755
+    },
+    {
+      "start": 73.74,
+      "end": 74.1,
+      "word": " and",
+      "probability": 0.95111
+    },
+    {
+      "start": 74.1,
+      "end": 74.48,
+      "word": " analyzing",
+      "probability": 0.98352
+    },
+    {
+      "start": 74.48,
+      "end": 74.76,
+      "word": " the",
+      "probability": 0.83542
+    },
+    {
+      "start": 74.76,
+      "end": 75.08,
+      "word": " reflecting",
+      "probability": 0.94029
+    },
+    {
+      "start": 75.08,
+      "end": 75.48,
+      "word": " data.",
+      "probability": 0.71411
+    },
+    {
+      "start": 75.98,
+      "end": 76.52,
+      "word": " But",
+      "probability": 0.97708
+    },
+    {
+      "start": 76.52,
+      "end": 76.76,
+      "word": " these",
+      "probability": 0.88113
+    },
+    {
+      "start": 76.76,
+      "end": 77.06,
+      "word": " techniques",
+      "probability": 0.98954
+    },
+    {
+      "start": 77.06,
+      "end": 77.52,
+      "word": " often",
+      "probability": 0.96277
+    },
+    {
+      "start": 77.52,
+      "end": 77.86,
+      "word": " struggle",
+      "probability": 0.92647
+    },
+    {
+      "start": 77.86,
+      "end": 78.12,
+      "word": " to",
+      "probability": 0.99812
+    },
+    {
+      "start": 78.12,
+      "end": 78.28,
+      "word": " see",
+      "probability": 0.9878
+    },
+    {
+      "start": 78.28,
+      "end": 78.58,
+      "word": " beneath",
+      "probability": 0.98261
+    },
+    {
+      "start": 78.58,
+      "end": 78.78,
+      "word": " the",
+      "probability": 0.97677
+    },
+    {
+      "start": 78.78,
+      "end": 79.06,
+      "word": " surface,",
+      "probability": 0.99953
+    },
+    {
+      "start": 79.3,
+      "end": 79.34,
+      "word": " why",
+      "probability": 0.90352
+    },
+    {
+      "start": 79.34,
+      "end": 79.52,
+      "word": " the",
+      "probability": 0.35313
+    },
+    {
+      "start": 79.52,
+      "end": 79.72,
+      "word": " change",
+      "probability": 0.97642
+    },
+    {
+      "start": 79.72,
+      "end": 80.04,
+      "word": " truly",
+      "probability": 0.98524
+    },
+    {
+      "start": 80.04,
+      "end": 80.32,
+      "word": " begins.",
+      "probability": 0.97034
+    },
+    {
+      "start": 81.04,
+      "end": 81.1,
+      "word": " And",
+      "probability": 0.96564
+    },
+    {
+      "start": 81.1,
+      "end": 81.4,
+      "word": " that's",
+      "probability": 0.99002
+    },
+    {
+      "start": 81.4,
+      "end": 81.58,
+      "word": " where",
+      "probability": 0.49727
+    },
+    {
+      "start": 81.58,
+      "end": 82.08,
+      "word": " my",
+      "probability": 0.98535
+    },
+    {
+      "start": 82.08,
+      "end": 82.4,
+      "word": " research",
+      "probability": 0.99811
+    },
+    {
+      "start": 82.4,
+      "end": 82.72,
+      "word": " comes",
+      "probability": 0.83227
+    },
+    {
+      "start": 82.72,
+      "end": 82.96,
+      "word": " in.",
+      "probability": 0.9896
+    },
+    {
+      "start": 83.86,
+      "end": 84.12,
+      "word": " At",
+      "probability": 0.92356
+    },
+    {
+      "start": 84.12,
+      "end": 84.32,
+      "word": " Penn",
+      "probability": 0.11293
+    },
+    {
+      "start": 84.32,
+      "end": 84.58,
+      "word": " State,",
+      "probability": 0.97889
+    },
+    {
+      "start": 84.86,
+      "end": 85.0,
+      "word": " we",
+      "probability": 0.99729
+    },
+    {
+      "start": 85.0,
+      "end": 85.2,
+      "word": " look",
+      "probability": 0.96975
+    },
+    {
+      "start": 85.2,
+      "end": 85.32,
+      "word": " at",
+      "probability": 0.99798
+    },
+    {
+      "start": 85.32,
+      "end": 85.78,
+      "word": " permafrost",
+      "probability": 0.99737
+    },
+    {
+      "start": 85.78,
+      "end": 86.06,
+      "word": " as",
+      "probability": 0.99249
+    },
+    {
+      "start": 86.06,
+      "end": 86.22,
+      "word": " a",
+      "probability": 0.99225
+    },
+    {
+      "start": 86.22,
+      "end": 86.56,
+      "word": " material,",
+      "probability": 0.99285
+    },
+    {
+      "start": 86.86,
+      "end": 87.2,
+      "word": " something",
+      "probability": 0.99743
+    },
+    {
+      "start": 87.2,
+      "end": 87.42,
+      "word": " that",
+      "probability": 0.99914
+    },
+    {
+      "start": 87.42,
+      "end": 87.58,
+      "word": " can",
+      "probability": 0.99855
+    },
+    {
+      "start": 87.58,
+      "end": 87.72,
+      "word": " be",
+      "probability": 0.99782
+    },
+    {
+      "start": 87.72,
+      "end": 88.04,
+      "word": " studied,",
+      "probability": 0.99883
+    },
+    {
+      "start": 88.04,
+      "end": 88.2,
+      "word": " did,",
+      "probability": 0.2159
+    },
+    {
+      "start": 88.4,
+      "end": 88.8,
+      "word": " measured",
+      "probability": 0.96029
+    },
+    {
+      "start": 88.8,
+      "end": 89.2,
+      "word": " and",
+      "probability": 0.54628
+    },
+    {
+      "start": 89.2,
+      "end": 89.64,
+      "word": " understood",
+      "probability": 0.99735
+    },
+    {
+      "start": 89.64,
+      "end": 90.04,
+      "word": " at",
+      "probability": 0.97314
+    },
+    {
+      "start": 90.04,
+      "end": 90.18,
+      "word": " a",
+      "probability": 0.92306
+    },
+    {
+      "start": 90.18,
+      "end": 90.48,
+      "word": " fundamental",
+      "probability": 0.99755
+    },
+    {
+      "start": 90.48,
+      "end": 90.96,
+      "word": " level.",
+      "probability": 0.99823
+    },
+    {
+      "start": 91.44,
+      "end": 91.66,
+      "word": " In",
+      "probability": 0.99378
+    },
+    {
+      "start": 91.66,
+      "end": 91.94,
+      "word": " our",
+      "probability": 0.99543
+    },
+    {
+      "start": 91.94,
+      "end": 92.2,
+      "word": " lab,",
+      "probability": 0.99657
+    },
+    {
+      "start": 92.44,
+      "end": 92.7,
+      "word": " we",
+      "probability": 0.99811
+    },
+    {
+      "start": 92.7,
+      "end": 92.94,
+      "word": " sent",
+      "probability": 0.89765
+    },
+    {
+      "start": 92.94,
+      "end": 93.14,
+      "word": " the",
+      "probability": 0.99739
+    },
+    {
+      "start": 93.14,
+      "end": 93.42,
+      "word": " same",
+      "probability": 0.99775
+    },
+    {
+      "start": 93.42,
+      "end": 93.76,
+      "word": " electromagnetic",
+      "probability": 0.96112
+    },
+    {
+      "start": 93.76,
+      "end": 94.48,
+      "word": " signals",
+      "probability": 0.98083
+    },
+    {
+      "start": 94.48,
+      "end": 94.84,
+      "word": " through",
+      "probability": 0.97284
+    },
+    {
+      "start": 94.84,
+      "end": 95.34,
+      "word": " permafrost",
+      "probability": 0.66439
+    },
+    {
+      "start": 95.34,
+      "end": 95.6,
+      "word": " that",
+      "probability": 0.80963
+    },
+    {
+      "start": 95.6,
+      "end": 95.98,
+      "word": " satellites",
+      "probability": 0.98372
+    },
+    {
+      "start": 95.98,
+      "end": 96.36,
+      "word": " use.",
+      "probability": 0.93265
+    },
+    {
+      "start": 96.94,
+      "end": 97.02,
+      "word": " And",
+      "probability": 0.90376
+    },
+    {
+      "start": 97.02,
+      "end": 97.14,
+      "word": " by",
+      "probability": 0.98214
+    },
+    {
+      "start": 97.14,
+      "end": 97.46,
+      "word": " measuring",
+      "probability": 0.99414
+    },
+    {
+      "start": 97.46,
+      "end": 98.02,
+      "word": " permafrost",
+      "probability": 0.849
+    },
+    {
+      "start": 98.02,
+      "end": 98.22,
+      "word": " properties,",
+      "probability": 0.90306
+    },
+    {
+      "start": 98.88,
+      "end": 99.06,
+      "word": " our",
+      "probability": 0.99637
+    },
+    {
+      "start": 99.06,
+      "end": 99.28,
+      "word": " goal",
+      "probability": 0.99649
+    },
+    {
+      "start": 99.28,
+      "end": 99.58,
+      "word": " is",
+      "probability": 0.99719
+    },
+    {
+      "start": 99.58,
+      "end": 99.7,
+      "word": " to",
+      "probability": 0.99763
+    },
+    {
+      "start": 99.7,
+      "end": 99.9,
+      "word": " help",
+      "probability": 0.99853
+    },
+    {
+      "start": 99.9,
+      "end": 100.26,
+      "word": " satellites",
+      "probability": 0.99664
+    },
+    {
+      "start": 100.26,
+      "end": 100.76,
+      "word": " detect",
+      "probability": 0.95068
+    },
+    {
+      "start": 100.76,
+      "end": 101.0,
+      "word": " the",
+      "probability": 0.99242
+    },
+    {
+      "start": 101.0,
+      "end": 101.38,
+      "word": " earliest",
+      "probability": 0.99903
+    },
+    {
+      "start": 101.38,
+      "end": 101.76,
+      "word": " warning",
+      "probability": 0.99225
+    },
+    {
+      "start": 101.76,
+      "end": 102.04,
+      "word": " signs",
+      "probability": 0.99519
+    },
+    {
+      "start": 102.04,
+      "end": 102.3,
+      "word": " of",
+      "probability": 0.957
+    },
+    {
+      "start": 102.3,
+      "end": 102.5,
+      "word": " top",
+      "probability": 0.28576
+    },
+    {
+      "start": 102.5,
+      "end": 102.96,
+      "word": " before",
+      "probability": 0.97097
+    },
+    {
+      "start": 102.96,
+      "end": 103.22,
+      "word": " it",
+      "probability": 0.9774
+    },
+    {
+      "start": 103.22,
+      "end": 103.32,
+      "word": " is",
+      "probability": 0.90855
+    },
+    {
+      "start": 103.32,
+      "end": 103.5,
+      "word": " too",
+      "probability": 0.10377
+    },
+    {
+      "start": 103.5,
+      "end": 103.72,
+      "word": " late.",
+      "probability": 0.97733
+    },
+    {
+      "start": 104.34,
+      "end": 104.42,
+      "word": " And",
+      "probability": 0.98691
+    },
+    {
+      "start": 104.42,
+      "end": 104.62,
+      "word": " who",
+      "probability": 0.96984
+    },
+    {
+      "start": 104.62,
+      "end": 104.78,
+      "word": " knows,",
+      "probability": 0.99854
+    },
+    {
+      "start": 105.24,
+      "end": 105.52,
+      "word": " maybe",
+      "probability": 0.9961
+    },
+    {
+      "start": 105.52,
+      "end": 105.76,
+      "word": " it",
+      "probability": 0.99066
+    },
+    {
+      "start": 105.76,
+      "end": 105.92,
+      "word": " can",
+      "probability": 0.99663
+    },
+    {
+      "start": 105.92,
+      "end": 106.14,
+      "word": " save",
+      "probability": 0.99794
+    },
+    {
+      "start": 106.14,
+      "end": 106.38,
+      "word": " our",
+      "probability": 0.99429
+    },
+    {
+      "start": 106.38,
+      "end": 106.56,
+      "word": " entire",
+      "probability": 0.9952
+    },
+    {
+      "start": 106.56,
+      "end": 107.0,
+      "word": " planet",
+      "probability": 0.99947
+    },
+    {
+      "start": 107.0,
+      "end": 107.3,
+      "word": " for",
+      "probability": 0.99549
+    },
+    {
+      "start": 107.3,
+      "end": 107.42,
+      "word": " the",
+      "probability": 0.9536
+    },
+    {
+      "start": 107.42,
+      "end": 107.6,
+      "word": " future",
+      "probability": 0.99925
+    },
+    {
+      "start": 107.6,
+      "end": 107.94,
+      "word": " generation.",
+      "probability": 0.95508
+    },
+    {
+      "start": 108.7,
+      "end": 108.8,
+      "word": " Thank",
+      "probability": 0.99561
+    },
+    {
+      "start": 108.8,
+      "end": 109.0,
+      "word": " you.",
+      "probability": 0.99646
+    }
+  ],
+  "segments": [
+    {
+      "start": 4.78,
+      "end": 14.0,
+      "text": " Have you ever heard of Parma Frost? You might have, but even here in Pennsylvania, it probably doesn't feel like something that matters to you, but actually, it does."
+    },
+    {
+      "start": 14.58,
+      "end": 16.62,
+      "text": " Parma Frost is the frozen ground beneath the Arctic."
+    },
+    {
+      "start": 17.24,
+      "end": 19.24,
+      "text": " Now, let's think about this foreign movement."
+    },
+    {
+      "start": 19.8,
+      "end": 24.92,
+      "text": " What if I told you that, Parma Frost could affect all of us even right here in Central Pennsylvania?"
+    },
+    {
+      "start": 25.6,
+      "end": 27.42,
+      "text": " You might ask me, how is that possible?"
+    },
+    {
+      "start": 28.12,
+      "end": 34.06,
+      "text": " Well, to find the answer, we have to travel to the oldest part of art, places like Siberia, Alaska,"
+    },
+    {
+      "start": 34.06,
+      "end": 37.8,
+      "text": " Alaska and the Arctic, which you could call the true home of permafrost."
+    },
+    {
+      "start": 38.38,
+      "end": 42.66,
+      "text": " These regions are now warming, four times faster than the rest of the world."
+    },
+    {
+      "start": 43.18,
+      "end": 47.22,
+      "text": " That's enough to start the toll, and this is definitely something we should be concerned"
+    },
+    {
+      "start": 47.22,
+      "end": 51.54,
+      "text": " about, because permafrost holds about 1500 billion tons of carbon."
+    },
+    {
+      "start": 52.06,
+      "end": 56.5,
+      "text": " When it falls, this trapped carbon is released as greenhouse gases, which speed up global"
+    },
+    {
+      "start": 56.5,
+      "end": 56.94,
+      "text": " warming."
+    },
+    {
+      "start": 57.46,
+      "end": 60.7,
+      "text": " And as you can see, it becomes a loop that keeps feeding itself."
+    },
+    {
+      "start": 60.7,
+      "end": 63.76,
+      "text": " itself. So it's really important to understand what's happening inside"
+    },
+    {
+      "start": 63.76,
+      "end": 67.94,
+      "text": " permafrost. But the big question is, how can we predict permafrost?"
+    },
+    {
+      "start": 68.78,
+      "end": 72.06,
+      "text": " Scientists see you satellites to monitor permafrost by sending"
+    },
+    {
+      "start": 72.06,
+      "end": 75.48,
+      "text": " electromagnetic signals to the ground and analyzing the reflecting data."
+    },
+    {
+      "start": 75.98,
+      "end": 79.72,
+      "text": " But these techniques often struggle to see beneath the surface, why the change"
+    },
+    {
+      "start": 79.72,
+      "end": 82.96,
+      "text": " truly begins. And that's where my research comes in."
+    },
+    {
+      "start": 83.86,
+      "end": 88.04,
+      "text": " At Penn State, we look at permafrost as a material, something that can be studied,"
+    },
+    {
+      "start": 88.04,
+      "end": 90.96,
+      "text": " did, measured and understood at a fundamental level."
+    },
+    {
+      "start": 91.44,
+      "end": 94.48,
+      "text": " In our lab, we sent the same electromagnetic signals"
+    },
+    {
+      "start": 94.48,
+      "end": 96.36,
+      "text": " through permafrost that satellites use."
+    },
+    {
+      "start": 96.94,
+      "end": 98.22,
+      "text": " And by measuring permafrost properties,"
+    },
+    {
+      "start": 98.88,
+      "end": 100.76,
+      "text": " our goal is to help satellites detect"
+    },
+    {
+      "start": 100.76,
+      "end": 103.72,
+      "text": " the earliest warning signs of top before it is too late."
+    },
+    {
+      "start": 104.34,
+      "end": 107.0,
+      "text": " And who knows, maybe it can save our entire planet"
+    },
+    {
+      "start": 107.0,
+      "end": 107.94,
+      "text": " for the future generation."
+    },
+    {
+      "start": 108.7,
+      "end": 109.0,
+      "text": " Thank you."
+    }
+  ],
+  "created_at": "2026-12-07T13:22:25.372174+08:00"
+}

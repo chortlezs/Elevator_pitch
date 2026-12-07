@@ -1,0 +1,35 @@
+{
+  "id": "A49",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "emotional resonance conveying the nuances present in the poem",
+      "occurrence": 0,
+      "reason": "可能解释“情感共鸣”，也可能只是报告主题及作用，定义边界待核。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "thank you",
+      "occurrence": 0,
+      "reason": "向听众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "保留候选并标不确定：可能解释“情感共鸣”，也可能只是报告主题及作用，定义边界待核。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "A49：与B对照本篇全文后，保留定义、观众指称；相关原句与当前听众或被解释内容的关系可辨。其中1处原不确定继续待核。",
+    "changes": []
+  }
+}

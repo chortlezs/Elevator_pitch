@@ -1,0 +1,214 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=75aX76TbPd4",
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.711,
+      "end": 5.716,
+      "text": "[ MUSIC ]"
+    },
+    {
+      "start": 6.172,
+      "end": 7.173,
+      "text": "U.S. transportation"
+    },
+    {
+      "start": 7.173,
+      "end": 12.212,
+      "text": "produces over 180 million metric\ntons of carbon dioxide each year"
+    },
+    {
+      "start": 12.212,
+      "end": 14.481,
+      "text": "through fossil fuels,\nresulting in disastrous"
+    },
+    {
+      "start": 14.481,
+      "end": 17.133,
+      "text": "ecological effects,\nmost notably global warming."
+    },
+    {
+      "start": 17.133,
+      "end": 18.83,
+      "text": "Combined with the skyrocketing price of oil"
+    },
+    {
+      "start": 18.83,
+      "end": 21.199,
+      "text": "which you'll see\nif you pass by the Sheetz down the road,"
+    },
+    {
+      "start": 21.199,
+      "end": 25.12,
+      "text": "it's clear that our reliance on fossil\nfuels for transportation is creating"
+    },
+    {
+      "start": 25.12,
+      "end": 28.728,
+      "text": "economic and environmental crises\nthat we have to tackle."
+    },
+    {
+      "start": 28.762,
+      "end": 32.732,
+      "text": "One of the solutions I'm interested in\nis substituting our oil-based jet fuel"
+    },
+    {
+      "start": 32.732,
+      "end": 36.569,
+      "text": "for jet fuel produced via plants,\nwhich would lower the US demand"
+    },
+    {
+      "start": 36.569,
+      "end": 39.656,
+      "text": "by giving us an alternative way\nto domestically produce fuel,"
+    },
+    {
+      "start": 39.656,
+      "end": 42.976,
+      "text": "while simultaneously\nlowering the net carbon emissions of U.S."
+    },
+    {
+      "start": 42.976,
+      "end": 45.095,
+      "text": "transportation\nas the plants used to generate"
+    },
+    {
+      "start": 45.095,
+      "end": 47.213,
+      "text": "the fuel capture carbon while they grow."
+    },
+    {
+      "start": 47.213,
+      "end": 52.886,
+      "text": "This process is reliant on one key\nlinchpin...bacteria, which take the plants"
+    },
+    {
+      "start": 52.886,
+      "end": 56.056,
+      "text": "and convert them into compounds,\nwhich we use to make the fuel."
+    },
+    {
+      "start": 56.089,
+      "end": 57.44,
+      "text": "To stay economically viable,"
+    },
+    {
+      "start": 57.44,
+      "end": 59.242,
+      "text": "we have to optimize the bacteria"
+    },
+    {
+      "start": 59.242,
+      "end": 63.012,
+      "text": "and the conditions\nthey exist in to maximize fuel conversion."
+    },
+    {
+      "start": 63.046,
+      "end": 66.883,
+      "text": "Unfortunately, bacteria are harder\nto understand than humans or machines."
+    },
+    {
+      "start": 66.883,
+      "end": 70.136,
+      "text": "We need a tool that can decrypt\nhow they operate,"
+    },
+    {
+      "start": 70.136,
+      "end": 74.007,
+      "text": "which is what I make in genome scale\nmetabolic models."
+    },
+    {
+      "start": 74.007,
+      "end": 75.442,
+      "text": "These are mathematical networks"
+    },
+    {
+      "start": 75.442,
+      "end": 79.362,
+      "text": "that contain all of the molecules\nand reactions that exist within a bacteria"
+    },
+    {
+      "start": 79.362,
+      "end": 81.815,
+      "text": "and once constructed, can predict\nhow they grow"
+    },
+    {
+      "start": 81.815,
+      "end": 84.801,
+      "text": "and how they can be optimized\nfor bio production through things"
+    },
+    {
+      "start": 84.801,
+      "end": 88.888,
+      "text": "like DNA alterations, temperature changes, PH, the list goes on."
+    },
+    {
+      "start": 88.922,
+      "end": 93.576,
+      "text": "As an example, the ability to take plants\nand convert it to ethanol, a key"
+    },
+    {
+      "start": 93.61,
+      "end": 98.248,
+      "text": "step inside of this jet fuel production\nprocess was increased by 50%"
+    },
+    {
+      "start": 98.248,
+      "end": 102.335,
+      "text": "in a single bacteria\nusing metabolic model predictions."
+    },
+    {
+      "start": 102.368,
+      "end": 103.253,
+      "text": "Without them, we'd"
+    },
+    {
+      "start": 103.253,
+      "end": 106.523,
+      "text": "be trying to speak a foreign language\nwith little more than trial and error."
+    },
+    {
+      "start": 106.523,
+      "end": 110.21,
+      "text": "But these models creation\nand analysis serve as biological."
+    },
+    {
+      "start": 110.21,
+      "end": 113.329,
+      "text": "Rosetta Stones pushing forward\nthe optimization of jet fuel"
+    },
+    {
+      "start": 113.329,
+      "end": 116.432,
+      "text": "from plants\nand our knowledge of biology at large."
+    },
+    {
+      "start": 116.449,
+      "end": 117.183,
+      "text": "Thank you."
+    },
+    {
+      "start": 117.257,
+      "end": 119.655,
+      "text": "[ CLAPPING ]"
+    },
+    {
+      "start": 119.655,
+      "end": 126.199,
+      "text": "[ MUSIC ]"
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=75aX76TbPd4",
+  "caption_type": "人工字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:01.586742+08:00",
+  "source_page": "https://www.youtube.com/watch?v=75aX76TbPd4",
+  "video_metadata": {
+    "title": "2nd Place Winner / Thomas Willis / 2026 PPG Pitch Competition",
+    "author": "Penn State MRI",
+    "lengthSeconds": "127",
+    "videoId": "75aX76TbPd4"
+  }
+}

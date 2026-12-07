@@ -1,0 +1,129 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=2sE5UXVIkz0",
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.02,
+      "end": 6.33,
+      "text": "- It's a cold night and you're\nat your son's football game."
+    },
+    {
+      "start": 6.33,
+      "end": 8.1,
+      "text": "After the first quarter\nyou realize these bleachers"
+    },
+    {
+      "start": 8.1,
+      "end": 10.33,
+      "text": "are so cold, my butt is numb."
+    },
+    {
+      "start": 10.33,
+      "end": 12.21,
+      "text": "I have the perfect solution, the Hot Seat."
+    },
+    {
+      "start": 12.21,
+      "end": 13.79,
+      "text": "The Hot Seat is a cushion stadium seat"
+    },
+    {
+      "start": 13.79,
+      "end": 15.43,
+      "text": "with the heated base and back."
+    },
+    {
+      "start": 15.43,
+      "end": 17.39,
+      "text": "Now, there are cushion\nstadium seats available"
+    },
+    {
+      "start": 17.39,
+      "end": 19.24,
+      "text": "that aren't heated and heated stadium pads"
+    },
+    {
+      "start": 19.24,
+      "end": 20.8,
+      "text": "that don't offer back support."
+    },
+    {
+      "start": 20.8,
+      "end": 22.19,
+      "text": "The Hot Seat combines these two elements"
+    },
+    {
+      "start": 22.19,
+      "end": 24.73,
+      "text": "providing a portable\ncushion heated stadium seat"
+    },
+    {
+      "start": 24.73,
+      "end": 27.02,
+      "text": "with a USB port to charge\nyour mobile device."
+    },
+    {
+      "start": 27.02,
+      "end": 30.05,
+      "text": "According to worldstadiums.com,\nthere are over 73 million"
+    },
+    {
+      "start": 30.05,
+      "end": 32.22,
+      "text": "outdoor stadium seats in America alone."
+    },
+    {
+      "start": 32.22,
+      "end": 34.45,
+      "text": "I'll use the internet, my\npersonal NFL connections,"
+    },
+    {
+      "start": 34.45,
+      "end": 36.69,
+      "text": "and amateur booster club organizations"
+    },
+    {
+      "start": 36.69,
+      "end": 38.77,
+      "text": "to sell 2,000 units by year three,"
+    },
+    {
+      "start": 38.77,
+      "end": 41.46,
+      "text": "resulting in $120,000 in sales."
+    },
+    {
+      "start": 41.46,
+      "end": 44.36,
+      "text": "I need 19K for development,\nmanufacturing, and marketing."
+    },
+    {
+      "start": 44.36,
+      "end": 46.88,
+      "text": "Investors can expect a\n3X return by year three."
+    },
+    {
+      "start": 46.88,
+      "end": 49.34,
+      "text": "Don't let frost bite your buns."
+    },
+    {
+      "start": 49.34,
+      "end": 50.253,
+      "text": "Get the Hot Seat."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=2sE5UXVIkz0",
+  "caption_type": "人工字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:46.089785+08:00",
+  "source_page": "https://www.youtube.com/watch?v=2sE5UXVIkz0",
+  "video_metadata": {
+    "title": "2013 BPC Elevator Pitch Winner",
+    "author": "University of Dayton",
+    "lengthSeconds": "51",
+    "videoId": "2sE5UXVIkz0"
+  }
+}

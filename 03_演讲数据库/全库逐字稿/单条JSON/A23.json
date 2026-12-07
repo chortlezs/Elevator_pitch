@@ -1,0 +1,289 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=lhg1mnEBZZQ",
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.39,
+      "end": 3.28,
+      "text": "[Music]"
+    },
+    {
+      "start": 0.919,
+      "end": 6.0,
+      "text": "around 4 billion people lack access to"
+    },
+    {
+      "start": 3.28,
+      "end": 8.12,
+      "text": "remote and affordable diagnostic testing"
+    },
+    {
+      "start": 6.0,
+      "end": 10.519,
+      "text": "especially in subsaharan Africa and"
+    },
+    {
+      "start": 8.12,
+      "end": 12.519,
+      "text": "Southeast Asia where millions of lives"
+    },
+    {
+      "start": 10.519,
+      "end": 15.639,
+      "text": "hang in balance while grappling with a"
+    },
+    {
+      "start": 12.519,
+      "end": 18.119,
+      "text": "deadly crisis malaria the combination of"
+    },
+    {
+      "start": 15.639,
+      "end": 20.4,
+      "text": "limited resources and overpopulation"
+    },
+    {
+      "start": 18.119,
+      "end": 23.4,
+      "text": "underscores the urgent need for improved"
+    },
+    {
+      "start": 20.4,
+      "end": 25.039,
+      "text": "diagnostic accessibility malaria caused"
+    },
+    {
+      "start": 23.4,
+      "end": 27.16,
+      "text": "by plasmodium parasites spread by"
+    },
+    {
+      "start": 25.039,
+      "end": 29.119,
+      "text": "mosquitoes is often diagnosed Through"
+    },
+    {
+      "start": 27.16,
+      "end": 30.439,
+      "text": "Blood microscopy which requires"
+    },
+    {
+      "start": 29.119,
+      "end": 33.559,
+      "text": "expensive equipment and trained"
+    },
+    {
+      "start": 30.439,
+      "end": 35.96,
+      "text": "Personnel taking 2 to 3 days for results"
+    },
+    {
+      "start": 33.559,
+      "end": 38.36,
+      "text": "like microscopy PCR offers high accuracy"
+    },
+    {
+      "start": 35.96,
+      "end": 40.64,
+      "text": "but has similar limitations rapid"
+    },
+    {
+      "start": 38.36,
+      "end": 42.96,
+      "text": "diagnostic tests provide results in 15"
+    },
+    {
+      "start": 40.64,
+      "end": 44.399,
+      "text": "minutes and are more affordable but they"
+    },
+    {
+      "start": 42.96,
+      "end": 47.44,
+      "text": "detect antigens rather than the"
+    },
+    {
+      "start": 44.399,
+      "end": 49.68,
+      "text": "parasites DNA making them relatively"
+    },
+    {
+      "start": 47.44,
+      "end": 51.64,
+      "text": "inaccurate our project uses Loop"
+    },
+    {
+      "start": 49.68,
+      "end": 53.68,
+      "text": "mediated isothermal amplification or"
+    },
+    {
+      "start": 51.64,
+      "end": 55.399,
+      "text": "lamp which amplifies DNA at a single"
+    },
+    {
+      "start": 53.68,
+      "end": 58.6,
+      "text": "temperature using a strand displacing"
+    },
+    {
+      "start": 55.399,
+      "end": 60.96,
+      "text": "DNA polymerase the test is pH based"
+    },
+    {
+      "start": 58.6,
+      "end": 63.96,
+      "text": "where the DNA's acidity a color change"
+    },
+    {
+      "start": 60.96,
+      "end": 65.96,
+      "text": "in the solution lamp is highly sensitive"
+    },
+    {
+      "start": 63.96,
+      "end": 67.64,
+      "text": "requires no medical personnel and"
+    },
+    {
+      "start": 65.96,
+      "end": 69.64,
+      "text": "provides results in as little as 30"
+    },
+    {
+      "start": 67.64,
+      "end": 72.88,
+      "text": "minutes at a lower cost than many"
+    },
+    {
+      "start": 69.64,
+      "end": 74.119,
+      "text": "current tests we focus on the pvx trrain"
+    },
+    {
+      "start": 72.88,
+      "end": 76.68,
+      "text": "because it has a high genetic"
+    },
+    {
+      "start": 74.119,
+      "end": 79.32,
+      "text": "variability and dormant liver stage"
+    },
+    {
+      "start": 76.68,
+      "end": 81.84,
+      "text": "allowing fatal symptoms to resurface"
+    },
+    {
+      "start": 79.32,
+      "end": 84.159,
+      "text": "unexpectedly so how exactly does lamp"
+    },
+    {
+      "start": 81.84,
+      "end": 85.72,
+      "text": "work after someone spits into a tube"
+    },
+    {
+      "start": 84.159,
+      "end": 87.799,
+      "text": "that is pre-filled with primers and a"
+    },
+    {
+      "start": 85.72,
+      "end": 90.6,
+      "text": "pink liquid called Master mix the"
+    },
+    {
+      "start": 87.799,
+      "end": 91.96,
+      "text": "primers find viral DNA in the saliva"
+    },
+    {
+      "start": 90.6,
+      "end": 93.68,
+      "text": "you can think of primers as little"
+    },
+    {
+      "start": 91.96,
+      "end": 96.439,
+      "text": "puzzle pieces that are snapping into"
+    },
+    {
+      "start": 93.68,
+      "end": 98.68,
+      "text": "complimentary pieces after the tube goes"
+    },
+    {
+      "start": 96.439,
+      "end": 100.479,
+      "text": "into a warm water bath the master mix"
+    },
+    {
+      "start": 98.68,
+      "end": 103.2,
+      "text": "causes the liquid to change color from"
+    },
+    {
+      "start": 100.479,
+      "end": 105.24,
+      "text": "pink to Yellow indicating infection"
+    },
+    {
+      "start": 103.2,
+      "end": 107.079,
+      "text": "after 2 years of research with the DIY"
+    },
+    {
+      "start": 105.24,
+      "end": 109.2,
+      "text": "Diagnostics lab we've optimized the"
+    },
+    {
+      "start": 107.079,
+      "end": 112.04,
+      "text": "ratio of Master mix primers buffer and"
+    },
+    {
+      "start": 109.2,
+      "end": 113.6,
+      "text": "water to detect pvac and saliva while"
+    },
+    {
+      "start": 112.04,
+      "end": 115.079,
+      "text": "malaria remains a global challenge"
+    },
+    {
+      "start": 113.6,
+      "end": 117.24,
+      "text": "efforts like this aim to enhance"
+    },
+    {
+      "start": 115.079,
+      "end": 120.799,
+      "text": "diagnostic accessibility and improve"
+    },
+    {
+      "start": 117.24,
+      "end": 120.799,
+      "text": "outcomes worldwide"
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=lhg1mnEBZZQ",
+  "caption_type": "自动字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:09.847456+08:00",
+  "source_page": "https://www.youtube.com/watch?v=lhg1mnEBZZQ",
+  "video_metadata": {
+    "title": "Bridging the Diagnostic Gap : A New Approach to Malaria Testing",
+    "author": "Sarayu Parthasarathy",
+    "lengthSeconds": "120",
+    "videoId": "lhg1mnEBZZQ"
+  }
+}

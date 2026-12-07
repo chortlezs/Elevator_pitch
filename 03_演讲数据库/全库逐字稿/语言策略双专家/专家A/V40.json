@@ -1,0 +1,24 @@
+{
+  "id": "V40",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "Chai Kor is more than just tea, it's sustainability, empowerment, and culture in every cup.",
+      "occurrence": 0,
+      "reason": "将前述产品价值总结为可持续、赋权与文化意义。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "向听众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

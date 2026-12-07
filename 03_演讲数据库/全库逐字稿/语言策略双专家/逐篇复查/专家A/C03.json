@@ -1,0 +1,29 @@
+{
+  "id": "C03",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "Whether they are rising with the roosters to start morning chores or moonlighting to cap off a bountiful fall harvest, the farmer can always find another challenge awaiting them.",
+      "occurrence": 0,
+      "reason": "以清晨农活及收获情境说明乡村农民持续面对的任务。 交叉复核：以清晨农活和收获说明前述乡村生活经验。",
+      "uncertain": true
+    }
+  ],
+  "notes": "核心自传与摄影动机，没有明显对已有内容的四类阐释或当前听众参与资源。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "补标农事生活的一般陈述与具体实例关系。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "C03：复读本篇与B独立结果后，采纳B提示，保留举例边界/证据不确定。。仍有1处依角色、字幕或分类边界待确认。",
+    "changes": [
+      "采纳B提示，保留举例边界/证据不确定。"
+    ]
+  }
+}

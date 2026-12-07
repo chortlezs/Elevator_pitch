@@ -1,0 +1,57 @@
+{
+  "id": "C29",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "folks",
+      "occurrence": 0,
+      "reason": "直接称呼观看者。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "excuse wobbling",
+      "occurrence": 0,
+      "reason": "请求谅解镜头摇晃。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "附带评论",
+      "quote": "snow is deep here folks so excuse wobbling",
+      "occurrence": 0,
+      "reason": "短暂解释拍摄摇晃，经营镜头前关系。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "thank you for your consideration",
+      "occurrence": 0,
+      "reason": "you/your致谢招聘受众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "I hope to see you on Hamilton Allen soon",
+      "occurrence": 0,
+      "reason": "you指未来雇主或观众。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "重读全文；雪地解释是暂离履历主线的现场评论，指令与旁语保留；folks直接称呼。"
+  },
+  "cross_review": {
+    "note": "重读全文；雪地解释是暂离履历主线的现场评论，指令与旁语保留；folks直接称呼。 交叉查看A本稿全部意见后，本稿未发现需要采纳的额外标签或范围修改。 当前保留指令、观众指称、附带评论；0处仍待确认。",
+    "changes": []
+  }
+}

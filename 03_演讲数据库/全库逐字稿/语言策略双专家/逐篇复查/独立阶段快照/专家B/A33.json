@@ -1,0 +1,37 @@
+{
+  "id": "A33",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "this was exemplified at a coling Guero senior activity center the City of Austin provides funds for their programs and external players like the St Davis Foundation helps fill in the gaps",
+      "occurrence": 0,
+      "reason": "以老人中心说明市政与外部组织共同支撑农业。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "external players like the St Davis Foundation",
+      "occurrence": 0,
+      "reason": "基金会是外部支持者例子。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "stay tuned",
+      "occurrence": 0,
+      "reason": "要求听众继续关注。",
+      "uncertain": false
+    }
+  ],
+  "notes": "开头you know短句疑为受访片段；团队we/our均排除。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "重读全文；一般论点的老人中心实例及其中基金会子例可不同层次并存；stay tuned为观众指令，片首引语不计。"
+  }
+}

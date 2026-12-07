@@ -1,0 +1,55 @@
+{
+  "id": "A25",
+  "expert": "A",
+  "status": "done",
+  "fields": {
+    "purpose": {
+      "value": "展示鱼类捕食反应实验与发现",
+      "status": "supported",
+      "evidence": "逐字稿：“we are excited to share our findings through URF and this video”",
+      "source": "共同逐字稿 A25；https://www.youtube.com/watch?v=iDM78SAwxsk",
+      "alternatives": []
+    },
+    "audience_type": {
+      "value": "普通听众",
+      "status": "inferred",
+      "evidence": "大学研究传播竞赛及本篇向观看者解释研究的内容支持一般听众推测，听众专业程度未直接核实。",
+      "source": "既有来源记录：https://undergraduates.utexas.edu/academics/undergraduate-research/research-programs-and-events/texas-student-research-showdown/archive/2025-submissions；原视频：https://www.youtube.com/watch?v=iDM78SAwxsk",
+      "alternatives": []
+    },
+    "audience_size": {
+      "value": null,
+      "status": "uncertain",
+      "evidence": "未取得原交流人数、场地或听众画面证据；公开上传不代表原听众规模。",
+      "source": "既有来源记录：https://undergraduates.utexas.edu/academics/undergraduate-research/research-programs-and-events/texas-student-research-showdown/archive/2025-submissions；原视频：https://www.youtube.com/watch?v=iDM78SAwxsk",
+      "alternatives": [
+        "单人",
+        "小规模",
+        "大规模"
+      ]
+    },
+    "context": {
+      "value": "竞赛",
+      "status": "supported",
+      "evidence": "现有材料形式/赛事名单：“真实参赛作品／研究传播视频（是否讲者持续出镜待核）”；2025 Texas Student Research Showdown 大学官方参赛目录列出此作品并附单条视频；是否为连续真人演讲而非旁白视频，需要亲自观看核验",
+      "source": "既有来源记录：https://undergraduates.utexas.edu/academics/undergraduate-research/research-programs-and-events/texas-student-research-showdown/archive/2025-submissions；原视频：https://www.youtube.com/watch?v=iDM78SAwxsk",
+      "alternatives": []
+    },
+    "duration": {
+      "value": 119.0,
+      "status": "supported",
+      "evidence": "复用既有视频时长：119秒 · 原视频平台播放器元数据；可能包含片头片尾，净演讲起止未人工划定。",
+      "source": "数据库整片时长秒及其时长依据；https://www.youtube.com/watch?v=iDM78SAwxsk",
+      "alternatives": [],
+      "scope": "video_runtime"
+    },
+    "format": {
+      "value": "预录视频",
+      "status": "supported",
+      "evidence": "缓存发布描述明确submission或video contest，指向供赛事提交的视频作品。",
+      "source": "既有来源记录：https://undergraduates.utexas.edu/academics/undergraduate-research/research-programs-and-events/texas-student-research-showdown/archive/2025-submissions；原视频：https://www.youtube.com/watch?v=iDM78SAwxsk",
+      "alternatives": []
+    }
+  },
+  "notes": "依据现有逐字稿与来源记录判读，本轮未播放视频或重新访问来源；未知项保留。"
+}

@@ -1,0 +1,2318 @@
+{
+  "video_id": "V05",
+  "audio_sha256": "c7d5a1abb1e1fcdd6f6c78256d8b1ea45f0ddfd41695b5d2dad380ef5fe167a7",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 3.92,
+      "end": 4.34,
+      "word": " You",
+      "probability": 0.62332
+    },
+    {
+      "start": 4.34,
+      "end": 4.46,
+      "word": " might",
+      "probability": 0.99538
+    },
+    {
+      "start": 4.46,
+      "end": 4.64,
+      "word": " think",
+      "probability": 0.99719
+    },
+    {
+      "start": 4.64,
+      "end": 4.78,
+      "word": " that",
+      "probability": 0.93475
+    },
+    {
+      "start": 4.78,
+      "end": 5.22,
+      "word": " disposing",
+      "probability": 0.98647
+    },
+    {
+      "start": 5.22,
+      "end": 5.34,
+      "word": " this",
+      "probability": 0.9682
+    },
+    {
+      "start": 5.34,
+      "end": 5.54,
+      "word": " coffee",
+      "probability": 0.97004
+    },
+    {
+      "start": 5.54,
+      "end": 5.76,
+      "word": " cup",
+      "probability": 0.989
+    },
+    {
+      "start": 5.76,
+      "end": 5.96,
+      "word": " might",
+      "probability": 0.97674
+    },
+    {
+      "start": 5.96,
+      "end": 6.1,
+      "word": " be",
+      "probability": 0.98373
+    },
+    {
+      "start": 6.1,
+      "end": 6.16,
+      "word": " an",
+      "probability": 0.96518
+    },
+    {
+      "start": 6.16,
+      "end": 6.3,
+      "word": " easy",
+      "probability": 0.99844
+    },
+    {
+      "start": 6.3,
+      "end": 6.52,
+      "word": " thing",
+      "probability": 0.99367
+    },
+    {
+      "start": 6.52,
+      "end": 6.64,
+      "word": " to",
+      "probability": 0.99521
+    },
+    {
+      "start": 6.64,
+      "end": 6.76,
+      "word": " do.",
+      "probability": 0.99784
+    },
+    {
+      "start": 7.04,
+      "end": 7.18,
+      "word": " Just",
+      "probability": 0.93772
+    },
+    {
+      "start": 7.18,
+      "end": 7.36,
+      "word": " dump",
+      "probability": 0.71487
+    },
+    {
+      "start": 7.36,
+      "end": 7.5,
+      "word": " it",
+      "probability": 0.96776
+    },
+    {
+      "start": 7.5,
+      "end": 7.64,
+      "word": " into",
+      "probability": 0.97835
+    },
+    {
+      "start": 7.64,
+      "end": 7.98,
+      "word": " recycling",
+      "probability": 0.99625
+    },
+    {
+      "start": 7.98,
+      "end": 8.28,
+      "word": " once",
+      "probability": 0.99421
+    },
+    {
+      "start": 8.28,
+      "end": 8.44,
+      "word": " you're",
+      "probability": 0.98129
+    },
+    {
+      "start": 8.44,
+      "end": 8.58,
+      "word": " done.",
+      "probability": 0.99873
+    },
+    {
+      "start": 8.96,
+      "end": 9.12,
+      "word": " But",
+      "probability": 0.98045
+    },
+    {
+      "start": 9.12,
+      "end": 9.3,
+      "word": " that's",
+      "probability": 0.9862
+    },
+    {
+      "start": 9.3,
+      "end": 9.38,
+      "word": " not",
+      "probability": 0.99896
+    },
+    {
+      "start": 9.38,
+      "end": 9.58,
+      "word": " true.",
+      "probability": 0.99483
+    },
+    {
+      "start": 10.2,
+      "end": 10.32,
+      "word": " The",
+      "probability": 0.97567
+    },
+    {
+      "start": 10.32,
+      "end": 10.46,
+      "word": " cup",
+      "probability": 0.89724
+    },
+    {
+      "start": 10.46,
+      "end": 10.66,
+      "word": " goes",
+      "probability": 0.99417
+    },
+    {
+      "start": 10.66,
+      "end": 10.82,
+      "word": " to",
+      "probability": 0.98658
+    },
+    {
+      "start": 10.82,
+      "end": 11.02,
+      "word": " compost",
+      "probability": 0.98022
+    },
+    {
+      "start": 11.02,
+      "end": 11.4,
+      "word": " while",
+      "probability": 0.88887
+    },
+    {
+      "start": 11.4,
+      "end": 11.54,
+      "word": " the",
+      "probability": 0.97906
+    },
+    {
+      "start": 11.54,
+      "end": 11.72,
+      "word": " lid",
+      "probability": 0.99735
+    },
+    {
+      "start": 11.72,
+      "end": 12.1,
+      "word": " goes",
+      "probability": 0.99137
+    },
+    {
+      "start": 12.1,
+      "end": 12.26,
+      "word": " to",
+      "probability": 0.99666
+    },
+    {
+      "start": 12.26,
+      "end": 12.38,
+      "word": " landfill.",
+      "probability": 0.99142
+    },
+    {
+      "start": 12.96,
+      "end": 13.14,
+      "word": " This",
+      "probability": 0.99051
+    },
+    {
+      "start": 13.14,
+      "end": 13.22,
+      "word": " is",
+      "probability": 0.98669
+    },
+    {
+      "start": 13.22,
+      "end": 13.32,
+      "word": " a",
+      "probability": 0.84363
+    },
+    {
+      "start": 13.32,
+      "end": 13.48,
+      "word": " commonly",
+      "probability": 0.9941
+    },
+    {
+      "start": 13.48,
+      "end": 13.86,
+      "word": " used",
+      "probability": 0.96611
+    },
+    {
+      "start": 13.86,
+      "end": 14.06,
+      "word": " item",
+      "probability": 0.84245
+    },
+    {
+      "start": 14.06,
+      "end": 14.4,
+      "word": " and",
+      "probability": 0.4721
+    },
+    {
+      "start": 14.4,
+      "end": 14.56,
+      "word": " yet",
+      "probability": 0.95452
+    },
+    {
+      "start": 14.56,
+      "end": 14.84,
+      "word": " not",
+      "probability": 0.85558
+    },
+    {
+      "start": 14.84,
+      "end": 15.0,
+      "word": " too",
+      "probability": 0.86902
+    },
+    {
+      "start": 15.0,
+      "end": 15.12,
+      "word": " many",
+      "probability": 0.99921
+    },
+    {
+      "start": 15.12,
+      "end": 15.4,
+      "word": " people",
+      "probability": 0.9977
+    },
+    {
+      "start": 15.4,
+      "end": 15.62,
+      "word": " know",
+      "probability": 0.99724
+    },
+    {
+      "start": 15.62,
+      "end": 15.8,
+      "word": " how",
+      "probability": 0.98998
+    },
+    {
+      "start": 15.8,
+      "end": 15.92,
+      "word": " to",
+      "probability": 0.99838
+    },
+    {
+      "start": 15.92,
+      "end": 16.12,
+      "word": " dispose",
+      "probability": 0.99552
+    },
+    {
+      "start": 16.12,
+      "end": 16.32,
+      "word": " it",
+      "probability": 0.98057
+    },
+    {
+      "start": 16.32,
+      "end": 16.52,
+      "word": " correctly.",
+      "probability": 0.99974
+    },
+    {
+      "start": 17.18,
+      "end": 17.3,
+      "word": " So",
+      "probability": 0.96305
+    },
+    {
+      "start": 17.3,
+      "end": 17.42,
+      "word": " you",
+      "probability": 0.91789
+    },
+    {
+      "start": 17.42,
+      "end": 17.54,
+      "word": " can",
+      "probability": 0.98951
+    },
+    {
+      "start": 17.54,
+      "end": 17.8,
+      "word": " imagine",
+      "probability": 0.99798
+    },
+    {
+      "start": 17.8,
+      "end": 18.04,
+      "word": " when",
+      "probability": 0.94754
+    },
+    {
+      "start": 18.04,
+      "end": 18.24,
+      "word": " 292",
+      "probability": 0.90083
+    },
+    {
+      "start": 18.24,
+      "end": 19.1,
+      "word": " million",
+      "probability": 0.92831
+    },
+    {
+      "start": 19.1,
+      "end": 19.36,
+      "word": " tons",
+      "probability": 0.92638
+    },
+    {
+      "start": 19.36,
+      "end": 19.52,
+      "word": " of",
+      "probability": 0.99618
+    },
+    {
+      "start": 19.52,
+      "end": 19.76,
+      "word": " waste",
+      "probability": 0.99804
+    },
+    {
+      "start": 19.76,
+      "end": 20.26,
+      "word": " is",
+      "probability": 0.96477
+    },
+    {
+      "start": 20.26,
+      "end": 20.44,
+      "word": " generated",
+      "probability": 0.99855
+    },
+    {
+      "start": 20.44,
+      "end": 20.72,
+      "word": " in",
+      "probability": 0.98965
+    },
+    {
+      "start": 20.72,
+      "end": 20.88,
+      "word": " this",
+      "probability": 0.99672
+    },
+    {
+      "start": 20.88,
+      "end": 21.12,
+      "word": " country",
+      "probability": 0.99504
+    },
+    {
+      "start": 21.12,
+      "end": 21.3,
+      "word": " every",
+      "probability": 0.94556
+    },
+    {
+      "start": 21.3,
+      "end": 21.52,
+      "word": " year,",
+      "probability": 0.99939
+    },
+    {
+      "start": 22.0,
+      "end": 22.14,
+      "word": " well",
+      "probability": 0.36433
+    },
+    {
+      "start": 22.14,
+      "end": 22.38,
+      "word": " only",
+      "probability": 0.71749
+    },
+    {
+      "start": 22.38,
+      "end": 22.66,
+      "word": " 30",
+      "probability": 0.95637
+    },
+    {
+      "start": 22.66,
+      "end": 23.0,
+      "word": "%",
+      "probability": 0.84862
+    },
+    {
+      "start": 23.0,
+      "end": 23.14,
+      "word": " of",
+      "probability": 0.96013
+    },
+    {
+      "start": 23.14,
+      "end": 23.26,
+      "word": " it",
+      "probability": 0.995
+    },
+    {
+      "start": 23.26,
+      "end": 23.54,
+      "word": " is",
+      "probability": 0.99369
+    },
+    {
+      "start": 23.54,
+      "end": 23.84,
+      "word": " disposed",
+      "probability": 0.99839
+    },
+    {
+      "start": 23.84,
+      "end": 24.08,
+      "word": " of",
+      "probability": 0.92768
+    },
+    {
+      "start": 24.08,
+      "end": 24.32,
+      "word": " correctly.",
+      "probability": 0.99847
+    },
+    {
+      "start": 25.14,
+      "end": 25.24,
+      "word": " As",
+      "probability": 0.94902
+    },
+    {
+      "start": 25.24,
+      "end": 25.46,
+      "word": " certified,",
+      "probability": 0.41949
+    },
+    {
+      "start": 25.9,
+      "end": 26.08,
+      "word": " this",
+      "probability": 0.99522
+    },
+    {
+      "start": 26.08,
+      "end": 26.18,
+      "word": " is",
+      "probability": 0.99557
+    },
+    {
+      "start": 26.18,
+      "end": 26.28,
+      "word": " the",
+      "probability": 0.74113
+    },
+    {
+      "start": 26.28,
+      "end": 26.48,
+      "word": " problem",
+      "probability": 0.99544
+    },
+    {
+      "start": 26.48,
+      "end": 26.62,
+      "word": " that",
+      "probability": 0.94099
+    },
+    {
+      "start": 26.62,
+      "end": 26.82,
+      "word": " we",
+      "probability": 0.99876
+    },
+    {
+      "start": 26.82,
+      "end": 26.94,
+      "word": " want",
+      "probability": 0.88487
+    },
+    {
+      "start": 26.94,
+      "end": 27.02,
+      "word": " to",
+      "probability": 0.99706
+    },
+    {
+      "start": 27.02,
+      "end": 27.18,
+      "word": " solve.",
+      "probability": 0.99837
+    },
+    {
+      "start": 27.62,
+      "end": 27.86,
+      "word": " So",
+      "probability": 0.65999
+    },
+    {
+      "start": 27.86,
+      "end": 28.1,
+      "word": " certified",
+      "probability": 0.38058
+    },
+    {
+      "start": 28.1,
+      "end": 28.56,
+      "word": " introduces",
+      "probability": 0.89784
+    },
+    {
+      "start": 28.56,
+      "end": 28.76,
+      "word": " a",
+      "probability": 0.96598
+    },
+    {
+      "start": 28.76,
+      "end": 28.96,
+      "word": " smart",
+      "probability": 0.99215
+    },
+    {
+      "start": 28.96,
+      "end": 29.18,
+      "word": " device",
+      "probability": 0.9982
+    },
+    {
+      "start": 29.18,
+      "end": 29.44,
+      "word": " that",
+      "probability": 0.98039
+    },
+    {
+      "start": 29.44,
+      "end": 29.58,
+      "word": " clips",
+      "probability": 0.98518
+    },
+    {
+      "start": 29.58,
+      "end": 29.8,
+      "word": " onto",
+      "probability": 0.44069
+    },
+    {
+      "start": 29.8,
+      "end": 30.16,
+      "word": " any",
+      "probability": 0.99517
+    },
+    {
+      "start": 30.16,
+      "end": 30.38,
+      "word": " trash",
+      "probability": 0.99423
+    },
+    {
+      "start": 30.38,
+      "end": 30.62,
+      "word": " can",
+      "probability": 0.80886
+    },
+    {
+      "start": 30.62,
+      "end": 30.82,
+      "word": " and",
+      "probability": 0.66176
+    },
+    {
+      "start": 30.82,
+      "end": 31.0,
+      "word": " uses",
+      "probability": 0.93447
+    },
+    {
+      "start": 31.0,
+      "end": 31.2,
+      "word": " the",
+      "probability": 0.94497
+    },
+    {
+      "start": 31.2,
+      "end": 31.54,
+      "word": " YOLO",
+      "probability": 0.77862
+    },
+    {
+      "start": 31.54,
+      "end": 31.8,
+      "word": " V8",
+      "probability": 0.86285
+    },
+    {
+      "start": 31.8,
+      "end": 32.02,
+      "word": " object",
+      "probability": 0.50715
+    },
+    {
+      "start": 32.02,
+      "end": 32.46,
+      "word": " detection",
+      "probability": 0.99546
+    },
+    {
+      "start": 32.46,
+      "end": 32.76,
+      "word": " algorithm",
+      "probability": 0.98854
+    },
+    {
+      "start": 32.76,
+      "end": 33.3,
+      "word": " for",
+      "probability": 0.96458
+    },
+    {
+      "start": 33.3,
+      "end": 33.4,
+      "word": " real",
+      "probability": 0.95424
+    },
+    {
+      "start": 33.4,
+      "end": 33.66,
+      "word": "-time",
+      "probability": 0.87174
+    },
+    {
+      "start": 33.66,
+      "end": 33.8,
+      "word": " waste",
+      "probability": 0.60305
+    },
+    {
+      "start": 33.8,
+      "end": 34.02,
+      "word": " sorting.",
+      "probability": 0.91768
+    },
+    {
+      "start": 34.4,
+      "end": 34.52,
+      "word": " This",
+      "probability": 0.98391
+    },
+    {
+      "start": 34.52,
+      "end": 34.68,
+      "word": " reduces",
+      "probability": 0.99493
+    },
+    {
+      "start": 34.68,
+      "end": 35.1,
+      "word": " contamination",
+      "probability": 0.99648
+    },
+    {
+      "start": 35.57,
+      "end": 35.84,
+      "word": " and",
+      "probability": 0.96556
+    },
+    {
+      "start": 35.84,
+      "end": 36.06,
+      "word": " lowers",
+      "probability": 0.99655
+    },
+    {
+      "start": 36.06,
+      "end": 36.3,
+      "word": " disposal",
+      "probability": 0.9181
+    },
+    {
+      "start": 36.3,
+      "end": 36.88,
+      "word": " costs,",
+      "probability": 0.98739
+    },
+    {
+      "start": 37.12,
+      "end": 37.3,
+      "word": " which",
+      "probability": 0.99769
+    },
+    {
+      "start": 37.3,
+      "end": 37.78,
+      "word": " simplifies",
+      "probability": 0.99608
+    },
+    {
+      "start": 37.78,
+      "end": 38.06,
+      "word": " recycling.",
+      "probability": 0.99505
+    },
+    {
+      "start": 38.78,
+      "end": 38.86,
+      "word": " It",
+      "probability": 0.98582
+    },
+    {
+      "start": 38.86,
+      "end": 38.94,
+      "word": " is",
+      "probability": 0.9936
+    },
+    {
+      "start": 38.94,
+      "end": 39.12,
+      "word": " equipped",
+      "probability": 0.99488
+    },
+    {
+      "start": 39.12,
+      "end": 39.34,
+      "word": " with",
+      "probability": 0.99576
+    },
+    {
+      "start": 39.34,
+      "end": 39.42,
+      "word": " an",
+      "probability": 0.96458
+    },
+    {
+      "start": 39.42,
+      "end": 40.04,
+      "word": " ESP32",
+      "probability": 0.84786
+    },
+    {
+      "start": 40.04,
+      "end": 40.44,
+      "word": " camera",
+      "probability": 0.96085
+    },
+    {
+      "start": 40.44,
+      "end": 40.9,
+      "word": " for",
+      "probability": 0.98207
+    },
+    {
+      "start": 40.9,
+      "end": 41.1,
+      "word": " image",
+      "probability": 0.99659
+    },
+    {
+      "start": 41.1,
+      "end": 41.42,
+      "word": " processing",
+      "probability": 0.98664
+    },
+    {
+      "start": 41.42,
+      "end": 41.78,
+      "word": " and",
+      "probability": 0.95165
+    },
+    {
+      "start": 41.78,
+      "end": 41.88,
+      "word": " a",
+      "probability": 0.95921
+    },
+    {
+      "start": 41.88,
+      "end": 42.3,
+      "word": " rechargeable",
+      "probability": 0.99443
+    },
+    {
+      "start": 42.3,
+      "end": 42.54,
+      "word": " module,",
+      "probability": 0.99845
+    },
+    {
+      "start": 42.98,
+      "end": 43.2,
+      "word": " plus",
+      "probability": 0.99606
+    },
+    {
+      "start": 43.2,
+      "end": 43.38,
+      "word": " it's",
+      "probability": 0.9282
+    },
+    {
+      "start": 43.38,
+      "end": 43.68,
+      "word": " affordable",
+      "probability": 0.98944
+    },
+    {
+      "start": 43.68,
+      "end": 44.12,
+      "word": " and",
+      "probability": 0.98312
+    },
+    {
+      "start": 44.12,
+      "end": 44.66,
+      "word": " adaptable",
+      "probability": 0.99536
+    },
+    {
+      "start": 44.66,
+      "end": 44.84,
+      "word": " for",
+      "probability": 0.98426
+    },
+    {
+      "start": 44.84,
+      "end": 45.12,
+      "word": " extensive",
+      "probability": 0.9959
+    },
+    {
+      "start": 45.12,
+      "end": 45.44,
+      "word": " use",
+      "probability": 0.98852
+    },
+    {
+      "start": 45.44,
+      "end": 45.56,
+      "word": " in",
+      "probability": 0.98957
+    },
+    {
+      "start": 45.56,
+      "end": 45.74,
+      "word": " various",
+      "probability": 0.99961
+    },
+    {
+      "start": 45.74,
+      "end": 46.04,
+      "word": " locations",
+      "probability": 0.99434
+    },
+    {
+      "start": 46.04,
+      "end": 46.46,
+      "word": " such",
+      "probability": 0.68032
+    },
+    {
+      "start": 46.46,
+      "end": 46.64,
+      "word": " as",
+      "probability": 0.99873
+    },
+    {
+      "start": 46.64,
+      "end": 47.02,
+      "word": " universities,",
+      "probability": 0.98928
+    },
+    {
+      "start": 47.64,
+      "end": 47.92,
+      "word": " businesses,",
+      "probability": 0.99053
+    },
+    {
+      "start": 48.44,
+      "end": 48.52,
+      "word": " and",
+      "probability": 0.9983
+    },
+    {
+      "start": 48.52,
+      "end": 48.76,
+      "word": " schools.",
+      "probability": 0.99687
+    },
+    {
+      "start": 49.4,
+      "end": 49.94,
+      "word": " Right,",
+      "probability": 0.53192
+    },
+    {
+      "start": 50.1,
+      "end": 50.2,
+      "word": " so",
+      "probability": 0.96522
+    },
+    {
+      "start": 50.2,
+      "end": 50.34,
+      "word": " when",
+      "probability": 0.98605
+    },
+    {
+      "start": 50.34,
+      "end": 50.54,
+      "word": " schools",
+      "probability": 0.98206
+    },
+    {
+      "start": 50.54,
+      "end": 50.72,
+      "word": " and",
+      "probability": 0.93555
+    },
+    {
+      "start": 50.72,
+      "end": 51.36,
+      "word": " universities",
+      "probability": 0.9966
+    },
+    {
+      "start": 51.36,
+      "end": 51.8,
+      "word": " use",
+      "probability": 0.98849
+    },
+    {
+      "start": 51.8,
+      "end": 51.96,
+      "word": " our",
+      "probability": 0.69581
+    },
+    {
+      "start": 51.96,
+      "end": 52.22,
+      "word": " dynamic",
+      "probability": 0.97867
+    },
+    {
+      "start": 52.22,
+      "end": 52.46,
+      "word": " attachment,",
+      "probability": 0.28833
+    },
+    {
+      "start": 52.76,
+      "end": 53.0,
+      "word": " they",
+      "probability": 0.85991
+    },
+    {
+      "start": 53.0,
+      "end": 53.12,
+      "word": " get",
+      "probability": 0.99258
+    },
+    {
+      "start": 53.12,
+      "end": 53.22,
+      "word": " the",
+      "probability": 0.99329
+    },
+    {
+      "start": 53.22,
+      "end": 53.46,
+      "word": " benefit",
+      "probability": 0.99533
+    },
+    {
+      "start": 53.46,
+      "end": 53.66,
+      "word": " of",
+      "probability": 0.9963
+    },
+    {
+      "start": 53.66,
+      "end": 53.94,
+      "word": " providing",
+      "probability": 0.99909
+    },
+    {
+      "start": 53.94,
+      "end": 54.28,
+      "word": " students",
+      "probability": 0.99701
+    },
+    {
+      "start": 54.28,
+      "end": 55.06,
+      "word": " with",
+      "probability": 0.99501
+    },
+    {
+      "start": 55.06,
+      "end": 55.78,
+      "word": " applicable",
+      "probability": 0.9921
+    },
+    {
+      "start": 55.78,
+      "end": 56.5,
+      "word": " waste",
+      "probability": 0.98265
+    },
+    {
+      "start": 56.5,
+      "end": 56.82,
+      "word": " disposal",
+      "probability": 0.99071
+    },
+    {
+      "start": 56.82,
+      "end": 57.28,
+      "word": " education.",
+      "probability": 0.9929
+    },
+    {
+      "start": 57.92,
+      "end": 58.02,
+      "word": " This",
+      "probability": 0.99311
+    },
+    {
+      "start": 58.02,
+      "end": 58.14,
+      "word": " helps",
+      "probability": 0.97885
+    },
+    {
+      "start": 58.14,
+      "end": 58.42,
+      "word": " reduce",
+      "probability": 0.99383
+    },
+    {
+      "start": 58.42,
+      "end": 58.82,
+      "word": " contamination",
+      "probability": 0.99873
+    },
+    {
+      "start": 58.82,
+      "end": 59.58,
+      "word": " and",
+      "probability": 0.80735
+    },
+    {
+      "start": 59.58,
+      "end": 59.9,
+      "word": " also",
+      "probability": 0.99699
+    },
+    {
+      "start": 59.9,
+      "end": 60.26,
+      "word": " prevents",
+      "probability": 0.98567
+    },
+    {
+      "start": 60.26,
+      "end": 60.52,
+      "word": " the",
+      "probability": 0.98495
+    },
+    {
+      "start": 60.52,
+      "end": 60.8,
+      "word": " finds",
+      "probability": 0.23619
+    },
+    {
+      "start": 60.8,
+      "end": 60.94,
+      "word": " that",
+      "probability": 0.87857
+    },
+    {
+      "start": 60.94,
+      "end": 61.04,
+      "word": " they",
+      "probability": 0.97894
+    },
+    {
+      "start": 61.04,
+      "end": 61.18,
+      "word": " have",
+      "probability": 0.98673
+    },
+    {
+      "start": 61.18,
+      "end": 61.3,
+      "word": " to",
+      "probability": 0.99327
+    },
+    {
+      "start": 61.3,
+      "end": 61.48,
+      "word": " pay",
+      "probability": 0.99653
+    },
+    {
+      "start": 61.48,
+      "end": 62.0,
+      "word": " when",
+      "probability": 0.89796
+    },
+    {
+      "start": 62.0,
+      "end": 62.36,
+      "word": " wasted",
+      "probability": 0.94121
+    },
+    {
+      "start": 62.36,
+      "end": 62.88,
+      "word": " disposing",
+      "probability": 0.73012
+    },
+    {
+      "start": 62.88,
+      "end": 63.08,
+      "word": " correctly.",
+      "probability": 0.99542
+    },
+    {
+      "start": 63.76,
+      "end": 63.9,
+      "word": " This",
+      "probability": 0.92482
+    },
+    {
+      "start": 63.9,
+      "end": 64.12,
+      "word": " greatly",
+      "probability": 0.99022
+    },
+    {
+      "start": 64.12,
+      "end": 64.44,
+      "word": " helps",
+      "probability": 0.98661
+    },
+    {
+      "start": 64.44,
+      "end": 64.68,
+      "word": " waste",
+      "probability": 0.79885
+    },
+    {
+      "start": 64.68,
+      "end": 64.88,
+      "word": " management",
+      "probability": 0.77495
+    },
+    {
+      "start": 64.88,
+      "end": 65.32,
+      "word": " companies",
+      "probability": 0.47275
+    },
+    {
+      "start": 65.32,
+      "end": 65.52,
+      "word": " and",
+      "probability": 0.96926
+    },
+    {
+      "start": 65.52,
+      "end": 65.7,
+      "word": " local",
+      "probability": 0.99113
+    },
+    {
+      "start": 65.7,
+      "end": 66.16,
+      "word": " governments",
+      "probability": 0.96616
+    },
+    {
+      "start": 66.16,
+      "end": 66.38,
+      "word": " that",
+      "probability": 0.87688
+    },
+    {
+      "start": 66.38,
+      "end": 66.52,
+      "word": " spend",
+      "probability": 0.90069
+    },
+    {
+      "start": 66.52,
+      "end": 66.82,
+      "word": " millions",
+      "probability": 0.96116
+    },
+    {
+      "start": 66.82,
+      "end": 67.06,
+      "word": " of",
+      "probability": 0.99552
+    },
+    {
+      "start": 67.06,
+      "end": 67.3,
+      "word": " dollars",
+      "probability": 0.99808
+    },
+    {
+      "start": 67.3,
+      "end": 67.62,
+      "word": " every",
+      "probability": 0.63667
+    },
+    {
+      "start": 67.62,
+      "end": 67.78,
+      "word": " year",
+      "probability": 0.99701
+    },
+    {
+      "start": 67.78,
+      "end": 68.2,
+      "word": " just",
+      "probability": 0.81051
+    },
+    {
+      "start": 68.2,
+      "end": 68.4,
+      "word": " dealing",
+      "probability": 0.99821
+    },
+    {
+      "start": 68.4,
+      "end": 68.62,
+      "word": " with",
+      "probability": 0.99889
+    },
+    {
+      "start": 68.62,
+      "end": 68.68,
+      "word": " the",
+      "probability": 0.54286
+    },
+    {
+      "start": 68.68,
+      "end": 68.92,
+      "word": " contamination.",
+      "probability": 0.99196
+    },
+    {
+      "start": 69.9,
+      "end": 70.14,
+      "word": " After",
+      "probability": 0.91083
+    },
+    {
+      "start": 70.14,
+      "end": 70.42,
+      "word": " talking",
+      "probability": 0.99548
+    },
+    {
+      "start": 70.42,
+      "end": 70.6,
+      "word": " to",
+      "probability": 0.67276
+    },
+    {
+      "start": 70.6,
+      "end": 70.86,
+      "word": " several",
+      "probability": 0.98788
+    },
+    {
+      "start": 70.86,
+      "end": 71.66,
+      "word": " stakeholders",
+      "probability": 0.98024
+    },
+    {
+      "start": 71.66,
+      "end": 72.0,
+      "word": " such",
+      "probability": 0.58701
+    },
+    {
+      "start": 72.0,
+      "end": 72.2,
+      "word": " as",
+      "probability": 0.99576
+    },
+    {
+      "start": 72.2,
+      "end": 72.32,
+      "word": " the",
+      "probability": 0.99026
+    },
+    {
+      "start": 72.32,
+      "end": 72.46,
+      "word": " ex",
+      "probability": 0.56144
+    },
+    {
+      "start": 72.46,
+      "end": 72.74,
+      "word": "-director",
+      "probability": 0.90605
+    },
+    {
+      "start": 72.74,
+      "end": 73.08,
+      "word": " of",
+      "probability": 0.99321
+    },
+    {
+      "start": 73.08,
+      "end": 73.24,
+      "word": " Yolo",
+      "probability": 0.62067
+    },
+    {
+      "start": 73.24,
+      "end": 73.64,
+      "word": " Waste",
+      "probability": 0.90764
+    },
+    {
+      "start": 73.64,
+      "end": 73.9,
+      "word": " Management",
+      "probability": 0.99696
+    },
+    {
+      "start": 73.9,
+      "end": 74.52,
+      "word": " Facility",
+      "probability": 0.90847
+    },
+    {
+      "start": 74.52,
+      "end": 75.1,
+      "word": " and",
+      "probability": 0.92078
+    },
+    {
+      "start": 75.1,
+      "end": 75.24,
+      "word": " other",
+      "probability": 0.99784
+    },
+    {
+      "start": 75.24,
+      "end": 75.5,
+      "word": " waste",
+      "probability": 0.98119
+    },
+    {
+      "start": 75.5,
+      "end": 76.06,
+      "word": " management",
+      "probability": 0.89549
+    },
+    {
+      "start": 76.06,
+      "end": 76.74,
+      "word": " facilities,",
+      "probability": 0.99321
+    },
+    {
+      "start": 77.04,
+      "end": 77.22,
+      "word": " we've",
+      "probability": 0.69926
+    },
+    {
+      "start": 77.22,
+      "end": 77.44,
+      "word": " identified",
+      "probability": 0.99955
+    },
+    {
+      "start": 77.44,
+      "end": 77.92,
+      "word": " four",
+      "probability": 0.96317
+    },
+    {
+      "start": 77.92,
+      "end": 78.4,
+      "word": " beneficiaries.",
+      "probability": 0.98288
+    },
+    {
+      "start": 78.94,
+      "end": 79.14,
+      "word": " Our",
+      "probability": 0.99517
+    },
+    {
+      "start": 79.14,
+      "end": 79.36,
+      "word": " first",
+      "probability": 0.99874
+    },
+    {
+      "start": 79.36,
+      "end": 79.96,
+      "word": " beneficiary",
+      "probability": 0.9954
+    },
+    {
+      "start": 79.96,
+      "end": 80.14,
+      "word": " is",
+      "probability": 0.94086
+    },
+    {
+      "start": 80.14,
+      "end": 80.3,
+      "word": " made",
+      "probability": 0.97062
+    },
+    {
+      "start": 80.3,
+      "end": 80.56,
+      "word": " waste",
+      "probability": 0.95706
+    },
+    {
+      "start": 80.56,
+      "end": 80.98,
+      "word": " management",
+      "probability": 0.99788
+    },
+    {
+      "start": 80.98,
+      "end": 81.4,
+      "word": " facilities.",
+      "probability": 0.9934
+    },
+    {
+      "start": 82.12,
+      "end": 82.18,
+      "word": " Our",
+      "probability": 0.99635
+    },
+    {
+      "start": 82.18,
+      "end": 82.44,
+      "word": " second",
+      "probability": 0.99837
+    },
+    {
+      "start": 82.44,
+      "end": 82.84,
+      "word": " beneficiary",
+      "probability": 0.99666
+    },
+    {
+      "start": 82.84,
+      "end": 83.18,
+      "word": " is",
+      "probability": 0.99301
+    },
+    {
+      "start": 83.18,
+      "end": 83.36,
+      "word": " local",
+      "probability": 0.97904
+    },
+    {
+      "start": 83.36,
+      "end": 83.6,
+      "word": " and",
+      "probability": 0.98492
+    },
+    {
+      "start": 83.6,
+      "end": 83.82,
+      "word": " state",
+      "probability": 0.98454
+    },
+    {
+      "start": 83.82,
+      "end": 84.14,
+      "word": " governments.",
+      "probability": 0.993
+    },
+    {
+      "start": 84.78,
+      "end": 84.88,
+      "word": " Our",
+      "probability": 0.99783
+    },
+    {
+      "start": 84.88,
+      "end": 85.06,
+      "word": " third",
+      "probability": 0.99821
+    },
+    {
+      "start": 85.06,
+      "end": 85.52,
+      "word": " beneficiary",
+      "probability": 0.99466
+    },
+    {
+      "start": 85.52,
+      "end": 85.86,
+      "word": " is",
+      "probability": 0.91361
+    },
+    {
+      "start": 85.86,
+      "end": 86.08,
+      "word": " schools",
+      "probability": 0.98398
+    },
+    {
+      "start": 86.08,
+      "end": 86.32,
+      "word": " and",
+      "probability": 0.99091
+    },
+    {
+      "start": 86.32,
+      "end": 86.76,
+      "word": " universities",
+      "probability": 0.99514
+    },
+    {
+      "start": 86.76,
+      "end": 87.3,
+      "word": " where",
+      "probability": 0.89151
+    },
+    {
+      "start": 87.3,
+      "end": 87.46,
+      "word": " the",
+      "probability": 0.97851
+    },
+    {
+      "start": 87.46,
+      "end": 87.74,
+      "word": " system",
+      "probability": 0.99939
+    },
+    {
+      "start": 87.74,
+      "end": 87.94,
+      "word": " will",
+      "probability": 0.97031
+    },
+    {
+      "start": 87.94,
+      "end": 88.08,
+      "word": " be",
+      "probability": 0.99935
+    },
+    {
+      "start": 88.08,
+      "end": 88.5,
+      "word": " implemented",
+      "probability": 0.99938
+    },
+    {
+      "start": 88.5,
+      "end": 89.02,
+      "word": " and",
+      "probability": 0.54704
+    },
+    {
+      "start": 89.02,
+      "end": 89.12,
+      "word": " our",
+      "probability": 0.95638
+    },
+    {
+      "start": 89.12,
+      "end": 89.32,
+      "word": " fourth",
+      "probability": 0.99563
+    },
+    {
+      "start": 89.32,
+      "end": 90.06,
+      "word": " beneficiaries",
+      "probability": 0.06119
+    },
+    {
+      "start": 90.06,
+      "end": 90.7,
+      "word": " commercialized",
+      "probability": 0.81071
+    },
+    {
+      "start": 90.7,
+      "end": 90.96,
+      "word": " spaces",
+      "probability": 0.99116
+    },
+    {
+      "start": 90.96,
+      "end": 91.68,
+      "word": " such",
+      "probability": 0.87858
+    },
+    {
+      "start": 91.68,
+      "end": 91.88,
+      "word": " as",
+      "probability": 0.99776
+    },
+    {
+      "start": 91.88,
+      "end": 92.08,
+      "word": " malls.",
+      "probability": 0.87757
+    },
+    {
+      "start": 92.72,
+      "end": 92.82,
+      "word": " Our",
+      "probability": 0.96638
+    },
+    {
+      "start": 92.82,
+      "end": 93.16,
+      "word": " product",
+      "probability": 0.99258
+    },
+    {
+      "start": 93.16,
+      "end": 93.6,
+      "word": " retails",
+      "probability": 0.97537
+    },
+    {
+      "start": 93.6,
+      "end": 93.82,
+      "word": " at",
+      "probability": 0.98019
+    },
+    {
+      "start": 93.82,
+      "end": 94.16,
+      "word": " $39",
+      "probability": 0.89615
+    },
+    {
+      "start": 94.16,
+      "end": 94.58,
+      "word": ".99",
+      "probability": 0.996
+    },
+    {
+      "start": 94.58,
+      "end": 94.96,
+      "word": " with",
+      "probability": 0.92563
+    },
+    {
+      "start": 94.96,
+      "end": 95.06,
+      "word": " an",
+      "probability": 0.99184
+    },
+    {
+      "start": 95.06,
+      "end": 95.38,
+      "word": " annual",
+      "probability": 0.9967
+    },
+    {
+      "start": 95.38,
+      "end": 95.7,
+      "word": " lifetime",
+      "probability": 0.98984
+    },
+    {
+      "start": 95.7,
+      "end": 96.26,
+      "word": " value",
+      "probability": 0.96792
+    },
+    {
+      "start": 96.26,
+      "end": 96.48,
+      "word": " for",
+      "probability": 0.99259
+    },
+    {
+      "start": 96.48,
+      "end": 96.54,
+      "word": " a",
+      "probability": 0.91896
+    },
+    {
+      "start": 96.54,
+      "end": 96.9,
+      "word": " customer",
+      "probability": 0.99545
+    },
+    {
+      "start": 96.9,
+      "end": 97.86,
+      "word": " at",
+      "probability": 0.96669
+    },
+    {
+      "start": 97.86,
+      "end": 98.1,
+      "word": " $9",
+      "probability": 0.95284
+    },
+    {
+      "start": 98.1,
+      "end": 98.72,
+      "word": ",700",
+      "probability": 0.97409
+    },
+    {
+      "start": 98.72,
+      "end": 99.76,
+      "word": " and",
+      "probability": 0.53262
+    },
+    {
+      "start": 99.76,
+      "end": 99.96,
+      "word": " we",
+      "probability": 0.99779
+    },
+    {
+      "start": 99.96,
+      "end": 100.06,
+      "word": " have",
+      "probability": 0.9989
+    },
+    {
+      "start": 100.06,
+      "end": 100.16,
+      "word": " a",
+      "probability": 0.9967
+    },
+    {
+      "start": 100.16,
+      "end": 100.48,
+      "word": " monthly",
+      "probability": 0.99814
+    },
+    {
+      "start": 100.48,
+      "end": 100.9,
+      "word": " subscription",
+      "probability": 0.99749
+    },
+    {
+      "start": 100.9,
+      "end": 101.34,
+      "word": " plan",
+      "probability": 0.99355
+    },
+    {
+      "start": 101.34,
+      "end": 101.54,
+      "word": " of",
+      "probability": 0.99459
+    },
+    {
+      "start": 101.54,
+      "end": 101.9,
+      "word": " $30",
+      "probability": 0.98334
+    },
+    {
+      "start": 101.9,
+      "end": 102.34,
+      "word": " a",
+      "probability": 0.9815
+    },
+    {
+      "start": 102.34,
+      "end": 102.5,
+      "word": " month",
+      "probability": 0.99959
+    },
+    {
+      "start": 102.5,
+      "end": 102.74,
+      "word": " to",
+      "probability": 0.98881
+    },
+    {
+      "start": 102.74,
+      "end": 103.02,
+      "word": " manage",
+      "probability": 0.99456
+    },
+    {
+      "start": 103.02,
+      "end": 103.44,
+      "word": " these",
+      "probability": 0.99048
+    },
+    {
+      "start": 103.44,
+      "end": 104.24,
+      "word": " cameras",
+      "probability": 0.99682
+    },
+    {
+      "start": 104.24,
+      "end": 104.48,
+      "word": " and",
+      "probability": 0.99664
+    },
+    {
+      "start": 104.48,
+      "end": 104.84,
+      "word": " systems",
+      "probability": 0.99551
+    },
+    {
+      "start": 104.84,
+      "end": 105.3,
+      "word": " online.",
+      "probability": 0.98973
+    },
+    {
+      "start": 106.04,
+      "end": 106.14,
+      "word": " So",
+      "probability": 0.9706
+    },
+    {
+      "start": 106.14,
+      "end": 106.32,
+      "word": " let's",
+      "probability": 0.94466
+    },
+    {
+      "start": 106.32,
+      "end": 106.42,
+      "word": " give",
+      "probability": 0.98678
+    },
+    {
+      "start": 106.42,
+      "end": 106.5,
+      "word": " a",
+      "probability": 0.9958
+    },
+    {
+      "start": 106.5,
+      "end": 106.88,
+      "word": " demonstration",
+      "probability": 0.99954
+    },
+    {
+      "start": 106.88,
+      "end": 107.22,
+      "word": " of",
+      "probability": 0.93703
+    },
+    {
+      "start": 107.22,
+      "end": 107.36,
+      "word": " how",
+      "probability": 0.99919
+    },
+    {
+      "start": 107.36,
+      "end": 107.5,
+      "word": " this",
+      "probability": 0.99806
+    },
+    {
+      "start": 107.5,
+      "end": 107.72,
+      "word": " product",
+      "probability": 0.99772
+    },
+    {
+      "start": 107.72,
+      "end": 108.1,
+      "word": " works.",
+      "probability": 0.99894
+    },
+    {
+      "start": 108.56,
+      "end": 108.68,
+      "word": " I",
+      "probability": 0.93862
+    },
+    {
+      "start": 108.68,
+      "end": 108.98,
+      "word": " approach",
+      "probability": 0.90874
+    },
+    {
+      "start": 108.98,
+      "end": 109.14,
+      "word": " your",
+      "probability": 0.78294
+    },
+    {
+      "start": 109.14,
+      "end": 109.38,
+      "word": " trash",
+      "probability": 0.98364
+    },
+    {
+      "start": 109.38,
+      "end": 109.66,
+      "word": " can,",
+      "probability": 0.29238
+    },
+    {
+      "start": 109.8,
+      "end": 109.84,
+      "word": " the",
+      "probability": 0.99568
+    },
+    {
+      "start": 109.84,
+      "end": 110.06,
+      "word": " camera",
+      "probability": 0.99378
+    },
+    {
+      "start": 110.06,
+      "end": 110.3,
+      "word": " will",
+      "probability": 0.98729
+    },
+    {
+      "start": 110.3,
+      "end": 110.52,
+      "word": " detect",
+      "probability": 0.97277
+    },
+    {
+      "start": 110.52,
+      "end": 111.18,
+      "word": " that",
+      "probability": 0.96894
+    },
+    {
+      "start": 111.18,
+      "end": 111.34,
+      "word": " this",
+      "probability": 0.99332
+    },
+    {
+      "start": 111.34,
+      "end": 111.46,
+      "word": " is",
+      "probability": 0.99655
+    },
+    {
+      "start": 111.46,
+      "end": 111.58,
+      "word": " a",
+      "probability": 0.99662
+    },
+    {
+      "start": 111.58,
+      "end": 111.76,
+      "word": " coffee",
+      "probability": 0.99498
+    },
+    {
+      "start": 111.76,
+      "end": 112.1,
+      "word": " cup",
+      "probability": 0.99717
+    },
+    {
+      "start": 112.1,
+      "end": 112.3,
+      "word": " with",
+      "probability": 0.99674
+    },
+    {
+      "start": 112.3,
+      "end": 112.44,
+      "word": " the",
+      "probability": 0.73063
+    },
+    {
+      "start": 112.44,
+      "end": 112.58,
+      "word": " lid.",
+      "probability": 0.99428
+    },
+    {
+      "start": 112.96,
+      "end": 113.04,
+      "word": " It",
+      "probability": 0.97734
+    },
+    {
+      "start": 113.04,
+      "end": 113.16,
+      "word": " will",
+      "probability": 0.99663
+    },
+    {
+      "start": 113.16,
+      "end": 113.32,
+      "word": " tell",
+      "probability": 0.99059
+    },
+    {
+      "start": 113.32,
+      "end": 113.5,
+      "word": " me",
+      "probability": 0.98921
+    },
+    {
+      "start": 113.5,
+      "end": 113.64,
+      "word": " to",
+      "probability": 0.51375
+    },
+    {
+      "start": 113.64,
+      "end": 113.8,
+      "word": " do",
+      "probability": 0.43636
+    },
+    {
+      "start": 113.8,
+      "end": 113.98,
+      "word": " the",
+      "probability": 0.96751
+    },
+    {
+      "start": 113.98,
+      "end": 114.18,
+      "word": " lid",
+      "probability": 0.90497
+    },
+    {
+      "start": 114.18,
+      "end": 114.4,
+      "word": " in",
+      "probability": 0.90593
+    },
+    {
+      "start": 114.4,
+      "end": 115.42,
+      "word": " composting",
+      "probability": 0.9805
+    },
+    {
+      "start": 115.42,
+      "end": 115.52,
+      "word": " and",
+      "probability": 0.90462
+    },
+    {
+      "start": 115.52,
+      "end": 115.62,
+      "word": " the",
+      "probability": 0.99167
+    },
+    {
+      "start": 115.62,
+      "end": 115.8,
+      "word": " cup",
+      "probability": 0.99674
+    },
+    {
+      "start": 115.8,
+      "end": 115.96,
+      "word": " in",
+      "probability": 0.94336
+    },
+    {
+      "start": 115.96,
+      "end": 116.22,
+      "word": " recycling.",
+      "probability": 0.97286
+    }
+  ],
+  "segments": [
+    {
+      "start": 3.92,
+      "end": 6.76,
+      "text": " You might think that disposing this coffee cup might be an easy thing to do."
+    },
+    {
+      "start": 7.04,
+      "end": 8.58,
+      "text": " Just dump it into recycling once you're done."
+    },
+    {
+      "start": 8.96,
+      "end": 9.58,
+      "text": " But that's not true."
+    },
+    {
+      "start": 10.2,
+      "end": 12.38,
+      "text": " The cup goes to compost while the lid goes to landfill."
+    },
+    {
+      "start": 12.96,
+      "end": 16.52,
+      "text": " This is a commonly used item and yet not too many people know how to dispose it correctly."
+    },
+    {
+      "start": 17.18,
+      "end": 21.52,
+      "text": " So you can imagine when 292 million tons of waste is generated in this country every year,"
+    },
+    {
+      "start": 22.0,
+      "end": 24.32,
+      "text": " well only 30% of it is disposed of correctly."
+    },
+    {
+      "start": 25.14,
+      "end": 27.18,
+      "text": " As certified, this is the problem that we want to solve."
+    },
+    {
+      "start": 27.62,
+      "end": 30.62,
+      "text": " So certified introduces a smart device that clips onto any trash can"
+    },
+    {
+      "start": 30.62,
+      "end": 35.1,
+      "text": " and uses the YOLO V8 object detection algorithm for real-time waste sorting. This reduces contamination"
+    },
+    {
+      "start": 35.57,
+      "end": 40.44,
+      "text": " and lowers disposal costs, which simplifies recycling. It is equipped with an ESP32 camera"
+    },
+    {
+      "start": 40.44,
+      "end": 45.12,
+      "text": " for image processing and a rechargeable module, plus it's affordable and adaptable for extensive"
+    },
+    {
+      "start": 45.12,
+      "end": 50.54,
+      "text": " use in various locations such as universities, businesses, and schools. Right, so when schools"
+    },
+    {
+      "start": 50.54,
+      "end": 55.06,
+      "text": " and universities use our dynamic attachment, they get the benefit of providing students with"
+    },
+    {
+      "start": 55.06,
+      "end": 60.52,
+      "text": " applicable waste disposal education. This helps reduce contamination and also prevents the"
+    },
+    {
+      "start": 60.52,
+      "end": 64.44,
+      "text": " finds that they have to pay when wasted disposing correctly. This greatly helps"
+    },
+    {
+      "start": 64.44,
+      "end": 67.06,
+      "text": " waste management companies and local governments that spend millions of"
+    },
+    {
+      "start": 67.06,
+      "end": 70.6,
+      "text": " dollars every year just dealing with the contamination. After talking to"
+    },
+    {
+      "start": 70.6,
+      "end": 73.9,
+      "text": " several stakeholders such as the ex-director of Yolo Waste Management"
+    },
+    {
+      "start": 73.9,
+      "end": 77.92,
+      "text": " Facility and other waste management facilities, we've identified four"
+    },
+    {
+      "start": 77.92,
+      "end": 82.18,
+      "text": " beneficiaries. Our first beneficiary is made waste management facilities. Our"
+    },
+    {
+      "start": 82.18,
+      "end": 85.86,
+      "text": " second beneficiary is local and state governments. Our third beneficiary is"
+    },
+    {
+      "start": 85.86,
+      "end": 89.32,
+      "text": " schools and universities where the system will be implemented and our fourth"
+    },
+    {
+      "start": 89.32,
+      "end": 95.7,
+      "text": " beneficiaries commercialized spaces such as malls. Our product retails at $39.99 with an annual lifetime"
+    },
+    {
+      "start": 95.7,
+      "end": 103.02,
+      "text": " value for a customer at $9,700 and we have a monthly subscription plan of $30 a month to manage"
+    },
+    {
+      "start": 103.02,
+      "end": 108.1,
+      "text": " these cameras and systems online. So let's give a demonstration of how this product works."
+    },
+    {
+      "start": 108.56,
+      "end": 112.58,
+      "text": " When I approach your trash can, the camera will detect that this is a coffee cup with the lid."
+    },
+    {
+      "start": 112.96,
+      "end": 116.22,
+      "text": " It will tell me to do the lid in composting and the cup in recycling."
+    }
+  ],
+  "created_at": "2026-12-07T13:28:17.421699+08:00"
+}

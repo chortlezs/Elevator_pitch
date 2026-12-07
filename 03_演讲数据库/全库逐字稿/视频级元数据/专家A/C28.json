@@ -1,0 +1,55 @@
+{
+  "id": "C28",
+  "expert": "A",
+  "status": "done",
+  "fields": {
+    "purpose": {
+      "value": "申请野生动物管理员岗位并争取支持",
+      "status": "supported",
+      "evidence": "逐字稿：“Australia let's do this”",
+      "source": "共同逐字稿 C28；https://www.youtube.com/watch?v=Vnb3MRqF1Vk",
+      "alternatives": []
+    },
+    "audience_type": {
+      "value": "有一定专业知识的非专家",
+      "status": "inferred",
+      "evidence": "原文明确面向雇主/企业或课程评阅者，可推测具有一定职业领域知识，但具体专业层级未核。",
+      "source": "既有来源记录：https://www.youtube.com/watch?v=Vnb3MRqF1Vk；原视频：https://www.youtube.com/watch?v=Vnb3MRqF1Vk",
+      "alternatives": []
+    },
+    "audience_size": {
+      "value": null,
+      "status": "uncertain",
+      "evidence": "未取得原交流人数、场地或听众画面证据；公开上传不代表原听众规模。",
+      "source": "既有来源记录：https://www.youtube.com/watch?v=Vnb3MRqF1Vk；原视频：https://www.youtube.com/watch?v=Vnb3MRqF1Vk",
+      "alternatives": [
+        "单人",
+        "小规模",
+        "大规模"
+      ]
+    },
+    "context": {
+      "value": "竞赛",
+      "status": "supported",
+      "evidence": "现有材料形式/赛事名单：“真实岗位申请短视频（60秒任务）”；真实岛屿管理员岗位招募的视频申请，原招聘要求60秒；部分参赛者为创意剪辑，需复核是否完整口头推介。",
+      "source": "既有来源记录：https://www.youtube.com/watch?v=Vnb3MRqF1Vk；原视频：https://www.youtube.com/watch?v=Vnb3MRqF1Vk",
+      "alternatives": []
+    },
+    "duration": {
+      "value": 30.0,
+      "status": "supported",
+      "evidence": "复用既有视频时长：30秒 · 原视频平台播放器元数据；可能包含片头片尾，净演讲起止未人工划定。",
+      "source": "数据库整片时长秒及其时长依据；https://www.youtube.com/watch?v=Vnb3MRqF1Vk",
+      "alternatives": [],
+      "scope": "video_runtime"
+    },
+    "format": {
+      "value": "预录视频",
+      "status": "supported",
+      "evidence": "缓存描述明确This is my application video及Top25申请人。",
+      "source": "既有来源记录：https://www.youtube.com/watch?v=Vnb3MRqF1Vk；原视频：https://www.youtube.com/watch?v=Vnb3MRqF1Vk",
+      "alternatives": []
+    }
+  },
+  "notes": "依据现有逐字稿与来源记录判读，本轮未播放视频或重新访问来源；未知项保留。"
+}

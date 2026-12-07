@@ -1,0 +1,61 @@
+{
+  "id": "V63",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Let's face it",
+      "occurrence": 0,
+      "reason": "要求共同承认性别理解差异。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Let's face it",
+      "occurrence": 0,
+      "reason": "let us把观众纳入承认。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "诉诸共享知识",
+      "quote": "sometimes men just don't understand women and that's okay.",
+      "occurrence": 0,
+      "reason": "把性别理解差异作为共同接受的说法。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "We don't expect you to all the time",
+      "occurrence": 0,
+      "reason": "you直接对男性听众说话。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "an iPhone app for us, understood us better.",
+      "occurrence": 0,
+      "reason": "us以女性身份共同体连接女性观众，受众组成有语境限制。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "附带评论",
+      "quote": "and it's because well, women like technology too.",
+      "occurrence": 0,
+      "reason": "用轻松旁评呼应刻板印象；同时是核心定位，边界待核。",
+      "uncertain": true
+    }
+  ],
+  "notes": "创业团队we与女性共同体we分别处理；不将性别概括当研究事实。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "重读全文；性别共同体we未必含全部受众仍不确定；女性也爱技术是项目主张/结尾幽默，旁语不硬判。"
+  }
+}

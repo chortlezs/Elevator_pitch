@@ -1,0 +1,61 @@
+{
+  "id": "V24",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "What if their own customers could drive the growth?",
+      "occurrence": 0,
+      "reason": "邀请听众思考客户推动增长。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "It's a win-win for both. For brands, more sale, lower risk for shoppers, real rewards for real influence.",
+      "occurrence": 0,
+      "reason": "解释双赢含义但混合既述收益与新陈述，保留重述候选待确认。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "I hope to share more with you soon.",
+      "occurrence": 0,
+      "reason": "you直接指向后续交流听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Let's make growth simple.",
+      "occurrence": 0,
+      "reason": "邀请听众共同参与。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Let's make growth simple.",
+      "occurrence": 0,
+      "reason": "let us共同指向听众。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "保留候选并标不确定：解释双赢含义但混合既述收益与新陈述，保留重述候选待确认。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "V24：复读本篇与B独立结果后，与B讨论后撤回诉诸共享知识：Word of mouth is more trusted than any other ads；不满足明确阐释/当前听众功能或为重复范围。。仍有1处依角色、字幕或分类边界待确认。",
+    "changes": [
+      "与B讨论后撤回诉诸共享知识：Word of mouth is more trusted than any other ads；不满足明确阐释/当前听众功能或为重复范围。"
+    ]
+  }
+}

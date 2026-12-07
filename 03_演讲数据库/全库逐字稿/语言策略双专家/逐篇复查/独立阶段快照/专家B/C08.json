@@ -1,0 +1,53 @@
+{
+  "id": "C08",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "今天要和大家分享的两个方向分别是",
+      "occurrence": 0,
+      "reason": "大家直接指观看者。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "在广告专案管理中 比较著名的是 巴菲特防华鞋的40秒广告 以及王霞峻老师协领的 八方星期团队",
+      "occurrence": 0,
+      "reason": "以两项广告专案说明管理经验，专名待校听。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "以我喜好的方向 比如说摄影跟善与人沟通的这两块",
+      "occurrence": 0,
+      "reason": "以摄影沟通举例求职方向。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "谢谢看到这边的你们",
+      "occurrence": 0,
+      "reason": "你们向观看者致谢。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "希望未来有机会可以和各位共同创作",
+      "occurrence": 0,
+      "reason": "各位指未来合作听众。",
+      "uncertain": false
+    }
+  ],
+  "notes": "中文ASR多处错识；工作经历属于主线，未自动当附带评论。 活动题名支持竞赛，但原受众规模和知识程度未明。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "重读中文全文；项目和偏好例证保留，非正式自述不等于现场非正式；字幕多错识不校改。"
+  }
+}

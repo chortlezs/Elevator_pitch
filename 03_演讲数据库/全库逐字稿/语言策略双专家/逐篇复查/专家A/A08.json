@@ -1,0 +1,27 @@
+{
+  "id": "A08",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "My research will help us know if current methods of receding after a fire are adequate",
+      "occurrence": 0,
+      "reason": "交叉复核采纳：us可能指研究/管理共同体，亦可能纳入听众，无法从文本唯一确定。",
+      "uncertain": true
+    }
+  ],
+  "notes": "主要陈述植被调查目标；us指研究/管理知识共同体，听众指向不足，未硬标。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "A08：复读本篇与B独立结果后，参考B并复核全文后补观众指称候选：My research will help us know if current methods of receding（不确定）。仍有1处依角色、字幕或分类边界待确认。",
+    "changes": [
+      "参考B并复核全文后补观众指称候选：My research will help us know if current methods of receding（不确定）"
+    ]
+  }
+}

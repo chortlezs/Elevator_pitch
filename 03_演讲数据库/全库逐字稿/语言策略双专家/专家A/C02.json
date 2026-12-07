@@ -1,0 +1,32 @@
+{
+  "id": "C02",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "I am your next accounting clerk.",
+      "occurrence": 0,
+      "reason": "your将岗位身份指向雇主听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Feel free to connect with my number and Gmail.",
+      "occurrence": 0,
+      "reason": "邀请听众联系。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you for lending your time watching my video resume.",
+      "occurrence": 0,
+      "reason": "直接感谢观看者。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

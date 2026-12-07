@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.320
+I'm Alim, an engineering student at
+
+00:00:01.640 --> 00:00:05.440
+UUSF. One of the hardest problems in
+
+00:00:03.320 --> 00:00:07.320
+clean energy is every drop of fuel we
+
+00:00:05.440 --> 00:00:08.515
+burn releases carbon. But what if some
+
+00:00:07.320 --> 00:00:09.120
+of that carbon is actually renewable
+
+00:00:08.515 --> 00:00:10.960
+[music]
+
+00:00:09.120 --> 00:00:12.880
+and we just can't measure it? Inside a
+
+00:00:10.960 --> 00:00:14.960
+refinery's fluid catalytic cracking
+
+00:00:12.880 --> 00:00:16.560
+unit, bio-based feedstocks are blended
+
+00:00:14.960 --> 00:00:18.520
+with fossil fuels, but tracking
+
+00:00:16.560 --> 00:00:20.400
+renewable carbon requires costly
+
+00:00:18.520 --> 00:00:22.760
+radiocarbon testing and it's never
+
+00:00:20.400 --> 00:00:24.760
+real-time. So, we built an explainable
+
+00:00:22.760 --> 00:00:27.120
+AI soft sensor that predicts [music]
+
+00:00:24.760 --> 00:00:29.040
+renewable carbon directly from refinery
+
+00:00:27.120 --> 00:00:31.360
+data. Using decision tree segmentation
+
+00:00:29.040 --> 00:00:33.520
+and robust regression, the model adapts
+
+00:00:31.360 --> 00:00:35.560
+to changing operating conditions instead
+
+00:00:33.520 --> 00:00:37.990
+of relying on a single pattern. Trained
+
+00:00:35.560 --> 00:00:40.320
+on 16,000 hours of commercial data,
+
+00:00:37.990 --> 00:00:42.575
+[music] the model achieved an 0.92 R
+
+00:00:40.320 --> 00:00:45.040
+squared, matching real C14 experiments.
+
+00:00:42.575 --> 00:00:47.080
+[music] Developed with MIT collaborators
+
+00:00:45.040 --> 00:00:48.440
+and presented at INFORMS, this work
+
+00:00:47.080 --> 00:00:50.640
+shows [music] that if we measure
+
+00:00:48.440 --> 00:00:52.640
+renewable carbon in real-time, we can
+
+00:00:50.640 --> 00:00:54.400
+transform one of the world's largest
+
+00:00:52.640 --> 00:00:57.000
+industries into part of the climate
+
+00:00:54.400 --> 00:00:57.000
+solution.

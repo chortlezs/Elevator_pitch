@@ -1,0 +1,1995 @@
+{
+  "video_id": "A26",
+  "audio_sha256": "241c7fd681440390a939df8f977a049baf128dd4519b5a44a64361e9b1c0eae3",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.05,
+      "end": 0.53,
+      "word": " Hi,",
+      "probability": 0.88414
+    },
+    {
+      "start": 0.67,
+      "end": 0.75,
+      "word": " I'm",
+      "probability": 0.96561
+    },
+    {
+      "start": 0.75,
+      "end": 0.97,
+      "word": " Ashat.",
+      "probability": 0.39932
+    },
+    {
+      "start": 1.21,
+      "end": 1.41,
+      "word": " I'm",
+      "probability": 0.99169
+    },
+    {
+      "start": 1.41,
+      "end": 1.53,
+      "word": " a",
+      "probability": 0.95473
+    },
+    {
+      "start": 1.53,
+      "end": 1.75,
+      "word": " chemistry",
+      "probability": 0.8234
+    },
+    {
+      "start": 1.75,
+      "end": 2.11,
+      "word": " major",
+      "probability": 0.99446
+    },
+    {
+      "start": 2.11,
+      "end": 2.41,
+      "word": " at",
+      "probability": 0.99188
+    },
+    {
+      "start": 2.41,
+      "end": 2.49,
+      "word": " the",
+      "probability": 0.9855
+    },
+    {
+      "start": 2.49,
+      "end": 2.67,
+      "word": " University",
+      "probability": 0.98462
+    },
+    {
+      "start": 2.67,
+      "end": 2.91,
+      "word": " of",
+      "probability": 0.99669
+    },
+    {
+      "start": 2.91,
+      "end": 3.13,
+      "word": " Texas",
+      "probability": 0.99572
+    },
+    {
+      "start": 3.13,
+      "end": 3.33,
+      "word": " at",
+      "probability": 0.98467
+    },
+    {
+      "start": 3.33,
+      "end": 3.51,
+      "word": " Austin,",
+      "probability": 0.98887
+    },
+    {
+      "start": 4.01,
+      "end": 4.11,
+      "word": " which",
+      "probability": 0.46105
+    },
+    {
+      "start": 4.11,
+      "end": 4.21,
+      "word": " was",
+      "probability": 0.38891
+    },
+    {
+      "start": 4.21,
+      "end": 4.39,
+      "word": " chemistry",
+      "probability": 0.92503
+    },
+    {
+      "start": 4.39,
+      "end": 4.69,
+      "word": " track,",
+      "probability": 0.97456
+    },
+    {
+      "start": 5.03,
+      "end": 5.45,
+      "word": " and",
+      "probability": 0.97746
+    },
+    {
+      "start": 5.45,
+      "end": 5.69,
+      "word": " today",
+      "probability": 0.98219
+    },
+    {
+      "start": 5.69,
+      "end": 5.79,
+      "word": " I'm",
+      "probability": 0.97722
+    },
+    {
+      "start": 5.79,
+      "end": 5.87,
+      "word": " going",
+      "probability": 0.66613
+    },
+    {
+      "start": 5.87,
+      "end": 5.93,
+      "word": " to",
+      "probability": 0.99832
+    },
+    {
+      "start": 5.93,
+      "end": 6.09,
+      "word": " talk",
+      "probability": 0.99813
+    },
+    {
+      "start": 6.09,
+      "end": 6.35,
+      "word": " about",
+      "probability": 0.9994
+    },
+    {
+      "start": 6.35,
+      "end": 7.03,
+      "word": " one",
+      "probability": 0.88857
+    },
+    {
+      "start": 7.03,
+      "end": 7.11,
+      "word": " of",
+      "probability": 0.99828
+    },
+    {
+      "start": 7.11,
+      "end": 7.19,
+      "word": " my",
+      "probability": 0.98938
+    },
+    {
+      "start": 7.19,
+      "end": 7.45,
+      "word": " most",
+      "probability": 0.94406
+    },
+    {
+      "start": 7.45,
+      "end": 7.83,
+      "word": " personal",
+      "probability": 0.95993
+    },
+    {
+      "start": 7.83,
+      "end": 8.11,
+      "word": " and",
+      "probability": 0.99367
+    },
+    {
+      "start": 8.11,
+      "end": 8.29,
+      "word": " long",
+      "probability": 0.9979
+    },
+    {
+      "start": 8.29,
+      "end": 8.57,
+      "word": "-lasting",
+      "probability": 0.9
+    },
+    {
+      "start": 8.57,
+      "end": 8.93,
+      "word": " projects,",
+      "probability": 0.99499
+    },
+    {
+      "start": 9.37,
+      "end": 9.89,
+      "word": " and",
+      "probability": 0.99031
+    },
+    {
+      "start": 9.89,
+      "end": 10.23,
+      "word": " the",
+      "probability": 0.96194
+    },
+    {
+      "start": 10.23,
+      "end": 10.43,
+      "word": " question",
+      "probability": 0.99546
+    },
+    {
+      "start": 10.43,
+      "end": 10.71,
+      "word": " here",
+      "probability": 0.99412
+    },
+    {
+      "start": 10.71,
+      "end": 10.97,
+      "word": " is,",
+      "probability": 0.99376
+    },
+    {
+      "start": 11.33,
+      "end": 11.47,
+      "word": " have",
+      "probability": 0.72166
+    },
+    {
+      "start": 11.47,
+      "end": 11.53,
+      "word": " you",
+      "probability": 0.99912
+    },
+    {
+      "start": 11.53,
+      "end": 11.65,
+      "word": " ever",
+      "probability": 0.99814
+    },
+    {
+      "start": 11.65,
+      "end": 11.85,
+      "word": " wondered",
+      "probability": 0.99933
+    },
+    {
+      "start": 11.85,
+      "end": 12.59,
+      "word": " what",
+      "probability": 0.9662
+    },
+    {
+      "start": 12.59,
+      "end": 12.99,
+      "word": " you'll",
+      "probability": 0.55658
+    },
+    {
+      "start": 12.99,
+      "end": 13.15,
+      "word": " look",
+      "probability": 0.99563
+    },
+    {
+      "start": 13.15,
+      "end": 13.77,
+      "word": " on",
+      "probability": 0.91959
+    },
+    {
+      "start": 13.77,
+      "end": 13.85,
+      "word": " the",
+      "probability": 0.99924
+    },
+    {
+      "start": 13.85,
+      "end": 14.11,
+      "word": " inside?",
+      "probability": 0.99732
+    },
+    {
+      "start": 18.6,
+      "end": 19.08,
+      "word": " Now,",
+      "probability": 0.45844
+    },
+    {
+      "start": 19.22,
+      "end": 19.32,
+      "word": " you",
+      "probability": 0.99513
+    },
+    {
+      "start": 19.32,
+      "end": 19.42,
+      "word": " might",
+      "probability": 0.99657
+    },
+    {
+      "start": 19.42,
+      "end": 19.68,
+      "word": " wonder,",
+      "probability": 0.99855
+    },
+    {
+      "start": 20.0,
+      "end": 20.22,
+      "word": " how",
+      "probability": 0.93495
+    },
+    {
+      "start": 20.22,
+      "end": 20.36,
+      "word": " would",
+      "probability": 0.98571
+    },
+    {
+      "start": 20.36,
+      "end": 20.44,
+      "word": " you",
+      "probability": 0.99923
+    },
+    {
+      "start": 20.44,
+      "end": 20.58,
+      "word": " get",
+      "probability": 0.99831
+    },
+    {
+      "start": 20.58,
+      "end": 20.82,
+      "word": " that",
+      "probability": 0.94475
+    },
+    {
+      "start": 20.82,
+      "end": 21.3,
+      "word": " without",
+      "probability": 0.93504
+    },
+    {
+      "start": 21.3,
+      "end": 21.96,
+      "word": " destroying",
+      "probability": 0.99839
+    },
+    {
+      "start": 21.96,
+      "end": 22.3,
+      "word": " yourself?",
+      "probability": 0.98329
+    },
+    {
+      "start": 23.34,
+      "end": 23.82,
+      "word": " There",
+      "probability": 0.8894
+    },
+    {
+      "start": 23.82,
+      "end": 24.04,
+      "word": " are",
+      "probability": 0.99256
+    },
+    {
+      "start": 24.04,
+      "end": 24.46,
+      "word": " multiple",
+      "probability": 0.99845
+    },
+    {
+      "start": 24.46,
+      "end": 24.86,
+      "word": " ways",
+      "probability": 0.9921
+    },
+    {
+      "start": 24.86,
+      "end": 25.16,
+      "word": " of",
+      "probability": 0.76333
+    },
+    {
+      "start": 25.16,
+      "end": 25.58,
+      "word": " scanning",
+      "probability": 0.99667
+    },
+    {
+      "start": 25.58,
+      "end": 25.88,
+      "word": " one's",
+      "probability": 0.98673
+    },
+    {
+      "start": 25.88,
+      "end": 26.14,
+      "word": " body",
+      "probability": 0.99915
+    },
+    {
+      "start": 26.14,
+      "end": 26.72,
+      "word": " on",
+      "probability": 0.8981
+    },
+    {
+      "start": 26.72,
+      "end": 26.8,
+      "word": " the",
+      "probability": 0.99961
+    },
+    {
+      "start": 26.8,
+      "end": 27.08,
+      "word": " outside",
+      "probability": 0.99912
+    },
+    {
+      "start": 27.08,
+      "end": 27.8,
+      "word": " using",
+      "probability": 0.85637
+    },
+    {
+      "start": 27.8,
+      "end": 28.62,
+      "word": " photogrammetry,",
+      "probability": 0.98923
+    },
+    {
+      "start": 28.62,
+      "end": 28.84,
+      "word": " for",
+      "probability": 0.9985
+    },
+    {
+      "start": 28.84,
+      "end": 29.06,
+      "word": " example,",
+      "probability": 0.99965
+    },
+    {
+      "start": 29.06,
+      "end": 29.56,
+      "word": " But",
+      "probability": 0.10569
+    },
+    {
+      "start": 29.56,
+      "end": 30.28,
+      "word": " they're",
+      "probability": 0.64754
+    },
+    {
+      "start": 30.28,
+      "end": 30.4,
+      "word": " only",
+      "probability": 0.99463
+    },
+    {
+      "start": 30.4,
+      "end": 30.54,
+      "word": " a",
+      "probability": 0.99396
+    },
+    {
+      "start": 30.54,
+      "end": 30.86,
+      "word": " handful",
+      "probability": 0.99853
+    },
+    {
+      "start": 30.86,
+      "end": 31.12,
+      "word": " of",
+      "probability": 0.99773
+    },
+    {
+      "start": 31.12,
+      "end": 31.5,
+      "word": " techniques",
+      "probability": 0.98244
+    },
+    {
+      "start": 31.5,
+      "end": 31.72,
+      "word": " which",
+      "probability": 0.84869
+    },
+    {
+      "start": 31.72,
+      "end": 31.88,
+      "word": " allow",
+      "probability": 0.91968
+    },
+    {
+      "start": 31.88,
+      "end": 32.04,
+      "word": " you",
+      "probability": 0.99746
+    },
+    {
+      "start": 32.04,
+      "end": 32.2,
+      "word": " to",
+      "probability": 0.99737
+    },
+    {
+      "start": 32.2,
+      "end": 32.42,
+      "word": " picture",
+      "probability": 0.98484
+    },
+    {
+      "start": 32.42,
+      "end": 32.58,
+      "word": " the",
+      "probability": 0.98654
+    },
+    {
+      "start": 32.58,
+      "end": 32.72,
+      "word": " inside",
+      "probability": 0.98423
+    },
+    {
+      "start": 32.72,
+      "end": 33.64,
+      "word": " which",
+      "probability": 0.52392
+    },
+    {
+      "start": 33.64,
+      "end": 33.82,
+      "word": " is",
+      "probability": 0.98828
+    },
+    {
+      "start": 33.82,
+      "end": 34.16,
+      "word": " more",
+      "probability": 0.92577
+    },
+    {
+      "start": 34.16,
+      "end": 34.58,
+      "word": " notably",
+      "probability": 0.63188
+    },
+    {
+      "start": 34.58,
+      "end": 35.06,
+      "word": " CT",
+      "probability": 0.78761
+    },
+    {
+      "start": 35.06,
+      "end": 35.3,
+      "word": " and",
+      "probability": 0.70127
+    },
+    {
+      "start": 35.3,
+      "end": 35.5,
+      "word": " MRI",
+      "probability": 0.86537
+    },
+    {
+      "start": 35.5,
+      "end": 35.76,
+      "word": " scanning",
+      "probability": 0.99328
+    },
+    {
+      "start": 37.14,
+      "end": 37.58,
+      "word": " Here",
+      "probability": 0.6327
+    },
+    {
+      "start": 37.58,
+      "end": 38.0,
+      "word": " I'm",
+      "probability": 0.89255
+    },
+    {
+      "start": 38.0,
+      "end": 38.16,
+      "word": " holding",
+      "probability": 0.99822
+    },
+    {
+      "start": 38.16,
+      "end": 39.16,
+      "word": " my",
+      "probability": 0.92009
+    },
+    {
+      "start": 39.16,
+      "end": 39.3,
+      "word": " own",
+      "probability": 0.98583
+    },
+    {
+      "start": 39.3,
+      "end": 39.54,
+      "word": " skull",
+      "probability": 0.99637
+    },
+    {
+      "start": 39.54,
+      "end": 40.3,
+      "word": " to",
+      "probability": 0.74199
+    },
+    {
+      "start": 40.3,
+      "end": 40.46,
+      "word": " be",
+      "probability": 0.90704
+    },
+    {
+      "start": 40.46,
+      "end": 40.66,
+      "word": " or",
+      "probability": 0.9856
+    },
+    {
+      "start": 40.66,
+      "end": 40.84,
+      "word": " not",
+      "probability": 0.99868
+    },
+    {
+      "start": 40.84,
+      "end": 41.0,
+      "word": " to",
+      "probability": 0.98244
+    },
+    {
+      "start": 41.0,
+      "end": 41.14,
+      "word": " be",
+      "probability": 0.99496
+    },
+    {
+      "start": 41.14,
+      "end": 42.1,
+      "word": " as",
+      "probability": 0.78543
+    },
+    {
+      "start": 42.1,
+      "end": 42.18,
+      "word": " you",
+      "probability": 0.97998
+    },
+    {
+      "start": 42.18,
+      "end": 42.28,
+      "word": " can",
+      "probability": 0.99848
+    },
+    {
+      "start": 42.28,
+      "end": 42.48,
+      "word": " see",
+      "probability": 0.99101
+    },
+    {
+      "start": 43.48,
+      "end": 43.92,
+      "word": " It",
+      "probability": 0.52718
+    },
+    {
+      "start": 43.92,
+      "end": 44.36,
+      "word": " also",
+      "probability": 0.98862
+    },
+    {
+      "start": 44.36,
+      "end": 44.54,
+      "word": " has",
+      "probability": 0.98457
+    },
+    {
+      "start": 44.54,
+      "end": 44.64,
+      "word": " the",
+      "probability": 0.9982
+    },
+    {
+      "start": 44.64,
+      "end": 44.78,
+      "word": " brain.",
+      "probability": 0.99637
+    },
+    {
+      "start": 45.46,
+      "end": 45.72,
+      "word": " Well",
+      "probability": 0.83359
+    },
+    {
+      "start": 45.72,
+      "end": 45.84,
+      "word": " the",
+      "probability": 0.34768
+    },
+    {
+      "start": 45.84,
+      "end": 46.18,
+      "word": " eyes",
+      "probability": 0.99535
+    },
+    {
+      "start": 46.18,
+      "end": 46.34,
+      "word": " are",
+      "probability": 0.98995
+    },
+    {
+      "start": 46.34,
+      "end": 46.48,
+      "word": " not",
+      "probability": 0.99776
+    },
+    {
+      "start": 46.48,
+      "end": 47.26,
+      "word": " exactly",
+      "probability": 0.96695
+    },
+    {
+      "start": 47.26,
+      "end": 48.22,
+      "word": " held",
+      "probability": 0.97318
+    },
+    {
+      "start": 48.22,
+      "end": 48.32,
+      "word": " in",
+      "probability": 0.99729
+    },
+    {
+      "start": 48.32,
+      "end": 48.5,
+      "word": " place",
+      "probability": 0.99963
+    },
+    {
+      "start": 48.5,
+      "end": 49.28,
+      "word": " and",
+      "probability": 0.82786
+    },
+    {
+      "start": 49.74,
+      "end": 50.18,
+      "word": " Neither",
+      "probability": 0.35034
+    },
+    {
+      "start": 50.18,
+      "end": 50.36,
+      "word": " is",
+      "probability": 0.97782
+    },
+    {
+      "start": 50.36,
+      "end": 50.44,
+      "word": " the",
+      "probability": 0.9973
+    },
+    {
+      "start": 50.44,
+      "end": 50.62,
+      "word": " jaw",
+      "probability": 0.96131
+    },
+    {
+      "start": 50.62,
+      "end": 51.06,
+      "word": " to",
+      "probability": 0.34954
+    },
+    {
+      "start": 51.06,
+      "end": 51.32,
+      "word": " remove.",
+      "probability": 0.60182
+    },
+    {
+      "start": 53.18,
+      "end": 53.62,
+      "word": " You",
+      "probability": 0.66808
+    },
+    {
+      "start": 53.62,
+      "end": 53.7,
+      "word": " can",
+      "probability": 0.99901
+    },
+    {
+      "start": 53.7,
+      "end": 53.84,
+      "word": " also",
+      "probability": 0.99862
+    },
+    {
+      "start": 53.84,
+      "end": 54.04,
+      "word": " remove",
+      "probability": 0.98708
+    },
+    {
+      "start": 54.04,
+      "end": 54.18,
+      "word": " the",
+      "probability": 0.99591
+    },
+    {
+      "start": 54.18,
+      "end": 54.34,
+      "word": " tongue",
+      "probability": 0.98754
+    },
+    {
+      "start": 55.9,
+      "end": 56.34,
+      "word": " And",
+      "probability": 0.60162
+    },
+    {
+      "start": 56.34,
+      "end": 56.78,
+      "word": " also",
+      "probability": 0.98764
+    },
+    {
+      "start": 56.78,
+      "end": 57.16,
+      "word": " the",
+      "probability": 0.83982
+    },
+    {
+      "start": 57.16,
+      "end": 57.68,
+      "word": " brain",
+      "probability": 0.97593
+    },
+    {
+      "start": 57.68,
+      "end": 58.08,
+      "word": " I",
+      "probability": 0.40659
+    },
+    {
+      "start": 59.36,
+      "end": 60.22,
+      "word": " also",
+      "probability": 0.79223
+    },
+    {
+      "start": 60.22,
+      "end": 60.44,
+      "word": " have",
+      "probability": 0.97592
+    },
+    {
+      "start": 60.44,
+      "end": 60.96,
+      "word": " a",
+      "probability": 0.82133
+    },
+    {
+      "start": 60.96,
+      "end": 61.48,
+      "word": " replica",
+      "probability": 0.69249
+    },
+    {
+      "start": 61.48,
+      "end": 61.66,
+      "word": " of",
+      "probability": 0.94731
+    },
+    {
+      "start": 61.66,
+      "end": 61.92,
+      "word": " myself",
+      "probability": 0.97621
+    },
+    {
+      "start": 61.92,
+      "end": 63.6,
+      "word": " with",
+      "probability": 0.74749
+    },
+    {
+      "start": 63.6,
+      "end": 64.24,
+      "word": " the",
+      "probability": 0.78131
+    },
+    {
+      "start": 64.24,
+      "end": 64.78,
+      "word": " option",
+      "probability": 0.98579
+    },
+    {
+      "start": 64.78,
+      "end": 64.98,
+      "word": " to",
+      "probability": 0.98457
+    },
+    {
+      "start": 64.98,
+      "end": 65.12,
+      "word": " remove",
+      "probability": 0.99465
+    },
+    {
+      "start": 65.12,
+      "end": 65.26,
+      "word": " the",
+      "probability": 0.98777
+    },
+    {
+      "start": 65.26,
+      "end": 65.42,
+      "word": " hair.",
+      "probability": 0.98962
+    },
+    {
+      "start": 66.0,
+      "end": 66.44,
+      "word": " This",
+      "probability": 0.95392
+    },
+    {
+      "start": 66.44,
+      "end": 66.54,
+      "word": " is",
+      "probability": 0.98585
+    },
+    {
+      "start": 66.54,
+      "end": 66.72,
+      "word": " not",
+      "probability": 0.99327
+    },
+    {
+      "start": 66.72,
+      "end": 67.22,
+      "word": " doable",
+      "probability": 0.98571
+    },
+    {
+      "start": 67.22,
+      "end": 67.42,
+      "word": " in",
+      "probability": 0.90668
+    },
+    {
+      "start": 67.42,
+      "end": 67.62,
+      "word": " any",
+      "probability": 0.98814
+    },
+    {
+      "start": 67.62,
+      "end": 67.68,
+      "word": " of",
+      "probability": 0.98138
+    },
+    {
+      "start": 67.68,
+      "end": 67.78,
+      "word": " the",
+      "probability": 0.67738
+    },
+    {
+      "start": 67.78,
+      "end": 68.1,
+      "word": " conventional",
+      "probability": 0.99841
+    },
+    {
+      "start": 68.1,
+      "end": 69.16,
+      "word": " 3D",
+      "probability": 0.9342
+    },
+    {
+      "start": 69.16,
+      "end": 69.3,
+      "word": " scanner",
+      "probability": 0.67034
+    },
+    {
+      "start": 69.3,
+      "end": 69.76,
+      "word": " methods",
+      "probability": 0.98719
+    },
+    {
+      "start": 69.76,
+      "end": 70.56,
+      "word": " without",
+      "probability": 0.8481
+    },
+    {
+      "start": 70.56,
+      "end": 71.1,
+      "word": " going",
+      "probability": 0.96711
+    },
+    {
+      "start": 71.1,
+      "end": 71.28,
+      "word": " bald,",
+      "probability": 0.86035
+    },
+    {
+      "start": 71.64,
+      "end": 71.78,
+      "word": " which",
+      "probability": 0.9874
+    },
+    {
+      "start": 71.78,
+      "end": 71.92,
+      "word": " might",
+      "probability": 0.95938
+    },
+    {
+      "start": 71.92,
+      "end": 72.08,
+      "word": " not",
+      "probability": 0.99334
+    },
+    {
+      "start": 72.08,
+      "end": 72.24,
+      "word": " be",
+      "probability": 0.99606
+    },
+    {
+      "start": 72.24,
+      "end": 72.32,
+      "word": " a",
+      "probability": 0.99411
+    },
+    {
+      "start": 72.32,
+      "end": 72.44,
+      "word": " great",
+      "probability": 0.99153
+    },
+    {
+      "start": 72.44,
+      "end": 72.64,
+      "word": " option",
+      "probability": 0.99868
+    },
+    {
+      "start": 72.64,
+      "end": 72.9,
+      "word": " for",
+      "probability": 0.9934
+    },
+    {
+      "start": 72.9,
+      "end": 72.94,
+      "word": " a",
+      "probability": 0.97882
+    },
+    {
+      "start": 72.94,
+      "end": 73.06,
+      "word": " lot",
+      "probability": 0.99748
+    },
+    {
+      "start": 73.06,
+      "end": 73.14,
+      "word": " of",
+      "probability": 0.99194
+    },
+    {
+      "start": 73.14,
+      "end": 73.3,
+      "word": " people.",
+      "probability": 0.99857
+    },
+    {
+      "start": 73.84,
+      "end": 74.06,
+      "word": " This",
+      "probability": 0.97177
+    },
+    {
+      "start": 74.06,
+      "end": 74.24,
+      "word": " model",
+      "probability": 0.99618
+    },
+    {
+      "start": 74.24,
+      "end": 74.38,
+      "word": " is",
+      "probability": 0.92805
+    },
+    {
+      "start": 74.38,
+      "end": 74.6,
+      "word": " created",
+      "probability": 0.96905
+    },
+    {
+      "start": 74.6,
+      "end": 75.1,
+      "word": " one",
+      "probability": 0.63415
+    },
+    {
+      "start": 75.1,
+      "end": 75.22,
+      "word": "-to",
+      "probability": 0.7095
+    },
+    {
+      "start": 75.22,
+      "end": 75.34,
+      "word": "-one",
+      "probability": 0.99203
+    },
+    {
+      "start": 75.34,
+      "end": 75.52,
+      "word": " ratio",
+      "probability": 0.99943
+    },
+    {
+      "start": 75.52,
+      "end": 76.02,
+      "word": " as",
+      "probability": 0.56868
+    },
+    {
+      "start": 76.02,
+      "end": 76.34,
+      "word": " are",
+      "probability": 0.80892
+    },
+    {
+      "start": 76.34,
+      "end": 76.52,
+      "word": " all",
+      "probability": 0.93872
+    },
+    {
+      "start": 76.52,
+      "end": 76.7,
+      "word": " the",
+      "probability": 0.84061
+    },
+    {
+      "start": 76.7,
+      "end": 76.98,
+      "word": " other",
+      "probability": 0.98755
+    },
+    {
+      "start": 76.98,
+      "end": 77.8,
+      "word": " models",
+      "probability": 0.99443
+    },
+    {
+      "start": 77.8,
+      "end": 78.12,
+      "word": " here",
+      "probability": 0.56907
+    },
+    {
+      "start": 78.12,
+      "end": 78.5,
+      "word": " showcased.",
+      "probability": 0.55314
+    },
+    {
+      "start": 79.06,
+      "end": 79.18,
+      "word": " So",
+      "probability": 0.9356
+    },
+    {
+      "start": 79.18,
+      "end": 80.02,
+      "word": " everything",
+      "probability": 0.76835
+    },
+    {
+      "start": 80.02,
+      "end": 80.6,
+      "word": " fits",
+      "probability": 0.99422
+    },
+    {
+      "start": 80.6,
+      "end": 81.24,
+      "word": " over",
+      "probability": 0.9925
+    },
+    {
+      "start": 81.24,
+      "end": 81.44,
+      "word": " my",
+      "probability": 0.99794
+    },
+    {
+      "start": 81.44,
+      "end": 81.56,
+      "word": " own",
+      "probability": 0.99281
+    },
+    {
+      "start": 81.56,
+      "end": 81.74,
+      "word": " body",
+      "probability": 0.99949
+    },
+    {
+      "start": 81.74,
+      "end": 81.98,
+      "word": " because",
+      "probability": 0.74835
+    },
+    {
+      "start": 81.98,
+      "end": 82.18,
+      "word": " it",
+      "probability": 0.99452
+    },
+    {
+      "start": 82.18,
+      "end": 82.3,
+      "word": " is",
+      "probability": 0.99566
+    },
+    {
+      "start": 82.3,
+      "end": 82.42,
+      "word": " the",
+      "probability": 0.99571
+    },
+    {
+      "start": 82.42,
+      "end": 82.64,
+      "word": " same",
+      "probability": 0.9994
+    },
+    {
+      "start": 82.64,
+      "end": 82.88,
+      "word": " scale",
+      "probability": 0.99051
+    },
+    {
+      "start": 82.88,
+      "end": 83.06,
+      "word": " as",
+      "probability": 0.99387
+    },
+    {
+      "start": 83.06,
+      "end": 83.18,
+      "word": " my",
+      "probability": 0.99431
+    },
+    {
+      "start": 83.18,
+      "end": 83.38,
+      "word": " body.",
+      "probability": 0.99842
+    },
+    {
+      "start": 86.35,
+      "end": 86.71,
+      "word": " Thousands",
+      "probability": 0.98805
+    },
+    {
+      "start": 86.71,
+      "end": 87.09,
+      "word": " and",
+      "probability": 0.98792
+    },
+    {
+      "start": 87.09,
+      "end": 87.27,
+      "word": " thousands",
+      "probability": 0.99842
+    },
+    {
+      "start": 87.27,
+      "end": 87.45,
+      "word": " of",
+      "probability": 0.9981
+    },
+    {
+      "start": 87.45,
+      "end": 87.67,
+      "word": " people",
+      "probability": 0.99878
+    },
+    {
+      "start": 87.67,
+      "end": 88.01,
+      "word": " get",
+      "probability": 0.99275
+    },
+    {
+      "start": 88.01,
+      "end": 88.37,
+      "word": " MRI",
+      "probability": 0.97152
+    },
+    {
+      "start": 88.37,
+      "end": 88.65,
+      "word": " and",
+      "probability": 0.95262
+    },
+    {
+      "start": 88.65,
+      "end": 88.79,
+      "word": " CT",
+      "probability": 0.86128
+    },
+    {
+      "start": 88.79,
+      "end": 89.07,
+      "word": " scans",
+      "probability": 0.99486
+    },
+    {
+      "start": 89.07,
+      "end": 89.93,
+      "word": " every",
+      "probability": 0.86619
+    },
+    {
+      "start": 89.93,
+      "end": 90.19,
+      "word": " day",
+      "probability": 0.99934
+    },
+    {
+      "start": 90.19,
+      "end": 90.75,
+      "word": " and",
+      "probability": 0.3912
+    },
+    {
+      "start": 90.75,
+      "end": 90.97,
+      "word": " we",
+      "probability": 0.99274
+    },
+    {
+      "start": 90.97,
+      "end": 91.05,
+      "word": " don't",
+      "probability": 0.99612
+    },
+    {
+      "start": 91.05,
+      "end": 91.17,
+      "word": " have",
+      "probability": 0.99854
+    },
+    {
+      "start": 91.17,
+      "end": 91.29,
+      "word": " to",
+      "probability": 0.99756
+    },
+    {
+      "start": 91.29,
+      "end": 91.35,
+      "word": " be",
+      "probability": 0.4323
+    },
+    {
+      "start": 91.35,
+      "end": 91.59,
+      "word": " limited",
+      "probability": 0.95667
+    },
+    {
+      "start": 91.59,
+      "end": 92.05,
+      "word": " about",
+      "probability": 0.9596
+    },
+    {
+      "start": 92.05,
+      "end": 92.57,
+      "word": " the",
+      "probability": 0.9468
+    },
+    {
+      "start": 92.57,
+      "end": 92.87,
+      "word": " medical",
+      "probability": 0.99659
+    },
+    {
+      "start": 92.87,
+      "end": 93.19,
+      "word": " use",
+      "probability": 0.99573
+    },
+    {
+      "start": 93.19,
+      "end": 93.37,
+      "word": " of",
+      "probability": 0.98658
+    },
+    {
+      "start": 93.37,
+      "end": 93.47,
+      "word": " it.",
+      "probability": 0.9843
+    },
+    {
+      "start": 93.79,
+      "end": 93.87,
+      "word": " This",
+      "probability": 0.9685
+    },
+    {
+      "start": 93.87,
+      "end": 94.19,
+      "word": " technology",
+      "probability": 0.99223
+    },
+    {
+      "start": 94.19,
+      "end": 94.45,
+      "word": " can",
+      "probability": 0.9934
+    },
+    {
+      "start": 94.45,
+      "end": 94.55,
+      "word": " be",
+      "probability": 0.99141
+    },
+    {
+      "start": 94.55,
+      "end": 94.75,
+      "word": " used",
+      "probability": 0.99795
+    },
+    {
+      "start": 94.75,
+      "end": 94.95,
+      "word": " to",
+      "probability": 0.99599
+    },
+    {
+      "start": 94.95,
+      "end": 95.05,
+      "word": " make",
+      "probability": 0.9964
+    },
+    {
+      "start": 95.05,
+      "end": 95.45,
+      "word": " prosthetics",
+      "probability": 0.99404
+    },
+    {
+      "start": 95.45,
+      "end": 95.63,
+      "word": " and",
+      "probability": 0.99093
+    },
+    {
+      "start": 95.63,
+      "end": 95.81,
+      "word": " implants.",
+      "probability": 0.99684
+    },
+    {
+      "start": 96.21,
+      "end": 96.25,
+      "word": " A",
+      "probability": 0.98804
+    },
+    {
+      "start": 96.25,
+      "end": 96.37,
+      "word": " lot",
+      "probability": 0.99637
+    },
+    {
+      "start": 96.37,
+      "end": 96.45,
+      "word": " of",
+      "probability": 0.99815
+    },
+    {
+      "start": 96.45,
+      "end": 96.55,
+      "word": " these",
+      "probability": 0.99038
+    },
+    {
+      "start": 96.55,
+      "end": 96.77,
+      "word": " models",
+      "probability": 0.99852
+    },
+    {
+      "start": 96.77,
+      "end": 97.31,
+      "word": " will",
+      "probability": 0.97454
+    },
+    {
+      "start": 97.31,
+      "end": 97.65,
+      "word": " probably",
+      "probability": 0.97461
+    },
+    {
+      "start": 97.65,
+      "end": 97.81,
+      "word": " be",
+      "probability": 0.98395
+    },
+    {
+      "start": 97.81,
+      "end": 98.03,
+      "word": " used",
+      "probability": 0.99009
+    },
+    {
+      "start": 98.03,
+      "end": 98.17,
+      "word": " as",
+      "probability": 0.98777
+    },
+    {
+      "start": 98.17,
+      "end": 98.37,
+      "word": " reference",
+      "probability": 0.81971
+    },
+    {
+      "start": 98.37,
+      "end": 98.85,
+      "word": " to",
+      "probability": 0.99231
+    },
+    {
+      "start": 98.85,
+      "end": 98.99,
+      "word": " build",
+      "probability": 0.93779
+    },
+    {
+      "start": 98.99,
+      "end": 99.23,
+      "word": " on",
+      "probability": 0.97334
+    },
+    {
+      "start": 99.23,
+      "end": 99.71,
+      "word": " some",
+      "probability": 0.98538
+    },
+    {
+      "start": 99.71,
+      "end": 99.97,
+      "word": " other",
+      "probability": 0.99783
+    },
+    {
+      "start": 99.97,
+      "end": 100.35,
+      "word": " projects",
+      "probability": 0.81504
+    },
+    {
+      "start": 100.35,
+      "end": 101.15,
+      "word": " and",
+      "probability": 0.45237
+    },
+    {
+      "start": 101.15,
+      "end": 101.65,
+      "word": " this",
+      "probability": 0.98891
+    },
+    {
+      "start": 101.65,
+      "end": 102.03,
+      "word": " set",
+      "probability": 0.97746
+    },
+    {
+      "start": 102.03,
+      "end": 102.29,
+      "word": " is",
+      "probability": 0.99655
+    },
+    {
+      "start": 102.29,
+      "end": 102.61,
+      "word": " not",
+      "probability": 0.99531
+    },
+    {
+      "start": 102.61,
+      "end": 102.85,
+      "word": " complete",
+      "probability": 0.98962
+    },
+    {
+      "start": 102.85,
+      "end": 103.19,
+      "word": " because",
+      "probability": 0.97007
+    },
+    {
+      "start": 103.19,
+      "end": 103.47,
+      "word": " we're",
+      "probability": 0.94852
+    },
+    {
+      "start": 103.47,
+      "end": 103.63,
+      "word": " missing",
+      "probability": 0.99766
+    },
+    {
+      "start": 103.63,
+      "end": 103.93,
+      "word": " the",
+      "probability": 0.98826
+    },
+    {
+      "start": 103.93,
+      "end": 104.17,
+      "word": " spine.",
+      "probability": 0.98866
+    },
+    {
+      "start": 104.53,
+      "end": 104.71,
+      "word": " So",
+      "probability": 0.98432
+    },
+    {
+      "start": 104.71,
+      "end": 104.85,
+      "word": " far",
+      "probability": 0.99539
+    },
+    {
+      "start": 104.85,
+      "end": 105.11,
+      "word": " I",
+      "probability": 0.79435
+    },
+    {
+      "start": 105.11,
+      "end": 105.23,
+      "word": " only",
+      "probability": 0.98783
+    },
+    {
+      "start": 105.23,
+      "end": 105.39,
+      "word": " have",
+      "probability": 0.99275
+    },
+    {
+      "start": 105.39,
+      "end": 105.57,
+      "word": " the",
+      "probability": 0.9951
+    },
+    {
+      "start": 105.57,
+      "end": 105.73,
+      "word": " first",
+      "probability": 0.94557
+    },
+    {
+      "start": 105.73,
+      "end": 105.87,
+      "word": " for",
+      "probability": 0.58535
+    },
+    {
+      "start": 105.87,
+      "end": 106.05,
+      "word": " Bray,",
+      "probability": 0.54684
+    },
+    {
+      "start": 106.31,
+      "end": 106.49,
+      "word": " the",
+      "probability": 0.95257
+    },
+    {
+      "start": 106.49,
+      "end": 106.79,
+      "word": " Avelis,",
+      "probability": 0.53519
+    },
+    {
+      "start": 106.99,
+      "end": 107.17,
+      "word": " also",
+      "probability": 0.97891
+    },
+    {
+      "start": 107.17,
+      "end": 107.33,
+      "word": " known",
+      "probability": 0.99419
+    },
+    {
+      "start": 107.33,
+      "end": 107.49,
+      "word": " as",
+      "probability": 0.99731
+    },
+    {
+      "start": 107.49,
+      "end": 107.81,
+      "word": " C1,",
+      "probability": 0.86202
+    },
+    {
+      "start": 108.17,
+      "end": 108.45,
+      "word": " which",
+      "probability": 0.99693
+    },
+    {
+      "start": 108.45,
+      "end": 108.73,
+      "word": " is",
+      "probability": 0.99398
+    },
+    {
+      "start": 108.73,
+      "end": 108.91,
+      "word": " the",
+      "probability": 0.99728
+    },
+    {
+      "start": 108.91,
+      "end": 109.03,
+      "word": " bone",
+      "probability": 0.97581
+    },
+    {
+      "start": 109.03,
+      "end": 109.19,
+      "word": " that",
+      "probability": 0.99385
+    },
+    {
+      "start": 109.19,
+      "end": 109.45,
+      "word": " connects",
+      "probability": 0.99416
+    },
+    {
+      "start": 109.45,
+      "end": 109.77,
+      "word": " the",
+      "probability": 0.397
+    },
+    {
+      "start": 109.77,
+      "end": 110.05,
+      "word": " skull",
+      "probability": 0.99656
+    },
+    {
+      "start": 110.05,
+      "end": 110.49,
+      "word": " to",
+      "probability": 0.98803
+    },
+    {
+      "start": 110.49,
+      "end": 110.57,
+      "word": " the",
+      "probability": 0.95488
+    },
+    {
+      "start": 110.57,
+      "end": 110.75,
+      "word": " spine.",
+      "probability": 0.99754
+    },
+    {
+      "start": 112.79,
+      "end": 113.27,
+      "word": " Thank",
+      "probability": 0.98275
+    },
+    {
+      "start": 113.27,
+      "end": 113.53,
+      "word": " you",
+      "probability": 0.99346
+    },
+    {
+      "start": 113.53,
+      "end": 113.73,
+      "word": " for",
+      "probability": 0.99827
+    },
+    {
+      "start": 113.73,
+      "end": 113.97,
+      "word": " your",
+      "probability": 0.99691
+    },
+    {
+      "start": 113.97,
+      "end": 114.01,
+      "word": " your",
+      "probability": 0.11482
+    },
+    {
+      "start": 114.01,
+      "end": 114.35,
+      "word": " attention.",
+      "probability": 0.986
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.05,
+      "end": 5.69,
+      "text": " Hi, I'm Ashat. I'm a chemistry major at the University of Texas at Austin, which was chemistry track, and today"
+    },
+    {
+      "start": 5.69,
+      "end": 14.11,
+      "text": " I'm going to talk about one of my most personal and long-lasting projects, and the question here is, have you ever wondered what you'll look on the inside?"
+    },
+    {
+      "start": 18.6,
+      "end": 22.3,
+      "text": " Now, you might wonder, how would you get that without destroying yourself?"
+    },
+    {
+      "start": 23.34,
+      "end": 29.06,
+      "text": " There are multiple ways of scanning one's body on the outside using photogrammetry, for example,"
+    },
+    {
+      "start": 29.06,
+      "end": 35.76,
+      "text": " But they're only a handful of techniques which allow you to picture the inside which is more notably CT and MRI scanning"
+    },
+    {
+      "start": 37.14,
+      "end": 42.48,
+      "text": " Here I'm holding my own skull to be or not to be as you can see"
+    },
+    {
+      "start": 43.48,
+      "end": 49.28,
+      "text": " It also has the brain. Well the eyes are not exactly held in place and"
+    },
+    {
+      "start": 49.74,
+      "end": 54.34,
+      "text": " Neither is the jaw to remove. You can also remove the tongue"
+    },
+    {
+      "start": 55.9,
+      "end": 57.68,
+      "text": " And also the brain"
+    },
+    {
+      "start": 57.68,
+      "end": 65.42,
+      "text": " I also have a replica of myself with the option to remove the hair."
+    },
+    {
+      "start": 66.0,
+      "end": 71.78,
+      "text": " This is not doable in any of the conventional 3D scanner methods without going bald, which"
+    },
+    {
+      "start": 71.78,
+      "end": 73.3,
+      "text": " might not be a great option for a lot of people."
+    },
+    {
+      "start": 73.84,
+      "end": 78.5,
+      "text": " This model is created one-to-one ratio as are all the other models here showcased."
+    },
+    {
+      "start": 79.06,
+      "end": 83.38,
+      "text": " So everything fits over my own body because it is the same scale as my body."
+    },
+    {
+      "start": 86.35,
+      "end": 91.29,
+      "text": " Thousands and thousands of people get MRI and CT scans every day and we don't have to"
+    },
+    {
+      "start": 91.29,
+      "end": 95.05,
+      "text": " be limited about the medical use of it. This technology can be used to make"
+    },
+    {
+      "start": 95.05,
+      "end": 98.37,
+      "text": " prosthetics and implants. A lot of these models will probably be used as reference"
+    },
+    {
+      "start": 98.37,
+      "end": 103.47,
+      "text": " to build on some other projects and this set is not complete because we're"
+    },
+    {
+      "start": 103.47,
+      "end": 107.49,
+      "text": " missing the spine. So far I only have the first for Bray, the Avelis, also known as"
+    },
+    {
+      "start": 107.49,
+      "end": 113.97,
+      "text": " C1, which is the bone that connects the skull to the spine. Thank you for your"
+    },
+    {
+      "start": 113.97,
+      "end": 114.35,
+      "text": " your attention."
+    }
+  ],
+  "created_at": "2026-12-07T13:24:21.152932+08:00"
+}

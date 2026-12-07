@@ -1,0 +1,88 @@
+{
+  "id": "A13",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "In our hyper-connected society",
+      "occurrence": 0,
+      "reason": "our把讲者与听众置于共同信息社会。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "our ability to learn and make informed decisions effectively.",
+      "occurrence": 0,
+      "reason": "our将认知负担关联听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "for you.",
+      "occurrence": 0,
+      "reason": "you指向系统受益听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "a conversational interface—a talking avatar that acts as your personal knowledge curator.",
+      "occurrence": 0,
+      "reason": "以会说话的化身解释会话界面。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "acts as your personal knowledge curator",
+      "occurrence": 0,
+      "reason": "以个人知识策展人解释化身作用。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "your personal knowledge curator",
+      "occurrence": 0,
+      "reason": "your建立听众个人关系。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "topics you care about",
+      "occurrence": 0,
+      "reason": "you指听众关心的内容。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "to deepen your understanding.",
+      "occurrence": 0,
+      "reason": "your将功能联系听众理解。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "our relationship with information",
+      "occurrence": 0,
+      "reason": "our可能共同包含听众的信息关系。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "向听众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": "数字孪生口播身份与真实独立演讲的研究纳入需另行核验。"
+}

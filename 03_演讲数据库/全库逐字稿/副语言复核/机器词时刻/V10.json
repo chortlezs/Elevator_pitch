@@ -1,0 +1,987 @@
+{
+  "video_id": "V10",
+  "audio_sha256": "a44279b9fc56b8f22f36ac579e129ab357e639bc28d9642bdd38a621a5f532b4",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.94,
+      "end": 1.48,
+      "word": " Hello,",
+      "probability": 0.45964
+    },
+    {
+      "start": 1.88,
+      "end": 1.98,
+      "word": " my",
+      "probability": 0.88512
+    },
+    {
+      "start": 1.98,
+      "end": 2.1,
+      "word": " name",
+      "probability": 0.99622
+    },
+    {
+      "start": 2.1,
+      "end": 2.3,
+      "word": " is",
+      "probability": 0.98503
+    },
+    {
+      "start": 2.3,
+      "end": 2.54,
+      "word": " Adena",
+      "probability": 0.22207
+    },
+    {
+      "start": 2.54,
+      "end": 3.04,
+      "word": " Pineda.",
+      "probability": 0.39173
+    },
+    {
+      "start": 9.57,
+      "end": 10.11,
+      "word": " According",
+      "probability": 0.96379
+    },
+    {
+      "start": 10.11,
+      "end": 10.35,
+      "word": " to",
+      "probability": 0.99798
+    },
+    {
+      "start": 10.35,
+      "end": 10.47,
+      "word": " the",
+      "probability": 0.97987
+    },
+    {
+      "start": 10.47,
+      "end": 10.75,
+      "word": " journal,",
+      "probability": 0.81584
+    },
+    {
+      "start": 10.97,
+      "end": 11.33,
+      "word": " advancements",
+      "probability": 0.84662
+    },
+    {
+      "start": 11.33,
+      "end": 11.81,
+      "word": " in",
+      "probability": 0.49088
+    },
+    {
+      "start": 11.81,
+      "end": 12.27,
+      "word": " animal",
+      "probability": 0.71183
+    },
+    {
+      "start": 12.27,
+      "end": 12.61,
+      "word": " care",
+      "probability": 0.97695
+    },
+    {
+      "start": 12.61,
+      "end": 13.09,
+      "word": " want",
+      "probability": 0.14289
+    },
+    {
+      "start": 13.09,
+      "end": 13.51,
+      "word": " 60",
+      "probability": 0.80089
+    },
+    {
+      "start": 13.51,
+      "end": 13.93,
+      "word": " million",
+      "probability": 0.97109
+    },
+    {
+      "start": 13.93,
+      "end": 14.47,
+      "word": " people",
+      "probability": 0.98727
+    },
+    {
+      "start": 14.47,
+      "end": 14.89,
+      "word": " from",
+      "probability": 0.17391
+    },
+    {
+      "start": 14.89,
+      "end": 15.31,
+      "word": " chronic",
+      "probability": 0.66344
+    },
+    {
+      "start": 15.31,
+      "end": 15.59,
+      "word": " foods",
+      "probability": 0.1471
+    },
+    {
+      "start": 15.59,
+      "end": 15.99,
+      "word": " each",
+      "probability": 0.93036
+    },
+    {
+      "start": 15.99,
+      "end": 16.33,
+      "word": " year",
+      "probability": 0.98935
+    },
+    {
+      "start": 16.33,
+      "end": 17.13,
+      "word": " worldwide.",
+      "probability": 0.98702
+    },
+    {
+      "start": 17.87,
+      "end": 18.05,
+      "word": " That's",
+      "probability": 0.94697
+    },
+    {
+      "start": 18.05,
+      "end": 18.13,
+      "word": " a",
+      "probability": 0.98968
+    },
+    {
+      "start": 18.13,
+      "end": 18.37,
+      "word": " big",
+      "probability": 0.99235
+    },
+    {
+      "start": 18.37,
+      "end": 18.77,
+      "word": " problem.",
+      "probability": 0.99899
+    },
+    {
+      "start": 19.41,
+      "end": 19.57,
+      "word": " What",
+      "probability": 0.89659
+    },
+    {
+      "start": 19.57,
+      "end": 19.65,
+      "word": " are",
+      "probability": 0.64288
+    },
+    {
+      "start": 19.65,
+      "end": 19.85,
+      "word": " chronic",
+      "probability": 0.97454
+    },
+    {
+      "start": 19.85,
+      "end": 20.33,
+      "word": " foods?",
+      "probability": 0.94248
+    },
+    {
+      "start": 20.65,
+      "end": 20.71,
+      "word": " These",
+      "probability": 0.93481
+    },
+    {
+      "start": 20.71,
+      "end": 21.05,
+      "word": " foods",
+      "probability": 0.72624
+    },
+    {
+      "start": 21.05,
+      "end": 21.93,
+      "word": " can",
+      "probability": 0.80218
+    },
+    {
+      "start": 21.93,
+      "end": 22.09,
+      "word": " happen",
+      "probability": 0.90982
+    },
+    {
+      "start": 22.09,
+      "end": 22.45,
+      "word": " anywhere",
+      "probability": 0.98752
+    },
+    {
+      "start": 22.45,
+      "end": 22.85,
+      "word": " your",
+      "probability": 0.97583
+    },
+    {
+      "start": 22.85,
+      "end": 23.13,
+      "word": " body",
+      "probability": 0.9977
+    },
+    {
+      "start": 23.13,
+      "end": 23.43,
+      "word": " and",
+      "probability": 0.7926
+    },
+    {
+      "start": 23.43,
+      "end": 23.59,
+      "word": " they",
+      "probability": 0.90256
+    },
+    {
+      "start": 23.59,
+      "end": 24.03,
+      "word": " don't",
+      "probability": 0.99409
+    },
+    {
+      "start": 24.03,
+      "end": 24.17,
+      "word": " heal.",
+      "probability": 0.96026
+    },
+    {
+      "start": 24.97,
+      "end": 25.23,
+      "word": " It",
+      "probability": 0.80739
+    },
+    {
+      "start": 25.23,
+      "end": 25.39,
+      "word": " could",
+      "probability": 0.97698
+    },
+    {
+      "start": 25.39,
+      "end": 25.55,
+      "word": " be",
+      "probability": 0.98655
+    },
+    {
+      "start": 25.55,
+      "end": 25.83,
+      "word": " from",
+      "probability": 0.19816
+    },
+    {
+      "start": 25.83,
+      "end": 27.17,
+      "word": " a",
+      "probability": 0.97501
+    },
+    {
+      "start": 27.17,
+      "end": 27.39,
+      "word": " cut",
+      "probability": 0.93224
+    },
+    {
+      "start": 27.39,
+      "end": 27.75,
+      "word": " or",
+      "probability": 0.81313
+    },
+    {
+      "start": 27.75,
+      "end": 27.77,
+      "word": " it",
+      "probability": 0.88339
+    },
+    {
+      "start": 27.77,
+      "end": 27.97,
+      "word": " could",
+      "probability": 0.95663
+    },
+    {
+      "start": 27.97,
+      "end": 28.11,
+      "word": " be",
+      "probability": 0.99579
+    },
+    {
+      "start": 28.11,
+      "end": 28.21,
+      "word": " as",
+      "probability": 0.83708
+    },
+    {
+      "start": 28.21,
+      "end": 28.49,
+      "word": " simple",
+      "probability": 0.99113
+    },
+    {
+      "start": 28.49,
+      "end": 28.75,
+      "word": " as",
+      "probability": 0.98222
+    },
+    {
+      "start": 28.75,
+      "end": 29.29,
+      "word": " a",
+      "probability": 0.96374
+    },
+    {
+      "start": 29.29,
+      "end": 29.55,
+      "word": " from",
+      "probability": 0.96742
+    },
+    {
+      "start": 29.55,
+      "end": 29.63,
+      "word": " your",
+      "probability": 0.95473
+    },
+    {
+      "start": 29.63,
+      "end": 29.87,
+      "word": " shoe.",
+      "probability": 0.87137
+    },
+    {
+      "start": 30.69,
+      "end": 30.91,
+      "word": " The",
+      "probability": 0.98417
+    },
+    {
+      "start": 30.91,
+      "end": 31.17,
+      "word": " current",
+      "probability": 0.99539
+    },
+    {
+      "start": 31.17,
+      "end": 31.49,
+      "word": " standard",
+      "probability": 0.55879
+    },
+    {
+      "start": 31.49,
+      "end": 31.71,
+      "word": " of",
+      "probability": 0.98638
+    },
+    {
+      "start": 31.71,
+      "end": 31.95,
+      "word": " care",
+      "probability": 0.99194
+    },
+    {
+      "start": 31.95,
+      "end": 32.49,
+      "word": " included",
+      "probability": 0.29233
+    },
+    {
+      "start": 32.49,
+      "end": 33.01,
+      "word": " keep",
+      "probability": 0.21991
+    },
+    {
+      "start": 33.01,
+      "end": 33.27,
+      "word": " no",
+      "probability": 0.65739
+    },
+    {
+      "start": 33.27,
+      "end": 33.39,
+      "word": " one",
+      "probability": 0.4788
+    },
+    {
+      "start": 33.39,
+      "end": 33.59,
+      "word": " clean,",
+      "probability": 0.94622
+    },
+    {
+      "start": 33.91,
+      "end": 34.27,
+      "word": " apply",
+      "probability": 0.78024
+    },
+    {
+      "start": 34.27,
+      "end": 34.73,
+      "word": " medication",
+      "probability": 0.98562
+    },
+    {
+      "start": 34.73,
+      "end": 35.17,
+      "word": " and",
+      "probability": 0.76995
+    },
+    {
+      "start": 35.17,
+      "end": 35.67,
+      "word": " dressings,",
+      "probability": 0.72437
+    },
+    {
+      "start": 35.93,
+      "end": 36.31,
+      "word": " meaning",
+      "probability": 0.99261
+    },
+    {
+      "start": 36.31,
+      "end": 36.85,
+      "word": " they",
+      "probability": 0.82563
+    },
+    {
+      "start": 36.85,
+      "end": 37.03,
+      "word": " just",
+      "probability": 0.96079
+    },
+    {
+      "start": 37.03,
+      "end": 37.25,
+      "word": " put",
+      "probability": 0.77941
+    },
+    {
+      "start": 37.25,
+      "end": 37.75,
+      "word": " a",
+      "probability": 0.98144
+    },
+    {
+      "start": 37.75,
+      "end": 38.01,
+      "word": " nice",
+      "probability": 0.98389
+    },
+    {
+      "start": 38.01,
+      "end": 38.37,
+      "word": " mandate",
+      "probability": 0.70476
+    },
+    {
+      "start": 38.37,
+      "end": 38.59,
+      "word": " on",
+      "probability": 0.98996
+    },
+    {
+      "start": 38.59,
+      "end": 38.73,
+      "word": " it,",
+      "probability": 0.92331
+    },
+    {
+      "start": 39.07,
+      "end": 39.25,
+      "word": " costing",
+      "probability": 0.76333
+    },
+    {
+      "start": 39.25,
+      "end": 39.63,
+      "word": " over",
+      "probability": 0.97801
+    },
+    {
+      "start": 39.63,
+      "end": 40.05,
+      "word": " 97",
+      "probability": 0.87409
+    },
+    {
+      "start": 40.05,
+      "end": 40.71,
+      "word": " billion",
+      "probability": 0.906
+    },
+    {
+      "start": 40.71,
+      "end": 40.93,
+      "word": " a",
+      "probability": 0.95868
+    },
+    {
+      "start": 40.93,
+      "end": 41.23,
+      "word": " year.",
+      "probability": 0.97302
+    },
+    {
+      "start": 42.13,
+      "end": 42.51,
+      "word": " What",
+      "probability": 0.97381
+    },
+    {
+      "start": 42.51,
+      "end": 42.87,
+      "word": " if",
+      "probability": 0.98503
+    },
+    {
+      "start": 42.87,
+      "end": 43.27,
+      "word": " you",
+      "probability": 0.9764
+    },
+    {
+      "start": 43.27,
+      "end": 43.41,
+      "word": " could",
+      "probability": 0.82527
+    },
+    {
+      "start": 43.41,
+      "end": 43.73,
+      "word": " monitor",
+      "probability": 0.98734
+    },
+    {
+      "start": 43.73,
+      "end": 44.03,
+      "word": " these",
+      "probability": 0.98111
+    },
+    {
+      "start": 44.03,
+      "end": 44.23,
+      "word": " wounds",
+      "probability": 0.3663
+    },
+    {
+      "start": 44.23,
+      "end": 44.77,
+      "word": " with",
+      "probability": 0.9663
+    },
+    {
+      "start": 44.77,
+      "end": 44.93,
+      "word": " a",
+      "probability": 0.82593
+    },
+    {
+      "start": 44.93,
+      "end": 45.35,
+      "word": " smart",
+      "probability": 0.97497
+    },
+    {
+      "start": 45.35,
+      "end": 46.01,
+      "word": " wound",
+      "probability": 0.75432
+    },
+    {
+      "start": 46.01,
+      "end": 46.63,
+      "word": " patch?",
+      "probability": 0.99332
+    },
+    {
+      "start": 47.21,
+      "end": 47.31,
+      "word": " This",
+      "probability": 0.97931
+    },
+    {
+      "start": 47.31,
+      "end": 47.47,
+      "word": " is",
+      "probability": 0.99842
+    },
+    {
+      "start": 47.47,
+      "end": 47.77,
+      "word": " real,",
+      "probability": 0.98285
+    },
+    {
+      "start": 48.21,
+      "end": 48.29,
+      "word": " they",
+      "probability": 0.43665
+    },
+    {
+      "start": 48.29,
+      "end": 48.45,
+      "word": " can",
+      "probability": 0.98439
+    },
+    {
+      "start": 48.45,
+      "end": 48.79,
+      "word": " detect",
+      "probability": 0.99493
+    },
+    {
+      "start": 48.79,
+      "end": 49.51,
+      "word": " protein",
+      "probability": 0.66634
+    },
+    {
+      "start": 49.51,
+      "end": 50.33,
+      "word": " biomarkers",
+      "probability": 0.96024
+    },
+    {
+      "start": 50.33,
+      "end": 50.65,
+      "word": " in",
+      "probability": 0.99294
+    },
+    {
+      "start": 50.65,
+      "end": 50.89,
+      "word": " your",
+      "probability": 0.97625
+    },
+    {
+      "start": 50.89,
+      "end": 51.27,
+      "word": " body",
+      "probability": 0.99833
+    },
+    {
+      "start": 51.27,
+      "end": 51.73,
+      "word": " that",
+      "probability": 0.93653
+    },
+    {
+      "start": 51.73,
+      "end": 52.07,
+      "word": " indicate",
+      "probability": 0.87069
+    },
+    {
+      "start": 52.07,
+      "end": 52.57,
+      "word": " inflammation",
+      "probability": 0.99239
+    },
+    {
+      "start": 52.57,
+      "end": 53.49,
+      "word": " and",
+      "probability": 0.93638
+    },
+    {
+      "start": 53.49,
+      "end": 53.83,
+      "word": " deliver",
+      "probability": 0.2341
+    },
+    {
+      "start": 53.83,
+      "end": 54.41,
+      "word": " medication?",
+      "probability": 0.99547
+    },
+    {
+      "start": 55.81,
+      "end": 55.99,
+      "word": " The",
+      "probability": 0.98746
+    },
+    {
+      "start": 55.99,
+      "end": 56.19,
+      "word": " current",
+      "probability": 0.98311
+    },
+    {
+      "start": 56.19,
+      "end": 56.69,
+      "word": " solutions",
+      "probability": 0.40673
+    },
+    {
+      "start": 56.69,
+      "end": 57.31,
+      "word": " can",
+      "probability": 0.82613
+    },
+    {
+      "start": 57.31,
+      "end": 58.23,
+      "word": " monitor",
+      "probability": 0.06515
+    },
+    {
+      "start": 58.23,
+      "end": 58.67,
+      "word": " pH",
+      "probability": 0.86589
+    },
+    {
+      "start": 58.67,
+      "end": 59.11,
+      "word": " and",
+      "probability": 0.98726
+    },
+    {
+      "start": 59.11,
+      "end": 59.53,
+      "word": " temperature.",
+      "probability": 0.99755
+    },
+    {
+      "start": 60.33,
+      "end": 60.61,
+      "word": " Ours",
+      "probability": 0.70504
+    },
+    {
+      "start": 60.61,
+      "end": 60.75,
+      "word": " is",
+      "probability": 0.97097
+    },
+    {
+      "start": 60.75,
+      "end": 60.97,
+      "word": " better",
+      "probability": 0.99919
+    },
+    {
+      "start": 60.97,
+      "end": 61.53,
+      "word": " because",
+      "probability": 0.70113
+    },
+    {
+      "start": 61.53,
+      "end": 61.67,
+      "word": " it",
+      "probability": 0.76137
+    },
+    {
+      "start": 61.67,
+      "end": 61.89,
+      "word": " can",
+      "probability": 0.99221
+    },
+    {
+      "start": 61.89,
+      "end": 62.61,
+      "word": " detect",
+      "probability": 0.86838
+    },
+    {
+      "start": 62.61,
+      "end": 64.05,
+      "word": " infection",
+      "probability": 0.98411
+    },
+    {
+      "start": 64.05,
+      "end": 64.25,
+      "word": " in",
+      "probability": 0.97782
+    },
+    {
+      "start": 64.25,
+      "end": 64.49,
+      "word": " real",
+      "probability": 0.96506
+    },
+    {
+      "start": 64.49,
+      "end": 64.89,
+      "word": " time,",
+      "probability": 0.86795
+    },
+    {
+      "start": 65.35,
+      "end": 65.51,
+      "word": " little",
+      "probability": 0.58351
+    },
+    {
+      "start": 65.51,
+      "end": 65.95,
+      "word": " medication",
+      "probability": 0.96256
+    },
+    {
+      "start": 65.95,
+      "end": 66.43,
+      "word": " and",
+      "probability": 0.76167
+    },
+    {
+      "start": 66.43,
+      "end": 67.01,
+      "word": " send",
+      "probability": 0.90678
+    },
+    {
+      "start": 67.01,
+      "end": 67.37,
+      "word": " information",
+      "probability": 0.45889
+    },
+    {
+      "start": 67.37,
+      "end": 67.69,
+      "word": " to",
+      "probability": 0.92464
+    },
+    {
+      "start": 67.69,
+      "end": 67.81,
+      "word": " his",
+      "probability": 0.51349
+    },
+    {
+      "start": 67.81,
+      "end": 67.91,
+      "word": " microbiome.",
+      "probability": 0.17535
+    },
+    {
+      "start": 69.11,
+      "end": 69.35,
+      "word": " Now",
+      "probability": 0.35995
+    },
+    {
+      "start": 69.35,
+      "end": 69.81,
+      "word": " that's",
+      "probability": 0.90181
+    },
+    {
+      "start": 69.81,
+      "end": 69.87,
+      "word": " a",
+      "probability": 0.66185
+    },
+    {
+      "start": 69.87,
+      "end": 69.99,
+      "word": " big",
+      "probability": 0.86103
+    },
+    {
+      "start": 69.99,
+      "end": 70.33,
+      "word": " idea.",
+      "probability": 0.98552
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.94,
+      "end": 3.04,
+      "text": " Hello, my name is Adena Pineda."
+    },
+    {
+      "start": 9.57,
+      "end": 12.61,
+      "text": " According to the journal, advancements in animal care"
+    },
+    {
+      "start": 12.61,
+      "end": 17.13,
+      "text": " want 60 million people from chronic foods each year worldwide."
+    },
+    {
+      "start": 17.87,
+      "end": 18.77,
+      "text": " That's a big problem."
+    },
+    {
+      "start": 19.41,
+      "end": 20.33,
+      "text": " What are chronic foods?"
+    },
+    {
+      "start": 20.65,
+      "end": 24.17,
+      "text": " These foods can happen anywhere in your body and they don't heal."
+    },
+    {
+      "start": 24.97,
+      "end": 29.87,
+      "text": " It could be from a cut or it could be as simple as a blister from your shoe."
+    },
+    {
+      "start": 30.69,
+      "end": 32.49,
+      "text": " The current standard of care included"
+    },
+    {
+      "start": 32.49,
+      "end": 38.01,
+      "text": " keep no one clean, apply medication and dressings, meaning they just put a nice"
+    },
+    {
+      "start": 38.01,
+      "end": 44.03,
+      "text": " mandate on it, costing over 97 billion a year. What if you could monitor these"
+    },
+    {
+      "start": 44.03,
+      "end": 50.33,
+      "text": " wounds with a smart wound patch? This is real, they can detect protein biomarkers"
+    },
+    {
+      "start": 50.33,
+      "end": 56.19,
+      "text": " in your body that indicate inflammation and deliver medication? The current"
+    },
+    {
+      "start": 56.19,
+      "end": 64.05,
+      "text": " solutions can monitor pH and temperature. Ours is better because it can detect infection"
+    },
+    {
+      "start": 64.05,
+      "end": 69.81,
+      "text": " in real time, the little medication and send information to his microbiome. Now that's"
+    },
+    {
+      "start": 69.81,
+      "end": 70.33,
+      "text": " a big idea."
+    }
+  ],
+  "created_at": "2026-12-07T13:28:40.198911+08:00"
+}

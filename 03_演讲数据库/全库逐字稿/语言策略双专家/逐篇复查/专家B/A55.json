@@ -1,0 +1,78 @@
+{
+  "id": "A55",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "hello everyone",
+      "occurrence": 0,
+      "reason": "直接称呼听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "as we all know a major problem with the disease cancer is when cells do not follow the rules and end up at a wrong destinations in our body",
+      "occurrence": 0,
+      "reason": "we all将听众纳入知情共同体。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "诉诸共享知识",
+      "quote": "as we all know a major problem with the disease cancer is when cells do not follow the rules and end up at a wrong destinations in our body",
+      "occurrence": 0,
+      "reason": "将癌细胞失控呈现为共同熟知。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "our body",
+      "occurrence": 0,
+      "reason": "our将研究连接共同身体。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "cells do not follow the rules and end up at a wrong destinations",
+      "occurrence": 0,
+      "reason": "不守规则的拟人表述用于解释细胞异常，也可能一般修辞，保留边界。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "thank you",
+      "occurrence": 0,
+      "reason": "向听众致谢。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "we need to First figure out how healthy cells are making instructions and behaving good",
+      "occurrence": 0,
+      "reason": "可能引导听众先理解正常细胞，也可能仅研究任务陈述。",
+      "uncertain": true
+    }
+  ],
+  "notes": "we need first figure偏研究共同体，未当指令；无明确听众行为要求。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "增补指令：可能引导听众先理解正常细胞，也可能仅研究任务陈述。"
+    ],
+    "review_note": "重读全文；规则和坏行为类比服务专业机制解释，保留；we need to First figure out引导共同理解但可能研究议程，单列不确定。"
+  },
+  "cross_review": {
+    "note": "重读全文；规则和坏行为类比服务专业机制解释，保留；we need to First figure out引导共同理解但可能研究议程，单列不确定。 交叉查看A本稿全部意见后，按原文调整了2项范围/功能/不确定说明。 当前保留指令、类比、观众指称、诉诸共享知识；2处仍待确认。",
+    "changes": [
+      "同标签完整分句范围统一：观众指称",
+      "交叉修订类比：不守规则的拟人表述用于解释细胞异常，也可能一般修辞，保留边界。"
+    ]
+  }
+}

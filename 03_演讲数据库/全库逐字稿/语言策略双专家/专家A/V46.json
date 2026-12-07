@@ -1,0 +1,16 @@
+{
+  "id": "V46",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "instead of helping students read more, case master will help them remember more.",
+      "occurrence": 0,
+      "reason": "用阅读/记忆对照重新表述主动回忆平台的核心意义。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

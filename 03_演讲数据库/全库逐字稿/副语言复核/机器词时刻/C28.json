@@ -1,0 +1,634 @@
+{
+  "video_id": "C28",
+  "audio_sha256": "503693d2af8d308fd8b66992b3ad3e1a0dc49b4be4bced67a1147cd92a1cf537",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.34,
+      "word": " My",
+      "probability": 0.92139
+    },
+    {
+      "start": 0.34,
+      "end": 0.46,
+      "word": " name",
+      "probability": 0.9913
+    },
+    {
+      "start": 0.46,
+      "end": 0.62,
+      "word": " is",
+      "probability": 0.99657
+    },
+    {
+      "start": 0.62,
+      "end": 0.82,
+      "word": " Greg",
+      "probability": 0.9445
+    },
+    {
+      "start": 0.82,
+      "end": 1.22,
+      "word": " Snell,",
+      "probability": 0.86152
+    },
+    {
+      "start": 1.48,
+      "end": 1.88,
+      "word": " and",
+      "probability": 0.98833
+    },
+    {
+      "start": 1.88,
+      "end": 2.04,
+      "word": " I",
+      "probability": 0.99522
+    },
+    {
+      "start": 2.04,
+      "end": 2.26,
+      "word": " have",
+      "probability": 0.99533
+    },
+    {
+      "start": 2.26,
+      "end": 2.64,
+      "word": " the",
+      "probability": 0.97082
+    },
+    {
+      "start": 2.64,
+      "end": 2.82,
+      "word": " best",
+      "probability": 0.98758
+    },
+    {
+      "start": 2.82,
+      "end": 3.02,
+      "word": " job",
+      "probability": 0.99759
+    },
+    {
+      "start": 3.02,
+      "end": 3.18,
+      "word": " in",
+      "probability": 0.99707
+    },
+    {
+      "start": 3.18,
+      "end": 3.26,
+      "word": " the",
+      "probability": 0.99799
+    },
+    {
+      "start": 3.26,
+      "end": 3.5,
+      "word": " world.",
+      "probability": 0.99804
+    },
+    {
+      "start": 3.86,
+      "end": 4.04,
+      "word": " I'm",
+      "probability": 0.97406
+    },
+    {
+      "start": 4.04,
+      "end": 4.06,
+      "word": " a",
+      "probability": 0.99832
+    },
+    {
+      "start": 4.06,
+      "end": 4.28,
+      "word": " small",
+      "probability": 0.97905
+    },
+    {
+      "start": 4.28,
+      "end": 4.68,
+      "word": " group's",
+      "probability": 0.85718
+    },
+    {
+      "start": 4.68,
+      "end": 4.98,
+      "word": " adventure",
+      "probability": 0.76149
+    },
+    {
+      "start": 4.98,
+      "end": 5.18,
+      "word": " tour",
+      "probability": 0.95566
+    },
+    {
+      "start": 5.18,
+      "end": 5.4,
+      "word": " leader",
+      "probability": 0.93126
+    },
+    {
+      "start": 5.4,
+      "end": 5.74,
+      "word": " in",
+      "probability": 0.96168
+    },
+    {
+      "start": 5.74,
+      "end": 5.82,
+      "word": " the",
+      "probability": 0.99285
+    },
+    {
+      "start": 5.82,
+      "end": 6.12,
+      "word": " Southern",
+      "probability": 0.59194
+    },
+    {
+      "start": 6.12,
+      "end": 6.32,
+      "word": " cone",
+      "probability": 0.27268
+    },
+    {
+      "start": 6.32,
+      "end": 6.66,
+      "word": " region",
+      "probability": 0.98747
+    },
+    {
+      "start": 6.66,
+      "end": 7.0,
+      "word": " of",
+      "probability": 0.99178
+    },
+    {
+      "start": 7.0,
+      "end": 7.16,
+      "word": " South",
+      "probability": 0.9877
+    },
+    {
+      "start": 7.16,
+      "end": 7.58,
+      "word": " America.",
+      "probability": 0.99567
+    },
+    {
+      "start": 8.02,
+      "end": 8.16,
+      "word": " However,",
+      "probability": 0.99164
+    },
+    {
+      "start": 8.56,
+      "end": 8.78,
+      "word": " it's",
+      "probability": 0.97966
+    },
+    {
+      "start": 8.78,
+      "end": 8.94,
+      "word": " time",
+      "probability": 0.99867
+    },
+    {
+      "start": 8.94,
+      "end": 9.12,
+      "word": " for",
+      "probability": 0.99734
+    },
+    {
+      "start": 9.12,
+      "end": 9.14,
+      "word": " a",
+      "probability": 0.79244
+    },
+    {
+      "start": 9.14,
+      "end": 9.48,
+      "word": " change.",
+      "probability": 0.99722
+    },
+    {
+      "start": 9.9,
+      "end": 9.92,
+      "word": " From",
+      "probability": 0.94232
+    },
+    {
+      "start": 9.92,
+      "end": 10.08,
+      "word": " the",
+      "probability": 0.96645
+    },
+    {
+      "start": 10.08,
+      "end": 10.38,
+      "word": " Canadian",
+      "probability": 0.99105
+    },
+    {
+      "start": 10.38,
+      "end": 10.74,
+      "word": " Rocky",
+      "probability": 0.94941
+    },
+    {
+      "start": 10.74,
+      "end": 11.1,
+      "word": " Mountains",
+      "probability": 0.90626
+    },
+    {
+      "start": 11.1,
+      "end": 11.48,
+      "word": " I",
+      "probability": 0.64265
+    },
+    {
+      "start": 11.48,
+      "end": 11.64,
+      "word": " learned",
+      "probability": 0.9745
+    },
+    {
+      "start": 11.64,
+      "end": 11.94,
+      "word": " early",
+      "probability": 0.98799
+    },
+    {
+      "start": 11.94,
+      "end": 12.22,
+      "word": " on",
+      "probability": 0.99626
+    },
+    {
+      "start": 12.22,
+      "end": 12.4,
+      "word": " how",
+      "probability": 0.98553
+    },
+    {
+      "start": 12.4,
+      "end": 12.5,
+      "word": " to",
+      "probability": 0.9987
+    },
+    {
+      "start": 12.5,
+      "end": 12.74,
+      "word": " manage",
+      "probability": 0.99886
+    },
+    {
+      "start": 12.74,
+      "end": 13.02,
+      "word": " wildlife.",
+      "probability": 0.9841
+    },
+    {
+      "start": 13.54,
+      "end": 13.62,
+      "word": " I'm",
+      "probability": 0.94799
+    },
+    {
+      "start": 13.62,
+      "end": 13.66,
+      "word": " a",
+      "probability": 0.99318
+    },
+    {
+      "start": 13.66,
+      "end": 14.04,
+      "word": " caretaker",
+      "probability": 0.93451
+    },
+    {
+      "start": 14.04,
+      "end": 14.36,
+      "word": " at",
+      "probability": 0.99392
+    },
+    {
+      "start": 14.36,
+      "end": 14.48,
+      "word": " heart",
+      "probability": 0.9874
+    },
+    {
+      "start": 14.48,
+      "end": 14.74,
+      "word": " and",
+      "probability": 0.81065
+    },
+    {
+      "start": 14.74,
+      "end": 14.86,
+      "word": " have",
+      "probability": 0.90891
+    },
+    {
+      "start": 14.86,
+      "end": 14.98,
+      "word": " some",
+      "probability": 0.97339
+    },
+    {
+      "start": 14.98,
+      "end": 15.16,
+      "word": " pretty",
+      "probability": 0.96058
+    },
+    {
+      "start": 15.16,
+      "end": 15.6,
+      "word": " serious",
+      "probability": 0.9979
+    },
+    {
+      "start": 15.6,
+      "end": 15.82,
+      "word": " ambition",
+      "probability": 0.98859
+    },
+    {
+      "start": 15.82,
+      "end": 16.3,
+      "word": " to",
+      "probability": 0.95997
+    },
+    {
+      "start": 16.3,
+      "end": 16.38,
+      "word": " be",
+      "probability": 0.99862
+    },
+    {
+      "start": 16.38,
+      "end": 16.48,
+      "word": " a",
+      "probability": 0.99715
+    },
+    {
+      "start": 16.48,
+      "end": 16.68,
+      "word": " baby",
+      "probability": 0.93871
+    },
+    {
+      "start": 16.68,
+      "end": 17.18,
+      "word": " penguin",
+      "probability": 0.95686
+    },
+    {
+      "start": 17.18,
+      "end": 17.36,
+      "word": " supervisor",
+      "probability": 0.93346
+    },
+    {
+      "start": 17.36,
+      "end": 18.12,
+      "word": " at",
+      "probability": 0.98832
+    },
+    {
+      "start": 18.12,
+      "end": 18.64,
+      "word": " SeaWorld",
+      "probability": 0.76079
+    },
+    {
+      "start": 18.64,
+      "end": 19.22,
+      "word": " when",
+      "probability": 0.8515
+    },
+    {
+      "start": 19.22,
+      "end": 19.4,
+      "word": " I",
+      "probability": 0.99574
+    },
+    {
+      "start": 19.4,
+      "end": 19.54,
+      "word": " grow",
+      "probability": 0.99539
+    },
+    {
+      "start": 19.54,
+      "end": 19.82,
+      "word": " up.",
+      "probability": 0.95691
+    },
+    {
+      "start": 20.06,
+      "end": 20.1,
+      "word": " As",
+      "probability": 0.54644
+    },
+    {
+      "start": 20.1,
+      "end": 20.18,
+      "word": " a",
+      "probability": 0.99254
+    },
+    {
+      "start": 20.18,
+      "end": 20.5,
+      "word": " patty",
+      "probability": 0.63661
+    },
+    {
+      "start": 20.5,
+      "end": 20.78,
+      "word": " certified",
+      "probability": 0.82094
+    },
+    {
+      "start": 20.78,
+      "end": 21.6,
+      "word": " divaster,",
+      "probability": 0.46048
+    },
+    {
+      "start": 21.94,
+      "end": 21.96,
+      "word": " I",
+      "probability": 0.88872
+    },
+    {
+      "start": 21.96,
+      "end": 22.26,
+      "word": " absolutely",
+      "probability": 0.98559
+    },
+    {
+      "start": 22.26,
+      "end": 22.7,
+      "word": " love",
+      "probability": 0.95114
+    },
+    {
+      "start": 22.7,
+      "end": 22.92,
+      "word": " the",
+      "probability": 0.99342
+    },
+    {
+      "start": 22.92,
+      "end": 23.22,
+      "word": " ocean.",
+      "probability": 0.98331
+    },
+    {
+      "start": 23.58,
+      "end": 23.76,
+      "word": " And,",
+      "probability": 0.8562
+    },
+    {
+      "start": 23.76,
+      "end": 24.2,
+      "word": " I",
+      "probability": 0.98348
+    },
+    {
+      "start": 24.2,
+      "end": 24.42,
+      "word": " bet,",
+      "probability": 0.99889
+    },
+    {
+      "start": 24.7,
+      "end": 25.16,
+      "word": " kangaroos",
+      "probability": 0.91634
+    },
+    {
+      "start": 25.16,
+      "end": 25.24,
+      "word": " and",
+      "probability": 0.97245
+    },
+    {
+      "start": 25.24,
+      "end": 25.42,
+      "word": " drop",
+      "probability": 0.61292
+    },
+    {
+      "start": 25.42,
+      "end": 25.66,
+      "word": " bears",
+      "probability": 0.39505
+    },
+    {
+      "start": 25.66,
+      "end": 26.06,
+      "word": " will",
+      "probability": 0.98754
+    },
+    {
+      "start": 26.06,
+      "end": 26.22,
+      "word": " grow",
+      "probability": 0.99797
+    },
+    {
+      "start": 26.22,
+      "end": 26.38,
+      "word": " on",
+      "probability": 0.91074
+    },
+    {
+      "start": 26.38,
+      "end": 26.48,
+      "word": " me,",
+      "probability": 0.99746
+    },
+    {
+      "start": 26.6,
+      "end": 26.68,
+      "word": " too.",
+      "probability": 0.99939
+    },
+    {
+      "start": 28.08,
+      "end": 28.52,
+      "word": " Australia,",
+      "probability": 0.98202
+    },
+    {
+      "start": 28.96,
+      "end": 29.06,
+      "word": " let's",
+      "probability": 0.98716
+    },
+    {
+      "start": 29.06,
+      "end": 29.22,
+      "word": " do",
+      "probability": 0.99899
+    },
+    {
+      "start": 29.22,
+      "end": 29.4,
+      "word": " this.",
+      "probability": 0.99926
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.5,
+      "text": " My name is Greg Snell, and I have the best job in the world."
+    },
+    {
+      "start": 3.86,
+      "end": 7.58,
+      "text": " I'm a small group's adventure tour leader in the Southern cone region of South America."
+    },
+    {
+      "start": 8.02,
+      "end": 9.48,
+      "text": " However, it's time for a change."
+    },
+    {
+      "start": 9.9,
+      "end": 13.02,
+      "text": " From the Canadian Rocky Mountains I learned early on how to manage wildlife."
+    },
+    {
+      "start": 13.54,
+      "end": 19.82,
+      "text": " I'm a caretaker at heart and have some pretty serious ambition to be a baby penguin supervisor at SeaWorld when I grow up."
+    },
+    {
+      "start": 20.06,
+      "end": 23.22,
+      "text": " As a patty certified divaster, I absolutely love the ocean."
+    },
+    {
+      "start": 23.58,
+      "end": 26.68,
+      "text": " And, I bet, kangaroos and drop bears will grow on me, too."
+    },
+    {
+      "start": 28.08,
+      "end": 29.4,
+      "text": " Australia, let's do this."
+    }
+  ],
+  "created_at": "2026-12-07T13:27:33.193843+08:00"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "V24",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "What if their own customers could drive the growth?",
+      "occurrence": 0,
+      "reason": "假设问句引出转介绍模式。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "诉诸共享知识",
+      "quote": "Word of mouth is more trusted than any other ads.",
+      "occurrence": 0,
+      "reason": "把口碑可信度作为无需论证的公认基础，听众指向较间接。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "It's a win-win for both. For brands, more sale, lower risk for shoppers, real rewards for real influence.",
+      "occurrence": 0,
+      "reason": "把双赢重述为双方具体收益。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "I hope to share more with you soon.",
+      "occurrence": 0,
+      "reason": "you面向当前听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Let's make growth simple.",
+      "occurrence": 0,
+      "reason": "邀请一起简化增长。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Let's make growth simple.",
+      "occurrence": 0,
+      "reason": "let us纳入观众。",
+      "uncertain": false
+    }
+  ],
+  "notes": "SAS及项目名不同错识保留；公司定义句为产品基本介绍，未自动纳入定义。"
+}

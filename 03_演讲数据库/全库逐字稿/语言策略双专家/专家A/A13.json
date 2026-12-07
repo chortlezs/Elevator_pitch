@@ -1,0 +1,72 @@
+{
+  "id": "A13",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "In our hyper-connected society",
+      "occurrence": 0,
+      "reason": "our将听众纳入信息过载的社会背景。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "our ability to learn and make informed decisions effectively.",
+      "occurrence": 0,
+      "reason": "our联系听众共同的信息处理困难。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "a talking avatar that acts as your personal knowledge curator.",
+      "occurrence": 0,
+      "reason": "以个人知识策展人解释会话化数字人的角色。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "designed to intelligently navigate, filter, and synthesize information for you.",
+      "occurrence": 0,
+      "reason": "you明确指向潜在听众用户。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "a talking avatar that acts as your personal knowledge curator.",
+      "occurrence": 0,
+      "reason": "your将系统角色联系听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "topics you care about",
+      "occurrence": 0,
+      "reason": "以you指向听众个人兴趣。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "deepen your understanding.",
+      "occurrence": 0,
+      "reason": "your将内容获取利益指向听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "明确向听众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": "数字孪生化身自述，不据此确认真人现场；系统定义与功能介绍重叠，保守不另标定义。"
+}

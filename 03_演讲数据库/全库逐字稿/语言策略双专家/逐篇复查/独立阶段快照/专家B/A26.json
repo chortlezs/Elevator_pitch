@@ -1,0 +1,135 @@
+{
+  "id": "A26",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "have you ever wondered what you'll look on the inside",
+      "occurrence": 0,
+      "reason": "引发听众对身体内部的好奇。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "have you ever wondered what you'll look on the inside",
+      "occurrence": 0,
+      "reason": "you直接面向听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "now you might wonder how would you get that without destroying yourself",
+      "occurrence": 0,
+      "reason": "模拟听众疑问。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "now you might wonder how would you get that without destroying yourself",
+      "occurrence": 0,
+      "reason": "you模拟听众视角。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "using photogrametry for example",
+      "occurrence": 0,
+      "reason": "以摄影测量说明外部扫描办法。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "techniques which allow you to picture the inside",
+      "occurrence": 0,
+      "reason": "you把技术用途与听众相连。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "which is more notably CT and MRI scanning",
+      "occurrence": 0,
+      "reason": "列举内部扫描技术。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "as you can see it also has the brain",
+      "occurrence": 0,
+      "reason": "you面向观众看模型。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "as you can see it also has the brain",
+      "occurrence": 0,
+      "reason": "提示关注模型脑部。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you can also remove the tongue and also the brain",
+      "occurrence": 0,
+      "reason": "you用于模型可拆卸操作的泛指演示，可能让听众代入，也可能仅一般操作描述。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "附带评论",
+      "quote": "without going bald which might not be a great option for a lot of people",
+      "occurrence": 0,
+      "reason": "在扫描比较中加入秃头玩笑，主要经营关系。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "this model is created one:1 ratio as are all the other models here showcased so everything fits over my own body because it is the same scale as my body",
+      "occurrence": 0,
+      "reason": "将1:1解释为与本人身体同尺度。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we don't have to be limited about the medical use of it",
+      "occurrence": 0,
+      "reason": "we把技术扩展联系共同使用者。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "the atlas also known as C1 which is the bone that connects the skull to the spine",
+      "occurrence": 0,
+      "reason": "命名寰椎并解释位置。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "thank you for your attention",
+      "occurrence": 0,
+      "reason": "you/your面向听众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "修订观众指称：you用于模型可拆卸操作的泛指演示，可能让听众代入，也可能仅一般操作描述。"
+    ],
+    "review_note": "重读全文；尺度重述与atlas释义保留；移除仅描述可拆卸操作的you指称硬判，改为不确定。"
+  }
+}

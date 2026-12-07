@@ -1,0 +1,942 @@
+{
+  "video_id": "V42",
+  "audio_sha256": "bfdf528ccdaa2966895e7de2730204c3be1b707191c48a80b11466b7160398d2",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.46,
+      "end": 0.94,
+      "word": " Your",
+      "probability": 0.60243
+    },
+    {
+      "start": 0.94,
+      "end": 1.22,
+      "word": " walls",
+      "probability": 0.95869
+    },
+    {
+      "start": 1.22,
+      "end": 1.46,
+      "word": " are",
+      "probability": 0.90441
+    },
+    {
+      "start": 1.46,
+      "end": 1.72,
+      "word": " working",
+      "probability": 0.73242
+    },
+    {
+      "start": 1.72,
+      "end": 2.16,
+      "word": " against",
+      "probability": 0.89254
+    },
+    {
+      "start": 2.16,
+      "end": 2.4,
+      "word": " you,",
+      "probability": 0.88301
+    },
+    {
+      "start": 2.7,
+      "end": 2.72,
+      "word": " should",
+      "probability": 0.42343
+    },
+    {
+      "start": 2.72,
+      "end": 2.9,
+      "word": " make",
+      "probability": 0.39107
+    },
+    {
+      "start": 2.9,
+      "end": 3.1,
+      "word": " for",
+      "probability": 0.18706
+    },
+    {
+      "start": 3.1,
+      "end": 3.16,
+      "word": " a",
+      "probability": 0.79265
+    },
+    {
+      "start": 3.16,
+      "end": 3.44,
+      "word": " story,",
+      "probability": 0.73551
+    },
+    {
+      "start": 3.76,
+      "end": 3.8,
+      "word": " will",
+      "probability": 0.0509
+    },
+    {
+      "start": 3.8,
+      "end": 3.94,
+      "word": " be",
+      "probability": 0.95469
+    },
+    {
+      "start": 3.94,
+      "end": 4.1,
+      "word": " set",
+      "probability": 0.23868
+    },
+    {
+      "start": 4.1,
+      "end": 4.2,
+      "word": " to",
+      "probability": 0.96188
+    },
+    {
+      "start": 4.2,
+      "end": 4.44,
+      "word": " pause,",
+      "probability": 0.94871
+    },
+    {
+      "start": 4.66,
+      "end": 4.86,
+      "word": " photograph",
+      "probability": 0.98755
+    },
+    {
+      "start": 4.86,
+      "end": 5.4,
+      "word": " or",
+      "probability": 0.77513
+    },
+    {
+      "start": 5.4,
+      "end": 5.66,
+      "word": " return.",
+      "probability": 0.9897
+    },
+    {
+      "start": 6.44,
+      "end": 6.64,
+      "word": " 70",
+      "probability": 0.19242
+    },
+    {
+      "start": 6.64,
+      "end": 6.98,
+      "word": "%",
+      "probability": 0.85601
+    },
+    {
+      "start": 6.98,
+      "end": 7.18,
+      "word": " of",
+      "probability": 0.68732
+    },
+    {
+      "start": 7.18,
+      "end": 7.32,
+      "word": " first",
+      "probability": 0.355
+    },
+    {
+      "start": 7.32,
+      "end": 7.56,
+      "word": "-time",
+      "probability": 0.63908
+    },
+    {
+      "start": 7.56,
+      "end": 7.74,
+      "word": " guests",
+      "probability": 0.99778
+    },
+    {
+      "start": 7.74,
+      "end": 8.16,
+      "word": " never",
+      "probability": 0.93302
+    },
+    {
+      "start": 8.16,
+      "end": 8.34,
+      "word": " come",
+      "probability": 0.99273
+    },
+    {
+      "start": 8.34,
+      "end": 8.58,
+      "word": " back.",
+      "probability": 0.99891
+    },
+    {
+      "start": 8.94,
+      "end": 8.96,
+      "word": " The",
+      "probability": 0.84084
+    },
+    {
+      "start": 8.96,
+      "end": 9.12,
+      "word": " ones",
+      "probability": 0.1594
+    },
+    {
+      "start": 9.12,
+      "end": 9.36,
+      "word": " that",
+      "probability": 0.4467
+    },
+    {
+      "start": 9.36,
+      "end": 9.5,
+      "word": " you",
+      "probability": 0.85807
+    },
+    {
+      "start": 9.5,
+      "end": 10.0,
+      "word": " spend",
+      "probability": 0.76131
+    },
+    {
+      "start": 10.0,
+      "end": 10.54,
+      "word": " 67",
+      "probability": 0.96843
+    },
+    {
+      "start": 10.54,
+      "end": 11.2,
+      "word": "%",
+      "probability": 0.94202
+    },
+    {
+      "start": 11.2,
+      "end": 11.48,
+      "word": " for.",
+      "probability": 0.45216
+    },
+    {
+      "start": 11.96,
+      "end": 12.06,
+      "word": " The",
+      "probability": 0.97614
+    },
+    {
+      "start": 12.06,
+      "end": 12.3,
+      "word": " difference",
+      "probability": 0.99831
+    },
+    {
+      "start": 12.3,
+      "end": 12.62,
+      "word": " is",
+      "probability": 0.98985
+    },
+    {
+      "start": 12.62,
+      "end": 12.82,
+      "word": " how",
+      "probability": 0.92887
+    },
+    {
+      "start": 12.82,
+      "end": 12.96,
+      "word": " the",
+      "probability": 0.3264
+    },
+    {
+      "start": 12.96,
+      "end": 13.2,
+      "word": " space",
+      "probability": 0.95712
+    },
+    {
+      "start": 13.2,
+      "end": 13.6,
+      "word": " needs",
+      "probability": 0.80662
+    },
+    {
+      "start": 13.6,
+      "end": 13.88,
+      "word": " them",
+      "probability": 0.76828
+    },
+    {
+      "start": 13.88,
+      "end": 14.14,
+      "word": " feel.",
+      "probability": 0.81611
+    },
+    {
+      "start": 14.82,
+      "end": 15.14,
+      "word": " Nondos",
+      "probability": 0.43841
+    },
+    {
+      "start": 15.14,
+      "end": 15.32,
+      "word": " will",
+      "probability": 0.18854
+    },
+    {
+      "start": 15.32,
+      "end": 15.46,
+      "word": " the",
+      "probability": 0.31478
+    },
+    {
+      "start": 15.46,
+      "end": 15.68,
+      "word": " entire",
+      "probability": 0.99399
+    },
+    {
+      "start": 15.68,
+      "end": 16.16,
+      "word": " run",
+      "probability": 0.8081
+    },
+    {
+      "start": 16.16,
+      "end": 16.54,
+      "word": " identity",
+      "probability": 0.92521
+    },
+    {
+      "start": 16.54,
+      "end": 17.1,
+      "word": " through",
+      "probability": 0.93375
+    },
+    {
+      "start": 17.1,
+      "end": 17.48,
+      "word": " original",
+      "probability": 0.96912
+    },
+    {
+      "start": 17.48,
+      "end": 17.88,
+      "word": " art",
+      "probability": 0.98731
+    },
+    {
+      "start": 17.88,
+      "end": 18.12,
+      "word": " from",
+      "probability": 0.95448
+    },
+    {
+      "start": 18.12,
+      "end": 18.44,
+      "word": " emerging",
+      "probability": 0.9964
+    },
+    {
+      "start": 18.44,
+      "end": 18.94,
+      "word": " artists.",
+      "probability": 0.98169
+    },
+    {
+      "start": 19.6,
+      "end": 20.0,
+      "word": " Aurangaletta",
+      "probability": 0.19625
+    },
+    {
+      "start": 20.0,
+      "end": 20.3,
+      "word": " makes",
+      "probability": 0.9872
+    },
+    {
+      "start": 20.3,
+      "end": 20.56,
+      "word": " that",
+      "probability": 0.97465
+    },
+    {
+      "start": 20.56,
+      "end": 20.84,
+      "word": " model",
+      "probability": 0.98436
+    },
+    {
+      "start": 20.84,
+      "end": 21.34,
+      "word": " accessible",
+      "probability": 0.93481
+    },
+    {
+      "start": 21.34,
+      "end": 21.66,
+      "word": " to",
+      "probability": 0.99677
+    },
+    {
+      "start": 21.66,
+      "end": 21.96,
+      "word": " every",
+      "probability": 0.89868
+    },
+    {
+      "start": 21.96,
+      "end": 22.52,
+      "word": " independent",
+      "probability": 0.98206
+    },
+    {
+      "start": 22.52,
+      "end": 22.84,
+      "word": " cafe,",
+      "probability": 0.60696
+    },
+    {
+      "start": 23.24,
+      "end": 23.48,
+      "word": " restaurant",
+      "probability": 0.99031
+    },
+    {
+      "start": 23.48,
+      "end": 23.94,
+      "word": " and",
+      "probability": 0.91617
+    },
+    {
+      "start": 23.94,
+      "end": 24.16,
+      "word": " bar.",
+      "probability": 0.94948
+    },
+    {
+      "start": 24.56,
+      "end": 24.78,
+      "word": " For",
+      "probability": 0.71539
+    },
+    {
+      "start": 24.78,
+      "end": 25.22,
+      "word": " £150",
+      "probability": 0.78882
+    },
+    {
+      "start": 25.22,
+      "end": 25.6,
+      "word": " a",
+      "probability": 0.97119
+    },
+    {
+      "start": 25.6,
+      "end": 25.82,
+      "word": " month,",
+      "probability": 0.99704
+    },
+    {
+      "start": 26.08,
+      "end": 26.28,
+      "word": " Auja",
+      "probability": 0.12999
+    },
+    {
+      "start": 26.28,
+      "end": 26.54,
+      "word": " Paint",
+      "probability": 0.02185
+    },
+    {
+      "start": 26.54,
+      "end": 26.78,
+      "word": " takes",
+      "probability": 0.89318
+    },
+    {
+      "start": 26.78,
+      "end": 27.0,
+      "word": " by",
+      "probability": 0.93696
+    },
+    {
+      "start": 27.0,
+      "end": 27.38,
+      "word": " graduating",
+      "probability": 0.9916
+    },
+    {
+      "start": 27.38,
+      "end": 27.76,
+      "word": " London",
+      "probability": 0.78121
+    },
+    {
+      "start": 27.76,
+      "end": 28.18,
+      "word": " artists,",
+      "probability": 0.41497
+    },
+    {
+      "start": 28.18,
+      "end": 28.32,
+      "word": " is",
+      "probability": 0.18207
+    },
+    {
+      "start": 28.32,
+      "end": 28.9,
+      "word": " refresh",
+      "probability": 0.11688
+    },
+    {
+      "start": 28.9,
+      "end": 29.42,
+      "word": " quarterly,",
+      "probability": 0.97397
+    },
+    {
+      "start": 29.74,
+      "end": 30.0,
+      "word": " mash",
+      "probability": 0.96288
+    },
+    {
+      "start": 30.0,
+      "end": 30.34,
+      "word": " your",
+      "probability": 0.96808
+    },
+    {
+      "start": 30.34,
+      "end": 30.68,
+      "word": " space",
+      "probability": 0.83844
+    },
+    {
+      "start": 30.68,
+      "end": 31.0,
+      "word": " by",
+      "probability": 0.98196
+    },
+    {
+      "start": 31.0,
+      "end": 31.36,
+      "word": " feeling",
+      "probability": 0.8567
+    },
+    {
+      "start": 31.36,
+      "end": 32.0,
+      "word": " scum,",
+      "probability": 0.5569
+    },
+    {
+      "start": 32.2,
+      "end": 32.34,
+      "word": " moon",
+      "probability": 0.53267
+    },
+    {
+      "start": 32.34,
+      "end": 32.74,
+      "word": " nostalgia,",
+      "probability": 0.08404
+    },
+    {
+      "start": 33.52,
+      "end": 33.62,
+      "word": " besides",
+      "probability": 0.95781
+    },
+    {
+      "start": 33.62,
+      "end": 33.9,
+      "word": " every",
+      "probability": 0.98669
+    },
+    {
+      "start": 33.9,
+      "end": 34.2,
+      "word": " piece",
+      "probability": 0.99895
+    },
+    {
+      "start": 34.2,
+      "end": 34.46,
+      "word": " of",
+      "probability": 0.88701
+    },
+    {
+      "start": 34.46,
+      "end": 34.68,
+      "word": " QR",
+      "probability": 0.78109
+    },
+    {
+      "start": 34.68,
+      "end": 35.18,
+      "word": " code.",
+      "probability": 0.99039
+    },
+    {
+      "start": 35.5,
+      "end": 35.74,
+      "word": " Scan",
+      "probability": 0.95581
+    },
+    {
+      "start": 35.74,
+      "end": 35.92,
+      "word": " it,",
+      "probability": 0.9688
+    },
+    {
+      "start": 36.12,
+      "end": 36.3,
+      "word": " need",
+      "probability": 0.66315
+    },
+    {
+      "start": 36.3,
+      "end": 36.48,
+      "word": " the",
+      "probability": 0.8268
+    },
+    {
+      "start": 36.48,
+      "end": 36.7,
+      "word": " artist",
+      "probability": 0.64503
+    },
+    {
+      "start": 36.7,
+      "end": 37.16,
+      "word": " by",
+      "probability": 0.35561
+    },
+    {
+      "start": 37.16,
+      "end": 37.54,
+      "word": " directly.",
+      "probability": 0.97428
+    },
+    {
+      "start": 38.3,
+      "end": 38.34,
+      "word": " Your",
+      "probability": 0.97029
+    },
+    {
+      "start": 38.34,
+      "end": 38.56,
+      "word": " walls",
+      "probability": 0.99528
+    },
+    {
+      "start": 38.56,
+      "end": 38.84,
+      "word": " become",
+      "probability": 0.9526
+    },
+    {
+      "start": 38.84,
+      "end": 39.04,
+      "word": " the",
+      "probability": 0.98807
+    },
+    {
+      "start": 39.04,
+      "end": 39.44,
+      "word": " most",
+      "probability": 0.99593
+    },
+    {
+      "start": 39.44,
+      "end": 39.58,
+      "word": " of",
+      "probability": 0.08995
+    },
+    {
+      "start": 39.58,
+      "end": 39.72,
+      "word": " the",
+      "probability": 0.71931
+    },
+    {
+      "start": 39.72,
+      "end": 39.94,
+      "word": " writing",
+      "probability": 0.11023
+    },
+    {
+      "start": 39.94,
+      "end": 40.22,
+      "word": " in",
+      "probability": 0.98127
+    },
+    {
+      "start": 40.22,
+      "end": 40.32,
+      "word": " the",
+      "probability": 0.93881
+    },
+    {
+      "start": 40.32,
+      "end": 40.54,
+      "word": " room.",
+      "probability": 0.99693
+    },
+    {
+      "start": 41.28,
+      "end": 41.32,
+      "word": " We,",
+      "probability": 0.96208
+    },
+    {
+      "start": 41.54,
+      "end": 41.66,
+      "word": " hand",
+      "probability": 0.42228
+    },
+    {
+      "start": 41.66,
+      "end": 41.8,
+      "word": " in",
+      "probability": 0.70579
+    },
+    {
+      "start": 41.8,
+      "end": 42.2,
+      "word": " everything,",
+      "probability": 0.93214
+    },
+    {
+      "start": 42.56,
+      "end": 42.68,
+      "word": " would",
+      "probability": 0.77495
+    },
+    {
+      "start": 42.68,
+      "end": 42.98,
+      "word": " zero",
+      "probability": 0.83811
+    },
+    {
+      "start": 42.98,
+      "end": 43.28,
+      "word": " effort",
+      "probability": 0.94794
+    },
+    {
+      "start": 43.28,
+      "end": 43.64,
+      "word": " from",
+      "probability": 0.99018
+    },
+    {
+      "start": 43.64,
+      "end": 43.78,
+      "word": " your",
+      "probability": 0.99238
+    },
+    {
+      "start": 43.78,
+      "end": 44.1,
+      "word": " side.",
+      "probability": 0.96262
+    },
+    {
+      "start": 44.66,
+      "end": 44.82,
+      "word": " I'm",
+      "probability": 0.81969
+    },
+    {
+      "start": 44.82,
+      "end": 45.14,
+      "word": " seeking",
+      "probability": 0.99478
+    },
+    {
+      "start": 45.14,
+      "end": 45.4,
+      "word": " seed",
+      "probability": 0.2013
+    },
+    {
+      "start": 45.4,
+      "end": 45.66,
+      "word": " funding",
+      "probability": 0.90431
+    },
+    {
+      "start": 45.66,
+      "end": 46.0,
+      "word": " to",
+      "probability": 0.98135
+    },
+    {
+      "start": 46.0,
+      "end": 46.14,
+      "word": " put",
+      "probability": 0.99443
+    },
+    {
+      "start": 46.14,
+      "end": 46.24,
+      "word": " the",
+      "probability": 0.99412
+    },
+    {
+      "start": 46.24,
+      "end": 46.48,
+      "word": " first",
+      "probability": 0.99082
+    },
+    {
+      "start": 46.48,
+      "end": 46.76,
+      "word": " paintings",
+      "probability": 0.97466
+    },
+    {
+      "start": 46.76,
+      "end": 47.18,
+      "word": " on",
+      "probability": 0.97899
+    },
+    {
+      "start": 47.18,
+      "end": 47.28,
+      "word": " the",
+      "probability": 0.99013
+    },
+    {
+      "start": 47.28,
+      "end": 47.48,
+      "word": " first",
+      "probability": 0.98391
+    },
+    {
+      "start": 47.48,
+      "end": 47.8,
+      "word": " walls",
+      "probability": 0.93157
+    },
+    {
+      "start": 47.8,
+      "end": 48.02,
+      "word": " in",
+      "probability": 0.97655
+    },
+    {
+      "start": 48.02,
+      "end": 48.4,
+      "word": " Barnet.",
+      "probability": 0.83428
+    },
+    {
+      "start": 48.76,
+      "end": 48.98,
+      "word": " This",
+      "probability": 0.83247
+    },
+    {
+      "start": 48.98,
+      "end": 49.24,
+      "word": " is",
+      "probability": 0.98956
+    },
+    {
+      "start": 49.24,
+      "end": 49.42,
+      "word": " our",
+      "probability": 0.92259
+    },
+    {
+      "start": 49.42,
+      "end": 49.68,
+      "word": " collective",
+      "probability": 0.87768
+    },
+    {
+      "start": 49.68,
+      "end": 50.32,
+      "word": " art.",
+      "probability": 0.97932
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.46,
+      "end": 3.44,
+      "text": " Your walls are working against you, should make for a story,"
+    },
+    {
+      "start": 3.76,
+      "end": 5.66,
+      "text": " will be set to pause, photograph or return."
+    },
+    {
+      "start": 6.44,
+      "end": 8.58,
+      "text": " 70% of first-time guests never come back."
+    },
+    {
+      "start": 8.94,
+      "end": 11.48,
+      "text": " The ones that you spend 67% for."
+    },
+    {
+      "start": 11.96,
+      "end": 14.14,
+      "text": " The difference is how the space needs them feel."
+    },
+    {
+      "start": 14.82,
+      "end": 18.94,
+      "text": " Nondos will the entire run identity through original art from emerging artists."
+    },
+    {
+      "start": 19.6,
+      "end": 24.16,
+      "text": " Aurangaletta makes that model accessible to every independent cafe, restaurant and bar."
+    },
+    {
+      "start": 24.56,
+      "end": 28.18,
+      "text": " For £150 a month, Auja Paint takes by graduating London artists,"
+    },
+    {
+      "start": 28.18,
+      "end": 34.46,
+      "text": " is refresh quarterly, mash your space by feeling scum, moon nostalgia, besides every piece of"
+    },
+    {
+      "start": 34.46,
+      "end": 40.22,
+      "text": " QR code. Scan it, need the artist by directly. Your walls become the most of the writing in"
+    },
+    {
+      "start": 40.22,
+      "end": 45.66,
+      "text": " the room. We, hand in everything, would zero effort from your side. I'm seeking seed funding"
+    },
+    {
+      "start": 45.66,
+      "end": 50.32,
+      "text": " to put the first paintings on the first walls in Barnet. This is our collective art."
+    }
+  ],
+  "created_at": "2026-12-07T13:30:44.215440+08:00"
+}

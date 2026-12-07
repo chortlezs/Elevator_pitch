@@ -1,0 +1,35 @@
+{
+  "id": "A12",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "ceux en plein milieu de carrière, donc âgés entre 46 et 55 ans",
+      "occurrence": 0,
+      "reason": "把职业中期具体表述为46–55岁。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "que vivent les personnes dont la demande est refusée ?",
+      "occurrence": 0,
+      "reason": "研究问题以直接问句呈现，可邀请听众思考，也可能仅报告下一阶段课题。",
+      "uncertain": true
+    }
+  ],
+  "notes": "法语逐字稿；on泛指公共讨论而非明确听众，未自动纳入观众指称。 法语稿；没有把未核听众类型标为已知。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "修订提问：研究问题以直接问句呈现，可邀请听众思考，也可能仅报告下一阶段课题。"
+    ],
+    "review_note": "重读法语全文；保留职业中期的年龄释义；研究问题以问句邀请思考，但其参与功能仍有边界。"
+  },
+  "cross_review": {
+    "note": "重读法语全文；保留职业中期的年龄释义；研究问题以问句邀请思考，但其参与功能仍有边界。 交叉查看A本稿全部意见后，本稿未发现需要采纳的额外标签或范围修改。 当前保留提问、重述；1处仍待确认。",
+    "changes": []
+  }
+}

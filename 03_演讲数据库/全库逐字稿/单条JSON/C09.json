@@ -1,0 +1,73 @@
+{
+  "status": "本地自动转写，待人工逐字校听",
+  "source": "公开可访问音轨 / faster-whisper turbo 本地转写 · https://www.youtube.com/watch?v=jt-FaHMV3JM",
+  "language": "zh",
+  "segments": [
+    {
+      "start": 1.04,
+      "end": 4.26,
+      "text": "嗨,我是孙腿彦平来自印度尼西亚"
+    },
+    {
+      "start": 4.26,
+      "end": 8.58,
+      "text": "就对于国立台中科技大学应用中文系"
+    },
+    {
+      "start": 8.58,
+      "end": 13.54,
+      "text": "我是个泰狼、活泼、细心的人"
+    },
+    {
+      "start": 13.54,
+      "end": 29.14,
+      "text": "我善于汇整字序、word、powerpoint、影片剪辑、走工DIY"
+    },
+    {
+      "start": 29.14,
+      "end": 34.75,
+      "text": "另外我也参加很多志工活动"
+    },
+    {
+      "start": 34.75,
+      "end": 41.39,
+      "text": "如金山、金滩、金河、关怀教养院以及独进班"
+    },
+    {
+      "start": 41.39,
+      "end": 46.33,
+      "text": "参加志工能让我体会到付出是一种幸福"
+    },
+    {
+      "start": 46.33,
+      "end": 52.2,
+      "text": "接下来是我的讲狀及证书"
+    },
+    {
+      "start": 52.2,
+      "end": 66.38,
+      "text": "是我的自我介绍"
+    },
+    {
+      "start": 66.38,
+      "end": 66.98,
+      "text": "谢谢"
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=jt-FaHMV3JM",
+  "caption_type": "本地ASR",
+  "review_status": "未逐字校听；不得当作已校对字幕",
+  "timing": "模型句段时间（非词级；未经强制对齐）",
+  "retrieved_at": "2026-12-07T11:56:50.697768+08:00",
+  "video_metadata": {
+    "title": "影音履歷競賽「履途」- 司徒彥廷",
+    "author": "Valencia Augusta",
+    "duration": 69,
+    "id": "jt-FaHMV3JM"
+  },
+  "transcription_scope": {
+    "start": 0,
+    "end": 69.474125,
+    "description": "完整公开视频音轨"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "A56",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we use magnets for nearly all stable computer storage",
+      "occurrence": 0,
+      "reason": "we将技术使用共享给听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "materials have all sorts of values that determine how they behave physically for example density if the density of a material is greater than that of water it will sink",
+      "occurrence": 0,
+      "reason": "密度沉浮作为材料物理属性实例。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "in the same way materials have values that determine how they behave magnetically",
+      "occurrence": 0,
+      "reason": "从熟悉密度属性类推磁学属性。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "as you might guess",
+      "occurrence": 0,
+      "reason": "you邀请听众共同推断。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "诉诸共享知识",
+      "quote": "as you might guess scientists really want to know those magnetic values for all kinds of materials",
+      "occurrence": 0,
+      "reason": "将科学家想知道参数呈现为听众可预见。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "we can track how the material behaves and get a fingerprint of the material",
+      "occurrence": 0,
+      "reason": "用指纹解释材料可辨识响应图像。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "thank you",
+      "occurrence": 0,
+      "reason": "向听众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": "实验操作we多为研究共同体，未全部算听众指称。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "重读全文；密度类比、材料指纹类比用于解释，as you might guess诉诸推理熟悉性成立；不将研究we泛标。"
+  },
+  "cross_review": {
+    "note": "重读全文；密度类比、材料指纹类比用于解释，as you might guess诉诸推理熟悉性成立；不将研究we泛标。 交叉查看A本稿全部意见后，按原文调整了3项范围/功能/不确定说明。 当前保留举例、类比、观众指称、诉诸共享知识；1处仍待确认。",
+    "changes": [
+      "交叉核对后保留双方任一未消除的不确定：类比",
+      "同标签完整分句范围统一：诉诸共享知识",
+      "同标签完整分句范围统一：类比"
+    ]
+  }
+}

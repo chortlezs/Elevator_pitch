@@ -1,0 +1,12 @@
+{
+  "id": "A05",
+  "expert": "B",
+  "status": "done",
+  "annotations": [],
+  "notes": "全文为研究背景、方法、结果陈述；we均指研究团队，未见有充分依据的九类策略。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "重读全文；团队we为研究操作，第三方园主发问不是当前听众提问；没有充分九类命中。"
+  }
+}

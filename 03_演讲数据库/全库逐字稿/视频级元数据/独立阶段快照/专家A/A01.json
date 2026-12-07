@@ -1,0 +1,59 @@
+{
+  "id": "A01",
+  "expert": "A",
+  "status": "done",
+  "fields": {
+    "purpose": {
+      "value": "向听众说明废塑料转石墨的研究及价值",
+      "status": "supported",
+      "evidence": "逐字稿：“I upcycle waste plastics into graphite”",
+      "source": "共同逐字稿 A01；https://www.youtube.com/watch?v=eahdd3H3Y2A",
+      "alternatives": []
+    },
+    "audience_type": {
+      "value": "有一定专业知识的非专家",
+      "status": "inferred",
+      "evidence": "缓存描述为跨学科Materials Research Institute电梯演讲活动，推测听众具一定科研背景但非本细分领域；未核听众名单。",
+      "source": "既有来源记录：https://www.mri.psu.edu/news/videos/series/2026-ppg-millennium-cafe-elevator-pitch-winners-playlist；原视频：https://www.youtube.com/watch?v=eahdd3H3Y2A",
+      "alternatives": []
+    },
+    "audience_size": {
+      "value": null,
+      "status": "uncertain",
+      "evidence": "未取得原交流人数、场地或听众画面证据；公开上传不代表原听众规模。",
+      "source": "既有来源记录：https://www.mri.psu.edu/news/videos/series/2026-ppg-millennium-cafe-elevator-pitch-winners-playlist；原视频：https://www.youtube.com/watch?v=eahdd3H3Y2A",
+      "alternatives": [
+        "单人",
+        "小规模",
+        "大规模"
+      ]
+    },
+    "context": {
+      "value": "竞赛",
+      "status": "supported",
+      "evidence": "现有材料形式/赛事名单：“比赛／两分钟科研推介”；学校逐条列名并嵌入播放器，已定位单条视频 ID。画面与播放待查。",
+      "source": "既有来源记录：https://www.mri.psu.edu/news/videos/series/2026-ppg-millennium-cafe-elevator-pitch-winners-playlist；原视频：https://www.youtube.com/watch?v=eahdd3H3Y2A",
+      "alternatives": []
+    },
+    "duration": {
+      "value": 127.781,
+      "status": "supported",
+      "evidence": "复用既有视频时长：127.781秒 · 既有浏览器媒体播放检查；可能包含片头片尾，净演讲起止未人工划定。",
+      "source": "数据库整片时长秒及其时长依据；https://www.youtube.com/watch?v=eahdd3H3Y2A",
+      "alternatives": [],
+      "scope": "video_runtime"
+    },
+    "format": {
+      "value": null,
+      "status": "uncertain",
+      "evidence": "缓存描述确认两分钟赛事演讲并列出videography，但没有明确原始线下或远程/预录形式；剪辑后发布及个别字幕提示不足以确认。",
+      "source": "既有来源记录：https://www.mri.psu.edu/news/videos/series/2026-ppg-millennium-cafe-elevator-pitch-winners-playlist；原视频：https://www.youtube.com/watch?v=eahdd3H3Y2A",
+      "alternatives": [
+        "线下",
+        "线上实时",
+        "预录视频"
+      ]
+    }
+  },
+  "notes": "依据现有逐字稿与来源记录判读，本轮未播放视频或重新访问来源；未知项保留。"
+}

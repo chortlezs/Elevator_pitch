@@ -1,0 +1,62 @@
+{
+  "id": "A53",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "every drop of fuel we burn releases carbon.",
+      "occurrence": 0,
+      "reason": "we把燃料排放联系听众社会。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "But what if some of that carbon is actually renewable [music] and we just can't measure it?",
+      "occurrence": 0,
+      "reason": "以假设问句引入测量难题。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we can transform one of the world's largest industries into part of the climate solution.",
+      "occurrence": 0,
+      "reason": "结尾we可指研究/产业共同体，是否包含当前听众不清。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we just can't measure it?",
+      "occurrence": 0,
+      "reason": "交叉复核采纳：we可能是共同测量困境，也可能仅技术研究者，指向不确定。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "an explainable AI soft sensor that predicts [music] renewable carbon directly from refinery data.",
+      "occurrence": 0,
+      "reason": "交叉复核采纳：说明软传感器的所指与输入输出，亦接近方案功能描述，保留边界。",
+      "uncertain": true
+    }
+  ],
+  "notes": "科研方法we为团队，不标。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "保留候选并标不确定：结尾we可指研究/产业共同体，是否包含当前听众不清。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "A53：复读本篇与B独立结果后，参考B并复核全文后补观众指称候选：we just can't measure it?（不确定）；参考B并复核全文后补定义候选：an explainable AI soft sensor that predicts [music] renewabl（不确定）。仍有3处依角色、字幕或分类边界待确认。",
+    "changes": [
+      "参考B并复核全文后补观众指称候选：we just can't measure it?（不确定）",
+      "参考B并复核全文后补定义候选：an explainable AI soft sensor that predicts [music] renewabl（不确定）"
+    ]
+  }
+}

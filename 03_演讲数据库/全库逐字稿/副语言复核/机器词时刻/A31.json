@@ -1,0 +1,2532 @@
+{
+  "video_id": "A31",
+  "audio_sha256": "0c4f13d1944894c568e77277ce0bead8f6bc53cc0bdd8c15a73fc174ea86b13d",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.3,
+      "word": " Hi,",
+      "probability": 0.82786
+    },
+    {
+      "start": 0.52,
+      "end": 0.58,
+      "word": " my",
+      "probability": 0.97458
+    },
+    {
+      "start": 0.58,
+      "end": 0.72,
+      "word": " name",
+      "probability": 0.99635
+    },
+    {
+      "start": 0.72,
+      "end": 0.84,
+      "word": " is",
+      "probability": 0.89622
+    },
+    {
+      "start": 0.84,
+      "end": 1.18,
+      "word": " Join,",
+      "probability": 0.24725
+    },
+    {
+      "start": 1.42,
+      "end": 1.54,
+      "word": " and",
+      "probability": 0.98281
+    },
+    {
+      "start": 1.54,
+      "end": 1.76,
+      "word": " my",
+      "probability": 0.99225
+    },
+    {
+      "start": 1.76,
+      "end": 2.08,
+      "word": " research",
+      "probability": 0.95516
+    },
+    {
+      "start": 2.08,
+      "end": 2.48,
+      "word": " stream",
+      "probability": 0.99313
+    },
+    {
+      "start": 2.48,
+      "end": 2.62,
+      "word": " is",
+      "probability": 0.99692
+    },
+    {
+      "start": 2.62,
+      "end": 2.86,
+      "word": " focused",
+      "probability": 0.98057
+    },
+    {
+      "start": 2.86,
+      "end": 3.12,
+      "word": " on",
+      "probability": 0.99649
+    },
+    {
+      "start": 3.12,
+      "end": 3.36,
+      "word": " human",
+      "probability": 0.93485
+    },
+    {
+      "start": 3.36,
+      "end": 3.58,
+      "word": " AI",
+      "probability": 0.74678
+    },
+    {
+      "start": 3.58,
+      "end": 4.24,
+      "word": " interactions",
+      "probability": 0.98631
+    },
+    {
+      "start": 4.24,
+      "end": 4.52,
+      "word": " in",
+      "probability": 0.94558
+    },
+    {
+      "start": 4.52,
+      "end": 4.78,
+      "word": " VR.",
+      "probability": 0.99851
+    },
+    {
+      "start": 5.32,
+      "end": 5.46,
+      "word": " AI",
+      "probability": 0.91128
+    },
+    {
+      "start": 5.46,
+      "end": 5.74,
+      "word": " is",
+      "probability": 0.97732
+    },
+    {
+      "start": 5.74,
+      "end": 5.98,
+      "word": " becoming",
+      "probability": 0.996
+    },
+    {
+      "start": 5.98,
+      "end": 6.22,
+      "word": " more",
+      "probability": 0.99707
+    },
+    {
+      "start": 6.22,
+      "end": 6.48,
+      "word": " common",
+      "probability": 0.99687
+    },
+    {
+      "start": 6.48,
+      "end": 6.76,
+      "word": " in",
+      "probability": 0.99402
+    },
+    {
+      "start": 6.76,
+      "end": 6.92,
+      "word": " daily",
+      "probability": 0.99918
+    },
+    {
+      "start": 6.92,
+      "end": 7.24,
+      "word": " life,",
+      "probability": 0.99406
+    },
+    {
+      "start": 7.5,
+      "end": 7.58,
+      "word": " from",
+      "probability": 0.99293
+    },
+    {
+      "start": 7.58,
+      "end": 7.76,
+      "word": " chat",
+      "probability": 0.90097
+    },
+    {
+      "start": 7.76,
+      "end": 8.0,
+      "word": " boxes",
+      "probability": 0.60183
+    },
+    {
+      "start": 8.0,
+      "end": 8.24,
+      "word": " to",
+      "probability": 0.9732
+    },
+    {
+      "start": 8.24,
+      "end": 8.44,
+      "word": " virtual",
+      "probability": 0.98993
+    },
+    {
+      "start": 8.44,
+      "end": 8.8,
+      "word": " assistants,",
+      "probability": 0.59217
+    },
+    {
+      "start": 9.14,
+      "end": 9.18,
+      "word": " and",
+      "probability": 0.99042
+    },
+    {
+      "start": 9.18,
+      "end": 9.34,
+      "word": " now",
+      "probability": 0.98247
+    },
+    {
+      "start": 9.34,
+      "end": 9.58,
+      "word": " even",
+      "probability": 0.84682
+    },
+    {
+      "start": 9.58,
+      "end": 9.74,
+      "word": " in",
+      "probability": 0.99153
+    },
+    {
+      "start": 9.74,
+      "end": 10.06,
+      "word": " VR",
+      "probability": 0.98412
+    },
+    {
+      "start": 10.06,
+      "end": 10.52,
+      "word": " environments.",
+      "probability": 0.98113
+    },
+    {
+      "start": 11.08,
+      "end": 11.3,
+      "word": " Past",
+      "probability": 0.90938
+    },
+    {
+      "start": 11.3,
+      "end": 11.54,
+      "word": " research",
+      "probability": 0.99105
+    },
+    {
+      "start": 11.54,
+      "end": 12.06,
+      "word": " shows",
+      "probability": 0.99562
+    },
+    {
+      "start": 12.06,
+      "end": 12.36,
+      "word": " that",
+      "probability": 0.9908
+    },
+    {
+      "start": 12.36,
+      "end": 12.66,
+      "word": " humans",
+      "probability": 0.97406
+    },
+    {
+      "start": 12.66,
+      "end": 13.02,
+      "word": " tend",
+      "probability": 0.99668
+    },
+    {
+      "start": 13.02,
+      "end": 13.18,
+      "word": " to",
+      "probability": 0.99948
+    },
+    {
+      "start": 13.18,
+      "end": 13.44,
+      "word": " communicate",
+      "probability": 0.99793
+    },
+    {
+      "start": 13.44,
+      "end": 13.8,
+      "word": " better",
+      "probability": 0.99756
+    },
+    {
+      "start": 13.8,
+      "end": 14.0,
+      "word": " with",
+      "probability": 0.99832
+    },
+    {
+      "start": 14.0,
+      "end": 14.16,
+      "word": " other",
+      "probability": 0.99647
+    },
+    {
+      "start": 14.16,
+      "end": 14.44,
+      "word": " humans",
+      "probability": 0.99698
+    },
+    {
+      "start": 14.44,
+      "end": 14.8,
+      "word": " than",
+      "probability": 0.92843
+    },
+    {
+      "start": 14.8,
+      "end": 14.98,
+      "word": " with",
+      "probability": 0.99139
+    },
+    {
+      "start": 14.98,
+      "end": 15.16,
+      "word": " AI,",
+      "probability": 0.99593
+    },
+    {
+      "start": 15.62,
+      "end": 16.14,
+      "word": " because",
+      "probability": 0.99658
+    },
+    {
+      "start": 16.14,
+      "end": 16.46,
+      "word": " they",
+      "probability": 0.99637
+    },
+    {
+      "start": 16.46,
+      "end": 16.76,
+      "word": " display",
+      "probability": 0.94659
+    },
+    {
+      "start": 16.76,
+      "end": 17.08,
+      "word": " a",
+      "probability": 0.99846
+    },
+    {
+      "start": 17.08,
+      "end": 17.34,
+      "word": " higher",
+      "probability": 0.95408
+    },
+    {
+      "start": 17.34,
+      "end": 17.7,
+      "word": " social",
+      "probability": 0.99533
+    },
+    {
+      "start": 17.7,
+      "end": 18.12,
+      "word": " presence,",
+      "probability": 0.99895
+    },
+    {
+      "start": 18.44,
+      "end": 18.76,
+      "word": " the",
+      "probability": 0.99126
+    },
+    {
+      "start": 18.76,
+      "end": 18.94,
+      "word": " feeling",
+      "probability": 0.99387
+    },
+    {
+      "start": 18.94,
+      "end": 19.14,
+      "word": " of",
+      "probability": 0.99924
+    },
+    {
+      "start": 19.14,
+      "end": 19.28,
+      "word": " being",
+      "probability": 0.99756
+    },
+    {
+      "start": 19.28,
+      "end": 19.6,
+      "word": " together,",
+      "probability": 0.99929
+    },
+    {
+      "start": 20.0,
+      "end": 20.3,
+      "word": " and",
+      "probability": 0.99406
+    },
+    {
+      "start": 20.3,
+      "end": 20.42,
+      "word": " this",
+      "probability": 0.99601
+    },
+    {
+      "start": 20.42,
+      "end": 20.62,
+      "word": " high",
+      "probability": 0.99469
+    },
+    {
+      "start": 20.62,
+      "end": 20.96,
+      "word": " level",
+      "probability": 0.72528
+    },
+    {
+      "start": 20.96,
+      "end": 21.04,
+      "word": " of",
+      "probability": 0.83464
+    },
+    {
+      "start": 21.04,
+      "end": 21.26,
+      "word": " social",
+      "probability": 0.99628
+    },
+    {
+      "start": 21.26,
+      "end": 21.64,
+      "word": " presence",
+      "probability": 0.99931
+    },
+    {
+      "start": 21.64,
+      "end": 21.88,
+      "word": " is",
+      "probability": 0.76886
+    },
+    {
+      "start": 21.88,
+      "end": 22.18,
+      "word": " widely",
+      "probability": 0.99913
+    },
+    {
+      "start": 22.18,
+      "end": 22.64,
+      "word": " recognized",
+      "probability": 0.93091
+    },
+    {
+      "start": 22.64,
+      "end": 23.04,
+      "word": " as",
+      "probability": 0.98611
+    },
+    {
+      "start": 23.04,
+      "end": 23.2,
+      "word": " key",
+      "probability": 0.9989
+    },
+    {
+      "start": 23.2,
+      "end": 23.64,
+      "word": " factor",
+      "probability": 0.99919
+    },
+    {
+      "start": 23.64,
+      "end": 24.14,
+      "word": " in",
+      "probability": 0.98827
+    },
+    {
+      "start": 24.14,
+      "end": 24.44,
+      "word": " enhancing",
+      "probability": 0.99831
+    },
+    {
+      "start": 24.44,
+      "end": 24.94,
+      "word": " communications",
+      "probability": 0.53541
+    },
+    {
+      "start": 24.94,
+      "end": 25.4,
+      "word": " outcome.",
+      "probability": 0.87126
+    },
+    {
+      "start": 26.2,
+      "end": 26.5,
+      "word": " However,",
+      "probability": 0.99667
+    },
+    {
+      "start": 26.68,
+      "end": 26.9,
+      "word": " most",
+      "probability": 0.99633
+    },
+    {
+      "start": 26.9,
+      "end": 27.0,
+      "word": " of",
+      "probability": 0.99916
+    },
+    {
+      "start": 27.0,
+      "end": 27.12,
+      "word": " this",
+      "probability": 0.98263
+    },
+    {
+      "start": 27.12,
+      "end": 27.44,
+      "word": " research",
+      "probability": 0.99896
+    },
+    {
+      "start": 27.44,
+      "end": 27.64,
+      "word": " was",
+      "probability": 0.99879
+    },
+    {
+      "start": 27.64,
+      "end": 27.92,
+      "word": " conducted",
+      "probability": 0.99909
+    },
+    {
+      "start": 27.92,
+      "end": 28.22,
+      "word": " in",
+      "probability": 0.98877
+    },
+    {
+      "start": 28.22,
+      "end": 28.34,
+      "word": " a",
+      "probability": 0.99551
+    },
+    {
+      "start": 28.34,
+      "end": 28.54,
+      "word": " 2D",
+      "probability": 0.9298
+    },
+    {
+      "start": 28.54,
+      "end": 28.76,
+      "word": " setting,",
+      "probability": 0.98768
+    },
+    {
+      "start": 28.76,
+      "end": 29.38,
+      "word": " And",
+      "probability": 0.25765
+    },
+    {
+      "start": 29.38,
+      "end": 29.6,
+      "word": " my",
+      "probability": 0.79997
+    },
+    {
+      "start": 29.6,
+      "end": 29.78,
+      "word": " P",
+      "probability": 0.56418
+    },
+    {
+      "start": 29.78,
+      "end": 29.88,
+      "word": ".I.",
+      "probability": 0.62168
+    },
+    {
+      "start": 30.0,
+      "end": 30.02,
+      "word": " and",
+      "probability": 0.85903
+    },
+    {
+      "start": 30.02,
+      "end": 30.08,
+      "word": " our",
+      "probability": 0.94885
+    },
+    {
+      "start": 30.08,
+      "end": 30.28,
+      "word": " team",
+      "probability": 0.99034
+    },
+    {
+      "start": 30.28,
+      "end": 30.54,
+      "word": " wondered,",
+      "probability": 0.96624
+    },
+    {
+      "start": 31.06,
+      "end": 31.22,
+      "word": " could",
+      "probability": 0.23802
+    },
+    {
+      "start": 31.22,
+      "end": 31.34,
+      "word": " AI",
+      "probability": 0.82848
+    },
+    {
+      "start": 31.34,
+      "end": 31.7,
+      "word": " feel",
+      "probability": 0.98659
+    },
+    {
+      "start": 31.7,
+      "end": 31.9,
+      "word": " more",
+      "probability": 0.99289
+    },
+    {
+      "start": 31.9,
+      "end": 32.14,
+      "word": " socially",
+      "probability": 0.99876
+    },
+    {
+      "start": 32.14,
+      "end": 32.48,
+      "word": " present",
+      "probability": 0.99526
+    },
+    {
+      "start": 32.48,
+      "end": 32.78,
+      "word": " in",
+      "probability": 0.96126
+    },
+    {
+      "start": 32.78,
+      "end": 32.98,
+      "word": " VR,",
+      "probability": 0.99358
+    },
+    {
+      "start": 33.28,
+      "end": 33.4,
+      "word": " where",
+      "probability": 0.99095
+    },
+    {
+      "start": 33.4,
+      "end": 33.52,
+      "word": " it",
+      "probability": 0.97671
+    },
+    {
+      "start": 33.52,
+      "end": 33.6,
+      "word": " can",
+      "probability": 0.99314
+    },
+    {
+      "start": 33.6,
+      "end": 33.8,
+      "word": " look",
+      "probability": 0.98255
+    },
+    {
+      "start": 33.8,
+      "end": 34.02,
+      "word": " and",
+      "probability": 0.96578
+    },
+    {
+      "start": 34.02,
+      "end": 34.26,
+      "word": " behave",
+      "probability": 0.99834
+    },
+    {
+      "start": 34.26,
+      "end": 34.56,
+      "word": " more",
+      "probability": 0.99128
+    },
+    {
+      "start": 34.56,
+      "end": 34.72,
+      "word": " like",
+      "probability": 0.99753
+    },
+    {
+      "start": 34.72,
+      "end": 34.8,
+      "word": " a",
+      "probability": 0.99517
+    },
+    {
+      "start": 34.8,
+      "end": 35.04,
+      "word": " human?",
+      "probability": 0.99846
+    },
+    {
+      "start": 35.36,
+      "end": 35.44,
+      "word": " To",
+      "probability": 0.94973
+    },
+    {
+      "start": 35.44,
+      "end": 35.68,
+      "word": " explore",
+      "probability": 0.99958
+    },
+    {
+      "start": 35.68,
+      "end": 35.92,
+      "word": " this,",
+      "probability": 0.99796
+    },
+    {
+      "start": 36.18,
+      "end": 36.32,
+      "word": " we",
+      "probability": 0.99437
+    },
+    {
+      "start": 36.32,
+      "end": 36.6,
+      "word": " investigated",
+      "probability": 0.95694
+    },
+    {
+      "start": 36.6,
+      "end": 37.02,
+      "word": " how",
+      "probability": 0.99728
+    },
+    {
+      "start": 37.02,
+      "end": 37.26,
+      "word": " social",
+      "probability": 0.82461
+    },
+    {
+      "start": 37.26,
+      "end": 37.6,
+      "word": " presence",
+      "probability": 0.96729
+    },
+    {
+      "start": 37.6,
+      "end": 37.9,
+      "word": " differ",
+      "probability": 0.88841
+    },
+    {
+      "start": 37.9,
+      "end": 38.18,
+      "word": " when",
+      "probability": 0.98425
+    },
+    {
+      "start": 38.18,
+      "end": 38.4,
+      "word": " people",
+      "probability": 0.99858
+    },
+    {
+      "start": 38.4,
+      "end": 38.64,
+      "word": " interact",
+      "probability": 0.98793
+    },
+    {
+      "start": 38.64,
+      "end": 39.2,
+      "word": " within",
+      "probability": 0.87318
+    },
+    {
+      "start": 39.2,
+      "end": 39.86,
+      "word": " AI",
+      "probability": 0.78293
+    },
+    {
+      "start": 39.86,
+      "end": 40.28,
+      "word": " agent",
+      "probability": 0.71366
+    },
+    {
+      "start": 40.28,
+      "end": 40.56,
+      "word": " versus",
+      "probability": 0.88806
+    },
+    {
+      "start": 40.56,
+      "end": 40.84,
+      "word": " a",
+      "probability": 0.99184
+    },
+    {
+      "start": 40.84,
+      "end": 41.02,
+      "word": " human",
+      "probability": 0.99211
+    },
+    {
+      "start": 41.02,
+      "end": 41.32,
+      "word": " agent",
+      "probability": 0.9972
+    },
+    {
+      "start": 41.32,
+      "end": 41.54,
+      "word": " in",
+      "probability": 0.99347
+    },
+    {
+      "start": 41.54,
+      "end": 41.72,
+      "word": " VR.",
+      "probability": 0.9967
+    },
+    {
+      "start": 42.4,
+      "end": 42.48,
+      "word": " We",
+      "probability": 0.99417
+    },
+    {
+      "start": 42.48,
+      "end": 42.6,
+      "word": " also",
+      "probability": 0.99824
+    },
+    {
+      "start": 42.6,
+      "end": 42.88,
+      "word": " examined",
+      "probability": 0.99684
+    },
+    {
+      "start": 42.88,
+      "end": 43.2,
+      "word": " how",
+      "probability": 0.99589
+    },
+    {
+      "start": 43.2,
+      "end": 43.44,
+      "word": " social",
+      "probability": 0.99414
+    },
+    {
+      "start": 43.44,
+      "end": 43.76,
+      "word": " presence",
+      "probability": 0.9966
+    },
+    {
+      "start": 43.76,
+      "end": 44.1,
+      "word": " affects",
+      "probability": 0.97213
+    },
+    {
+      "start": 44.1,
+      "end": 44.36,
+      "word": " user",
+      "probability": 0.99565
+    },
+    {
+      "start": 44.36,
+      "end": 44.86,
+      "word": " experiences,",
+      "probability": 0.98654
+    },
+    {
+      "start": 45.4,
+      "end": 45.56,
+      "word": " such",
+      "probability": 0.99709
+    },
+    {
+      "start": 45.56,
+      "end": 45.72,
+      "word": " as",
+      "probability": 0.99807
+    },
+    {
+      "start": 45.72,
+      "end": 46.0,
+      "word": " agent",
+      "probability": 0.75127
+    },
+    {
+      "start": 46.0,
+      "end": 46.18,
+      "word": "-like",
+      "probability": 0.74078
+    },
+    {
+      "start": 46.18,
+      "end": 46.5,
+      "word": " ability,",
+      "probability": 0.64444
+    },
+    {
+      "start": 46.94,
+      "end": 47.0,
+      "word": " so",
+      "probability": 0.63173
+    },
+    {
+      "start": 47.0,
+      "end": 47.1,
+      "word": " how",
+      "probability": 0.69919
+    },
+    {
+      "start": 47.1,
+      "end": 47.22,
+      "word": " much",
+      "probability": 0.99903
+    },
+    {
+      "start": 47.22,
+      "end": 47.38,
+      "word": " they",
+      "probability": 0.99719
+    },
+    {
+      "start": 47.38,
+      "end": 47.5,
+      "word": " like",
+      "probability": 0.84936
+    },
+    {
+      "start": 47.5,
+      "end": 47.62,
+      "word": " the",
+      "probability": 0.99435
+    },
+    {
+      "start": 47.62,
+      "end": 47.84,
+      "word": " agent,",
+      "probability": 0.97859
+    },
+    {
+      "start": 48.48,
+      "end": 48.56,
+      "word": " user",
+      "probability": 0.99606
+    },
+    {
+      "start": 48.56,
+      "end": 48.82,
+      "word": " satisfaction,",
+      "probability": 0.98633
+    },
+    {
+      "start": 49.54,
+      "end": 49.56,
+      "word": " and",
+      "probability": 0.99423
+    },
+    {
+      "start": 49.56,
+      "end": 49.74,
+      "word": " media",
+      "probability": 0.91308
+    },
+    {
+      "start": 49.74,
+      "end": 50.08,
+      "word": " enjoyment,",
+      "probability": 0.99787
+    },
+    {
+      "start": 50.5,
+      "end": 50.66,
+      "word": " aka",
+      "probability": 0.63664
+    },
+    {
+      "start": 50.66,
+      "end": 51.02,
+      "word": " their",
+      "probability": 0.94276
+    },
+    {
+      "start": 51.02,
+      "end": 51.26,
+      "word": " enjoyment",
+      "probability": 0.99644
+    },
+    {
+      "start": 51.26,
+      "end": 51.56,
+      "word": " of",
+      "probability": 0.97234
+    },
+    {
+      "start": 51.56,
+      "end": 51.8,
+      "word": " just",
+      "probability": 0.97532
+    },
+    {
+      "start": 51.8,
+      "end": 52.04,
+      "word": " using",
+      "probability": 0.99779
+    },
+    {
+      "start": 52.04,
+      "end": 52.22,
+      "word": " VR.",
+      "probability": 0.98507
+    },
+    {
+      "start": 53.0,
+      "end": 53.02,
+      "word": " To",
+      "probability": 0.98476
+    },
+    {
+      "start": 53.02,
+      "end": 53.2,
+      "word": " test",
+      "probability": 0.99814
+    },
+    {
+      "start": 53.2,
+      "end": 53.4,
+      "word": " this,",
+      "probability": 0.99848
+    },
+    {
+      "start": 53.5,
+      "end": 53.58,
+      "word": " we",
+      "probability": 0.9988
+    },
+    {
+      "start": 53.58,
+      "end": 53.74,
+      "word": " conducted",
+      "probability": 0.82663
+    },
+    {
+      "start": 53.74,
+      "end": 54.02,
+      "word": " an",
+      "probability": 0.69795
+    },
+    {
+      "start": 54.02,
+      "end": 54.12,
+      "word": " in",
+      "probability": 0.9876
+    },
+    {
+      "start": 54.12,
+      "end": 54.24,
+      "word": "-between",
+      "probability": 0.92474
+    },
+    {
+      "start": 54.24,
+      "end": 54.66,
+      "word": " subjects",
+      "probability": 0.82527
+    },
+    {
+      "start": 54.66,
+      "end": 55.12,
+      "word": " experimental",
+      "probability": 0.74725
+    },
+    {
+      "start": 55.12,
+      "end": 55.44,
+      "word": " three",
+      "probability": 0.91562
+    },
+    {
+      "start": 55.44,
+      "end": 55.64,
+      "word": " groups,",
+      "probability": 0.98399
+    },
+    {
+      "start": 55.92,
+      "end": 56.06,
+      "word": " human",
+      "probability": 0.79818
+    },
+    {
+      "start": 56.06,
+      "end": 56.26,
+      "word": " agent,",
+      "probability": 0.96521
+    },
+    {
+      "start": 56.6,
+      "end": 56.72,
+      "word": " AI",
+      "probability": 0.9946
+    },
+    {
+      "start": 56.72,
+      "end": 57.04,
+      "word": " agent,",
+      "probability": 0.98028
+    },
+    {
+      "start": 57.22,
+      "end": 57.24,
+      "word": " and",
+      "probability": 0.99613
+    },
+    {
+      "start": 57.24,
+      "end": 57.44,
+      "word": " alone,",
+      "probability": 0.93685
+    },
+    {
+      "start": 57.68,
+      "end": 57.74,
+      "word": " or",
+      "probability": 0.90063
+    },
+    {
+      "start": 57.74,
+      "end": 57.84,
+      "word": " the",
+      "probability": 0.90039
+    },
+    {
+      "start": 57.84,
+      "end": 58.04,
+      "word": " control",
+      "probability": 0.80182
+    },
+    {
+      "start": 58.04,
+      "end": 58.36,
+      "word": " condition.",
+      "probability": 0.98281
+    },
+    {
+      "start": 58.36,
+      "end": 58.54,
+      "word": " In",
+      "probability": 0.04117
+    },
+    {
+      "start": 59.02,
+      "end": 59.38,
+      "word": " participants",
+      "probability": 0.95361
+    },
+    {
+      "start": 59.38,
+      "end": 59.78,
+      "word": " wore",
+      "probability": 0.92717
+    },
+    {
+      "start": 59.78,
+      "end": 59.96,
+      "word": " a",
+      "probability": 0.98644
+    },
+    {
+      "start": 59.96,
+      "end": 60.1,
+      "word": " meta",
+      "probability": 0.11531
+    },
+    {
+      "start": 60.1,
+      "end": 60.32,
+      "word": "-quest",
+      "probability": 0.56134
+    },
+    {
+      "start": 60.32,
+      "end": 60.6,
+      "word": " 3",
+      "probability": 0.87303
+    },
+    {
+      "start": 60.6,
+      "end": 60.8,
+      "word": " VR",
+      "probability": 0.53623
+    },
+    {
+      "start": 60.8,
+      "end": 61.08,
+      "word": " headset",
+      "probability": 0.99717
+    },
+    {
+      "start": 61.08,
+      "end": 61.38,
+      "word": " and",
+      "probability": 0.91413
+    },
+    {
+      "start": 61.38,
+      "end": 61.56,
+      "word": " entered",
+      "probability": 0.50498
+    },
+    {
+      "start": 61.56,
+      "end": 61.66,
+      "word": " a",
+      "probability": 0.924
+    },
+    {
+      "start": 61.66,
+      "end": 61.88,
+      "word": " world",
+      "probability": 0.96675
+    },
+    {
+      "start": 61.88,
+      "end": 62.02,
+      "word": " in",
+      "probability": 0.85594
+    },
+    {
+      "start": 62.02,
+      "end": 62.18,
+      "word": " VR",
+      "probability": 0.99668
+    },
+    {
+      "start": 62.18,
+      "end": 62.52,
+      "word": " chat",
+      "probability": 0.41949
+    },
+    {
+      "start": 62.52,
+      "end": 62.92,
+      "word": " called",
+      "probability": 0.92637
+    },
+    {
+      "start": 62.92,
+      "end": 63.14,
+      "word": " Lucky",
+      "probability": 0.585
+    },
+    {
+      "start": 63.14,
+      "end": 63.32,
+      "word": " Strike",
+      "probability": 0.54897
+    },
+    {
+      "start": 63.32,
+      "end": 63.6,
+      "word": " Bowling.",
+      "probability": 0.79136
+    },
+    {
+      "start": 64.14,
+      "end": 64.36,
+      "word": " After",
+      "probability": 0.97511
+    },
+    {
+      "start": 64.36,
+      "end": 64.5,
+      "word": " a",
+      "probability": 0.97248
+    },
+    {
+      "start": 64.5,
+      "end": 64.76,
+      "word": " protest",
+      "probability": 0.51147
+    },
+    {
+      "start": 64.76,
+      "end": 65.08,
+      "word": " and",
+      "probability": 0.80091
+    },
+    {
+      "start": 65.08,
+      "end": 65.24,
+      "word": " 10",
+      "probability": 0.72636
+    },
+    {
+      "start": 65.24,
+      "end": 65.42,
+      "word": " minutes",
+      "probability": 0.91061
+    },
+    {
+      "start": 65.42,
+      "end": 65.7,
+      "word": " training,",
+      "probability": 0.87335
+    },
+    {
+      "start": 66.08,
+      "end": 66.2,
+      "word": " they",
+      "probability": 0.99259
+    },
+    {
+      "start": 66.2,
+      "end": 66.34,
+      "word": " wore",
+      "probability": 0.19884
+    },
+    {
+      "start": 66.34,
+      "end": 66.56,
+      "word": " three",
+      "probability": 0.55909
+    },
+    {
+      "start": 66.56,
+      "end": 66.8,
+      "word": " rounds",
+      "probability": 0.99762
+    },
+    {
+      "start": 66.8,
+      "end": 67.06,
+      "word": " while",
+      "probability": 0.61734
+    },
+    {
+      "start": 67.06,
+      "end": 67.4,
+      "word": " either",
+      "probability": 0.9602
+    },
+    {
+      "start": 67.4,
+      "end": 67.64,
+      "word": " A,",
+      "probability": 0.5727
+    },
+    {
+      "start": 67.88,
+      "end": 68.14,
+      "word": " playing",
+      "probability": 0.9627
+    },
+    {
+      "start": 68.14,
+      "end": 68.28,
+      "word": " with",
+      "probability": 0.99486
+    },
+    {
+      "start": 68.28,
+      "end": 68.36,
+      "word": " a",
+      "probability": 0.91688
+    },
+    {
+      "start": 68.36,
+      "end": 68.56,
+      "word": " human",
+      "probability": 0.91719
+    },
+    {
+      "start": 68.56,
+      "end": 68.88,
+      "word": " controlled",
+      "probability": 0.73764
+    },
+    {
+      "start": 68.88,
+      "end": 69.1,
+      "word": " avatar,",
+      "probability": 0.9748
+    },
+    {
+      "start": 69.66,
+      "end": 69.86,
+      "word": " B,",
+      "probability": 0.90759
+    },
+    {
+      "start": 70.42,
+      "end": 70.44,
+      "word": " playing",
+      "probability": 0.99064
+    },
+    {
+      "start": 70.44,
+      "end": 70.58,
+      "word": " with",
+      "probability": 0.99608
+    },
+    {
+      "start": 70.58,
+      "end": 70.68,
+      "word": " an",
+      "probability": 0.90033
+    },
+    {
+      "start": 70.68,
+      "end": 70.88,
+      "word": " AI",
+      "probability": 0.84009
+    },
+    {
+      "start": 70.88,
+      "end": 71.16,
+      "word": " controlled",
+      "probability": 0.838
+    },
+    {
+      "start": 71.16,
+      "end": 71.5,
+      "word": " avatar,",
+      "probability": 0.99581
+    },
+    {
+      "start": 71.98,
+      "end": 72.0,
+      "word": " or",
+      "probability": 0.8765
+    },
+    {
+      "start": 72.0,
+      "end": 72.16,
+      "word": " C,",
+      "probability": 0.98284
+    },
+    {
+      "start": 72.62,
+      "end": 72.74,
+      "word": " the",
+      "probability": 0.91241
+    },
+    {
+      "start": 72.74,
+      "end": 72.88,
+      "word": " alone",
+      "probability": 0.68754
+    },
+    {
+      "start": 72.88,
+      "end": 73.16,
+      "word": " mode.",
+      "probability": 0.9979
+    },
+    {
+      "start": 73.66,
+      "end": 73.8,
+      "word": " No",
+      "probability": 0.98283
+    },
+    {
+      "start": 73.8,
+      "end": 74.06,
+      "word": " interactions",
+      "probability": 0.98413
+    },
+    {
+      "start": 74.06,
+      "end": 74.46,
+      "word": " were",
+      "probability": 0.98224
+    },
+    {
+      "start": 74.46,
+      "end": 74.7,
+      "word": " allowed,",
+      "probability": 0.98913
+    },
+    {
+      "start": 75.02,
+      "end": 75.22,
+      "word": " only",
+      "probability": 0.99519
+    },
+    {
+      "start": 75.22,
+      "end": 75.44,
+      "word": " avatar",
+      "probability": 0.85789
+    },
+    {
+      "start": 75.44,
+      "end": 75.9,
+      "word": " movements.",
+      "probability": 0.9868
+    },
+    {
+      "start": 76.6,
+      "end": 76.7,
+      "word": " Afterwards,",
+      "probability": 0.97662
+    },
+    {
+      "start": 77.1,
+      "end": 77.4,
+      "word": " participants",
+      "probability": 0.9905
+    },
+    {
+      "start": 77.4,
+      "end": 78.02,
+      "word": " completed",
+      "probability": 0.99203
+    },
+    {
+      "start": 78.02,
+      "end": 78.3,
+      "word": " A",
+      "probability": 0.34799
+    },
+    {
+      "start": 78.3,
+      "end": 78.54,
+      "word": " post",
+      "probability": 0.81695
+    },
+    {
+      "start": 78.54,
+      "end": 78.8,
+      "word": "-test,",
+      "probability": 0.71669
+    },
+    {
+      "start": 79.18,
+      "end": 79.36,
+      "word": " measuring",
+      "probability": 0.99694
+    },
+    {
+      "start": 79.36,
+      "end": 79.76,
+      "word": " various",
+      "probability": 0.99517
+    },
+    {
+      "start": 79.76,
+      "end": 80.0,
+      "word": " variables.",
+      "probability": 0.99157
+    },
+    {
+      "start": 80.78,
+      "end": 80.98,
+      "word": " The",
+      "probability": 0.97969
+    },
+    {
+      "start": 80.98,
+      "end": 81.16,
+      "word": " results",
+      "probability": 0.65806
+    },
+    {
+      "start": 81.16,
+      "end": 81.44,
+      "word": " suggest",
+      "probability": 0.96243
+    },
+    {
+      "start": 81.44,
+      "end": 81.68,
+      "word": " that",
+      "probability": 0.97067
+    },
+    {
+      "start": 81.68,
+      "end": 82.02,
+      "word": " participants",
+      "probability": 0.99489
+    },
+    {
+      "start": 82.02,
+      "end": 82.48,
+      "word": " experience",
+      "probability": 0.87071
+    },
+    {
+      "start": 82.48,
+      "end": 82.64,
+      "word": " a",
+      "probability": 0.98742
+    },
+    {
+      "start": 82.64,
+      "end": 82.78,
+      "word": " higher",
+      "probability": 0.97951
+    },
+    {
+      "start": 82.78,
+      "end": 83.04,
+      "word": " level",
+      "probability": 0.96601
+    },
+    {
+      "start": 83.04,
+      "end": 83.34,
+      "word": " social",
+      "probability": 0.99389
+    },
+    {
+      "start": 83.34,
+      "end": 83.66,
+      "word": " presence",
+      "probability": 0.99694
+    },
+    {
+      "start": 83.66,
+      "end": 83.96,
+      "word": " with",
+      "probability": 0.96192
+    },
+    {
+      "start": 83.96,
+      "end": 84.02,
+      "word": " a",
+      "probability": 0.93901
+    },
+    {
+      "start": 84.02,
+      "end": 84.24,
+      "word": " human",
+      "probability": 0.99619
+    },
+    {
+      "start": 84.24,
+      "end": 84.5,
+      "word": " agent",
+      "probability": 0.99405
+    },
+    {
+      "start": 84.5,
+      "end": 84.8,
+      "word": " compared",
+      "probability": 0.81444
+    },
+    {
+      "start": 84.8,
+      "end": 85.04,
+      "word": " to",
+      "probability": 0.99083
+    },
+    {
+      "start": 85.04,
+      "end": 85.08,
+      "word": " an",
+      "probability": 0.83612
+    },
+    {
+      "start": 85.08,
+      "end": 85.26,
+      "word": " AI",
+      "probability": 0.98058
+    },
+    {
+      "start": 85.26,
+      "end": 85.64,
+      "word": " agent",
+      "probability": 0.98188
+    },
+    {
+      "start": 85.64,
+      "end": 85.92,
+      "word": " or",
+      "probability": 0.77801
+    },
+    {
+      "start": 85.92,
+      "end": 86.06,
+      "word": " the",
+      "probability": 0.92229
+    },
+    {
+      "start": 86.06,
+      "end": 86.22,
+      "word": " alone",
+      "probability": 0.67555
+    },
+    {
+      "start": 86.22,
+      "end": 86.5,
+      "word": " condition.",
+      "probability": 0.99432
+    },
+    {
+      "start": 86.5,
+      "end": 87.24,
+      "word": " However,",
+      "probability": 0.48091
+    },
+    {
+      "start": 87.24,
+      "end": 87.46,
+      "word": " there",
+      "probability": 0.91958
+    },
+    {
+      "start": 87.46,
+      "end": 87.56,
+      "word": " was",
+      "probability": 0.4118
+    },
+    {
+      "start": 87.56,
+      "end": 87.74,
+      "word": " no",
+      "probability": 0.99259
+    },
+    {
+      "start": 87.74,
+      "end": 88.14,
+      "word": " significant",
+      "probability": 0.98864
+    },
+    {
+      "start": 88.14,
+      "end": 88.52,
+      "word": " difference",
+      "probability": 0.98787
+    },
+    {
+      "start": 88.52,
+      "end": 88.72,
+      "word": " in",
+      "probability": 0.92742
+    },
+    {
+      "start": 88.72,
+      "end": 88.94,
+      "word": " perceived",
+      "probability": 0.99194
+    },
+    {
+      "start": 88.94,
+      "end": 89.34,
+      "word": " social",
+      "probability": 0.97417
+    },
+    {
+      "start": 89.34,
+      "end": 89.74,
+      "word": " presence",
+      "probability": 0.98689
+    },
+    {
+      "start": 89.74,
+      "end": 90.16,
+      "word": " between",
+      "probability": 0.98616
+    },
+    {
+      "start": 90.16,
+      "end": 90.26,
+      "word": " the",
+      "probability": 0.94859
+    },
+    {
+      "start": 90.26,
+      "end": 90.44,
+      "word": " AI",
+      "probability": 0.86473
+    },
+    {
+      "start": 90.44,
+      "end": 90.8,
+      "word": " agent",
+      "probability": 0.63259
+    },
+    {
+      "start": 90.8,
+      "end": 91.08,
+      "word": " or",
+      "probability": 0.9171
+    },
+    {
+      "start": 91.08,
+      "end": 91.18,
+      "word": " the",
+      "probability": 0.97085
+    },
+    {
+      "start": 91.18,
+      "end": 91.36,
+      "word": " loan",
+      "probability": 0.3823
+    },
+    {
+      "start": 91.36,
+      "end": 91.64,
+      "word": " condition,",
+      "probability": 0.98868
+    },
+    {
+      "start": 92.14,
+      "end": 92.48,
+      "word": " indicating",
+      "probability": 0.9929
+    },
+    {
+      "start": 92.48,
+      "end": 92.8,
+      "word": " that",
+      "probability": 0.98082
+    },
+    {
+      "start": 92.8,
+      "end": 93.04,
+      "word": " participants",
+      "probability": 0.99194
+    },
+    {
+      "start": 93.04,
+      "end": 93.48,
+      "word": " did",
+      "probability": 0.96752
+    },
+    {
+      "start": 93.48,
+      "end": 93.62,
+      "word": " not",
+      "probability": 0.9993
+    },
+    {
+      "start": 93.62,
+      "end": 93.88,
+      "word": " perceive",
+      "probability": 0.97962
+    },
+    {
+      "start": 93.88,
+      "end": 94.12,
+      "word": " AI",
+      "probability": 0.97311
+    },
+    {
+      "start": 94.12,
+      "end": 94.42,
+      "word": " as",
+      "probability": 0.62039
+    },
+    {
+      "start": 94.42,
+      "end": 94.58,
+      "word": " socially",
+      "probability": 0.97909
+    },
+    {
+      "start": 94.58,
+      "end": 94.94,
+      "word": " present.",
+      "probability": 0.98787
+    },
+    {
+      "start": 95.8,
+      "end": 95.92,
+      "word": " The",
+      "probability": 0.946
+    },
+    {
+      "start": 95.92,
+      "end": 96.08,
+      "word": " impact",
+      "probability": 0.99829
+    },
+    {
+      "start": 96.08,
+      "end": 96.3,
+      "word": " of",
+      "probability": 0.99843
+    },
+    {
+      "start": 96.3,
+      "end": 96.44,
+      "word": " social",
+      "probability": 0.9715
+    },
+    {
+      "start": 96.44,
+      "end": 96.8,
+      "word": " presence",
+      "probability": 0.99866
+    },
+    {
+      "start": 96.8,
+      "end": 97.02,
+      "word": " on",
+      "probability": 0.98454
+    },
+    {
+      "start": 97.02,
+      "end": 97.12,
+      "word": " an",
+      "probability": 0.71486
+    },
+    {
+      "start": 97.12,
+      "end": 97.64,
+      "word": " interactions",
+      "probability": 0.6168
+    },
+    {
+      "start": 97.64,
+      "end": 98.04,
+      "word": " outcome",
+      "probability": 0.97859
+    },
+    {
+      "start": 98.04,
+      "end": 98.44,
+      "word": " remained",
+      "probability": 0.8178
+    },
+    {
+      "start": 98.44,
+      "end": 98.76,
+      "word": " robust",
+      "probability": 0.9998
+    },
+    {
+      "start": 98.76,
+      "end": 99.02,
+      "word": " in",
+      "probability": 0.99523
+    },
+    {
+      "start": 99.02,
+      "end": 99.08,
+      "word": " the",
+      "probability": 0.97674
+    },
+    {
+      "start": 99.08,
+      "end": 99.26,
+      "word": " VR",
+      "probability": 0.99219
+    },
+    {
+      "start": 99.26,
+      "end": 99.72,
+      "word": " environment.",
+      "probability": 0.97081
+    },
+    {
+      "start": 100.28,
+      "end": 100.34,
+      "word": " A",
+      "probability": 0.87171
+    },
+    {
+      "start": 100.34,
+      "end": 100.46,
+      "word": " higher",
+      "probability": 0.98963
+    },
+    {
+      "start": 100.46,
+      "end": 100.72,
+      "word": " social",
+      "probability": 0.99577
+    },
+    {
+      "start": 100.72,
+      "end": 101.08,
+      "word": " presence",
+      "probability": 0.99959
+    },
+    {
+      "start": 101.08,
+      "end": 101.32,
+      "word": " was",
+      "probability": 0.97881
+    },
+    {
+      "start": 101.32,
+      "end": 101.48,
+      "word": " linked",
+      "probability": 0.88793
+    },
+    {
+      "start": 101.48,
+      "end": 101.68,
+      "word": " to",
+      "probability": 0.99682
+    },
+    {
+      "start": 101.68,
+      "end": 101.88,
+      "word": " greater",
+      "probability": 0.91078
+    },
+    {
+      "start": 101.88,
+      "end": 102.18,
+      "word": " user",
+      "probability": 0.98982
+    },
+    {
+      "start": 102.18,
+      "end": 102.62,
+      "word": " satisfaction,",
+      "probability": 0.99845
+    },
+    {
+      "start": 103.36,
+      "end": 103.42,
+      "word": " the",
+      "probability": 0.96106
+    },
+    {
+      "start": 103.42,
+      "end": 103.72,
+      "word": " agent's",
+      "probability": 0.81865
+    },
+    {
+      "start": 103.72,
+      "end": 104.06,
+      "word": " likability,",
+      "probability": 0.82331
+    },
+    {
+      "start": 104.46,
+      "end": 104.5,
+      "word": " and",
+      "probability": 0.99605
+    },
+    {
+      "start": 104.5,
+      "end": 104.62,
+      "word": " their",
+      "probability": 0.9824
+    },
+    {
+      "start": 104.62,
+      "end": 104.8,
+      "word": " media",
+      "probability": 0.88126
+    },
+    {
+      "start": 104.8,
+      "end": 105.16,
+      "word": " enjoyment.",
+      "probability": 0.99469
+    },
+    {
+      "start": 105.82,
+      "end": 106.2,
+      "word": " With",
+      "probability": 0.99015
+    },
+    {
+      "start": 106.2,
+      "end": 106.28,
+      "word": " the",
+      "probability": 0.94696
+    },
+    {
+      "start": 106.28,
+      "end": 106.44,
+      "word": " rapid",
+      "probability": 0.99657
+    },
+    {
+      "start": 106.44,
+      "end": 106.94,
+      "word": " advancements",
+      "probability": 0.97911
+    },
+    {
+      "start": 106.94,
+      "end": 107.24,
+      "word": " of",
+      "probability": 0.95932
+    },
+    {
+      "start": 107.24,
+      "end": 107.4,
+      "word": " VR",
+      "probability": 0.92588
+    },
+    {
+      "start": 107.4,
+      "end": 107.68,
+      "word": " technology",
+      "probability": 0.9938
+    },
+    {
+      "start": 107.68,
+      "end": 108.12,
+      "word": " in",
+      "probability": 0.56066
+    },
+    {
+      "start": 108.12,
+      "end": 108.2,
+      "word": " the",
+      "probability": 0.99436
+    },
+    {
+      "start": 108.2,
+      "end": 108.34,
+      "word": " growing",
+      "probability": 0.90603
+    },
+    {
+      "start": 108.34,
+      "end": 108.66,
+      "word": " consumer",
+      "probability": 0.99878
+    },
+    {
+      "start": 108.66,
+      "end": 109.08,
+      "word": " market,",
+      "probability": 0.99741
+    },
+    {
+      "start": 109.34,
+      "end": 109.54,
+      "word": " these",
+      "probability": 0.99202
+    },
+    {
+      "start": 109.54,
+      "end": 109.9,
+      "word": " findings",
+      "probability": 0.99899
+    },
+    {
+      "start": 109.9,
+      "end": 110.3,
+      "word": " serve",
+      "probability": 0.95483
+    },
+    {
+      "start": 110.3,
+      "end": 110.48,
+      "word": " as",
+      "probability": 0.99665
+    },
+    {
+      "start": 110.48,
+      "end": 110.52,
+      "word": " a",
+      "probability": 0.88098
+    },
+    {
+      "start": 110.52,
+      "end": 110.8,
+      "word": " foundation",
+      "probability": 0.99865
+    },
+    {
+      "start": 110.8,
+      "end": 111.2,
+      "word": " for",
+      "probability": 0.9972
+    },
+    {
+      "start": 111.2,
+      "end": 111.4,
+      "word": " future",
+      "probability": 0.99759
+    },
+    {
+      "start": 111.4,
+      "end": 111.78,
+      "word": " research",
+      "probability": 0.99882
+    },
+    {
+      "start": 111.78,
+      "end": 112.04,
+      "word": " on",
+      "probability": 0.99424
+    },
+    {
+      "start": 112.04,
+      "end": 112.26,
+      "word": " AI",
+      "probability": 0.99156
+    },
+    {
+      "start": 112.26,
+      "end": 112.66,
+      "word": " and",
+      "probability": 0.79853
+    },
+    {
+      "start": 112.66,
+      "end": 112.84,
+      "word": " VR",
+      "probability": 0.99726
+    },
+    {
+      "start": 112.84,
+      "end": 113.36,
+      "word": " and",
+      "probability": 0.52501
+    },
+    {
+      "start": 113.36,
+      "end": 113.48,
+      "word": " help",
+      "probability": 0.99079
+    },
+    {
+      "start": 113.48,
+      "end": 113.6,
+      "word": " us",
+      "probability": 0.99526
+    },
+    {
+      "start": 113.6,
+      "end": 113.82,
+      "word": " understand",
+      "probability": 0.99701
+    },
+    {
+      "start": 113.82,
+      "end": 114.12,
+      "word": " how",
+      "probability": 0.99512
+    },
+    {
+      "start": 114.12,
+      "end": 114.58,
+      "word": " AI",
+      "probability": 0.99336
+    },
+    {
+      "start": 114.58,
+      "end": 114.92,
+      "word": " can",
+      "probability": 0.75886
+    },
+    {
+      "start": 114.92,
+      "end": 115.02,
+      "word": " be",
+      "probability": 0.99543
+    },
+    {
+      "start": 115.02,
+      "end": 115.26,
+      "word": " designed",
+      "probability": 0.99712
+    },
+    {
+      "start": 115.26,
+      "end": 115.52,
+      "word": " to",
+      "probability": 0.99823
+    },
+    {
+      "start": 115.52,
+      "end": 115.66,
+      "word": " feel",
+      "probability": 0.97269
+    },
+    {
+      "start": 115.66,
+      "end": 115.92,
+      "word": " more",
+      "probability": 0.99495
+    },
+    {
+      "start": 115.92,
+      "end": 116.22,
+      "word": " socially",
+      "probability": 0.99891
+    },
+    {
+      "start": 116.22,
+      "end": 116.66,
+      "word": " present.",
+      "probability": 0.98892
+    },
+    {
+      "start": 117.0,
+      "end": 117.08,
+      "word": " This",
+      "probability": 0.98552
+    },
+    {
+      "start": 117.08,
+      "end": 117.28,
+      "word": " has",
+      "probability": 0.997
+    },
+    {
+      "start": 117.28,
+      "end": 117.5,
+      "word": " important",
+      "probability": 0.95887
+    },
+    {
+      "start": 117.5,
+      "end": 117.94,
+      "word": " applications",
+      "probability": 0.97207
+    },
+    {
+      "start": 117.94,
+      "end": 118.28,
+      "word": " in",
+      "probability": 0.93058
+    },
+    {
+      "start": 118.28,
+      "end": 118.52,
+      "word": " areas",
+      "probability": 0.98658
+    },
+    {
+      "start": 118.52,
+      "end": 118.78,
+      "word": " like",
+      "probability": 0.98359
+    },
+    {
+      "start": 118.78,
+      "end": 119.04,
+      "word": " education",
+      "probability": 0.96578
+    },
+    {
+      "start": 119.04,
+      "end": 119.44,
+      "word": " and",
+      "probability": 0.95334
+    },
+    {
+      "start": 119.44,
+      "end": 119.6,
+      "word": " healthcare.",
+      "probability": 0.69861
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.78,
+      "text": " Hi, my name is Join, and my research stream is focused on human AI interactions in VR."
+    },
+    {
+      "start": 5.32,
+      "end": 9.74,
+      "text": " AI is becoming more common in daily life, from chat boxes to virtual assistants, and now even in"
+    },
+    {
+      "start": 9.74,
+      "end": 14.8,
+      "text": " VR environments. Past research shows that humans tend to communicate better with other humans than"
+    },
+    {
+      "start": 14.8,
+      "end": 19.6,
+      "text": " with AI, because they display a higher social presence, the feeling of being together,"
+    },
+    {
+      "start": 20.0,
+      "end": 24.44,
+      "text": " and this high level of social presence is widely recognized as a key factor in enhancing"
+    },
+    {
+      "start": 24.44,
+      "end": 28.76,
+      "text": " communications outcome. However, most of this research was conducted in a 2D setting,"
+    },
+    {
+      "start": 28.76,
+      "end": 35.04,
+      "text": " And my P.I. and our team wondered, could AI feel more socially present in VR, where it can look and behave more like a human?"
+    },
+    {
+      "start": 35.36,
+      "end": 41.72,
+      "text": " To explore this, we investigated how social presence differ when people interact within AI agent versus a human agent in VR."
+    },
+    {
+      "start": 42.4,
+      "end": 47.84,
+      "text": " We also examined how social presence affects user experiences, such as agent-like ability, so how much they like the agent,"
+    },
+    {
+      "start": 48.48,
+      "end": 52.22,
+      "text": " user satisfaction, and media enjoyment, aka their enjoyment of just using VR."
+    },
+    {
+      "start": 53.0,
+      "end": 58.36,
+      "text": " To test this, we conducted an in-between subjects experimental three groups, human agent, AI agent, and alone, or the control condition."
+    },
+    {
+      "start": 58.36,
+      "end": 62.52,
+      "text": " In addition, participants wore a meta-quest 3 VR headset and entered a world in VR chat"
+    },
+    {
+      "start": 62.52,
+      "end": 63.6,
+      "text": " called Lucky Strike Bowling."
+    },
+    {
+      "start": 64.14,
+      "end": 68.14,
+      "text": " After a protest and 10 minutes training, they wore three rounds while either A, playing"
+    },
+    {
+      "start": 68.14,
+      "end": 72.62,
+      "text": " with a human controlled avatar, B, playing with an AI controlled avatar, or C, playing"
+    },
+    {
+      "start": 72.62,
+      "end": 73.16,
+      "text": " the alone mode."
+    },
+    {
+      "start": 73.66,
+      "end": 75.9,
+      "text": " No interactions were allowed, only avatar movements."
+    },
+    {
+      "start": 76.6,
+      "end": 80.0,
+      "text": " Afterwards, participants completed A post-test, measuring various variables."
+    },
+    {
+      "start": 80.78,
+      "end": 84.24,
+      "text": " The results suggest that participants experience a higher level of social presence with a human"
+    },
+    {
+      "start": 84.24,
+      "end": 86.5,
+      "text": " agent compared to an AI agent or the alone condition."
+    },
+    {
+      "start": 86.5,
+      "end": 90.44,
+      "text": " However, there was no significant difference in perceived social presence between the AI"
+    },
+    {
+      "start": 90.44,
+      "end": 94.58,
+      "text": " agent or the loan condition, indicating that participants did not perceive AI as socially"
+    },
+    {
+      "start": 94.58,
+      "end": 94.94,
+      "text": " present."
+    },
+    {
+      "start": 95.8,
+      "end": 99.72,
+      "text": " The impact of social presence on an interactions outcome remained robust in the VR environment."
+    },
+    {
+      "start": 100.28,
+      "end": 104.06,
+      "text": " A higher social presence was linked to greater user satisfaction, the agent's likability,"
+    },
+    {
+      "start": 104.46,
+      "end": 105.16,
+      "text": " and their media enjoyment."
+    },
+    {
+      "start": 105.82,
+      "end": 109.9,
+      "text": " With the rapid advancements of VR technology in the growing consumer market, these findings"
+    },
+    {
+      "start": 109.9,
+      "end": 114.58,
+      "text": " serve as a foundation for future research on AI and VR and help us understand how AI"
+    },
+    {
+      "start": 114.58,
+      "end": 118.78,
+      "text": " can be designed to feel more socially present. This has important applications in areas like"
+    },
+    {
+      "start": 118.78,
+      "end": 119.6,
+      "text": " education and healthcare."
+    }
+  ],
+  "created_at": "2026-12-07T13:25:04.619277+08:00"
+}

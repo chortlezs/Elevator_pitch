@@ -1,0 +1,64 @@
+{
+  "id": "V42",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Your walls are working against you",
+      "occurrence": 0,
+      "reason": "your/you指向店主听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "The ones that you spend 67% for.",
+      "occurrence": 0,
+      "reason": "you指向获客支出的店主，句意不完整。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "Nandos fill the entire brand identity through original art from emerging artists.",
+      "occurrence": 0,
+      "reason": "以Nandos说明艺术构建品牌的现有模式。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Scan it, need the artists, buy directly.",
+      "occurrence": 0,
+      "reason": "演示二维码使用的祈使，need疑meet。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Your walls become the most talked about thing in the room.",
+      "occurrence": 0,
+      "reason": "your联系店主利益。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "zero effort from your side.",
+      "occurrence": 0,
+      "reason": "your指向店主听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "向听众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": "字幕开头及场景词严重不清，未推造完整原句。"
+}

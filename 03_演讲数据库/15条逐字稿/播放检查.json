@@ -1,0 +1,82 @@
+{
+  "A01": {
+    "seconds": 1.004959,
+    "duration": 127.781,
+    "width": 640
+  },
+  "A05": {
+    "seconds": 31.219229,
+    "duration": 62.401,
+    "width": 854
+  },
+  "A31": {
+    "seconds": 1.073814,
+    "duration": 119.961,
+    "width": 640
+  },
+  "A51": {
+    "seconds": 30.019625,
+    "duration": 60.001,
+    "width": 854
+  },
+  "A54": {
+    "seconds": 55.141701,
+    "duration": 110.261,
+    "width": 640
+  },
+  "C04": {
+    "seconds": 1.00336,
+    "duration": 119.741,
+    "width": 1280
+  },
+  "C21": {
+    "seconds": 41.171033,
+    "duration": 82.281,
+    "width": 1280
+  },
+  "C27": {
+    "seconds": 30.026399,
+    "duration": 60.021,
+    "width": 640
+  },
+  "C34": {
+    "seconds": 29.823433,
+    "duration": 59.60562358276644,
+    "width": 576
+  },
+  "C22": {
+    "seconds": 46.347619,
+    "duration": 92.661,
+    "width": 640
+  },
+  "V01": {
+    "seconds": 1.003296,
+    "duration": 117.801,
+    "width": 640
+  },
+  "V09": {
+    "seconds": 35.597885,
+    "duration": 71.161,
+    "width": 640
+  },
+  "V11": {
+    "seconds": 58.019494,
+    "duration": 115.661,
+    "width": 640
+  },
+  "V56": {
+    "seconds": 29.019444,
+    "duration": 57.801,
+    "width": 854
+  },
+  "V62": {
+    "seconds": 33.662284,
+    "duration": 67.261,
+    "width": 1280
+  },
+  "A47": {
+    "seconds": 31.210108,
+    "duration": 62.361,
+    "width": 1280
+  }
+}

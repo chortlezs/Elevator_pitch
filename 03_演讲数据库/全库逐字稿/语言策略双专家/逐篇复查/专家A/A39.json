@@ -1,0 +1,67 @@
+{
+  "id": "A39",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "ever tried finding an accessible entrance",
+      "occurrence": 0,
+      "reason": "省略you的问句邀请听众回想无障碍入口体验。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "附带评论",
+      "quote": "yeah good luck",
+      "occurrence": 0,
+      "reason": "以讽刺式评论回应寻找入口的困难，暂离说明。 交叉复核：good luck带讽刺亲近语气，但同时推进问题描述，是否旁语须原声核实。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Google Maps and Apple Maps will take you somewhere but rarely to the right spot",
+      "occurrence": 0,
+      "reason": "you让听众代入导航困境。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "the entrance feels less like a doorway and more like a hidden level in a video game tucked away and impossible to find",
+      "occurrence": 0,
+      "reason": "用游戏隐藏关卡解释入口难找。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "accessibility isn't one size fits all a ramp might work for one person but be impossible for another",
+      "occurrence": 0,
+      "reason": "以坡道对不同人适用差异说明无障碍需求多样。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "it doesn't just guide you to an accessible entrance it helps you see it",
+      "occurrence": 0,
+      "reason": "you将服务利益直接联系听众。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "A39：复读本篇与B独立结果后，采纳B提示，保留附带评论边界/证据不确定。。仍有1处依角色、字幕或分类边界待确认。",
+    "changes": [
+      "采纳B提示，保留附带评论边界/证据不确定。"
+    ]
+  }
+}

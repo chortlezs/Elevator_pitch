@@ -1,0 +1,16 @@
+{
+  "id": "V53",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "I therefore called or proposed to health authorities in Ghana and other places needed, pharmacy shops, grocery stores, natural health stores, and clinical dieticians to embrace the idea of the Obasema concept and enriching food or fortifying them with the needed micronutrients",
+      "occurrence": 0,
+      "reason": "向卫生与食品专业利益相关听众呼吁采纳营养强化；也可能报告过去倡议，保留不确定。",
+      "uncertain": true
+    }
+  ],
+  "notes": "后段内容可解释为转述既有倡议而非现场要求，需原声语境确认；未将科学关联表述当事实验证。"
+}

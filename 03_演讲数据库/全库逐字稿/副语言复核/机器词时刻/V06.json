@@ -1,0 +1,2235 @@
+{
+  "video_id": "V06",
+  "audio_sha256": "f26f8fd40d7aec002c531682934e172c63b98367db93ab78e27be60d21b87933",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.5,
+      "word": " California",
+      "probability": 0.94457
+    },
+    {
+      "start": 0.5,
+      "end": 1.08,
+      "word": " agriculture",
+      "probability": 0.7906
+    },
+    {
+      "start": 1.08,
+      "end": 1.38,
+      "word": " is",
+      "probability": 0.90351
+    },
+    {
+      "start": 1.38,
+      "end": 1.56,
+      "word": " facing",
+      "probability": 0.96705
+    },
+    {
+      "start": 1.56,
+      "end": 1.76,
+      "word": " a",
+      "probability": 0.98164
+    },
+    {
+      "start": 1.76,
+      "end": 1.96,
+      "word": " major",
+      "probability": 0.99361
+    },
+    {
+      "start": 1.96,
+      "end": 2.38,
+      "word": " challenge.",
+      "probability": 0.97402
+    },
+    {
+      "start": 2.78,
+      "end": 2.88,
+      "word": " Every",
+      "probability": 0.98202
+    },
+    {
+      "start": 2.88,
+      "end": 3.14,
+      "word": " year,",
+      "probability": 0.99507
+    },
+    {
+      "start": 3.32,
+      "end": 3.48,
+      "word": " orchard",
+      "probability": 0.84045
+    },
+    {
+      "start": 3.48,
+      "end": 3.7,
+      "word": " includes",
+      "probability": 0.1872
+    },
+    {
+      "start": 3.7,
+      "end": 4.08,
+      "word": " millions",
+      "probability": 0.99526
+    },
+    {
+      "start": 4.08,
+      "end": 4.32,
+      "word": " of",
+      "probability": 0.98057
+    },
+    {
+      "start": 4.32,
+      "end": 4.54,
+      "word": " gallons",
+      "probability": 0.99843
+    },
+    {
+      "start": 4.54,
+      "end": 4.76,
+      "word": " of",
+      "probability": 0.99616
+    },
+    {
+      "start": 4.76,
+      "end": 5.02,
+      "word": " water",
+      "probability": 0.99859
+    },
+    {
+      "start": 5.02,
+      "end": 5.4,
+      "word": " and",
+      "probability": 0.91339
+    },
+    {
+      "start": 5.4,
+      "end": 5.66,
+      "word": " thousands",
+      "probability": 0.7744
+    },
+    {
+      "start": 5.66,
+      "end": 5.98,
+      "word": " of",
+      "probability": 0.95997
+    },
+    {
+      "start": 5.98,
+      "end": 6.26,
+      "word": " dollars",
+      "probability": 0.98119
+    },
+    {
+      "start": 6.26,
+      "end": 6.5,
+      "word": " because",
+      "probability": 0.92741
+    },
+    {
+      "start": 6.5,
+      "end": 6.64,
+      "word": " of",
+      "probability": 0.98383
+    },
+    {
+      "start": 6.64,
+      "end": 6.9,
+      "word": " hidden",
+      "probability": 0.97086
+    },
+    {
+      "start": 6.9,
+      "end": 7.48,
+      "word": " irrigation",
+      "probability": 0.93852
+    },
+    {
+      "start": 7.48,
+      "end": 8.08,
+      "word": " meats.",
+      "probability": 0.59738
+    },
+    {
+      "start": 8.72,
+      "end": 8.82,
+      "word": " Our",
+      "probability": 0.96779
+    },
+    {
+      "start": 8.82,
+      "end": 9.14,
+      "word": " market",
+      "probability": 0.93709
+    },
+    {
+      "start": 9.14,
+      "end": 9.46,
+      "word": " research",
+      "probability": 0.99839
+    },
+    {
+      "start": 9.46,
+      "end": 9.84,
+      "word": " shows",
+      "probability": 0.98347
+    },
+    {
+      "start": 9.84,
+      "end": 10.0,
+      "word": " that",
+      "probability": 0.98659
+    },
+    {
+      "start": 10.0,
+      "end": 10.2,
+      "word": " farmers",
+      "probability": 0.82267
+    },
+    {
+      "start": 10.2,
+      "end": 10.56,
+      "word": " experience",
+      "probability": 0.64255
+    },
+    {
+      "start": 10.56,
+      "end": 10.82,
+      "word": " water",
+      "probability": 0.9843
+    },
+    {
+      "start": 10.82,
+      "end": 11.04,
+      "word": " loss",
+      "probability": 0.73171
+    },
+    {
+      "start": 11.04,
+      "end": 11.2,
+      "word": " with",
+      "probability": 0.96287
+    },
+    {
+      "start": 11.2,
+      "end": 11.4,
+      "word": " nearly",
+      "probability": 0.99858
+    },
+    {
+      "start": 11.4,
+      "end": 11.76,
+      "word": " every",
+      "probability": 0.9893
+    },
+    {
+      "start": 11.76,
+      "end": 12.42,
+      "word": " irrigation",
+      "probability": 0.99582
+    },
+    {
+      "start": 12.42,
+      "end": 13.06,
+      "word": " cycle.",
+      "probability": 0.99778
+    },
+    {
+      "start": 13.42,
+      "end": 13.58,
+      "word": " Pipes",
+      "probability": 0.80822
+    },
+    {
+      "start": 13.58,
+      "end": 13.74,
+      "word": " are",
+      "probability": 0.99606
+    },
+    {
+      "start": 13.74,
+      "end": 14.02,
+      "word": " frequently",
+      "probability": 0.99101
+    },
+    {
+      "start": 14.02,
+      "end": 14.34,
+      "word": " damaged",
+      "probability": 0.99736
+    },
+    {
+      "start": 14.34,
+      "end": 14.6,
+      "word": " by",
+      "probability": 0.9978
+    },
+    {
+      "start": 14.6,
+      "end": 14.98,
+      "word": " animals,",
+      "probability": 0.99709
+    },
+    {
+      "start": 15.22,
+      "end": 15.42,
+      "word": " shifting",
+      "probability": 0.94537
+    },
+    {
+      "start": 15.42,
+      "end": 15.76,
+      "word": " soil,",
+      "probability": 0.98034
+    },
+    {
+      "start": 16.08,
+      "end": 16.16,
+      "word": " and",
+      "probability": 0.98997
+    },
+    {
+      "start": 16.16,
+      "end": 16.44,
+      "word": " general",
+      "probability": 0.97591
+    },
+    {
+      "start": 16.44,
+      "end": 16.68,
+      "word": " wear.",
+      "probability": 0.92947
+    },
+    {
+      "start": 17.24,
+      "end": 17.4,
+      "word": " Locating",
+      "probability": 0.94517
+    },
+    {
+      "start": 17.4,
+      "end": 17.6,
+      "word": " these",
+      "probability": 0.97644
+    },
+    {
+      "start": 17.6,
+      "end": 17.76,
+      "word": " lakes",
+      "probability": 0.20765
+    },
+    {
+      "start": 17.76,
+      "end": 17.98,
+      "word": " takes",
+      "probability": 0.96193
+    },
+    {
+      "start": 17.98,
+      "end": 18.36,
+      "word": " hours",
+      "probability": 0.99216
+    },
+    {
+      "start": 18.36,
+      "end": 18.66,
+      "word": " of",
+      "probability": 0.99568
+    },
+    {
+      "start": 18.66,
+      "end": 18.84,
+      "word": " manual",
+      "probability": 0.99545
+    },
+    {
+      "start": 18.84,
+      "end": 19.26,
+      "word": " labor",
+      "probability": 0.91452
+    },
+    {
+      "start": 19.26,
+      "end": 20.06,
+      "word": " costing",
+      "probability": 0.51919
+    },
+    {
+      "start": 20.06,
+      "end": 20.48,
+      "word": " farmers",
+      "probability": 0.95353
+    },
+    {
+      "start": 20.48,
+      "end": 20.68,
+      "word": " up",
+      "probability": 0.98092
+    },
+    {
+      "start": 20.68,
+      "end": 20.78,
+      "word": " to",
+      "probability": 0.99538
+    },
+    {
+      "start": 20.78,
+      "end": 21.1,
+      "word": " $7",
+      "probability": 0.8217
+    },
+    {
+      "start": 21.1,
+      "end": 21.58,
+      "word": ",000",
+      "probability": 0.95356
+    },
+    {
+      "start": 21.58,
+      "end": 22.08,
+      "word": " per",
+      "probability": 0.97518
+    },
+    {
+      "start": 22.08,
+      "end": 22.36,
+      "word": " season",
+      "probability": 0.99111
+    },
+    {
+      "start": 22.36,
+      "end": 22.84,
+      "word": " per",
+      "probability": 0.86911
+    },
+    {
+      "start": 22.84,
+      "end": 23.22,
+      "word": " orchard",
+      "probability": 0.99539
+    },
+    {
+      "start": 23.22,
+      "end": 23.48,
+      "word": " in",
+      "probability": 0.93017
+    },
+    {
+      "start": 23.48,
+      "end": 23.58,
+      "word": " a",
+      "probability": 0.79863
+    },
+    {
+      "start": 23.58,
+      "end": 23.82,
+      "word": " wasted",
+      "probability": 0.89919
+    },
+    {
+      "start": 23.82,
+      "end": 24.1,
+      "word": " water,",
+      "probability": 0.9925
+    },
+    {
+      "start": 24.56,
+      "end": 24.64,
+      "word": " lost",
+      "probability": 0.64411
+    },
+    {
+      "start": 24.64,
+      "end": 25.02,
+      "word": " productivity,",
+      "probability": 0.99091
+    },
+    {
+      "start": 25.02,
+      "end": 25.24,
+      "word": " activity,",
+      "probability": 0.19606
+    },
+    {
+      "start": 25.62,
+      "end": 25.74,
+      "word": " and",
+      "probability": 0.94419
+    },
+    {
+      "start": 25.74,
+      "end": 26.2,
+      "word": " replanting",
+      "probability": 0.83364
+    },
+    {
+      "start": 26.2,
+      "end": 26.46,
+      "word": " cause.",
+      "probability": 0.81071
+    },
+    {
+      "start": 27.62,
+      "end": 27.94,
+      "word": " That's",
+      "probability": 0.74893
+    },
+    {
+      "start": 27.94,
+      "end": 28.06,
+      "word": " why",
+      "probability": 0.97194
+    },
+    {
+      "start": 28.06,
+      "end": 28.2,
+      "word": " we",
+      "probability": 0.99118
+    },
+    {
+      "start": 28.2,
+      "end": 28.4,
+      "word": " created",
+      "probability": 0.98363
+    },
+    {
+      "start": 28.4,
+      "end": 28.88,
+      "word": " Orchard",
+      "probability": 0.42984
+    },
+    {
+      "start": 28.88,
+      "end": 29.04,
+      "word": " Eye,",
+      "probability": 0.84677
+    },
+    {
+      "start": 29.36,
+      "end": 29.44,
+      "word": " a",
+      "probability": 0.98534
+    },
+    {
+      "start": 29.44,
+      "end": 29.58,
+      "word": " weather",
+      "probability": 0.97932
+    },
+    {
+      "start": 29.58,
+      "end": 29.86,
+      "word": " balloon",
+      "probability": 0.97779
+    },
+    {
+      "start": 29.86,
+      "end": 30.26,
+      "word": " system",
+      "probability": 0.97826
+    },
+    {
+      "start": 30.26,
+      "end": 30.44,
+      "word": " that",
+      "probability": 0.98793
+    },
+    {
+      "start": 30.44,
+      "end": 30.62,
+      "word": " uses",
+      "probability": 0.98817
+    },
+    {
+      "start": 30.62,
+      "end": 31.02,
+      "word": " infrared",
+      "probability": 0.93124
+    },
+    {
+      "start": 31.02,
+      "end": 31.44,
+      "word": " imaging",
+      "probability": 0.9983
+    },
+    {
+      "start": 31.44,
+      "end": 31.68,
+      "word": " to",
+      "probability": 0.99057
+    },
+    {
+      "start": 31.68,
+      "end": 31.86,
+      "word": " detect",
+      "probability": 0.7934
+    },
+    {
+      "start": 31.86,
+      "end": 32.32,
+      "word": " irrigation",
+      "probability": 0.99336
+    },
+    {
+      "start": 32.32,
+      "end": 32.58,
+      "word": " leaks",
+      "probability": 0.97392
+    },
+    {
+      "start": 32.58,
+      "end": 32.82,
+      "word": " from",
+      "probability": 0.96659
+    },
+    {
+      "start": 32.82,
+      "end": 33.1,
+      "word": " above.",
+      "probability": 0.99874
+    },
+    {
+      "start": 33.62,
+      "end": 33.72,
+      "word": " The",
+      "probability": 0.98393
+    },
+    {
+      "start": 33.72,
+      "end": 33.96,
+      "word": " system",
+      "probability": 0.97458
+    },
+    {
+      "start": 33.96,
+      "end": 34.16,
+      "word": " scans",
+      "probability": 0.98875
+    },
+    {
+      "start": 34.16,
+      "end": 34.5,
+      "word": " large",
+      "probability": 0.9946
+    },
+    {
+      "start": 34.5,
+      "end": 34.88,
+      "word": " areas",
+      "probability": 0.99117
+    },
+    {
+      "start": 34.88,
+      "end": 35.06,
+      "word": " of",
+      "probability": 0.99755
+    },
+    {
+      "start": 35.06,
+      "end": 35.28,
+      "word": " farmland",
+      "probability": 0.99519
+    },
+    {
+      "start": 35.28,
+      "end": 35.8,
+      "word": " identifying",
+      "probability": 0.54857
+    },
+    {
+      "start": 35.8,
+      "end": 36.32,
+      "word": " thermal",
+      "probability": 0.89352
+    },
+    {
+      "start": 36.32,
+      "end": 36.52,
+      "word": " and",
+      "probability": 0.96768
+    },
+    {
+      "start": 36.52,
+      "end": 36.78,
+      "word": " moisture",
+      "probability": 0.90156
+    },
+    {
+      "start": 36.78,
+      "end": 37.1,
+      "word": " anomalies",
+      "probability": 0.99449
+    },
+    {
+      "start": 37.1,
+      "end": 37.72,
+      "word": " and",
+      "probability": 0.61396
+    },
+    {
+      "start": 37.72,
+      "end": 38.06,
+      "word": " instantly",
+      "probability": 0.99071
+    },
+    {
+      "start": 38.06,
+      "end": 38.48,
+      "word": " sending",
+      "probability": 0.99295
+    },
+    {
+      "start": 38.48,
+      "end": 38.72,
+      "word": " leak",
+      "probability": 0.54824
+    },
+    {
+      "start": 38.72,
+      "end": 39.26,
+      "word": " coordinates",
+      "probability": 0.94715
+    },
+    {
+      "start": 39.26,
+      "end": 39.5,
+      "word": " to",
+      "probability": 0.99177
+    },
+    {
+      "start": 39.5,
+      "end": 39.56,
+      "word": " a",
+      "probability": 0.97253
+    },
+    {
+      "start": 39.56,
+      "end": 39.94,
+      "word": " farmer's",
+      "probability": 0.89818
+    },
+    {
+      "start": 39.94,
+      "end": 40.08,
+      "word": " phone",
+      "probability": 0.65029
+    },
+    {
+      "start": 40.08,
+      "end": 40.52,
+      "word": " or",
+      "probability": 0.9567
+    },
+    {
+      "start": 40.52,
+      "end": 40.64,
+      "word": " a",
+      "probability": 0.61058
+    },
+    {
+      "start": 40.64,
+      "end": 40.8,
+      "word": " patch",
+      "probability": 0.14672
+    },
+    {
+      "start": 40.8,
+      "end": 41.1,
+      "word": " board.",
+      "probability": 0.64017
+    },
+    {
+      "start": 41.54,
+      "end": 41.84,
+      "word": " Using",
+      "probability": 0.99128
+    },
+    {
+      "start": 41.84,
+      "end": 42.06,
+      "word": " sentencing",
+      "probability": 0.73952
+    },
+    {
+      "start": 42.06,
+      "end": 42.5,
+      "word": " equipment",
+      "probability": 0.99911
+    },
+    {
+      "start": 42.5,
+      "end": 42.94,
+      "word": " comparable",
+      "probability": 0.8479
+    },
+    {
+      "start": 42.94,
+      "end": 43.24,
+      "word": " to",
+      "probability": 0.98796
+    },
+    {
+      "start": 43.24,
+      "end": 43.38,
+      "word": " that",
+      "probability": 0.99345
+    },
+    {
+      "start": 43.38,
+      "end": 43.56,
+      "word": " using",
+      "probability": 0.61629
+    },
+    {
+      "start": 43.56,
+      "end": 43.8,
+      "word": " a",
+      "probability": 0.94872
+    },
+    {
+      "start": 43.8,
+      "end": 43.98,
+      "word": " thermal",
+      "probability": 0.97708
+    },
+    {
+      "start": 43.98,
+      "end": 44.26,
+      "word": " imaging",
+      "probability": 0.99787
+    },
+    {
+      "start": 44.26,
+      "end": 44.7,
+      "word": " study",
+      "probability": 0.99761
+    },
+    {
+      "start": 44.7,
+      "end": 45.16,
+      "word": " by",
+      "probability": 0.94826
+    },
+    {
+      "start": 45.16,
+      "end": 45.28,
+      "word": " the",
+      "probability": 0.99161
+    },
+    {
+      "start": 45.28,
+      "end": 45.68,
+      "word": " IAS",
+      "probability": 0.97028
+    },
+    {
+      "start": 45.68,
+      "end": 45.84,
+      "word": " in",
+      "probability": 0.81164
+    },
+    {
+      "start": 45.84,
+      "end": 46.18,
+      "word": " Cordoba,",
+      "probability": 0.93847
+    },
+    {
+      "start": 46.38,
+      "end": 46.6,
+      "word": " Spain,",
+      "probability": 0.99814
+    },
+    {
+      "start": 47.02,
+      "end": 47.06,
+      "word": " we",
+      "probability": 0.97599
+    },
+    {
+      "start": 47.06,
+      "end": 47.18,
+      "word": " estimate",
+      "probability": 0.95411
+    },
+    {
+      "start": 47.18,
+      "end": 47.54,
+      "word": " each",
+      "probability": 0.99532
+    },
+    {
+      "start": 47.54,
+      "end": 47.82,
+      "word": " unit",
+      "probability": 0.99942
+    },
+    {
+      "start": 47.82,
+      "end": 48.0,
+      "word": " will",
+      "probability": 0.98368
+    },
+    {
+      "start": 48.0,
+      "end": 48.14,
+      "word": " be",
+      "probability": 0.99794
+    },
+    {
+      "start": 48.14,
+      "end": 48.28,
+      "word": " able",
+      "probability": 0.99456
+    },
+    {
+      "start": 48.28,
+      "end": 48.4,
+      "word": " to",
+      "probability": 0.99694
+    },
+    {
+      "start": 48.4,
+      "end": 48.66,
+      "word": " monitor",
+      "probability": 0.99877
+    },
+    {
+      "start": 48.66,
+      "end": 48.82,
+      "word": " it",
+      "probability": 0.47988
+    },
+    {
+      "start": 48.82,
+      "end": 48.92,
+      "word": " up",
+      "probability": 0.99297
+    },
+    {
+      "start": 48.92,
+      "end": 49.08,
+      "word": " to",
+      "probability": 0.99616
+    },
+    {
+      "start": 49.08,
+      "end": 49.32,
+      "word": " 90",
+      "probability": 0.97795
+    },
+    {
+      "start": 49.32,
+      "end": 49.68,
+      "word": " acres",
+      "probability": 0.99658
+    },
+    {
+      "start": 49.68,
+      "end": 49.88,
+      "word": " at",
+      "probability": 0.99584
+    },
+    {
+      "start": 49.88,
+      "end": 49.92,
+      "word": " a",
+      "probability": 0.99743
+    },
+    {
+      "start": 49.92,
+      "end": 50.22,
+      "word": " time,",
+      "probability": 0.99964
+    },
+    {
+      "start": 50.52,
+      "end": 50.8,
+      "word": " making",
+      "probability": 0.99828
+    },
+    {
+      "start": 50.8,
+      "end": 51.12,
+      "word": " Orchard",
+      "probability": 0.98584
+    },
+    {
+      "start": 51.12,
+      "end": 51.28,
+      "word": " Eye",
+      "probability": 0.99006
+    },
+    {
+      "start": 51.28,
+      "end": 51.6,
+      "word": " efficient",
+      "probability": 0.99365
+    },
+    {
+      "start": 51.6,
+      "end": 52.02,
+      "word": " and",
+      "probability": 0.98942
+    },
+    {
+      "start": 52.02,
+      "end": 52.3,
+      "word": " scalable",
+      "probability": 0.99572
+    },
+    {
+      "start": 52.3,
+      "end": 52.56,
+      "word": " from",
+      "probability": 0.7897
+    },
+    {
+      "start": 52.56,
+      "end": 52.72,
+      "word": " mid",
+      "probability": 0.96206
+    },
+    {
+      "start": 52.72,
+      "end": 52.86,
+      "word": " to",
+      "probability": 0.96613
+    },
+    {
+      "start": 52.86,
+      "end": 53.02,
+      "word": " large",
+      "probability": 0.99653
+    },
+    {
+      "start": 53.02,
+      "end": 53.26,
+      "word": " size",
+      "probability": 0.76381
+    },
+    {
+      "start": 53.26,
+      "end": 53.52,
+      "word": " farms.",
+      "probability": 0.98235
+    },
+    {
+      "start": 53.52,
+      "end": 54.18,
+      "word": " To",
+      "probability": 0.14353
+    },
+    {
+      "start": 54.18,
+      "end": 54.42,
+      "word": " support",
+      "probability": 0.98319
+    },
+    {
+      "start": 54.42,
+      "end": 54.66,
+      "word": " the",
+      "probability": 0.89623
+    },
+    {
+      "start": 54.66,
+      "end": 54.9,
+      "word": " system",
+      "probability": 0.95294
+    },
+    {
+      "start": 54.9,
+      "end": 55.08,
+      "word": " in",
+      "probability": 0.52504
+    },
+    {
+      "start": 55.08,
+      "end": 55.14,
+      "word": " the",
+      "probability": 0.96944
+    },
+    {
+      "start": 55.14,
+      "end": 55.36,
+      "word": " field,",
+      "probability": 0.90568
+    },
+    {
+      "start": 55.56,
+      "end": 55.58,
+      "word": " we",
+      "probability": 0.98839
+    },
+    {
+      "start": 55.58,
+      "end": 55.8,
+      "word": " designed",
+      "probability": 0.96968
+    },
+    {
+      "start": 55.8,
+      "end": 55.98,
+      "word": " a",
+      "probability": 0.97682
+    },
+    {
+      "start": 55.98,
+      "end": 56.22,
+      "word": " rugged,",
+      "probability": 0.99544
+    },
+    {
+      "start": 56.22,
+      "end": 56.78,
+      "word": " lightweight",
+      "probability": 0.9813
+    },
+    {
+      "start": 56.78,
+      "end": 57.28,
+      "word": " 3D",
+      "probability": 0.67278
+    },
+    {
+      "start": 57.28,
+      "end": 57.48,
+      "word": " printed",
+      "probability": 0.95561
+    },
+    {
+      "start": 57.48,
+      "end": 57.78,
+      "word": " casing",
+      "probability": 0.99713
+    },
+    {
+      "start": 57.78,
+      "end": 58.42,
+      "word": " that",
+      "probability": 0.93537
+    },
+    {
+      "start": 58.42,
+      "end": 58.82,
+      "word": " houses",
+      "probability": 0.98267
+    },
+    {
+      "start": 58.82,
+      "end": 59.1,
+      "word": " all",
+      "probability": 0.97874
+    },
+    {
+      "start": 59.1,
+      "end": 59.4,
+      "word": " sensing",
+      "probability": 0.09927
+    },
+    {
+      "start": 59.4,
+      "end": 59.68,
+      "word": " equipment.",
+      "probability": 0.99876
+    },
+    {
+      "start": 60.32,
+      "end": 60.52,
+      "word": " It's",
+      "probability": 0.95453
+    },
+    {
+      "start": 60.52,
+      "end": 60.64,
+      "word": " built",
+      "probability": 0.99869
+    },
+    {
+      "start": 60.64,
+      "end": 60.82,
+      "word": " into",
+      "probability": 0.59239
+    },
+    {
+      "start": 60.82,
+      "end": 61.28,
+      "word": " tough",
+      "probability": 0.62176
+    },
+    {
+      "start": 61.28,
+      "end": 61.7,
+      "word": " agricultural",
+      "probability": 0.80582
+    },
+    {
+      "start": 61.7,
+      "end": 62.3,
+      "word": " environments,",
+      "probability": 0.89824
+    },
+    {
+      "start": 62.92,
+      "end": 62.94,
+      "word": " and",
+      "probability": 0.98558
+    },
+    {
+      "start": 62.94,
+      "end": 63.1,
+      "word": " we've",
+      "probability": 0.96652
+    },
+    {
+      "start": 63.1,
+      "end": 63.32,
+      "word": " always",
+      "probability": 0.11322
+    },
+    {
+      "start": 63.32,
+      "end": 64.12,
+      "word": " prototyped",
+      "probability": 0.98246
+    },
+    {
+      "start": 64.12,
+      "end": 64.3,
+      "word": " the",
+      "probability": 0.98113
+    },
+    {
+      "start": 64.3,
+      "end": 64.48,
+      "word": " casing",
+      "probability": 0.99556
+    },
+    {
+      "start": 64.48,
+      "end": 65.04,
+      "word": " and",
+      "probability": 0.98511
+    },
+    {
+      "start": 65.04,
+      "end": 65.18,
+      "word": " the",
+      "probability": 0.92175
+    },
+    {
+      "start": 65.18,
+      "end": 65.36,
+      "word": " balloon",
+      "probability": 0.94942
+    },
+    {
+      "start": 65.36,
+      "end": 65.6,
+      "word": " to",
+      "probability": 0.96743
+    },
+    {
+      "start": 65.6,
+      "end": 65.88,
+      "word": " demonstrate",
+      "probability": 0.99548
+    },
+    {
+      "start": 65.88,
+      "end": 66.38,
+      "word": " functionality",
+      "probability": 0.99752
+    },
+    {
+      "start": 66.38,
+      "end": 67.2,
+      "word": " and",
+      "probability": 0.95154
+    },
+    {
+      "start": 67.2,
+      "end": 67.58,
+      "word": " durability",
+      "probability": 0.98601
+    },
+    {
+      "start": 67.58,
+      "end": 68.0,
+      "word": " under",
+      "probability": 0.89004
+    },
+    {
+      "start": 68.0,
+      "end": 68.3,
+      "word": " real",
+      "probability": 0.99278
+    },
+    {
+      "start": 68.3,
+      "end": 68.78,
+      "word": " world",
+      "probability": 0.6814
+    },
+    {
+      "start": 68.78,
+      "end": 69.22,
+      "word": " conditions.",
+      "probability": 0.99415
+    },
+    {
+      "start": 69.88,
+      "end": 69.98,
+      "word": " Each",
+      "probability": 0.93918
+    },
+    {
+      "start": 69.98,
+      "end": 70.28,
+      "word": " unit",
+      "probability": 0.99729
+    },
+    {
+      "start": 70.28,
+      "end": 70.5,
+      "word": " costs",
+      "probability": 0.93373
+    },
+    {
+      "start": 70.5,
+      "end": 71.06,
+      "word": " $435",
+      "probability": 0.9715
+    },
+    {
+      "start": 71.06,
+      "end": 72.3,
+      "word": " produce,",
+      "probability": 0.98716
+    },
+    {
+      "start": 72.5,
+      "end": 72.54,
+      "word": " and",
+      "probability": 0.99076
+    },
+    {
+      "start": 72.54,
+      "end": 72.62,
+      "word": " we",
+      "probability": 0.96918
+    },
+    {
+      "start": 72.62,
+      "end": 72.78,
+      "word": " plan",
+      "probability": 0.96727
+    },
+    {
+      "start": 72.78,
+      "end": 72.94,
+      "word": " to",
+      "probability": 0.99483
+    },
+    {
+      "start": 72.94,
+      "end": 73.14,
+      "word": " sell",
+      "probability": 0.99616
+    },
+    {
+      "start": 73.14,
+      "end": 73.36,
+      "word": " them",
+      "probability": 0.98586
+    },
+    {
+      "start": 73.36,
+      "end": 73.66,
+      "word": " for",
+      "probability": 0.97925
+    },
+    {
+      "start": 73.66,
+      "end": 74.16,
+      "word": " $870.",
+      "probability": 0.96235
+    },
+    {
+      "start": 75.16,
+      "end": 75.48,
+      "word": " That's",
+      "probability": 0.98651
+    },
+    {
+      "start": 75.48,
+      "end": 75.64,
+      "word": " half",
+      "probability": 0.98091
+    },
+    {
+      "start": 75.64,
+      "end": 75.82,
+      "word": " the",
+      "probability": 0.97421
+    },
+    {
+      "start": 75.82,
+      "end": 76.04,
+      "word": " price",
+      "probability": 0.99941
+    },
+    {
+      "start": 76.04,
+      "end": 76.24,
+      "word": " of",
+      "probability": 0.99317
+    },
+    {
+      "start": 76.24,
+      "end": 76.32,
+      "word": " a",
+      "probability": 0.97251
+    },
+    {
+      "start": 76.32,
+      "end": 76.54,
+      "word": " traditional",
+      "probability": 0.99721
+    },
+    {
+      "start": 76.54,
+      "end": 76.96,
+      "word": " drone",
+      "probability": 0.99221
+    },
+    {
+      "start": 76.96,
+      "end": 77.48,
+      "word": " or",
+      "probability": 0.91278
+    },
+    {
+      "start": 77.48,
+      "end": 77.76,
+      "word": " satellite",
+      "probability": 0.97661
+    },
+    {
+      "start": 77.76,
+      "end": 78.08,
+      "word": "-based",
+      "probability": 0.82475
+    },
+    {
+      "start": 78.08,
+      "end": 78.44,
+      "word": " solution.",
+      "probability": 0.99107
+    },
+    {
+      "start": 78.44,
+      "end": 79.3,
+      "word": " According",
+      "probability": 0.2505
+    },
+    {
+      "start": 79.3,
+      "end": 79.48,
+      "word": " to",
+      "probability": 0.9897
+    },
+    {
+      "start": 79.48,
+      "end": 79.56,
+      "word": " our",
+      "probability": 0.97426
+    },
+    {
+      "start": 79.56,
+      "end": 80.14,
+      "word": " estimations,",
+      "probability": 0.52286
+    },
+    {
+      "start": 80.28,
+      "end": 80.36,
+      "word": " a",
+      "probability": 0.96017
+    },
+    {
+      "start": 80.36,
+      "end": 80.6,
+      "word": " single",
+      "probability": 0.89805
+    },
+    {
+      "start": 80.6,
+      "end": 81.02,
+      "word": " season,",
+      "probability": 0.95273
+    },
+    {
+      "start": 81.36,
+      "end": 81.8,
+      "word": " orchardite",
+      "probability": 0.33669
+    },
+    {
+      "start": 81.8,
+      "end": 81.96,
+      "word": " can",
+      "probability": 0.99543
+    },
+    {
+      "start": 81.96,
+      "end": 82.18,
+      "word": " save",
+      "probability": 0.98435
+    },
+    {
+      "start": 82.18,
+      "end": 82.42,
+      "word": " farmers",
+      "probability": 0.99181
+    },
+    {
+      "start": 82.42,
+      "end": 82.86,
+      "word": " over",
+      "probability": 0.95895
+    },
+    {
+      "start": 82.86,
+      "end": 83.26,
+      "word": " 40",
+      "probability": 0.91531
+    },
+    {
+      "start": 83.26,
+      "end": 83.72,
+      "word": ",000",
+      "probability": 0.97041
+    },
+    {
+      "start": 83.72,
+      "end": 83.98,
+      "word": " gallons",
+      "probability": 0.99595
+    },
+    {
+      "start": 83.98,
+      "end": 84.22,
+      "word": " of",
+      "probability": 0.9958
+    },
+    {
+      "start": 84.22,
+      "end": 84.46,
+      "word": " water,",
+      "probability": 0.99494
+    },
+    {
+      "start": 84.88,
+      "end": 85.04,
+      "word": " cut",
+      "probability": 0.99391
+    },
+    {
+      "start": 85.04,
+      "end": 85.26,
+      "word": " leak",
+      "probability": 0.59461
+    },
+    {
+      "start": 85.26,
+      "end": 85.66,
+      "word": "-related",
+      "probability": 0.7331
+    },
+    {
+      "start": 85.66,
+      "end": 85.96,
+      "word": " labor",
+      "probability": 0.42707
+    },
+    {
+      "start": 85.96,
+      "end": 86.52,
+      "word": " by",
+      "probability": 0.96815
+    },
+    {
+      "start": 86.52,
+      "end": 86.64,
+      "word": " up",
+      "probability": 0.99468
+    },
+    {
+      "start": 86.64,
+      "end": 86.76,
+      "word": " to",
+      "probability": 0.99357
+    },
+    {
+      "start": 86.76,
+      "end": 86.96,
+      "word": " 80",
+      "probability": 0.99585
+    },
+    {
+      "start": 86.96,
+      "end": 87.38,
+      "word": "%",
+      "probability": 0.39968
+    },
+    {
+      "start": 87.38,
+      "end": 87.9,
+      "word": " and",
+      "probability": 0.98898
+    },
+    {
+      "start": 87.9,
+      "end": 88.1,
+      "word": " save",
+      "probability": 0.99623
+    },
+    {
+      "start": 88.1,
+      "end": 88.26,
+      "word": " up",
+      "probability": 0.99699
+    },
+    {
+      "start": 88.26,
+      "end": 88.36,
+      "word": " to",
+      "probability": 0.99124
+    },
+    {
+      "start": 88.36,
+      "end": 88.68,
+      "word": " $7",
+      "probability": 0.92641
+    },
+    {
+      "start": 88.68,
+      "end": 89.42,
+      "word": ",000",
+      "probability": 0.988
+    },
+    {
+      "start": 89.42,
+      "end": 89.76,
+      "word": " per",
+      "probability": 0.97712
+    },
+    {
+      "start": 89.76,
+      "end": 90.18,
+      "word": " orchard.",
+      "probability": 0.99259
+    },
+    {
+      "start": 90.62,
+      "end": 90.92,
+      "word": " And",
+      "probability": 0.96755
+    },
+    {
+      "start": 90.92,
+      "end": 91.06,
+      "word": " we're",
+      "probability": 0.97816
+    },
+    {
+      "start": 91.06,
+      "end": 91.22,
+      "word": " thinking",
+      "probability": 0.99647
+    },
+    {
+      "start": 91.22,
+      "end": 91.66,
+      "word": " beyond",
+      "probability": 0.98407
+    },
+    {
+      "start": 91.66,
+      "end": 91.94,
+      "word": " just",
+      "probability": 0.98093
+    },
+    {
+      "start": 91.94,
+      "end": 92.18,
+      "word": " leaks.",
+      "probability": 0.90837
+    },
+    {
+      "start": 92.72,
+      "end": 92.78,
+      "word": " Our",
+      "probability": 0.99779
+    },
+    {
+      "start": 92.78,
+      "end": 92.96,
+      "word": " stretch",
+      "probability": 0.97301
+    },
+    {
+      "start": 92.96,
+      "end": 93.3,
+      "word": " goal",
+      "probability": 0.99796
+    },
+    {
+      "start": 93.3,
+      "end": 93.48,
+      "word": " is",
+      "probability": 0.99749
+    },
+    {
+      "start": 93.48,
+      "end": 93.62,
+      "word": " to",
+      "probability": 0.99852
+    },
+    {
+      "start": 93.62,
+      "end": 93.8,
+      "word": " equip",
+      "probability": 0.99542
+    },
+    {
+      "start": 93.8,
+      "end": 94.42,
+      "word": " orchardite",
+      "probability": 0.97987
+    },
+    {
+      "start": 94.42,
+      "end": 94.56,
+      "word": " with",
+      "probability": 0.99795
+    },
+    {
+      "start": 94.56,
+      "end": 94.78,
+      "word": " multi",
+      "probability": 0.59278
+    },
+    {
+      "start": 94.78,
+      "end": 95.3,
+      "word": "-spectral",
+      "probability": 0.95108
+    },
+    {
+      "start": 95.3,
+      "end": 95.54,
+      "word": " cameras",
+      "probability": 0.99747
+    },
+    {
+      "start": 95.54,
+      "end": 96.18,
+      "word": " that",
+      "probability": 0.98705
+    },
+    {
+      "start": 96.18,
+      "end": 96.5,
+      "word": " detect",
+      "probability": 0.99857
+    },
+    {
+      "start": 96.5,
+      "end": 96.84,
+      "word": " early",
+      "probability": 0.99734
+    },
+    {
+      "start": 96.84,
+      "end": 97.16,
+      "word": " signs",
+      "probability": 0.99723
+    },
+    {
+      "start": 97.16,
+      "end": 97.36,
+      "word": " of",
+      "probability": 0.99875
+    },
+    {
+      "start": 97.36,
+      "end": 97.68,
+      "word": " nitrogen",
+      "probability": 0.96193
+    },
+    {
+      "start": 97.68,
+      "end": 98.26,
+      "word": " deficiencies,",
+      "probability": 0.99871
+    },
+    {
+      "start": 98.74,
+      "end": 98.98,
+      "word": " helping",
+      "probability": 0.99335
+    },
+    {
+      "start": 98.98,
+      "end": 99.32,
+      "word": " farmers",
+      "probability": 0.998
+    },
+    {
+      "start": 99.32,
+      "end": 100.0,
+      "word": " optimize",
+      "probability": 0.97798
+    },
+    {
+      "start": 100.0,
+      "end": 100.3,
+      "word": " fertilizer",
+      "probability": 0.98148
+    },
+    {
+      "start": 100.3,
+      "end": 100.82,
+      "word": " use",
+      "probability": 0.99759
+    },
+    {
+      "start": 100.82,
+      "end": 101.4,
+      "word": " and",
+      "probability": 0.70579
+    },
+    {
+      "start": 101.4,
+      "end": 101.78,
+      "word": " improve",
+      "probability": 0.99588
+    },
+    {
+      "start": 101.78,
+      "end": 102.1,
+      "word": " long",
+      "probability": 0.99431
+    },
+    {
+      "start": 102.1,
+      "end": 102.4,
+      "word": "-term",
+      "probability": 0.95418
+    },
+    {
+      "start": 102.4,
+      "end": 102.64,
+      "word": " free",
+      "probability": 0.89611
+    },
+    {
+      "start": 102.64,
+      "end": 102.82,
+      "word": " health.",
+      "probability": 0.96874
+    },
+    {
+      "start": 103.26,
+      "end": 103.76,
+      "word": " With",
+      "probability": 0.96772
+    },
+    {
+      "start": 103.76,
+      "end": 103.92,
+      "word": " your",
+      "probability": 0.98745
+    },
+    {
+      "start": 103.92,
+      "end": 104.2,
+      "word": " support,",
+      "probability": 0.99921
+    },
+    {
+      "start": 104.5,
+      "end": 104.68,
+      "word": " we'll",
+      "probability": 0.96802
+    },
+    {
+      "start": 104.68,
+      "end": 105.02,
+      "word": " expand",
+      "probability": 0.96981
+    },
+    {
+      "start": 105.02,
+      "end": 105.42,
+      "word": " pilot",
+      "probability": 0.94037
+    },
+    {
+      "start": 105.42,
+      "end": 105.84,
+      "word": " testing,",
+      "probability": 0.99848
+    },
+    {
+      "start": 106.28,
+      "end": 106.38,
+      "word": " refine",
+      "probability": 0.95661
+    },
+    {
+      "start": 106.38,
+      "end": 106.68,
+      "word": " our",
+      "probability": 0.99113
+    },
+    {
+      "start": 106.68,
+      "end": 106.98,
+      "word": " analytics",
+      "probability": 0.99105
+    },
+    {
+      "start": 106.98,
+      "end": 107.56,
+      "word": " platform,",
+      "probability": 0.98746
+    },
+    {
+      "start": 107.56,
+      "end": 108.18,
+      "word": " and",
+      "probability": 0.47024
+    },
+    {
+      "start": 108.18,
+      "end": 108.44,
+      "word": " bring",
+      "probability": 0.96835
+    },
+    {
+      "start": 108.44,
+      "end": 108.84,
+      "word": " orchard",
+      "probability": 0.69853
+    },
+    {
+      "start": 108.84,
+      "end": 109.1,
+      "word": " eye",
+      "probability": 0.79166
+    },
+    {
+      "start": 109.1,
+      "end": 109.5,
+      "word": " to",
+      "probability": 0.9811
+    },
+    {
+      "start": 109.5,
+      "end": 109.86,
+      "word": " orches",
+      "probability": 0.69664
+    },
+    {
+      "start": 109.86,
+      "end": 110.24,
+      "word": " across",
+      "probability": 0.99137
+    },
+    {
+      "start": 110.24,
+      "end": 111.12,
+      "word": " California.",
+      "probability": 0.97621
+    },
+    {
+      "start": 111.54,
+      "end": 111.72,
+      "word": " Help",
+      "probability": 0.98325
+    },
+    {
+      "start": 111.72,
+      "end": 111.92,
+      "word": " us",
+      "probability": 0.99722
+    },
+    {
+      "start": 111.92,
+      "end": 112.16,
+      "word": " conserve",
+      "probability": 0.99897
+    },
+    {
+      "start": 112.16,
+      "end": 112.72,
+      "word": " water,",
+      "probability": 0.99873
+    },
+    {
+      "start": 113.02,
+      "end": 113.22,
+      "word": " cut",
+      "probability": 0.99359
+    },
+    {
+      "start": 113.22,
+      "end": 113.5,
+      "word": " waste,",
+      "probability": 0.9941
+    },
+    {
+      "start": 113.78,
+      "end": 113.8,
+      "word": " and",
+      "probability": 0.99692
+    },
+    {
+      "start": 113.8,
+      "end": 113.98,
+      "word": " make",
+      "probability": 0.96594
+    },
+    {
+      "start": 113.98,
+      "end": 114.24,
+      "word": " sustainable",
+      "probability": 0.99265
+    },
+    {
+      "start": 114.24,
+      "end": 114.86,
+      "word": " agriculture",
+      "probability": 0.99871
+    },
+    {
+      "start": 114.86,
+      "end": 115.56,
+      "word": " more",
+      "probability": 0.99685
+    },
+    {
+      "start": 115.56,
+      "end": 116.06,
+      "word": " accessible.",
+      "probability": 0.99826
+    },
+    {
+      "start": 116.78,
+      "end": 116.88,
+      "word": " One",
+      "probability": 0.95425
+    },
+    {
+      "start": 116.88,
+      "end": 117.16,
+      "word": " balloon",
+      "probability": 0.99565
+    },
+    {
+      "start": 117.16,
+      "end": 117.7,
+      "word": " at",
+      "probability": 0.99216
+    },
+    {
+      "start": 117.7,
+      "end": 117.82,
+      "word": " a",
+      "probability": 0.99635
+    },
+    {
+      "start": 117.82,
+      "end": 118.1,
+      "word": " time.",
+      "probability": 0.99931
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.54,
+      "text": " California agriculture is facing a major challenge. Every year, orchard includes millions of gallons"
+    },
+    {
+      "start": 4.54,
+      "end": 9.46,
+      "text": " of water and thousands of dollars because of hidden irrigation meats. Our market research"
+    },
+    {
+      "start": 9.46,
+      "end": 14.02,
+      "text": " shows that farmers experience water loss with nearly every irrigation cycle. Pipes are frequently"
+    },
+    {
+      "start": 14.02,
+      "end": 18.84,
+      "text": " damaged by animals, shifting soil, and general wear. Locating these lakes takes hours of manual"
+    },
+    {
+      "start": 18.84,
+      "end": 25.02,
+      "text": " labor costing farmers up to $7,000 per season per orchard in a wasted water, lost productivity,"
+    },
+    {
+      "start": 25.02,
+      "end": 26.46,
+      "text": " activity, and replanting cause."
+    },
+    {
+      "start": 27.62,
+      "end": 31.68,
+      "text": " That's why we created Orchard Eye, a weather balloon system that uses infrared imaging to"
+    },
+    {
+      "start": 31.68,
+      "end": 33.1,
+      "text": " detect irrigation leaks from above."
+    },
+    {
+      "start": 33.62,
+      "end": 38.06,
+      "text": " The system scans large areas of farmland identifying thermal and moisture anomalies and instantly"
+    },
+    {
+      "start": 38.06,
+      "end": 41.1,
+      "text": " sending leak coordinates to a farmer's phone or a patch board."
+    },
+    {
+      "start": 41.54,
+      "end": 45.84,
+      "text": " Using sentencing equipment comparable to that using a thermal imaging study by the IAS in"
+    },
+    {
+      "start": 45.84,
+      "end": 50.22,
+      "text": " Cordoba, Spain, we estimate each unit will be able to monitor it up to 90 acres at a time,"
+    },
+    {
+      "start": 50.52,
+      "end": 53.52,
+      "text": " making Orchard Eye efficient and scalable from mid to large size farms."
+    },
+    {
+      "start": 53.52,
+      "end": 58.42,
+      "text": " To support the system in the field, we designed a rugged, lightweight 3D printed casing that"
+    },
+    {
+      "start": 58.42,
+      "end": 59.68,
+      "text": " securely houses all sensing equipment."
+    },
+    {
+      "start": 60.32,
+      "end": 64.48,
+      "text": " It's built into tough agricultural environments, and we've always prototyped both the casing"
+    },
+    {
+      "start": 64.48,
+      "end": 69.22,
+      "text": " and the balloon to demonstrate functionality and durability under real world conditions."
+    },
+    {
+      "start": 69.88,
+      "end": 74.16,
+      "text": " Each unit costs $435 to produce, and we plan to sell them for $870."
+    },
+    {
+      "start": 75.16,
+      "end": 78.44,
+      "text": " That's half the price of a traditional drone or satellite-based solution."
+    },
+    {
+      "start": 78.44,
+      "end": 81.02,
+      "text": " According to our estimations, in a single season,"
+    },
+    {
+      "start": 81.36,
+      "end": 84.46,
+      "text": " orchardite can save farmers over 40,000 gallons of water,"
+    },
+    {
+      "start": 84.88,
+      "end": 87.38,
+      "text": " cut leak-related labor by up to 80%"
+    },
+    {
+      "start": 87.38,
+      "end": 90.18,
+      "text": " and save up to $7,000 per orchard."
+    },
+    {
+      "start": 90.62,
+      "end": 92.18,
+      "text": " And we're thinking beyond just leaks."
+    },
+    {
+      "start": 92.72,
+      "end": 94.42,
+      "text": " Our stretch goal is to equip orchardite"
+    },
+    {
+      "start": 94.42,
+      "end": 97.16,
+      "text": " with multi-spectral cameras that detect early signs"
+    },
+    {
+      "start": 97.16,
+      "end": 98.26,
+      "text": " of nitrogen deficiencies,"
+    },
+    {
+      "start": 98.74,
+      "end": 100.82,
+      "text": " helping farmers optimize fertilizer use"
+    },
+    {
+      "start": 100.82,
+      "end": 102.82,
+      "text": " and improve long-term free health."
+    },
+    {
+      "start": 103.26,
+      "end": 105.84,
+      "text": " With your support, we'll expand pilot testing,"
+    },
+    {
+      "start": 106.28,
+      "end": 107.56,
+      "text": " refine our analytics platform,"
+    },
+    {
+      "start": 107.56,
+      "end": 113.22,
+      "text": " and bring orchard eye to orches across California. Help us conserve water, cut"
+    },
+    {
+      "start": 113.22,
+      "end": 118.1,
+      "text": " waste, and make sustainable agriculture more accessible. One balloon at a time."
+    }
+  ],
+  "created_at": "2026-12-07T13:28:22.706421+08:00"
+}

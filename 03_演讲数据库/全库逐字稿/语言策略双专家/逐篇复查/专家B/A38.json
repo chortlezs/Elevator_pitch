@@ -1,0 +1,61 @@
+{
+  "id": "A38",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we have great confidence that CO2 emissions are responsible for man-made climate change but there's still a lot about climate change that we don't know",
+      "occurrence": 0,
+      "reason": "we可能指气候科研共同体，也可能以共同立场纳入听众；需语境核实。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "this means that the amount of CO2 we measured today in a milliony old ice core may not literally correspond to the amount of CO2 in the atmosphere a million years ago",
+      "occurrence": 0,
+      "reason": "将扩散问题解释为古气候测值与历史真实量不一致。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "the diffusion model is a piece of code that uses some fancy math to calculate the amount of CO2 presentence in an ice core at each time step",
+      "occurrence": 0,
+      "reason": "通俗解释扩散模型。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we can have better confidence in what our past climate was like and even better confidence in what our future climate might be like",
+      "occurrence": 0,
+      "reason": "we/our把意义扩展到共同气候认识。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "thanks for watching",
+      "occurrence": 0,
+      "reason": "直接面向观看者致谢但省略you，指称边界不确定。",
+      "uncertain": true
+    }
+  ],
+  "notes": "测量与模型分析的we偏研究执行者，未全部当观众指称。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "修订观众指称：we可能指气候科研共同体，也可能以共同立场纳入听众；需语境核实。"
+    ],
+    "review_note": "重读全文；开头we可能科研共同体，非保证包容听众，改不确定；模型释义与扩散意义重述保留。"
+  },
+  "cross_review": {
+    "note": "重读全文；开头we可能科研共同体，非保证包容听众，改不确定；模型释义与扩散意义重述保留。 交叉查看A本稿全部意见后，按原文调整了1项范围/功能/不确定说明。 当前保留定义、观众指称、重述；2处仍待确认。",
+    "changes": [
+      "交叉增补观众指称：直接面向观看者致谢但省略you，指称边界不确定。"
+    ]
+  }
+}

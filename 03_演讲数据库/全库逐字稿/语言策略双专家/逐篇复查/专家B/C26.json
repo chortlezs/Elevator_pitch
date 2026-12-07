@@ -1,0 +1,43 @@
+{
+  "id": "C26",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "greetings future employer",
+      "occurrence": 0,
+      "reason": "称呼潜在雇主。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "check out my portfolio and contact me through my email",
+      "occurrence": 0,
+      "reason": "要求查看作品并联系。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "I've done so many programs from spots volunteering professional costs multimedia even a technical professional organization and many more",
+      "occurrence": 0,
+      "reason": "列举多种活动说明programs，但字幕错识且可能仅履历列表。",
+      "uncertain": true
+    }
+  ],
+  "notes": "专有名词、年龄前后矛盾与问句残片较多，保留错识，不强标不完整提问。 学历、年龄、项目名字幕错识明显，保留原文不以错误信息推元数据。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "重读全文；未来雇主称呼和作品集指令明确，列表是个人经历不强归举例；senior one工具释义字幕不够可靠未补。"
+  },
+  "cross_review": {
+    "note": "重读全文；未来雇主称呼和作品集指令明确，列表是个人经历不强归举例；senior one工具释义字幕不够可靠未补。 交叉查看A本稿全部意见后，按原文调整了1项范围/功能/不确定说明。 当前保留举例、指令、观众指称；1处仍待确认。",
+    "changes": [
+      "交叉增补举例：列举多种活动说明programs，但字幕错识且可能仅履历列表。"
+    ]
+  }
+}

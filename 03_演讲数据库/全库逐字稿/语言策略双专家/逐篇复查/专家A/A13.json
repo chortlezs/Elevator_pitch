@@ -1,0 +1,110 @@
+{
+  "id": "A13",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "In our hyper-connected society",
+      "occurrence": 0,
+      "reason": "our将听众纳入信息过载的社会背景。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "our ability to learn and make informed decisions effectively.",
+      "occurrence": 0,
+      "reason": "our联系听众共同的信息处理困难。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "a talking avatar that acts as your personal knowledge curator.",
+      "occurrence": 0,
+      "reason": "以个人知识策展人解释会话化数字人的角色。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "designed to intelligently navigate, filter, and synthesize information for you.",
+      "occurrence": 0,
+      "reason": "you明确指向潜在听众用户。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "a talking avatar that acts as your personal knowledge curator.",
+      "occurrence": 0,
+      "reason": "your将系统角色联系听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "topics you care about",
+      "occurrence": 0,
+      "reason": "以you指向听众个人兴趣。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "to deepen your understanding.",
+      "occurrence": 0,
+      "reason": "your将内容获取利益指向听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "明确向听众致谢。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "the velocity and volume of digital information creates a significant challenge: cognitive overload.",
+      "occurrence": 0,
+      "reason": "交叉复核采纳：先描述信息量与速度带来的负担，再命名为认知超载。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "a conversational interface—a talking avatar that acts as your personal knowledge curator.",
+      "occurrence": 0,
+      "reason": "交叉复核采纳：以会说话的化身解释会话界面。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "our relationship with information",
+      "occurrence": 0,
+      "reason": "交叉复核采纳：our可能共同包含听众的信息关系。",
+      "uncertain": false
+    }
+  ],
+  "notes": "数字孪生化身自述，不据此确认真人现场；系统定义与功能介绍重叠，保守不另标定义。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "A13：复读本篇与B独立结果后，与B核对同一观众指称功能，统一为完整分句原文范围。；参考B并复核全文后补定义候选：the velocity and volume of digital information creates a sig；参考B并复核全文后补定义候选：a conversational interface—a talking avatar that acts as you（不确定）。仍有1处依角色、字幕或分类边界待确认。",
+    "changes": [
+      "与B核对同一观众指称功能，统一为完整分句原文范围。",
+      "参考B并复核全文后补定义候选：the velocity and volume of digital information creates a sig",
+      "参考B并复核全文后补定义候选：a conversational interface—a talking avatar that acts as you（不确定）",
+      "参考B并复核全文后补观众指称候选：our relationship with information"
+    ]
+  }
+}

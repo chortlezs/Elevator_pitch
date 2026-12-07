@@ -1,0 +1,53 @@
+{
+  "id": "V63",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Let's face it",
+      "occurrence": 0,
+      "reason": "邀请听众正视性别理解差异。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Let's face it",
+      "occurrence": 0,
+      "reason": "let us将听众纳入共同认识。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "诉诸共享知识",
+      "quote": "sometimes men just don't understand women and that's okay.",
+      "occurrence": 0,
+      "reason": "将男女理解差异呈现为共同可承认经验。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "We don't expect you to all the time",
+      "occurrence": 0,
+      "reason": "you直接称呼男性听众，we指女性群体。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "an iPhone app for us, understood us better.",
+      "occurrence": 0,
+      "reason": "us指女性群体，可能包括现场女性但受众指向不足。",
+      "uncertain": true
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

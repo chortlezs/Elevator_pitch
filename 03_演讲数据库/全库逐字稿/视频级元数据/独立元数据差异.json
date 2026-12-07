@@ -1,0 +1,4792 @@
+{
+  "counts": {
+    "purpose": 114,
+    "audience_type": 82,
+    "format": 53,
+    "context": 3
+  },
+  "videos": {
+    "A01": {
+      "purpose": {
+        "a": {
+          "value": "向听众说明废塑料转石墨的研究及价值",
+          "status": "supported",
+          "evidence": "逐字稿：“I upcycle waste plastics into graphite”",
+          "source": "共同逐字稿 A01；https://www.youtube.com/watch?v=eahdd3H3Y2A",
+          "alternatives": []
+        },
+        "b": {
+          "value": "解释废塑料转化为电池石墨的研究及环境价值",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=eahdd3H3Y2A",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "缓存描述为跨学科Materials Research Institute电梯演讲活动，推测听众具一定科研背景但非本细分领域；未核听众名单。",
+          "source": "既有来源记录：https://www.mri.psu.edu/news/videos/series/2026-ppg-millennium-cafe-elevator-pitch-winners-playlist；原视频：https://www.youtube.com/watch?v=eahdd3H3Y2A",
+          "alternatives": []
+        },
+        "b": {
+          "value": "普通听众",
+          "status": "inferred",
+          "evidence": "全文以生活问题和通俗解释向非专业对象介绍研究，但来源未披露听众实际构成。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=eahdd3H3Y2A",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        }
+      }
+    },
+    "A02": {
+      "purpose": {
+        "a": {
+          "value": "解释代谢模型在可持续航空燃料中的作用",
+          "status": "supported",
+          "evidence": "逐字稿：“We need a tool that can decrypt how they operate”",
+          "source": "共同逐字稿 A02；https://www.youtube.com/watch?v=75aX76TbPd4",
+          "alternatives": []
+        },
+        "b": {
+          "value": "解释代谢模型怎样帮助生产可持续航空燃料",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=75aX76TbPd4",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "缓存描述为跨学科Materials Research Institute电梯演讲活动，推测听众具一定科研背景但非本细分领域；未核听众名单。",
+          "source": "既有来源记录：https://www.mri.psu.edu/news/videos/series/2026-ppg-millennium-cafe-elevator-pitch-winners-playlist；原视频：https://www.youtube.com/watch?v=75aX76TbPd4",
+          "alternatives": []
+        },
+        "b": {
+          "value": "普通听众",
+          "status": "inferred",
+          "evidence": "全文以生活问题和通俗解释向非专业对象介绍研究，但来源未披露听众实际构成。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=75aX76TbPd4",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        }
+      }
+    },
+    "A03": {
+      "purpose": {
+        "a": {
+          "value": "解释纳米磁体随机数生成方案",
+          "status": "supported",
+          "evidence": "逐字稿：“you have captured the random number generator djinn in a bottle”",
+          "source": "共同逐字稿 A03；https://www.youtube.com/watch?v=D1eAelbEMew",
+          "alternatives": []
+        },
+        "b": {
+          "value": "解释紧凑随机数发生器方案及数据安全意义",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=D1eAelbEMew",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "缓存描述为跨学科Materials Research Institute电梯演讲活动，推测听众具一定科研背景但非本细分领域；未核听众名单。",
+          "source": "既有来源记录：https://www.mri.psu.edu/news/videos/series/2026-ppg-millennium-cafe-elevator-pitch-winners-playlist；原视频：https://www.youtube.com/watch?v=D1eAelbEMew",
+          "alternatives": []
+        },
+        "b": {
+          "value": "普通听众",
+          "status": "inferred",
+          "evidence": "全文以生活问题和通俗解释向非专业对象介绍研究，但来源未披露听众实际构成。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=D1eAelbEMew",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        }
+      }
+    },
+    "A04": {
+      "purpose": {
+        "a": {
+          "value": "介绍冻土材料研究与气候风险的关联",
+          "status": "supported",
+          "evidence": "逐字稿：“Our goal is to help satellites detect the earliest warning signs of thaw”",
+          "source": "共同逐字稿 A04；https://www.youtube.com/watch?v=ynfagi6JF9I",
+          "alternatives": []
+        },
+        "b": {
+          "value": "解释冻土研究与气候变化的关联及监测价值",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=ynfagi6JF9I",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "缓存描述为跨学科Materials Research Institute电梯演讲活动，推测听众具一定科研背景但非本细分领域；未核听众名单。",
+          "source": "既有来源记录：https://www.mri.psu.edu/news/videos/series/2026-ppg-millennium-cafe-elevator-pitch-winners-playlist；原视频：https://www.youtube.com/watch?v=ynfagi6JF9I",
+          "alternatives": []
+        },
+        "b": {
+          "value": "普通听众",
+          "status": "inferred",
+          "evidence": "全文以生活问题和通俗解释向非专业对象介绍研究，但来源未披露听众实际构成。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=ynfagi6JF9I",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        }
+      }
+    },
+    "A05": {
+      "purpose": {
+        "a": {
+          "value": "介绍除草与葡萄藤水分研究及用药启示",
+          "status": "supported",
+          "evidence": "逐字稿：“Showing that herbicides are used more often than necessary.”",
+          "source": "共同逐字稿 A05；https://www.youtube.com/watch?v=CahKJz40VvM",
+          "alternatives": []
+        },
+        "b": {
+          "value": "介绍葡萄园除草实验及减少不必要除草剂的依据",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=CahKJz40VvM",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "普通听众",
+          "status": "inferred",
+          "evidence": "科研短时传播/竞赛来源及本篇通俗解释方式支持面向广泛听众的推测，原听众名单未核。",
+          "source": "既有来源记录：https://research.utahtech.edu/research-in-a-minute-contest/；原视频：https://www.youtube.com/watch?v=CahKJz40VvM",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://research.utahtech.edu/research-in-a-minute-contest/",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "材料形式明确为一分钟科研视频参赛作品；仍非本轮画面核验。",
+          "source": "既有来源记录：https://research.utahtech.edu/research-in-a-minute-contest/；原视频：https://www.youtube.com/watch?v=CahKJz40VvM",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "既有材料形式称原创科研短片/一分钟参赛视频，推测为预先制作；未核实活动规则与原始呈现。",
+          "source": "record.材料形式；https://research.utahtech.edu/research-in-a-minute-contest/",
+          "alternatives": [
+            "线下",
+            "线上实时"
+          ]
+        }
+      }
+    },
+    "A07": {
+      "purpose": {
+        "a": {
+          "value": "介绍河流景观梯度与鸟类调查",
+          "status": "supported",
+          "evidence": "逐字稿：“looking at bird activity along this gradient”",
+          "source": "共同逐字稿 A07；https://www.youtube.com/watch?v=j4_rMeR_l90",
+          "alternatives": []
+        },
+        "b": {
+          "value": "介绍河流景观梯度与鸟类活动关系的研究",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=j4_rMeR_l90",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "普通听众",
+          "status": "inferred",
+          "evidence": "科研短时传播/竞赛来源及本篇通俗解释方式支持面向广泛听众的推测，原听众名单未核。",
+          "source": "既有来源记录：https://research.utahtech.edu/research-in-a-minute-contest/；原视频：https://www.youtube.com/watch?v=j4_rMeR_l90",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://research.utahtech.edu/research-in-a-minute-contest/",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "现有来源明确Research in a Minute科研视频作品。",
+          "source": "既有来源记录：https://research.utahtech.edu/research-in-a-minute-contest/；原视频：https://www.youtube.com/watch?v=j4_rMeR_l90",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "既有材料形式称原创科研短片/一分钟参赛视频，推测为预先制作；未核实活动规则与原始呈现。",
+          "source": "record.材料形式；https://research.utahtech.edu/research-in-a-minute-contest/",
+          "alternatives": [
+            "线下",
+            "线上实时"
+          ]
+        }
+      }
+    },
+    "A08": {
+      "purpose": {
+        "a": {
+          "value": "介绍火灾后植被调查及恢复评估",
+          "status": "supported",
+          "evidence": "逐字稿：“My research will help us know if current methods”",
+          "source": "共同逐字稿 A08；https://www.youtube.com/watch?v=xYgopyrbd60",
+          "alternatives": []
+        },
+        "b": {
+          "value": "介绍火灾后植被恢复调查与评估目标",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=xYgopyrbd60",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "普通听众",
+          "status": "inferred",
+          "evidence": "科研短时传播/竞赛来源及本篇通俗解释方式支持面向广泛听众的推测，原听众名单未核。",
+          "source": "既有来源记录：https://research.utahtech.edu/research-in-a-minute-contest/；原视频：https://www.youtube.com/watch?v=xYgopyrbd60",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://research.utahtech.edu/research-in-a-minute-contest/",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "现有来源明确Research in a Minute科研视频作品。",
+          "source": "既有来源记录：https://research.utahtech.edu/research-in-a-minute-contest/；原视频：https://www.youtube.com/watch?v=xYgopyrbd60",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "既有材料形式称原创科研短片/一分钟参赛视频，推测为预先制作；未核实活动规则与原始呈现。",
+          "source": "record.材料形式；https://research.utahtech.edu/research-in-a-minute-contest/",
+          "alternatives": [
+            "线下",
+            "线上实时"
+          ]
+        }
+      }
+    },
+    "A09": {
+      "purpose": {
+        "a": {
+          "value": "介绍二维码店面设计研究及应用",
+          "status": "supported",
+          "evidence": "逐字稿：“Research like mine is important for technical writers and business marketers.”",
+          "source": "共同逐字稿 A09；https://www.youtube.com/watch?v=lNI7wK-8848",
+          "alternatives": []
+        },
+        "b": {
+          "value": "介绍二维码载体研究及面向使用者的设计价值",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=lNI7wK-8848",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "普通听众",
+          "status": "inferred",
+          "evidence": "科研短时传播/竞赛来源及本篇通俗解释方式支持面向广泛听众的推测，原听众名单未核。",
+          "source": "既有来源记录：https://research.utahtech.edu/research-in-a-minute-contest/；原视频：https://www.youtube.com/watch?v=lNI7wK-8848",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://research.utahtech.edu/research-in-a-minute-contest/",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "现有来源明确Research in a Minute科研视频作品。",
+          "source": "既有来源记录：https://research.utahtech.edu/research-in-a-minute-contest/；原视频：https://www.youtube.com/watch?v=lNI7wK-8848",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "既有材料形式称原创科研短片/一分钟参赛视频，推测为预先制作；未核实活动规则与原始呈现。",
+          "source": "record.材料形式；https://research.utahtech.edu/research-in-a-minute-contest/",
+          "alternatives": [
+            "线下",
+            "线上实时"
+          ]
+        }
+      }
+    },
+    "A10": {
+      "purpose": {
+        "a": {
+          "value": "介绍面向慢性腰痛的习惯支持系统",
+          "status": "supported",
+          "evidence": "逐字稿：“We help people regain control over their daily routines”",
+          "source": "共同逐字稿 A10；https://www.youtube.com/watch?v=oC2XU_Rbgtk",
+          "alternatives": []
+        },
+        "b": {
+          "value": "介绍支持慢性腰痛患者形成健康习惯的技术研究",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=oC2XU_Rbgtk",
+          "alternatives": []
+        }
+      }
+    },
+    "A11": {
+      "purpose": {
+        "a": {
+          "value": "传播香港新移民学生心理健康研究发现",
+          "status": "supported",
+          "evidence": "逐字稿：“The findings from this study can help policy makers and health providers”",
+          "source": "共同逐字稿 A11；https://www.youtube.com/watch?v=AeDbasr24C8",
+          "alternatives": []
+        },
+        "b": {
+          "value": "介绍香港新来者学生心理健康服务的研究发现",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=AeDbasr24C8",
+          "alternatives": []
+        }
+      }
+    },
+    "A12": {
+      "purpose": {
+        "a": {
+          "value": "介绍医疗协助死亡拒绝案例及后续研究",
+          "status": "supported",
+          "evidence": "逐字稿：“Ces résultats mettent en lumière un angle mort”",
+          "source": "共同逐字稿 A12；https://www.youtube.com/watch?v=GQeGmJZw9dY",
+          "alternatives": []
+        },
+        "b": {
+          "value": "介绍医疗辅助死亡被拒案例的研究发现和后续问题",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=GQeGmJZw9dY",
+          "alternatives": []
+        }
+      }
+    },
+    "A13": {
+      "purpose": {
+        "a": {
+          "value": "介绍NewsTwin信息筛选系统及愿景",
+          "status": "supported",
+          "evidence": "逐字稿：“Our vision is to transform our relationship with information”",
+          "source": "共同逐字稿 A13；https://www.youtube.com/watch?v=dOU-k2NODYc",
+          "alternatives": []
+        },
+        "b": {
+          "value": "介绍NewsTwin多智能体新闻助手及个性化知识获取价值",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=dOU-k2NODYc",
+          "alternatives": []
+        }
+      }
+    },
+    "A14": {
+      "purpose": {
+        "a": {
+          "value": "介绍智能触觉座椅的健康支持作用",
+          "status": "supported",
+          "evidence": "逐字稿：“this chair helps Canadians work and live more comfortably”",
+          "source": "共同逐字稿 A14；https://www.youtube.com/watch?v=4-JpHVt4kaw",
+          "alternatives": []
+        },
+        "b": {
+          "value": "介绍智能触觉座椅及预防久坐损害的价值",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=4-JpHVt4kaw",
+          "alternatives": []
+        }
+      }
+    },
+    "A15": {
+      "purpose": {
+        "a": {
+          "value": "解释结理论不变量及持久性研究",
+          "status": "supported",
+          "evidence": "逐字稿：“The goal is to use this method to find a formal classification”",
+          "source": "共同逐字稿 A15；https://www.youtube.com/watch?v=fAT4ZIPObXY",
+          "alternatives": []
+        },
+        "b": {
+          "value": "通俗解释数学结及同调不变量简化研究",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=fAT4ZIPObXY",
+          "alternatives": []
+        }
+      }
+    },
+    "A16": {
+      "purpose": {
+        "a": {
+          "value": "介绍人工湿地去除水体污染的研究",
+          "status": "supported",
+          "evidence": "逐字稿：“developing a constructed wetland, a biofilter system”",
+          "source": "共同逐字稿 A16；https://www.youtube.com/watch?v=P2Cs9whjDeY",
+          "alternatives": []
+        },
+        "b": {
+          "value": "介绍人工湿地净化农业径流和废水的研究",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=P2Cs9whjDeY",
+          "alternatives": []
+        }
+      }
+    },
+    "A23": {
+      "purpose": {
+        "a": {
+          "value": "解释LAMP疟疾快速检测方案",
+          "status": "supported",
+          "evidence": "逐字稿：“our project uses Loop mediated isothermal amplification”",
+          "source": "共同逐字稿 A23；https://www.youtube.com/watch?v=lhg1mnEBZZQ",
+          "alternatives": []
+        },
+        "b": {
+          "value": "解释疟疾LAMP检测机制及可及性价值",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=lhg1mnEBZZQ",
+          "alternatives": []
+        }
+      }
+    },
+    "A24": {
+      "purpose": {
+        "a": {
+          "value": "介绍运动能力的遗传与表观遗传研究",
+          "status": "supported",
+          "evidence": "逐字稿：“this project highlights the incredible interplay of biology and human potential”",
+          "source": "共同逐字稿 A24；https://www.youtube.com/watch?v=3lvIZCCCEPA",
+          "alternatives": []
+        },
+        "b": {
+          "value": "介绍运动表现的遗传与表观遗传研究及拓展样本的意义",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=3lvIZCCCEPA",
+          "alternatives": []
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "既有记录为Texas Student Research Showdown独立作品；部分缓存明确submission/video contest，推测预制投稿，非仅凭YouTube判断。",
+          "source": "既有来源记录：https://undergraduates.utexas.edu/academics/undergraduate-research/research-programs-and-events/texas-student-research-showdown/archive/2025-submissions；原视频：https://www.youtube.com/watch?v=3lvIZCCCEPA",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "既有官方参赛目录和缓存简介将其列为提交的视频作品；未据not_live推断。",
+          "source": "record.核验备注；cached_public_metadata.description；https://undergraduates.utexas.edu/academics/undergraduate-research/research-programs-and-events/texas-student-research-showdown/archive/2025-submissions",
+          "alternatives": []
+        }
+      }
+    },
+    "A25": {
+      "purpose": {
+        "a": {
+          "value": "展示鱼类捕食反应实验与发现",
+          "status": "supported",
+          "evidence": "逐字稿：“we are excited to share our findings through URF and this video”",
+          "source": "共同逐字稿 A25；https://www.youtube.com/watch?v=iDM78SAwxsk",
+          "alternatives": []
+        },
+        "b": {
+          "value": "演示鱼类捕食威胁实验与研究发现",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=iDM78SAwxsk",
+          "alternatives": []
+        }
+      }
+    },
+    "A26": {
+      "purpose": {
+        "a": {
+          "value": "展示医学影像生成身体3D模型的研究",
+          "status": "supported",
+          "evidence": "逐字稿：“today I'm going to talk about one of my most personal and longlasting projects”",
+          "source": "共同逐字稿 A26；https://www.youtube.com/watch?v=bVrlR7kx3vc",
+          "alternatives": []
+        },
+        "b": {
+          "value": "展示以医学扫描制作身体部件3D模型的项目及用途",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=bVrlR7kx3vc",
+          "alternatives": []
+        }
+      }
+    },
+    "A28": {
+      "purpose": {
+        "a": {
+          "value": "介绍乳腺癌药物研究并争取校内投票",
+          "status": "supported",
+          "evidence": "缓存描述明确“VOTE FOR ME HERE (UT students only)”；逐字稿介绍药物实验与研究目标。",
+          "source": "共同逐字稿 A28；https://www.youtube.com/watch?v=DXAW44wyMfE",
+          "alternatives": []
+        },
+        "b": {
+          "value": "介绍针对三阴性乳腺癌的药物研究与实验方法",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=DXAW44wyMfE",
+          "alternatives": []
+        }
+      }
+    },
+    "A29": {
+      "purpose": {
+        "a": {
+          "value": "介绍洞穴蝾螈适应性与保护意义",
+          "status": "supported",
+          "evidence": "逐字稿：“by revealing how the environment can drive adaptation”",
+          "source": "共同逐字稿 A29；https://www.youtube.com/watch?v=v_nfTREEHo0",
+          "alternatives": []
+        },
+        "b": {
+          "value": "介绍洞穴蝾螈适应研究及生态和健康意义",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=v_nfTREEHo0",
+          "alternatives": []
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "既有记录为Texas Student Research Showdown独立作品；部分缓存明确submission/video contest，推测预制投稿，非仅凭YouTube判断。",
+          "source": "既有来源记录：https://undergraduates.utexas.edu/academics/undergraduate-research/research-programs-and-events/texas-student-research-showdown/archive/2025-submissions；原视频：https://www.youtube.com/watch?v=v_nfTREEHo0",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "既有官方参赛目录和缓存简介将其列为提交的视频作品；未据not_live推断。",
+          "source": "record.核验备注；cached_public_metadata.description；https://undergraduates.utexas.edu/academics/undergraduate-research/research-programs-and-events/texas-student-research-showdown/archive/2025-submissions",
+          "alternatives": []
+        }
+      }
+    },
+    "A30": {
+      "purpose": {
+        "a": {
+          "value": "介绍南亚学生自杀预防培训的文化适配研究",
+          "status": "supported",
+          "evidence": "逐字稿：“we aim to promote the creation of more South Asian specific Mental Health Resources”",
+          "source": "共同逐字稿 A30；https://www.youtube.com/watch?v=GyIhh5YQLSc",
+          "alternatives": []
+        },
+        "b": {
+          "value": "介绍为南亚学生调整心理健康支持培训的研究",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=GyIhh5YQLSc",
+          "alternatives": []
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "既有记录为Texas Student Research Showdown独立作品；部分缓存明确submission/video contest，推测预制投稿，非仅凭YouTube判断。",
+          "source": "既有来源记录：https://undergraduates.utexas.edu/academics/undergraduate-research/research-programs-and-events/texas-student-research-showdown/archive/2025-submissions；原视频：https://www.youtube.com/watch?v=GyIhh5YQLSc",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "既有官方参赛目录和缓存简介将其列为提交的视频作品；未据not_live推断。",
+          "source": "record.核验备注；cached_public_metadata.description；https://undergraduates.utexas.edu/academics/undergraduate-research/research-programs-and-events/texas-student-research-showdown/archive/2025-submissions",
+          "alternatives": []
+        }
+      }
+    },
+    "A31": {
+      "purpose": {
+        "a": {
+          "value": "介绍VR中人类与AI社会临场感比较",
+          "status": "supported",
+          "evidence": "逐字稿：“these findings serve as a foundation for future research on AI in VR”",
+          "source": "共同逐字稿 A31；https://www.youtube.com/watch?v=x1L_lxSBPtM",
+          "alternatives": []
+        },
+        "b": {
+          "value": "介绍VR中AI与人类代理的社会临场感实验",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=x1L_lxSBPtM",
+          "alternatives": []
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "既有记录为Texas Student Research Showdown独立作品；部分缓存明确submission/video contest，推测预制投稿，非仅凭YouTube判断。",
+          "source": "既有来源记录：https://undergraduates.utexas.edu/academics/undergraduate-research/research-programs-and-events/texas-student-research-showdown/archive/2025-submissions；原视频：https://www.youtube.com/watch?v=x1L_lxSBPtM",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "既有官方参赛目录和缓存简介将其列为提交的视频作品；未据not_live推断。",
+          "source": "record.核验备注；cached_public_metadata.description；https://undergraduates.utexas.edu/academics/undergraduate-research/research-programs-and-events/texas-student-research-showdown/archive/2025-submissions",
+          "alternatives": []
+        }
+      }
+    },
+    "A32": {
+      "purpose": {
+        "a": {
+          "value": "介绍德州英语与人口变化研究",
+          "status": "supported",
+          "evidence": "逐字稿：“We can start to understand what makes Texas, Texas.”",
+          "source": "共同逐字稿 A32；https://www.youtube.com/watch?v=JzdhTAXX1-c",
+          "alternatives": []
+        },
+        "b": {
+          "value": "介绍得克萨斯英语变异与身份的研究",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=JzdhTAXX1-c",
+          "alternatives": []
+        }
+      }
+    },
+    "A33": {
+      "purpose": {
+        "a": {
+          "value": "介绍城市农业的社会支持与跨地区研究计划",
+          "status": "supported",
+          "evidence": "逐字稿：“our next step is to travel to Scandinavia this summer”",
+          "source": "共同逐字稿 A33；https://www.youtube.com/watch?v=OQbbcLArptA",
+          "alternatives": []
+        },
+        "b": {
+          "value": "介绍城市农业的社区支持与社会联结研究",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=OQbbcLArptA",
+          "alternatives": []
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "既有记录为Texas Student Research Showdown独立作品；部分缓存明确submission/video contest，推测预制投稿，非仅凭YouTube判断。",
+          "source": "既有来源记录：https://undergraduates.utexas.edu/academics/undergraduate-research/research-programs-and-events/texas-student-research-showdown/archive/2025-submissions；原视频：https://www.youtube.com/watch?v=OQbbcLArptA",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "既有官方参赛目录和缓存简介将其列为提交的视频作品；未据not_live推断。",
+          "source": "record.核验备注；cached_public_metadata.description；https://undergraduates.utexas.edu/academics/undergraduate-research/research-programs-and-events/texas-student-research-showdown/archive/2025-submissions",
+          "alternatives": []
+        }
+      }
+    },
+    "A34": {
+      "purpose": {
+        "a": {
+          "value": "介绍跨语言历史心理文本分析方法",
+          "status": "supported",
+          "evidence": "逐字稿：“this adaptation of CCR demonstrates a valuable pipeline”",
+          "source": "共同逐字稿 A34；https://www.youtube.com/watch?v=3gOj0-Px5Iw",
+          "alternatives": []
+        },
+        "b": {
+          "value": "介绍利用计算方法分析古代文本心理构念的研究",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=3gOj0-Px5Iw",
+          "alternatives": []
+        }
+      }
+    },
+    "A35": {
+      "purpose": {
+        "a": {
+          "value": "解释马术治疗的机制与儿童获益",
+          "status": "supported",
+          "evidence": "逐字稿：“how horses can empower children and their families through hippotherapy”",
+          "source": "共同逐字稿 A35；https://www.youtube.com/watch?v=E-qNLwdZaso",
+          "alternatives": []
+        },
+        "b": {
+          "value": "解释马术治疗的机制与儿童康复价值",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=E-qNLwdZaso",
+          "alternatives": []
+        }
+      }
+    },
+    "A36": {
+      "purpose": {
+        "a": {
+          "value": "传播南亚学生自杀风险差异及支持需求",
+          "status": "supported",
+          "evidence": "逐字稿：“we hope our work helps spark more research”",
+          "source": "共同逐字稿 A36；https://www.youtube.com/watch?v=QrzrMXyLvLs",
+          "alternatives": []
+        },
+        "b": {
+          "value": "介绍南亚大学生自杀风险差异研究与服务意义",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=QrzrMXyLvLs",
+          "alternatives": []
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "既有记录为Texas Student Research Showdown独立作品；部分缓存明确submission/video contest，推测预制投稿，非仅凭YouTube判断。",
+          "source": "既有来源记录：https://undergraduates.utexas.edu/academics/undergraduate-research/research-programs-and-events/texas-student-research-showdown/archive/2025-submissions；原视频：https://www.youtube.com/watch?v=QrzrMXyLvLs",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "既有官方参赛目录和缓存简介将其列为提交的视频作品；未据not_live推断。",
+          "source": "record.核验备注；cached_public_metadata.description；https://undergraduates.utexas.edu/academics/undergraduate-research/research-programs-and-events/texas-student-research-showdown/archive/2025-submissions",
+          "alternatives": []
+        }
+      }
+    },
+    "A38": {
+      "purpose": {
+        "a": {
+          "value": "解释冰芯二氧化碳扩散建模及气候意义",
+          "status": "supported",
+          "evidence": "逐字稿：“This research is a step forward in interpreting very old CO2 climate data”",
+          "source": "共同逐字稿 A38；https://www.youtube.com/watch?v=KsxgNKjKg_o",
+          "alternatives": []
+        },
+        "b": {
+          "value": "解释冰芯二氧化碳扩散模型及古气候推断价值",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=KsxgNKjKg_o",
+          "alternatives": []
+        }
+      }
+    },
+    "A39": {
+      "purpose": {
+        "a": {
+          "value": "介绍无障碍入口导航界面",
+          "status": "supported",
+          "evidence": "逐字稿：“it doesn't just guide you to an accessible entrance it helps you see it”",
+          "source": "共同逐字稿 A39；https://www.youtube.com/watch?v=c4EZtyHzxxA",
+          "alternatives": []
+        },
+        "b": {
+          "value": "介绍无障碍入口导航界面及轮椅使用者价值",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=c4EZtyHzxxA",
+          "alternatives": []
+        }
+      }
+    },
+    "A40": {
+      "purpose": {
+        "a": {
+          "value": "解释CRISPR编辑与mca1基因研究",
+          "status": "supported",
+          "evidence": "逐字稿：“think of it as molecular scissors Guided by a GPS system”",
+          "source": "共同逐字稿 A40；https://www.youtube.com/watch?v=ygv-_kx4AoQ",
+          "alternatives": []
+        },
+        "b": {
+          "value": "解释CRISPR编辑线虫和基因标记研究",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=ygv-_kx4AoQ",
+          "alternatives": []
+        }
+      }
+    },
+    "A41": {
+      "purpose": {
+        "a": {
+          "value": "介绍深海古菌的采样与基因组研究",
+          "status": "supported",
+          "evidence": "逐字稿：“metagenomic sequencing has allowed for the discovery”",
+          "source": "共同逐字稿 A41；https://www.youtube.com/watch?v=MfAzg70IRvs",
+          "alternatives": []
+        },
+        "b": {
+          "value": "介绍深海古菌基因组发现与实验分析过程",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=MfAzg70IRvs",
+          "alternatives": []
+        }
+      }
+    },
+    "A43": {
+      "purpose": {
+        "a": {
+          "value": "介绍癌症药物反应预测模型的潜在价值",
+          "status": "supported",
+          "evidence": "逐字稿：“can you imagine a world where doctors could identify”",
+          "source": "共同逐字稿 A43；https://www.youtube.com/watch?v=UM1MRJrBjXA",
+          "alternatives": []
+        },
+        "b": {
+          "value": "介绍肿瘤药物反应预测研究及尽早调整治疗价值",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=UM1MRJrBjXA",
+          "alternatives": []
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "缓存描述明确2025 Texas Student Research Showdown Submission。",
+          "source": "既有来源记录：https://undergraduates.utexas.edu/academics/undergraduate-research/research-programs-and-events/texas-student-research-showdown/archive/2025-submissions；原视频：https://www.youtube.com/watch?v=UM1MRJrBjXA",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "现有目录收录为参赛视频作品；具体是否现场录制尚未本轮观看确认。",
+          "source": "record.材料形式/核验备注；https://undergraduates.utexas.edu/academics/undergraduate-research/research-programs-and-events/texas-student-research-showdown/archive/2025-submissions",
+          "alternatives": [
+            "线下"
+          ]
+        }
+      }
+    },
+    "A44": {
+      "purpose": {
+        "a": {
+          "value": "介绍电解炼铁方法及环境价值",
+          "status": "supported",
+          "evidence": "逐字稿：“my research. Replace coal with electricity.”",
+          "source": "共同逐字稿 A44；https://www.youtube.com/watch?v=cpSJ9EYK0SY",
+          "alternatives": []
+        },
+        "b": {
+          "value": "解释电解炼铁研究及低碳与太空应用价值",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=cpSJ9EYK0SY",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "依跨学科赛事/研究传播背景推测目标听众，未核对实际专业背景。",
+          "source": "既有来源记录：https://www.mri.psu.edu/news/videos/series/2026-ppg-millennium-cafe-elevator-pitch-winners-playlist；原视频：https://www.youtube.com/watch?v=cpSJ9EYK0SY",
+          "alternatives": []
+        },
+        "b": {
+          "value": "普通听众",
+          "status": "inferred",
+          "evidence": "全文以生活问题和通俗解释向非专业对象介绍研究，但来源未披露听众实际构成。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=cpSJ9EYK0SY",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        }
+      }
+    },
+    "A45": {
+      "purpose": {
+        "a": {
+          "value": "解释PET化学回收与循环利用愿景",
+          "status": "supported",
+          "evidence": "逐字稿：“I'm working on chemical recycling of PET.”",
+          "source": "共同逐字稿 A45；https://www.youtube.com/watch?v=nzlPNlVb59U",
+          "alternatives": []
+        },
+        "b": {
+          "value": "解释用水催化回收PET及循环利用价值",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=nzlPNlVb59U",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "依跨学科赛事/研究传播背景推测目标听众，未核对实际专业背景。",
+          "source": "既有来源记录：https://www.mri.psu.edu/news/videos/series/2026-ppg-millennium-cafe-elevator-pitch-winners-playlist；原视频：https://www.youtube.com/watch?v=nzlPNlVb59U",
+          "alternatives": []
+        },
+        "b": {
+          "value": "普通听众",
+          "status": "inferred",
+          "evidence": "全文以生活问题和通俗解释向非专业对象介绍研究，但来源未披露听众实际构成。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=nzlPNlVb59U",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        }
+      }
+    },
+    "A46": {
+      "purpose": {
+        "a": {
+          "value": "解释碳化硅晶体生长研究",
+          "status": "supported",
+          "evidence": "逐字稿：“I want to unlock the chemistry behind it.”",
+          "source": "共同逐字稿 A46；https://www.youtube.com/watch?v=-D_ka3z2vYg",
+          "alternatives": []
+        },
+        "b": {
+          "value": "解释碳化硅晶体制造缺陷研究及节能价值",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=-D_ka3z2vYg",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "依跨学科赛事/研究传播背景推测目标听众，未核对实际专业背景。",
+          "source": "既有来源记录：https://www.mri.psu.edu/news/videos/series/2026-ppg-millennium-cafe-elevator-pitch-winners-playlist；原视频：https://www.youtube.com/watch?v=-D_ka3z2vYg",
+          "alternatives": []
+        },
+        "b": {
+          "value": "普通听众",
+          "status": "inferred",
+          "evidence": "全文以生活问题和通俗解释向非专业对象介绍研究，但来源未披露听众实际构成。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=-D_ka3z2vYg",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        }
+      }
+    },
+    "A47": {
+      "purpose": {
+        "a": {
+          "value": "介绍舞台灯光与舞蹈编创研究",
+          "status": "supported",
+          "evidence": "逐字稿：“the purpose of my research is to investigate how stage lighting”",
+          "source": "共同逐字稿 A47；https://www.youtube.com/watch?v=fFAjrLftdU8",
+          "alternatives": []
+        },
+        "b": {
+          "value": "介绍舞台灯光与舞蹈编排关系的创作研究",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=fFAjrLftdU8",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "普通听众",
+          "status": "inferred",
+          "evidence": "依跨学科赛事/研究传播背景推测目标听众，未核对实际专业背景。",
+          "source": "既有来源记录：https://research.utahtech.edu/research-in-a-minute-contest/；原视频：https://www.youtube.com/watch?v=fFAjrLftdU8",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://research.utahtech.edu/research-in-a-minute-contest/",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      }
+    },
+    "A48": {
+      "purpose": {
+        "a": {
+          "value": "介绍大麻素透皮输送载体研究",
+          "status": "supported",
+          "evidence": "逐字稿：“researching the efficacy of a transdermal Delivery Agent”",
+          "source": "共同逐字稿 A48；https://www.youtube.com/watch?v=o6i60dOiEA4",
+          "alternatives": []
+        },
+        "b": {
+          "value": "介绍经皮载体输送大麻素的研究",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=o6i60dOiEA4",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "普通听众",
+          "status": "inferred",
+          "evidence": "依跨学科赛事/研究传播背景推测目标听众，未核对实际专业背景。",
+          "source": "既有来源记录：https://research.utahtech.edu/research-in-a-minute-contest/；原视频：https://www.youtube.com/watch?v=o6i60dOiEA4",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://research.utahtech.edu/research-in-a-minute-contest/",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      }
+    },
+    "A49": {
+      "purpose": {
+        "a": {
+          "value": "介绍诗歌转化为舞蹈的创作研究",
+          "status": "supported",
+          "evidence": "逐字稿：“my creative research investigation has aimed to explore”",
+          "source": "共同逐字稿 A49；https://www.youtube.com/watch?v=5KUz0p6RDTk",
+          "alternatives": []
+        },
+        "b": {
+          "value": "介绍以身体意象诗歌开展舞蹈创作研究",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=5KUz0p6RDTk",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "普通听众",
+          "status": "inferred",
+          "evidence": "依跨学科赛事/研究传播背景推测目标听众，未核对实际专业背景。",
+          "source": "既有来源记录：https://research.utahtech.edu/research-in-a-minute-contest/；原视频：https://www.youtube.com/watch?v=5KUz0p6RDTk",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://research.utahtech.edu/research-in-a-minute-contest/",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      }
+    },
+    "A50": {
+      "purpose": {
+        "a": {
+          "value": "介绍城乡蝙蝠调查方法与初步发现",
+          "status": "supported",
+          "evidence": "逐字稿：“what we're studying is the prevalence of different fat species”",
+          "source": "共同逐字稿 A50；https://www.youtube.com/watch?v=uA0pok5FXbM",
+          "alternatives": []
+        },
+        "b": {
+          "value": "介绍犹他蝙蝠物种声学调查与初步发现",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=uA0pok5FXbM",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "普通听众",
+          "status": "inferred",
+          "evidence": "依跨学科赛事/研究传播背景推测目标听众，未核对实际专业背景。",
+          "source": "既有来源记录：https://research.utahtech.edu/research-in-a-minute-contest/；原视频：https://www.youtube.com/watch?v=uA0pok5FXbM",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://research.utahtech.edu/research-in-a-minute-contest/",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      }
+    },
+    "A51": {
+      "purpose": {
+        "a": {
+          "value": "介绍塑料瓶再生3D打印材料研究",
+          "status": "supported",
+          "evidence": "逐字稿：“transforming plastic bottles into high-quality 3D printing filament.”",
+          "source": "共同逐字稿 A51；https://www.youtube.com/watch?v=vlEEDyk4T3M",
+          "alternatives": []
+        },
+        "b": {
+          "value": "介绍废塑料转3D打印材料的研究与可及性",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=vlEEDyk4T3M",
+          "alternatives": []
+        }
+      }
+    },
+    "A52": {
+      "purpose": {
+        "a": {
+          "value": "介绍无永久化学品的疏水表面研究",
+          "status": "supported",
+          "evidence": "逐字稿：“The goal of my research is to find better ways to repel water”",
+          "source": "共同逐字稿 A52；https://www.youtube.com/watch?v=8YbA7sr3qZ0",
+          "alternatives": []
+        },
+        "b": {
+          "value": "介绍不用永久性化学物质的疏水表面研究",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=8YbA7sr3qZ0",
+          "alternatives": []
+        }
+      }
+    },
+    "A53": {
+      "purpose": {
+        "a": {
+          "value": "介绍炼油可再生碳实时预测模型",
+          "status": "supported",
+          "evidence": "逐字稿：“we built an explainable AI soft sensor”",
+          "source": "共同逐字稿 A53；https://www.youtube.com/watch?v=ATwJoHIQdqI",
+          "alternatives": []
+        },
+        "b": {
+          "value": "介绍用AI软测量预测炼厂可再生碳的研究",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=ATwJoHIQdqI",
+          "alternatives": []
+        }
+      }
+    },
+    "A54": {
+      "purpose": {
+        "a": {
+          "value": "介绍细胞生长调控研究并建立研究联系",
+          "status": "inferred",
+          "evidence": "逐字稿：“my work will hopefully help us understand these relationships”；该交流目的为全文功能概括，未出现明确同等请求。",
+          "source": "共同逐字稿 A54；https://www.youtube.com/watch?v=Y98RmB5uLa0",
+          "alternatives": []
+        },
+        "b": {
+          "value": "解释细胞生长调控研究及疾病意义",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=Y98RmB5uLa0",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "依跨学科赛事/研究传播背景推测目标听众，未核对实际专业背景。",
+          "source": "既有来源记录：https://www.ascb.org/society-news/elevator-speech-video-contest-what-amazon-com-can-teach-us-about-cell-protein-delivery-systems-2/；原视频：https://www.youtube.com/watch?v=Y98RmB5uLa0",
+          "alternatives": []
+        },
+        "b": {
+          "value": "普通听众",
+          "status": "inferred",
+          "evidence": "官方简介解释电梯演讲用于广泛人际联结，全文通俗类比且称room内人；实际受众知识构成未披露。",
+          "source": "cached_public_metadata.description；逐字稿；https://www.ascb.org/society-news/elevator-speech-video-contest-what-amazon-com-can-teach-us-about-cell-protein-delivery-systems-2/",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": "线下",
+          "status": "supported",
+          "evidence": "逐字稿明确“every single person in this room”，指向与讲者同室听众。",
+          "source": "既有来源记录：https://www.ascb.org/society-news/elevator-speech-video-contest-what-amazon-com-can-teach-us-about-cell-protein-delivery-systems-2/；原视频：https://www.youtube.com/watch?v=Y98RmB5uLa0",
+          "alternatives": []
+        },
+        "b": {
+          "value": "线下",
+          "status": "inferred",
+          "evidence": "every single person in this room提示同处一室，但可能是预录模拟场景，未观看。",
+          "source": "逐字稿every single person in this room；https://www.youtube.com/watch?v=Y98RmB5uLa0",
+          "alternatives": [
+            "预录视频"
+          ]
+        }
+      }
+    },
+    "A55": {
+      "purpose": {
+        "a": {
+          "value": "介绍细胞迁移研究与癌症治疗潜力",
+          "status": "supported",
+          "evidence": "逐字稿：“in my research I study cell surface protein”",
+          "source": "共同逐字稿 A55；https://www.youtube.com/watch?v=SIjtko3uZbk",
+          "alternatives": []
+        },
+        "b": {
+          "value": "解释细胞迁移指令研究及癌症治疗关联",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=SIjtko3uZbk",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "依跨学科赛事/研究传播背景推测目标听众，未核对实际专业背景。",
+          "source": "既有来源记录：https://www.ascb.org/society-news/elevator-speech-video-contest-what-amazon-com-can-teach-us-about-cell-protein-delivery-systems-2/；原视频：https://www.youtube.com/watch?v=SIjtko3uZbk",
+          "alternatives": []
+        },
+        "b": {
+          "value": "普通听众",
+          "status": "inferred",
+          "evidence": "全文以生活问题和通俗解释向非专业对象介绍研究，但来源未披露听众实际构成。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=SIjtko3uZbk",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        }
+      }
+    },
+    "A56": {
+      "purpose": {
+        "a": {
+          "value": "解释磁性材料参数的AI预测研究",
+          "status": "supported",
+          "evidence": "逐字稿：“use artificial intelligence to train it to predict the values”",
+          "source": "共同逐字稿 A56；https://www.youtube.com/watch?v=1MOuVllTlc0",
+          "alternatives": []
+        },
+        "b": {
+          "value": "介绍利用AI从磁性指纹预测材料参数的研究",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=1MOuVllTlc0",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源及逐字稿不足以确认原听众的专业背景；不以题目难度推定。",
+          "source": "既有来源记录：https://physics.georgetown.edu/reu-videos/；原视频：https://www.youtube.com/watch?v=1MOuVllTlc0",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家"
+          ]
+        },
+        "b": {
+          "value": "普通听众",
+          "status": "inferred",
+          "evidence": "全文以生活问题和通俗解释向非专业对象介绍研究，但来源未披露听众实际构成。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=1MOuVllTlc0",
+          "alternatives": [
+            "有一定专业知识的非专家"
+          ]
+        }
+      },
+      "context": {
+        "a": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源不足以区分非正式、半正式、正式；未将pitch字样直接等同竞赛。",
+          "source": "既有来源记录：https://physics.georgetown.edu/reu-videos/；原视频：https://www.youtube.com/watch?v=1MOuVllTlc0",
+          "alternatives": [
+            "非正式",
+            "半正式",
+            "正式"
+          ]
+        },
+        "b": {
+          "value": "正式",
+          "status": "inferred",
+          "evidence": "官网列为REU研究视频，未找到明确此条为竞赛的证据，不能沿用记录竞赛硬判。",
+          "source": "record.核验备注；https://physics.georgetown.edu/reu-videos/",
+          "alternatives": [
+            "半正式",
+            "竞赛"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "标题及既有大学来源明确REU Research Video。",
+          "source": "既有来源记录：https://physics.georgetown.edu/reu-videos/；原视频：https://www.youtube.com/watch?v=1MOuVllTlc0",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "官网名为REU Videos、作品题名Research Video，倾向专门录制但未观看。",
+          "source": "record.作品/核验备注；https://physics.georgetown.edu/reu-videos/",
+          "alternatives": [
+            "线下"
+          ]
+        }
+      }
+    },
+    "C01": {
+      "purpose": {
+        "a": {
+          "value": "在课程推介中展示职业能力并邀请联系",
+          "status": "supported",
+          "evidence": "逐字稿：“I want you to call me.”",
+          "source": "共同逐字稿 C01；https://www.youtube.com/watch?v=XrQaUD1B9Xc",
+          "alternatives": []
+        },
+        "b": {
+          "value": "在课程推介中展示能力并邀请潜在雇主联系",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=XrQaUD1B9Xc",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "原文明确面向雇主/企业或课程评阅者，可推测具有一定职业领域知识，但具体专业层级未核。",
+          "source": "既有来源记录：https://www.youtube.com/watch?v=XrQaUD1B9Xc；原视频：https://www.youtube.com/watch?v=XrQaUD1B9Xc",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://www.youtube.com/watch?v=XrQaUD1B9Xc",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      }
+    },
+    "C02": {
+      "purpose": {
+        "a": {
+          "value": "以模拟视频简历完成课程并展示求职能力",
+          "status": "supported",
+          "evidence": "逐字稿：“I am applying for the position of accounting clerk”",
+          "source": "共同逐字稿 C02；https://www.youtube.com/watch?v=d-pHWe1S-KQ",
+          "alternatives": []
+        },
+        "b": {
+          "value": "以课程视频履历模拟应聘会计文员并邀请联系",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=d-pHWe1S-KQ",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "原文明确面向雇主/企业或课程评阅者，可推测具有一定职业领域知识，但具体专业层级未核。",
+          "source": "既有来源记录：https://www.youtube.com/watch?v=d-pHWe1S-KQ；原视频：https://www.youtube.com/watch?v=d-pHWe1S-KQ",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://www.youtube.com/watch?v=d-pHWe1S-KQ",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      }
+    },
+    "C03": {
+      "purpose": {
+        "a": {
+          "value": "以个人经历展示自然影像创作方向",
+          "status": "inferred",
+          "evidence": "逐字稿：“capturing and sharing these timeless wonders through wildlife photography and videography.”；该交流目的为全文功能概括，未出现明确同等请求。",
+          "source": "共同逐字稿 C03；https://www.youtube.com/watch?v=jxdqiI7qJgQ",
+          "alternatives": []
+        },
+        "b": {
+          "value": "通过个人经历展示自然影像创作志向",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=jxdqiI7qJgQ",
+          "alternatives": []
+        }
+      }
+    },
+    "C04": {
+      "purpose": {
+        "a": {
+          "value": "争取2024暑期实习并邀请后续交流",
+          "status": "supported",
+          "evidence": "逐字稿：“I am currently looking for an internship position”",
+          "source": "共同逐字稿 C04；https://www.youtube.com/watch?v=7BDmE6Xxv4Q",
+          "alternatives": []
+        },
+        "b": {
+          "value": "争取2024年暑期实习与后续雇主交流",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=7BDmE6Xxv4Q",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "同领域同行",
+          "status": "inferred",
+          "evidence": "原文明确面向雇主/企业或课程评阅者，可推测具有一定职业领域知识，但具体专业层级未核。",
+          "source": "既有来源记录：https://news.unm.edu/news/earth-and-planetary-sciences-ph-d-student-wins-first-place-at-national-elevator-pitch-competition；原视频：https://www.youtube.com/watch?v=7BDmE6Xxv4Q",
+          "alternatives": []
+        },
+        "b": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "地质学会学生就业活动并面向your company，推测具相关职业知识的雇主，不能确定同领域程度。",
+          "source": "record.核验备注；逐字稿your company；https://news.unm.edu/news/earth-and-planetary-sciences-ph-d-student-wins-first-place-at-national-elevator-pitch-competition",
+          "alternatives": [
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      }
+    },
+    "C08": {
+      "purpose": {
+        "a": {
+          "value": "应征摄影岗位并争取合作创作",
+          "status": "supported",
+          "evidence": "逐字稿：“我想要应征的是即时摄影师”",
+          "source": "共同逐字稿 C08；https://www.youtube.com/watch?v=ExbXmrBdyMU",
+          "alternatives": []
+        },
+        "b": {
+          "value": "争取即时摄影师工作与未来合作机会",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=ExbXmrBdyMU",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "原文明确面向雇主/企业或课程评阅者，可推测具有一定职业领域知识，但具体专业层级未核。",
+          "source": "既有来源记录：https://www.youtube.com/watch?v=ExbXmrBdyMU；原视频：https://www.youtube.com/watch?v=ExbXmrBdyMU",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://www.youtube.com/watch?v=ExbXmrBdyMU",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      }
+    },
+    "C09": {
+      "purpose": {
+        "a": {
+          "value": "通过视频履历展示经历与技能",
+          "status": "supported",
+          "evidence": "逐字稿：“我是个泰狼、活泼、细心的人”",
+          "source": "共同逐字稿 C09；https://www.youtube.com/watch?v=jt-FaHMV3JM",
+          "alternatives": []
+        },
+        "b": {
+          "value": "通过视频履历展示技能与志工经验",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=jt-FaHMV3JM",
+          "alternatives": []
+        }
+      }
+    },
+    "C15": {
+      "purpose": {
+        "a": {
+          "value": "竞赛中推介咨询、传播与政策职业能力",
+          "status": "supported",
+          "evidence": "逐字稿：“my background makes me an ideal candidate for positions”",
+          "source": "共同逐字稿 C15；https://www.youtube.com/watch?v=oILz0tffovU",
+          "alternatives": []
+        },
+        "b": {
+          "value": "在职业推介赛中争取咨询传播或政策岗位",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=oILz0tffovU",
+          "alternatives": []
+        }
+      },
+      "format": {
+        "a": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "缓存确认职业推介竞赛；片头准备对话/掌声不足单独确认同室或远程。",
+          "source": "既有来源记录：https://uthscsa.edu/biomedical-sciences/student-life/biomed-careerfest/elevator-pitch-contest；原视频：https://www.youtube.com/watch?v=oILz0tffovU",
+          "alternatives": [
+            "线下",
+            "线上实时",
+            "预录视频"
+          ]
+        },
+        "b": {
+          "value": "线下",
+          "status": "inferred",
+          "evidence": "片首有人准备录制，片尾掌声支持有在场互动，但未直接观看是否同时线上。",
+          "source": "逐字稿片首及[Applause]；https://www.youtube.com/watch?v=oILz0tffovU",
+          "alternatives": [
+            "预录视频"
+          ]
+        }
+      }
+    },
+    "C21": {
+      "purpose": {
+        "a": {
+          "value": "争取伦敦视觉设计岗位",
+          "status": "supported",
+          "evidence": "逐字稿：“I'm currently looking for my first job in London”",
+          "source": "共同逐字稿 C21；https://www.youtube.com/watch?v=gh43P-XoWmg",
+          "alternatives": []
+        },
+        "b": {
+          "value": "争取伦敦视觉设计岗位并展示技能经验",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=gh43P-XoWmg",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "原文明确面向雇主/企业或课程评阅者，可推测具有一定职业领域知识，但具体专业层级未核。",
+          "source": "既有来源记录：https://www.atlassian.com/blog/loom/video-resume；原视频：https://www.youtube.com/watch?v=gh43P-XoWmg",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://www.atlassian.com/blog/loom/video-resume",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      }
+    },
+    "C22": {
+      "purpose": {
+        "a": {
+          "value": "向企业主推介社媒及行政服务并邀请联系",
+          "status": "supported",
+          "evidence": "逐字稿：“send me a vm now and let us work together”",
+          "source": "共同逐字稿 C22；https://www.youtube.com/watch?v=tQLECv3LJeM",
+          "alternatives": []
+        },
+        "b": {
+          "value": "向企业主推介社交媒体服务并争取雇用联系",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=tQLECv3LJeM",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "原文明确面向雇主/企业或课程评阅者，可推测具有一定职业领域知识，但具体专业层级未核。",
+          "source": "既有来源记录：https://www.atlassian.com/blog/loom/video-resume；原视频：https://www.youtube.com/watch?v=tQLECv3LJeM",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://www.atlassian.com/blog/loom/video-resume",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "context": {
+        "a": {
+          "value": "正式",
+          "status": "inferred",
+          "evidence": "职业/课程作品的任务性支持“正式”的推测；是否半正式需原制作和使用场合证据。",
+          "source": "既有来源记录：https://www.atlassian.com/blog/loom/video-resume；原视频：https://www.youtube.com/watch?v=tQLECv3LJeM",
+          "alternatives": [
+            "半正式"
+          ]
+        },
+        "b": {
+          "value": "半正式",
+          "status": "inferred",
+          "evidence": "来源为课程作业/个人求职作品，非已核实竞赛；按任务化呈现暂推此情境，实际交流场合未明。",
+          "source": "record.材料形式；cached_public_metadata.description；https://www.atlassian.com/blog/loom/video-resume",
+          "alternatives": [
+            "半正式"
+          ]
+        }
+      }
+    },
+    "C24": {
+      "purpose": {
+        "a": {
+          "value": "向潜在雇主展示社媒创作与营销能力",
+          "status": "supported",
+          "evidence": "逐字稿：“what can I bring to your company”",
+          "source": "共同逐字稿 C24；https://www.youtube.com/watch?v=O72ZvmbbwN4",
+          "alternatives": []
+        },
+        "b": {
+          "value": "向潜在雇主展示内容创作能力与岗位适配",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=O72ZvmbbwN4",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "原文明确面向雇主/企业或课程评阅者，可推测具有一定职业领域知识，但具体专业层级未核。",
+          "source": "既有来源记录：https://www.atlassian.com/blog/loom/video-resume；原视频：https://www.youtube.com/watch?v=O72ZvmbbwN4",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://www.atlassian.com/blog/loom/video-resume",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      }
+    },
+    "C25": {
+      "purpose": {
+        "a": {
+          "value": "展示影像制作经历并寻求职业机会",
+          "status": "inferred",
+          "evidence": "逐字稿：“my work will make you laugh cry and leave a lasting impression”；该交流目的为全文功能概括，未出现明确同等请求。",
+          "source": "共同逐字稿 C25；https://www.youtube.com/watch?v=XcTFRd9wT9k",
+          "alternatives": []
+        },
+        "b": {
+          "value": "展示影像创作经历并建立潜在合作联系",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=XcTFRd9wT9k",
+          "alternatives": []
+        }
+      },
+      "context": {
+        "a": {
+          "value": "正式",
+          "status": "inferred",
+          "evidence": "职业/课程作品的任务性支持“正式”的推测；是否半正式需原制作和使用场合证据。",
+          "source": "既有来源记录：https://www.atlassian.com/blog/loom/video-resume；原视频：https://www.youtube.com/watch?v=XcTFRd9wT9k",
+          "alternatives": [
+            "半正式"
+          ]
+        },
+        "b": {
+          "value": "半正式",
+          "status": "inferred",
+          "evidence": "来源为课程作业/个人求职作品，非已核实竞赛；按任务化呈现暂推此情境，实际交流场合未明。",
+          "source": "record.材料形式；cached_public_metadata.description；https://www.atlassian.com/blog/loom/video-resume",
+          "alternatives": [
+            "半正式"
+          ]
+        }
+      }
+    },
+    "C26": {
+      "purpose": {
+        "a": {
+          "value": "申请电气工程岗位并邀请查看作品联系",
+          "status": "supported",
+          "evidence": "逐字稿：“check out my portfolio and contact me through my email”",
+          "source": "共同逐字稿 C26；https://www.youtube.com/watch?v=NRAVRCVaEPw",
+          "alternatives": []
+        },
+        "b": {
+          "value": "争取电气工程工作并引导查看作品集联系",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=NRAVRCVaEPw",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "原文明确面向雇主/企业或课程评阅者，可推测具有一定职业领域知识，但具体专业层级未核。",
+          "source": "既有来源记录：https://www.atlassian.com/blog/loom/video-resume；原视频：https://www.youtube.com/watch?v=NRAVRCVaEPw",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://www.atlassian.com/blog/loom/video-resume",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      }
+    },
+    "C27": {
+      "purpose": {
+        "a": {
+          "value": "申请岛屿管理员岗位并展示个人优势",
+          "status": "supported",
+          "evidence": "逐字稿：“I cannot think of anyone that is better for this job than Cody”",
+          "source": "共同逐字稿 C27；https://www.youtube.com/watch?v=RYvWYIKmE6Q",
+          "alternatives": []
+        },
+        "b": {
+          "value": "以岗位申请短片展示个人能力并争取岛屿管理员工作",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=RYvWYIKmE6Q",
+          "alternatives": []
+        }
+      }
+    },
+    "C28": {
+      "purpose": {
+        "a": {
+          "value": "申请野生动物管理员岗位并争取支持",
+          "status": "supported",
+          "evidence": "逐字稿：“Australia let's do this”",
+          "source": "共同逐字稿 C28；https://www.youtube.com/watch?v=Vnb3MRqF1Vk",
+          "alternatives": []
+        },
+        "b": {
+          "value": "申请野生动物看护岗位并展示旅游和自然经验",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=Vnb3MRqF1Vk",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "原文明确面向雇主/企业或课程评阅者，可推测具有一定职业领域知识，但具体专业层级未核。",
+          "source": "既有来源记录：https://www.youtube.com/watch?v=Vnb3MRqF1Vk；原视频：https://www.youtube.com/watch?v=Vnb3MRqF1Vk",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://www.youtube.com/watch?v=Vnb3MRqF1Vk",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      }
+    },
+    "C29": {
+      "purpose": {
+        "a": {
+          "value": "申请岛屿管理员并展示旅行拍摄能力",
+          "status": "supported",
+          "evidence": "逐字稿：“thank you for your consideration”",
+          "source": "共同逐字稿 C29；https://www.youtube.com/watch?v=K7jNhuzrn6c",
+          "alternatives": []
+        },
+        "b": {
+          "value": "申请岛屿管理员并展示旅行影像经验",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=K7jNhuzrn6c",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "面向招聘方及投票支持者的岗位申请；可推测一般职业评选知识，不足确认同行专业级别。",
+          "source": "既有来源记录：https://www.youtube.com/watch?v=K7jNhuzrn6c；原视频：https://www.youtube.com/watch?v=K7jNhuzrn6c",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://www.youtube.com/watch?v=K7jNhuzrn6c",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      }
+    },
+    "C30": {
+      "purpose": {
+        "a": {
+          "value": "以模拟采访推介岛屿管理员申请能力",
+          "status": "supported",
+          "evidence": "逐字稿：“I could show off Hamilton Island and the rest of the Great Barrier Reef”",
+          "source": "共同逐字稿 C30；https://www.youtube.com/watch?v=xx-KF5L443w",
+          "alternatives": []
+        },
+        "b": {
+          "value": "以模拟入职采访展示岛屿管理员岗位能力",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=xx-KF5L443w",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "面向招聘方及投票支持者的岗位申请；可推测一般职业评选知识，不足确认同行专业级别。",
+          "source": "既有来源记录：https://www.youtube.com/watch?v=xx-KF5L443w；原视频：https://www.youtube.com/watch?v=xx-KF5L443w",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://www.youtube.com/watch?v=xx-KF5L443w",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      }
+    },
+    "C31": {
+      "purpose": {
+        "a": {
+          "value": "申请岛屿管理员并争取观看者支持",
+          "status": "supported",
+          "evidence": "逐字稿：“tell and engaging stories for you”",
+          "source": "共同逐字稿 C31；https://www.youtube.com/watch?v=UJs7OPN_oKE",
+          "alternatives": []
+        },
+        "b": {
+          "value": "以音乐视频申请岛屿管理员并展示传播能力",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=UJs7OPN_oKE",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "面向招聘方及投票支持者的岗位申请；可推测一般职业评选知识，不足确认同行专业级别。",
+          "source": "既有来源记录：https://www.youtube.com/watch?v=UJs7OPN_oKE；原视频：https://www.youtube.com/watch?v=UJs7OPN_oKE",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://www.youtube.com/watch?v=UJs7OPN_oKE",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      }
+    },
+    "C32": {
+      "purpose": {
+        "a": {
+          "value": "申请岛屿管理员并展示跨文化经历",
+          "status": "supported",
+          "evidence": "逐字稿：“I'll help you see what I see”",
+          "source": "共同逐字稿 C32；https://www.youtube.com/watch?v=fMeJebKi5Jc",
+          "alternatives": []
+        },
+        "b": {
+          "value": "申请岛屿管理员并展示跨文化与探索能力",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=fMeJebKi5Jc",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "面向招聘方及投票支持者的岗位申请；可推测一般职业评选知识，不足确认同行专业级别。",
+          "source": "既有来源记录：https://greekreporter.com/2009/03/03/a-greek-among-the-best-job-in-the-world-finalists/；原视频：https://www.youtube.com/watch?v=fMeJebKi5Jc",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://greekreporter.com/2009/03/03/a-greek-among-the-best-job-in-the-world-finalists/",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      }
+    },
+    "C33": {
+      "purpose": {
+        "a": {
+          "value": "申请岛屿管理员并请求选中自己",
+          "status": "supported",
+          "evidence": "逐字稿：“choose me, Andrew Sema, for island caretaker”",
+          "source": "共同逐字稿 C33；https://www.youtube.com/watch?v=sJhoIzhGnkE",
+          "alternatives": []
+        },
+        "b": {
+          "value": "争取岛屿管理员岗位并邀请选择自己",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=sJhoIzhGnkE",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "面向招聘方及投票支持者的岗位申请；可推测一般职业评选知识，不足确认同行专业级别。",
+          "source": "既有来源记录：https://amosays.wordpress.com/2009/02/；原视频：https://www.youtube.com/watch?v=sJhoIzhGnkE",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://amosays.wordpress.com/2009/02/",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      }
+    },
+    "V01": {
+      "purpose": {
+        "a": {
+          "value": "推介头皮护理梳并争取上市支持",
+          "status": "supported",
+          "evidence": "逐字稿：“we're gearing up um for our official um pre-order campaign.”",
+          "source": "共同逐字稿 V01；https://www.youtube.com/watch?v=I3MrJXYHvFI",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介护发油梳并争取产品支持",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=I3MrJXYHvFI",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "Big Bang商业竞赛面向评选者；推测具商业常识但非各项目技术专家，实际听众名单未核。",
+          "source": "既有来源记录：https://innovate.ucdavis.edu/2025-big-bang-finalists；原视频：https://www.youtube.com/watch?v=I3MrJXYHvFI",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://innovate.ucdavis.edu/2025-big-bang-finalists",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      }
+    },
+    "V02": {
+      "purpose": {
+        "a": {
+          "value": "推介校园服务市场并吸引共同参与",
+          "status": "supported",
+          "evidence": "逐字稿：“Together, let's redefine side hustle culture.”",
+          "source": "共同逐字稿 V02；https://www.youtube.com/watch?v=iwwAsp05LnU",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介校园技能服务平台并争取社区支持",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=iwwAsp05LnU",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "Big Bang商业竞赛面向评选者；推测具商业常识但非各项目技术专家，实际听众名单未核。",
+          "source": "既有来源记录：https://innovate.ucdavis.edu/2025-big-bang-finalists；原视频：https://www.youtube.com/watch?v=iwwAsp05LnU",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://innovate.ucdavis.edu/2025-big-bang-finalists",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      }
+    },
+    "V03": {
+      "purpose": {
+        "a": {
+          "value": "推介AI诊断平台及医疗工作流价值",
+          "status": "supported",
+          "evidence": "逐字稿：“we accelerate the speed of decision making for diagnosis”",
+          "source": "共同逐字稿 V03；https://www.youtube.com/watch?v=Z0SYbiYacPU",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介AI诊断辅助平台及减少等待价值",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=Z0SYbiYacPU",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "Big Bang商业竞赛面向评选者；推测具商业常识但非各项目技术专家，实际听众名单未核。",
+          "source": "既有来源记录：https://innovate.ucdavis.edu/2025-big-bang-finalists；原视频：https://www.youtube.com/watch?v=Z0SYbiYacPU",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://innovate.ucdavis.edu/2025-big-bang-finalists",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      }
+    },
+    "V04": {
+      "purpose": {
+        "a": {
+          "value": "推介拳击脑损伤监测护具",
+          "status": "supported",
+          "evidence": "逐字稿：“Our goal is to make combat sports safer”",
+          "source": "共同逐字稿 V04；https://www.youtube.com/watch?v=RPo9e0yctK0",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介拳击脑损伤风险监测护具",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=RPo9e0yctK0",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "Big Bang商业竞赛面向评选者；推测具商业常识但非各项目技术专家，实际听众名单未核。",
+          "source": "既有来源记录：https://innovate.ucdavis.edu/2025-big-bang-finalists；原视频：https://www.youtube.com/watch?v=RPo9e0yctK0",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://innovate.ucdavis.edu/2025-big-bang-finalists",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      }
+    },
+    "V05": {
+      "purpose": {
+        "a": {
+          "value": "推介垃圾分类设备及商业模式",
+          "status": "supported",
+          "evidence": "逐字稿：“Our product retails at $39.99”",
+          "source": "共同逐字稿 V05；https://www.youtube.com/watch?v=zmFrx75A75U",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介智能垃圾分类装置及教育和成本价值",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=zmFrx75A75U",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "Big Bang商业竞赛面向评选者；推测具商业常识但非各项目技术专家，实际听众名单未核。",
+          "source": "既有来源记录：https://innovate.ucdavis.edu/2025-big-bang-finalists；原视频：https://www.youtube.com/watch?v=zmFrx75A75U",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://innovate.ucdavis.edu/2025-big-bang-finalists",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      }
+    },
+    "V06": {
+      "purpose": {
+        "a": {
+          "value": "推介果园漏水监测并争取支持",
+          "status": "supported",
+          "evidence": "逐字稿：“With your support, we'll expand pilot testing”",
+          "source": "共同逐字稿 V06；https://www.youtube.com/watch?v=Kvt7415eYyQ",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介果园漏水监测方案并寻求试点支持",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=Kvt7415eYyQ",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "Big Bang商业竞赛面向评选者；推测具商业常识但非各项目技术专家，实际听众名单未核。",
+          "source": "既有来源记录：https://innovate.ucdavis.edu/2025-big-bang-finalists；原视频：https://www.youtube.com/watch?v=Kvt7415eYyQ",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://innovate.ucdavis.edu/2025-big-bang-finalists",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      }
+    },
+    "V07": {
+      "purpose": {
+        "a": {
+          "value": "推介职业培训项目并招募伙伴与支持",
+          "status": "supported",
+          "evidence": "逐字稿：“We're currently looking for passionate board members”",
+          "source": "共同逐字稿 V07；https://www.youtube.com/watch?v=VB5F8iiaY3g",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介免费职业培训并寻求场地和伙伴支持",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=VB5F8iiaY3g",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "Big Bang商业竞赛面向评选者；推测具商业常识但非各项目技术专家，实际听众名单未核。",
+          "source": "既有来源记录：https://innovate.ucdavis.edu/2025-big-bang-finalists；原视频：https://www.youtube.com/watch?v=VB5F8iiaY3g",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://innovate.ucdavis.edu/2025-big-bang-finalists",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      }
+    },
+    "V08": {
+      "purpose": {
+        "a": {
+          "value": "推介兽医麻醉模拟训练平台及订阅使用",
+          "status": "supported",
+          "evidence": "逐字稿：“Universities or practices who purchase a subscription”",
+          "source": "共同逐字稿 V08；https://www.youtube.com/watch?v=GkWDVjfesBw",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介兽医麻醉模拟训练平台及订阅用途",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=GkWDVjfesBw",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "Big Bang商业竞赛面向评选者；推测具商业常识但非各项目技术专家，实际听众名单未核。",
+          "source": "既有来源记录：https://innovate.ucdavis.edu/2025-big-bang-finalists；原视频：https://www.youtube.com/watch?v=GkWDVjfesBw",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://innovate.ucdavis.edu/2025-big-bang-finalists",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      }
+    },
+    "V09": {
+      "format": {
+        "a": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "当前只有上传视频及来源文字；无法区分现场录像、远程实时或预制作品，上传YouTube本身不证明预录。",
+          "source": "既有来源记录：https://www.uttyler.edu/research/centers/etx-launchpad/competitions/big-idea-pitch/；原视频：https://www.youtube.com/watch?v=rzt_mDLmX0Y",
+          "alternatives": [
+            "线下",
+            "线上实时",
+            "预录视频"
+          ]
+        },
+        "b": {
+          "value": "线下",
+          "status": "inferred",
+          "evidence": "来源为高校获奖示例，演讲自我介绍后直接推介；无明确提交预制说明，现场形式仍待核。",
+          "source": "record.材料形式；https://www.uttyler.edu/research/centers/etx-launchpad/competitions/big-idea-pitch/",
+          "alternatives": [
+            "预录视频"
+          ]
+        }
+      }
+    },
+    "V10": {
+      "purpose": {
+        "a": {
+          "value": "推介智能伤口贴的实时监测与给药功能",
+          "status": "supported",
+          "evidence": "逐字稿：“what if you can monitor these needs with a smart wound patch”",
+          "source": "共同逐字稿 V10；https://www.youtube.com/watch?v=JpLO2xa4UpU",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介可监测并给药的智能伤口贴",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=JpLO2xa4UpU",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "商业推介竞赛背景支持一般商业知识听众推测；不能把产品使用者专业度当实际受众。",
+          "source": "既有来源记录：https://www.uttyler.edu/research/centers/etx-launchpad/competitions/big-idea-pitch/；原视频：https://www.youtube.com/watch?v=JpLO2xa4UpU",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://www.uttyler.edu/research/centers/etx-launchpad/competitions/big-idea-pitch/",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "当前只有上传视频及来源文字；无法区分现场录像、远程实时或预制作品，上传YouTube本身不证明预录。",
+          "source": "既有来源记录：https://www.uttyler.edu/research/centers/etx-launchpad/competitions/big-idea-pitch/；原视频：https://www.youtube.com/watch?v=JpLO2xa4UpU",
+          "alternatives": [
+            "线下",
+            "线上实时",
+            "预录视频"
+          ]
+        },
+        "b": {
+          "value": "线下",
+          "status": "inferred",
+          "evidence": "来源列高校赛事获奖示例；是否现场录制而非提交短片未核。",
+          "source": "record.材料形式；https://www.uttyler.edu/research/centers/etx-launchpad/competitions/big-idea-pitch/",
+          "alternatives": [
+            "预录视频"
+          ]
+        }
+      }
+    },
+    "V11": {
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "商业推介竞赛背景支持一般商业知识听众推测；不能把产品使用者专业度当实际受众。",
+          "source": "既有来源记录：https://www.uttyler.edu/research/centers/etx-launchpad/competitions/big-idea-pitch/；原视频：https://www.youtube.com/watch?v=0HKOf3l6350",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://www.uttyler.edu/research/centers/etx-launchpad/competitions/big-idea-pitch/",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "当前只有上传视频及来源文字；无法区分现场录像、远程实时或预制作品，上传YouTube本身不证明预录。",
+          "source": "既有来源记录：https://www.uttyler.edu/research/centers/etx-launchpad/competitions/big-idea-pitch/；原视频：https://www.youtube.com/watch?v=0HKOf3l6350",
+          "alternatives": [
+            "线下",
+            "线上实时",
+            "预录视频"
+          ]
+        },
+        "b": {
+          "value": "线下",
+          "status": "inferred",
+          "evidence": "面向ladies and gentlemen连续推介，来源赛事示例，仍缺本轮场景观看。",
+          "source": "record.材料形式；逐字稿多次ladies and gentlemen；https://www.uttyler.edu/research/centers/etx-launchpad/competitions/big-idea-pitch/",
+          "alternatives": [
+            "预录视频"
+          ]
+        }
+      }
+    },
+    "V12": {
+      "purpose": {
+        "a": {
+          "value": "推介加热体育场座椅并寻求19K投资",
+          "status": "supported",
+          "evidence": "逐字稿：“I need 19K for development, manufacturing, and marketing.”",
+          "source": "共同逐字稿 V12；https://www.youtube.com/watch?v=2sE5UXVIkz0",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介加热观赛座椅并寻求开发资金",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=2sE5UXVIkz0",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "商业推介竞赛背景支持一般商业知识听众推测；不能把产品使用者专业度当实际受众。",
+          "source": "既有来源记录：https://www.uttyler.edu/research/centers/etx-launchpad/competitions/big-idea-pitch/；原视频：https://www.youtube.com/watch?v=2sE5UXVIkz0",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://www.uttyler.edu/research/centers/etx-launchpad/competitions/big-idea-pitch/",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "当前只有上传视频及来源文字；无法区分现场录像、远程实时或预制作品，上传YouTube本身不证明预录。",
+          "source": "既有来源记录：https://www.uttyler.edu/research/centers/etx-launchpad/competitions/big-idea-pitch/；原视频：https://www.youtube.com/watch?v=2sE5UXVIkz0",
+          "alternatives": [
+            "线下",
+            "线上实时",
+            "预录视频"
+          ]
+        },
+        "b": {
+          "value": "线下",
+          "status": "inferred",
+          "evidence": "官方简介为大学创业赛冠军作品，是否现场录制未明确。",
+          "source": "cached_public_metadata.description；https://www.uttyler.edu/research/centers/etx-launchpad/competitions/big-idea-pitch/",
+          "alternatives": [
+            "预录视频"
+          ]
+        }
+      }
+    },
+    "V16": {
+      "purpose": {
+        "a": {
+          "value": "推介无创颅压监测方案与临床价值",
+          "status": "supported",
+          "evidence": "逐字稿：“continuous hands-free monitoring solution”",
+          "source": "共同逐字稿 V16；https://www.youtube.com/watch?v=f89Hgj5q_GY",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介无创颅压监测方案及临床价值",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=f89Hgj5q_GY",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "商业推介竞赛背景支持一般商业知识听众推测；不能把产品使用者专业度当实际受众。",
+          "source": "既有来源记录：https://innovate.ucdavis.edu/2025-big-bang-finalists；原视频：https://www.youtube.com/watch?v=f89Hgj5q_GY",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://innovate.ucdavis.edu/2025-big-bang-finalists",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "现有项目报名视频记录指向预制投稿，但尚未核原始拍摄场合。",
+          "source": "既有来源记录：https://innovate.ucdavis.edu/2025-big-bang-finalists；原视频：https://www.youtube.com/watch?v=f89Hgj5q_GY",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "既有资料明确此条为创业竞赛报名视频，未以网络上传等同原形式。",
+          "source": "record.材料形式/核验备注；https://innovate.ucdavis.edu/2025-big-bang-finalists",
+          "alternatives": []
+        }
+      }
+    },
+    "V17": {
+      "purpose": {
+        "a": {
+          "value": "推介肩难产装置并邀请后续联系",
+          "status": "supported",
+          "evidence": "逐字稿：“Please contact us if you're interested in hearing more.”",
+          "source": "共同逐字稿 V17；https://www.youtube.com/watch?v=cf6pSK3HxqI",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介肩难产处理装置并邀请后续联系",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=cf6pSK3HxqI",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "商业推介竞赛背景支持一般商业知识听众推测；不能把产品使用者专业度当实际受众。",
+          "source": "既有来源记录：https://innovate.ucdavis.edu/2025-big-bang-finalists；原视频：https://www.youtube.com/watch?v=cf6pSK3HxqI",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://innovate.ucdavis.edu/2025-big-bang-finalists",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "现有项目报名视频记录指向预制投稿，但尚未核原始拍摄场合。",
+          "source": "既有来源记录：https://innovate.ucdavis.edu/2025-big-bang-finalists；原视频：https://www.youtube.com/watch?v=cf6pSK3HxqI",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "既有资料明确此条为创业竞赛报名视频，未以网络上传等同原形式。",
+          "source": "record.材料形式/核验备注；https://innovate.ucdavis.edu/2025-big-bang-finalists",
+          "alternatives": []
+        }
+      }
+    },
+    "V18": {
+      "purpose": {
+        "a": {
+          "value": "推介肩袖术后防再撕裂装置",
+          "status": "supported",
+          "evidence": "逐字稿：“a revolutionary implantable system to prevent rotator cuff retars”",
+          "source": "共同逐字稿 V18；https://www.youtube.com/watch?v=YJNuSaURrwg",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介肩袖修复保护装置及减少再次手术价值",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=YJNuSaURrwg",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "商业推介竞赛背景支持一般商业知识听众推测；不能把产品使用者专业度当实际受众。",
+          "source": "既有来源记录：https://innovate.ucdavis.edu/2025-big-bang-finalists；原视频：https://www.youtube.com/watch?v=YJNuSaURrwg",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://innovate.ucdavis.edu/2025-big-bang-finalists",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "现有项目报名视频记录指向预制投稿，但尚未核原始拍摄场合。",
+          "source": "既有来源记录：https://innovate.ucdavis.edu/2025-big-bang-finalists；原视频：https://www.youtube.com/watch?v=YJNuSaURrwg",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "既有资料明确此条为创业竞赛报名视频，未以网络上传等同原形式。",
+          "source": "record.材料形式/核验备注；https://innovate.ucdavis.edu/2025-big-bang-finalists",
+          "alternatives": []
+        }
+      }
+    },
+    "V19": {
+      "purpose": {
+        "a": {
+          "value": "推介牲畜健康传感芯片并邀请问答",
+          "status": "supported",
+          "evidence": "逐字稿：“We'd love to answer any questions”",
+          "source": "共同逐字稿 V19；https://www.youtube.com/watch?v=iW9SKcza27Y",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介牛健康植入传感器并争取项目兴趣",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=iW9SKcza27Y",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "商业推介竞赛背景支持一般商业知识听众推测；不能把产品使用者专业度当实际受众。",
+          "source": "既有来源记录：https://innovate.ucdavis.edu/2025-big-bang-finalists；原视频：https://www.youtube.com/watch?v=iW9SKcza27Y",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://innovate.ucdavis.edu/2025-big-bang-finalists",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "现有项目报名视频记录指向预制投稿，但尚未核原始拍摄场合。",
+          "source": "既有来源记录：https://innovate.ucdavis.edu/2025-big-bang-finalists；原视频：https://www.youtube.com/watch?v=iW9SKcza27Y",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "既有资料明确此条为创业竞赛报名视频，未以网络上传等同原形式。",
+          "source": "record.材料形式/核验备注；https://innovate.ucdavis.edu/2025-big-bang-finalists",
+          "alternatives": []
+        }
+      }
+    },
+    "V20": {
+      "purpose": {
+        "a": {
+          "value": "推介营养零食并寻求投资合作",
+          "status": "supported",
+          "evidence": "逐字稿：“With a $36,000 investment”",
+          "source": "共同逐字稿 V20；https://www.youtube.com/watch?v=wJWpgTMDELM",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介营养零食并寻求投资与合作伙伴",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=wJWpgTMDELM",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "商业推介竞赛背景支持一般商业知识听众推测；不能把产品使用者专业度当实际受众。",
+          "source": "既有来源记录：https://innovate.ucdavis.edu/2025-big-bang-finalists；原视频：https://www.youtube.com/watch?v=wJWpgTMDELM",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://innovate.ucdavis.edu/2025-big-bang-finalists",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "现有项目报名视频记录指向预制投稿，但尚未核原始拍摄场合。",
+          "source": "既有来源记录：https://innovate.ucdavis.edu/2025-big-bang-finalists；原视频：https://www.youtube.com/watch?v=wJWpgTMDELM",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "既有资料明确此条为创业竞赛报名视频，未以网络上传等同原形式。",
+          "source": "record.材料形式/核验备注；https://innovate.ucdavis.edu/2025-big-bang-finalists",
+          "alternatives": []
+        }
+      }
+    },
+    "V21": {
+      "purpose": {
+        "a": {
+          "value": "推介光控磁分离抗体纯化方案",
+          "status": "supported",
+          "evidence": "逐字稿：“Meet Opto Maglock, a breakthrough purification platform”",
+          "source": "共同逐字稿 V21；https://www.youtube.com/watch?v=1xQG1ydthQ8",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介光控磁分离抗体平台与生物制药用途",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=1xQG1ydthQ8",
+          "alternatives": []
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "现有项目报名视频记录指向预制投稿，但尚未核原始拍摄场合。",
+          "source": "既有来源记录：https://innovate.ucdavis.edu/2025-big-bang-finalists；原视频：https://www.youtube.com/watch?v=1xQG1ydthQ8",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "既有资料明确此条为创业竞赛报名视频，未以网络上传等同原形式。",
+          "source": "record.材料形式/核验备注；https://innovate.ucdavis.edu/2025-big-bang-finalists",
+          "alternatives": []
+        }
+      }
+    },
+    "V22": {
+      "purpose": {
+        "a": {
+          "value": "推介泳池自动检测并请求投票",
+          "status": "supported",
+          "evidence": "逐字稿：“vote for us and help us make a splash”",
+          "source": "共同逐字稿 V22；https://www.youtube.com/watch?v=Hc80ppT02TI",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介自动泳池化学检测并请求投票支持",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=Hc80ppT02TI",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "商业推介竞赛背景支持一般商业知识听众推测；不能把产品使用者专业度当实际受众。",
+          "source": "既有来源记录：https://innovate.ucdavis.edu/2025-big-bang-finalists；原视频：https://www.youtube.com/watch?v=Hc80ppT02TI",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://innovate.ucdavis.edu/2025-big-bang-finalists",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "现有项目报名视频记录指向预制投稿，但尚未核原始拍摄场合。",
+          "source": "既有来源记录：https://innovate.ucdavis.edu/2025-big-bang-finalists；原视频：https://www.youtube.com/watch?v=Hc80ppT02TI",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "既有资料明确此条为创业竞赛报名视频，未以网络上传等同原形式。",
+          "source": "record.材料形式/核验备注；https://innovate.ucdavis.edu/2025-big-bang-finalists",
+          "alternatives": []
+        }
+      }
+    },
+    "V23": {
+      "purpose": {
+        "a": {
+          "value": "推介模块化机器人教学套件",
+          "status": "supported",
+          "evidence": "逐字稿：“we created Snapbots, a reusable modular robotics kit”",
+          "source": "共同逐字稿 V23；https://www.youtube.com/watch?v=KHF_8rM082c",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介模块化机器人STEM学习套件",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=KHF_8rM082c",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "商业推介竞赛背景支持一般商业知识听众推测；不能把产品使用者专业度当实际受众。",
+          "source": "既有来源记录：https://innovate.ucdavis.edu/2025-big-bang-finalists；原视频：https://www.youtube.com/watch?v=KHF_8rM082c",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://innovate.ucdavis.edu/2025-big-bang-finalists",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "现有项目报名视频记录指向预制投稿，但尚未核原始拍摄场合。",
+          "source": "既有来源记录：https://innovate.ucdavis.edu/2025-big-bang-finalists；原视频：https://www.youtube.com/watch?v=KHF_8rM082c",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "既有资料明确此条为创业竞赛报名视频，未以网络上传等同原形式。",
+          "source": "record.材料形式/核验备注；https://innovate.ucdavis.edu/2025-big-bang-finalists",
+          "alternatives": []
+        }
+      }
+    },
+    "V24": {
+      "purpose": {
+        "a": {
+          "value": "推介口碑促销平台并争取进一步交流",
+          "status": "supported",
+          "evidence": "逐字稿：“I hope to share more with you soon.”",
+          "source": "共同逐字稿 V24；https://www.youtube.com/watch?v=4A-sml0uHUg",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介按绩效付费的口碑营销平台",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=4A-sml0uHUg",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "商业推介竞赛背景支持一般商业知识听众推测；不能把产品使用者专业度当实际受众。",
+          "source": "既有来源记录：https://innovate.ucdavis.edu/2025-big-bang-finalists；原视频：https://www.youtube.com/watch?v=4A-sml0uHUg",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://innovate.ucdavis.edu/2025-big-bang-finalists",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "现有项目报名视频记录指向预制投稿，但尚未核原始拍摄场合。",
+          "source": "既有来源记录：https://innovate.ucdavis.edu/2025-big-bang-finalists；原视频：https://www.youtube.com/watch?v=4A-sml0uHUg",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "既有资料明确此条为创业竞赛报名视频，未以网络上传等同原形式。",
+          "source": "record.材料形式/核验备注；https://innovate.ucdavis.edu/2025-big-bang-finalists",
+          "alternatives": []
+        }
+      }
+    },
+    "V33": {
+      "purpose": {
+        "a": {
+          "value": "推介数字活动筹集慈善资金平台",
+          "status": "supported",
+          "evidence": "逐字稿：“Join us and together, let's make waves.”",
+          "source": "共同逐字稿 V33；https://www.play.mdx.ac.uk/media/Luca%2BDAngelo%2B-%2BRipple%2B-%2B60s%2BPitch/1_0dlnvyin/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介以数字活动支持慈善的平台并邀请加入",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.play.mdx.ac.uk/media/Luca%2BDAngelo%2B-%2BRipple%2B-%2B60s%2BPitch/1_0dlnvyin/411068722",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "商业推介竞赛背景支持一般商业知识听众推测；不能把产品使用者专业度当实际受众。",
+          "source": "既有来源记录：https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722；原视频：https://www.play.mdx.ac.uk/media/Luca%2BDAngelo%2B-%2BRipple%2B-%2B60s%2BPitch/1_0dlnvyin/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "既有记录为独立60秒视频参赛者展示，支持预录作品。",
+          "source": "既有来源记录：https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722；原视频：https://www.play.mdx.ac.uk/media/Luca%2BDAngelo%2B-%2BRipple%2B-%2B60s%2BPitch/1_0dlnvyin/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "学校展示为参赛者60秒视频；具体原始录制场合未核，倾向提交作品。",
+          "source": "record.材料形式；https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "alternatives": [
+            "线下"
+          ]
+        }
+      }
+    },
+    "V34": {
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "商业推介竞赛背景支持一般商业知识听众推测；不能把产品使用者专业度当实际受众。",
+          "source": "既有来源记录：https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722；原视频：https://www.play.mdx.ac.uk/media/Will%2BFraquhar%2B-%2BOkay%28ish%29%2B-%2B60s%2BPitch/1_mmbs1ypw/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "既有记录为独立60秒视频参赛者展示，支持预录作品。",
+          "source": "既有来源记录：https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722；原视频：https://www.play.mdx.ac.uk/media/Will%2BFraquhar%2B-%2BOkay%28ish%29%2B-%2B60s%2BPitch/1_mmbs1ypw/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "学校官方60秒参赛视频展示，未见原始场地证据。",
+          "source": "record.材料形式；https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "alternatives": [
+            "线下"
+          ]
+        }
+      }
+    },
+    "V35": {
+      "purpose": {
+        "a": {
+          "value": "推介高校学生反馈闭环平台",
+          "status": "supported",
+          "evidence": "逐字稿：“Polis helps universities close that feedback loop.”",
+          "source": "共同逐字稿 V35；https://www.play.mdx.ac.uk/media/Vasiliki%2BPapdima%2B-%2BProject%2BPolis%2B-%2B60s%2BPitch/1_6o4z6937/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介大学学生反馈闭环平台及参与价值",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.play.mdx.ac.uk/media/Vasiliki%2BPapdima%2B-%2BProject%2BPolis%2B-%2B60s%2BPitch/1_6o4z6937/411068722",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "商业推介竞赛背景支持一般商业知识听众推测；不能把产品使用者专业度当实际受众。",
+          "source": "既有来源记录：https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722；原视频：https://www.play.mdx.ac.uk/media/Vasiliki%2BPapdima%2B-%2BProject%2BPolis%2B-%2B60s%2BPitch/1_6o4z6937/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "既有记录为独立60秒视频参赛者展示，支持预录作品。",
+          "source": "既有来源记录：https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722；原视频：https://www.play.mdx.ac.uk/media/Vasiliki%2BPapdima%2B-%2BProject%2BPolis%2B-%2B60s%2BPitch/1_6o4z6937/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "学校官方60秒参赛视频展示，未见原始场地证据。",
+          "source": "record.材料形式；https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "alternatives": [
+            "线下"
+          ]
+        }
+      }
+    },
+    "V36": {
+      "purpose": {
+        "a": {
+          "value": "推介一站式美容品牌并寻求建设支持",
+          "status": "supported",
+          "evidence": "逐字稿：“I'm seeking support to build a brand”",
+          "source": "共同逐字稿 V36；https://www.play.mdx.ac.uk/media/Isa%2BNjie%2B-%2BJoof%2BLuxury%2BBeauty%2B-%2B60s%2BPitch.mp4/1_k3w3z4ch/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介一站式美容品牌并寻求支持",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.play.mdx.ac.uk/media/Isa%2BNjie%2B-%2BJoof%2BLuxury%2BBeauty%2B-%2B60s%2BPitch.mp4/1_k3w3z4ch/411068722",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "WYBI创业竞赛背景推测听众具商业评选常识；未据项目服务对象认定实际受众专业度。",
+          "source": "既有来源记录：https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722；原视频：https://www.play.mdx.ac.uk/media/Isa%2BNjie%2B-%2BJoof%2BLuxury%2BBeauty%2B-%2B60s%2BPitch.mp4/1_k3w3z4ch/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "现有官方展示来源为独立60秒参赛视频，支持预先提交作品。",
+          "source": "既有来源记录：https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722；原视频：https://www.play.mdx.ac.uk/media/Isa%2BNjie%2B-%2BJoof%2BLuxury%2BBeauty%2B-%2B60s%2BPitch.mp4/1_k3w3z4ch/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "学校官方60秒参赛视频展示，缺少原始场地/制作流程资料。",
+          "source": "record.材料形式；https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "alternatives": [
+            "线下"
+          ]
+        }
+      }
+    },
+    "V37": {
+      "purpose": {
+        "a": {
+          "value": "推介小组贡献追踪平台并募集试点资金",
+          "status": "supported",
+          "evidence": "逐字稿：“I'm raising £25,000 to secure our first pilot”",
+          "source": "共同逐字稿 V37；https://www.play.mdx.ac.uk/media/Saif%2BAl%2BMeqbel%2B-%2BFairShare%2B-60s%2BPitch.mov/1_93jsvf19/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介小组贡献评价平台并筹集大学试点资金",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.play.mdx.ac.uk/media/Saif%2BAl%2BMeqbel%2B-%2BFairShare%2B-60s%2BPitch.mov/1_93jsvf19/411068722",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "WYBI创业竞赛背景推测听众具商业评选常识；未据项目服务对象认定实际受众专业度。",
+          "source": "既有来源记录：https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722；原视频：https://www.play.mdx.ac.uk/media/Saif%2BAl%2BMeqbel%2B-%2BFairShare%2B-60s%2BPitch.mov/1_93jsvf19/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "现有官方展示来源为独立60秒参赛视频，支持预先提交作品。",
+          "source": "既有来源记录：https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722；原视频：https://www.play.mdx.ac.uk/media/Saif%2BAl%2BMeqbel%2B-%2BFairShare%2B-60s%2BPitch.mov/1_93jsvf19/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "学校官方60秒参赛视频展示，缺少原始场地/制作流程资料。",
+          "source": "record.材料形式；https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "alternatives": [
+            "线下"
+          ]
+        }
+      }
+    },
+    "V38": {
+      "purpose": {
+        "a": {
+          "value": "推介校园自助饮品设备与扩张愿景",
+          "status": "supported",
+          "evidence": "逐字稿：“After makes quality drinks available whenever people need them.”",
+          "source": "共同逐字稿 V38；https://www.play.mdx.ac.uk/media/Feyzagul%2B-%2BAfter%2BSmart%2BTap%2B-%2B60s%2BPitch.mov/1_6ty137sn/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介校园自助饮品服务",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.play.mdx.ac.uk/media/Feyzagul%2B-%2BAfter%2BSmart%2BTap%2B-%2B60s%2BPitch.mov/1_6ty137sn/411068722",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "WYBI创业竞赛背景推测听众具商业评选常识；未据项目服务对象认定实际受众专业度。",
+          "source": "既有来源记录：https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722；原视频：https://www.play.mdx.ac.uk/media/Feyzagul%2B-%2BAfter%2BSmart%2BTap%2B-%2B60s%2BPitch.mov/1_6ty137sn/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "现有官方展示来源为独立60秒参赛视频，支持预先提交作品。",
+          "source": "既有来源记录：https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722；原视频：https://www.play.mdx.ac.uk/media/Feyzagul%2B-%2BAfter%2BSmart%2BTap%2B-%2B60s%2BPitch.mov/1_6ty137sn/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "学校官方60秒参赛视频展示，缺少原始场地/制作流程资料。",
+          "source": "record.材料形式；https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "alternatives": [
+            "线下"
+          ]
+        }
+      }
+    },
+    "V39": {
+      "purpose": {
+        "a": {
+          "value": "推介可视化AI学习平台并募集股权投资",
+          "status": "supported",
+          "evidence": "逐字稿：“our ask is for 25,000 pounds for 10% equity”",
+          "source": "共同逐字稿 V39；https://www.play.mdx.ac.uk/media/Danish%2BSindhi%2B-%2BSigma%2Bclasses%2BLTD/1_i25u04a4/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介视觉化AI学习平台并寻求股权投资",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.play.mdx.ac.uk/media/Danish%2BSindhi%2B-%2BSigma%2Bclasses%2BLTD/1_i25u04a4/411068722",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "WYBI创业竞赛背景推测听众具商业评选常识；未据项目服务对象认定实际受众专业度。",
+          "source": "既有来源记录：https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722；原视频：https://www.play.mdx.ac.uk/media/Danish%2BSindhi%2B-%2BSigma%2Bclasses%2BLTD/1_i25u04a4/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "现有官方展示来源为独立60秒参赛视频，支持预先提交作品。",
+          "source": "既有来源记录：https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722；原视频：https://www.play.mdx.ac.uk/media/Danish%2BSindhi%2B-%2BSigma%2Bclasses%2BLTD/1_i25u04a4/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "学校官方60秒参赛视频展示，缺少原始场地/制作流程资料。",
+          "source": "record.材料形式；https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "alternatives": [
+            "线下"
+          ]
+        }
+      }
+    },
+    "V40": {
+      "purpose": {
+        "a": {
+          "value": "推介阿富汗绿茶品牌及社会价值",
+          "status": "supported",
+          "evidence": "逐字稿：“Chai Kor is unique, combining Afghan heritage”",
+          "source": "共同逐字稿 V40；https://www.play.mdx.ac.uk/media/Arzoo%2BZarif%2B-%2BChai%2BKor/1_lcjcbxcg/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介阿富汗绿茶及女性收入和可持续价值",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.play.mdx.ac.uk/media/Arzoo%2BZarif%2B-%2BChai%2BKor/1_lcjcbxcg/411068722",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "WYBI创业竞赛背景推测听众具商业评选常识；未据项目服务对象认定实际受众专业度。",
+          "source": "既有来源记录：https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722；原视频：https://www.play.mdx.ac.uk/media/Arzoo%2BZarif%2B-%2BChai%2BKor/1_lcjcbxcg/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "现有官方展示来源为独立60秒参赛视频，支持预先提交作品。",
+          "source": "既有来源记录：https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722；原视频：https://www.play.mdx.ac.uk/media/Arzoo%2BZarif%2B-%2BChai%2BKor/1_lcjcbxcg/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "学校官方60秒参赛视频展示，缺少原始场地/制作流程资料。",
+          "source": "record.材料形式；https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "alternatives": [
+            "线下"
+          ]
+        }
+      }
+    },
+    "V41": {
+      "purpose": {
+        "a": {
+          "value": "推介儿童安全互动平台并请求支持",
+          "status": "supported",
+          "evidence": "逐字稿：“Help me make safety a reflex, not a memory.”",
+          "source": "共同逐字稿 V41；https://www.play.mdx.ac.uk/media/Alina%2BShiraz%2B-%2BSafeStory/1_1st564qg/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介互动儿童安全教育平台并寻求支持",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.play.mdx.ac.uk/media/Alina%2BShiraz%2B-%2BSafeStory/1_1st564qg/411068722",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "WYBI创业竞赛背景推测听众具商业评选常识；未据项目服务对象认定实际受众专业度。",
+          "source": "既有来源记录：https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722；原视频：https://www.play.mdx.ac.uk/media/Alina%2BShiraz%2B-%2BSafeStory/1_1st564qg/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "现有官方展示来源为独立60秒参赛视频，支持预先提交作品。",
+          "source": "既有来源记录：https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722；原视频：https://www.play.mdx.ac.uk/media/Alina%2BShiraz%2B-%2BSafeStory/1_1st564qg/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "学校官方60秒参赛视频展示，缺少原始场地/制作流程资料。",
+          "source": "record.材料形式；https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "alternatives": [
+            "线下"
+          ]
+        }
+      }
+    },
+    "V42": {
+      "purpose": {
+        "a": {
+          "value": "推介艺术品订阅并寻求种子资金",
+          "status": "supported",
+          "evidence": "逐字稿：“I'm seeking seed funding”",
+          "source": "共同逐字稿 V42；https://www.play.mdx.ac.uk/media/Yhuela%2BFernandes-%2BAura%2BCollective/1_kim4imh8/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介餐饮场所艺术订阅并寻求种子资金",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.play.mdx.ac.uk/media/Yhuela%2BFernandes-%2BAura%2BCollective/1_kim4imh8/411068722",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "WYBI创业竞赛背景推测听众具商业评选常识；未据项目服务对象认定实际受众专业度。",
+          "source": "既有来源记录：https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722；原视频：https://www.play.mdx.ac.uk/media/Yhuela%2BFernandes-%2BAura%2BCollective/1_kim4imh8/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "现有官方展示来源为独立60秒参赛视频，支持预先提交作品。",
+          "source": "既有来源记录：https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722；原视频：https://www.play.mdx.ac.uk/media/Yhuela%2BFernandes-%2BAura%2BCollective/1_kim4imh8/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "学校官方60秒参赛视频展示，缺少原始场地/制作流程资料。",
+          "source": "record.材料形式；https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "alternatives": [
+            "线下"
+          ]
+        }
+      }
+    },
+    "V43": {
+      "purpose": {
+        "a": {
+          "value": "推介定制串珠品牌及就业价值",
+          "status": "supported",
+          "evidence": "逐字稿：“we're creating livelihoods, personality, and income opportunities.”",
+          "source": "共同逐字稿 V43；https://www.play.mdx.ac.uk/media/Taiwo%2BAkinyemi%2B-%2BBeaded%2Bby%2Bteeaccessories/1_ynhug3n9/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介定制串珠品牌及技能就业价值",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.play.mdx.ac.uk/media/Taiwo%2BAkinyemi%2B-%2BBeaded%2Bby%2Bteeaccessories/1_ynhug3n9/411068722",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "WYBI创业竞赛背景推测听众具商业评选常识；未据项目服务对象认定实际受众专业度。",
+          "source": "既有来源记录：https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722；原视频：https://www.play.mdx.ac.uk/media/Taiwo%2BAkinyemi%2B-%2BBeaded%2Bby%2Bteeaccessories/1_ynhug3n9/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "现有官方展示来源为独立60秒参赛视频，支持预先提交作品。",
+          "source": "既有来源记录：https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722；原视频：https://www.play.mdx.ac.uk/media/Taiwo%2BAkinyemi%2B-%2BBeaded%2Bby%2Bteeaccessories/1_ynhug3n9/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "学校官方60秒参赛视频展示，缺少原始场地/制作流程资料。",
+          "source": "record.材料形式；https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "alternatives": [
+            "线下"
+          ]
+        }
+      }
+    },
+    "V44": {
+      "purpose": {
+        "a": {
+          "value": "推介肯尼亚本地文化旅游平台",
+          "status": "supported",
+          "evidence": "逐字稿：“Our vision is to become the trusted platform for authentic African travel”",
+          "source": "共同逐字稿 V44；https://www.play.mdx.ac.uk/media/Samuel%2BNamusenda%2B-%2BEmbark%2BExpeditions%2BPitch/1_gud1zcsn/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介连接英国游客与肯尼亚当地体验的平台",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.play.mdx.ac.uk/media/Samuel%2BNamusenda%2B-%2BEmbark%2BExpeditions%2BPitch/1_gud1zcsn/411068722",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "WYBI创业竞赛背景推测听众具商业评选常识；未据项目服务对象认定实际受众专业度。",
+          "source": "既有来源记录：https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722；原视频：https://www.play.mdx.ac.uk/media/Samuel%2BNamusenda%2B-%2BEmbark%2BExpeditions%2BPitch/1_gud1zcsn/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "现有官方展示来源为独立60秒参赛视频，支持预先提交作品。",
+          "source": "既有来源记录：https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722；原视频：https://www.play.mdx.ac.uk/media/Samuel%2BNamusenda%2B-%2BEmbark%2BExpeditions%2BPitch/1_gud1zcsn/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "学校官方60秒参赛视频展示，缺少原始场地/制作流程资料。",
+          "source": "record.材料形式；https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "alternatives": [
+            "线下"
+          ]
+        }
+      }
+    },
+    "V45": {
+      "purpose": {
+        "a": {
+          "value": "推介感官友好地点查询并准备试点",
+          "status": "supported",
+          "evidence": "逐字稿：“Mind Haven exists to answer this question.”",
+          "source": "共同逐字稿 V45；https://www.play.mdx.ac.uk/media/Sai%2BAli%2B-%2BMindHaven/1_tlqrs2l8/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介面向自闭症群体的感官友好地点服务",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.play.mdx.ac.uk/media/Sai%2BAli%2B-%2BMindHaven/1_tlqrs2l8/411068722",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "WYBI创业竞赛背景推测听众具商业评选常识；未据项目服务对象认定实际受众专业度。",
+          "source": "既有来源记录：https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722；原视频：https://www.play.mdx.ac.uk/media/Sai%2BAli%2B-%2BMindHaven/1_tlqrs2l8/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "现有官方展示来源为独立60秒参赛视频，支持预先提交作品。",
+          "source": "既有来源记录：https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722；原视频：https://www.play.mdx.ac.uk/media/Sai%2BAli%2B-%2BMindHaven/1_tlqrs2l8/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "学校官方60秒参赛视频展示，缺少原始场地/制作流程资料。",
+          "source": "record.材料形式；https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "alternatives": [
+            "线下"
+          ]
+        }
+      }
+    },
+    "V46": {
+      "purpose": {
+        "a": {
+          "value": "推介法律案例记忆平台并寻求开发资金",
+          "status": "supported",
+          "evidence": "逐字稿：“I'm seeking 5,000 pounds to build the a MVP”",
+          "source": "共同逐字稿 V46；https://www.play.mdx.ac.uk/media/Rachel%2BBakhach%2B-%2BCaseMaster/1_nvqa7obz/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介法学案例主动回忆平台并寻求开发资金",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.play.mdx.ac.uk/media/Rachel%2BBakhach%2B-%2BCaseMaster/1_nvqa7obz/411068722",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "WYBI创业竞赛背景推测听众具商业评选常识；未据项目服务对象认定实际受众专业度。",
+          "source": "既有来源记录：https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722；原视频：https://www.play.mdx.ac.uk/media/Rachel%2BBakhach%2B-%2BCaseMaster/1_nvqa7obz/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "现有官方展示来源为独立60秒参赛视频，支持预先提交作品。",
+          "source": "既有来源记录：https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722；原视频：https://www.play.mdx.ac.uk/media/Rachel%2BBakhach%2B-%2BCaseMaster/1_nvqa7obz/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "学校官方60秒参赛视频展示，缺少原始场地/制作流程资料。",
+          "source": "record.材料形式；https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "alternatives": [
+            "线下"
+          ]
+        }
+      }
+    },
+    "V47": {
+      "purpose": {
+        "a": {
+          "value": "推介艺术倡导服务并邀请投资",
+          "status": "supported",
+          "evidence": "逐字稿：“With your investment, we'll formalise our partnership structure”",
+          "source": "共同逐字稿 V47；https://www.play.mdx.ac.uk/media/Patrick%2BBayele%2B-%2BThe%2BAvieli%2BArthouse/1_me5wr119/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介戏剧倡议机构并寻求投资合作",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.play.mdx.ac.uk/media/Patrick%2BBayele%2B-%2BThe%2BAvieli%2BArthouse/1_me5wr119/411068722",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "WYBI创业竞赛背景推测听众具商业评选常识；未据项目服务对象认定实际受众专业度。",
+          "source": "既有来源记录：https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722；原视频：https://www.play.mdx.ac.uk/media/Patrick%2BBayele%2B-%2BThe%2BAvieli%2BArthouse/1_me5wr119/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "现有官方展示来源为独立60秒参赛视频，支持预先提交作品。",
+          "source": "既有来源记录：https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722；原视频：https://www.play.mdx.ac.uk/media/Patrick%2BBayele%2B-%2BThe%2BAvieli%2BArthouse/1_me5wr119/411068722",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "学校官方60秒参赛视频展示，缺少原始场地/制作流程资料。",
+          "source": "record.材料形式；https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "alternatives": [
+            "线下"
+          ]
+        }
+      }
+    },
+    "V48": {
+      "purpose": {
+        "a": {
+          "value": "推介木薯营养食品与农户支持模式",
+          "status": "supported",
+          "evidence": "逐字稿：“we process cassava tubers into affordable and nutritious gluten free flour”",
+          "source": "共同逐字稿 V48；https://www.youtube.com/watch?v=m2etkeaU8vM",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介营养木薯粉及小农合作模式",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=m2etkeaU8vM",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "创新/商业推介竞赛背景，推测受众具营养发展或商业知识但非每一项目的技术专家；未核实际名单。",
+          "source": "既有来源记录：https://sightandlife.org/resource-hub/playlists/elevator-pitch-contest；原视频：https://www.youtube.com/watch?v=m2etkeaU8vM",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://sightandlife.org/resource-hub/playlists/elevator-pitch-contest",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "当前短片与缓存另行邀请观看五分钟直播相区分，推测为预录投稿；不能将未来直播当成本条线上实时。",
+          "source": "既有来源记录：https://sightandlife.org/resource-hub/playlists/elevator-pitch-contest；原视频：https://www.youtube.com/watch?v=m2etkeaU8vM",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "缓存简介将本条短推介与未来另场五分钟live pitch区分，支持本条为预先提交短片。",
+          "source": "cached_public_metadata.description；https://www.youtube.com/watch?v=m2etkeaU8vM",
+          "alternatives": []
+        }
+      }
+    },
+    "V49": {
+      "purpose": {
+        "a": {
+          "value": "推介Green Basket蔬果配送及疫情期营养支持",
+          "status": "supported",
+          "evidence": "逐字稿：“stay home, stay safe, and let us take the risk.”",
+          "source": "共同逐字稿 V49；https://www.youtube.com/watch?v=rwL-IhfpjJE",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介Traza Geospatials的Green Basket生鲜与营养服务",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=rwL-IhfpjJE",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "创新/商业推介竞赛背景，推测受众具营养发展或商业知识但非每一项目的技术专家；未核实际名单。",
+          "source": "既有来源记录：https://sightandlife.org/resource-hub/playlists/elevator-pitch-contest；原视频：https://www.youtube.com/watch?v=rwL-IhfpjJE",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://sightandlife.org/resource-hub/playlists/elevator-pitch-contest",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "当前短片与缓存另行邀请观看五分钟直播相区分，推测为预录投稿；不能将未来直播当成本条线上实时。",
+          "source": "既有来源记录：https://sightandlife.org/resource-hub/playlists/elevator-pitch-contest；原视频：https://www.youtube.com/watch?v=rwL-IhfpjJE",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "缓存简介将本条短推介与未来另场五分钟live pitch区分，支持本条为预先提交短片。",
+          "source": "cached_public_metadata.description；https://www.youtube.com/watch?v=rwL-IhfpjJE",
+          "alternatives": []
+        }
+      }
+    },
+    "V50": {
+      "purpose": {
+        "a": {
+          "value": "推介农户知识共享平台并请求支持",
+          "status": "supported",
+          "evidence": "逐字稿：“So support us.”",
+          "source": "共同逐字稿 V50；https://www.youtube.com/watch?v=hlYhXTHtgmM",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介小农移动知识交流平台并请求支持",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=hlYhXTHtgmM",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "创新/商业推介竞赛背景，推测受众具营养发展或商业知识但非每一项目的技术专家；未核实际名单。",
+          "source": "既有来源记录：https://sightandlife.org/resource-hub/playlists/elevator-pitch-contest；原视频：https://www.youtube.com/watch?v=hlYhXTHtgmM",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://sightandlife.org/resource-hub/playlists/elevator-pitch-contest",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "当前短片与缓存另行邀请观看五分钟直播相区分，推测为预录投稿；不能将未来直播当成本条线上实时。",
+          "source": "既有来源记录：https://sightandlife.org/resource-hub/playlists/elevator-pitch-contest；原视频：https://www.youtube.com/watch?v=hlYhXTHtgmM",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "缓存简介将本条短推介与未来另场五分钟live pitch区分，支持本条为预先提交短片。",
+          "source": "cached_public_metadata.description；https://www.youtube.com/watch?v=hlYhXTHtgmM",
+          "alternatives": []
+        }
+      }
+    },
+    "V51": {
+      "purpose": {
+        "a": {
+          "value": "推介乡村诊所自主食品补充加工方案",
+          "status": "supported",
+          "evidence": "逐字稿：“ensure that rural clinics are less dependent on central government”",
+          "source": "共同逐字稿 V51；https://www.youtube.com/watch?v=wLMMVuYZvJ0",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介农村诊所本地营养补充食品加工方案",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=wLMMVuYZvJ0",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "创新/商业推介竞赛背景，推测受众具营养发展或商业知识但非每一项目的技术专家；未核实际名单。",
+          "source": "既有来源记录：https://sightandlife.org/resource-hub/playlists/elevator-pitch-contest；原视频：https://www.youtube.com/watch?v=wLMMVuYZvJ0",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://sightandlife.org/resource-hub/playlists/elevator-pitch-contest",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": "预录视频",
+          "status": "inferred",
+          "evidence": "当前短片与缓存另行邀请观看五分钟直播相区分，推测为预录投稿；不能将未来直播当成本条线上实时。",
+          "source": "既有来源记录：https://sightandlife.org/resource-hub/playlists/elevator-pitch-contest；原视频：https://www.youtube.com/watch?v=wLMMVuYZvJ0",
+          "alternatives": []
+        },
+        "b": {
+          "value": "预录视频",
+          "status": "supported",
+          "evidence": "本条为公开一分钟参赛作品，缓存简介另邀未来五分钟live pitch，二者分开。",
+          "source": "record.材料形式；cached_public_metadata.description；https://sightandlife.org/resource-hub/playlists/elevator-pitch-contest",
+          "alternatives": []
+        }
+      }
+    },
+    "V52": {
+      "purpose": {
+        "a": {
+          "value": "推介移动诊所并寻求竞赛资金",
+          "status": "supported",
+          "evidence": "逐字稿：“aim to overcome it by winning.”",
+          "source": "共同逐字稿 V52；https://www.youtube.com/watch?v=Gn_n6CYb4fs",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介移动诊所改善偏远群体医疗营养可及性",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=Gn_n6CYb4fs",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "创新/商业推介竞赛背景，推测受众具营养发展或商业知识但非每一项目的技术专家；未核实际名单。",
+          "source": "既有来源记录：https://sightandlife.org/resource-hub/playlists/elevator-pitch-contest；原视频：https://www.youtube.com/watch?v=Gn_n6CYb4fs",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://sightandlife.org/resource-hub/playlists/elevator-pitch-contest",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      }
+    },
+    "V53": {
+      "purpose": {
+        "a": {
+          "value": "倡议相关机构采纳微量营养素强化食品方案",
+          "status": "supported",
+          "evidence": "逐字稿：“proposed to health authorities in Ghana”",
+          "source": "共同逐字稿 V53；https://www.youtube.com/watch?v=-IMtjYdxjmQ",
+          "alternatives": []
+        },
+        "b": {
+          "value": "倡议采用微量营养素强化食品的社区营养方案",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=-IMtjYdxjmQ",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "创新/商业推介竞赛背景，推测受众具营养发展或商业知识但非每一项目的技术专家；未核实际名单。",
+          "source": "既有来源记录：https://sightandlife.org/resource-hub/playlists/elevator-pitch-contest；原视频：https://www.youtube.com/watch?v=-IMtjYdxjmQ",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://sightandlife.org/resource-hub/playlists/elevator-pitch-contest",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      }
+    },
+    "V54": {
+      "purpose": {
+        "a": {
+          "value": "推介学校鲜食配餐与降低成本的模式",
+          "status": "supported",
+          "evidence": "逐字稿：“we provide ingredient packages directly from local farmers”",
+          "source": "共同逐字稿 V54；https://www.youtube.com/watch?v=4GZSxRvfWoI",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介学校食材包供应及营养成本价值",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=4GZSxRvfWoI",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "创新/商业推介竞赛背景，推测受众具营养发展或商业知识但非每一项目的技术专家；未核实际名单。",
+          "source": "既有来源记录：https://sightandlife.org/resource-hub/playlists/elevator-pitch-contest；原视频：https://www.youtube.com/watch?v=4GZSxRvfWoI",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://sightandlife.org/resource-hub/playlists/elevator-pitch-contest",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      }
+    },
+    "V55": {
+      "purpose": {
+        "a": {
+          "value": "推介按需求生产的农产品分销与扩张计划",
+          "status": "supported",
+          "evidence": "逐字稿：“we hope to spread our solution to the rest of the country.”",
+          "source": "共同逐字稿 V55；https://www.youtube.com/watch?v=HYxMyojkxXc",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介按需种植与直配模式支持可持续农业",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=HYxMyojkxXc",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "创新/商业推介竞赛背景，推测受众具营养发展或商业知识但非每一项目的技术专家；未核实际名单。",
+          "source": "既有来源记录：https://sightandlife.org/resource-hub/playlists/elevator-pitch-contest；原视频：https://www.youtube.com/watch?v=HYxMyojkxXc",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://sightandlife.org/resource-hub/playlists/elevator-pitch-contest",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      }
+    },
+    "V56": {
+      "purpose": {
+        "a": {
+          "value": "推介学生洗护用品订阅服务",
+          "status": "supported",
+          "evidence": "逐字稿：“I needed college supply imagine the fruit of the Month Club”",
+          "source": "共同逐字稿 V56；https://www.youtube.com/watch?v=SA5eYjdijvI",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介大学生活用品订阅服务",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=SA5eYjdijvI",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "创新/商业推介竞赛背景，推测受众具营养发展或商业知识但非每一项目的技术专家；未核实际名单。",
+          "source": "既有来源记录：https://www.youtube.com/watch?v=SA5eYjdijvI；原视频：https://www.youtube.com/watch?v=SA5eYjdijvI",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://www.youtube.com/watch?v=SA5eYjdijvI",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "当前只有上传视频及来源文字；无法区分现场录像、远程实时或预制作品，上传YouTube本身不证明预录。",
+          "source": "既有来源记录：https://www.youtube.com/watch?v=SA5eYjdijvI；原视频：https://www.youtube.com/watch?v=SA5eYjdijvI",
+          "alternatives": [
+            "线下",
+            "线上实时",
+            "预录视频"
+          ]
+        },
+        "b": {
+          "value": "线下",
+          "status": "inferred",
+          "evidence": "官方简介为Shark Tank风格/大学电梯演讲竞赛获奖录像；未本轮观看原场地，仍保留预录候选。",
+          "source": "cached_public_metadata.description；record.核验备注；https://www.youtube.com/watch?v=SA5eYjdijvI",
+          "alternatives": [
+            "预录视频"
+          ]
+        }
+      }
+    },
+    "V57": {
+      "purpose": {
+        "a": {
+          "value": "推介通用鱼饵并寻求五万美元投资",
+          "status": "supported",
+          "evidence": "逐字稿：“We seek a 50,000 dollar investment for production and marketing”",
+          "source": "共同逐字稿 V57；https://www.youtube.com/watch?v=3xn88qYx0OQ",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介通用鱼饵并寻求生产营销投资",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=3xn88qYx0OQ",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "创新/商业推介竞赛背景，推测受众具营养发展或商业知识但非每一项目的技术专家；未核实际名单。",
+          "source": "既有来源记录：https://www.youtube.com/watch?v=3xn88qYx0OQ；原视频：https://www.youtube.com/watch?v=3xn88qYx0OQ",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://www.youtube.com/watch?v=3xn88qYx0OQ",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "当前只有上传视频及来源文字；无法区分现场录像、远程实时或预制作品，上传YouTube本身不证明预录。",
+          "source": "既有来源记录：https://www.youtube.com/watch?v=3xn88qYx0OQ；原视频：https://www.youtube.com/watch?v=3xn88qYx0OQ",
+          "alternatives": [
+            "线下",
+            "线上实时",
+            "预录视频"
+          ]
+        },
+        "b": {
+          "value": "线下",
+          "status": "inferred",
+          "evidence": "官方简介为Shark Tank风格/大学电梯演讲竞赛获奖录像；未本轮观看原场地，仍保留预录候选。",
+          "source": "cached_public_metadata.description；record.核验备注；https://www.youtube.com/watch?v=3xn88qYx0OQ",
+          "alternatives": [
+            "预录视频"
+          ]
+        }
+      }
+    },
+    "V58": {
+      "purpose": {
+        "a": {
+          "value": "推介健身握带并寻求六万美元股权投资",
+          "status": "supported",
+          "evidence": "逐字稿：“We are seeking $60,000”",
+          "source": "共同逐字稿 V58；https://www.youtube.com/watch?v=YKHg1wOsZx0",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介自动缠绕握力带并寻求股权投资",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=YKHg1wOsZx0",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "创新/商业推介竞赛背景，推测受众具营养发展或商业知识但非每一项目的技术专家；未核实际名单。",
+          "source": "既有来源记录：https://www.youtube.com/watch?v=YKHg1wOsZx0；原视频：https://www.youtube.com/watch?v=YKHg1wOsZx0",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://www.youtube.com/watch?v=YKHg1wOsZx0",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "当前只有上传视频及来源文字；无法区分现场录像、远程实时或预制作品，上传YouTube本身不证明预录。",
+          "source": "既有来源记录：https://www.youtube.com/watch?v=YKHg1wOsZx0；原视频：https://www.youtube.com/watch?v=YKHg1wOsZx0",
+          "alternatives": [
+            "线下",
+            "线上实时",
+            "预录视频"
+          ]
+        },
+        "b": {
+          "value": "线下",
+          "status": "inferred",
+          "evidence": "官方简介为Shark Tank风格/大学电梯演讲竞赛获奖录像；未本轮观看原场地，仍保留预录候选。",
+          "source": "cached_public_metadata.description；record.核验备注；https://www.youtube.com/watch?v=YKHg1wOsZx0",
+          "alternatives": [
+            "预录视频"
+          ]
+        }
+      }
+    },
+    "V59": {
+      "purpose": {
+        "a": {
+          "value": "推介生涯选择平台并寻求十万美元投资",
+          "status": "supported",
+          "evidence": "逐字稿：“We're seeking 100K for marketing and programming”",
+          "source": "共同逐字稿 V59；https://www.youtube.com/watch?v=rqll96RqX7s",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介大学前职业规划平台并寻求资金",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=rqll96RqX7s",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "创新/商业推介竞赛背景，推测受众具营养发展或商业知识但非每一项目的技术专家；未核实际名单。",
+          "source": "既有来源记录：https://www.youtube.com/watch?v=rqll96RqX7s；原视频：https://www.youtube.com/watch?v=rqll96RqX7s",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://www.youtube.com/watch?v=rqll96RqX7s",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "当前只有上传视频及来源文字；无法区分现场录像、远程实时或预制作品，上传YouTube本身不证明预录。",
+          "source": "既有来源记录：https://www.youtube.com/watch?v=rqll96RqX7s；原视频：https://www.youtube.com/watch?v=rqll96RqX7s",
+          "alternatives": [
+            "线下",
+            "线上实时",
+            "预录视频"
+          ]
+        },
+        "b": {
+          "value": "线下",
+          "status": "inferred",
+          "evidence": "官方简介为Shark Tank风格/大学电梯演讲竞赛获奖录像；未本轮观看原场地，仍保留预录候选。",
+          "source": "cached_public_metadata.description；record.核验备注；https://www.youtube.com/watch?v=rqll96RqX7s",
+          "alternatives": [
+            "预录视频"
+          ]
+        }
+      }
+    },
+    "V60": {
+      "purpose": {
+        "a": {
+          "value": "推介一体洗手设施并争取投资",
+          "status": "supported",
+          "evidence": "逐字稿：“a $100,000 investment within 5 years.”",
+          "source": "共同逐字稿 V60；https://www.youtube.com/watch?v=YbyBZfbhyOI",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介集成洗手烘干设备并寻求投资",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=YbyBZfbhyOI",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "创新/商业推介竞赛背景，推测受众具营养发展或商业知识但非每一项目的技术专家；未核实际名单。",
+          "source": "既有来源记录：https://www.youtube.com/watch?v=YbyBZfbhyOI；原视频：https://www.youtube.com/watch?v=YbyBZfbhyOI",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://www.youtube.com/watch?v=YbyBZfbhyOI",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "当前只有上传视频及来源文字；无法区分现场录像、远程实时或预制作品，上传YouTube本身不证明预录。",
+          "source": "既有来源记录：https://www.youtube.com/watch?v=YbyBZfbhyOI；原视频：https://www.youtube.com/watch?v=YbyBZfbhyOI",
+          "alternatives": [
+            "线下",
+            "线上实时",
+            "预录视频"
+          ]
+        },
+        "b": {
+          "value": "线下",
+          "status": "inferred",
+          "evidence": "官方简介为Shark Tank风格/大学电梯演讲竞赛获奖录像；未本轮观看原场地，仍保留预录候选。",
+          "source": "cached_public_metadata.description；record.核验备注；https://www.youtube.com/watch?v=YbyBZfbhyOI",
+          "alternatives": [
+            "预录视频"
+          ]
+        }
+      }
+    },
+    "C34": {
+      "purpose": {
+        "a": {
+          "value": "申请岛屿管理员并请求投票",
+          "status": "supported",
+          "evidence": "逐字稿：“please vote for me”",
+          "source": "共同逐字稿 C34；https://www.youtube.com/watch?v=EvNtCtbtijs",
+          "alternatives": []
+        },
+        "b": {
+          "value": "申请岛屿管理员并请求观众投票支持",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=EvNtCtbtijs",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "面向招聘方及投票支持者的岗位申请；可推测一般职业评选知识，不足确认同行专业级别。",
+          "source": "既有来源记录：https://www.youtube.com/watch?v=EvNtCtbtijs；原视频：https://www.youtube.com/watch?v=EvNtCtbtijs",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://www.youtube.com/watch?v=EvNtCtbtijs",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      }
+    },
+    "V62": {
+      "purpose": {
+        "a": {
+          "value": "推介社交旅行服务并说明投资回报潜力",
+          "status": "supported",
+          "evidence": "逐字稿：“With a fifty thousand dollar investment”",
+          "source": "共同逐字稿 V62；https://www.youtube.com/watch?v=r_Dgsf4iiZg",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介旅行伙伴匹配平台并寻求投资",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=r_Dgsf4iiZg",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "创新/商业推介竞赛背景，推测受众具营养发展或商业知识但非每一项目的技术专家；未核实际名单。",
+          "source": "既有来源记录：https://www.youtube.com/watch?v=r_Dgsf4iiZg；原视频：https://www.youtube.com/watch?v=r_Dgsf4iiZg",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://www.youtube.com/watch?v=r_Dgsf4iiZg",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "当前只有上传视频及来源文字；无法区分现场录像、远程实时或预制作品，上传YouTube本身不证明预录。",
+          "source": "既有来源记录：https://www.youtube.com/watch?v=r_Dgsf4iiZg；原视频：https://www.youtube.com/watch?v=r_Dgsf4iiZg",
+          "alternatives": [
+            "线下",
+            "线上实时",
+            "预录视频"
+          ]
+        },
+        "b": {
+          "value": "线下",
+          "status": "inferred",
+          "evidence": "官方简介为Shark Tank风格/大学电梯演讲竞赛获奖录像；未本轮观看原场地，仍保留预录候选。",
+          "source": "cached_public_metadata.description；record.核验备注；https://www.youtube.com/watch?v=r_Dgsf4iiZg",
+          "alternatives": [
+            "预录视频"
+          ]
+        }
+      }
+    },
+    "V63": {
+      "purpose": {
+        "a": {
+          "value": "推介女性应用团队并寻求十万美元股权投资",
+          "status": "supported",
+          "evidence": "逐字稿：“We're seeking a 100,000 dollar investment”",
+          "source": "共同逐字稿 V63；https://www.youtube.com/watch?v=dqIEE-g_-Uc",
+          "alternatives": []
+        },
+        "b": {
+          "value": "推介面向女性的应用开发并寻求股权投资",
+          "status": "supported",
+          "evidence": "逐字稿明确陈述研究/推介内容与希望实现的目标；不额外推定融资等请求。",
+          "source": "逐字稿全文；https://www.youtube.com/watch?v=dqIEE-g_-Uc",
+          "alternatives": []
+        }
+      },
+      "audience_type": {
+        "a": {
+          "value": "有一定专业知识的非专家",
+          "status": "inferred",
+          "evidence": "创新/商业推介竞赛背景，推测受众具营养发展或商业知识但非每一项目的技术专家；未核实际名单。",
+          "source": "既有来源记录：https://www.youtube.com/watch?v=dqIEE-g_-Uc；原视频：https://www.youtube.com/watch?v=dqIEE-g_-Uc",
+          "alternatives": []
+        },
+        "b": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "现有来源和逐字稿未明确原听众的专业知识构成；不按学术话题推断同行。",
+          "source": "既有数据库材料形式/核验备注；https://www.youtube.com/watch?v=dqIEE-g_-Uc",
+          "alternatives": [
+            "普通听众",
+            "有一定专业知识的非专家",
+            "同领域同行",
+            "同细分领域同行"
+          ]
+        }
+      },
+      "format": {
+        "a": {
+          "value": null,
+          "status": "uncertain",
+          "evidence": "当前只有上传视频及来源文字；无法区分现场录像、远程实时或预制作品，上传YouTube本身不证明预录。",
+          "source": "既有来源记录：https://www.youtube.com/watch?v=dqIEE-g_-Uc；原视频：https://www.youtube.com/watch?v=dqIEE-g_-Uc",
+          "alternatives": [
+            "线下",
+            "线上实时",
+            "预录视频"
+          ]
+        },
+        "b": {
+          "value": "线下",
+          "status": "inferred",
+          "evidence": "官方简介为Shark Tank风格/大学电梯演讲竞赛获奖录像；未本轮观看原场地，仍保留预录候选。",
+          "source": "cached_public_metadata.description；record.核验备注；https://www.youtube.com/watch?v=dqIEE-g_-Uc",
+          "alternatives": [
+            "预录视频"
+          ]
+        }
+      }
+    }
+  }
+}

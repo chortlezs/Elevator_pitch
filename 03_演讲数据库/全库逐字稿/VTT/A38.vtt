@@ -1,0 +1,142 @@
+WEBVTT
+
+00:00:00.960 --> 00:00:05.279
+the Earth is warming we have great
+
+00:00:03.399 --> 00:00:07.560
+confidence that CO2 emissions are
+
+00:00:05.279 --> 00:00:08.880
+responsible for man-made climate change
+
+00:00:07.560 --> 00:00:11.559
+but there's still a lot about climate
+
+00:00:08.880 --> 00:00:13.280
+change that we don't know scientists can
+
+00:00:11.559 --> 00:00:15.320
+estimate how hot the Earth was in the
+
+00:00:13.280 --> 00:00:17.800
+past by measuring the amount of CO2
+
+00:00:15.320 --> 00:00:20.640
+trapped in very old ice cores but
+
+00:00:17.800 --> 00:00:22.240
+there's still a big problem over time
+
+00:00:20.640 --> 00:00:24.680
+the amount of CO2 in a given region in
+
+00:00:22.240 --> 00:00:26.760
+an ice core can change due to a process
+
+00:00:24.680 --> 00:00:28.640
+called diffusion this means that the
+
+00:00:26.760 --> 00:00:30.840
+amount of CO2 we measured today in a
+
+00:00:28.640 --> 00:00:32.920
+milliony old ice core may not literally
+
+00:00:30.840 --> 00:00:36.399
+correspond to the amount of CO2 in the
+
+00:00:32.920 --> 00:00:38.520
+atmosphere a million years ago for my
+
+00:00:36.399 --> 00:00:40.160
+project I created a diffusion model that
+
+00:00:38.520 --> 00:00:42.520
+can tell us how much diffusion Alters
+
+00:00:40.160 --> 00:00:44.920
+the amount of CO2 in an ice core over
+
+00:00:42.520 --> 00:00:46.480
+the span of 1.5 million years the
+
+00:00:44.920 --> 00:00:48.640
+diffusion model is a piece of code that
+
+00:00:46.480 --> 00:00:50.920
+uses some fancy math to calculate the
+
+00:00:48.640 --> 00:00:53.800
+amount of CO2 presentence in an ice core
+
+00:00:50.920 --> 00:00:56.640
+at each time step there are two factors
+
+00:00:53.800 --> 00:00:58.199
+that can alter how much you diffuses how
+
+00:00:56.640 --> 00:01:01.440
+fast the ice flows to the surface from
+
+00:00:58.199 --> 00:01:03.519
+underground and how fast I thins there's
+
+00:01:01.440 --> 00:01:05.880
+another problem though in the region of
+
+00:01:03.519 --> 00:01:08.119
+Antartica di study we don't know how
+
+00:01:05.880 --> 00:01:10.759
+fast the ice flows to the surface and
+
+00:01:08.119 --> 00:01:12.759
+how fast the ice thins to get around
+
+00:01:10.759 --> 00:01:14.920
+this I modeled CO2 diffusion in
+
+00:01:12.759 --> 00:01:17.680
+different possible flow scenarios and
+
+00:01:14.920 --> 00:01:19.439
+thinning scenarios as a result this new
+
+00:01:17.680 --> 00:01:21.840
+model gives us an idea of how much we
+
+00:01:19.439 --> 00:01:23.920
+should expect CO2 to change in different
+
+00:01:21.840 --> 00:01:25.840
+possible flow in thinning
+
+00:01:23.920 --> 00:01:27.880
+scenarios This research is a step
+
+00:01:25.840 --> 00:01:30.400
+forward in interpreting very old CO2
+
+00:01:27.880 --> 00:01:32.159
+climate data by knowing how much if we
+
+00:01:30.400 --> 00:01:34.479
+can change the amount of C2 in an ice
+
+00:01:32.159 --> 00:01:36.680
+core we can have better confidence in
+
+00:01:34.479 --> 00:01:38.360
+what our past climate was like and even
+
+00:01:36.680 --> 00:01:41.439
+better confidence in what our future
+
+00:01:38.360 --> 00:01:42.720
+climate might be like signing off chono
+
+00:01:41.439 --> 00:01:47.759
+the physics major in the College of
+
+00:01:42.720 --> 00:01:47.759
+Natural Sciences thanks for watching

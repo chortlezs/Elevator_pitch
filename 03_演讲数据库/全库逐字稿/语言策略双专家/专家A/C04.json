@@ -1,0 +1,48 @@
+{
+  "id": "C04",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "I'm hoping we can discuss about this in the future",
+      "occurrence": 0,
+      "reason": "we包含讲者与潜在招聘者。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "common seismic Marine processing techniques such as Trace editing the bubbling zero phasing the ghosting surface related multiple attenuation and pre-stack time migration",
+      "occurrence": 0,
+      "reason": "举例说明海洋地震处理技术；术语部分错识。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "to your company",
+      "occurrence": 0,
+      "reason": "your将贡献直接指向雇主。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "thank you so much for watching this video",
+      "occurrence": 0,
+      "reason": "直接感谢观看听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "I hope to see you at the Houston geological society's student Expo",
+      "occurrence": 0,
+      "reason": "you指向后续见面的听众。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

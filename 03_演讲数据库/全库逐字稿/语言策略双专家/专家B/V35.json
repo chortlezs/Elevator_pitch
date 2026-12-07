@@ -1,0 +1,24 @@
+{
+  "id": "V35",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "Did you know that just losing 1% of the students could cause the universities up to 2.7 million pounds tuition fee income?",
+      "occurrence": 0,
+      "reason": "知识检查引出学生流失成本。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Did you know that just losing 1% of the students could cause the universities up to 2.7 million pounds tuition fee income?",
+      "occurrence": 0,
+      "reason": "you直接向听众发问。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

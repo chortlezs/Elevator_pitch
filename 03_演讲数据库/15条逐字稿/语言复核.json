@@ -1,0 +1,49 @@
+{
+  "A05": {
+    "review": "对照全条 28 段。Intro（2.96–11.60 秒）交代本人、研究主题与指导者；Hook（9.60–25.60 秒）为园主对除草建议的疑问；Line（28.24–48.80 秒）为配对、控制灌溉与测量；Sinker（47.12–62.40 秒）从比较结果推至用药决策。园主向大学求数据是过往事件，未向本次听众提出 Ask。与首轮四项一致。自动字幕交叠，第一条 Hook 的起句跨前一条字幕；末尾用实测片长。无需新增标签。",
+    "proposals": [],
+    "method": "监督者按原字幕重新判读并与首轮结果比对；已知首轮上下文，属于非盲 AI 复核。未实施独立人类编码，不能估算评定者间信度。"
+  },
+  "C04": {
+    "review": "对照全条 45 段。开场以身份（1.94–12.36 秒）和实习意向衔接，10.08–20.94 秒明确邀约未来讨论，支持前置 Ask。Line 有两种可区分的行动：团队采集数据和本人设计处理流程，首轮仅标后者。97.38–112.26 秒陈述可带给公司的价值。末尾希望在博览会见面是较弱的社交性邀约，和致谢相邻，暂不另算明确 Ask。未清楚说出雇主的需求，不补 Hook。",
+    "proposals": [
+      {
+        "start": 36.5,
+        "end": 54.66,
+        "dimension": "LMIT",
+        "label": "Line",
+        "comment": "增补团队行动证据：用六周航程和采集多道地震反射数据描述如何执行任务；主语是 we，不能算作个人独立成果。",
+        "quote": "during the space of six weeks aboard the Marcus Gill accent we collected an entire suit of geophysical data and most especially or most specifically we collected multi-channel seismic reflection data once we descend back to",
+        "firstSegment": 14,
+        "lastSegment": 19
+      }
+    ],
+    "method": "监督者按原字幕重新判读并与首轮结果比对；已知首轮上下文，属于非盲 AI 复核。未实施独立人类编码，不能估算评定者间信度。"
+  },
+  "V62": {
+    "review": "对照全条 19 段。7.83–19.19 秒描述服务缺口（Hook）；19.19–35.92 秒先用交友网站作类比，再说明匹配机制（Line）；35.92–38.69 秒另述营收机制。53.07–61.77 秒是有条件的现金流及收益预测（Sinker）。尾句自称项目名称，可另标为后置 Intro。Register online 是操作流程示例，资金句是预测条件，两者都不足以说明讲者明确邀请现场听众投资。首轮已覆盖核心问题、服务和收益，可补充营收机制与后置身份。",
+    "proposals": [
+      {
+        "start": 35.92,
+        "end": 38.69,
+        "dimension": "LMIT",
+        "label": "Line",
+        "comment": "增补商业机制：佣金来自行程销售，说明项目怎样取得收入。",
+        "quote": "Our revenue comes from commissions on trip sales.",
+        "firstSegment": 9,
+        "lastSegment": 9
+      },
+      {
+        "start": 61.77,
+        "end": 64.44,
+        "dimension": "LMIT",
+        "label": "Intro",
+        "comment": "末句以“We’re TravelBlender”说明团队身份，后接口号；标签仅对应自我命名部分，时间为整条字幕。",
+        "quote": "We're TravelBlender- Make Friends, Go Places!",
+        "firstSegment": 18,
+        "lastSegment": 18
+      }
+    ],
+    "method": "监督者按原字幕重新判读并与首轮结果比对；已知首轮上下文，属于非盲 AI 复核。未实施独立人类编码，不能估算评定者间信度。"
+  }
+}

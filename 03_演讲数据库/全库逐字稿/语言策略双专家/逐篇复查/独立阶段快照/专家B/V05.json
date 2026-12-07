@@ -1,0 +1,103 @@
+{
+  "id": "V05",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "You might think that disposing this coffee cup might be an easy thing to do.",
+      "occurrence": 0,
+      "reason": "you直接唤起观众判断。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "disposing this coffee cup might be an easy thing to do. Just dump it into recycling once you're done, but that's not true. The cup goes to compost while the lid goes to landfill.",
+      "occurrence": 0,
+      "reason": "以咖啡杯说明垃圾分类困难；与结尾处置矛盾待核。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "once you're done",
+      "occurrence": 0,
+      "reason": "you将情境联系观众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "why only 30% of it is disposed of correctly?",
+      "occurrence": 0,
+      "reason": "设问强调处置问题。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you can imagine",
+      "occurrence": 0,
+      "reason": "you引导听众理解问题。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "you can imagine",
+      "occurrence": 0,
+      "reason": "邀请听众设想问题规模。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "various locations such as universities, businesses, and schools.",
+      "occurrence": 0,
+      "reason": "列举部署场所。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "stakeholders such as the ex director of YOLO waste management facility and other waste management facilities",
+      "occurrence": 0,
+      "reason": "列举访谈利益相关者。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "commercialized spaces such as malls.",
+      "occurrence": 0,
+      "reason": "以商场说明商业空间。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "let's give a demonstration of how this product works.",
+      "occurrence": 0,
+      "reason": "let us可能是团队过渡而非观众共同演示，保留不确定。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "let's give a demonstration of how this product works.",
+      "occurrence": 0,
+      "reason": "可能邀请听众共同观看演示，也可能团队内部转场，指向不确定。",
+      "uncertain": true
+    }
+  ],
+  "notes": "开头Just dump是被否定的错误处置想法，非建议听众照做；末尾杯/盖处置与开头不一致。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "增补指令：可能邀请听众共同观看演示，也可能团队内部转场，指向不确定。"
+    ],
+    "review_note": "重读全文；咖啡杯反例与后文演示存在分类矛盾，保持不确定；补let us演示邀请为指令边界，不将产品新信息全部当理解策略。"
+  }
+}

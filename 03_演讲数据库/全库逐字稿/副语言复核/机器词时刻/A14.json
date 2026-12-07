@@ -1,0 +1,1289 @@
+{
+  "video_id": "A14",
+  "audio_sha256": "5c8ff7821ed4cb8192f01377de1341113ab2a79903e6fcf14918287cb3707321",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 9.42,
+      "end": 9.84,
+      "word": " Have",
+      "probability": 0.93912
+    },
+    {
+      "start": 9.84,
+      "end": 9.94,
+      "word": " you",
+      "probability": 0.9982
+    },
+    {
+      "start": 9.94,
+      "end": 10.1,
+      "word": " ever",
+      "probability": 0.99184
+    },
+    {
+      "start": 10.1,
+      "end": 10.32,
+      "word": " thought",
+      "probability": 0.99746
+    },
+    {
+      "start": 10.32,
+      "end": 10.6,
+      "word": " about",
+      "probability": 0.99543
+    },
+    {
+      "start": 10.6,
+      "end": 10.84,
+      "word": " how",
+      "probability": 0.99672
+    },
+    {
+      "start": 10.84,
+      "end": 11.06,
+      "word": " long",
+      "probability": 0.99847
+    },
+    {
+      "start": 11.06,
+      "end": 11.22,
+      "word": " you",
+      "probability": 0.99822
+    },
+    {
+      "start": 11.22,
+      "end": 11.4,
+      "word": " sit",
+      "probability": 0.9954
+    },
+    {
+      "start": 11.4,
+      "end": 11.54,
+      "word": " each",
+      "probability": 0.99955
+    },
+    {
+      "start": 11.54,
+      "end": 11.8,
+      "word": " day?",
+      "probability": 0.99867
+    },
+    {
+      "start": 12.22,
+      "end": 12.32,
+      "word": " In",
+      "probability": 0.99395
+    },
+    {
+      "start": 12.32,
+      "end": 12.62,
+      "word": " Canada,",
+      "probability": 0.99904
+    },
+    {
+      "start": 12.96,
+      "end": 13.1,
+      "word": " it's",
+      "probability": 0.98394
+    },
+    {
+      "start": 13.1,
+      "end": 13.22,
+      "word": " over",
+      "probability": 0.99879
+    },
+    {
+      "start": 13.22,
+      "end": 13.54,
+      "word": " nine",
+      "probability": 0.56391
+    },
+    {
+      "start": 13.54,
+      "end": 13.72,
+      "word": " and",
+      "probability": 0.91254
+    },
+    {
+      "start": 13.72,
+      "end": 13.78,
+      "word": " a",
+      "probability": 0.99195
+    },
+    {
+      "start": 13.78,
+      "end": 13.96,
+      "word": " half",
+      "probability": 0.99887
+    },
+    {
+      "start": 13.96,
+      "end": 14.3,
+      "word": " hours,",
+      "probability": 0.99323
+    },
+    {
+      "start": 14.52,
+      "end": 14.68,
+      "word": " more",
+      "probability": 0.99931
+    },
+    {
+      "start": 14.68,
+      "end": 14.82,
+      "word": " than",
+      "probability": 0.99473
+    },
+    {
+      "start": 14.82,
+      "end": 14.94,
+      "word": " we",
+      "probability": 0.99918
+    },
+    {
+      "start": 14.94,
+      "end": 15.2,
+      "word": " sleep.",
+      "probability": 0.99793
+    },
+    {
+      "start": 16.06,
+      "end": 16.2,
+      "word": " No",
+      "probability": 0.98926
+    },
+    {
+      "start": 16.2,
+      "end": 16.52,
+      "word": " surprise",
+      "probability": 0.99772
+    },
+    {
+      "start": 16.52,
+      "end": 16.86,
+      "word": " than",
+      "probability": 0.38202
+    },
+    {
+      "start": 16.86,
+      "end": 17.0,
+      "word": " that",
+      "probability": 0.99645
+    },
+    {
+      "start": 17.0,
+      "end": 17.22,
+      "word": " four",
+      "probability": 0.65234
+    },
+    {
+      "start": 17.22,
+      "end": 17.4,
+      "word": " in",
+      "probability": 0.87604
+    },
+    {
+      "start": 17.4,
+      "end": 17.64,
+      "word": " five",
+      "probability": 0.99319
+    },
+    {
+      "start": 17.64,
+      "end": 17.98,
+      "word": " Canadians",
+      "probability": 0.97304
+    },
+    {
+      "start": 17.98,
+      "end": 18.56,
+      "word": " experience",
+      "probability": 0.76141
+    },
+    {
+      "start": 18.56,
+      "end": 18.9,
+      "word": " back",
+      "probability": 0.99719
+    },
+    {
+      "start": 18.9,
+      "end": 19.18,
+      "word": " pain,",
+      "probability": 0.9917
+    },
+    {
+      "start": 19.38,
+      "end": 19.58,
+      "word": " costing",
+      "probability": 0.99913
+    },
+    {
+      "start": 19.58,
+      "end": 19.82,
+      "word": " our",
+      "probability": 0.9985
+    },
+    {
+      "start": 19.82,
+      "end": 20.24,
+      "word": " economy",
+      "probability": 0.99744
+    },
+    {
+      "start": 20.24,
+      "end": 20.48,
+      "word": " billions",
+      "probability": 0.99639
+    },
+    {
+      "start": 20.48,
+      "end": 20.78,
+      "word": " each",
+      "probability": 0.99918
+    },
+    {
+      "start": 20.78,
+      "end": 21.1,
+      "word": " year.",
+      "probability": 0.99962
+    },
+    {
+      "start": 21.82,
+      "end": 21.92,
+      "word": " We",
+      "probability": 0.99603
+    },
+    {
+      "start": 21.92,
+      "end": 22.16,
+      "word": " weren't",
+      "probability": 0.98547
+    },
+    {
+      "start": 22.16,
+      "end": 22.3,
+      "word": " made",
+      "probability": 0.99374
+    },
+    {
+      "start": 22.3,
+      "end": 22.46,
+      "word": " to",
+      "probability": 0.99904
+    },
+    {
+      "start": 22.46,
+      "end": 22.6,
+      "word": " sit",
+      "probability": 0.97693
+    },
+    {
+      "start": 22.6,
+      "end": 22.78,
+      "word": " this",
+      "probability": 0.99777
+    },
+    {
+      "start": 22.78,
+      "end": 23.0,
+      "word": " much,",
+      "probability": 0.99965
+    },
+    {
+      "start": 23.3,
+      "end": 23.4,
+      "word": " and",
+      "probability": 0.99859
+    },
+    {
+      "start": 23.4,
+      "end": 23.52,
+      "word": " our",
+      "probability": 0.99713
+    },
+    {
+      "start": 23.52,
+      "end": 23.74,
+      "word": " chairs",
+      "probability": 0.94326
+    },
+    {
+      "start": 23.74,
+      "end": 24.06,
+      "word": " weren't",
+      "probability": 0.98804
+    },
+    {
+      "start": 24.06,
+      "end": 24.22,
+      "word": " made",
+      "probability": 0.99753
+    },
+    {
+      "start": 24.22,
+      "end": 24.36,
+      "word": " to",
+      "probability": 0.99945
+    },
+    {
+      "start": 24.36,
+      "end": 24.5,
+      "word": " help",
+      "probability": 0.99948
+    },
+    {
+      "start": 24.5,
+      "end": 24.7,
+      "word": " us.",
+      "probability": 0.99902
+    },
+    {
+      "start": 25.48,
+      "end": 25.66,
+      "word": " Poor",
+      "probability": 0.26888
+    },
+    {
+      "start": 25.66,
+      "end": 25.9,
+      "word": " posture",
+      "probability": 0.99208
+    },
+    {
+      "start": 25.9,
+      "end": 26.34,
+      "word": " isn't",
+      "probability": 0.99618
+    },
+    {
+      "start": 26.34,
+      "end": 26.52,
+      "word": " just",
+      "probability": 0.99945
+    },
+    {
+      "start": 26.52,
+      "end": 26.86,
+      "word": " uncomfortable,",
+      "probability": 0.9779
+    },
+    {
+      "start": 27.44,
+      "end": 27.52,
+      "word": " it",
+      "probability": 0.99413
+    },
+    {
+      "start": 27.52,
+      "end": 27.7,
+      "word": " drains",
+      "probability": 0.99589
+    },
+    {
+      "start": 27.7,
+      "end": 28.06,
+      "word": " energy,",
+      "probability": 0.99912
+    },
+    {
+      "start": 28.36,
+      "end": 28.58,
+      "word": " causes",
+      "probability": 0.98729
+    },
+    {
+      "start": 28.58,
+      "end": 28.82,
+      "word": " chronic",
+      "probability": 0.99918
+    },
+    {
+      "start": 28.82,
+      "end": 29.18,
+      "word": " pain,",
+      "probability": 0.99988
+    },
+    {
+      "start": 29.18,
+      "end": 29.5,
+      "word": " and",
+      "probability": 0.99909
+    },
+    {
+      "start": 29.5,
+      "end": 29.72,
+      "word": " affects",
+      "probability": 0.94261
+    },
+    {
+      "start": 29.72,
+      "end": 30.02,
+      "word": " long",
+      "probability": 0.99791
+    },
+    {
+      "start": 30.02,
+      "end": 30.26,
+      "word": "-term",
+      "probability": 0.81663
+    },
+    {
+      "start": 30.26,
+      "end": 30.48,
+      "word": " health.",
+      "probability": 0.99934
+    },
+    {
+      "start": 31.38,
+      "end": 31.5,
+      "word": " Yet",
+      "probability": 0.99352
+    },
+    {
+      "start": 31.5,
+      "end": 31.7,
+      "word": " most",
+      "probability": 0.83473
+    },
+    {
+      "start": 31.7,
+      "end": 31.88,
+      "word": " of",
+      "probability": 0.99881
+    },
+    {
+      "start": 31.88,
+      "end": 31.98,
+      "word": " us",
+      "probability": 0.99721
+    },
+    {
+      "start": 31.98,
+      "end": 32.26,
+      "word": " don't",
+      "probability": 0.99821
+    },
+    {
+      "start": 32.26,
+      "end": 32.32,
+      "word": " even",
+      "probability": 0.99381
+    },
+    {
+      "start": 32.32,
+      "end": 32.72,
+      "word": " notice",
+      "probability": 0.99568
+    },
+    {
+      "start": 32.72,
+      "end": 33.02,
+      "word": " we're",
+      "probability": 0.77921
+    },
+    {
+      "start": 33.02,
+      "end": 33.52,
+      "word": " slouching,",
+      "probability": 0.99388
+    },
+    {
+      "start": 33.72,
+      "end": 33.84,
+      "word": " until",
+      "probability": 0.99696
+    },
+    {
+      "start": 33.84,
+      "end": 34.1,
+      "word": " it's",
+      "probability": 0.99439
+    },
+    {
+      "start": 34.1,
+      "end": 34.26,
+      "word": " too",
+      "probability": 0.99728
+    },
+    {
+      "start": 34.26,
+      "end": 34.46,
+      "word": " late.",
+      "probability": 0.9994
+    },
+    {
+      "start": 35.08,
+      "end": 35.54,
+      "word": " That's",
+      "probability": 0.64138
+    },
+    {
+      "start": 35.54,
+      "end": 35.7,
+      "word": " why",
+      "probability": 0.99789
+    },
+    {
+      "start": 35.7,
+      "end": 35.9,
+      "word": " I'm",
+      "probability": 0.97604
+    },
+    {
+      "start": 35.9,
+      "end": 36.16,
+      "word": " creating",
+      "probability": 0.99713
+    },
+    {
+      "start": 36.16,
+      "end": 36.38,
+      "word": " a",
+      "probability": 0.99787
+    },
+    {
+      "start": 36.38,
+      "end": 36.6,
+      "word": " smart",
+      "probability": 0.90935
+    },
+    {
+      "start": 36.6,
+      "end": 37.02,
+      "word": " haptic",
+      "probability": 0.97187
+    },
+    {
+      "start": 37.02,
+      "end": 37.3,
+      "word": " chair",
+      "probability": 0.99617
+    },
+    {
+      "start": 37.3,
+      "end": 37.48,
+      "word": " that",
+      "probability": 0.99484
+    },
+    {
+      "start": 37.48,
+      "end": 37.64,
+      "word": " acts",
+      "probability": 0.99822
+    },
+    {
+      "start": 37.64,
+      "end": 37.92,
+      "word": " like",
+      "probability": 0.99835
+    },
+    {
+      "start": 37.92,
+      "end": 38.02,
+      "word": " a",
+      "probability": 0.99877
+    },
+    {
+      "start": 38.02,
+      "end": 38.24,
+      "word": " gentle",
+      "probability": 0.97175
+    },
+    {
+      "start": 38.24,
+      "end": 38.56,
+      "word": " coach.",
+      "probability": 0.99585
+    },
+    {
+      "start": 39.5,
+      "end": 39.58,
+      "word": " It",
+      "probability": 0.97446
+    },
+    {
+      "start": 39.58,
+      "end": 39.78,
+      "word": " senses",
+      "probability": 0.9781
+    },
+    {
+      "start": 39.78,
+      "end": 40.16,
+      "word": " how",
+      "probability": 0.99795
+    },
+    {
+      "start": 40.16,
+      "end": 40.3,
+      "word": " you",
+      "probability": 0.99864
+    },
+    {
+      "start": 40.3,
+      "end": 40.52,
+      "word": " sit,",
+      "probability": 0.95469
+    },
+    {
+      "start": 40.78,
+      "end": 40.88,
+      "word": " and",
+      "probability": 0.9936
+    },
+    {
+      "start": 40.88,
+      "end": 41.0,
+      "word": " when",
+      "probability": 0.99808
+    },
+    {
+      "start": 41.0,
+      "end": 41.1,
+      "word": " your",
+      "probability": 0.95199
+    },
+    {
+      "start": 41.1,
+      "end": 41.32,
+      "word": " posture",
+      "probability": 0.99775
+    },
+    {
+      "start": 41.32,
+      "end": 41.74,
+      "word": " slips,",
+      "probability": 0.99126
+    },
+    {
+      "start": 42.02,
+      "end": 42.14,
+      "word": " it",
+      "probability": 0.9947
+    },
+    {
+      "start": 42.14,
+      "end": 42.24,
+      "word": " gives",
+      "probability": 0.99779
+    },
+    {
+      "start": 42.24,
+      "end": 42.4,
+      "word": " a",
+      "probability": 0.99692
+    },
+    {
+      "start": 42.4,
+      "end": 42.58,
+      "word": " soft",
+      "probability": 0.9974
+    },
+    {
+      "start": 42.58,
+      "end": 42.9,
+      "word": " vibration",
+      "probability": 0.99427
+    },
+    {
+      "start": 42.9,
+      "end": 43.3,
+      "word": " to",
+      "probability": 0.99876
+    },
+    {
+      "start": 43.3,
+      "end": 43.5,
+      "word": " remind",
+      "probability": 0.99948
+    },
+    {
+      "start": 43.5,
+      "end": 43.82,
+      "word": " you.",
+      "probability": 0.99938
+    },
+    {
+      "start": 44.48,
+      "end": 44.64,
+      "word": " If",
+      "probability": 0.98795
+    },
+    {
+      "start": 44.64,
+      "end": 44.8,
+      "word": " you've",
+      "probability": 0.99658
+    },
+    {
+      "start": 44.8,
+      "end": 44.92,
+      "word": " been",
+      "probability": 0.99875
+    },
+    {
+      "start": 44.92,
+      "end": 45.14,
+      "word": " sitting",
+      "probability": 0.99735
+    },
+    {
+      "start": 45.14,
+      "end": 45.5,
+      "word": " too",
+      "probability": 0.99644
+    },
+    {
+      "start": 45.5,
+      "end": 45.72,
+      "word": " long,",
+      "probability": 0.99877
+    },
+    {
+      "start": 45.72,
+      "end": 46.08,
+      "word": " it",
+      "probability": 0.99606
+    },
+    {
+      "start": 46.08,
+      "end": 46.36,
+      "word": " nudges",
+      "probability": 0.99594
+    },
+    {
+      "start": 46.36,
+      "end": 46.5,
+      "word": " you",
+      "probability": 0.99914
+    },
+    {
+      "start": 46.5,
+      "end": 46.62,
+      "word": " to",
+      "probability": 0.99757
+    },
+    {
+      "start": 46.62,
+      "end": 46.94,
+      "word": " stand,",
+      "probability": 0.99506
+    },
+    {
+      "start": 47.16,
+      "end": 47.36,
+      "word": " stretch,",
+      "probability": 0.99939
+    },
+    {
+      "start": 47.7,
+      "end": 47.8,
+      "word": " and",
+      "probability": 0.99906
+    },
+    {
+      "start": 47.8,
+      "end": 47.98,
+      "word": " reset.",
+      "probability": 0.99453
+    },
+    {
+      "start": 48.94,
+      "end": 49.1,
+      "word": " Over",
+      "probability": 0.98275
+    },
+    {
+      "start": 49.1,
+      "end": 49.44,
+      "word": " time,",
+      "probability": 0.99905
+    },
+    {
+      "start": 49.44,
+      "end": 49.86,
+      "word": " it",
+      "probability": 0.99867
+    },
+    {
+      "start": 49.86,
+      "end": 50.04,
+      "word": " learns",
+      "probability": 0.99661
+    },
+    {
+      "start": 50.04,
+      "end": 50.2,
+      "word": " your",
+      "probability": 0.99583
+    },
+    {
+      "start": 50.2,
+      "end": 50.48,
+      "word": " habits,",
+      "probability": 0.99975
+    },
+    {
+      "start": 50.76,
+      "end": 50.98,
+      "word": " becoming",
+      "probability": 0.99852
+    },
+    {
+      "start": 50.98,
+      "end": 51.26,
+      "word": " more",
+      "probability": 0.9994
+    },
+    {
+      "start": 51.26,
+      "end": 51.62,
+      "word": " personalized,",
+      "probability": 0.83452
+    },
+    {
+      "start": 51.88,
+      "end": 52.26,
+      "word": " like",
+      "probability": 0.99858
+    },
+    {
+      "start": 52.26,
+      "end": 52.36,
+      "word": " a",
+      "probability": 0.99924
+    },
+    {
+      "start": 52.36,
+      "end": 52.56,
+      "word": " wellness",
+      "probability": 0.97055
+    },
+    {
+      "start": 52.56,
+      "end": 53.04,
+      "word": " companion",
+      "probability": 0.99872
+    },
+    {
+      "start": 53.04,
+      "end": 53.32,
+      "word": " built",
+      "probability": 0.98895
+    },
+    {
+      "start": 53.32,
+      "end": 53.6,
+      "word": " right",
+      "probability": 0.9979
+    },
+    {
+      "start": 53.6,
+      "end": 53.82,
+      "word": " into",
+      "probability": 0.99433
+    },
+    {
+      "start": 53.82,
+      "end": 54.0,
+      "word": " your",
+      "probability": 0.99923
+    },
+    {
+      "start": 54.0,
+      "end": 54.28,
+      "word": " chair.",
+      "probability": 0.99913
+    },
+    {
+      "start": 54.96,
+      "end": 55.16,
+      "word": " By",
+      "probability": 0.99765
+    },
+    {
+      "start": 55.16,
+      "end": 55.44,
+      "word": " preventing",
+      "probability": 0.99839
+    },
+    {
+      "start": 55.44,
+      "end": 55.84,
+      "word": " pain",
+      "probability": 0.99971
+    },
+    {
+      "start": 55.84,
+      "end": 56.14,
+      "word": " before",
+      "probability": 0.99704
+    },
+    {
+      "start": 56.14,
+      "end": 56.32,
+      "word": " it",
+      "probability": 0.99928
+    },
+    {
+      "start": 56.32,
+      "end": 56.6,
+      "word": " starts,",
+      "probability": 0.99739
+    },
+    {
+      "start": 56.96,
+      "end": 57.06,
+      "word": " this",
+      "probability": 0.99779
+    },
+    {
+      "start": 57.06,
+      "end": 57.28,
+      "word": " chair",
+      "probability": 0.99675
+    },
+    {
+      "start": 57.28,
+      "end": 57.52,
+      "word": " helps",
+      "probability": 0.99722
+    },
+    {
+      "start": 57.52,
+      "end": 57.82,
+      "word": " Canadians",
+      "probability": 0.99233
+    },
+    {
+      "start": 57.82,
+      "end": 58.28,
+      "word": " work",
+      "probability": 0.99491
+    },
+    {
+      "start": 58.28,
+      "end": 58.46,
+      "word": " and",
+      "probability": 0.97694
+    },
+    {
+      "start": 58.46,
+      "end": 58.58,
+      "word": " live",
+      "probability": 0.99933
+    },
+    {
+      "start": 58.58,
+      "end": 58.78,
+      "word": " more",
+      "probability": 0.99917
+    },
+    {
+      "start": 58.78,
+      "end": 59.16,
+      "word": " comfortably",
+      "probability": 0.98959
+    },
+    {
+      "start": 59.16,
+      "end": 59.66,
+      "word": " every",
+      "probability": 0.68891
+    },
+    {
+      "start": 59.66,
+      "end": 59.96,
+      "word": " single",
+      "probability": 0.99701
+    },
+    {
+      "start": 59.96,
+      "end": 60.34,
+      "word": " day.",
+      "probability": 0.99989
+    },
+    {
+      "start": 60.84,
+      "end": 61.28,
+      "word": " Because",
+      "probability": 0.42461
+    },
+    {
+      "start": 61.28,
+      "end": 61.48,
+      "word": " in",
+      "probability": 0.97023
+    },
+    {
+      "start": 61.48,
+      "end": 61.56,
+      "word": " a",
+      "probability": 0.99425
+    },
+    {
+      "start": 61.56,
+      "end": 61.76,
+      "word": " country",
+      "probability": 0.99737
+    },
+    {
+      "start": 61.76,
+      "end": 62.12,
+      "word": " where",
+      "probability": 0.97444
+    },
+    {
+      "start": 62.12,
+      "end": 62.34,
+      "word": " sitting",
+      "probability": 0.95408
+    },
+    {
+      "start": 62.34,
+      "end": 62.62,
+      "word": " has",
+      "probability": 0.99342
+    },
+    {
+      "start": 62.62,
+      "end": 62.92,
+      "word": " quietly",
+      "probability": 0.99823
+    },
+    {
+      "start": 62.92,
+      "end": 63.34,
+      "word": " become",
+      "probability": 0.99542
+    },
+    {
+      "start": 63.34,
+      "end": 63.42,
+      "word": " a",
+      "probability": 0.99853
+    },
+    {
+      "start": 63.42,
+      "end": 63.6,
+      "word": " health",
+      "probability": 0.99448
+    },
+    {
+      "start": 63.6,
+      "end": 64.0,
+      "word": " crisis,",
+      "probability": 0.99674
+    },
+    {
+      "start": 64.34,
+      "end": 64.5,
+      "word": " maybe",
+      "probability": 0.97077
+    },
+    {
+      "start": 64.5,
+      "end": 64.72,
+      "word": " its",
+      "probability": 0.2841
+    },
+    {
+      "start": 64.72,
+      "end": 64.98,
+      "word": " time",
+      "probability": 0.99358
+    },
+    {
+      "start": 64.98,
+      "end": 65.14,
+      "word": " our",
+      "probability": 0.95883
+    },
+    {
+      "start": 65.14,
+      "end": 65.4,
+      "word": " chairs",
+      "probability": 0.97414
+    },
+    {
+      "start": 65.4,
+      "end": 65.6,
+      "word": " did",
+      "probability": 0.99671
+    },
+    {
+      "start": 65.6,
+      "end": 65.8,
+      "word": " more",
+      "probability": 0.99908
+    },
+    {
+      "start": 65.8,
+      "end": 65.96,
+      "word": " than",
+      "probability": 0.99176
+    },
+    {
+      "start": 65.96,
+      "end": 66.18,
+      "word": " just",
+      "probability": 0.99328
+    },
+    {
+      "start": 66.18,
+      "end": 66.48,
+      "word": " support",
+      "probability": 0.99833
+    },
+    {
+      "start": 66.48,
+      "end": 66.74,
+      "word": " us.",
+      "probability": 0.99784
+    },
+    {
+      "start": 67.5,
+      "end": 67.7,
+      "word": " Maybe",
+      "probability": 0.98253
+    },
+    {
+      "start": 67.7,
+      "end": 67.98,
+      "word": " they",
+      "probability": 0.99433
+    },
+    {
+      "start": 67.98,
+      "end": 68.14,
+      "word": " should",
+      "probability": 0.99911
+    },
+    {
+      "start": 68.14,
+      "end": 68.34,
+      "word": " care",
+      "probability": 0.99858
+    },
+    {
+      "start": 68.34,
+      "end": 68.56,
+      "word": " for",
+      "probability": 0.99663
+    },
+    {
+      "start": 68.56,
+      "end": 68.68,
+      "word": " us",
+      "probability": 0.99859
+    },
+    {
+      "start": 68.68,
+      "end": 68.92,
+      "word": " too.",
+      "probability": 0.8458
+    }
+  ],
+  "segments": [
+    {
+      "start": 9.42,
+      "end": 11.8,
+      "text": " Have you ever thought about how long you sit each day?"
+    },
+    {
+      "start": 12.22,
+      "end": 15.2,
+      "text": " In Canada, it's over nine and a half hours, more than we sleep."
+    },
+    {
+      "start": 16.06,
+      "end": 20.48,
+      "text": " No surprise than that four in five Canadians experience back pain, costing our economy billions"
+    },
+    {
+      "start": 20.48,
+      "end": 21.1,
+      "text": " each year."
+    },
+    {
+      "start": 21.82,
+      "end": 24.7,
+      "text": " We weren't made to sit this much, and our chairs weren't made to help us."
+    },
+    {
+      "start": 25.48,
+      "end": 29.72,
+      "text": " Poor posture isn't just uncomfortable, it drains energy, causes chronic pain, and affects"
+    },
+    {
+      "start": 29.72,
+      "end": 30.48,
+      "text": " long-term health."
+    },
+    {
+      "start": 31.38,
+      "end": 34.46,
+      "text": " Yet most of us don't even notice we're slouching, until it's too late."
+    },
+    {
+      "start": 35.08,
+      "end": 38.56,
+      "text": " That's why I'm creating a smart haptic chair that acts like a gentle coach."
+    },
+    {
+      "start": 39.5,
+      "end": 43.5,
+      "text": " It senses how you sit, and when your posture slips, it gives a soft vibration to remind"
+    },
+    {
+      "start": 43.5,
+      "end": 43.82,
+      "text": " you."
+    },
+    {
+      "start": 44.48,
+      "end": 47.98,
+      "text": " If you've been sitting too long, it nudges you to stand, stretch, and reset."
+    },
+    {
+      "start": 48.94,
+      "end": 53.04,
+      "text": " Over time, it learns your habits, becoming more personalized, like a wellness companion"
+    },
+    {
+      "start": 53.04,
+      "end": 54.28,
+      "text": " built right into your chair."
+    },
+    {
+      "start": 54.96,
+      "end": 59.16,
+      "text": " By preventing pain before it starts, this chair helps Canadians work and live more comfortably"
+    },
+    {
+      "start": 59.16,
+      "end": 60.34,
+      "text": " every single day."
+    },
+    {
+      "start": 60.84,
+      "end": 65.14,
+      "text": " Because in a country where sitting has quietly become a health crisis, maybe its time our"
+    },
+    {
+      "start": 65.14,
+      "end": 66.74,
+      "text": " chairs did more than just support us."
+    },
+    {
+      "start": 67.5,
+      "end": 68.92,
+      "text": " Maybe they should care for us too."
+    }
+  ],
+  "created_at": "2026-12-07T13:23:44.201866+08:00"
+}

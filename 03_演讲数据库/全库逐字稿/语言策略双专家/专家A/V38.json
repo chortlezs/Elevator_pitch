@@ -1,0 +1,32 @@
+{
+  "id": "V38",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Hi, everyone.",
+      "occurrence": 0,
+      "reason": "直接称呼听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we still need some coffee, Macha or a protein shake when you're studying in the library.",
+      "occurrence": 0,
+      "reason": "we/you将学生听众纳入夜间饮品需求。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "the office, gyms, airports, and other busy spaces",
+      "occurrence": 0,
+      "reason": "用办公场所、健身房、机场例证未来繁忙空间。",
+      "uncertain": false
+    }
+  ],
+  "notes": "three tabs后为产品配置清单，不当举例。"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "V07",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "How do you get a job in a skilled trade if you have no experience, no money for training, and no one to guide you?",
+      "occurrence": 0,
+      "reason": "设问引发听众代入就业困境。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "How do you get a job in a skilled trade if you have no experience, no money for training, and no one to guide you?",
+      "occurrence": 0,
+      "reason": "you直接把听众置入困境。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "underserved individuals, people who have been overlooked by the traditional education systems, veterans, young adults, justice involved folks.",
+      "occurrence": 0,
+      "reason": "以退役者、年轻人等说明被忽视人群。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Let's unlock potential together.",
+      "occurrence": 0,
+      "reason": "邀请听众共同支持潜能开发。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Let's unlock potential together.",
+      "occurrence": 0,
+      "reason": "let us共同纳入倡议。",
+      "uncertain": false
+    }
+  ],
+  "notes": "创办人经历直接为项目动机提供证据，不当附带评论；项目身份定义属普通方案介绍，保守不标。"
+}

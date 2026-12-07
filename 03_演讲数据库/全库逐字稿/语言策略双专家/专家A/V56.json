@@ -1,0 +1,64 @@
+{
+  "id": "V56",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "after you factor in the price of the uber",
+      "occurrence": 0,
+      "reason": "you邀请听众共同核算花费。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "imagine the fruit of the Month Club but at the beginning of every month rather than fruit you receive toiletries",
+      "occurrence": 0,
+      "reason": "要求听众用熟悉订阅模式理解项目。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "the fruit of the Month Club but at the beginning of every month rather than fruit you receive toiletries",
+      "occurrence": 0,
+      "reason": "用每月水果订阅对应每月洗护订阅。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you receive toiletries",
+      "occurrence": 0,
+      "reason": "you将听众置于订阅使用者。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "things like shampoo or soap or deodorant",
+      "occurrence": 0,
+      "reason": "以洗发水肥皂除臭剂说明洗护用品。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "I can tell you that it is much needed and an underserved market",
+      "occurrence": 0,
+      "reason": "直接对听众强调市场判断。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "thank you",
+      "occurrence": 0,
+      "reason": "向听众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

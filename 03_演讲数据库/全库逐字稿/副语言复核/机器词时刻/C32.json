@@ -1,0 +1,1287 @@
+{
+  "video_id": "C32",
+  "audio_sha256": "e931a382d041d67e1029ed48e61978d9d9a31f77b2ae06a3a24536eca9a87f15",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.75,
+      "end": 1.41,
+      "word": " Hello",
+      "probability": 0.57477
+    },
+    {
+      "start": 1.41,
+      "end": 1.73,
+      "word": " world,",
+      "probability": 0.54716
+    },
+    {
+      "start": 1.97,
+      "end": 2.01,
+      "word": " my",
+      "probability": 0.98629
+    },
+    {
+      "start": 2.01,
+      "end": 2.13,
+      "word": " name",
+      "probability": 0.9909
+    },
+    {
+      "start": 2.13,
+      "end": 2.27,
+      "word": " is",
+      "probability": 0.56999
+    },
+    {
+      "start": 2.27,
+      "end": 2.51,
+      "word": " Kat.",
+      "probability": 0.54131
+    },
+    {
+      "start": 2.85,
+      "end": 3.19,
+      "word": " Jet",
+      "probability": 0.28055
+    },
+    {
+      "start": 3.19,
+      "end": 3.65,
+      "word": " Settersons'",
+      "probability": 0.66453
+    },
+    {
+      "start": 3.79,
+      "end": 3.85,
+      "word": " birth",
+      "probability": 0.90423
+    },
+    {
+      "start": 3.85,
+      "end": 4.15,
+      "word": " covered",
+      "probability": 0.68064
+    },
+    {
+      "start": 4.15,
+      "end": 4.43,
+      "word": " lots",
+      "probability": 0.98816
+    },
+    {
+      "start": 4.43,
+      "end": 4.59,
+      "word": " of",
+      "probability": 0.99484
+    },
+    {
+      "start": 4.59,
+      "end": 4.75,
+      "word": " grounds,",
+      "probability": 0.67773
+    },
+    {
+      "start": 5.09,
+      "end": 5.29,
+      "word": " for",
+      "probability": 0.26888
+    },
+    {
+      "start": 5.29,
+      "end": 5.53,
+      "word": " languages,",
+      "probability": 0.95431
+    },
+    {
+      "start": 5.95,
+      "end": 5.99,
+      "word": " have",
+      "probability": 0.98126
+    },
+    {
+      "start": 5.99,
+      "end": 6.21,
+      "word": " free",
+      "probability": 0.64292
+    },
+    {
+      "start": 6.21,
+      "end": 6.47,
+      "word": " citizenship,",
+      "probability": 0.7609
+    },
+    {
+      "start": 6.95,
+      "end": 7.01,
+      "word": " and",
+      "probability": 0.96657
+    },
+    {
+      "start": 7.01,
+      "end": 7.17,
+      "word": " work",
+      "probability": 0.94801
+    },
+    {
+      "start": 7.17,
+      "end": 7.31,
+      "word": " to",
+      "probability": 0.82199
+    },
+    {
+      "start": 7.31,
+      "end": 7.43,
+      "word": " live",
+      "probability": 0.86563
+    },
+    {
+      "start": 7.43,
+      "end": 7.69,
+      "word": " around",
+      "probability": 0.91084
+    },
+    {
+      "start": 7.69,
+      "end": 7.87,
+      "word": " the",
+      "probability": 0.99138
+    },
+    {
+      "start": 7.87,
+      "end": 8.09,
+      "word": " world.",
+      "probability": 0.9983
+    },
+    {
+      "start": 8.53,
+      "end": 8.81,
+      "word": " Yep,",
+      "probability": 0.04015
+    },
+    {
+      "start": 9.11,
+      "end": 9.21,
+      "word": " I'm",
+      "probability": 0.81849
+    },
+    {
+      "start": 9.21,
+      "end": 9.35,
+      "word": " not",
+      "probability": 0.96494
+    },
+    {
+      "start": 9.35,
+      "end": 9.47,
+      "word": " a",
+      "probability": 0.77217
+    },
+    {
+      "start": 9.47,
+      "end": 9.75,
+      "word": " spy.",
+      "probability": 0.99494
+    },
+    {
+      "start": 10.29,
+      "end": 10.61,
+      "word": " Variety",
+      "probability": 0.69918
+    },
+    {
+      "start": 10.61,
+      "end": 10.87,
+      "word": " and",
+      "probability": 0.98259
+    },
+    {
+      "start": 10.87,
+      "end": 11.15,
+      "word": " passion",
+      "probability": 0.92766
+    },
+    {
+      "start": 11.15,
+      "end": 11.43,
+      "word": " are",
+      "probability": 0.97409
+    },
+    {
+      "start": 11.43,
+      "end": 11.57,
+      "word": " what",
+      "probability": 0.93286
+    },
+    {
+      "start": 11.57,
+      "end": 11.79,
+      "word": " fuel",
+      "probability": 0.71738
+    },
+    {
+      "start": 11.79,
+      "end": 12.03,
+      "word": " my",
+      "probability": 0.99701
+    },
+    {
+      "start": 12.03,
+      "end": 12.21,
+      "word": " way,",
+      "probability": 0.99333
+    },
+    {
+      "start": 12.43,
+      "end": 12.57,
+      "word": " so",
+      "probability": 0.98277
+    },
+    {
+      "start": 12.57,
+      "end": 12.69,
+      "word": " when",
+      "probability": 0.8263
+    },
+    {
+      "start": 12.69,
+      "end": 12.97,
+      "word": " opportunity",
+      "probability": 0.86623
+    },
+    {
+      "start": 12.97,
+      "end": 13.37,
+      "word": " and",
+      "probability": 0.99016
+    },
+    {
+      "start": 13.37,
+      "end": 13.57,
+      "word": " timing",
+      "probability": 0.85836
+    },
+    {
+      "start": 13.57,
+      "end": 13.89,
+      "word": " line",
+      "probability": 0.48002
+    },
+    {
+      "start": 13.89,
+      "end": 14.11,
+      "word": " up,",
+      "probability": 0.98489
+    },
+    {
+      "start": 14.33,
+      "end": 14.47,
+      "word": " I'm",
+      "probability": 0.98273
+    },
+    {
+      "start": 14.47,
+      "end": 14.61,
+      "word": " on",
+      "probability": 0.99288
+    },
+    {
+      "start": 14.61,
+      "end": 14.79,
+      "word": " my",
+      "probability": 0.99899
+    },
+    {
+      "start": 14.79,
+      "end": 15.03,
+      "word": " way.",
+      "probability": 0.99974
+    },
+    {
+      "start": 15.75,
+      "end": 15.77,
+      "word": " I",
+      "probability": 0.98878
+    },
+    {
+      "start": 15.77,
+      "end": 15.89,
+      "word": " play",
+      "probability": 0.97786
+    },
+    {
+      "start": 15.89,
+      "end": 16.17,
+      "word": " many",
+      "probability": 0.99667
+    },
+    {
+      "start": 16.17,
+      "end": 16.41,
+      "word": " different",
+      "probability": 0.98679
+    },
+    {
+      "start": 16.41,
+      "end": 16.71,
+      "word": " roles",
+      "probability": 0.99385
+    },
+    {
+      "start": 16.71,
+      "end": 16.85,
+      "word": " and",
+      "probability": 0.96749
+    },
+    {
+      "start": 16.85,
+      "end": 17.09,
+      "word": " activities,",
+      "probability": 0.99294
+    },
+    {
+      "start": 17.43,
+      "end": 17.55,
+      "word": " and",
+      "probability": 0.98291
+    },
+    {
+      "start": 17.55,
+      "end": 17.75,
+      "word": " that's",
+      "probability": 0.99279
+    },
+    {
+      "start": 17.75,
+      "end": 17.87,
+      "word": " how",
+      "probability": 0.99659
+    },
+    {
+      "start": 17.87,
+      "end": 17.99,
+      "word": " I",
+      "probability": 0.99681
+    },
+    {
+      "start": 17.99,
+      "end": 18.19,
+      "word": " train",
+      "probability": 0.9925
+    },
+    {
+      "start": 18.19,
+      "end": 18.35,
+      "word": " and",
+      "probability": 0.96926
+    },
+    {
+      "start": 18.35,
+      "end": 18.63,
+      "word": " maintain",
+      "probability": 0.99329
+    },
+    {
+      "start": 18.63,
+      "end": 18.89,
+      "word": " both",
+      "probability": 0.98977
+    },
+    {
+      "start": 18.89,
+      "end": 19.07,
+      "word": " body",
+      "probability": 0.99276
+    },
+    {
+      "start": 19.07,
+      "end": 19.33,
+      "word": " and",
+      "probability": 0.99299
+    },
+    {
+      "start": 19.33,
+      "end": 19.47,
+      "word": " mind.",
+      "probability": 0.99973
+    },
+    {
+      "start": 20.61,
+      "end": 21.05,
+      "word": " Everybody's",
+      "probability": 0.39369
+    },
+    {
+      "start": 21.05,
+      "end": 21.17,
+      "word": " gonna",
+      "probability": 0.77977
+    },
+    {
+      "start": 21.17,
+      "end": 21.47,
+      "word": " love",
+      "probability": 0.83181
+    },
+    {
+      "start": 21.47,
+      "end": 21.83,
+      "word": " today.",
+      "probability": 0.52098
+    },
+    {
+      "start": 22.17,
+      "end": 22.29,
+      "word": " So",
+      "probability": 0.87438
+    },
+    {
+      "start": 22.29,
+      "end": 22.39,
+      "word": " it",
+      "probability": 0.72107
+    },
+    {
+      "start": 22.39,
+      "end": 22.51,
+      "word": " turns",
+      "probability": 0.99803
+    },
+    {
+      "start": 22.51,
+      "end": 22.73,
+      "word": " out",
+      "probability": 0.99948
+    },
+    {
+      "start": 22.73,
+      "end": 22.91,
+      "word": " I",
+      "probability": 0.6116
+    },
+    {
+      "start": 22.91,
+      "end": 23.05,
+      "word": " have",
+      "probability": 0.99773
+    },
+    {
+      "start": 23.05,
+      "end": 23.33,
+      "word": " couple",
+      "probability": 0.99774
+    },
+    {
+      "start": 23.33,
+      "end": 23.45,
+      "word": " of",
+      "probability": 0.95731
+    },
+    {
+      "start": 23.45,
+      "end": 23.61,
+      "word": " things",
+      "probability": 0.99866
+    },
+    {
+      "start": 23.61,
+      "end": 23.77,
+      "word": " in",
+      "probability": 0.996
+    },
+    {
+      "start": 23.77,
+      "end": 23.97,
+      "word": " common",
+      "probability": 0.99919
+    },
+    {
+      "start": 23.97,
+      "end": 24.23,
+      "word": " with",
+      "probability": 0.98319
+    },
+    {
+      "start": 24.23,
+      "end": 24.35,
+      "word": " this",
+      "probability": 0.3607
+    },
+    {
+      "start": 24.35,
+      "end": 24.97,
+      "word": " mesmerizing",
+      "probability": 0.98186
+    },
+    {
+      "start": 24.97,
+      "end": 25.11,
+      "word": " wonder",
+      "probability": 0.34734
+    },
+    {
+      "start": 25.11,
+      "end": 25.37,
+      "word": " the",
+      "probability": 0.84328
+    },
+    {
+      "start": 25.37,
+      "end": 25.53,
+      "word": " great",
+      "probability": 0.47678
+    },
+    {
+      "start": 25.53,
+      "end": 25.85,
+      "word": " barrier",
+      "probability": 0.97212
+    },
+    {
+      "start": 25.85,
+      "end": 26.21,
+      "word": " reef.",
+      "probability": 0.96393
+    },
+    {
+      "start": 26.65,
+      "end": 26.83,
+      "word": " Diverse",
+      "probability": 0.86181
+    },
+    {
+      "start": 26.83,
+      "end": 27.31,
+      "word": " and",
+      "probability": 0.95066
+    },
+    {
+      "start": 27.31,
+      "end": 27.75,
+      "word": " complex.",
+      "probability": 0.97802
+    },
+    {
+      "start": 27.75,
+      "end": 28.01,
+      "word": " except",
+      "probability": 0.00077
+    },
+    {
+      "start": 28.01,
+      "end": 28.81,
+      "word": " I'm",
+      "probability": 0.9223
+    },
+    {
+      "start": 28.81,
+      "end": 28.89,
+      "word": " not",
+      "probability": 0.99773
+    },
+    {
+      "start": 28.89,
+      "end": 29.01,
+      "word": " as",
+      "probability": 0.91937
+    },
+    {
+      "start": 29.01,
+      "end": 29.17,
+      "word": " old",
+      "probability": 0.99811
+    },
+    {
+      "start": 29.17,
+      "end": 29.29,
+      "word": " and",
+      "probability": 0.98055
+    },
+    {
+      "start": 29.29,
+      "end": 29.43,
+      "word": " huge",
+      "probability": 0.9139
+    },
+    {
+      "start": 29.43,
+      "end": 29.59,
+      "word": " and",
+      "probability": 0.94473
+    },
+    {
+      "start": 29.59,
+      "end": 29.79,
+      "word": " able",
+      "probability": 0.98984
+    },
+    {
+      "start": 29.79,
+      "end": 29.91,
+      "word": " to",
+      "probability": 0.99835
+    },
+    {
+      "start": 29.91,
+      "end": 30.03,
+      "word": " be",
+      "probability": 0.99763
+    },
+    {
+      "start": 30.03,
+      "end": 30.21,
+      "word": " seen",
+      "probability": 0.99867
+    },
+    {
+      "start": 30.21,
+      "end": 30.39,
+      "word": " from",
+      "probability": 0.98147
+    },
+    {
+      "start": 30.39,
+      "end": 30.53,
+      "word": " out",
+      "probability": 0.93378
+    },
+    {
+      "start": 30.53,
+      "end": 30.63,
+      "word": " of",
+      "probability": 0.99276
+    },
+    {
+      "start": 30.63,
+      "end": 30.87,
+      "word": " space.",
+      "probability": 0.99925
+    },
+    {
+      "start": 31.39,
+      "end": 31.63,
+      "word": " Unless,",
+      "probability": 0.94575
+    },
+    {
+      "start": 32.33,
+      "end": 33.33,
+      "word": " there's",
+      "probability": 0.91774
+    },
+    {
+      "start": 33.33,
+      "end": 33.59,
+      "word": " thousands",
+      "probability": 0.99132
+    },
+    {
+      "start": 33.59,
+      "end": 33.77,
+      "word": " of",
+      "probability": 0.99853
+    },
+    {
+      "start": 33.77,
+      "end": 33.97,
+      "word": " creatures",
+      "probability": 0.97317
+    },
+    {
+      "start": 33.97,
+      "end": 34.29,
+      "word": " and",
+      "probability": 0.99
+    },
+    {
+      "start": 34.29,
+      "end": 34.45,
+      "word": " hidden",
+      "probability": 0.99882
+    },
+    {
+      "start": 34.45,
+      "end": 34.71,
+      "word": " treasures",
+      "probability": 0.99336
+    },
+    {
+      "start": 34.71,
+      "end": 34.99,
+      "word": " to",
+      "probability": 0.99848
+    },
+    {
+      "start": 34.99,
+      "end": 35.33,
+      "word": " discover",
+      "probability": 0.99958
+    },
+    {
+      "start": 35.33,
+      "end": 35.55,
+      "word": " but",
+      "probability": 0.56895
+    },
+    {
+      "start": 35.55,
+      "end": 35.77,
+      "word": " caution",
+      "probability": 0.98289
+    },
+    {
+      "start": 35.77,
+      "end": 36.05,
+      "word": " is",
+      "probability": 0.99745
+    },
+    {
+      "start": 36.05,
+      "end": 36.37,
+      "word": " required",
+      "probability": 0.99897
+    },
+    {
+      "start": 36.37,
+      "end": 36.71,
+      "word": " so",
+      "probability": 0.70692
+    },
+    {
+      "start": 36.71,
+      "end": 36.99,
+      "word": " please",
+      "probability": 0.98569
+    },
+    {
+      "start": 36.99,
+      "end": 37.33,
+      "word": " don't",
+      "probability": 0.99244
+    },
+    {
+      "start": 37.33,
+      "end": 37.55,
+      "word": " touch.",
+      "probability": 0.99911
+    },
+    {
+      "start": 38.19,
+      "end": 38.59,
+      "word": " We",
+      "probability": 0.9548
+    },
+    {
+      "start": 38.59,
+      "end": 38.75,
+      "word": " must",
+      "probability": 0.99875
+    },
+    {
+      "start": 38.75,
+      "end": 39.13,
+      "word": " respect",
+      "probability": 0.9943
+    },
+    {
+      "start": 39.13,
+      "end": 39.29,
+      "word": " and",
+      "probability": 0.9966
+    },
+    {
+      "start": 39.29,
+      "end": 39.55,
+      "word": " protect",
+      "probability": 0.99968
+    },
+    {
+      "start": 39.55,
+      "end": 39.93,
+      "word": " nature",
+      "probability": 0.98915
+    },
+    {
+      "start": 39.93,
+      "end": 40.13,
+      "word": " from",
+      "probability": 0.99595
+    },
+    {
+      "start": 40.13,
+      "end": 40.37,
+      "word": " human",
+      "probability": 0.97934
+    },
+    {
+      "start": 40.37,
+      "end": 40.67,
+      "word": " disregard",
+      "probability": 0.98687
+    },
+    {
+      "start": 40.67,
+      "end": 41.31,
+      "word": " and",
+      "probability": 0.50993
+    },
+    {
+      "start": 41.31,
+      "end": 41.51,
+      "word": " let's",
+      "probability": 0.98568
+    },
+    {
+      "start": 41.51,
+      "end": 41.61,
+      "word": " not",
+      "probability": 0.99884
+    },
+    {
+      "start": 41.61,
+      "end": 41.89,
+      "word": " forget",
+      "probability": 0.99892
+    },
+    {
+      "start": 41.89,
+      "end": 42.11,
+      "word": " that",
+      "probability": 0.86743
+    },
+    {
+      "start": 42.11,
+      "end": 42.29,
+      "word": " living",
+      "probability": 0.9848
+    },
+    {
+      "start": 42.29,
+      "end": 42.49,
+      "word": " the",
+      "probability": 0.98276
+    },
+    {
+      "start": 42.49,
+      "end": 42.65,
+      "word": " local",
+      "probability": 0.99477
+    },
+    {
+      "start": 42.65,
+      "end": 43.07,
+      "word": " culture",
+      "probability": 0.99842
+    },
+    {
+      "start": 43.07,
+      "end": 43.31,
+      "word": " is",
+      "probability": 0.98697
+    },
+    {
+      "start": 43.31,
+      "end": 43.41,
+      "word": " a",
+      "probability": 0.99025
+    },
+    {
+      "start": 43.41,
+      "end": 43.57,
+      "word": " must",
+      "probability": 0.99555
+    },
+    {
+      "start": 43.57,
+      "end": 43.79,
+      "word": " as",
+      "probability": 0.99194
+    },
+    {
+      "start": 43.79,
+      "end": 44.01,
+      "word": " well.",
+      "probability": 0.99837
+    },
+    {
+      "start": 44.45,
+      "end": 44.51,
+      "word": " I'll",
+      "probability": 0.98152
+    },
+    {
+      "start": 44.51,
+      "end": 44.59,
+      "word": " be",
+      "probability": 0.99877
+    },
+    {
+      "start": 44.59,
+      "end": 44.79,
+      "word": " happy",
+      "probability": 0.99774
+    },
+    {
+      "start": 44.79,
+      "end": 45.01,
+      "word": " to",
+      "probability": 0.99897
+    },
+    {
+      "start": 45.01,
+      "end": 45.17,
+      "word": " bridge",
+      "probability": 0.99864
+    },
+    {
+      "start": 45.17,
+      "end": 45.35,
+      "word": " the",
+      "probability": 0.99682
+    },
+    {
+      "start": 45.35,
+      "end": 45.49,
+      "word": " gap",
+      "probability": 0.99903
+    },
+    {
+      "start": 45.49,
+      "end": 45.83,
+      "word": " between",
+      "probability": 0.99912
+    },
+    {
+      "start": 45.83,
+      "end": 46.17,
+      "word": " explorer",
+      "probability": 0.57388
+    },
+    {
+      "start": 46.17,
+      "end": 46.41,
+      "word": " and",
+      "probability": 0.99086
+    },
+    {
+      "start": 46.41,
+      "end": 46.73,
+      "word": " reporter",
+      "probability": 0.97922
+    },
+    {
+      "start": 46.73,
+      "end": 47.05,
+      "word": " and",
+      "probability": 0.79875
+    },
+    {
+      "start": 47.05,
+      "end": 47.17,
+      "word": " with",
+      "probability": 0.99428
+    },
+    {
+      "start": 47.17,
+      "end": 47.35,
+      "word": " my",
+      "probability": 0.9941
+    },
+    {
+      "start": 47.35,
+      "end": 47.59,
+      "word": " training",
+      "probability": 0.99135
+    },
+    {
+      "start": 47.59,
+      "end": 47.79,
+      "word": " to",
+      "probability": 0.99447
+    },
+    {
+      "start": 47.79,
+      "end": 48.17,
+      "word": " visualize",
+      "probability": 0.98332
+    },
+    {
+      "start": 48.17,
+      "end": 48.37,
+      "word": " and",
+      "probability": 0.97996
+    },
+    {
+      "start": 48.37,
+      "end": 49.01,
+      "word": " materialize,",
+      "probability": 0.98114
+    },
+    {
+      "start": 49.27,
+      "end": 49.35,
+      "word": " I'll",
+      "probability": 0.99021
+    },
+    {
+      "start": 49.35,
+      "end": 49.55,
+      "word": " help",
+      "probability": 0.99862
+    },
+    {
+      "start": 49.55,
+      "end": 49.67,
+      "word": " you",
+      "probability": 0.9973
+    },
+    {
+      "start": 49.67,
+      "end": 49.85,
+      "word": " see",
+      "probability": 0.95333
+    },
+    {
+      "start": 49.85,
+      "end": 50.23,
+      "word": " what",
+      "probability": 0.78745
+    },
+    {
+      "start": 50.23,
+      "end": 50.43,
+      "word": " I",
+      "probability": 0.99113
+    },
+    {
+      "start": 50.43,
+      "end": 50.65,
+      "word": " see.",
+      "probability": 0.99688
+    },
+    {
+      "start": 50.77,
+      "end": 50.85,
+      "word": " But",
+      "probability": 0.82137
+    },
+    {
+      "start": 50.85,
+      "end": 51.01,
+      "word": " until",
+      "probability": 0.9726
+    },
+    {
+      "start": 51.01,
+      "end": 51.33,
+      "word": " then",
+      "probability": 0.99818
+    },
+    {
+      "start": 51.33,
+      "end": 51.57,
+      "word": " people",
+      "probability": 0.78812
+    },
+    {
+      "start": 51.57,
+      "end": 51.81,
+      "word": " of",
+      "probability": 0.97388
+    },
+    {
+      "start": 51.81,
+      "end": 51.95,
+      "word": " the",
+      "probability": 0.99819
+    },
+    {
+      "start": 51.95,
+      "end": 52.13,
+      "word": " world",
+      "probability": 0.99684
+    },
+    {
+      "start": 52.13,
+      "end": 52.71,
+      "word": " remember",
+      "probability": 0.96001
+    },
+    {
+      "start": 52.71,
+      "end": 53.51,
+      "word": " wisdom",
+      "probability": 0.93838
+    },
+    {
+      "start": 53.51,
+      "end": 53.83,
+      "word": " begins",
+      "probability": 0.99532
+    },
+    {
+      "start": 53.83,
+      "end": 54.11,
+      "word": " in",
+      "probability": 0.80262
+    },
+    {
+      "start": 54.11,
+      "end": 54.31,
+      "word": " wonder",
+      "probability": 0.93268
+    },
+    {
+      "start": 54.31,
+      "end": 54.75,
+      "word": " so",
+      "probability": 0.66822
+    },
+    {
+      "start": 54.75,
+      "end": 54.93,
+      "word": " make",
+      "probability": 0.9874
+    },
+    {
+      "start": 54.93,
+      "end": 55.23,
+      "word": " time",
+      "probability": 0.99578
+    },
+    {
+      "start": 55.23,
+      "end": 55.49,
+      "word": " for",
+      "probability": 0.99882
+    },
+    {
+      "start": 55.49,
+      "end": 55.61,
+      "word": " the",
+      "probability": 0.99756
+    },
+    {
+      "start": 55.61,
+      "end": 55.89,
+      "word": " world",
+      "probability": 0.47204
+    },
+    {
+      "start": 55.89,
+      "end": 56.21,
+      "word": " today.",
+      "probability": 0.96688
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.75,
+      "end": 2.51,
+      "text": " Hello world, my name is Kat."
+    },
+    {
+      "start": 2.85,
+      "end": 4.75,
+      "text": " Jet Settersons' birth covered lots of grounds,"
+    },
+    {
+      "start": 5.09,
+      "end": 6.47,
+      "text": " speak for languages, have free citizenship,"
+    },
+    {
+      "start": 6.95,
+      "end": 8.09,
+      "text": " and work to live around the world."
+    },
+    {
+      "start": 8.53,
+      "end": 9.75,
+      "text": " Yep, I'm not a spy."
+    },
+    {
+      "start": 10.29,
+      "end": 12.21,
+      "text": " Variety and passion are what fuel my way,"
+    },
+    {
+      "start": 12.43,
+      "end": 15.03,
+      "text": " so when opportunity and timing line up, I'm on my way."
+    },
+    {
+      "start": 15.75,
+      "end": 17.09,
+      "text": " I play many different roles and activities,"
+    },
+    {
+      "start": 17.43,
+      "end": 19.47,
+      "text": " and that's how I train and maintain both body and mind."
+    },
+    {
+      "start": 20.61,
+      "end": 21.83,
+      "text": " Everybody's gonna love today."
+    },
+    {
+      "start": 22.17,
+      "end": 23.97,
+      "text": " So it turns out I have a couple of things in common"
+    },
+    {
+      "start": 23.97,
+      "end": 26.21,
+      "text": " with this mesmerizing wonder the great barrier reef."
+    },
+    {
+      "start": 26.65,
+      "end": 27.75,
+      "text": " Diverse and complex."
+    },
+    {
+      "start": 27.75,
+      "end": 33.33,
+      "text": " except I'm not as old and huge and able to be seen from out of space. Unless, there's"
+    },
+    {
+      "start": 33.33,
+      "end": 36.05,
+      "text": " thousands of creatures and hidden treasures to discover but caution is"
+    },
+    {
+      "start": 36.05,
+      "end": 40.37,
+      "text": " required so please don't touch. We must respect and protect nature from human"
+    },
+    {
+      "start": 40.37,
+      "end": 43.79,
+      "text": " disregard and let's not forget that living the local culture is a must as"
+    },
+    {
+      "start": 43.79,
+      "end": 47.17,
+      "text": " well. I'll be happy to bridge the gap between explorer and reporter and with"
+    },
+    {
+      "start": 47.17,
+      "end": 51.01,
+      "text": " my training to visualize and materialize, I'll help you see what I see. But until"
+    },
+    {
+      "start": 51.01,
+      "end": 55.61,
+      "text": " then people of the world remember wisdom begins in wonder so make time for the"
+    },
+    {
+      "start": 55.61,
+      "end": 56.21,
+      "text": " world today."
+    }
+  ],
+  "created_at": "2026-12-07T13:27:48.476544+08:00"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "A32",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "the state we love today",
+      "occurrence": 0,
+      "reason": "we共享对得州的地方认同。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "a patchwork of all corners of the world",
+      "occurrence": 0,
+      "reason": "以拼布形象解释多元人口组成。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "what does it mean to be a Texan?",
+      "occurrence": 0,
+      "reason": "向听众开放身份思考。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "What does Texan sound like?",
+      "occurrence": 0,
+      "reason": "以问句引出地方口音问题。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "How has it changed?",
+      "occurrence": 0,
+      "reason": "设问引出语言变迁。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "features such as the monofungal, ah, and the price vowel",
+      "occurrence": 0,
+      "reason": "列举方言语音特征，但monofungal/price等ASR词项需校听。",
+      "uncertain": true
+    }
+  ],
+  "notes": "视频有采访切换；the one you remember似被访者回忆而非主讲人指称听众，保守不标。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "修订举例：列举方言语音特征，但monofungal/price等ASR词项需校听。"
+    ],
+    "review_note": "重读全文；三个开场问题引导思考，末尾you是采访引语残句不补；方言例子错识需校听。"
+  }
+}

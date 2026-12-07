@@ -1,0 +1,43 @@
+{
+  "id": "A33",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "this was exemplified at a coling Guero senior activity center the City of Austin provides funds for their programs and external players like the St Davis Foundation helps fill in the gaps in turn the senior benefit by participating in a uniting activity that beautifies their space and provides them with fresh produce",
+      "occurrence": 0,
+      "reason": "以老人活动中心说明市政支持、外部支持和社区收益。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "external players like the St Davis Foundation",
+      "occurrence": 0,
+      "reason": "以基金会例证外部参与者。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "stay tuned",
+      "occurrence": 0,
+      "reason": "邀请听众继续关注后续研究。",
+      "uncertain": false
+    }
+  ],
+  "notes": "团队实地故事直接支撑研究发现，不算旁语。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "删除开场观众指称：紧接团队研究叙述，首句更像被访者对研究者说的引语；缺视频角色证据，不应当作当前听众。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "A33：与B对照本篇全文后，保留举例、指令；相关原句与当前听众或被解释内容的关系可辨。",
+    "changes": []
+  }
+}

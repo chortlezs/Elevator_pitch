@@ -1,0 +1,71 @@
+{
+  "id": "V21",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "What if there were a smarter, gentler, and more precise way?",
+      "occurrence": 0,
+      "reason": "置于We asked引语内的研究问题，是否当前受众虚拟提问需复核。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Meet Opto Maglock",
+      "occurrence": 0,
+      "reason": "引导听众认识方案。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "a light switchable molecule called an optobody which binds to a target antibbody only when triggered by light.",
+      "occurrence": 0,
+      "reason": "描述并命名光控分子。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "It's attached to a magnetic particle forming what we call an optomag body.",
+      "occurrence": 0,
+      "reason": "描述并命名光磁复合体。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "a magnetic support, the maglock",
+      "occurrence": 0,
+      "reason": "以同位语命名磁性支撑。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Whether you're purifying therapeutic antibodies, working with fragile mabs, or developing sensitive diagnostics",
+      "occurrence": 0,
+      "reason": "you让专业听众代入工作场景。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Optomaglock helps you get there faster, cleaner, and without damaging your product.",
+      "occurrence": 0,
+      "reason": "you/your联系观众产品。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "修订提问：置于We asked引语内的研究问题，是否当前受众虚拟提问需复核。"
+    ],
+    "review_note": "重读全文；We asked后的问题可能报告团队研究问题，也可作为受众设问，改不确定；Meet为引导注意。"
+  }
+}

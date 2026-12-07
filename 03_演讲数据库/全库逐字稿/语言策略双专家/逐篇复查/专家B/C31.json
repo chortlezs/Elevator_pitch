@@ -1,0 +1,51 @@
+{
+  "id": "C31",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "the buom those massive underwater Cliffs",
+      "occurrence": 0,
+      "reason": "解释所指水下地形，词名错识。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "tell and engaging stories for you",
+      "occurrence": 0,
+      "reason": "you直接面向观看者。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "thanks for your consideration",
+      "occurrence": 0,
+      "reason": "your向招聘者致谢。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "hi there thanks for watching",
+      "occurrence": 0,
+      "reason": "直接欢迎观看者并致谢，省略you的边界仍待核。",
+      "uncertain": true
+    }
+  ],
+  "notes": "歌词片段与口播并存，缩写全称缺失不补造。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "重读全文；thanks for watching中省略you不强加指称；buom同位释义错识保持不确定，for you是受众。"
+  },
+  "cross_review": {
+    "note": "重读全文；thanks for watching中省略you不强加指称；buom同位释义错识保持不确定，for you是受众。 交叉查看A本稿全部意见后，按原文调整了1项范围/功能/不确定说明。 当前保留定义、观众指称；2处仍待确认。",
+    "changes": [
+      "交叉增补观众指称：直接欢迎观看者并致谢，省略you的边界仍待核。"
+    ]
+  }
+}

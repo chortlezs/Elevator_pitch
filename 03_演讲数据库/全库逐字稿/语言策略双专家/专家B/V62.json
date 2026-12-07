@@ -1,0 +1,48 @@
+{
+  "id": "V62",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "no major travel provider addresses the social aspect of travel: not Orbitz, not Expedia, not Travelocity.",
+      "occurrence": 0,
+      "reason": "列举大旅行平台说明社交缺口。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "It's like a match.com for friends.",
+      "occurrence": 0,
+      "reason": "用熟悉配对网站解释旅友匹配。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Register online for free, tell us about yourself, your ideal travel partners, and where you wanna go.",
+      "occurrence": 0,
+      "reason": "按步骤引导注册填写资料。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "yourself, your ideal travel partners, and where you wanna go.",
+      "occurrence": 0,
+      "reason": "your/you直接面向观众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Make Friends, Go Places!",
+      "occurrence": 0,
+      "reason": "结尾口号邀请交友出行。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

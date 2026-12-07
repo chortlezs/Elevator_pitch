@@ -1,0 +1,1019 @@
+{
+  "video_id": "A49",
+  "audio_sha256": "7f655c8a5852ea341e5c97d58dd83f507a8dd93f2c65b3b685600cb6203f6ab5",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 2.99,
+      "end": 3.19,
+      "word": " Hello,",
+      "probability": 0.84843
+    },
+    {
+      "start": 3.37,
+      "end": 3.53,
+      "word": " I'm",
+      "probability": 0.96595
+    },
+    {
+      "start": 3.53,
+      "end": 3.69,
+      "word": " Melissa",
+      "probability": 0.99652
+    },
+    {
+      "start": 3.69,
+      "end": 4.05,
+      "word": " Long,",
+      "probability": 0.92566
+    },
+    {
+      "start": 4.25,
+      "end": 4.27,
+      "word": " and",
+      "probability": 0.99495
+    },
+    {
+      "start": 4.27,
+      "end": 4.41,
+      "word": " I",
+      "probability": 0.99796
+    },
+    {
+      "start": 4.41,
+      "end": 4.49,
+      "word": " am",
+      "probability": 0.73084
+    },
+    {
+      "start": 4.49,
+      "end": 4.55,
+      "word": " a",
+      "probability": 0.99533
+    },
+    {
+      "start": 4.55,
+      "end": 4.71,
+      "word": " dance",
+      "probability": 0.89933
+    },
+    {
+      "start": 4.71,
+      "end": 5.01,
+      "word": " major.",
+      "probability": 0.99725
+    },
+    {
+      "start": 5.59,
+      "end": 5.75,
+      "word": " My",
+      "probability": 0.99525
+    },
+    {
+      "start": 5.75,
+      "end": 6.07,
+      "word": " creative",
+      "probability": 0.88937
+    },
+    {
+      "start": 6.07,
+      "end": 6.41,
+      "word": " research",
+      "probability": 0.99468
+    },
+    {
+      "start": 6.41,
+      "end": 6.71,
+      "word": " investigation",
+      "probability": 0.9952
+    },
+    {
+      "start": 6.71,
+      "end": 7.41,
+      "word": " has",
+      "probability": 0.99709
+    },
+    {
+      "start": 7.41,
+      "end": 7.63,
+      "word": " aimed",
+      "probability": 0.98556
+    },
+    {
+      "start": 7.63,
+      "end": 7.85,
+      "word": " to",
+      "probability": 0.99603
+    },
+    {
+      "start": 7.85,
+      "end": 8.19,
+      "word": " explore",
+      "probability": 0.99885
+    },
+    {
+      "start": 8.19,
+      "end": 8.39,
+      "word": " the",
+      "probability": 0.99576
+    },
+    {
+      "start": 8.39,
+      "end": 8.95,
+      "word": " relationship",
+      "probability": 0.98481
+    },
+    {
+      "start": 8.95,
+      "end": 9.33,
+      "word": " between",
+      "probability": 0.99773
+    },
+    {
+      "start": 9.33,
+      "end": 9.63,
+      "word": " movement",
+      "probability": 0.95492
+    },
+    {
+      "start": 9.63,
+      "end": 9.89,
+      "word": " and",
+      "probability": 0.99727
+    },
+    {
+      "start": 9.89,
+      "end": 10.15,
+      "word": " poetry",
+      "probability": 0.99882
+    },
+    {
+      "start": 10.15,
+      "end": 10.53,
+      "word": " through",
+      "probability": 0.9822
+    },
+    {
+      "start": 10.53,
+      "end": 10.63,
+      "word": " a",
+      "probability": 0.99614
+    },
+    {
+      "start": 10.63,
+      "end": 11.13,
+      "word": " choreographic",
+      "probability": 0.9942
+    },
+    {
+      "start": 11.13,
+      "end": 11.67,
+      "word": " process",
+      "probability": 0.99894
+    },
+    {
+      "start": 11.67,
+      "end": 12.09,
+      "word": " centered",
+      "probability": 0.97464
+    },
+    {
+      "start": 12.09,
+      "end": 12.43,
+      "word": " on",
+      "probability": 0.99704
+    },
+    {
+      "start": 12.43,
+      "end": 12.49,
+      "word": " a",
+      "probability": 0.99665
+    },
+    {
+      "start": 12.49,
+      "end": 12.67,
+      "word": " poem",
+      "probability": 0.99818
+    },
+    {
+      "start": 12.67,
+      "end": 13.07,
+      "word": " about",
+      "probability": 0.99848
+    },
+    {
+      "start": 13.07,
+      "end": 13.25,
+      "word": " body",
+      "probability": 0.88367
+    },
+    {
+      "start": 13.25,
+      "end": 13.49,
+      "word": " image,",
+      "probability": 0.97016
+    },
+    {
+      "start": 13.49,
+      "end": 14.09,
+      "word": " which",
+      "probability": 0.9984
+    },
+    {
+      "start": 14.09,
+      "end": 14.25,
+      "word": " I'm",
+      "probability": 0.91629
+    },
+    {
+      "start": 14.25,
+      "end": 14.49,
+      "word": " excited",
+      "probability": 0.99766
+    },
+    {
+      "start": 14.49,
+      "end": 14.77,
+      "word": " to",
+      "probability": 0.99805
+    },
+    {
+      "start": 14.77,
+      "end": 15.01,
+      "word": " show",
+      "probability": 0.99816
+    },
+    {
+      "start": 15.01,
+      "end": 15.23,
+      "word": " at",
+      "probability": 0.99495
+    },
+    {
+      "start": 15.23,
+      "end": 15.35,
+      "word": " the",
+      "probability": 0.96842
+    },
+    {
+      "start": 15.35,
+      "end": 15.57,
+      "word": " student",
+      "probability": 0.65489
+    },
+    {
+      "start": 15.57,
+      "end": 15.85,
+      "word": " dance",
+      "probability": 0.99486
+    },
+    {
+      "start": 15.85,
+      "end": 16.11,
+      "word": " concert",
+      "probability": 0.99917
+    },
+    {
+      "start": 16.11,
+      "end": 16.49,
+      "word": " this",
+      "probability": 0.9933
+    },
+    {
+      "start": 16.49,
+      "end": 16.77,
+      "word": " fall.",
+      "probability": 0.9671
+    },
+    {
+      "start": 17.37,
+      "end": 17.57,
+      "word": " By",
+      "probability": 0.99619
+    },
+    {
+      "start": 17.57,
+      "end": 17.95,
+      "word": " translating",
+      "probability": 0.99868
+    },
+    {
+      "start": 17.95,
+      "end": 18.27,
+      "word": " the",
+      "probability": 0.99425
+    },
+    {
+      "start": 18.27,
+      "end": 18.61,
+      "word": " emotive",
+      "probability": 0.99151
+    },
+    {
+      "start": 18.61,
+      "end": 18.87,
+      "word": " power",
+      "probability": 0.99495
+    },
+    {
+      "start": 18.87,
+      "end": 19.19,
+      "word": " of",
+      "probability": 0.99738
+    },
+    {
+      "start": 19.19,
+      "end": 19.33,
+      "word": " the",
+      "probability": 0.98626
+    },
+    {
+      "start": 19.33,
+      "end": 19.55,
+      "word": " poem",
+      "probability": 0.99952
+    },
+    {
+      "start": 19.55,
+      "end": 19.89,
+      "word": " into",
+      "probability": 0.9945
+    },
+    {
+      "start": 19.89,
+      "end": 20.15,
+      "word": " dance,",
+      "probability": 0.97729
+    },
+    {
+      "start": 20.53,
+      "end": 20.71,
+      "word": " my",
+      "probability": 0.99536
+    },
+    {
+      "start": 20.71,
+      "end": 21.01,
+      "word": " project",
+      "probability": 0.99881
+    },
+    {
+      "start": 21.01,
+      "end": 21.23,
+      "word": " has",
+      "probability": 0.90357
+    },
+    {
+      "start": 21.23,
+      "end": 21.45,
+      "word": " sought",
+      "probability": 0.99675
+    },
+    {
+      "start": 21.45,
+      "end": 21.65,
+      "word": " to",
+      "probability": 0.99959
+    },
+    {
+      "start": 21.65,
+      "end": 21.95,
+      "word": " illuminate",
+      "probability": 0.99291
+    },
+    {
+      "start": 21.95,
+      "end": 22.25,
+      "word": " the",
+      "probability": 0.99943
+    },
+    {
+      "start": 22.25,
+      "end": 22.63,
+      "word": " complexities",
+      "probability": 0.99864
+    },
+    {
+      "start": 22.63,
+      "end": 23.03,
+      "word": " of",
+      "probability": 0.99915
+    },
+    {
+      "start": 23.03,
+      "end": 23.25,
+      "word": " body",
+      "probability": 0.99522
+    },
+    {
+      "start": 23.25,
+      "end": 23.49,
+      "word": " image",
+      "probability": 0.99782
+    },
+    {
+      "start": 23.49,
+      "end": 23.73,
+      "word": " and",
+      "probability": 0.9699
+    },
+    {
+      "start": 23.73,
+      "end": 23.99,
+      "word": " engage",
+      "probability": 0.9946
+    },
+    {
+      "start": 23.99,
+      "end": 24.55,
+      "word": " audiences",
+      "probability": 0.99859
+    },
+    {
+      "start": 24.55,
+      "end": 24.91,
+      "word": " on",
+      "probability": 0.99762
+    },
+    {
+      "start": 24.91,
+      "end": 25.01,
+      "word": " a",
+      "probability": 0.99889
+    },
+    {
+      "start": 25.01,
+      "end": 25.17,
+      "word": " deeper",
+      "probability": 0.99858
+    },
+    {
+      "start": 25.17,
+      "end": 25.61,
+      "word": " level.",
+      "probability": 0.99974
+    },
+    {
+      "start": 26.13,
+      "end": 26.45,
+      "word": " My",
+      "probability": 0.99366
+    },
+    {
+      "start": 26.45,
+      "end": 26.61,
+      "word": " data",
+      "probability": 0.99415
+    },
+    {
+      "start": 26.61,
+      "end": 26.99,
+      "word": " collection",
+      "probability": 0.99911
+    },
+    {
+      "start": 26.99,
+      "end": 27.35,
+      "word": " included",
+      "probability": 0.98899
+    },
+    {
+      "start": 27.35,
+      "end": 28.13,
+      "word": " choreographic",
+      "probability": 0.99333
+    },
+    {
+      "start": 28.13,
+      "end": 28.67,
+      "word": " workshops,",
+      "probability": 0.99632
+    },
+    {
+      "start": 29.13,
+      "end": 29.47,
+      "word": " researcher",
+      "probability": 0.98318
+    },
+    {
+      "start": 29.47,
+      "end": 29.87,
+      "word": " notes,",
+      "probability": 0.9986
+    },
+    {
+      "start": 30.41,
+      "end": 30.59,
+      "word": " video",
+      "probability": 0.99843
+    },
+    {
+      "start": 30.59,
+      "end": 30.89,
+      "word": " footage,",
+      "probability": 0.99925
+    },
+    {
+      "start": 31.27,
+      "end": 31.37,
+      "word": " and",
+      "probability": 0.99878
+    },
+    {
+      "start": 31.37,
+      "end": 31.93,
+      "word": " debriefing",
+      "probability": 0.98107
+    },
+    {
+      "start": 31.93,
+      "end": 32.31,
+      "word": " sessions.",
+      "probability": 0.94818
+    },
+    {
+      "start": 33.01,
+      "end": 33.05,
+      "word": " Some",
+      "probability": 0.98775
+    },
+    {
+      "start": 33.05,
+      "end": 33.15,
+      "word": " of",
+      "probability": 0.99687
+    },
+    {
+      "start": 33.15,
+      "end": 33.31,
+      "word": " my",
+      "probability": 0.99502
+    },
+    {
+      "start": 33.31,
+      "end": 33.61,
+      "word": " initial",
+      "probability": 0.99625
+    },
+    {
+      "start": 33.61,
+      "end": 33.95,
+      "word": " findings",
+      "probability": 0.99475
+    },
+    {
+      "start": 33.95,
+      "end": 34.33,
+      "word": " have",
+      "probability": 0.99437
+    },
+    {
+      "start": 34.33,
+      "end": 34.73,
+      "word": " indicated",
+      "probability": 0.99796
+    },
+    {
+      "start": 34.73,
+      "end": 35.11,
+      "word": " that",
+      "probability": 0.99775
+    },
+    {
+      "start": 35.11,
+      "end": 35.35,
+      "word": " poetry",
+      "probability": 0.94357
+    },
+    {
+      "start": 35.35,
+      "end": 35.77,
+      "word": " serves",
+      "probability": 0.99601
+    },
+    {
+      "start": 35.77,
+      "end": 36.07,
+      "word": " as",
+      "probability": 0.99396
+    },
+    {
+      "start": 36.07,
+      "end": 36.15,
+      "word": " a",
+      "probability": 0.99693
+    },
+    {
+      "start": 36.15,
+      "end": 36.45,
+      "word": " powerful",
+      "probability": 0.97396
+    },
+    {
+      "start": 36.45,
+      "end": 36.89,
+      "word": " catalyst",
+      "probability": 0.99413
+    },
+    {
+      "start": 36.89,
+      "end": 37.39,
+      "word": " for",
+      "probability": 0.99655
+    },
+    {
+      "start": 37.39,
+      "end": 37.55,
+      "word": " movement.",
+      "probability": 0.99735
+    },
+    {
+      "start": 38.29,
+      "end": 38.47,
+      "word": " Two",
+      "probability": 0.97834
+    },
+    {
+      "start": 38.47,
+      "end": 38.67,
+      "word": " key",
+      "probability": 0.99184
+    },
+    {
+      "start": 38.67,
+      "end": 39.07,
+      "word": " themes",
+      "probability": 0.99852
+    },
+    {
+      "start": 39.07,
+      "end": 39.29,
+      "word": " that",
+      "probability": 0.99291
+    },
+    {
+      "start": 39.29,
+      "end": 39.51,
+      "word": " emerged",
+      "probability": 0.95687
+    },
+    {
+      "start": 39.51,
+      "end": 40.11,
+      "word": " included",
+      "probability": 0.81036
+    },
+    {
+      "start": 40.11,
+      "end": 40.47,
+      "word": " emotional",
+      "probability": 0.95804
+    },
+    {
+      "start": 40.47,
+      "end": 40.99,
+      "word": " resonance,",
+      "probability": 0.99034
+    },
+    {
+      "start": 41.69,
+      "end": 42.13,
+      "word": " conveying",
+      "probability": 0.95734
+    },
+    {
+      "start": 42.13,
+      "end": 42.23,
+      "word": " that",
+      "probability": 0.93946
+    },
+    {
+      "start": 42.23,
+      "end": 42.53,
+      "word": " nuances",
+      "probability": 0.67728
+    },
+    {
+      "start": 42.53,
+      "end": 42.95,
+      "word": " present",
+      "probability": 0.99798
+    },
+    {
+      "start": 42.95,
+      "end": 43.35,
+      "word": " in",
+      "probability": 0.99698
+    },
+    {
+      "start": 43.35,
+      "end": 43.49,
+      "word": " the",
+      "probability": 0.99356
+    },
+    {
+      "start": 43.49,
+      "end": 43.65,
+      "word": " poem,",
+      "probability": 0.99838
+    },
+    {
+      "start": 44.49,
+      "end": 44.63,
+      "word": " and",
+      "probability": 0.9916
+    },
+    {
+      "start": 44.63,
+      "end": 45.25,
+      "word": " collaboration",
+      "probability": 0.9591
+    },
+    {
+      "start": 45.25,
+      "end": 45.61,
+      "word": " and",
+      "probability": 0.76367
+    },
+    {
+      "start": 45.61,
+      "end": 45.85,
+      "word": " connection",
+      "probability": 0.99281
+    },
+    {
+      "start": 45.85,
+      "end": 46.15,
+      "word": " with",
+      "probability": 0.99457
+    },
+    {
+      "start": 46.15,
+      "end": 46.37,
+      "word": " dancer",
+      "probability": 0.80776
+    },
+    {
+      "start": 46.37,
+      "end": 46.75,
+      "word": " feedback.",
+      "probability": 0.99546
+    },
+    {
+      "start": 47.43,
+      "end": 47.63,
+      "word": " Through",
+      "probability": 0.98057
+    },
+    {
+      "start": 47.63,
+      "end": 47.79,
+      "word": " this",
+      "probability": 0.99256
+    },
+    {
+      "start": 47.79,
+      "end": 48.23,
+      "word": " investigation,",
+      "probability": 0.99902
+    },
+    {
+      "start": 48.65,
+      "end": 48.71,
+      "word": " I",
+      "probability": 0.99643
+    },
+    {
+      "start": 48.71,
+      "end": 48.91,
+      "word": " aim",
+      "probability": 0.95875
+    },
+    {
+      "start": 48.91,
+      "end": 49.07,
+      "word": " to",
+      "probability": 0.99627
+    },
+    {
+      "start": 49.07,
+      "end": 49.39,
+      "word": " demonstrate",
+      "probability": 0.99951
+    },
+    {
+      "start": 49.39,
+      "end": 49.77,
+      "word": " how",
+      "probability": 0.99796
+    },
+    {
+      "start": 49.77,
+      "end": 49.93,
+      "word": " dance",
+      "probability": 0.97923
+    },
+    {
+      "start": 49.93,
+      "end": 50.19,
+      "word": " can",
+      "probability": 0.9988
+    },
+    {
+      "start": 50.19,
+      "end": 50.87,
+      "word": " authentically",
+      "probability": 0.99925
+    },
+    {
+      "start": 50.87,
+      "end": 51.15,
+      "word": " embody",
+      "probability": 0.99909
+    },
+    {
+      "start": 51.15,
+      "end": 51.45,
+      "word": " the",
+      "probability": 0.99895
+    },
+    {
+      "start": 51.45,
+      "end": 51.87,
+      "word": " complexities",
+      "probability": 0.99888
+    },
+    {
+      "start": 51.87,
+      "end": 52.23,
+      "word": " of",
+      "probability": 0.99922
+    },
+    {
+      "start": 52.23,
+      "end": 52.47,
+      "word": " poetic",
+      "probability": 0.99543
+    },
+    {
+      "start": 52.47,
+      "end": 53.05,
+      "word": " themes,",
+      "probability": 0.99574
+    },
+    {
+      "start": 53.47,
+      "end": 53.83,
+      "word": " enriching",
+      "probability": 0.97665
+    },
+    {
+      "start": 53.83,
+      "end": 54.01,
+      "word": " both",
+      "probability": 0.99819
+    },
+    {
+      "start": 54.01,
+      "end": 54.29,
+      "word": " art",
+      "probability": 0.99799
+    },
+    {
+      "start": 54.29,
+      "end": 54.53,
+      "word": " forms",
+      "probability": 0.98225
+    },
+    {
+      "start": 54.53,
+      "end": 54.79,
+      "word": " and",
+      "probability": 0.95389
+    },
+    {
+      "start": 54.79,
+      "end": 55.11,
+      "word": " offering",
+      "probability": 0.99867
+    },
+    {
+      "start": 55.11,
+      "end": 55.53,
+      "word": " insights",
+      "probability": 0.99829
+    },
+    {
+      "start": 55.53,
+      "end": 55.87,
+      "word": " into",
+      "probability": 0.99777
+    },
+    {
+      "start": 55.87,
+      "end": 56.05,
+      "word": " the",
+      "probability": 0.99726
+    },
+    {
+      "start": 56.05,
+      "end": 56.29,
+      "word": " human",
+      "probability": 0.99829
+    },
+    {
+      "start": 56.29,
+      "end": 56.63,
+      "word": " experience.",
+      "probability": 0.99726
+    },
+    {
+      "start": 56.63,
+      "end": 56.99,
+      "word": " experience.",
+      "probability": 0.27568
+    },
+    {
+      "start": 57.53,
+      "end": 57.79,
+      "word": " Thank",
+      "probability": 0.98498
+    },
+    {
+      "start": 57.79,
+      "end": 58.01,
+      "word": " you.",
+      "probability": 0.98628
+    }
+  ],
+  "segments": [
+    {
+      "start": 2.99,
+      "end": 5.01,
+      "text": " Hello, I'm Melissa Long, and I am a dance major."
+    },
+    {
+      "start": 5.59,
+      "end": 9.63,
+      "text": " My creative research investigation has aimed to explore the relationship between movement"
+    },
+    {
+      "start": 9.63,
+      "end": 14.49,
+      "text": " and poetry through a choreographic process centered on a poem about body image, which I'm excited"
+    },
+    {
+      "start": 14.49,
+      "end": 16.77,
+      "text": " to show at the student dance concert this fall."
+    },
+    {
+      "start": 17.37,
+      "end": 21.95,
+      "text": " By translating the emotive power of the poem into dance, my project has sought to illuminate"
+    },
+    {
+      "start": 21.95,
+      "end": 25.61,
+      "text": " the complexities of body image and engage audiences on a deeper level."
+    },
+    {
+      "start": 26.13,
+      "end": 31.93,
+      "text": " My data collection included choreographic workshops, researcher notes, video footage, and debriefing"
+    },
+    {
+      "start": 31.93,
+      "end": 36.89,
+      "text": " sessions. Some of my initial findings have indicated that poetry serves as a powerful catalyst"
+    },
+    {
+      "start": 36.89,
+      "end": 42.23,
+      "text": " for movement. Two key themes that emerged included emotional resonance, conveying that"
+    },
+    {
+      "start": 42.23,
+      "end": 47.63,
+      "text": " nuances present in the poem, and collaboration and connection with dancer feedback. Through"
+    },
+    {
+      "start": 47.63,
+      "end": 51.87,
+      "text": " this investigation, I aim to demonstrate how dance can authentically embody the complexities"
+    },
+    {
+      "start": 51.87,
+      "end": 56.63,
+      "text": " of poetic themes, enriching both art forms and offering insights into the human experience."
+    },
+    {
+      "start": 56.63,
+      "end": 58.01,
+      "text": " experience. Thank you."
+    }
+  ],
+  "created_at": "2026-12-07T13:26:16.924085+08:00"
+}

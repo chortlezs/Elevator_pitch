@@ -1,0 +1,53 @@
+{
+  "id": "A23",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "Loop mediated isothermal amplification or lamp which amplifies DNA at a single temperature using a strand displacing DNA polymerase",
+      "occurrence": 0,
+      "reason": "给出LAMP全称及机制释义。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "so how exactly does lamp work",
+      "occurrence": 0,
+      "reason": "以设问邀请听众跟随机制解释。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "you can think of primers as little puzzle pieces that are snapping into complimentary pieces",
+      "occurrence": 0,
+      "reason": "用拼图对应关系解释引物配对。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you can think of primers as little puzzle pieces that are snapping into complimentary pieces",
+      "occurrence": 0,
+      "reason": "you指向理解机制的听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "you can think of primers as little puzzle pieces that are snapping into complimentary pieces",
+      "occurrence": 0,
+      "reason": "要求听众以拼图方式想象引物。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

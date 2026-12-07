@@ -1,0 +1,160 @@
+{
+  "id": "V11",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "what kind of advertising has that kind of exposure time?",
+      "occurrence": 0,
+      "reason": "反问凸显广告曝光优势。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Ladies and gentlemen",
+      "occurrence": 0,
+      "reason": "明确称呼现场听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "your brand",
+      "occurrence": 0,
+      "reason": "your将品牌利益指向客户听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "how does coffee cup advertising work?",
+      "occurrence": 0,
+      "reason": "设问引出商业机制。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "why does someone want to advertise on a coffee cup?",
+      "occurrence": 0,
+      "reason": "设问引出广告需求。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "that person's going to move around like a mobile billboard",
+      "occurrence": 0,
+      "reason": "以移动广告牌解释持杯者的品牌传播作用。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "What's in it for Cup Ad?",
+      "occurrence": 0,
+      "reason": "自问自答引出公司收益。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "what's in it for the coffee stands?",
+      "occurrence": 0,
+      "reason": "自问自答引出咖啡摊收益。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "诉诸共享知识",
+      "quote": "when most people think about coffee stands, they think about Starbucks.",
+      "occurrence": 0,
+      "reason": "诉诸大众把咖啡摊联想到星巴克的共同印象。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "But what about the 25,000 coffee stands in this nation that have plain white cups like this?",
+      "occurrence": 0,
+      "reason": "引导听众关注被忽视咖啡摊。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "ladies and gentlemen",
+      "occurrence": 0,
+      "reason": "再次直接称呼听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "What kind of momentum have we started for this company?",
+      "occurrence": 0,
+      "reason": "设问引出增长成果。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "In fact, our first customer, overstock.com, will see their cups hit the California market in 21 days.",
+      "occurrence": 0,
+      "reason": "以首个客户例证合作落地。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "ladies and gentlemen",
+      "occurrence": 1,
+      "reason": "第三次向听众称呼；仅保留称呼本身，排除后续过渡词。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you very much.",
+      "occurrence": 0,
+      "reason": "直接致谢。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "That's right, we put your brand in their hand.",
+      "occurrence": 0,
+      "reason": "交叉复核采纳：将咖啡杯广告重述为品牌进入顾客手中。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "it takes an individual 37 minutes to drink a cup of coffee on average.",
+      "occurrence": 0,
+      "reason": "交叉复核采纳：将开场2220秒曝光时长转为熟悉分钟尺度。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "收窄第三次称呼范围，按第二个小写重复定位。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "V11：复读本篇与B独立结果后，与B核对同一提问功能，统一为完整分句原文范围。；与B核对同一举例功能，统一为完整分句原文范围。；参考B并复核全文后补重述候选：That's right, we put your brand in their hand.。其余原句功能有文本依据，未作效果推断。",
+    "changes": [
+      "与B核对同一提问功能，统一为完整分句原文范围。",
+      "与B核对同一举例功能，统一为完整分句原文范围。",
+      "参考B并复核全文后补重述候选：That's right, we put your brand in their hand.",
+      "参考B并复核全文后补重述候选：it takes an individual 37 minutes to drink a cup of coffee o"
+    ]
+  }
+}

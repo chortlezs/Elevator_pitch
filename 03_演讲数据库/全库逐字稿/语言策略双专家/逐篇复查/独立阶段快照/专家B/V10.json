@@ -1,0 +1,87 @@
+{
+  "id": "V10",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "what are Chronicles",
+      "occurrence": 0,
+      "reason": "设问引出慢性伤口定义，Chronicles疑错识。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "these homes can happen anywhere in your body and they don't heal",
+      "occurrence": 0,
+      "reason": "说明不愈合的伤口含义，但homes为wounds疑错识，需校听。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "your body",
+      "occurrence": 0,
+      "reason": "your关联听众身体。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "it could be post-surgical it could be from a cut or it could be as simple as a blister from your shoe",
+      "occurrence": 0,
+      "reason": "举例伤口来源。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "your shoe",
+      "occurrence": 0,
+      "reason": "your将水泡场景联系听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "meaning they just put a nice Band-Aid on it",
+      "occurrence": 0,
+      "reason": "通俗概括清洁用药包扎的现有护理。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "what if you can monitor these needs with a smart wound patch",
+      "occurrence": 0,
+      "reason": "假设问句引出方案。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "what if you can monitor these needs with a smart wound patch",
+      "occurrence": 0,
+      "reason": "you让听众代入监测者。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "your body",
+      "occurrence": 1,
+      "reason": "your将生物标记联系听众。",
+      "uncertain": false
+    }
+  ],
+  "notes": "homes/Chronicles/womb等多处错识，定义关系仍可辨但待原声核。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "修订定义：说明不愈合的伤口含义，但homes为wounds疑错识，需校听。"
+    ],
+    "review_note": "重读全文；慢性伤口定义和实例保留，your body两次均有不同句中位置，quote重复需occurrence区分；费用/疗效事实未核。"
+  }
+}

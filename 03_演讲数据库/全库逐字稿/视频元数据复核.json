@@ -1,0 +1,1146 @@
+{
+  "description": "平台元数据只用于核对来源与范围，不等同于已完整播放。",
+  "videos": [
+    {
+      "id": "A02",
+      "metadata": {
+        "title": "2nd Place Winner / Thomas Willis / 2026 PPG Pitch Competition",
+        "author": "Penn State MRI",
+        "lengthSeconds": "127",
+        "videoId": "75aX76TbPd4"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "A03",
+      "metadata": {
+        "title": "3rd Place Winner / Jyotirmay Dwivedi / 2026 PPG Pitch Competition",
+        "author": "Penn State MRI",
+        "lengthSeconds": "122",
+        "videoId": "D1eAelbEMew"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "A04",
+      "metadata": {
+        "title": "Consolation Prize Winner / MD Mashfiqur Rahman / 2026 PPG Pitch Competition",
+        "author": "Penn State MRI",
+        "lengthSeconds": "117",
+        "videoId": "ynfagi6JF9I"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "A07",
+      "metadata": {
+        "title": "Sandra Black",
+        "author": "Utah Tech University Research Office",
+        "lengthSeconds": "61",
+        "videoId": "j4_rMeR_l90"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "A08",
+      "metadata": {
+        "title": "Taylor Truman",
+        "author": "Utah Tech University Research Office",
+        "lengthSeconds": "48",
+        "videoId": "xYgopyrbd60"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "A09",
+      "metadata": {
+        "title": "Cisalee Burgess",
+        "author": "Utah Tech University Research Office",
+        "lengthSeconds": "62",
+        "videoId": "lNI7wK-8848"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "A10",
+      "metadata": {
+        "title": "A Mobile Application to Support Habit-Formation Systems for Chronic Lower Back Pain Management - Ali",
+        "author": "uOGRADflix Concours-Competition",
+        "lengthSeconds": "71",
+        "videoId": "oC2XU_Rbgtk"
+      },
+      "language_code": "en-CA",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "A11",
+      "metadata": {
+        "title": "A study on the Hong Kong Newcomer Post-secondary Students’ Mental Health Perceptions _ Abraham Wan",
+        "author": "uOGRADflix Concours-Competition",
+        "lengthSeconds": "70",
+        "videoId": "AeDbasr24C8"
+      },
+      "language_code": "en-CA",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "A12",
+      "metadata": {
+        "title": "Ce que révèlent les refus d’aide médicale à mourir - Alexandra Beaudin",
+        "author": "uOGRADflix Concours-Competition",
+        "lengthSeconds": "70",
+        "videoId": "GQeGmJZw9dY"
+      },
+      "language_code": "fr-CA",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "A13",
+      "metadata": {
+        "title": "NewsTwin: A Multiagent Digital Twin for News Briefing _ Zhaoyu Wang",
+        "author": "uOGRADflix Concours-Competition",
+        "lengthSeconds": "66",
+        "videoId": "dOU-k2NODYc"
+      },
+      "language_code": "en-CA",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "A14",
+      "metadata": {
+        "title": "The Chair That Cares: Smart Sitting for a Healthier Canada_ Faisal Mohd",
+        "author": "uOGRADflix Concours-Competition",
+        "lengthSeconds": "70",
+        "videoId": "4-JpHVt4kaw"
+      },
+      "language_code": "en-CA",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "A15",
+      "metadata": {
+        "title": "Untangling Knots, Algebraically: Knot Floer Homology _ Jordan Isaacs",
+        "author": "uOGRADflix Concours-Competition",
+        "lengthSeconds": "70",
+        "videoId": "fAT4ZIPObXY"
+      },
+      "language_code": "en-CA",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "A16",
+      "metadata": {
+        "title": "Green Filters: Innovating Wastewater Treatment for a Sustainable Future_ Ehsan Shafiepour",
+        "author": "uOGRADflix Concours-Competition",
+        "lengthSeconds": "71",
+        "videoId": "P2Cs9whjDeY"
+      },
+      "language_code": "en-CA",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "A23",
+      "metadata": {
+        "title": "Bridging the Diagnostic Gap : A New Approach to Malaria Testing",
+        "author": "Sarayu Parthasarathy",
+        "lengthSeconds": "120",
+        "videoId": "lhg1mnEBZZQ"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "A24",
+      "metadata": {
+        "title": "Genetic and Epigenetic Contributions to Athleticism",
+        "author": "Cecilia Dotson",
+        "lengthSeconds": "119",
+        "videoId": "3lvIZCCCEPA"
+      },
+      "language_code": "en-US",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "A25",
+      "metadata": {
+        "title": "Fishy Business: Exploring Anti-Predator Responses in Gambusia affinis Fish",
+        "author": "D. G. Barnett",
+        "lengthSeconds": "119",
+        "videoId": "iDM78SAwxsk"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "A26",
+      "metadata": {
+        "title": "Printing My Own Body Parts in 3D!",
+        "author": "Ashot Tumaghyan",
+        "lengthSeconds": "115",
+        "videoId": "bVrlR7kx3vc"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "A28",
+      "metadata": {
+        "title": "Targeting Triple-Negative Breast Cancer",
+        "author": "Rinka  Ko",
+        "lengthSeconds": "116",
+        "videoId": "DXAW44wyMfE"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "A29",
+      "metadata": {
+        "title": "From Light to Darkness: How Salamanders Adapted to Life Underground (Texas Research Showdown)",
+        "author": "Rhea Lazar",
+        "lengthSeconds": "121",
+        "videoId": "v_nfTREEHo0"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "A30",
+      "metadata": {
+        "title": "Mental Health Is Everyone’s Story",
+        "author": "Aashna Mangal",
+        "lengthSeconds": "120",
+        "videoId": "GyIhh5YQLSc"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "A31",
+      "metadata": {
+        "title": "Human-AI Interactions in Virtual Reality [Research Showdown]",
+        "author": "Gia Han Nguyen",
+        "lengthSeconds": "120",
+        "videoId": "x1L_lxSBPtM"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "A32",
+      "metadata": {
+        "title": "Texas Talks: Voices of The Lone Star State",
+        "author": "Jennifer Smith",
+        "duration": 120,
+        "id": "JzdhTAXX1-c"
+      },
+      "language_code": "en",
+      "review": "自动转写未逐字校听；人名、术语和数字待核对"
+    },
+    {
+      "id": "A33",
+      "metadata": {
+        "title": "Plants Can Save Your Life: A Comparative Study of the Support and Impacts of Urban Agriculture",
+        "author": "Jane Goldberg",
+        "lengthSeconds": "110",
+        "videoId": "OQbbcLArptA"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "A34",
+      "metadata": {
+        "title": "Ancient Wisdom: Uncovering the Psychology of Past Societies through Text",
+        "author": "Bumpy Goat",
+        "lengthSeconds": "120",
+        "videoId": "3gOj0-Px5Iw"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "A35",
+      "metadata": {
+        "title": "Empowerment Through Horses @ REDArena",
+        "author": "Sarah Tarrance",
+        "duration": 102,
+        "id": "E-qNLwdZaso"
+      },
+      "language_code": "en",
+      "review": "自动转写未逐字校听；人名、术语和数字待核对"
+    },
+    {
+      "id": "A36",
+      "metadata": {
+        "title": "NCHA Research | Texas Mental Health Initiative for South Asians",
+        "author": "Nethra Middela",
+        "lengthSeconds": "120",
+        "videoId": "QrzrMXyLvLs"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "A38",
+      "metadata": {
+        "title": "What I Did Last Summer",
+        "author": "Fermion Physics",
+        "lengthSeconds": "106",
+        "videoId": "KsxgNKjKg_o"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "A39",
+      "metadata": {
+        "title": "ABLE: an accessibility mapping interface",
+        "author": "Devon Voyles",
+        "lengthSeconds": "97",
+        "videoId": "c4EZtyHzxxA"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "A40",
+      "metadata": {
+        "title": "How is CRISPR Cas9 Used to Genetically Engineer C. elegans?",
+        "author": "oatmeal raisin",
+        "lengthSeconds": "106",
+        "videoId": "ygv-_kx4AoQ"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "A41",
+      "metadata": {
+        "title": "Uncovering Novel Deep-Sea Archaeal Genomes in the Baker Lab",
+        "author": "Nathalie S Scott",
+        "lengthSeconds": "110",
+        "videoId": "MfAzg70IRvs"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "A43",
+      "metadata": {
+        "title": "Predicting Tumor Response to  Paclitaxel + Carboplatin",
+        "author": "Rahul Raja D M",
+        "lengthSeconds": "111",
+        "videoId": "UM1MRJrBjXA"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "A44",
+      "metadata": {
+        "title": "Consolation Prize Winner / Arezo Mahdavi / 2026 PPG Pitch Competition",
+        "author": "Penn State MRI",
+        "lengthSeconds": "142",
+        "videoId": "cpSJ9EYK0SY"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "A45",
+      "metadata": {
+        "title": "Consolation Prize Winner / Pouya Talaei / 2026 PPG Pitch Competition",
+        "author": "Penn State MRI",
+        "lengthSeconds": "124",
+        "videoId": "nzlPNlVb59U"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "A46",
+      "metadata": {
+        "title": "Consolation Prize Winner / Anirban Phukan / 2026 PPG Pitch Competition",
+        "author": "Penn State MRI",
+        "duration": 171,
+        "id": "-D_ka3z2vYg"
+      },
+      "language_code": "en",
+      "review": "自动转写未逐字校听；人名、术语和数字待核对"
+    },
+    {
+      "id": "A48",
+      "metadata": {
+        "title": "Maddison Bulloch",
+        "author": "Utah Tech University Research Office",
+        "lengthSeconds": "64",
+        "videoId": "o6i60dOiEA4"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "A49",
+      "metadata": {
+        "title": "Melissa Long",
+        "author": "Utah Tech University Research Office",
+        "lengthSeconds": "65",
+        "videoId": "5KUz0p6RDTk"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "A50",
+      "metadata": {
+        "title": "Ammon Miles",
+        "author": "Utah Tech University Research Office",
+        "lengthSeconds": "63",
+        "videoId": "uA0pok5FXbM"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "A52",
+      "metadata": {
+        "title": "Oliver Dilly, Mechanical and Aerospace Engineering",
+        "author": "",
+        "lengthSeconds": "61",
+        "videoId": "8YbA7sr3qZ0"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "A53",
+      "metadata": {
+        "title": "Alimzhan Kussainov, Industrial and Management Systems Engineering",
+        "author": "",
+        "lengthSeconds": "57",
+        "videoId": "ATwJoHIQdqI"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "A55",
+      "metadata": {
+        "title": "2023 Elevator Pitch Contest - Vibha Singh (Institute Curie)",
+        "author": "American Society for Cell Biology",
+        "lengthSeconds": "55",
+        "videoId": "SIjtko3uZbk"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "A56",
+      "metadata": {
+        "title": "Two-minute REU: Bradley Fugetta (2021)",
+        "author": "Physics [Organization]",
+        "lengthSeconds": "108",
+        "videoId": "1MOuVllTlc0"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "C01",
+      "metadata": {
+        "title": "Sample Elevator Pitch Assignment",
+        "author": "U of G Library",
+        "duration": 42,
+        "id": "XrQaUD1B9Xc"
+      },
+      "language_code": "en",
+      "review": "自动转写未逐字校听；人名、术语和数字待核对"
+    },
+    {
+      "id": "C02",
+      "metadata": {
+        "title": "VIDEO RESUME | Sheryl Gabay",
+        "author": "Sheryl Gabay",
+        "lengthSeconds": "91",
+        "videoId": "d-pHWe1S-KQ"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "C03",
+      "metadata": {
+        "title": "My LSC",
+        "author": "Travis Senn",
+        "duration": 125,
+        "id": "jxdqiI7qJgQ"
+      },
+      "language_code": "en",
+      "review": "自动转写未逐字校听；人名、术语和数字待核对"
+    },
+    {
+      "id": "C08",
+      "metadata": {
+        "title": "【影音履歷競賽-賴玟卉】",
+        "author": "賴玟卉（Bonnie Lai）",
+        "duration": 180,
+        "id": "ExbXmrBdyMU"
+      },
+      "language_code": "zh",
+      "review": "中文自动转写，含疑似人名与专有词识别误差，需重点逐字校听"
+    },
+    {
+      "id": "C09",
+      "metadata": {
+        "title": "影音履歷競賽「履途」- 司徒彥廷",
+        "author": "Valencia Augusta",
+        "duration": 69,
+        "id": "jt-FaHMV3JM"
+      },
+      "language_code": "zh",
+      "review": "中文自动转写，含疑似人名与专有词识别误差，需重点逐字校听"
+    },
+    {
+      "id": "C15",
+      "metadata": {
+        "title": "BioMed Career Fest Elevator Pitch Competition 2025: Holly Chapman",
+        "author": "University of Texas Health Science Center at San Antonio - UT Health San Antonio",
+        "lengthSeconds": "121",
+        "videoId": "oILz0tffovU"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "C16",
+      "metadata": {
+        "title": "BioMed Career Fest Elevator Pitch Competition Winners 2024",
+        "author": "University of Texas Health Science Center at San Antonio - UT Health San Antonio",
+        "lengthSeconds": "287",
+        "videoId": "2k9SCwOUK0Q"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "C24",
+      "metadata": {
+        "title": "Video Resume CV Content Creator Social Media",
+        "author": "Monique Lider",
+        "lengthSeconds": "102",
+        "videoId": "O72ZvmbbwN4"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "C25",
+      "metadata": {
+        "title": "A Filmmaker's Creative Video Resume - Denver, CO",
+        "author": "Denny Kremblas Creative",
+        "lengthSeconds": "162",
+        "videoId": "XcTFRd9wT9k"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "C26",
+      "metadata": {
+        "title": "VIDEO RESUME 2020 - SHAFIRA ATTASHA",
+        "author": "Shafira Att",
+        "lengthSeconds": "146",
+        "videoId": "NRAVRCVaEPw"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "C28",
+      "metadata": {
+        "title": "Best Job in the World Application - Wildlife Caretaker",
+        "author": "Greg Snell",
+        "lengthSeconds": "30",
+        "videoId": "Vnb3MRqF1Vk"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "C29",
+      "metadata": {
+        "title": "Island Reef Job (The Best Job in the World) - Application",
+        "author": "Alexander Reid",
+        "lengthSeconds": "60",
+        "videoId": "K7jNhuzrn6c"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "C30",
+      "metadata": {
+        "title": "Joshua Cripps Best Job in the World Video Application",
+        "author": "Joshua Cripps Photo Education",
+        "lengthSeconds": "59",
+        "videoId": "xx-KF5L443w"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "C32",
+      "metadata": {
+        "title": "KAT, Greece (119864)",
+        "author": "Best Job in the World 21, Queensland, Australia",
+        "lengthSeconds": "60",
+        "videoId": "fMeJebKi5Jc"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "C33",
+      "metadata": {
+        "title": "Andrew, United States (131281)",
+        "author": "Best Job in the World 11, Queensland, Australia",
+        "lengthSeconds": "61",
+        "videoId": "sJhoIzhGnkE"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "V02",
+      "metadata": {
+        "title": "Buzzit Big Bang Pitch Video",
+        "author": "Parinita Gupta",
+        "lengthSeconds": "119",
+        "videoId": "iwwAsp05LnU"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "V03",
+      "metadata": {
+        "title": "UC Davis Big Bang 2025 - DeepDx Pitch",
+        "author": "Payal Kulkarni",
+        "lengthSeconds": "137",
+        "videoId": "Z0SYbiYacPU"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "V04",
+      "metadata": {
+        "title": "Big Bang Davis Submission",
+        "author": "Andrew Solbjor",
+        "lengthSeconds": "112",
+        "videoId": "RPo9e0yctK0"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "V05",
+      "metadata": {
+        "title": "Sortify 2 Minute Pitch",
+        "author": "Yash Nadge",
+        "lengthSeconds": "119",
+        "videoId": "zmFrx75A75U"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "V06",
+      "metadata": {
+        "title": "Orchard Eye - Pitch Video for UC Davis Big Bang Competition 2025",
+        "author": "Pranvat Singh",
+        "lengthSeconds": "121",
+        "videoId": "Kvt7415eYyQ"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "V07",
+      "metadata": {
+        "title": "The Rev Academy",
+        "author": "Justin Turner",
+        "lengthSeconds": "115",
+        "videoId": "VB5F8iiaY3g"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "V08",
+      "metadata": {
+        "title": "2025 Vet Scientia Video Pitch",
+        "author": "Morgan Lunn",
+        "lengthSeconds": "126",
+        "videoId": "GkWDVjfesBw"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "V10",
+      "metadata": {
+        "title": "2nd Place UT Tyler 2021 Big Idea Pitch",
+        "author": "ETX Launchpad",
+        "lengthSeconds": "71",
+        "videoId": "JpLO2xa4UpU"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "V12",
+      "metadata": {
+        "title": "2013 BPC Elevator Pitch Winner",
+        "author": "University of Dayton",
+        "lengthSeconds": "51",
+        "videoId": "2sE5UXVIkz0"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "V13",
+      "metadata": {
+        "title": "Elevator Pitch | 'This Is a Real Bloodbath!'",
+        "author": "Entrepreneur",
+        "duration": 1453,
+        "id": "swyqg5RumNk"
+      },
+      "language_code": "en",
+      "review": "自动转写未逐字校听；人名、术语和数字待核对"
+    },
+    {
+      "id": "V14",
+      "metadata": {
+        "title": "Elevator Pitch | 'This Is a Real Bloodbath!'",
+        "author": "Entrepreneur",
+        "duration": 1453,
+        "id": "swyqg5RumNk"
+      },
+      "language_code": "en",
+      "review": "自动转写未逐字校听；人名、术语和数字待核对"
+    },
+    {
+      "id": "V16",
+      "metadata": {
+        "title": "UC Davis Big Bang! two minute video by CranioView",
+        "author": "Gil Herrnstadt",
+        "lengthSeconds": "119",
+        "videoId": "f89Hgj5q_GY"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "V17",
+      "metadata": {
+        "title": "Everest Medical - BigBang! Pitch Video",
+        "author": "Maddie M",
+        "duration": 122,
+        "id": "cf6pSK3HxqI"
+      },
+      "language_code": "en",
+      "review": "自动转写未逐字校听；人名、术语和数字待核对"
+    },
+    {
+      "id": "V18",
+      "metadata": {
+        "title": "ImmobiCUFF Big Bang Video Pitch",
+        "author": "Veena Arunkumar",
+        "lengthSeconds": "97",
+        "videoId": "YJNuSaURrwg"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "V19",
+      "metadata": {
+        "title": "Pitch Video - Nexa Labs",
+        "author": "Zarif Azher",
+        "lengthSeconds": "126",
+        "videoId": "iW9SKcza27Y"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "V20",
+      "metadata": {
+        "title": "Big Bang Nutriwave",
+        "author": "Gella Patria Abella",
+        "lengthSeconds": "119",
+        "videoId": "wJWpgTMDELM"
+      },
+      "language_code": "fil",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "V21",
+      "metadata": {
+        "title": "Light-triggered magnetic purification | OptoMagLock by LightLock Bio",
+        "author": "Timothy O'Brien",
+        "lengthSeconds": "98",
+        "videoId": "1xQG1ydthQ8"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "V22",
+      "metadata": {
+        "title": "Splash Big Bang Video",
+        "author": "Gabriel Sigala",
+        "lengthSeconds": "99",
+        "videoId": "Hc80ppT02TI"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "V23",
+      "metadata": {
+        "title": "Big Bang Submission Video",
+        "author": "kavcreates",
+        "lengthSeconds": "120",
+        "videoId": "KHF_8rM082c"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "V24",
+      "metadata": {
+        "title": "VYBE",
+        "author": "Gitanjali Dua",
+        "lengthSeconds": "120",
+        "videoId": "4A-sml0uHUg"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "V33",
+      "metadata": {
+        "title": "Luca D'Angelo - Ripple - 60s Pitch",
+        "duration": 68,
+        "id": "1_0dlnvyin"
+      },
+      "language_code": "en_gb",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "V34",
+      "metadata": {
+        "title": "Will Fraquhar - Okay(ish) - 60s Pitch",
+        "duration": 61,
+        "id": "1_mmbs1ypw"
+      },
+      "language_code": "en_gb",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "V35",
+      "metadata": {
+        "title": "Vasiliki Papdima - Project Polis - 60s Pitch",
+        "duration": 61,
+        "id": "1_6o4z6937"
+      },
+      "language_code": "en_gb",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "V36",
+      "metadata": {
+        "title": "Isa Njie - Joof Luxury Beauty - 60s Pitch.mp4",
+        "duration": 76,
+        "id": "1_k3w3z4ch"
+      },
+      "language_code": "en_gb",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "V37",
+      "metadata": {
+        "title": "Saif Al Meqbel - FairShare -60s Pitch.mov",
+        "duration": 61,
+        "id": "1_93jsvf19"
+      },
+      "language_code": "en_gb",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "V38",
+      "metadata": {
+        "title": "Feyzagul - After Smart Tap - 60s Pitch.mov",
+        "duration": 62,
+        "id": "1_6ty137sn"
+      },
+      "language_code": "en_gb",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "V39",
+      "metadata": {
+        "title": "Danish Sindhi - Sigma classes LTD",
+        "duration": 74,
+        "id": "1_i25u04a4"
+      },
+      "language_code": "en_gb",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "V40",
+      "metadata": {
+        "title": "Arzoo Zarif - Chai Kor",
+        "duration": 56,
+        "id": "1_lcjcbxcg"
+      },
+      "language_code": "en_gb",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "V41",
+      "metadata": {
+        "title": "Alina Shiraz - SafeStory",
+        "duration": 61,
+        "id": "1_1st564qg"
+      },
+      "language_code": "en_gb",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "V42",
+      "metadata": {
+        "title": "Yhuela Fernandes- Aura Collective",
+        "duration": 52,
+        "id": "1_kim4imh8"
+      },
+      "language_code": "en_gb",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "V43",
+      "metadata": {
+        "title": "Taiwo Akinyemi - Beaded by teeaccessories",
+        "duration": 60,
+        "id": "1_ynhug3n9"
+      },
+      "language_code": "en_gb",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "V44",
+      "metadata": {
+        "title": "Samuel Namusenda - Embark Expeditions Pitch",
+        "duration": 67,
+        "id": "1_gud1zcsn"
+      },
+      "language_code": "en_gb",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "V45",
+      "metadata": {
+        "title": "Sai Ali - MindHaven",
+        "duration": 57,
+        "id": "1_tlqrs2l8"
+      },
+      "language_code": "en_gb",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "V46",
+      "metadata": {
+        "title": "Rachel Bakhach - CaseMaster",
+        "duration": 60,
+        "id": "1_nvqa7obz"
+      },
+      "language_code": "en_gb",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "V47",
+      "metadata": {
+        "title": "Patrick Bayele - The Avieli Arthouse",
+        "duration": 60,
+        "id": "1_me5wr119"
+      },
+      "language_code": "en_gb",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "V48",
+      "metadata": {
+        "title": "Elevator Pitch Contest | Pandemic-Proof Innovations | Mhogo Foods | Elizabeth Gikebe",
+        "author": "Sight and Life",
+        "duration": 84,
+        "id": "m2etkeaU8vM"
+      },
+      "language_code": "en",
+      "review": "自动转写未逐字校听；人名、术语和数字待核对"
+    },
+    {
+      "id": "V49",
+      "metadata": {
+        "title": "Elevator Pitch Contest | Pandemic-Proof Innovations | Traza Geospatials | Caleb Mawuko",
+        "author": "Sight and Life",
+        "duration": 76,
+        "id": "rwL-IhfpjJE"
+      },
+      "language_code": "en",
+      "review": "自动转写未逐字校听；人名、术语和数字待核对"
+    },
+    {
+      "id": "V50",
+      "metadata": {
+        "title": "Elevator Pitch Contest | Pandemic-Proof Innovations | Agserver | Chibuike Emmanuel",
+        "author": "Sight and Life",
+        "duration": 83,
+        "id": "hlYhXTHtgmM"
+      },
+      "language_code": "en",
+      "review": "自动转写未逐字校听；人名、术语和数字待核对"
+    },
+    {
+      "id": "V51",
+      "metadata": {
+        "title": "Elevator Pitch Contest | Pandemic-Proof Innovations | Presbyterian Health Services | Prince Abugri",
+        "author": "Sight and Life",
+        "duration": 83,
+        "id": "wLMMVuYZvJ0"
+      },
+      "language_code": "en",
+      "review": "自动转写未逐字校听；人名、术语和数字待核对"
+    },
+    {
+      "id": "V52",
+      "metadata": {
+        "title": "Elevator Pitch Contest | Pandemic-Proof Innovations| Parkers Mobile Clinic | Bello Maryam",
+        "author": "Sight and Life",
+        "duration": 60,
+        "id": "Gn_n6CYb4fs"
+      },
+      "language_code": "en",
+      "review": "自动转写未逐字校听；人名、术语和数字待核对"
+    },
+    {
+      "id": "V53",
+      "metadata": {
+        "title": "Elevator Pitch Contest | Pandemic-Proof Innovations | Metabaino | Issac Adu",
+        "author": "Sight and Life",
+        "duration": 70,
+        "id": "-IMtjYdxjmQ"
+      },
+      "language_code": "en",
+      "review": "自动转写未逐字校听；人名、术语和数字待核对"
+    },
+    {
+      "id": "V54",
+      "metadata": {
+        "title": "Elevator Pitch Contest | Pandemic-Proof Innovations | NutriPride | Yutaro Oka",
+        "author": "Sight and Life",
+        "duration": 68,
+        "id": "4GZSxRvfWoI"
+      },
+      "language_code": "en",
+      "review": "自动转写未逐字校听；人名、术语和数字待核对"
+    },
+    {
+      "id": "V55",
+      "metadata": {
+        "title": "Elevator Pitch Contest | Pandemic-Proof Innovations | AtoANI | Maria AtoANI",
+        "author": "Sight and Life",
+        "duration": 73,
+        "id": "HYxMyojkxXc"
+      },
+      "language_code": "en",
+      "review": "自动转写未逐字校听；人名、术语和数字待核对"
+    },
+    {
+      "id": "V57",
+      "metadata": {
+        "title": "2014 Elevator Pitch Winner, University of Dayton Business Plan Competition",
+        "author": "University of Dayton",
+        "lengthSeconds": "61",
+        "videoId": "3xn88qYx0OQ"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "V58",
+      "metadata": {
+        "title": "2015 Elevator Pitch Winner, University of Dayton Business Plan Competition",
+        "author": "University of Dayton",
+        "lengthSeconds": "63",
+        "videoId": "YKHg1wOsZx0"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "V59",
+      "metadata": {
+        "title": "2016 Elevator Pitch Winner, University of Dayton Flyer Pitch",
+        "author": "University of Dayton",
+        "lengthSeconds": "62",
+        "videoId": "rqll96RqX7s"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "V60",
+      "metadata": {
+        "title": "Sink 2.0 - 2017 Elevator Pitch Winner, University of Dayton Flyer Pitch",
+        "author": "University of Dayton",
+        "lengthSeconds": "63",
+        "videoId": "YbyBZfbhyOI"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "V63",
+      "metadata": {
+        "title": "2010 Elevator Pitch Winner - Katie Sunday",
+        "author": "University of Dayton",
+        "lengthSeconds": "65",
+        "videoId": "dqIEE-g_-Uc"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    },
+    {
+      "id": "V61",
+      "metadata": {
+        "title": "2013 BPC Elevator Pitch Winner",
+        "author": "University of Dayton",
+        "lengthSeconds": "51",
+        "videoId": "2sE5UXVIkz0"
+      },
+      "language_code": "en",
+      "review": "未逐字校听"
+    }
+  ],
+  "language_note": "保留平台原始语言码。V20标fil但字幕正文含英语；语言元数据本身待人工复核。"
+}

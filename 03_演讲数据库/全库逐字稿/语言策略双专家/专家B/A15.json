@@ -1,0 +1,64 @@
+{
+  "id": "A15",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "a mathematical knot — a tangled loop that lives in 3-dimensional space.",
+      "occurrence": 0,
+      "reason": "解释数学结的含义。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "invariants, which are properties that stay the same no matter how the knot looks.",
+      "occurrence": 0,
+      "reason": "解释不变量。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "Invariants can be in various forms such as a number, equations and pictures.",
+      "occurrence": 0,
+      "reason": "列举不变量的表现形式。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "Knot floer homology is a machine — it takes as input a Heegaard diagram",
+      "occurrence": 0,
+      "reason": "以输入输出机器解释同调工具。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "a Heegaard diagram —a special picture of the knot",
+      "occurrence": 0,
+      "reason": "解释Heegaard图。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "This is the invariant — a multilayered, algebraic structure.",
+      "occurrence": 0,
+      "reason": "以多层代数结构解释所指不变量。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "persistence — a kind of scanner that extracts only essential patterns.",
+      "occurrence": 0,
+      "reason": "以扫描器解释提取关键模式的方法。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

@@ -1,0 +1,20 @@
+.tx-expert-diffs,.tx-other-notes{padding:12px 0 3px;border-top:1px solid #e3dde9;margin-top:15px}
+.tx-expert-diffs h3,.tx-other-notes h3{display:flex;align-items:center;gap:7px;flex-wrap:wrap;font-size:13px;line-height:1.6;color:#584c68;margin:0 0 10px}
+.tx-expert-diffs h3 small,.tx-other-notes h3 small{font-size:10px;font-weight:400;color:#8a7b96}
+.tx-expert-change,.tx-other-note{background:#faf7fc;border:1px solid #e7deed;border-radius:8px;padding:12px;margin:9px 0}
+.tx-expert-change header,.tx-other-note header{display:flex;align-items:flex-start;gap:8px;justify-content:space-between}
+.tx-expert-change header b,.tx-other-note header b{color:#715584;font-size:12px;line-height:1.6}
+.tx-expert-change header b span{padding:0 4px;color:#a390b2}
+.tx-expert-change header button,.tx-other-note header button{border:0;border-radius:5px;padding:3px 7px;background:#eee6f3;color:#745b86;font-size:10px;white-space:nowrap;cursor:pointer}
+.tx-expert-change blockquote,.tx-other-note blockquote{margin:8px 0;padding-left:9px;border-left:2px solid #c4acd3;font-size:12px;line-height:1.7;color:#6b6173;overflow-wrap:anywhere}
+.tx-expert-change p,.tx-other-note p{font-size:12px;line-height:1.75;color:#675a71;margin:6px 0 0}
+.tx-other-note>small{display:block;color:#9a829e;font-size:10px;margin-top:6px}
+.tx-other-notes h3 i{height:8px;width:8px;border-radius:2px;background:#c8abd9}
+.tx-text mark.tx-other-mark{background:#eee3f5;color:#715083;border-radius:2px;text-decoration:none;cursor:help;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.tx-text mark.tx-language-mark{background:#e1f1ea;color:inherit;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.tx-ann>.tx-ann-actions{display:flex;justify-content:flex-end;margin-top:8px}
+.tx-ann-actions button{color:#7b8e88;background:transparent!important;border:0!important;font-size:10px!important;padding:2px 0!important}
+.tx-other-note:target{outline:2px solid #b99ccb;outline-offset:2px}
+.tx-expert-change blockquote small{display:block;font-size:10px;color:#9c8a92;margin-bottom:3px}
+.tx-expert-change .tx-diff-before{background:#f6eeee;border-left-color:#d6b7b7;color:#8b7177;padding:7px 9px}
+.tx-expert-change .tx-diff-after{background:#eee7f4;border-left-color:#b99acc;padding:7px 9px}

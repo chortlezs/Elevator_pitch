@@ -1,0 +1,64 @@
+{
+  "id": "V58",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "Why are Americans spending over 46 billion dollars on fitness?",
+      "occurrence": 0,
+      "reason": "开场设问引出健身动机。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Let's face it",
+      "occurrence": 0,
+      "reason": "邀请共同承认动机。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Let's face it, we all want the quickest, easiest way to stay healthy and to look good.",
+      "occurrence": 0,
+      "reason": "let us/we all将观众纳入共同追求。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "诉诸共享知识",
+      "quote": "we all want the quickest, easiest way to stay healthy and to look good.",
+      "occurrence": 0,
+      "reason": "将快速省力健康塑形作为共同愿望。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "retail locations such as Dick's Sporting Goods",
+      "occurrence": 0,
+      "reason": "列举拟售零售场所。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "So who's ready to get a grip on getting rich?",
+      "occurrence": 0,
+      "reason": "设问邀请投资，双关。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "向观众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": ""
+}

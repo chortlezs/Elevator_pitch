@@ -1,0 +1,1335 @@
+{
+  "video_id": "C31",
+  "audio_sha256": "ac1808037f51435c61295b8b597bb743e6b34fc2c7adbcb31e3fa24d028c8aad",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.34,
+      "word": " I'm",
+      "probability": 0.79598
+    },
+    {
+      "start": 0.34,
+      "end": 0.4,
+      "word": " a",
+      "probability": 0.98824
+    },
+    {
+      "start": 0.4,
+      "end": 0.82,
+      "word": " master",
+      "probability": 0.75872
+    },
+    {
+      "start": 0.82,
+      "end": 1.16,
+      "word": " student",
+      "probability": 0.6986
+    },
+    {
+      "start": 1.16,
+      "end": 1.46,
+      "word": " and",
+      "probability": 0.66415
+    },
+    {
+      "start": 1.46,
+      "end": 1.58,
+      "word": " I",
+      "probability": 0.94906
+    },
+    {
+      "start": 1.58,
+      "end": 1.76,
+      "word": " live",
+      "probability": 0.92932
+    },
+    {
+      "start": 1.76,
+      "end": 1.92,
+      "word": " to",
+      "probability": 0.99397
+    },
+    {
+      "start": 1.92,
+      "end": 2.24,
+      "word": " learn",
+      "probability": 0.99275
+    },
+    {
+      "start": 2.24,
+      "end": 2.36,
+      "word": " a",
+      "probability": 0.49798
+    },
+    {
+      "start": 2.36,
+      "end": 2.98,
+      "word": " bachelor's",
+      "probability": 0.80383
+    },
+    {
+      "start": 2.98,
+      "end": 3.12,
+      "word": " degree",
+      "probability": 0.96438
+    },
+    {
+      "start": 3.12,
+      "end": 3.3,
+      "word": " in",
+      "probability": 0.81724
+    },
+    {
+      "start": 3.3,
+      "end": 3.64,
+      "word": " journalism.",
+      "probability": 0.99129
+    },
+    {
+      "start": 4.1,
+      "end": 4.34,
+      "word": " have",
+      "probability": 0.65094
+    },
+    {
+      "start": 4.34,
+      "end": 4.54,
+      "word": " earned",
+      "probability": 0.632
+    },
+    {
+      "start": 4.54,
+      "end": 4.72,
+      "word": " a",
+      "probability": 0.76027
+    },
+    {
+      "start": 4.72,
+      "end": 4.88,
+      "word": " worked",
+      "probability": 0.37156
+    },
+    {
+      "start": 4.88,
+      "end": 5.04,
+      "word": "-and",
+      "probability": 0.48241
+    },
+    {
+      "start": 5.04,
+      "end": 5.28,
+      "word": "-print",
+      "probability": 0.8057
+    },
+    {
+      "start": 5.28,
+      "end": 5.84,
+      "word": " radio",
+      "probability": 0.8006
+    },
+    {
+      "start": 5.84,
+      "end": 6.3,
+      "word": " and",
+      "probability": 0.95949
+    },
+    {
+      "start": 6.3,
+      "end": 6.68,
+      "word": " TV,",
+      "probability": 0.92394
+    },
+    {
+      "start": 7.0,
+      "end": 7.04,
+      "word": " a",
+      "probability": 0.93303
+    },
+    {
+      "start": 7.04,
+      "end": 7.24,
+      "word": " free",
+      "probability": 0.05896
+    },
+    {
+      "start": 7.24,
+      "end": 7.66,
+      "word": "-lamps",
+      "probability": 0.57452
+    },
+    {
+      "start": 7.66,
+      "end": 8.06,
+      "word": " reported",
+      "probability": 0.73807
+    },
+    {
+      "start": 8.06,
+      "end": 8.38,
+      "word": " and",
+      "probability": 0.32094
+    },
+    {
+      "start": 8.38,
+      "end": 8.5,
+      "word": " worked",
+      "probability": 0.54422
+    },
+    {
+      "start": 8.5,
+      "end": 8.72,
+      "word": " with",
+      "probability": 0.98151
+    },
+    {
+      "start": 8.72,
+      "end": 8.96,
+      "word": " CBC.",
+      "probability": 0.93215
+    },
+    {
+      "start": 9.84,
+      "end": 9.88,
+      "word": " I",
+      "probability": 0.99385
+    },
+    {
+      "start": 9.88,
+      "end": 10.06,
+      "word": " know",
+      "probability": 0.99734
+    },
+    {
+      "start": 10.06,
+      "end": 10.24,
+      "word": " of",
+      "probability": 0.54368
+    },
+    {
+      "start": 10.24,
+      "end": 10.32,
+      "word": " the",
+      "probability": 0.97091
+    },
+    {
+      "start": 10.32,
+      "end": 10.68,
+      "word": " importance",
+      "probability": 0.99634
+    },
+    {
+      "start": 10.68,
+      "end": 10.92,
+      "word": " of",
+      "probability": 0.39336
+    },
+    {
+      "start": 10.92,
+      "end": 10.96,
+      "word": " the",
+      "probability": 0.97229
+    },
+    {
+      "start": 10.96,
+      "end": 11.12,
+      "word": " Great",
+      "probability": 0.75357
+    },
+    {
+      "start": 11.12,
+      "end": 11.42,
+      "word": " Barrier",
+      "probability": 0.99208
+    },
+    {
+      "start": 11.42,
+      "end": 11.8,
+      "word": " Reef",
+      "probability": 0.98744
+    },
+    {
+      "start": 11.8,
+      "end": 12.04,
+      "word": " as",
+      "probability": 0.91674
+    },
+    {
+      "start": 12.04,
+      "end": 12.2,
+      "word": " an",
+      "probability": 0.99244
+    },
+    {
+      "start": 12.2,
+      "end": 12.74,
+      "word": " ecological",
+      "probability": 0.99463
+    },
+    {
+      "start": 12.74,
+      "end": 12.96,
+      "word": " miracle",
+      "probability": 0.99691
+    },
+    {
+      "start": 12.96,
+      "end": 13.28,
+      "word": " and",
+      "probability": 0.39682
+    },
+    {
+      "start": 13.28,
+      "end": 13.42,
+      "word": " part",
+      "probability": 0.98177
+    },
+    {
+      "start": 13.42,
+      "end": 13.56,
+      "word": " of",
+      "probability": 0.99786
+    },
+    {
+      "start": 13.56,
+      "end": 13.62,
+      "word": " a",
+      "probability": 0.9403
+    },
+    {
+      "start": 13.62,
+      "end": 13.78,
+      "word": " tourist",
+      "probability": 0.95849
+    },
+    {
+      "start": 13.78,
+      "end": 14.36,
+      "word": " ministry.",
+      "probability": 0.91829
+    },
+    {
+      "start": 14.78,
+      "end": 14.84,
+      "word": " From",
+      "probability": 0.96115
+    },
+    {
+      "start": 14.84,
+      "end": 14.92,
+      "word": " the",
+      "probability": 0.93806
+    },
+    {
+      "start": 14.92,
+      "end": 15.42,
+      "word": " 1975",
+      "probability": 0.99095
+    },
+    {
+      "start": 15.42,
+      "end": 16.32,
+      "word": " GVR",
+      "probability": 0.76022
+    },
+    {
+      "start": 16.32,
+      "end": 16.94,
+      "word": " MPA",
+      "probability": 0.49031
+    },
+    {
+      "start": 16.94,
+      "end": 17.18,
+      "word": " before",
+      "probability": 0.28174
+    },
+    {
+      "start": 17.18,
+      "end": 17.92,
+      "word": " Criterion",
+      "probability": 0.55885
+    },
+    {
+      "start": 17.92,
+      "end": 18.18,
+      "word": " 50",
+      "probability": 0.51044
+    },
+    {
+      "start": 18.18,
+      "end": 18.54,
+      "word": " became",
+      "probability": 0.51844
+    },
+    {
+      "start": 18.54,
+      "end": 18.74,
+      "word": " a",
+      "probability": 0.97508
+    },
+    {
+      "start": 18.74,
+      "end": 19.26,
+      "word": " WHA.",
+      "probability": 0.75374
+    },
+    {
+      "start": 19.8,
+      "end": 19.96,
+      "word": " I",
+      "probability": 0.93994
+    },
+    {
+      "start": 19.96,
+      "end": 20.24,
+      "word": " volunteered",
+      "probability": 0.90486
+    },
+    {
+      "start": 20.24,
+      "end": 20.52,
+      "word": " in",
+      "probability": 0.248
+    },
+    {
+      "start": 20.52,
+      "end": 20.58,
+      "word": " Southern",
+      "probability": 0.55128
+    },
+    {
+      "start": 20.58,
+      "end": 20.94,
+      "word": " America",
+      "probability": 0.9847
+    },
+    {
+      "start": 20.94,
+      "end": 21.3,
+      "word": " building",
+      "probability": 0.79569
+    },
+    {
+      "start": 21.3,
+      "end": 21.56,
+      "word": " bathrooms",
+      "probability": 0.97824
+    },
+    {
+      "start": 21.56,
+      "end": 21.84,
+      "word": " for",
+      "probability": 0.92499
+    },
+    {
+      "start": 21.84,
+      "end": 22.12,
+      "word": " families.",
+      "probability": 0.97804
+    },
+    {
+      "start": 22.46,
+      "end": 22.7,
+      "word": " bungee",
+      "probability": 0.92228
+    },
+    {
+      "start": 22.7,
+      "end": 22.86,
+      "word": " jumped",
+      "probability": 0.37989
+    },
+    {
+      "start": 22.86,
+      "end": 23.08,
+      "word": " by",
+      "probability": 0.78541
+    },
+    {
+      "start": 23.08,
+      "end": 23.26,
+      "word": " water",
+      "probability": 0.94144
+    },
+    {
+      "start": 23.26,
+      "end": 23.52,
+      "word": " routes",
+      "probability": 0.29131
+    },
+    {
+      "start": 23.52,
+      "end": 23.72,
+      "word": " and",
+      "probability": 0.43484
+    },
+    {
+      "start": 23.72,
+      "end": 23.86,
+      "word": " scooped",
+      "probability": 0.60713
+    },
+    {
+      "start": 23.86,
+      "end": 23.98,
+      "word": " it",
+      "probability": 0.2042
+    },
+    {
+      "start": 23.98,
+      "end": 24.08,
+      "word": " off,",
+      "probability": 0.32707
+    },
+    {
+      "start": 24.28,
+      "end": 24.34,
+      "word": " served",
+      "probability": 0.90523
+    },
+    {
+      "start": 24.34,
+      "end": 24.56,
+      "word": " all",
+      "probability": 0.93963
+    },
+    {
+      "start": 24.56,
+      "end": 24.82,
+      "word": " extreme.",
+      "probability": 0.99545
+    },
+    {
+      "start": 25.3,
+      "end": 25.32,
+      "word": " But",
+      "probability": 0.94445
+    },
+    {
+      "start": 25.32,
+      "end": 25.52,
+      "word": " what's",
+      "probability": 0.96593
+    },
+    {
+      "start": 25.52,
+      "end": 25.68,
+      "word": " more",
+      "probability": 0.96388
+    },
+    {
+      "start": 25.68,
+      "end": 25.88,
+      "word": " important",
+      "probability": 0.95992
+    },
+    {
+      "start": 25.88,
+      "end": 26.1,
+      "word": " is",
+      "probability": 0.9287
+    },
+    {
+      "start": 26.1,
+      "end": 26.18,
+      "word": " the",
+      "probability": 0.79889
+    },
+    {
+      "start": 26.18,
+      "end": 26.4,
+      "word": " worldwide",
+      "probability": 0.96212
+    },
+    {
+      "start": 26.4,
+      "end": 26.78,
+      "word": " crawl",
+      "probability": 0.80717
+    },
+    {
+      "start": 26.78,
+      "end": 27.1,
+      "word": " race",
+      "probability": 0.61287
+    },
+    {
+      "start": 27.1,
+      "end": 27.2,
+      "word": " should",
+      "probability": 0.84379
+    },
+    {
+      "start": 27.2,
+      "end": 27.38,
+      "word": " be",
+      "probability": 0.99828
+    },
+    {
+      "start": 27.38,
+      "end": 27.48,
+      "word": " incurred.",
+      "probability": 0.17132
+    },
+    {
+      "start": 27.48,
+      "end": 28.04,
+      "word": " We're",
+      "probability": 0.15521
+    },
+    {
+      "start": 28.04,
+      "end": 28.14,
+      "word": " not",
+      "probability": 0.78755
+    },
+    {
+      "start": 28.14,
+      "end": 28.28,
+      "word": " the",
+      "probability": 0.92862
+    },
+    {
+      "start": 28.28,
+      "end": 28.5,
+      "word": " Great",
+      "probability": 0.54114
+    },
+    {
+      "start": 28.5,
+      "end": 28.68,
+      "word": " Barrier",
+      "probability": 0.98903
+    },
+    {
+      "start": 28.68,
+      "end": 29.08,
+      "word": " Reef,",
+      "probability": 0.99727
+    },
+    {
+      "start": 29.24,
+      "end": 29.74,
+      "word": " Australia's",
+      "probability": 0.94592
+    },
+    {
+      "start": 29.74,
+      "end": 29.86,
+      "word": " own",
+      "probability": 0.7684
+    },
+    {
+      "start": 29.86,
+      "end": 30.1,
+      "word": " high",
+      "probability": 0.91842
+    },
+    {
+      "start": 30.1,
+      "end": 30.3,
+      "word": " alert.",
+      "probability": 0.88078
+    },
+    {
+      "start": 30.82,
+      "end": 30.9,
+      "word": " I",
+      "probability": 0.97101
+    },
+    {
+      "start": 30.9,
+      "end": 30.98,
+      "word": " want",
+      "probability": 0.83084
+    },
+    {
+      "start": 30.98,
+      "end": 31.06,
+      "word": " to",
+      "probability": 0.91501
+    },
+    {
+      "start": 31.06,
+      "end": 31.2,
+      "word": " soon",
+      "probability": 0.75335
+    },
+    {
+      "start": 31.2,
+      "end": 31.34,
+      "word": " be",
+      "probability": 0.96629
+    },
+    {
+      "start": 31.34,
+      "end": 31.48,
+      "word": " said",
+      "probability": 0.36387
+    },
+    {
+      "start": 31.48,
+      "end": 31.6,
+      "word": " to",
+      "probability": 0.86143
+    },
+    {
+      "start": 31.6,
+      "end": 31.8,
+      "word": " bomb",
+      "probability": 0.84866
+    },
+    {
+      "start": 31.8,
+      "end": 32.0,
+      "word": " these",
+      "probability": 0.42485
+    },
+    {
+      "start": 32.0,
+      "end": 32.1,
+      "word": " those",
+      "probability": 0.23854
+    },
+    {
+      "start": 32.1,
+      "end": 32.44,
+      "word": " massive",
+      "probability": 0.99425
+    },
+    {
+      "start": 32.44,
+      "end": 32.62,
+      "word": " underwater",
+      "probability": 0.99424
+    },
+    {
+      "start": 32.62,
+      "end": 33.16,
+      "word": " cliffs.",
+      "probability": 0.91727
+    },
+    {
+      "start": 33.46,
+      "end": 33.74,
+      "word": " inspired",
+      "probability": 0.77874
+    },
+    {
+      "start": 33.74,
+      "end": 34.06,
+      "word": " a",
+      "probability": 0.81461
+    },
+    {
+      "start": 34.06,
+      "end": 34.24,
+      "word": " blog",
+      "probability": 0.30888
+    },
+    {
+      "start": 34.24,
+      "end": 34.42,
+      "word": " and",
+      "probability": 0.85318
+    },
+    {
+      "start": 34.42,
+      "end": 34.68,
+      "word": " photograph,",
+      "probability": 0.98155
+    },
+    {
+      "start": 35.02,
+      "end": 35.1,
+      "word": " write",
+      "probability": 0.22592
+    },
+    {
+      "start": 35.1,
+      "end": 35.32,
+      "word": " lyrics",
+      "probability": 0.58236
+    },
+    {
+      "start": 35.32,
+      "end": 35.58,
+      "word": " and",
+      "probability": 0.53788
+    },
+    {
+      "start": 35.58,
+      "end": 35.76,
+      "word": " guitar",
+      "probability": 0.93281
+    },
+    {
+      "start": 35.76,
+      "end": 36.06,
+      "word": " riffs.",
+      "probability": 0.91796
+    },
+    {
+      "start": 36.42,
+      "end": 36.5,
+      "word": " want",
+      "probability": 0.88917
+    },
+    {
+      "start": 36.5,
+      "end": 36.56,
+      "word": " to",
+      "probability": 0.99249
+    },
+    {
+      "start": 36.56,
+      "end": 36.8,
+      "word": " work",
+      "probability": 0.98887
+    },
+    {
+      "start": 36.8,
+      "end": 36.96,
+      "word": " hard",
+      "probability": 0.9928
+    },
+    {
+      "start": 36.96,
+      "end": 37.14,
+      "word": " and",
+      "probability": 0.82488
+    },
+    {
+      "start": 37.14,
+      "end": 37.28,
+      "word": " play",
+      "probability": 0.99891
+    },
+    {
+      "start": 37.28,
+      "end": 37.5,
+      "word": " hard",
+      "probability": 0.7825
+    },
+    {
+      "start": 37.5,
+      "end": 37.7,
+      "word": " time,",
+      "probability": 0.60481
+    },
+    {
+      "start": 37.7,
+      "end": 38.04,
+      "word": " getting",
+      "probability": 0.48539
+    },
+    {
+      "start": 38.04,
+      "end": 38.38,
+      "word": " stories",
+      "probability": 0.99742
+    },
+    {
+      "start": 38.38,
+      "end": 38.72,
+      "word": " for",
+      "probability": 0.92358
+    },
+    {
+      "start": 38.72,
+      "end": 38.94,
+      "word": " you.",
+      "probability": 0.99773
+    },
+    {
+      "start": 39.48,
+      "end": 39.7,
+      "word": " of",
+      "probability": 0.95737
+    },
+    {
+      "start": 39.7,
+      "end": 39.78,
+      "word": " all",
+      "probability": 0.94225
+    },
+    {
+      "start": 39.78,
+      "end": 39.98,
+      "word": " help",
+      "probability": 0.57263
+    },
+    {
+      "start": 39.98,
+      "end": 40.18,
+      "word": " the",
+      "probability": 0.83289
+    },
+    {
+      "start": 40.18,
+      "end": 40.36,
+      "word": " world",
+      "probability": 0.99306
+    },
+    {
+      "start": 40.36,
+      "end": 40.56,
+      "word": " fall",
+      "probability": 0.95538
+    },
+    {
+      "start": 40.56,
+      "end": 40.84,
+      "word": " in",
+      "probability": 0.85764
+    },
+    {
+      "start": 40.84,
+      "end": 40.96,
+      "word": " love",
+      "probability": 0.98248
+    },
+    {
+      "start": 40.96,
+      "end": 41.12,
+      "word": " with",
+      "probability": 0.96369
+    },
+    {
+      "start": 41.12,
+      "end": 41.22,
+      "word": " the",
+      "probability": 0.96937
+    },
+    {
+      "start": 41.22,
+      "end": 41.56,
+      "word": " Queensland",
+      "probability": 0.53158
+    },
+    {
+      "start": 41.56,
+      "end": 42.1,
+      "word": " through",
+      "probability": 0.66046
+    },
+    {
+      "start": 42.1,
+      "end": 42.32,
+      "word": " and",
+      "probability": 0.95312
+    },
+    {
+      "start": 42.32,
+      "end": 42.74,
+      "word": " through.",
+      "probability": 0.9885
+    },
+    {
+      "start": 43.58,
+      "end": 43.74,
+      "word": " Alright,",
+      "probability": 0.1868
+    },
+    {
+      "start": 45.9,
+      "end": 46.04,
+      "word": " thanks",
+      "probability": 0.97979
+    },
+    {
+      "start": 46.04,
+      "end": 46.22,
+      "word": " for",
+      "probability": 0.9984
+    },
+    {
+      "start": 46.22,
+      "end": 46.56,
+      "word": " watching.",
+      "probability": 0.9987
+    },
+    {
+      "start": 46.8,
+      "end": 47.0,
+      "word": " Before",
+      "probability": 0.99721
+    },
+    {
+      "start": 47.0,
+      "end": 47.24,
+      "word": " wrapping",
+      "probability": 0.97515
+    },
+    {
+      "start": 47.24,
+      "end": 47.52,
+      "word": " up,",
+      "probability": 0.98841
+    },
+    {
+      "start": 47.58,
+      "end": 47.66,
+      "word": " I'd",
+      "probability": 0.86241
+    },
+    {
+      "start": 47.66,
+      "end": 47.78,
+      "word": " just",
+      "probability": 0.95925
+    },
+    {
+      "start": 47.78,
+      "end": 47.92,
+      "word": " like",
+      "probability": 0.99855
+    },
+    {
+      "start": 47.92,
+      "end": 48.02,
+      "word": " to",
+      "probability": 0.99602
+    },
+    {
+      "start": 48.02,
+      "end": 48.18,
+      "word": " say",
+      "probability": 0.99521
+    },
+    {
+      "start": 48.18,
+      "end": 48.32,
+      "word": " that",
+      "probability": 0.89739
+    },
+    {
+      "start": 48.32,
+      "end": 48.44,
+      "word": " I've",
+      "probability": 0.95028
+    },
+    {
+      "start": 48.44,
+      "end": 48.52,
+      "word": " lived",
+      "probability": 0.99798
+    },
+    {
+      "start": 48.52,
+      "end": 48.72,
+      "word": " on",
+      "probability": 0.99751
+    },
+    {
+      "start": 48.72,
+      "end": 48.96,
+      "word": " both",
+      "probability": 0.99694
+    },
+    {
+      "start": 48.96,
+      "end": 49.12,
+      "word": " of",
+      "probability": 0.97419
+    },
+    {
+      "start": 49.12,
+      "end": 49.52,
+      "word": " Canada's",
+      "probability": 0.97013
+    },
+    {
+      "start": 49.52,
+      "end": 49.7,
+      "word": " coast",
+      "probability": 0.59658
+    },
+    {
+      "start": 49.7,
+      "end": 50.42,
+      "word": " and",
+      "probability": 0.70412
+    },
+    {
+      "start": 50.42,
+      "end": 50.58,
+      "word": " I've",
+      "probability": 0.77179
+    },
+    {
+      "start": 50.58,
+      "end": 50.68,
+      "word": " come",
+      "probability": 0.95089
+    },
+    {
+      "start": 50.68,
+      "end": 50.82,
+      "word": " to",
+      "probability": 0.94038
+    },
+    {
+      "start": 50.82,
+      "end": 51.22,
+      "word": " truly",
+      "probability": 0.99104
+    },
+    {
+      "start": 51.22,
+      "end": 51.62,
+      "word": " love",
+      "probability": 0.9905
+    },
+    {
+      "start": 51.62,
+      "end": 51.84,
+      "word": " and",
+      "probability": 0.98917
+    },
+    {
+      "start": 51.84,
+      "end": 52.1,
+      "word": " admire",
+      "probability": 0.94227
+    },
+    {
+      "start": 52.1,
+      "end": 52.38,
+      "word": " the",
+      "probability": 0.99132
+    },
+    {
+      "start": 52.38,
+      "end": 52.54,
+      "word": " ocean.",
+      "probability": 0.9784
+    },
+    {
+      "start": 53.06,
+      "end": 53.16,
+      "word": " I",
+      "probability": 0.99858
+    },
+    {
+      "start": 53.16,
+      "end": 53.28,
+      "word": " just",
+      "probability": 0.99138
+    },
+    {
+      "start": 53.28,
+      "end": 53.44,
+      "word": " want",
+      "probability": 0.98653
+    },
+    {
+      "start": 53.44,
+      "end": 53.54,
+      "word": " to",
+      "probability": 0.99552
+    },
+    {
+      "start": 53.54,
+      "end": 53.66,
+      "word": " open",
+      "probability": 0.98128
+    },
+    {
+      "start": 53.66,
+      "end": 53.9,
+      "word": " myself",
+      "probability": 0.99687
+    },
+    {
+      "start": 53.9,
+      "end": 54.3,
+      "word": " fully",
+      "probability": 0.95856
+    },
+    {
+      "start": 54.3,
+      "end": 54.46,
+      "word": " to",
+      "probability": 0.98482
+    },
+    {
+      "start": 54.46,
+      "end": 54.78,
+      "word": " exploring",
+      "probability": 0.96302
+    },
+    {
+      "start": 54.78,
+      "end": 54.94,
+      "word": " the",
+      "probability": 0.60652
+    },
+    {
+      "start": 54.94,
+      "end": 55.1,
+      "word": " Great",
+      "probability": 0.99438
+    },
+    {
+      "start": 55.1,
+      "end": 55.26,
+      "word": " Barrier",
+      "probability": 0.99827
+    },
+    {
+      "start": 55.26,
+      "end": 55.68,
+      "word": " Reef",
+      "probability": 0.99726
+    },
+    {
+      "start": 55.68,
+      "end": 55.94,
+      "word": " and",
+      "probability": 0.87547
+    },
+    {
+      "start": 55.94,
+      "end": 56.18,
+      "word": " Hamilton",
+      "probability": 0.95328
+    },
+    {
+      "start": 56.18,
+      "end": 56.66,
+      "word": " and",
+      "probability": 0.81626
+    },
+    {
+      "start": 56.66,
+      "end": 56.84,
+      "word": " help",
+      "probability": 0.99377
+    },
+    {
+      "start": 56.84,
+      "end": 57.02,
+      "word": " others",
+      "probability": 0.99243
+    },
+    {
+      "start": 57.02,
+      "end": 57.26,
+      "word": " do",
+      "probability": 0.97201
+    },
+    {
+      "start": 57.26,
+      "end": 57.38,
+      "word": " the",
+      "probability": 0.99919
+    },
+    {
+      "start": 57.38,
+      "end": 57.56,
+      "word": " same.",
+      "probability": 0.99705
+    },
+    {
+      "start": 58.1,
+      "end": 58.26,
+      "word": " for",
+      "probability": 0.98129
+    },
+    {
+      "start": 58.26,
+      "end": 58.32,
+      "word": " your",
+      "probability": 0.99606
+    },
+    {
+      "start": 58.32,
+      "end": 58.76,
+      "word": " consideration.",
+      "probability": 0.99935
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 8.96,
+      "text": " I'm a master student and I live to learn a bachelor's degree in journalism. I have earned a worked-and-print radio and TV, a free-lamps reported and worked with CBC."
+    },
+    {
+      "start": 9.84,
+      "end": 14.36,
+      "text": " I know of the importance of the Great Barrier Reef as an ecological miracle and part of a tourist ministry."
+    },
+    {
+      "start": 14.78,
+      "end": 19.26,
+      "text": " From the 1975 GVR MPA before Criterion 50 became a WHA."
+    },
+    {
+      "start": 19.8,
+      "end": 22.12,
+      "text": " I volunteered in Southern America building bathrooms for families."
+    },
+    {
+      "start": 22.46,
+      "end": 24.82,
+      "text": " A bungee jumped by water routes and scooped it off, served all extreme."
+    },
+    {
+      "start": 25.3,
+      "end": 27.48,
+      "text": " But what's more important is the worldwide crawl race should be incurred."
+    },
+    {
+      "start": 27.48,
+      "end": 30.3,
+      "text": " We're not the Great Barrier Reef, Australia's own high alert."
+    },
+    {
+      "start": 30.82,
+      "end": 33.16,
+      "text": " I want to soon be said to bomb these those massive underwater cliffs."
+    },
+    {
+      "start": 33.46,
+      "end": 36.06,
+      "text": " We inspired a blog and photograph, write lyrics and guitar riffs."
+    },
+    {
+      "start": 36.42,
+      "end": 38.94,
+      "text": " I want to work hard and play hard time, getting stories for you."
+    },
+    {
+      "start": 39.48,
+      "end": 42.74,
+      "text": " Most of all help the world fall in love with the Queensland through and through."
+    },
+    {
+      "start": 43.58,
+      "end": 49.7,
+      "text": " Alright, thanks for watching. Before wrapping up, I'd just like to say that I've lived on both of Canada's coast"
+    },
+    {
+      "start": 49.7,
+      "end": 52.54,
+      "text": " and I've come to truly love and admire the ocean."
+    },
+    {
+      "start": 53.06,
+      "end": 56.18,
+      "text": " I just want to open myself fully to exploring the Great Barrier Reef and Hamilton Island"
+    },
+    {
+      "start": 56.18,
+      "end": 58.76,
+      "text": " and help others do the same. Thanks for your consideration."
+    }
+  ],
+  "created_at": "2026-12-07T13:27:45.359122+08:00"
+}

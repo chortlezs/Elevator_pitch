@@ -1,0 +1,98 @@
+{
+  "status": "本地自动转写，待人工逐字校听",
+  "source": "公开可访问音轨 / faster-whisper small 本地转写 · https://www.youtube.com/watch?v=HYxMyojkxXc",
+  "language": "en",
+  "segments": [
+    {
+      "start": 6.93,
+      "end": 11.81,
+      "text": "Hi, my name is Vilvian Yorov from the Philippines. I'm a co-founder of Atoani."
+    },
+    {
+      "start": 11.81,
+      "end": 17.17,
+      "text": "Now, despite being an agricultural country, the average age of farmers is 57 years old."
+    },
+    {
+      "start": 17.17,
+      "end": 21.97,
+      "text": "This majority don't want to go into farming due to low income brought by supply losses"
+    },
+    {
+      "start": 21.97,
+      "end": 25.97,
+      "text": "and recently supply chain disruption due to pandemic restrictions."
+    },
+    {
+      "start": 25.97,
+      "end": 29.81,
+      "text": "To address this, Atoani's model afflicts the lives of our farmers"
+    },
+    {
+      "start": 29.81,
+      "end": 34.45,
+      "text": "to direct distribution of products from partner farms straight to nearby customers."
+    },
+    {
+      "start": 34.45,
+      "end": 38.45,
+      "text": "We use digital platforms to provide recommendations on the type"
+    },
+    {
+      "start": 38.45,
+      "end": 41.57,
+      "text": "and amount of crops to be planted with an assured market."
+    },
+    {
+      "start": 41.57,
+      "end": 45.25,
+      "text": "This eliminates supply losses while meeting customer demand."
+    },
+    {
+      "start": 45.25,
+      "end": 49.97,
+      "text": "Sustainable farming is also practiced reducing reliance on harmful synthetics"
+    },
+    {
+      "start": 49.97,
+      "end": 53.49,
+      "text": "to help save our planet. This year, we expanded in Bohol"
+    },
+    {
+      "start": 53.49,
+      "end": 57.65,
+      "text": "with 20 farmers in collaboration with ECEP supported by UNDP,"
+    },
+    {
+      "start": 57.65,
+      "end": 61.73,
+      "text": "Thildub and Australian A. In the future, we will expand Mitsubu"
+    },
+    {
+      "start": 61.73,
+      "end": 63.73,
+      "text": "in collaboration with World Vision."
+    },
+    {
+      "start": 63.73,
+      "end": 67.57,
+      "text": "With this, we hope to spread our solution to the rest of the country."
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=HYxMyojkxXc",
+  "caption_type": "本地ASR",
+  "review_status": "未逐字校听；不得当作已校对字幕",
+  "timing": "模型句段时间（非词级；未经强制对齐）",
+  "retrieved_at": "2026-12-07T11:55:08.693047+08:00",
+  "video_metadata": {
+    "title": "Elevator Pitch Contest | Pandemic-Proof Innovations | AtoANI | Maria AtoANI",
+    "author": "Sight and Life",
+    "duration": 73,
+    "id": "HYxMyojkxXc"
+  },
+  "transcription_scope": {
+    "start": 0,
+    "end": 72.5855625,
+    "description": "完整公开视频音轨"
+  }
+}

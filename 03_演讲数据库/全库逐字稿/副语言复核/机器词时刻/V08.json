@@ -1,0 +1,2546 @@
+{
+  "video_id": "V08",
+  "audio_sha256": "d73ab1cb64288b69d5d9a5e038f0e360d1d0fd3457c2d3762d0e58d77a6a969e",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.82,
+      "end": 1.22,
+      "word": " Welcome",
+      "probability": 0.96509
+    },
+    {
+      "start": 1.22,
+      "end": 1.36,
+      "word": " to",
+      "probability": 0.99595
+    },
+    {
+      "start": 1.36,
+      "end": 1.72,
+      "word": " bedside",
+      "probability": 0.27249
+    },
+    {
+      "start": 1.72,
+      "end": 1.94,
+      "word": " show",
+      "probability": 0.42709
+    },
+    {
+      "start": 1.94,
+      "end": 2.2,
+      "word": " where",
+      "probability": 0.76555
+    },
+    {
+      "start": 2.2,
+      "end": 2.32,
+      "word": " the",
+      "probability": 0.99602
+    },
+    {
+      "start": 2.32,
+      "end": 2.56,
+      "word": " future",
+      "probability": 0.97102
+    },
+    {
+      "start": 2.56,
+      "end": 2.72,
+      "word": " of",
+      "probability": 0.61944
+    },
+    {
+      "start": 2.72,
+      "end": 2.84,
+      "word": " veterinary",
+      "probability": 0.64821
+    },
+    {
+      "start": 2.84,
+      "end": 3.24,
+      "word": " education",
+      "probability": 0.99541
+    },
+    {
+      "start": 3.24,
+      "end": 3.76,
+      "word": " begins.",
+      "probability": 0.98824
+    },
+    {
+      "start": 4.38,
+      "end": 4.48,
+      "word": " Our",
+      "probability": 0.96449
+    },
+    {
+      "start": 4.48,
+      "end": 4.7,
+      "word": " mission",
+      "probability": 0.99655
+    },
+    {
+      "start": 4.7,
+      "end": 4.92,
+      "word": " is",
+      "probability": 0.9983
+    },
+    {
+      "start": 4.92,
+      "end": 5.02,
+      "word": " to",
+      "probability": 0.98782
+    },
+    {
+      "start": 5.02,
+      "end": 5.64,
+      "word": " revolutionize",
+      "probability": 0.98984
+    },
+    {
+      "start": 5.64,
+      "end": 5.76,
+      "word": " the",
+      "probability": 0.99025
+    },
+    {
+      "start": 5.76,
+      "end": 5.84,
+      "word": " way",
+      "probability": 0.99555
+    },
+    {
+      "start": 5.84,
+      "end": 6.04,
+      "word": " veterinary",
+      "probability": 0.89279
+    },
+    {
+      "start": 6.04,
+      "end": 6.52,
+      "word": " students",
+      "probability": 0.99628
+    },
+    {
+      "start": 6.52,
+      "end": 6.84,
+      "word": " learn,",
+      "probability": 0.99256
+    },
+    {
+      "start": 7.0,
+      "end": 7.36,
+      "word": " practice,",
+      "probability": 0.99465
+    },
+    {
+      "start": 7.64,
+      "end": 7.68,
+      "word": " and",
+      "probability": 0.99587
+    },
+    {
+      "start": 7.68,
+      "end": 7.92,
+      "word": " excel",
+      "probability": 0.99593
+    },
+    {
+      "start": 7.92,
+      "end": 8.1,
+      "word": " in",
+      "probability": 0.93822
+    },
+    {
+      "start": 8.1,
+      "end": 8.2,
+      "word": " their",
+      "probability": 0.99772
+    },
+    {
+      "start": 8.2,
+      "end": 8.46,
+      "word": " field.",
+      "probability": 0.9969
+    },
+    {
+      "start": 9.08,
+      "end": 9.18,
+      "word": " We're",
+      "probability": 0.86351
+    },
+    {
+      "start": 9.18,
+      "end": 9.44,
+      "word": " developing",
+      "probability": 0.9965
+    },
+    {
+      "start": 9.44,
+      "end": 9.58,
+      "word": " a",
+      "probability": 0.99601
+    },
+    {
+      "start": 9.58,
+      "end": 9.98,
+      "word": " realistic",
+      "probability": 0.99736
+    },
+    {
+      "start": 9.98,
+      "end": 10.28,
+      "word": " virtual",
+      "probability": 0.98551
+    },
+    {
+      "start": 10.28,
+      "end": 10.7,
+      "word": " simulation",
+      "probability": 0.9865
+    },
+    {
+      "start": 10.7,
+      "end": 11.32,
+      "word": " platform",
+      "probability": 0.99777
+    },
+    {
+      "start": 11.32,
+      "end": 11.68,
+      "word": " for",
+      "probability": 0.99765
+    },
+    {
+      "start": 11.68,
+      "end": 11.92,
+      "word": " anesthesia",
+      "probability": 0.96444
+    },
+    {
+      "start": 11.92,
+      "end": 12.38,
+      "word": " management",
+      "probability": 0.9881
+    },
+    {
+      "start": 12.38,
+      "end": 12.9,
+      "word": " training",
+      "probability": 0.9982
+    },
+    {
+      "start": 12.9,
+      "end": 13.28,
+      "word": " in",
+      "probability": 0.84698
+    },
+    {
+      "start": 13.28,
+      "end": 13.4,
+      "word": " which",
+      "probability": 0.99768
+    },
+    {
+      "start": 13.4,
+      "end": 13.68,
+      "word": " students",
+      "probability": 0.99784
+    },
+    {
+      "start": 13.68,
+      "end": 13.9,
+      "word": " can",
+      "probability": 0.99674
+    },
+    {
+      "start": 13.9,
+      "end": 14.04,
+      "word": " put",
+      "probability": 0.99844
+    },
+    {
+      "start": 14.04,
+      "end": 14.18,
+      "word": " their",
+      "probability": 0.99788
+    },
+    {
+      "start": 14.18,
+      "end": 14.38,
+      "word": " skills",
+      "probability": 0.99362
+    },
+    {
+      "start": 14.38,
+      "end": 14.58,
+      "word": " to",
+      "probability": 0.96575
+    },
+    {
+      "start": 14.58,
+      "end": 14.68,
+      "word": " the",
+      "probability": 0.99079
+    },
+    {
+      "start": 14.68,
+      "end": 14.86,
+      "word": " test",
+      "probability": 0.92594
+    },
+    {
+      "start": 14.86,
+      "end": 15.14,
+      "word": " in",
+      "probability": 0.78168
+    },
+    {
+      "start": 15.14,
+      "end": 15.22,
+      "word": " a",
+      "probability": 0.99627
+    },
+    {
+      "start": 15.22,
+      "end": 15.38,
+      "word": " wide",
+      "probability": 0.99889
+    },
+    {
+      "start": 15.38,
+      "end": 15.66,
+      "word": " range",
+      "probability": 0.99805
+    },
+    {
+      "start": 15.66,
+      "end": 15.78,
+      "word": " of",
+      "probability": 0.99495
+    },
+    {
+      "start": 15.78,
+      "end": 16.14,
+      "word": " scenarios.",
+      "probability": 0.99844
+    },
+    {
+      "start": 17.06,
+      "end": 17.5,
+      "word": " Traditionally,",
+      "probability": 0.99701
+    },
+    {
+      "start": 17.5,
+      "end": 17.96,
+      "word": " students",
+      "probability": 0.99835
+    },
+    {
+      "start": 17.96,
+      "end": 18.12,
+      "word": " rely",
+      "probability": 0.99841
+    },
+    {
+      "start": 18.12,
+      "end": 18.5,
+      "word": " on",
+      "probability": 0.99909
+    },
+    {
+      "start": 18.5,
+      "end": 18.8,
+      "word": " lectures",
+      "probability": 0.98679
+    },
+    {
+      "start": 18.8,
+      "end": 19.72,
+      "word": " and",
+      "probability": 0.96492
+    },
+    {
+      "start": 19.72,
+      "end": 20.24,
+      "word": " limited",
+      "probability": 0.99597
+    },
+    {
+      "start": 20.24,
+      "end": 20.56,
+      "word": " hands",
+      "probability": 0.99226
+    },
+    {
+      "start": 20.56,
+      "end": 20.76,
+      "word": "-on",
+      "probability": 0.8776
+    },
+    {
+      "start": 20.76,
+      "end": 21.08,
+      "word": " experience",
+      "probability": 0.96794
+    },
+    {
+      "start": 21.08,
+      "end": 21.44,
+      "word": " to",
+      "probability": 0.94472
+    },
+    {
+      "start": 21.44,
+      "end": 21.64,
+      "word": " develop",
+      "probability": 0.9988
+    },
+    {
+      "start": 21.64,
+      "end": 21.88,
+      "word": " their",
+      "probability": 0.99748
+    },
+    {
+      "start": 21.88,
+      "end": 22.2,
+      "word": " anesthesia",
+      "probability": 0.98829
+    },
+    {
+      "start": 22.2,
+      "end": 22.66,
+      "word": " skills",
+      "probability": 0.98216
+    },
+    {
+      "start": 22.66,
+      "end": 22.88,
+      "word": " set",
+      "probability": 0.47789
+    },
+    {
+      "start": 22.88,
+      "end": 23.12,
+      "word": " prior",
+      "probability": 0.81452
+    },
+    {
+      "start": 23.12,
+      "end": 23.32,
+      "word": " to",
+      "probability": 0.9974
+    },
+    {
+      "start": 23.32,
+      "end": 23.5,
+      "word": " going",
+      "probability": 0.99797
+    },
+    {
+      "start": 23.5,
+      "end": 23.68,
+      "word": " into",
+      "probability": 0.98839
+    },
+    {
+      "start": 23.68,
+      "end": 23.86,
+      "word": " their",
+      "probability": 0.98588
+    },
+    {
+      "start": 23.86,
+      "end": 24.04,
+      "word": " first",
+      "probability": 0.98652
+    },
+    {
+      "start": 24.04,
+      "end": 24.42,
+      "word": " surgeries,",
+      "probability": 0.99252
+    },
+    {
+      "start": 24.5,
+      "end": 25.12,
+      "word": " which",
+      "probability": 0.9992
+    },
+    {
+      "start": 25.12,
+      "end": 25.34,
+      "word": " results",
+      "probability": 0.99785
+    },
+    {
+      "start": 25.34,
+      "end": 25.64,
+      "word": " in",
+      "probability": 0.9829
+    },
+    {
+      "start": 25.64,
+      "end": 25.7,
+      "word": " them",
+      "probability": 0.97981
+    },
+    {
+      "start": 25.7,
+      "end": 26.02,
+      "word": " developing",
+      "probability": 0.98694
+    },
+    {
+      "start": 26.02,
+      "end": 26.24,
+      "word": " the",
+      "probability": 0.98957
+    },
+    {
+      "start": 26.24,
+      "end": 26.48,
+      "word": " majority",
+      "probability": 0.99767
+    },
+    {
+      "start": 26.48,
+      "end": 26.72,
+      "word": " of",
+      "probability": 0.99744
+    },
+    {
+      "start": 26.72,
+      "end": 27.02,
+      "word": " basic",
+      "probability": 0.7633
+    },
+    {
+      "start": 27.02,
+      "end": 27.34,
+      "word": " skills",
+      "probability": 0.99372
+    },
+    {
+      "start": 27.34,
+      "end": 27.64,
+      "word": " on",
+      "probability": 0.98125
+    },
+    {
+      "start": 27.64,
+      "end": 27.72,
+      "word": " the",
+      "probability": 0.99443
+    },
+    {
+      "start": 27.72,
+      "end": 27.9,
+      "word": " job",
+      "probability": 0.98393
+    },
+    {
+      "start": 27.9,
+      "end": 28.24,
+      "word": " during",
+      "probability": 0.97659
+    },
+    {
+      "start": 28.24,
+      "end": 28.42,
+      "word": " live",
+      "probability": 0.86209
+    },
+    {
+      "start": 28.42,
+      "end": 28.86,
+      "word": " surgeries",
+      "probability": 0.97854
+    },
+    {
+      "start": 28.86,
+      "end": 29.48,
+      "word": " with",
+      "probability": 0.8914
+    },
+    {
+      "start": 29.48,
+      "end": 29.56,
+      "word": " the",
+      "probability": 0.93994
+    },
+    {
+      "start": 29.56,
+      "end": 29.78,
+      "word": " guidance",
+      "probability": 0.99957
+    },
+    {
+      "start": 29.78,
+      "end": 30.16,
+      "word": " of",
+      "probability": 0.99445
+    },
+    {
+      "start": 30.16,
+      "end": 30.26,
+      "word": " the",
+      "probability": 0.92635
+    },
+    {
+      "start": 30.26,
+      "end": 30.52,
+      "word": " faculty",
+      "probability": 0.42771
+    },
+    {
+      "start": 30.52,
+      "end": 30.86,
+      "word": " members.",
+      "probability": 0.99625
+    },
+    {
+      "start": 31.68,
+      "end": 31.8,
+      "word": " Our",
+      "probability": 0.9647
+    },
+    {
+      "start": 31.8,
+      "end": 32.04,
+      "word": " virtual",
+      "probability": 0.99425
+    },
+    {
+      "start": 32.04,
+      "end": 32.5,
+      "word": " simulations",
+      "probability": 0.99028
+    },
+    {
+      "start": 32.5,
+      "end": 32.94,
+      "word": " allow",
+      "probability": 0.95845
+    },
+    {
+      "start": 32.94,
+      "end": 33.34,
+      "word": " students",
+      "probability": 0.99696
+    },
+    {
+      "start": 33.34,
+      "end": 33.54,
+      "word": " to",
+      "probability": 0.99819
+    },
+    {
+      "start": 33.54,
+      "end": 33.68,
+      "word": " gain",
+      "probability": 0.99769
+    },
+    {
+      "start": 33.68,
+      "end": 33.98,
+      "word": " invaluable",
+      "probability": 0.99707
+    },
+    {
+      "start": 33.98,
+      "end": 34.56,
+      "word": " practice",
+      "probability": 0.98929
+    },
+    {
+      "start": 34.56,
+      "end": 34.84,
+      "word": " and",
+      "probability": 0.98718
+    },
+    {
+      "start": 34.84,
+      "end": 35.26,
+      "word": " reassurance",
+      "probability": 0.99564
+    },
+    {
+      "start": 35.26,
+      "end": 35.64,
+      "word": " anytime,",
+      "probability": 0.66838
+    },
+    {
+      "start": 36.36,
+      "end": 36.94,
+      "word": " without",
+      "probability": 0.72543
+    },
+    {
+      "start": 36.94,
+      "end": 37.18,
+      "word": " the",
+      "probability": 0.98841
+    },
+    {
+      "start": 37.18,
+      "end": 37.32,
+      "word": " need",
+      "probability": 0.99818
+    },
+    {
+      "start": 37.32,
+      "end": 37.48,
+      "word": " for",
+      "probability": 0.98558
+    },
+    {
+      "start": 37.48,
+      "end": 37.74,
+      "word": " specialized",
+      "probability": 0.99328
+    },
+    {
+      "start": 37.74,
+      "end": 38.22,
+      "word": " equipment.",
+      "probability": 0.99917
+    },
+    {
+      "start": 38.96,
+      "end": 39.14,
+      "word": " Although",
+      "probability": 0.99337
+    },
+    {
+      "start": 39.14,
+      "end": 39.34,
+      "word": " hands",
+      "probability": 0.96016
+    },
+    {
+      "start": 39.34,
+      "end": 39.48,
+      "word": "-on",
+      "probability": 0.87451
+    },
+    {
+      "start": 39.48,
+      "end": 39.72,
+      "word": " experience",
+      "probability": 0.97765
+    },
+    {
+      "start": 39.72,
+      "end": 40.08,
+      "word": " with",
+      "probability": 0.98984
+    },
+    {
+      "start": 40.08,
+      "end": 40.2,
+      "word": " live",
+      "probability": 0.995
+    },
+    {
+      "start": 40.2,
+      "end": 40.46,
+      "word": " animals",
+      "probability": 0.99584
+    },
+    {
+      "start": 40.46,
+      "end": 40.68,
+      "word": " will",
+      "probability": 0.99489
+    },
+    {
+      "start": 40.68,
+      "end": 40.9,
+      "word": " always",
+      "probability": 0.99805
+    },
+    {
+      "start": 40.9,
+      "end": 41.08,
+      "word": " be",
+      "probability": 0.99868
+    },
+    {
+      "start": 41.08,
+      "end": 41.36,
+      "word": " crucial,",
+      "probability": 0.99966
+    },
+    {
+      "start": 41.86,
+      "end": 41.96,
+      "word": " it",
+      "probability": 0.99488
+    },
+    {
+      "start": 41.96,
+      "end": 42.04,
+      "word": " is",
+      "probability": 0.99104
+    },
+    {
+      "start": 42.04,
+      "end": 42.3,
+      "word": " essential",
+      "probability": 0.99949
+    },
+    {
+      "start": 42.3,
+      "end": 42.56,
+      "word": " that",
+      "probability": 0.9972
+    },
+    {
+      "start": 42.56,
+      "end": 42.86,
+      "word": " students",
+      "probability": 0.99798
+    },
+    {
+      "start": 42.86,
+      "end": 43.06,
+      "word": " feel",
+      "probability": 0.84142
+    },
+    {
+      "start": 43.06,
+      "end": 43.28,
+      "word": " prepared",
+      "probability": 0.9936
+    },
+    {
+      "start": 43.28,
+      "end": 43.54,
+      "word": " to",
+      "probability": 0.99961
+    },
+    {
+      "start": 43.54,
+      "end": 43.74,
+      "word": " handle",
+      "probability": 0.99946
+    },
+    {
+      "start": 43.74,
+      "end": 43.92,
+      "word": " the",
+      "probability": 0.99532
+    },
+    {
+      "start": 43.92,
+      "end": 44.08,
+      "word": " most",
+      "probability": 0.99913
+    },
+    {
+      "start": 44.08,
+      "end": 44.28,
+      "word": " common",
+      "probability": 0.99965
+    },
+    {
+      "start": 44.28,
+      "end": 44.66,
+      "word": " situations",
+      "probability": 0.99755
+    },
+    {
+      "start": 44.66,
+      "end": 45.02,
+      "word": " that",
+      "probability": 0.99828
+    },
+    {
+      "start": 45.02,
+      "end": 45.16,
+      "word": " may",
+      "probability": 0.99863
+    },
+    {
+      "start": 45.16,
+      "end": 45.4,
+      "word": " arise",
+      "probability": 0.99968
+    },
+    {
+      "start": 45.4,
+      "end": 45.72,
+      "word": " during",
+      "probability": 0.99838
+    },
+    {
+      "start": 45.72,
+      "end": 45.92,
+      "word": " their",
+      "probability": 0.99332
+    },
+    {
+      "start": 45.92,
+      "end": 46.26,
+      "word": " procedures",
+      "probability": 0.99529
+    },
+    {
+      "start": 46.26,
+      "end": 46.88,
+      "word": " before",
+      "probability": 0.95744
+    },
+    {
+      "start": 46.88,
+      "end": 47.32,
+      "word": " working",
+      "probability": 0.9992
+    },
+    {
+      "start": 47.32,
+      "end": 47.5,
+      "word": " with",
+      "probability": 0.9985
+    },
+    {
+      "start": 47.5,
+      "end": 47.64,
+      "word": " live",
+      "probability": 0.99482
+    },
+    {
+      "start": 47.64,
+      "end": 47.96,
+      "word": " animals.",
+      "probability": 0.99891
+    },
+    {
+      "start": 48.76,
+      "end": 49.04,
+      "word": " Universities",
+      "probability": 0.83405
+    },
+    {
+      "start": 49.04,
+      "end": 49.44,
+      "word": " or",
+      "probability": 0.86401
+    },
+    {
+      "start": 49.44,
+      "end": 49.78,
+      "word": " practices",
+      "probability": 0.93537
+    },
+    {
+      "start": 49.78,
+      "end": 50.12,
+      "word": " who",
+      "probability": 0.95319
+    },
+    {
+      "start": 50.12,
+      "end": 50.3,
+      "word": " purchase",
+      "probability": 0.99695
+    },
+    {
+      "start": 50.3,
+      "end": 50.56,
+      "word": " a",
+      "probability": 0.98954
+    },
+    {
+      "start": 50.56,
+      "end": 50.92,
+      "word": " subscription",
+      "probability": 0.99811
+    },
+    {
+      "start": 50.92,
+      "end": 51.24,
+      "word": " to",
+      "probability": 0.99881
+    },
+    {
+      "start": 51.24,
+      "end": 51.38,
+      "word": " VET",
+      "probability": 0.35636
+    },
+    {
+      "start": 51.38,
+      "end": 51.58,
+      "word": " Science",
+      "probability": 0.08328
+    },
+    {
+      "start": 51.58,
+      "end": 51.84,
+      "word": " Show",
+      "probability": 0.44848
+    },
+    {
+      "start": 51.84,
+      "end": 52.3,
+      "word": " will",
+      "probability": 0.96189
+    },
+    {
+      "start": 52.3,
+      "end": 52.54,
+      "word": " provide",
+      "probability": 0.99765
+    },
+    {
+      "start": 52.54,
+      "end": 52.96,
+      "word": " access",
+      "probability": 0.99904
+    },
+    {
+      "start": 52.96,
+      "end": 56.7,
+      "word": " to",
+      "probability": 0.99778
+    },
+    {
+      "start": 56.7,
+      "end": 57.0,
+      "word": " cases",
+      "probability": 0.13513
+    },
+    {
+      "start": 57.0,
+      "end": 57.22,
+      "word": " to",
+      "probability": 0.72209
+    },
+    {
+      "start": 57.22,
+      "end": 57.3,
+      "word": " their",
+      "probability": 0.88036
+    },
+    {
+      "start": 57.3,
+      "end": 57.62,
+      "word": " students",
+      "probability": 0.98789
+    },
+    {
+      "start": 57.62,
+      "end": 57.8,
+      "word": " or",
+      "probability": 0.92933
+    },
+    {
+      "start": 57.8,
+      "end": 58.04,
+      "word": " staff.",
+      "probability": 0.99727
+    },
+    {
+      "start": 58.66,
+      "end": 58.92,
+      "word": " Teachers",
+      "probability": 0.98419
+    },
+    {
+      "start": 58.92,
+      "end": 59.16,
+      "word": " will",
+      "probability": 0.99703
+    },
+    {
+      "start": 59.16,
+      "end": 59.28,
+      "word": " be",
+      "probability": 0.99594
+    },
+    {
+      "start": 59.28,
+      "end": 59.44,
+      "word": " able",
+      "probability": 0.9991
+    },
+    {
+      "start": 59.44,
+      "end": 59.58,
+      "word": " to",
+      "probability": 0.99828
+    },
+    {
+      "start": 59.58,
+      "end": 59.76,
+      "word": " view",
+      "probability": 0.99659
+    },
+    {
+      "start": 59.76,
+      "end": 59.9,
+      "word": " a",
+      "probability": 0.98063
+    },
+    {
+      "start": 59.9,
+      "end": 60.22,
+      "word": " report",
+      "probability": 0.99825
+    },
+    {
+      "start": 60.22,
+      "end": 60.38,
+      "word": " of",
+      "probability": 0.98729
+    },
+    {
+      "start": 60.38,
+      "end": 60.46,
+      "word": " the",
+      "probability": 0.97547
+    },
+    {
+      "start": 60.46,
+      "end": 60.8,
+      "word": " student's",
+      "probability": 0.82412
+    },
+    {
+      "start": 60.8,
+      "end": 61.02,
+      "word": " performance",
+      "probability": 0.99603
+    },
+    {
+      "start": 61.02,
+      "end": 61.46,
+      "word": " in",
+      "probability": 0.97989
+    },
+    {
+      "start": 61.46,
+      "end": 61.56,
+      "word": " the",
+      "probability": 0.91353
+    },
+    {
+      "start": 61.56,
+      "end": 61.82,
+      "word": " recorded",
+      "probability": 0.99475
+    },
+    {
+      "start": 61.82,
+      "end": 62.12,
+      "word": " simulations.",
+      "probability": 0.99386
+    },
+    {
+      "start": 63.3,
+      "end": 63.68,
+      "word": " Within",
+      "probability": 0.98181
+    },
+    {
+      "start": 63.68,
+      "end": 63.88,
+      "word": " each",
+      "probability": 0.99857
+    },
+    {
+      "start": 63.88,
+      "end": 64.2,
+      "word": " class,",
+      "probability": 0.99909
+    },
+    {
+      "start": 64.42,
+      "end": 64.78,
+      "word": " students",
+      "probability": 0.99821
+    },
+    {
+      "start": 64.78,
+      "end": 65.04,
+      "word": " will",
+      "probability": 0.99745
+    },
+    {
+      "start": 65.04,
+      "end": 65.62,
+      "word": " see",
+      "probability": 0.97579
+    },
+    {
+      "start": 65.62,
+      "end": 65.98,
+      "word": " all",
+      "probability": 0.99734
+    },
+    {
+      "start": 65.98,
+      "end": 66.1,
+      "word": " of",
+      "probability": 0.78673
+    },
+    {
+      "start": 66.1,
+      "end": 66.16,
+      "word": " the",
+      "probability": 0.99957
+    },
+    {
+      "start": 66.16,
+      "end": 66.34,
+      "word": " cases",
+      "probability": 0.998
+    },
+    {
+      "start": 66.34,
+      "end": 66.56,
+      "word": " that",
+      "probability": 0.95029
+    },
+    {
+      "start": 66.56,
+      "end": 66.74,
+      "word": " I'm",
+      "probability": 0.79045
+    },
+    {
+      "start": 66.74,
+      "end": 66.92,
+      "word": " assigned",
+      "probability": 0.5605
+    },
+    {
+      "start": 66.92,
+      "end": 67.3,
+      "word": " by",
+      "probability": 0.99402
+    },
+    {
+      "start": 67.3,
+      "end": 67.44,
+      "word": " that",
+      "probability": 0.99178
+    },
+    {
+      "start": 67.44,
+      "end": 67.68,
+      "word": " specific",
+      "probability": 0.96252
+    },
+    {
+      "start": 67.68,
+      "end": 68.28,
+      "word": " professor.",
+      "probability": 0.98871
+    },
+    {
+      "start": 68.74,
+      "end": 68.96,
+      "word": " Demo",
+      "probability": 0.9224
+    },
+    {
+      "start": 68.96,
+      "end": 69.26,
+      "word": " cases",
+      "probability": 0.99604
+    },
+    {
+      "start": 69.26,
+      "end": 69.5,
+      "word": " will",
+      "probability": 0.99665
+    },
+    {
+      "start": 69.5,
+      "end": 69.64,
+      "word": " be",
+      "probability": 0.99936
+    },
+    {
+      "start": 69.64,
+      "end": 69.9,
+      "word": " available",
+      "probability": 0.99848
+    },
+    {
+      "start": 69.9,
+      "end": 70.18,
+      "word": " to",
+      "probability": 0.99942
+    },
+    {
+      "start": 70.18,
+      "end": 70.3,
+      "word": " help",
+      "probability": 0.99788
+    },
+    {
+      "start": 70.3,
+      "end": 70.54,
+      "word": " orient",
+      "probability": 0.99379
+    },
+    {
+      "start": 70.54,
+      "end": 70.98,
+      "word": " students",
+      "probability": 0.99699
+    },
+    {
+      "start": 70.98,
+      "end": 71.22,
+      "word": " to",
+      "probability": 0.98468
+    },
+    {
+      "start": 71.22,
+      "end": 71.3,
+      "word": " the",
+      "probability": 0.99782
+    },
+    {
+      "start": 71.3,
+      "end": 71.58,
+      "word": " program",
+      "probability": 0.99358
+    },
+    {
+      "start": 71.58,
+      "end": 72.1,
+      "word": " and",
+      "probability": 0.92286
+    },
+    {
+      "start": 72.1,
+      "end": 72.22,
+      "word": " to",
+      "probability": 0.97904
+    },
+    {
+      "start": 72.22,
+      "end": 72.38,
+      "word": " provide",
+      "probability": 0.99957
+    },
+    {
+      "start": 72.38,
+      "end": 72.56,
+      "word": " an",
+      "probability": 0.99715
+    },
+    {
+      "start": 72.56,
+      "end": 72.74,
+      "word": " open",
+      "probability": 0.99939
+    },
+    {
+      "start": 72.74,
+      "end": 73.14,
+      "word": " environment",
+      "probability": 0.99901
+    },
+    {
+      "start": 73.14,
+      "end": 73.46,
+      "word": " for",
+      "probability": 0.99898
+    },
+    {
+      "start": 73.46,
+      "end": 73.8,
+      "word": " practice",
+      "probability": 0.99843
+    },
+    {
+      "start": 73.8,
+      "end": 74.18,
+      "word": " prior",
+      "probability": 0.98158
+    },
+    {
+      "start": 74.18,
+      "end": 74.42,
+      "word": " to",
+      "probability": 0.99403
+    },
+    {
+      "start": 74.42,
+      "end": 74.74,
+      "word": " completing",
+      "probability": 0.99976
+    },
+    {
+      "start": 74.74,
+      "end": 74.92,
+      "word": " the",
+      "probability": 0.9714
+    },
+    {
+      "start": 74.92,
+      "end": 75.16,
+      "word": " recorded",
+      "probability": 0.9974
+    },
+    {
+      "start": 75.16,
+      "end": 75.52,
+      "word": " cases.",
+      "probability": 0.99682
+    },
+    {
+      "start": 76.6,
+      "end": 77.12,
+      "word": " Upon",
+      "probability": 0.99286
+    },
+    {
+      "start": 77.12,
+      "end": 77.52,
+      "word": " opening",
+      "probability": 0.99875
+    },
+    {
+      "start": 77.52,
+      "end": 77.68,
+      "word": " the",
+      "probability": 0.99073
+    },
+    {
+      "start": 77.68,
+      "end": 78.1,
+      "word": " simulation,",
+      "probability": 0.99858
+    },
+    {
+      "start": 78.68,
+      "end": 78.78,
+      "word": " the",
+      "probability": 0.99752
+    },
+    {
+      "start": 78.78,
+      "end": 78.96,
+      "word": " user",
+      "probability": 0.99857
+    },
+    {
+      "start": 78.96,
+      "end": 79.38,
+      "word": " enters",
+      "probability": 0.99905
+    },
+    {
+      "start": 79.38,
+      "end": 79.68,
+      "word": " into",
+      "probability": 0.99121
+    },
+    {
+      "start": 79.68,
+      "end": 79.84,
+      "word": " the",
+      "probability": 0.99897
+    },
+    {
+      "start": 79.84,
+      "end": 80.0,
+      "word": " operating",
+      "probability": 0.99801
+    },
+    {
+      "start": 80.0,
+      "end": 80.52,
+      "word": " room",
+      "probability": 0.99968
+    },
+    {
+      "start": 80.52,
+      "end": 80.9,
+      "word": " where",
+      "probability": 0.90459
+    },
+    {
+      "start": 80.9,
+      "end": 81.02,
+      "word": " they",
+      "probability": 0.9991
+    },
+    {
+      "start": 81.02,
+      "end": 81.14,
+      "word": " can",
+      "probability": 0.99908
+    },
+    {
+      "start": 81.14,
+      "end": 81.4,
+      "word": " visualize",
+      "probability": 0.98435
+    },
+    {
+      "start": 81.4,
+      "end": 81.78,
+      "word": " their",
+      "probability": 0.98724
+    },
+    {
+      "start": 81.78,
+      "end": 82.06,
+      "word": " patient",
+      "probability": 0.99183
+    },
+    {
+      "start": 82.06,
+      "end": 82.38,
+      "word": " and",
+      "probability": 0.94943
+    },
+    {
+      "start": 82.38,
+      "end": 82.76,
+      "word": " anesthetic",
+      "probability": 0.8852
+    },
+    {
+      "start": 82.76,
+      "end": 83.2,
+      "word": " machine",
+      "probability": 0.98863
+    },
+    {
+      "start": 83.2,
+      "end": 83.74,
+      "word": " in",
+      "probability": 0.27609
+    },
+    {
+      "start": 83.74,
+      "end": 83.84,
+      "word": " a",
+      "probability": 0.98779
+    },
+    {
+      "start": 83.84,
+      "end": 83.96,
+      "word": " drug",
+      "probability": 0.99023
+    },
+    {
+      "start": 83.96,
+      "end": 84.3,
+      "word": " cabinet.",
+      "probability": 0.99806
+    },
+    {
+      "start": 84.88,
+      "end": 85.1,
+      "word": " When",
+      "probability": 0.99595
+    },
+    {
+      "start": 85.1,
+      "end": 85.2,
+      "word": " the",
+      "probability": 0.76432
+    },
+    {
+      "start": 85.2,
+      "end": 85.46,
+      "word": " student",
+      "probability": 0.99834
+    },
+    {
+      "start": 85.46,
+      "end": 85.54,
+      "word": " it",
+      "probability": 0.99225
+    },
+    {
+      "start": 85.54,
+      "end": 85.66,
+      "word": " clicks",
+      "probability": 0.95727
+    },
+    {
+      "start": 85.66,
+      "end": 85.86,
+      "word": " on",
+      "probability": 0.98239
+    },
+    {
+      "start": 85.86,
+      "end": 85.96,
+      "word": " the",
+      "probability": 0.98592
+    },
+    {
+      "start": 85.96,
+      "end": 86.18,
+      "word": " patient,",
+      "probability": 0.99552
+    },
+    {
+      "start": 86.5,
+      "end": 86.62,
+      "word": " they",
+      "probability": 0.99407
+    },
+    {
+      "start": 86.62,
+      "end": 86.68,
+      "word": " are",
+      "probability": 0.87107
+    },
+    {
+      "start": 86.68,
+      "end": 86.92,
+      "word": " able",
+      "probability": 0.99659
+    },
+    {
+      "start": 86.92,
+      "end": 87.04,
+      "word": " to",
+      "probability": 0.99677
+    },
+    {
+      "start": 87.04,
+      "end": 87.2,
+      "word": " see",
+      "probability": 0.99304
+    },
+    {
+      "start": 87.2,
+      "end": 87.32,
+      "word": " the",
+      "probability": 0.94886
+    },
+    {
+      "start": 87.32,
+      "end": 87.7,
+      "word": " patient's",
+      "probability": 0.97558
+    },
+    {
+      "start": 87.7,
+      "end": 87.84,
+      "word": " vital",
+      "probability": 0.98922
+    },
+    {
+      "start": 87.84,
+      "end": 88.24,
+      "word": " signs",
+      "probability": 0.99874
+    },
+    {
+      "start": 88.24,
+      "end": 88.48,
+      "word": " and",
+      "probability": 0.91195
+    },
+    {
+      "start": 88.48,
+      "end": 88.58,
+      "word": " will",
+      "probability": 0.95779
+    },
+    {
+      "start": 88.58,
+      "end": 88.68,
+      "word": " be",
+      "probability": 0.98906
+    },
+    {
+      "start": 88.68,
+      "end": 88.84,
+      "word": " able",
+      "probability": 0.9964
+    },
+    {
+      "start": 88.84,
+      "end": 89.0,
+      "word": " to",
+      "probability": 0.99612
+    },
+    {
+      "start": 89.0,
+      "end": 89.26,
+      "word": " assess",
+      "probability": 0.9426
+    },
+    {
+      "start": 89.26,
+      "end": 89.4,
+      "word": " the",
+      "probability": 0.90171
+    },
+    {
+      "start": 89.4,
+      "end": 89.84,
+      "word": " patient's",
+      "probability": 0.98171
+    },
+    {
+      "start": 89.84,
+      "end": 89.96,
+      "word": " eye",
+      "probability": 0.92432
+    },
+    {
+      "start": 89.96,
+      "end": 90.2,
+      "word": " position",
+      "probability": 0.87818
+    },
+    {
+      "start": 90.2,
+      "end": 90.62,
+      "word": " and",
+      "probability": 0.90847
+    },
+    {
+      "start": 90.62,
+      "end": 90.9,
+      "word": " mucous",
+      "probability": 0.87052
+    },
+    {
+      "start": 90.9,
+      "end": 91.16,
+      "word": " membranes",
+      "probability": 0.99335
+    },
+    {
+      "start": 91.16,
+      "end": 91.82,
+      "word": " to",
+      "probability": 0.92605
+    },
+    {
+      "start": 91.82,
+      "end": 92.04,
+      "word": " assess",
+      "probability": 0.98601
+    },
+    {
+      "start": 92.04,
+      "end": 92.26,
+      "word": " the",
+      "probability": 0.99114
+    },
+    {
+      "start": 92.26,
+      "end": 92.82,
+      "word": " adequacy",
+      "probability": 0.96372
+    },
+    {
+      "start": 92.82,
+      "end": 93.0,
+      "word": " of",
+      "probability": 0.99098
+    },
+    {
+      "start": 93.0,
+      "end": 93.1,
+      "word": " the",
+      "probability": 0.97598
+    },
+    {
+      "start": 93.1,
+      "end": 93.38,
+      "word": " anesthetic",
+      "probability": 0.94637
+    },
+    {
+      "start": 93.38,
+      "end": 93.72,
+      "word": " plane.",
+      "probability": 0.94574
+    },
+    {
+      "start": 94.36,
+      "end": 94.66,
+      "word": " As",
+      "probability": 0.98533
+    },
+    {
+      "start": 94.66,
+      "end": 94.8,
+      "word": " in",
+      "probability": 0.99591
+    },
+    {
+      "start": 94.8,
+      "end": 94.94,
+      "word": " real",
+      "probability": 0.99197
+    },
+    {
+      "start": 94.94,
+      "end": 95.2,
+      "word": " life,",
+      "probability": 0.95281
+    },
+    {
+      "start": 95.38,
+      "end": 95.5,
+      "word": " the",
+      "probability": 0.99424
+    },
+    {
+      "start": 95.5,
+      "end": 95.84,
+      "word": " patient's",
+      "probability": 0.98542
+    },
+    {
+      "start": 95.84,
+      "end": 96.02,
+      "word": " parameters",
+      "probability": 0.99788
+    },
+    {
+      "start": 96.02,
+      "end": 96.34,
+      "word": " will",
+      "probability": 0.9964
+    },
+    {
+      "start": 96.34,
+      "end": 96.44,
+      "word": " be",
+      "probability": 0.99771
+    },
+    {
+      "start": 96.44,
+      "end": 96.7,
+      "word": " visible",
+      "probability": 0.99934
+    },
+    {
+      "start": 96.7,
+      "end": 97.0,
+      "word": " on",
+      "probability": 0.99429
+    },
+    {
+      "start": 97.0,
+      "end": 97.1,
+      "word": " the",
+      "probability": 0.99329
+    },
+    {
+      "start": 97.1,
+      "end": 97.38,
+      "word": " anesthetic",
+      "probability": 0.9867
+    },
+    {
+      "start": 97.38,
+      "end": 97.76,
+      "word": " monitor",
+      "probability": 0.99468
+    },
+    {
+      "start": 97.76,
+      "end": 98.38,
+      "word": " and",
+      "probability": 0.88819
+    },
+    {
+      "start": 98.38,
+      "end": 98.46,
+      "word": " will",
+      "probability": 0.99278
+    },
+    {
+      "start": 98.46,
+      "end": 98.58,
+      "word": " be",
+      "probability": 0.99576
+    },
+    {
+      "start": 98.58,
+      "end": 98.8,
+      "word": " changing",
+      "probability": 0.98978
+    },
+    {
+      "start": 98.8,
+      "end": 99.28,
+      "word": " constantly",
+      "probability": 0.99739
+    },
+    {
+      "start": 99.28,
+      "end": 99.64,
+      "word": " based",
+      "probability": 0.95959
+    },
+    {
+      "start": 99.64,
+      "end": 99.84,
+      "word": " on",
+      "probability": 0.99815
+    },
+    {
+      "start": 99.84,
+      "end": 99.9,
+      "word": " the",
+      "probability": 0.97011
+    },
+    {
+      "start": 99.9,
+      "end": 100.14,
+      "word": " choices",
+      "probability": 0.99044
+    },
+    {
+      "start": 100.14,
+      "end": 100.46,
+      "word": " made",
+      "probability": 0.99635
+    },
+    {
+      "start": 100.46,
+      "end": 100.66,
+      "word": " by",
+      "probability": 0.99608
+    },
+    {
+      "start": 100.66,
+      "end": 100.76,
+      "word": " the",
+      "probability": 0.99698
+    },
+    {
+      "start": 100.76,
+      "end": 100.96,
+      "word": " user.",
+      "probability": 0.9985
+    },
+    {
+      "start": 101.56,
+      "end": 101.96,
+      "word": " Dialysis",
+      "probability": 0.5304
+    },
+    {
+      "start": 101.96,
+      "end": 102.08,
+      "word": " can",
+      "probability": 0.99466
+    },
+    {
+      "start": 102.08,
+      "end": 102.16,
+      "word": " be",
+      "probability": 0.99551
+    },
+    {
+      "start": 102.16,
+      "end": 102.32,
+      "word": " turned",
+      "probability": 0.99029
+    },
+    {
+      "start": 102.32,
+      "end": 102.48,
+      "word": " on",
+      "probability": 0.99658
+    },
+    {
+      "start": 102.48,
+      "end": 102.6,
+      "word": " the",
+      "probability": 0.98691
+    },
+    {
+      "start": 102.6,
+      "end": 102.94,
+      "word": " anesthetic",
+      "probability": 0.98829
+    },
+    {
+      "start": 102.94,
+      "end": 103.28,
+      "word": " machine",
+      "probability": 0.98539
+    },
+    {
+      "start": 103.28,
+      "end": 103.56,
+      "word": " to",
+      "probability": 0.99695
+    },
+    {
+      "start": 103.56,
+      "end": 103.74,
+      "word": " adjust",
+      "probability": 0.98702
+    },
+    {
+      "start": 103.74,
+      "end": 103.98,
+      "word": " the",
+      "probability": 0.98221
+    },
+    {
+      "start": 103.98,
+      "end": 104.36,
+      "word": " oxygen",
+      "probability": 0.99802
+    },
+    {
+      "start": 104.36,
+      "end": 104.62,
+      "word": " and",
+      "probability": 0.96652
+    },
+    {
+      "start": 104.62,
+      "end": 104.8,
+      "word": " gas",
+      "probability": 0.9314
+    },
+    {
+      "start": 104.8,
+      "end": 105.2,
+      "word": " anesthetic",
+      "probability": 0.75957
+    },
+    {
+      "start": 105.2,
+      "end": 105.62,
+      "word": " levels.",
+      "probability": 0.98723
+    },
+    {
+      "start": 106.18,
+      "end": 106.56,
+      "word": " Clicking",
+      "probability": 0.98569
+    },
+    {
+      "start": 106.56,
+      "end": 106.68,
+      "word": " on",
+      "probability": 0.9926
+    },
+    {
+      "start": 106.68,
+      "end": 106.76,
+      "word": " a",
+      "probability": 0.96366
+    },
+    {
+      "start": 106.76,
+      "end": 107.04,
+      "word": " specific",
+      "probability": 0.99808
+    },
+    {
+      "start": 107.04,
+      "end": 107.34,
+      "word": " drug",
+      "probability": 0.99729
+    },
+    {
+      "start": 107.34,
+      "end": 107.58,
+      "word": " in",
+      "probability": 0.98552
+    },
+    {
+      "start": 107.58,
+      "end": 107.68,
+      "word": " the",
+      "probability": 0.98878
+    },
+    {
+      "start": 107.68,
+      "end": 107.82,
+      "word": " drug",
+      "probability": 0.9749
+    },
+    {
+      "start": 107.82,
+      "end": 108.18,
+      "word": " cabinet",
+      "probability": 0.9881
+    },
+    {
+      "start": 108.18,
+      "end": 108.52,
+      "word": " allows",
+      "probability": 0.98824
+    },
+    {
+      "start": 108.52,
+      "end": 108.78,
+      "word": " the",
+      "probability": 0.98282
+    },
+    {
+      "start": 108.78,
+      "end": 108.92,
+      "word": " user",
+      "probability": 0.99787
+    },
+    {
+      "start": 108.92,
+      "end": 109.16,
+      "word": " to",
+      "probability": 0.99818
+    },
+    {
+      "start": 109.16,
+      "end": 109.32,
+      "word": " see",
+      "probability": 0.99696
+    },
+    {
+      "start": 109.32,
+      "end": 109.4,
+      "word": " a",
+      "probability": 0.91566
+    },
+    {
+      "start": 109.4,
+      "end": 109.66,
+      "word": " description",
+      "probability": 0.99885
+    },
+    {
+      "start": 109.66,
+      "end": 110.08,
+      "word": " and",
+      "probability": 0.99278
+    },
+    {
+      "start": 110.08,
+      "end": 110.18,
+      "word": " to",
+      "probability": 0.98267
+    },
+    {
+      "start": 110.18,
+      "end": 110.58,
+      "word": " administer",
+      "probability": 0.98527
+    },
+    {
+      "start": 110.58,
+      "end": 110.72,
+      "word": " it",
+      "probability": 0.9586
+    },
+    {
+      "start": 110.72,
+      "end": 110.8,
+      "word": " to",
+      "probability": 0.99634
+    },
+    {
+      "start": 110.8,
+      "end": 110.92,
+      "word": " the",
+      "probability": 0.99146
+    },
+    {
+      "start": 110.92,
+      "end": 111.2,
+      "word": " patient.",
+      "probability": 0.99815
+    },
+    {
+      "start": 111.2,
+      "end": 112.06,
+      "word": " Upon",
+      "probability": 0.93065
+    },
+    {
+      "start": 112.06,
+      "end": 112.4,
+      "word": " completion",
+      "probability": 0.99409
+    },
+    {
+      "start": 112.4,
+      "end": 113.22,
+      "word": " simulation,",
+      "probability": 0.99473
+    },
+    {
+      "start": 113.42,
+      "end": 113.46,
+      "word": " the",
+      "probability": 0.99167
+    },
+    {
+      "start": 113.46,
+      "end": 113.6,
+      "word": " user",
+      "probability": 0.99173
+    },
+    {
+      "start": 113.6,
+      "end": 113.8,
+      "word": " will",
+      "probability": 0.99772
+    },
+    {
+      "start": 113.8,
+      "end": 114.08,
+      "word": " receive",
+      "probability": 0.99796
+    },
+    {
+      "start": 114.08,
+      "end": 114.26,
+      "word": " a",
+      "probability": 0.99578
+    },
+    {
+      "start": 114.26,
+      "end": 114.48,
+      "word": " report",
+      "probability": 0.99932
+    },
+    {
+      "start": 114.48,
+      "end": 114.82,
+      "word": " that",
+      "probability": 0.9914
+    },
+    {
+      "start": 114.82,
+      "end": 115.02,
+      "word": " shows",
+      "probability": 0.99701
+    },
+    {
+      "start": 115.02,
+      "end": 115.26,
+      "word": " each",
+      "probability": 0.99805
+    },
+    {
+      "start": 115.26,
+      "end": 115.8,
+      "word": " parameter's",
+      "probability": 0.77766
+    },
+    {
+      "start": 115.8,
+      "end": 116.0,
+      "word": " trends",
+      "probability": 0.9855
+    },
+    {
+      "start": 116.0,
+      "end": 116.32,
+      "word": " over",
+      "probability": 0.99542
+    },
+    {
+      "start": 116.32,
+      "end": 116.5,
+      "word": " the",
+      "probability": 0.99842
+    },
+    {
+      "start": 116.5,
+      "end": 116.7,
+      "word": " course",
+      "probability": 0.99871
+    },
+    {
+      "start": 116.7,
+      "end": 116.92,
+      "word": " of",
+      "probability": 0.99731
+    },
+    {
+      "start": 116.92,
+      "end": 116.98,
+      "word": " the",
+      "probability": 0.94711
+    },
+    {
+      "start": 116.98,
+      "end": 117.38,
+      "word": " procedure.",
+      "probability": 0.99882
+    },
+    {
+      "start": 117.94,
+      "end": 118.1,
+      "word": " By",
+      "probability": 0.99564
+    },
+    {
+      "start": 118.1,
+      "end": 118.44,
+      "word": " providing",
+      "probability": 0.99804
+    },
+    {
+      "start": 118.44,
+      "end": 118.6,
+      "word": " a",
+      "probability": 0.97853
+    },
+    {
+      "start": 118.6,
+      "end": 118.84,
+      "word": " safe,",
+      "probability": 0.99703
+    },
+    {
+      "start": 118.84,
+      "end": 119.12,
+      "word": " realistic",
+      "probability": 0.99822
+    },
+    {
+      "start": 119.12,
+      "end": 119.62,
+      "word": " environment,",
+      "probability": 0.99842
+    },
+    {
+      "start": 120.18,
+      "end": 120.3,
+      "word": " we",
+      "probability": 0.99714
+    },
+    {
+      "start": 120.3,
+      "end": 120.42,
+      "word": " empower",
+      "probability": 0.98931
+    },
+    {
+      "start": 120.42,
+      "end": 120.98,
+      "word": " students",
+      "probability": 0.99271
+    },
+    {
+      "start": 120.98,
+      "end": 121.42,
+      "word": " to",
+      "probability": 0.99816
+    },
+    {
+      "start": 121.42,
+      "end": 121.66,
+      "word": " excel",
+      "probability": 0.9969
+    },
+    {
+      "start": 121.66,
+      "end": 122.0,
+      "word": " and",
+      "probability": 0.97921
+    },
+    {
+      "start": 122.0,
+      "end": 122.3,
+      "word": " elevate",
+      "probability": 0.99869
+    },
+    {
+      "start": 122.3,
+      "end": 122.5,
+      "word": " the",
+      "probability": 0.99701
+    },
+    {
+      "start": 122.5,
+      "end": 122.8,
+      "word": " standard",
+      "probability": 0.99444
+    },
+    {
+      "start": 122.8,
+      "end": 123.04,
+      "word": " of",
+      "probability": 0.98513
+    },
+    {
+      "start": 123.04,
+      "end": 123.2,
+      "word": " veterinary",
+      "probability": 0.96364
+    },
+    {
+      "start": 123.2,
+      "end": 123.62,
+      "word": " care.",
+      "probability": 0.99932
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.82,
+      "end": 5.02,
+      "text": " Welcome to bedside show where the future of veterinary education begins. Our mission is to"
+    },
+    {
+      "start": 5.02,
+      "end": 8.46,
+      "text": " revolutionize the way veterinary students learn, practice, and excel in their field."
+    },
+    {
+      "start": 9.08,
+      "end": 13.28,
+      "text": " We're developing a realistic virtual simulation platform for anesthesia management training in"
+    },
+    {
+      "start": 13.28,
+      "end": 17.5,
+      "text": " which students can put their skills to the test in a wide range of scenarios. Traditionally,"
+    },
+    {
+      "start": 17.5,
+      "end": 22.66,
+      "text": " students rely on lectures and limited hands-on experience to develop their anesthesia skills"
+    },
+    {
+      "start": 22.66,
+      "end": 26.72,
+      "text": " set prior to going into their first surgeries, which results in them developing the majority of"
+    },
+    {
+      "start": 26.72,
+      "end": 30.86,
+      "text": " basic skills on the job during live surgeries with the guidance of the faculty members."
+    },
+    {
+      "start": 31.68,
+      "end": 35.26,
+      "text": " Our virtual simulations allow students to gain invaluable practice and reassurance"
+    },
+    {
+      "start": 35.26,
+      "end": 40.2,
+      "text": " anytime, anywhere without the need for specialized equipment. Although hands-on experience with live"
+    },
+    {
+      "start": 40.2,
+      "end": 44.08,
+      "text": " animals will always be crucial, it is essential that students feel prepared to handle the most"
+    },
+    {
+      "start": 44.08,
+      "end": 47.96,
+      "text": " common situations that may arise during their procedures before working with live animals."
+    },
+    {
+      "start": 48.76,
+      "end": 56.7,
+      "text": " Universities or practices who purchase a subscription to VET Science Show will provide access to their"
+    },
+    {
+      "start": 56.7,
+      "end": 60.8,
+      "text": " cases to their students or staff. Teachers will be able to view a report of the student's"
+    },
+    {
+      "start": 60.8,
+      "end": 66.1,
+      "text": " performance in the recorded simulations. Within each class, students will see all of"
+    },
+    {
+      "start": 66.1,
+      "end": 70.3,
+      "text": " the cases that I'm assigned by that specific professor. Demo cases will be available to help"
+    },
+    {
+      "start": 70.3,
+      "end": 74.74,
+      "text": " orient students to the program and to provide an open environment for practice prior to completing"
+    },
+    {
+      "start": 74.74,
+      "end": 80.9,
+      "text": " the recorded cases. Upon opening the simulation, the user enters into the operating room where"
+    },
+    {
+      "start": 80.9,
+      "end": 85.46,
+      "text": " they can visualize their patient and anesthetic machine in a drug cabinet. When the student"
+    },
+    {
+      "start": 85.46,
+      "end": 88.68,
+      "text": " When it clicks on the patient, they are able to see the patient's vital signs and will be"
+    },
+    {
+      "start": 88.68,
+      "end": 92.82,
+      "text": " able to assess the patient's eye position and mucous membranes to assess the adequacy"
+    },
+    {
+      "start": 92.82,
+      "end": 93.72,
+      "text": " of the anesthetic plane."
+    },
+    {
+      "start": 94.36,
+      "end": 98.46,
+      "text": " As in real life, the patient's parameters will be visible on the anesthetic monitor and will"
+    },
+    {
+      "start": 98.46,
+      "end": 100.96,
+      "text": " be changing constantly based on the choices made by the user."
+    },
+    {
+      "start": 101.56,
+      "end": 105.62,
+      "text": " Dialysis can be turned on the anesthetic machine to adjust the oxygen and gas anesthetic levels."
+    },
+    {
+      "start": 106.18,
+      "end": 110.08,
+      "text": " Clicking on a specific drug in the drug cabinet allows the user to see a description and"
+    },
+    {
+      "start": 110.08,
+      "end": 111.2,
+      "text": " to administer it to the patient."
+    },
+    {
+      "start": 111.2,
+      "end": 117.38,
+      "text": " Upon completion of the simulation, the user will receive a report that shows each parameter's trends over the course of the procedure."
+    },
+    {
+      "start": 117.94,
+      "end": 123.62,
+      "text": " By providing a safe, realistic environment, we empower students to excel and elevate the standard of veterinary care."
+    }
+  ],
+  "created_at": "2026-12-07T13:28:32.487450+08:00"
+}

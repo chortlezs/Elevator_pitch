@@ -1,0 +1,219 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 人工字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=cpSJ9EYK0SY",
+  "language": "en",
+  "segments": [
+    {
+      "start": 0.001,
+      "end": 4.214,
+      "text": "[ MUSIC ]"
+    },
+    {
+      "start": 4.32,
+      "end": 7.691,
+      "text": "Iron and steel are the backbone of our modern life"
+    },
+    {
+      "start": 8.241,
+      "end": 11.628,
+      "text": "The first still mills opened"
+    },
+    {
+      "start": 11.628,
+      "end": 14.531,
+      "text": "during the Industrial Revolution."
+    },
+    {
+      "start": 14.814,
+      "end": 19.586,
+      "text": "Flash forward two centuries\nin the world of AI and space travel."
+    },
+    {
+      "start": 19.602,
+      "end": 24.19,
+      "text": "This critical metal is still being made\nby the same traditional way."
+    },
+    {
+      "start": 24.207,
+      "end": 29.562,
+      "text": "But did you know the environmental\nand economic costs of this process?"
+    },
+    {
+      "start": 30.363,
+      "end": 33.883,
+      "text": "Blast furnace is the core of the challenge\nhere."
+    },
+    {
+      "start": 34.017,
+      "end": 38.855,
+      "text": "Iron ore is backed with carbon in coal,\nwhere carbon grabs oxygen"
+    },
+    {
+      "start": 38.855,
+      "end": 42.726,
+      "text": "away from the Ore like a thief\nand leaves behind pure iron."
+    },
+    {
+      "start": 43.093,
+      "end": 47.514,
+      "text": "But it takes enormous temperatures and"
+    },
+    {
+      "start": 49.015,
+      "end": 53.853,
+      "text": "Very extreme energy,\nso it inflates manufacturing costs,"
+    },
+    {
+      "start": 53.937,
+      "end": 58.124,
+      "text": "blocks our planet into fossil\nfuels, and causes air pollution."
+    },
+    {
+      "start": 58.241,
+      "end": 60.693,
+      "text": "Now, my research."
+    },
+    {
+      "start": 60.693,
+      "end": 63.213,
+      "text": "Replace coal with electricity."
+    },
+    {
+      "start": 63.213,
+      "end": 65.765,
+      "text": "We call it electrolytic ironmaking"
+    },
+    {
+      "start": 65.765,
+      "end": 67.217,
+      "text": "To put it simple,"
+    },
+    {
+      "start": 68.535,
+      "end": 70.286,
+      "text": "imagine we have a tank of"
+    },
+    {
+      "start": 70.286,
+      "end": 74.207,
+      "text": "molten salt\nwith two rod connected to a power source."
+    },
+    {
+      "start": 74.24,
+      "end": 77.243,
+      "text": "It works a bit\nlike jumpstarting your car battery."
+    },
+    {
+      "start": 77.527,
+      "end": 80.213,
+      "text": "On one side we have iron ore."
+    },
+    {
+      "start": 80.213,
+      "end": 85.935,
+      "text": "Electricity pulls oxygen right out of the\nore and leaves behind pure iron."
+    },
+    {
+      "start": 85.969,
+      "end": 88.171,
+      "text": "But oxygen doesn't vanish here."
+    },
+    {
+      "start": 88.171,
+      "end": 92.609,
+      "text": "It simply travels to the other side\nand escape as oxygen gas."
+    },
+    {
+      "start": 92.892,
+      "end": 95.445,
+      "text": "The result is"
+    },
+    {
+      "start": 95.445,
+      "end": 100.049,
+      "text": "and 96% of production yield\nwith no carbon emissions."
+    },
+    {
+      "start": 100.083,
+      "end": 105.321,
+      "text": "And the process is commercially profitable\nagainst the old way."
+    },
+    {
+      "start": 105.605,
+      "end": 108.608,
+      "text": "Now looking forward to future."
+    },
+    {
+      "start": 108.725,
+      "end": 112.962,
+      "text": "Our unique process can work in places\nthat coal has never existed."
+    },
+    {
+      "start": 112.962,
+      "end": 115.682,
+      "text": "But electricity does. Like Mars."
+    },
+    {
+      "start": 115.682,
+      "end": 119.736,
+      "text": "The Martian surface is 20%\niron rust by weight."
+    },
+    {
+      "start": 119.853,
+      "end": 122.505,
+      "text": "Electricity comes from solar panels."
+    },
+    {
+      "start": 122.505,
+      "end": 125.575,
+      "text": "Our process produce\niron to build habitats"
+    },
+    {
+      "start": 125.608,
+      "end": 127.894,
+      "text": "while generating the exact oxygen gas"
+    },
+    {
+      "start": 127.894,
+      "end": 129.846,
+      "text": "humans need to breathe."
+    },
+    {
+      "start": 129.846,
+      "end": 131.131,
+      "text": "The iron is the same."
+    },
+    {
+      "start": 131.131,
+      "end": 133.533,
+      "text": "But our century demands something more."
+    },
+    {
+      "start": 133.533,
+      "end": 134.501,
+      "text": "Thank you."
+    },
+    {
+      "start": 134.659,
+      "end": 136.4,
+      "text": "[ CLAPPING ]"
+    },
+    {
+      "start": 136.59,
+      "end": 141.541,
+      "text": "[ MUSIC ]"
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=cpSJ9EYK0SY",
+  "caption_type": "人工字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:23.502397+08:00",
+  "source_page": "https://www.mri.psu.edu/news/videos/series/2026-ppg-millennium-cafe-elevator-pitch-winners-playlist/consolation-prize-winner-arezo-mahdavi",
+  "video_metadata": {
+    "title": "Consolation Prize Winner / Arezo Mahdavi / 2026 PPG Pitch Competition",
+    "author": "Penn State MRI",
+    "lengthSeconds": "142",
+    "videoId": "cpSJ9EYK0SY"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "V50",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "small older farmers such as myself",
+      "occurrence": 0,
+      "reason": "以自身说明小农群体。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "support us.",
+      "occurrence": 0,
+      "reason": "直接请求支持。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "致谢听众。",
+      "uncertain": false
+    }
+  ],
+  "notes": "API to peer monthly等技术词错识，不补写真正架构。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "删除重述：偏远导致网络不足是新的因果内容，非对既有信息的等义或直观重述。"
+    ],
+    "review_note": "重读全文；隔离导致无网为问题的新因果说明，不足以当意义重述，删除；自身小农例证与请求保留。"
+  },
+  "cross_review": {
+    "note": "重读全文；隔离导致无网为问题的新因果说明，不足以当意义重述，删除；自身小农例证与请求保留。 交叉查看A本稿全部意见后，本稿未发现需要采纳的额外标签或范围修改。 当前保留举例、指令、观众指称；0处仍待确认。",
+    "changes": []
+  }
+}

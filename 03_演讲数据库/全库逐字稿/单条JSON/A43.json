@@ -1,0 +1,274 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=UM1MRJrBjXA",
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.52,
+      "end": 7.48,
+      "text": "hello my name is rahu rajad Morgan and"
+    },
+    {
+      "start": 5.879,
+      "end": 8.84,
+      "text": "I'm a third-year biomedical engineering"
+    },
+    {
+      "start": 7.48,
+      "end": 10.519,
+      "text": "student at the cauo School of"
+    },
+    {
+      "start": 8.84,
+      "end": 13.0,
+      "text": "Engineering at the University of Texas"
+    },
+    {
+      "start": 10.519,
+      "end": 15.2,
+      "text": "at Austin my research focuses on"
+    },
+    {
+      "start": 13.0,
+      "end": 17.64,
+      "text": "modeling how cancerous tumors which are"
+    },
+    {
+      "start": 15.2,
+      "end": 20.4,
+      "text": "put into live mice respond to a certain"
+    },
+    {
+      "start": 17.64,
+      "end": 22.68,
+      "text": "medication combination pexel and carop"
+    },
+    {
+      "start": 20.4,
+      "end": 24.279,
+      "text": "plating I chose to get involved in this"
+    },
+    {
+      "start": 22.68,
+      "end": 26.439,
+      "text": "because of my skills in computational"
+    },
+    {
+      "start": 24.279,
+      "end": 28.84,
+      "text": "engineering and my passion for"
+    },
+    {
+      "start": 26.439,
+      "end": 30.599,
+      "text": "oncology cancer research is an ongoing"
+    },
+    {
+      "start": 28.84,
+      "end": 32.8,
+      "text": "Mission and I want to be a part of that"
+    },
+    {
+      "start": 30.599,
+      "end": 34.239,
+      "text": "by making groundbreaking progress in"
+    },
+    {
+      "start": 32.8,
+      "end": 36.44,
+      "text": "this vast field of the"
+    },
+    {
+      "start": 34.239,
+      "end": 38.2,
+      "text": "unknown Baylor College of Medicine"
+    },
+    {
+      "start": 36.44,
+      "end": 40.92,
+      "text": "scientists injected breast cancer"
+    },
+    {
+      "start": 38.2,
+      "end": 42.76,
+      "text": "patient cells into live mice they sent"
+    },
+    {
+      "start": 40.92,
+      "end": 44.64,
+      "text": "my principal investigator and I the raw"
+    },
+    {
+      "start": 42.76,
+      "end": 47.32,
+      "text": "data which contained the tumor volume"
+    },
+    {
+      "start": 44.64,
+      "end": 49.28,
+      "text": "measurements of these mice first we had"
+    },
+    {
+      "start": 47.32,
+      "end": 51.199,
+      "text": "to run a bunch of mathematical models to"
+    },
+    {
+      "start": 49.28,
+      "end": 52.68,
+      "text": "figure out which one actually applies to"
+    },
+    {
+      "start": 51.199,
+      "end": 55.039,
+      "text": "the trend of the tumor"
+    },
+    {
+      "start": 52.68,
+      "end": 56.359,
+      "text": "growth it turned out to be the logistic"
+    },
+    {
+      "start": 55.039,
+      "end": 57.84,
+      "text": "model which had a pretty strong"
+    },
+    {
+      "start": 56.359,
+      "end": 60.6,
+      "text": "correlation of"
+    },
+    {
+      "start": 57.84,
+      "end": 62.64,
+      "text": "0.78 then we added a treat term to the"
+    },
+    {
+      "start": 60.6,
+      "end": 64.479,
+      "text": "logistic equation since the mice were"
+    },
+    {
+      "start": 62.64,
+      "end": 66.92,
+      "text": "given medicine to control the tumor and"
+    },
+    {
+      "start": 64.479,
+      "end": 69.08,
+      "text": "not just left to die at this point we"
+    },
+    {
+      "start": 66.92,
+      "end": 71.24,
+      "text": "evaluated how well the logistic plus"
+    },
+    {
+      "start": 69.08,
+      "end": 73.52,
+      "text": "treatment equation performed and it was"
+    },
+    {
+      "start": 71.24,
+      "end": 76.439,
+      "text": "still a pretty solid"
+    },
+    {
+      "start": 73.52,
+      "end": 77.96,
+      "text": "0.73 now we started pondering that maybe"
+    },
+    {
+      "start": 76.439,
+      "end": 79.72,
+      "text": "we can actually predict whether the"
+    },
+    {
+      "start": 77.96,
+      "end": 81.799,
+      "text": "medication would actually work or not"
+    },
+    {
+      "start": 79.72,
+      "end": 83.64,
+      "text": "for any given patient which would really"
+    },
+    {
+      "start": 81.799,
+      "end": 86.439,
+      "text": "help scientists and doctors treat cancer"
+    },
+    {
+      "start": 83.64,
+      "end": 88.04,
+      "text": "patients as best as possible so using"
+    },
+    {
+      "start": 86.439,
+      "end": 89.96,
+      "text": "about four weeks of data to create a"
+    },
+    {
+      "start": 88.04,
+      "end": 91.52,
+      "text": "predictive model we were actually able"
+    },
+    {
+      "start": 89.96,
+      "end": 93.399,
+      "text": "able to predict whether this drug"
+    },
+    {
+      "start": 91.52,
+      "end": 96.24,
+      "text": "combination would cure the patient or"
+    },
+    {
+      "start": 93.399,
+      "end": 97.96,
+      "text": "not within 18 days this allows changes"
+    },
+    {
+      "start": 96.24,
+      "end": 100.36,
+      "text": "to be made in the treatment plan as soon"
+    },
+    {
+      "start": 97.96,
+      "end": 102.159,
+      "text": "as possible can you imagine a world"
+    },
+    {
+      "start": 100.36,
+      "end": 103.84,
+      "text": "where doctors could identify if a"
+    },
+    {
+      "start": 102.159,
+      "end": 105.399,
+      "text": "patient can be cured or not in just"
+    },
+    {
+      "start": 103.84,
+      "end": 110.0,
+      "text": "about two"
+    },
+    {
+      "start": 105.399,
+      "end": 110.0,
+      "text": "weeks thank you for your time"
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=UM1MRJrBjXA",
+  "caption_type": "自动字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:22.356236+08:00",
+  "source_page": "https://www.youtube.com/watch?v=UM1MRJrBjXA",
+  "video_metadata": {
+    "title": "Predicting Tumor Response to  Paclitaxel + Carboplatin",
+    "author": "Rahul Raja D M",
+    "lengthSeconds": "111",
+    "videoId": "UM1MRJrBjXA"
+  }
+}

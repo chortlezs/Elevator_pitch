@@ -1,0 +1,1751 @@
+{
+  "video_id": "V07",
+  "audio_sha256": "faedc4d3d1f87ff4b144bf0fe801f53951866781c7bf62d2e1970f819408e020",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 3.54,
+      "end": 4.02,
+      "word": " Hi,",
+      "probability": 0.4868
+    },
+    {
+      "start": 4.24,
+      "end": 4.58,
+      "word": " my",
+      "probability": 0.96749
+    },
+    {
+      "start": 4.58,
+      "end": 4.72,
+      "word": " name",
+      "probability": 0.99829
+    },
+    {
+      "start": 4.72,
+      "end": 4.92,
+      "word": " is",
+      "probability": 0.99755
+    },
+    {
+      "start": 4.92,
+      "end": 5.14,
+      "word": " Justin",
+      "probability": 0.98004
+    },
+    {
+      "start": 5.14,
+      "end": 5.88,
+      "word": " and",
+      "probability": 0.46724
+    },
+    {
+      "start": 5.88,
+      "end": 6.08,
+      "word": " I'm",
+      "probability": 0.9189
+    },
+    {
+      "start": 6.08,
+      "end": 6.24,
+      "word": " Jesse",
+      "probability": 0.79323
+    },
+    {
+      "start": 6.24,
+      "end": 6.58,
+      "word": " and",
+      "probability": 0.86143
+    },
+    {
+      "start": 6.58,
+      "end": 6.72,
+      "word": " this",
+      "probability": 0.98762
+    },
+    {
+      "start": 6.72,
+      "end": 6.86,
+      "word": " is",
+      "probability": 0.98969
+    },
+    {
+      "start": 6.86,
+      "end": 7.14,
+      "word": " Oscar",
+      "probability": 0.99159
+    },
+    {
+      "start": 7.14,
+      "end": 7.86,
+      "word": " and",
+      "probability": 0.68432
+    },
+    {
+      "start": 7.86,
+      "end": 8.18,
+      "word": " this",
+      "probability": 0.98087
+    },
+    {
+      "start": 8.18,
+      "end": 8.34,
+      "word": " is",
+      "probability": 0.99705
+    },
+    {
+      "start": 8.34,
+      "end": 8.5,
+      "word": " the",
+      "probability": 0.82584
+    },
+    {
+      "start": 8.5,
+      "end": 8.64,
+      "word": " Rev",
+      "probability": 0.85707
+    },
+    {
+      "start": 8.64,
+      "end": 8.98,
+      "word": " Academy.",
+      "probability": 0.94811
+    },
+    {
+      "start": 10.68,
+      "end": 11.14,
+      "word": " We're",
+      "probability": 0.96541
+    },
+    {
+      "start": 11.14,
+      "end": 11.5,
+      "word": " addressing",
+      "probability": 0.99436
+    },
+    {
+      "start": 11.5,
+      "end": 11.74,
+      "word": " a",
+      "probability": 0.99177
+    },
+    {
+      "start": 11.74,
+      "end": 11.92,
+      "word": " real",
+      "probability": 0.99815
+    },
+    {
+      "start": 11.92,
+      "end": 12.4,
+      "word": " problem.",
+      "probability": 0.99909
+    },
+    {
+      "start": 13.08,
+      "end": 13.16,
+      "word": " How",
+      "probability": 0.98893
+    },
+    {
+      "start": 13.16,
+      "end": 13.24,
+      "word": " do",
+      "probability": 0.99503
+    },
+    {
+      "start": 13.24,
+      "end": 13.28,
+      "word": " you",
+      "probability": 0.99748
+    },
+    {
+      "start": 13.28,
+      "end": 13.4,
+      "word": " get",
+      "probability": 0.99929
+    },
+    {
+      "start": 13.4,
+      "end": 13.48,
+      "word": " a",
+      "probability": 0.99877
+    },
+    {
+      "start": 13.48,
+      "end": 13.78,
+      "word": " job",
+      "probability": 0.99965
+    },
+    {
+      "start": 13.78,
+      "end": 14.04,
+      "word": " in",
+      "probability": 0.98852
+    },
+    {
+      "start": 14.04,
+      "end": 14.12,
+      "word": " a",
+      "probability": 0.99562
+    },
+    {
+      "start": 14.12,
+      "end": 14.32,
+      "word": " skilled",
+      "probability": 0.96284
+    },
+    {
+      "start": 14.32,
+      "end": 14.76,
+      "word": " trade",
+      "probability": 0.99541
+    },
+    {
+      "start": 14.76,
+      "end": 15.18,
+      "word": " if",
+      "probability": 0.802
+    },
+    {
+      "start": 15.18,
+      "end": 15.26,
+      "word": " you",
+      "probability": 0.99838
+    },
+    {
+      "start": 15.26,
+      "end": 15.34,
+      "word": " have",
+      "probability": 0.99633
+    },
+    {
+      "start": 15.34,
+      "end": 15.52,
+      "word": " no",
+      "probability": 0.99658
+    },
+    {
+      "start": 15.52,
+      "end": 15.88,
+      "word": " experience,",
+      "probability": 0.99592
+    },
+    {
+      "start": 15.88,
+      "end": 16.52,
+      "word": " no",
+      "probability": 0.99151
+    },
+    {
+      "start": 16.52,
+      "end": 16.72,
+      "word": " money",
+      "probability": 0.99793
+    },
+    {
+      "start": 16.72,
+      "end": 16.9,
+      "word": " for",
+      "probability": 0.99279
+    },
+    {
+      "start": 16.9,
+      "end": 17.14,
+      "word": " training",
+      "probability": 0.99817
+    },
+    {
+      "start": 17.6,
+      "end": 17.84,
+      "word": " and",
+      "probability": 0.69024
+    },
+    {
+      "start": 17.84,
+      "end": 18.06,
+      "word": " no",
+      "probability": 0.97349
+    },
+    {
+      "start": 18.06,
+      "end": 18.18,
+      "word": " one",
+      "probability": 0.99765
+    },
+    {
+      "start": 18.18,
+      "end": 18.28,
+      "word": " to",
+      "probability": 0.99813
+    },
+    {
+      "start": 18.28,
+      "end": 18.46,
+      "word": " guide",
+      "probability": 0.99854
+    },
+    {
+      "start": 18.46,
+      "end": 18.74,
+      "word": " you?",
+      "probability": 0.99091
+    },
+    {
+      "start": 19.38,
+      "end": 19.68,
+      "word": " Traditional",
+      "probability": 0.9554
+    },
+    {
+      "start": 19.68,
+      "end": 20.2,
+      "word": " education",
+      "probability": 0.93737
+    },
+    {
+      "start": 20.2,
+      "end": 20.62,
+      "word": " pathways",
+      "probability": 0.99702
+    },
+    {
+      "start": 20.62,
+      "end": 21.02,
+      "word": " are",
+      "probability": 0.99537
+    },
+    {
+      "start": 21.02,
+      "end": 21.24,
+      "word": " long,",
+      "probability": 0.99695
+    },
+    {
+      "start": 21.52,
+      "end": 21.86,
+      "word": " expensive,",
+      "probability": 0.99654
+    },
+    {
+      "start": 22.48,
+      "end": 22.5,
+      "word": " and",
+      "probability": 0.99731
+    },
+    {
+      "start": 22.5,
+      "end": 22.7,
+      "word": " not",
+      "probability": 0.99682
+    },
+    {
+      "start": 22.7,
+      "end": 22.98,
+      "word": " designed",
+      "probability": 0.99583
+    },
+    {
+      "start": 22.98,
+      "end": 23.22,
+      "word": " for",
+      "probability": 0.99709
+    },
+    {
+      "start": 23.22,
+      "end": 23.3,
+      "word": " the",
+      "probability": 0.89328
+    },
+    {
+      "start": 23.3,
+      "end": 23.56,
+      "word": " people",
+      "probability": 0.99885
+    },
+    {
+      "start": 23.56,
+      "end": 23.7,
+      "word": " who",
+      "probability": 0.99165
+    },
+    {
+      "start": 23.7,
+      "end": 23.86,
+      "word": " need",
+      "probability": 0.99929
+    },
+    {
+      "start": 23.86,
+      "end": 24.0,
+      "word": " them",
+      "probability": 0.995
+    },
+    {
+      "start": 24.0,
+      "end": 29.18,
+      "word": " the",
+      "probability": 0.98965
+    },
+    {
+      "start": 29.18,
+      "end": 29.74,
+      "word": " most.",
+      "probability": 0.99969
+    },
+    {
+      "start": 29.74,
+      "end": 30.28,
+      "word": " soft",
+      "probability": 0.19662
+    },
+    {
+      "start": 30.28,
+      "end": 30.64,
+      "word": " skills",
+      "probability": 0.98441
+    },
+    {
+      "start": 30.64,
+      "end": 31.34,
+      "word": " and",
+      "probability": 0.63612
+    },
+    {
+      "start": 31.34,
+      "end": 31.62,
+      "word": " career",
+      "probability": 0.98271
+    },
+    {
+      "start": 31.62,
+      "end": 32.02,
+      "word": " development.",
+      "probability": 0.99558
+    },
+    {
+      "start": 32.78,
+      "end": 33.24,
+      "word": " Students",
+      "probability": 0.98029
+    },
+    {
+      "start": 33.24,
+      "end": 33.42,
+      "word": " give",
+      "probability": 0.37236
+    },
+    {
+      "start": 33.42,
+      "end": 33.74,
+      "word": " four",
+      "probability": 0.90649
+    },
+    {
+      "start": 33.74,
+      "end": 34.14,
+      "word": " levels",
+      "probability": 0.99115
+    },
+    {
+      "start": 34.14,
+      "end": 34.38,
+      "word": " of",
+      "probability": 0.9927
+    },
+    {
+      "start": 34.38,
+      "end": 34.54,
+      "word": " hands",
+      "probability": 0.97782
+    },
+    {
+      "start": 34.54,
+      "end": 34.78,
+      "word": "-on",
+      "probability": 0.91345
+    },
+    {
+      "start": 34.78,
+      "end": 35.02,
+      "word": " training",
+      "probability": 0.99606
+    },
+    {
+      "start": 35.02,
+      "end": 35.52,
+      "word": " plus",
+      "probability": 0.57016
+    },
+    {
+      "start": 35.52,
+      "end": 36.14,
+      "word": " real",
+      "probability": 0.9606
+    },
+    {
+      "start": 36.14,
+      "end": 36.5,
+      "word": "-world",
+      "probability": 0.88135
+    },
+    {
+      "start": 36.5,
+      "end": 36.96,
+      "word": " experience",
+      "probability": 0.97462
+    },
+    {
+      "start": 36.96,
+      "end": 37.28,
+      "word": " through",
+      "probability": 0.84128
+    },
+    {
+      "start": 37.28,
+      "end": 37.36,
+      "word": " our",
+      "probability": 0.67098
+    },
+    {
+      "start": 37.36,
+      "end": 37.64,
+      "word": " in",
+      "probability": 0.97366
+    },
+    {
+      "start": 37.64,
+      "end": 37.9,
+      "word": "-house",
+      "probability": 0.99107
+    },
+    {
+      "start": 37.9,
+      "end": 38.58,
+      "word": " consignment",
+      "probability": 0.91235
+    },
+    {
+      "start": 38.58,
+      "end": 38.88,
+      "word": " motorcycle",
+      "probability": 0.87516
+    },
+    {
+      "start": 38.88,
+      "end": 39.52,
+      "word": " sales",
+      "probability": 0.9968
+    },
+    {
+      "start": 39.52,
+      "end": 40.08,
+      "word": " model.",
+      "probability": 0.99599
+    },
+    {
+      "start": 41.04,
+      "end": 41.42,
+      "word": " We're",
+      "probability": 0.95794
+    },
+    {
+      "start": 41.42,
+      "end": 41.56,
+      "word": " given",
+      "probability": 0.92398
+    },
+    {
+      "start": 41.56,
+      "end": 41.84,
+      "word": " people",
+      "probability": 0.99694
+    },
+    {
+      "start": 41.84,
+      "end": 42.24,
+      "word": " skills,",
+      "probability": 0.98953
+    },
+    {
+      "start": 42.42,
+      "end": 43.16,
+      "word": " confidence,",
+      "probability": 0.99819
+    },
+    {
+      "start": 43.68,
+      "end": 43.74,
+      "word": " and",
+      "probability": 0.99853
+    },
+    {
+      "start": 43.74,
+      "end": 43.8,
+      "word": " a",
+      "probability": 0.97863
+    },
+    {
+      "start": 43.8,
+      "end": 44.02,
+      "word": " path",
+      "probability": 0.99867
+    },
+    {
+      "start": 44.02,
+      "end": 44.3,
+      "word": " to",
+      "probability": 0.97887
+    },
+    {
+      "start": 44.3,
+      "end": 44.62,
+      "word": " financial",
+      "probability": 0.99616
+    },
+    {
+      "start": 44.62,
+      "end": 45.04,
+      "word": " independence.",
+      "probability": 0.99939
+    },
+    {
+      "start": 46.12,
+      "end": 46.48,
+      "word": " After",
+      "probability": 0.99519
+    },
+    {
+      "start": 46.48,
+      "end": 46.92,
+      "word": " graduating",
+      "probability": 0.87326
+    },
+    {
+      "start": 46.92,
+      "end": 47.46,
+      "word": " high",
+      "probability": 0.98675
+    },
+    {
+      "start": 47.46,
+      "end": 47.74,
+      "word": " school,",
+      "probability": 0.99059
+    },
+    {
+      "start": 48.02,
+      "end": 48.08,
+      "word": " I",
+      "probability": 0.99889
+    },
+    {
+      "start": 48.08,
+      "end": 48.3,
+      "word": " didn't",
+      "probability": 0.99736
+    },
+    {
+      "start": 48.3,
+      "end": 48.54,
+      "word": " attend",
+      "probability": 0.9998
+    },
+    {
+      "start": 48.54,
+      "end": 48.94,
+      "word": " college.",
+      "probability": 0.99456
+    },
+    {
+      "start": 49.32,
+      "end": 49.36,
+      "word": " I",
+      "probability": 0.99913
+    },
+    {
+      "start": 49.36,
+      "end": 49.48,
+      "word": " went",
+      "probability": 0.9992
+    },
+    {
+      "start": 49.48,
+      "end": 49.7,
+      "word": " straight",
+      "probability": 0.99786
+    },
+    {
+      "start": 49.7,
+      "end": 49.9,
+      "word": " into",
+      "probability": 0.97576
+    },
+    {
+      "start": 49.9,
+      "end": 50.04,
+      "word": " the",
+      "probability": 0.99755
+    },
+    {
+      "start": 50.04,
+      "end": 50.32,
+      "word": " workforce",
+      "probability": 0.95368
+    },
+    {
+      "start": 50.32,
+      "end": 50.94,
+      "word": " working",
+      "probability": 0.51415
+    },
+    {
+      "start": 50.94,
+      "end": 51.2,
+      "word": " toward",
+      "probability": 0.92827
+    },
+    {
+      "start": 51.2,
+      "end": 51.6,
+      "word": " becoming",
+      "probability": 0.99739
+    },
+    {
+      "start": 51.6,
+      "end": 51.74,
+      "word": " a",
+      "probability": 0.99902
+    },
+    {
+      "start": 51.74,
+      "end": 51.98,
+      "word": " mechanic.",
+      "probability": 0.9987
+    },
+    {
+      "start": 52.78,
+      "end": 52.96,
+      "word": " If",
+      "probability": 0.99639
+    },
+    {
+      "start": 52.96,
+      "end": 53.12,
+      "word": " I",
+      "probability": 0.99874
+    },
+    {
+      "start": 53.12,
+      "end": 53.24,
+      "word": " had",
+      "probability": 0.99872
+    },
+    {
+      "start": 53.24,
+      "end": 53.3,
+      "word": " a",
+      "probability": 0.99837
+    },
+    {
+      "start": 53.3,
+      "end": 53.54,
+      "word": " program",
+      "probability": 0.99761
+    },
+    {
+      "start": 53.54,
+      "end": 53.82,
+      "word": " like",
+      "probability": 0.99937
+    },
+    {
+      "start": 53.82,
+      "end": 54.04,
+      "word": " this,",
+      "probability": 0.99893
+    },
+    {
+      "start": 54.04,
+      "end": 54.46,
+      "word": " it",
+      "probability": 0.99499
+    },
+    {
+      "start": 54.46,
+      "end": 54.7,
+      "word": " could",
+      "probability": 0.99749
+    },
+    {
+      "start": 54.7,
+      "end": 54.82,
+      "word": " have",
+      "probability": 0.96244
+    },
+    {
+      "start": 54.82,
+      "end": 55.16,
+      "word": " accelerated",
+      "probability": 0.9986
+    },
+    {
+      "start": 55.16,
+      "end": 55.58,
+      "word": " my",
+      "probability": 0.98719
+    },
+    {
+      "start": 55.58,
+      "end": 55.8,
+      "word": " career",
+      "probability": 0.99972
+    },
+    {
+      "start": 55.8,
+      "end": 56.02,
+      "word": " by",
+      "probability": 0.99465
+    },
+    {
+      "start": 56.02,
+      "end": 56.28,
+      "word": " years.",
+      "probability": 0.98559
+    },
+    {
+      "start": 57.6,
+      "end": 58.24,
+      "word": " Graduates",
+      "probability": 0.65563
+    },
+    {
+      "start": 58.24,
+      "end": 58.5,
+      "word": " leave",
+      "probability": 0.78359
+    },
+    {
+      "start": 58.5,
+      "end": 58.72,
+      "word": " with",
+      "probability": 0.98771
+    },
+    {
+      "start": 58.72,
+      "end": 58.94,
+      "word": " job",
+      "probability": 0.86396
+    },
+    {
+      "start": 58.94,
+      "end": 59.22,
+      "word": " ready",
+      "probability": 0.63087
+    },
+    {
+      "start": 59.22,
+      "end": 59.94,
+      "word": " certifications,",
+      "probability": 0.96322
+    },
+    {
+      "start": 60.32,
+      "end": 60.58,
+      "word": " professional",
+      "probability": 0.98884
+    },
+    {
+      "start": 60.58,
+      "end": 61.08,
+      "word": " coaching,",
+      "probability": 0.99086
+    },
+    {
+      "start": 61.66,
+      "end": 61.7,
+      "word": " and",
+      "probability": 0.99399
+    },
+    {
+      "start": 61.7,
+      "end": 61.8,
+      "word": " a",
+      "probability": 0.98713
+    },
+    {
+      "start": 61.8,
+      "end": 62.06,
+      "word": " direct",
+      "probability": 0.99717
+    },
+    {
+      "start": 62.06,
+      "end": 62.4,
+      "word": " hiring",
+      "probability": 0.99048
+    },
+    {
+      "start": 62.4,
+      "end": 62.88,
+      "word": " pipeline",
+      "probability": 0.99578
+    },
+    {
+      "start": 62.88,
+      "end": 63.34,
+      "word": " within",
+      "probability": 0.97441
+    },
+    {
+      "start": 63.34,
+      "end": 63.64,
+      "word": " the",
+      "probability": 0.99571
+    },
+    {
+      "start": 63.64,
+      "end": 63.8,
+      "word": " power",
+      "probability": 0.68629
+    },
+    {
+      "start": 63.8,
+      "end": 64.12,
+      "word": " storage",
+      "probability": 0.22876
+    },
+    {
+      "start": 64.12,
+      "end": 65.02,
+      "word": " industry.",
+      "probability": 0.9882
+    },
+    {
+      "start": 65.52,
+      "end": 66.0,
+      "word": " Our",
+      "probability": 0.98272
+    },
+    {
+      "start": 66.0,
+      "end": 66.36,
+      "word": " program",
+      "probability": 0.98638
+    },
+    {
+      "start": 66.36,
+      "end": 66.62,
+      "word": " is",
+      "probability": 0.99735
+    },
+    {
+      "start": 66.62,
+      "end": 67.02,
+      "word": " designed",
+      "probability": 0.98894
+    },
+    {
+      "start": 67.02,
+      "end": 67.3,
+      "word": " for",
+      "probability": 0.99427
+    },
+    {
+      "start": 67.3,
+      "end": 68.0,
+      "word": " underserved",
+      "probability": 0.94868
+    },
+    {
+      "start": 68.0,
+      "end": 68.76,
+      "word": " individuals,",
+      "probability": 0.99131
+    },
+    {
+      "start": 69.1,
+      "end": 69.4,
+      "word": " people",
+      "probability": 0.97027
+    },
+    {
+      "start": 69.4,
+      "end": 69.56,
+      "word": " who",
+      "probability": 0.89286
+    },
+    {
+      "start": 69.56,
+      "end": 69.64,
+      "word": " have",
+      "probability": 0.89358
+    },
+    {
+      "start": 69.64,
+      "end": 69.76,
+      "word": " been",
+      "probability": 0.99218
+    },
+    {
+      "start": 69.76,
+      "end": 70.22,
+      "word": " overlooked",
+      "probability": 0.97551
+    },
+    {
+      "start": 70.22,
+      "end": 70.74,
+      "word": " by",
+      "probability": 0.9763
+    },
+    {
+      "start": 70.74,
+      "end": 70.84,
+      "word": " the",
+      "probability": 0.97947
+    },
+    {
+      "start": 70.84,
+      "end": 71.22,
+      "word": " traditional",
+      "probability": 0.9823
+    },
+    {
+      "start": 71.22,
+      "end": 71.6,
+      "word": " education",
+      "probability": 0.96368
+    },
+    {
+      "start": 71.6,
+      "end": 72.34,
+      "word": " systems,",
+      "probability": 0.94254
+    },
+    {
+      "start": 73.04,
+      "end": 73.48,
+      "word": " veterans,",
+      "probability": 0.85012
+    },
+    {
+      "start": 74.06,
+      "end": 74.08,
+      "word": " young",
+      "probability": 0.98737
+    },
+    {
+      "start": 74.08,
+      "end": 74.52,
+      "word": " adults,",
+      "probability": 0.99537
+    },
+    {
+      "start": 74.94,
+      "end": 75.22,
+      "word": " justice",
+      "probability": 0.79847
+    },
+    {
+      "start": 75.22,
+      "end": 75.48,
+      "word": " involved",
+      "probability": 0.8513
+    },
+    {
+      "start": 75.48,
+      "end": 75.86,
+      "word": " folks.",
+      "probability": 0.97088
+    },
+    {
+      "start": 76.64,
+      "end": 76.94,
+      "word": " We're",
+      "probability": 0.92162
+    },
+    {
+      "start": 76.94,
+      "end": 77.2,
+      "word": " creating",
+      "probability": 0.99599
+    },
+    {
+      "start": 77.2,
+      "end": 77.6,
+      "word": " opportunities",
+      "probability": 0.98807
+    },
+    {
+      "start": 77.6,
+      "end": 78.52,
+      "word": " one",
+      "probability": 0.59235
+    },
+    {
+      "start": 78.52,
+      "end": 78.86,
+      "word": " student",
+      "probability": 0.99724
+    },
+    {
+      "start": 78.86,
+      "end": 79.02,
+      "word": " at",
+      "probability": 0.94671
+    },
+    {
+      "start": 79.02,
+      "end": 79.12,
+      "word": " a",
+      "probability": 0.99033
+    },
+    {
+      "start": 79.12,
+      "end": 79.36,
+      "word": " time.",
+      "probability": 0.99945
+    },
+    {
+      "start": 80.34,
+      "end": 80.66,
+      "word": " We're",
+      "probability": 0.98659
+    },
+    {
+      "start": 80.66,
+      "end": 80.88,
+      "word": " starting",
+      "probability": 0.99811
+    },
+    {
+      "start": 80.88,
+      "end": 81.22,
+      "word": " with",
+      "probability": 0.99333
+    },
+    {
+      "start": 81.22,
+      "end": 81.36,
+      "word": " the",
+      "probability": 0.96766
+    },
+    {
+      "start": 81.36,
+      "end": 81.54,
+      "word": " goal",
+      "probability": 0.99735
+    },
+    {
+      "start": 81.54,
+      "end": 81.78,
+      "word": " of",
+      "probability": 0.99019
+    },
+    {
+      "start": 81.78,
+      "end": 82.06,
+      "word": " 100",
+      "probability": 0.54607
+    },
+    {
+      "start": 82.06,
+      "end": 82.56,
+      "word": " students",
+      "probability": 0.99302
+    },
+    {
+      "start": 82.56,
+      "end": 82.82,
+      "word": " per",
+      "probability": 0.9907
+    },
+    {
+      "start": 82.82,
+      "end": 83.1,
+      "word": " year",
+      "probability": 0.99759
+    },
+    {
+      "start": 83.1,
+      "end": 83.44,
+      "word": " and",
+      "probability": 0.82011
+    },
+    {
+      "start": 83.44,
+      "end": 83.66,
+      "word": " building",
+      "probability": 0.99705
+    },
+    {
+      "start": 83.66,
+      "end": 83.82,
+      "word": " a",
+      "probability": 0.99426
+    },
+    {
+      "start": 83.82,
+      "end": 84.12,
+      "word": " model",
+      "probability": 0.99779
+    },
+    {
+      "start": 84.12,
+      "end": 84.32,
+      "word": " that",
+      "probability": 0.99514
+    },
+    {
+      "start": 84.32,
+      "end": 84.48,
+      "word": " can",
+      "probability": 0.99415
+    },
+    {
+      "start": 84.48,
+      "end": 84.66,
+      "word": " grow",
+      "probability": 0.9946
+    },
+    {
+      "start": 84.66,
+      "end": 85.0,
+      "word": " city",
+      "probability": 0.95847
+    },
+    {
+      "start": 85.0,
+      "end": 85.22,
+      "word": " by",
+      "probability": 0.93979
+    },
+    {
+      "start": 85.22,
+      "end": 85.54,
+      "word": " city.",
+      "probability": 0.9987
+    },
+    {
+      "start": 85.54,
+      "end": 86.1,
+      "word": " The",
+      "probability": 0.67193
+    },
+    {
+      "start": 86.1,
+      "end": 86.32,
+      "word": " REV",
+      "probability": 0.59855
+    },
+    {
+      "start": 86.32,
+      "end": 86.52,
+      "word": " Academy",
+      "probability": 0.95695
+    },
+    {
+      "start": 86.52,
+      "end": 86.96,
+      "word": " is",
+      "probability": 0.98942
+    },
+    {
+      "start": 86.96,
+      "end": 87.12,
+      "word": " more",
+      "probability": 0.99697
+    },
+    {
+      "start": 87.12,
+      "end": 87.32,
+      "word": " than",
+      "probability": 0.99656
+    },
+    {
+      "start": 87.32,
+      "end": 87.42,
+      "word": " a",
+      "probability": 0.98617
+    },
+    {
+      "start": 87.42,
+      "end": 87.6,
+      "word": " training",
+      "probability": 0.98278
+    },
+    {
+      "start": 87.6,
+      "end": 88.04,
+      "word": " program,",
+      "probability": 0.98426
+    },
+    {
+      "start": 88.32,
+      "end": 88.56,
+      "word": " it's",
+      "probability": 0.95636
+    },
+    {
+      "start": 88.56,
+      "end": 88.6,
+      "word": " a",
+      "probability": 0.99671
+    },
+    {
+      "start": 88.6,
+      "end": 88.76,
+      "word": " movement.",
+      "probability": 0.99145
+    },
+    {
+      "start": 89.46,
+      "end": 89.72,
+      "word": " Let's",
+      "probability": 0.96823
+    },
+    {
+      "start": 89.72,
+      "end": 90.06,
+      "word": " unlock",
+      "probability": 0.98985
+    },
+    {
+      "start": 90.06,
+      "end": 90.44,
+      "word": " potential",
+      "probability": 0.9774
+    },
+    {
+      "start": 90.44,
+      "end": 91.02,
+      "word": " together.",
+      "probability": 0.96919
+    },
+    {
+      "start": 92.04,
+      "end": 92.2,
+      "word": " We're",
+      "probability": 0.96751
+    },
+    {
+      "start": 92.2,
+      "end": 92.46,
+      "word": " currently",
+      "probability": 0.99794
+    },
+    {
+      "start": 92.46,
+      "end": 92.86,
+      "word": " looking",
+      "probability": 0.9976
+    },
+    {
+      "start": 92.86,
+      "end": 93.18,
+      "word": " for",
+      "probability": 0.99902
+    },
+    {
+      "start": 93.18,
+      "end": 93.98,
+      "word": " passionate",
+      "probability": 0.98748
+    },
+    {
+      "start": 93.98,
+      "end": 94.24,
+      "word": " board",
+      "probability": 0.99425
+    },
+    {
+      "start": 94.24,
+      "end": 94.54,
+      "word": " members",
+      "probability": 0.99645
+    },
+    {
+      "start": 94.54,
+      "end": 94.86,
+      "word": " who",
+      "probability": 0.9619
+    },
+    {
+      "start": 94.86,
+      "end": 95.12,
+      "word": " believe",
+      "probability": 0.99796
+    },
+    {
+      "start": 95.12,
+      "end": 95.28,
+      "word": " in",
+      "probability": 0.99825
+    },
+    {
+      "start": 95.28,
+      "end": 95.46,
+      "word": " second",
+      "probability": 0.72005
+    },
+    {
+      "start": 95.46,
+      "end": 96.02,
+      "word": " chances,",
+      "probability": 0.96829
+    },
+    {
+      "start": 96.62,
+      "end": 96.7,
+      "word": " a",
+      "probability": 0.9894
+    },
+    {
+      "start": 96.7,
+      "end": 97.04,
+      "word": " donated",
+      "probability": 0.98263
+    },
+    {
+      "start": 97.04,
+      "end": 97.54,
+      "word": " building",
+      "probability": 0.99495
+    },
+    {
+      "start": 97.54,
+      "end": 97.72,
+      "word": " or",
+      "probability": 0.83771
+    },
+    {
+      "start": 97.72,
+      "end": 98.04,
+      "word": " location",
+      "probability": 0.9609
+    },
+    {
+      "start": 98.04,
+      "end": 98.32,
+      "word": " to",
+      "probability": 0.96852
+    },
+    {
+      "start": 98.32,
+      "end": 98.5,
+      "word": " launch",
+      "probability": 0.9977
+    },
+    {
+      "start": 98.5,
+      "end": 98.68,
+      "word": " our",
+      "probability": 0.9895
+    },
+    {
+      "start": 98.68,
+      "end": 98.9,
+      "word": " first",
+      "probability": 0.95875
+    },
+    {
+      "start": 98.9,
+      "end": 99.16,
+      "word": " training",
+      "probability": 0.97885
+    },
+    {
+      "start": 99.16,
+      "end": 99.56,
+      "word": " center,",
+      "probability": 0.97337
+    },
+    {
+      "start": 100.4,
+      "end": 100.54,
+      "word": " community",
+      "probability": 0.9753
+    },
+    {
+      "start": 100.54,
+      "end": 100.96,
+      "word": " partners",
+      "probability": 0.9984
+    },
+    {
+      "start": 100.96,
+      "end": 101.34,
+      "word": " who",
+      "probability": 0.9873
+    },
+    {
+      "start": 101.34,
+      "end": 101.48,
+      "word": " want",
+      "probability": 0.96781
+    },
+    {
+      "start": 101.48,
+      "end": 101.58,
+      "word": " to",
+      "probability": 0.9956
+    },
+    {
+      "start": 101.58,
+      "end": 101.72,
+      "word": " help",
+      "probability": 0.99949
+    },
+    {
+      "start": 101.72,
+      "end": 101.98,
+      "word": " people",
+      "probability": 0.99836
+    },
+    {
+      "start": 101.98,
+      "end": 102.34,
+      "word": " succeed",
+      "probability": 0.99744
+    },
+    {
+      "start": 102.34,
+      "end": 102.74,
+      "word": " through",
+      "probability": 0.99338
+    },
+    {
+      "start": 102.74,
+      "end": 102.96,
+      "word": " hands",
+      "probability": 0.99269
+    },
+    {
+      "start": 102.96,
+      "end": 103.14,
+      "word": "-on",
+      "probability": 0.86682
+    },
+    {
+      "start": 103.14,
+      "end": 103.44,
+      "word": " learning",
+      "probability": 0.99772
+    },
+    {
+      "start": 103.44,
+      "end": 104.1,
+      "word": " and",
+      "probability": 0.97344
+    },
+    {
+      "start": 104.1,
+      "end": 104.44,
+      "word": " support.",
+      "probability": 0.99876
+    },
+    {
+      "start": 105.14,
+      "end": 105.32,
+      "word": " At",
+      "probability": 0.99439
+    },
+    {
+      "start": 105.32,
+      "end": 105.42,
+      "word": " the",
+      "probability": 0.96519
+    },
+    {
+      "start": 105.42,
+      "end": 105.6,
+      "word": " REV",
+      "probability": 0.99048
+    },
+    {
+      "start": 105.6,
+      "end": 105.88,
+      "word": " Academy",
+      "probability": 0.99659
+    },
+    {
+      "start": 105.88,
+      "end": 106.3,
+      "word": " we're",
+      "probability": 0.6153
+    },
+    {
+      "start": 106.3,
+      "end": 106.42,
+      "word": " not",
+      "probability": 0.99904
+    },
+    {
+      "start": 106.42,
+      "end": 106.62,
+      "word": " just",
+      "probability": 0.99932
+    },
+    {
+      "start": 106.62,
+      "end": 106.86,
+      "word": " fixing",
+      "probability": 0.9954
+    },
+    {
+      "start": 106.86,
+      "end": 107.24,
+      "word": " motorcycles,",
+      "probability": 0.957
+    },
+    {
+      "start": 107.48,
+      "end": 108.42,
+      "word": " we're",
+      "probability": 0.99606
+    },
+    {
+      "start": 108.42,
+      "end": 108.64,
+      "word": " building",
+      "probability": 0.99702
+    },
+    {
+      "start": 108.64,
+      "end": 108.98,
+      "word": " futures.",
+      "probability": 0.95592
+    }
+  ],
+  "segments": [
+    {
+      "start": 3.54,
+      "end": 8.98,
+      "text": " Hi, my name is Justin and I'm Jesse and this is Oscar and this is the Rev Academy."
+    },
+    {
+      "start": 10.68,
+      "end": 12.4,
+      "text": " We're addressing a real problem."
+    },
+    {
+      "start": 13.08,
+      "end": 17.14,
+      "text": " How do you get a job in a skilled trade if you have no experience, no money for training"
+    },
+    {
+      "start": 17.6,
+      "end": 18.74,
+      "text": " and no one to guide you?"
+    },
+    {
+      "start": 19.38,
+      "end": 23.56,
+      "text": " Traditional education pathways are long, expensive, and not designed for the people"
+    },
+    {
+      "start": 23.56,
+      "end": 29.74,
+      "text": " who need them the most."
+    },
+    {
+      "start": 29.74,
+      "end": 34.78,
+      "text": " soft skills and career development. Students give four levels of hands-on"
+    },
+    {
+      "start": 34.78,
+      "end": 38.88,
+      "text": " training plus real-world experience through our in-house consignment motorcycle"
+    },
+    {
+      "start": 38.88,
+      "end": 44.62,
+      "text": " sales model. We're given people skills, confidence, and a path to financial"
+    },
+    {
+      "start": 44.62,
+      "end": 49.48,
+      "text": " independence. After graduating high school, I didn't attend college. I went"
+    },
+    {
+      "start": 49.48,
+      "end": 53.3,
+      "text": " straight into the workforce working toward becoming a mechanic. If I had a"
+    },
+    {
+      "start": 53.3,
+      "end": 56.28,
+      "text": " program like this, it could have accelerated my career by years."
+    },
+    {
+      "start": 57.6,
+      "end": 62.4,
+      "text": " Graduates leave with job ready certifications, professional coaching, and a direct hiring"
+    },
+    {
+      "start": 62.4,
+      "end": 65.02,
+      "text": " pipeline within the power storage industry."
+    },
+    {
+      "start": 65.52,
+      "end": 71.22,
+      "text": " Our program is designed for underserved individuals, people who have been overlooked by the traditional"
+    },
+    {
+      "start": 71.22,
+      "end": 75.86,
+      "text": " education systems, veterans, young adults, justice involved folks."
+    },
+    {
+      "start": 76.64,
+      "end": 79.36,
+      "text": " We're creating opportunities one student at a time."
+    },
+    {
+      "start": 80.34,
+      "end": 84.66,
+      "text": " We're starting with the goal of 100 students per year and building a model that can grow"
+    },
+    {
+      "start": 84.66,
+      "end": 85.54,
+      "text": " city by city."
+    },
+    {
+      "start": 85.54,
+      "end": 90.06,
+      "text": " The REV Academy is more than a training program, it's a movement. Let's unlock"
+    },
+    {
+      "start": 90.06,
+      "end": 94.86,
+      "text": " potential together. We're currently looking for passionate board members who"
+    },
+    {
+      "start": 94.86,
+      "end": 98.68,
+      "text": " believe in second chances, a donated building or location to launch our"
+    },
+    {
+      "start": 98.68,
+      "end": 102.74,
+      "text": " first training center, community partners who want to help people succeed through"
+    },
+    {
+      "start": 102.74,
+      "end": 106.86,
+      "text": " hands-on learning and support. At the REV Academy we're not just fixing"
+    },
+    {
+      "start": 106.86,
+      "end": 108.98,
+      "text": " motorcycles, we're building futures."
+    }
+  ],
+  "created_at": "2026-12-07T13:28:26.777508+08:00"
+}

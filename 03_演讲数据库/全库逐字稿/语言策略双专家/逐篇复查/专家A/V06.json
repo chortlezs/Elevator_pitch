@@ -1,0 +1,37 @@
+{
+  "id": "V06",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "With your support, we'll expand pilot testing",
+      "occurrence": 0,
+      "reason": "your直接指向听众支持。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Help us conserve water, cut waste, and make sustainable agriculture more accessible, one balloon at a time.",
+      "occurrence": 0,
+      "reason": "请求听众支持节水农业。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "保留候选并标不确定：半价比较用于阐释售价尺度，但前后含不同基准；是否重述或追加比较信息需核。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "V06：复读本篇与B独立结果后，与B讨论后撤回重述：Each unit costs $435 to produce, and we plan to ；不满足明确阐释/当前听众功能或为重复范围。。其余原句功能有文本依据，未作效果推断。",
+    "changes": [
+      "与B讨论后撤回重述：Each unit costs $435 to produce, and we plan to ；不满足明确阐释/当前听众功能或为重复范围。"
+    ]
+  }
+}

@@ -1,0 +1,1783 @@
+{
+  "video_id": "A44",
+  "audio_sha256": "b379049c376e3152d2dac06c0d0b06d3121610254d35fa1bc08706d25253021b",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 4.18,
+      "end": 4.5,
+      "word": " The",
+      "probability": 0.14933
+    },
+    {
+      "start": 4.5,
+      "end": 4.7,
+      "word": " final",
+      "probability": 0.12687
+    },
+    {
+      "start": 4.7,
+      "end": 5.56,
+      "word": " SLR",
+      "probability": 0.63233
+    },
+    {
+      "start": 5.56,
+      "end": 6.04,
+      "word": " backbone",
+      "probability": 0.97742
+    },
+    {
+      "start": 6.04,
+      "end": 6.44,
+      "word": " of",
+      "probability": 0.9846
+    },
+    {
+      "start": 6.44,
+      "end": 6.64,
+      "word": " our",
+      "probability": 0.92821
+    },
+    {
+      "start": 6.64,
+      "end": 6.86,
+      "word": " modern",
+      "probability": 0.6871
+    },
+    {
+      "start": 6.86,
+      "end": 7.3,
+      "word": " life,",
+      "probability": 0.99154
+    },
+    {
+      "start": 8.1,
+      "end": 9.28,
+      "word": " first",
+      "probability": 0.89797
+    },
+    {
+      "start": 9.28,
+      "end": 9.72,
+      "word": " of",
+      "probability": 0.37018
+    },
+    {
+      "start": 9.72,
+      "end": 10.64,
+      "word": " estimates",
+      "probability": 0.22698
+    },
+    {
+      "start": 10.64,
+      "end": 11.34,
+      "word": " opened",
+      "probability": 0.31716
+    },
+    {
+      "start": 11.34,
+      "end": 11.76,
+      "word": " during",
+      "probability": 0.93683
+    },
+    {
+      "start": 11.76,
+      "end": 12.06,
+      "word": " the",
+      "probability": 0.90754
+    },
+    {
+      "start": 12.06,
+      "end": 13.44,
+      "word": " Industrial",
+      "probability": 0.803
+    },
+    {
+      "start": 13.44,
+      "end": 14.0,
+      "word": " Revolution.",
+      "probability": 0.91395
+    },
+    {
+      "start": 14.86,
+      "end": 15.14,
+      "word": " Flash",
+      "probability": 0.81257
+    },
+    {
+      "start": 15.14,
+      "end": 15.48,
+      "word": " forward",
+      "probability": 0.94585
+    },
+    {
+      "start": 15.48,
+      "end": 15.84,
+      "word": " two",
+      "probability": 0.81771
+    },
+    {
+      "start": 15.84,
+      "end": 16.42,
+      "word": " centuries",
+      "probability": 0.99534
+    },
+    {
+      "start": 16.42,
+      "end": 17.56,
+      "word": " in",
+      "probability": 0.57892
+    },
+    {
+      "start": 17.56,
+      "end": 17.64,
+      "word": " the",
+      "probability": 0.97941
+    },
+    {
+      "start": 17.64,
+      "end": 17.86,
+      "word": " world",
+      "probability": 0.8725
+    },
+    {
+      "start": 17.86,
+      "end": 18.0,
+      "word": " of",
+      "probability": 0.99043
+    },
+    {
+      "start": 18.0,
+      "end": 18.24,
+      "word": " AI",
+      "probability": 0.51527
+    },
+    {
+      "start": 18.24,
+      "end": 18.5,
+      "word": " and",
+      "probability": 0.97205
+    },
+    {
+      "start": 18.5,
+      "end": 18.88,
+      "word": " space",
+      "probability": 0.92012
+    },
+    {
+      "start": 18.88,
+      "end": 19.3,
+      "word": " travels,",
+      "probability": 0.88016
+    },
+    {
+      "start": 19.72,
+      "end": 19.82,
+      "word": " this",
+      "probability": 0.93726
+    },
+    {
+      "start": 19.82,
+      "end": 20.1,
+      "word": " critical",
+      "probability": 0.99667
+    },
+    {
+      "start": 20.1,
+      "end": 20.64,
+      "word": " metal",
+      "probability": 0.82396
+    },
+    {
+      "start": 20.64,
+      "end": 21.14,
+      "word": " is",
+      "probability": 0.98919
+    },
+    {
+      "start": 21.14,
+      "end": 21.4,
+      "word": " still",
+      "probability": 0.97826
+    },
+    {
+      "start": 21.4,
+      "end": 21.66,
+      "word": " being",
+      "probability": 0.99306
+    },
+    {
+      "start": 21.66,
+      "end": 22.06,
+      "word": " made",
+      "probability": 0.9981
+    },
+    {
+      "start": 22.06,
+      "end": 22.46,
+      "word": " by",
+      "probability": 0.98698
+    },
+    {
+      "start": 22.46,
+      "end": 22.62,
+      "word": " the",
+      "probability": 0.99257
+    },
+    {
+      "start": 22.62,
+      "end": 22.92,
+      "word": " same",
+      "probability": 0.99587
+    },
+    {
+      "start": 22.92,
+      "end": 23.28,
+      "word": " traditional",
+      "probability": 0.99355
+    },
+    {
+      "start": 23.28,
+      "end": 23.84,
+      "word": " way.",
+      "probability": 0.9982
+    },
+    {
+      "start": 24.58,
+      "end": 24.68,
+      "word": " But",
+      "probability": 0.97082
+    },
+    {
+      "start": 24.68,
+      "end": 24.9,
+      "word": " did",
+      "probability": 0.95785
+    },
+    {
+      "start": 24.9,
+      "end": 25.12,
+      "word": " you",
+      "probability": 0.9991
+    },
+    {
+      "start": 25.12,
+      "end": 25.42,
+      "word": " know",
+      "probability": 0.99838
+    },
+    {
+      "start": 25.42,
+      "end": 25.66,
+      "word": " the",
+      "probability": 0.92137
+    },
+    {
+      "start": 25.66,
+      "end": 26.12,
+      "word": " environmental",
+      "probability": 0.9677
+    },
+    {
+      "start": 26.12,
+      "end": 26.78,
+      "word": " and",
+      "probability": 0.9963
+    },
+    {
+      "start": 26.78,
+      "end": 27.4,
+      "word": " economic",
+      "probability": 0.95987
+    },
+    {
+      "start": 27.4,
+      "end": 27.76,
+      "word": " cost",
+      "probability": 0.56999
+    },
+    {
+      "start": 27.76,
+      "end": 28.06,
+      "word": " of",
+      "probability": 0.97782
+    },
+    {
+      "start": 28.06,
+      "end": 28.56,
+      "word": " this",
+      "probability": 0.99447
+    },
+    {
+      "start": 28.56,
+      "end": 29.06,
+      "word": " process?",
+      "probability": 0.99815
+    },
+    {
+      "start": 30.32,
+      "end": 30.64,
+      "word": " Last",
+      "probability": 0.83866
+    },
+    {
+      "start": 30.64,
+      "end": 31.0,
+      "word": " furnace",
+      "probability": 0.53179
+    },
+    {
+      "start": 31.0,
+      "end": 31.62,
+      "word": " is",
+      "probability": 0.99243
+    },
+    {
+      "start": 31.62,
+      "end": 31.82,
+      "word": " the",
+      "probability": 0.99487
+    },
+    {
+      "start": 31.82,
+      "end": 32.0,
+      "word": " core",
+      "probability": 0.98938
+    },
+    {
+      "start": 32.0,
+      "end": 32.16,
+      "word": " of",
+      "probability": 0.99919
+    },
+    {
+      "start": 32.16,
+      "end": 32.28,
+      "word": " the",
+      "probability": 0.99396
+    },
+    {
+      "start": 32.28,
+      "end": 32.62,
+      "word": " challenge.",
+      "probability": 0.9979
+    },
+    {
+      "start": 32.62,
+      "end": 33.58,
+      "word": " Here,",
+      "probability": 0.15224
+    },
+    {
+      "start": 33.94,
+      "end": 34.32,
+      "word": " iron",
+      "probability": 0.93578
+    },
+    {
+      "start": 34.32,
+      "end": 34.5,
+      "word": " ore",
+      "probability": 0.97786
+    },
+    {
+      "start": 34.5,
+      "end": 34.7,
+      "word": " is",
+      "probability": 0.99547
+    },
+    {
+      "start": 34.7,
+      "end": 34.9,
+      "word": " baked",
+      "probability": 0.94833
+    },
+    {
+      "start": 34.9,
+      "end": 35.18,
+      "word": " with",
+      "probability": 0.97777
+    },
+    {
+      "start": 35.18,
+      "end": 35.56,
+      "word": " carbon",
+      "probability": 0.96462
+    },
+    {
+      "start": 35.56,
+      "end": 35.88,
+      "word": " in",
+      "probability": 0.93882
+    },
+    {
+      "start": 35.88,
+      "end": 36.24,
+      "word": " coal,",
+      "probability": 0.97851
+    },
+    {
+      "start": 36.66,
+      "end": 36.9,
+      "word": " where",
+      "probability": 0.96084
+    },
+    {
+      "start": 36.9,
+      "end": 37.3,
+      "word": " carbon",
+      "probability": 0.97541
+    },
+    {
+      "start": 37.3,
+      "end": 37.96,
+      "word": " grabs",
+      "probability": 0.99098
+    },
+    {
+      "start": 37.96,
+      "end": 38.6,
+      "word": " oxygen",
+      "probability": 0.97891
+    },
+    {
+      "start": 38.6,
+      "end": 38.96,
+      "word": " away",
+      "probability": 0.92509
+    },
+    {
+      "start": 38.96,
+      "end": 39.44,
+      "word": " from",
+      "probability": 0.98282
+    },
+    {
+      "start": 39.44,
+      "end": 39.6,
+      "word": " the",
+      "probability": 0.85793
+    },
+    {
+      "start": 39.6,
+      "end": 39.84,
+      "word": " ore,",
+      "probability": 0.99468
+    },
+    {
+      "start": 40.26,
+      "end": 40.34,
+      "word": " like",
+      "probability": 0.97325
+    },
+    {
+      "start": 40.34,
+      "end": 40.52,
+      "word": " a",
+      "probability": 0.7127
+    },
+    {
+      "start": 40.52,
+      "end": 40.7,
+      "word": " thief,",
+      "probability": 0.81857
+    },
+    {
+      "start": 41.08,
+      "end": 41.32,
+      "word": " and",
+      "probability": 0.98716
+    },
+    {
+      "start": 41.32,
+      "end": 41.5,
+      "word": " leaves",
+      "probability": 0.98568
+    },
+    {
+      "start": 41.5,
+      "end": 41.92,
+      "word": " behind",
+      "probability": 0.99515
+    },
+    {
+      "start": 41.92,
+      "end": 42.2,
+      "word": " pure",
+      "probability": 0.996
+    },
+    {
+      "start": 42.2,
+      "end": 42.52,
+      "word": " iron.",
+      "probability": 0.98456
+    },
+    {
+      "start": 43.14,
+      "end": 43.54,
+      "word": " But",
+      "probability": 0.9412
+    },
+    {
+      "start": 43.54,
+      "end": 43.66,
+      "word": " it",
+      "probability": 0.95809
+    },
+    {
+      "start": 43.66,
+      "end": 43.98,
+      "word": " takes",
+      "probability": 0.99313
+    },
+    {
+      "start": 43.98,
+      "end": 44.4,
+      "word": " enormous",
+      "probability": 0.9952
+    },
+    {
+      "start": 44.4,
+      "end": 45.26,
+      "word": " temperatures",
+      "probability": 0.9539
+    },
+    {
+      "start": 45.26,
+      "end": 46.54,
+      "word": " and",
+      "probability": 0.86657
+    },
+    {
+      "start": 46.54,
+      "end": 49.24,
+      "word": " very",
+      "probability": 0.67926
+    },
+    {
+      "start": 49.24,
+      "end": 49.66,
+      "word": " extreme",
+      "probability": 0.99372
+    },
+    {
+      "start": 49.66,
+      "end": 50.06,
+      "word": " energy,",
+      "probability": 0.99791
+    },
+    {
+      "start": 50.54,
+      "end": 51.06,
+      "word": " which",
+      "probability": 0.41848
+    },
+    {
+      "start": 51.06,
+      "end": 52.22,
+      "word": " inflates",
+      "probability": 0.94083
+    },
+    {
+      "start": 52.22,
+      "end": 52.6,
+      "word": " manufacturing",
+      "probability": 0.98994
+    },
+    {
+      "start": 53.06,
+      "end": 53.44,
+      "word": " costs,",
+      "probability": 0.8904
+    },
+    {
+      "start": 53.96,
+      "end": 54.16,
+      "word": " blocks",
+      "probability": 0.93768
+    },
+    {
+      "start": 54.16,
+      "end": 54.44,
+      "word": " our",
+      "probability": 0.94497
+    },
+    {
+      "start": 54.44,
+      "end": 54.78,
+      "word": " planet",
+      "probability": 0.98848
+    },
+    {
+      "start": 54.78,
+      "end": 55.16,
+      "word": " into",
+      "probability": 0.91457
+    },
+    {
+      "start": 55.16,
+      "end": 55.46,
+      "word": " fossil",
+      "probability": 0.96782
+    },
+    {
+      "start": 55.46,
+      "end": 55.86,
+      "word": " fuels,",
+      "probability": 0.99928
+    },
+    {
+      "start": 56.44,
+      "end": 56.52,
+      "word": " and",
+      "probability": 0.98822
+    },
+    {
+      "start": 56.52,
+      "end": 56.84,
+      "word": " causes",
+      "probability": 0.99065
+    },
+    {
+      "start": 56.84,
+      "end": 57.2,
+      "word": " air",
+      "probability": 0.97474
+    },
+    {
+      "start": 57.2,
+      "end": 57.5,
+      "word": " pollution.",
+      "probability": 0.98874
+    },
+    {
+      "start": 57.5,
+      "end": 58.72,
+      "word": " Now,",
+      "probability": 0.28975
+    },
+    {
+      "start": 59.42,
+      "end": 59.72,
+      "word": " my",
+      "probability": 0.91898
+    },
+    {
+      "start": 59.72,
+      "end": 60.22,
+      "word": " research",
+      "probability": 0.98506
+    },
+    {
+      "start": 60.22,
+      "end": 61.1,
+      "word": " replaced",
+      "probability": 0.81275
+    },
+    {
+      "start": 61.1,
+      "end": 61.62,
+      "word": " coal",
+      "probability": 0.85441
+    },
+    {
+      "start": 61.62,
+      "end": 62.04,
+      "word": " with",
+      "probability": 0.97785
+    },
+    {
+      "start": 62.04,
+      "end": 62.64,
+      "word": " electricity,",
+      "probability": 0.96025
+    },
+    {
+      "start": 63.3,
+      "end": 63.36,
+      "word": " we",
+      "probability": 0.46401
+    },
+    {
+      "start": 63.36,
+      "end": 63.56,
+      "word": " call",
+      "probability": 0.79259
+    },
+    {
+      "start": 63.56,
+      "end": 63.68,
+      "word": " it",
+      "probability": 0.99608
+    },
+    {
+      "start": 63.68,
+      "end": 64.5,
+      "word": " electrolytic",
+      "probability": 0.67034
+    },
+    {
+      "start": 64.5,
+      "end": 64.68,
+      "word": " ion",
+      "probability": 0.66598
+    },
+    {
+      "start": 64.68,
+      "end": 65.0,
+      "word": " making.",
+      "probability": 0.83076
+    },
+    {
+      "start": 65.8,
+      "end": 66.0,
+      "word": " To",
+      "probability": 0.96407
+    },
+    {
+      "start": 66.0,
+      "end": 66.2,
+      "word": " put",
+      "probability": 0.99596
+    },
+    {
+      "start": 66.2,
+      "end": 66.34,
+      "word": " it",
+      "probability": 0.99067
+    },
+    {
+      "start": 66.34,
+      "end": 66.72,
+      "word": " simple,",
+      "probability": 0.96934
+    },
+    {
+      "start": 67.26,
+      "end": 68.8,
+      "word": " imagine",
+      "probability": 0.84845
+    },
+    {
+      "start": 68.8,
+      "end": 69.38,
+      "word": " we",
+      "probability": 0.91716
+    },
+    {
+      "start": 69.38,
+      "end": 69.64,
+      "word": " have",
+      "probability": 0.99411
+    },
+    {
+      "start": 69.64,
+      "end": 69.72,
+      "word": " a",
+      "probability": 0.989
+    },
+    {
+      "start": 69.72,
+      "end": 70.02,
+      "word": " tank",
+      "probability": 0.99896
+    },
+    {
+      "start": 70.02,
+      "end": 70.26,
+      "word": " of",
+      "probability": 0.99502
+    },
+    {
+      "start": 70.26,
+      "end": 70.42,
+      "word": " molten",
+      "probability": 0.9994
+    },
+    {
+      "start": 70.42,
+      "end": 70.94,
+      "word": " salt,",
+      "probability": 0.97437
+    },
+    {
+      "start": 71.62,
+      "end": 71.84,
+      "word": " with",
+      "probability": 0.42006
+    },
+    {
+      "start": 71.84,
+      "end": 72.16,
+      "word": " two",
+      "probability": 0.74483
+    },
+    {
+      "start": 72.16,
+      "end": 72.4,
+      "word": " rods",
+      "probability": 0.87293
+    },
+    {
+      "start": 72.4,
+      "end": 72.9,
+      "word": " connected",
+      "probability": 0.98119
+    },
+    {
+      "start": 72.9,
+      "end": 73.26,
+      "word": " to",
+      "probability": 0.9945
+    },
+    {
+      "start": 73.26,
+      "end": 73.38,
+      "word": " a",
+      "probability": 0.96453
+    },
+    {
+      "start": 73.38,
+      "end": 73.54,
+      "word": " power",
+      "probability": 0.99239
+    },
+    {
+      "start": 73.54,
+      "end": 73.9,
+      "word": " source.",
+      "probability": 0.99812
+    },
+    {
+      "start": 74.4,
+      "end": 74.48,
+      "word": " It",
+      "probability": 0.9696
+    },
+    {
+      "start": 74.48,
+      "end": 74.66,
+      "word": " works",
+      "probability": 0.99072
+    },
+    {
+      "start": 74.66,
+      "end": 74.86,
+      "word": " a",
+      "probability": 0.95377
+    },
+    {
+      "start": 74.86,
+      "end": 75.0,
+      "word": " bit",
+      "probability": 0.98145
+    },
+    {
+      "start": 75.0,
+      "end": 75.2,
+      "word": " like",
+      "probability": 0.99626
+    },
+    {
+      "start": 75.2,
+      "end": 75.86,
+      "word": " jumpersarting",
+      "probability": 0.38672
+    },
+    {
+      "start": 75.86,
+      "end": 76.02,
+      "word": " your",
+      "probability": 0.92585
+    },
+    {
+      "start": 76.02,
+      "end": 76.26,
+      "word": " car",
+      "probability": 0.90382
+    },
+    {
+      "start": 76.26,
+      "end": 76.52,
+      "word": " battery.",
+      "probability": 0.98652
+    },
+    {
+      "start": 77.46,
+      "end": 77.72,
+      "word": " On",
+      "probability": 0.98802
+    },
+    {
+      "start": 77.72,
+      "end": 77.9,
+      "word": " one",
+      "probability": 0.99552
+    },
+    {
+      "start": 77.9,
+      "end": 78.32,
+      "word": " side,",
+      "probability": 0.99584
+    },
+    {
+      "start": 78.32,
+      "end": 78.76,
+      "word": " we",
+      "probability": 0.99698
+    },
+    {
+      "start": 78.76,
+      "end": 79.18,
+      "word": " have",
+      "probability": 0.98179
+    },
+    {
+      "start": 79.18,
+      "end": 79.48,
+      "word": " iron",
+      "probability": 0.76928
+    },
+    {
+      "start": 79.48,
+      "end": 79.8,
+      "word": " ore.",
+      "probability": 0.97574
+    },
+    {
+      "start": 80.5,
+      "end": 80.7,
+      "word": " Electricity",
+      "probability": 0.73672
+    },
+    {
+      "start": 80.7,
+      "end": 81.6,
+      "word": " pulls",
+      "probability": 0.67547
+    },
+    {
+      "start": 81.6,
+      "end": 82.18,
+      "word": " oxygen",
+      "probability": 0.94191
+    },
+    {
+      "start": 82.18,
+      "end": 82.78,
+      "word": " right",
+      "probability": 0.99071
+    },
+    {
+      "start": 82.78,
+      "end": 83.12,
+      "word": " out",
+      "probability": 0.98838
+    },
+    {
+      "start": 83.12,
+      "end": 83.28,
+      "word": " of",
+      "probability": 0.93504
+    },
+    {
+      "start": 83.28,
+      "end": 83.4,
+      "word": " the",
+      "probability": 0.98294
+    },
+    {
+      "start": 83.4,
+      "end": 83.72,
+      "word": " ore",
+      "probability": 0.97589
+    },
+    {
+      "start": 83.72,
+      "end": 84.34,
+      "word": " and",
+      "probability": 0.82656
+    },
+    {
+      "start": 84.34,
+      "end": 84.52,
+      "word": " leaves",
+      "probability": 0.98739
+    },
+    {
+      "start": 84.52,
+      "end": 84.9,
+      "word": " behind",
+      "probability": 0.99574
+    },
+    {
+      "start": 84.9,
+      "end": 85.14,
+      "word": " pure",
+      "probability": 0.99695
+    },
+    {
+      "start": 85.14,
+      "end": 85.44,
+      "word": " iron.",
+      "probability": 0.98657
+    },
+    {
+      "start": 85.44,
+      "end": 86.28,
+      "word": " But",
+      "probability": 0.50639
+    },
+    {
+      "start": 86.28,
+      "end": 86.64,
+      "word": " oxygen",
+      "probability": 0.93866
+    },
+    {
+      "start": 86.64,
+      "end": 87.14,
+      "word": " doesn't",
+      "probability": 0.98146
+    },
+    {
+      "start": 87.14,
+      "end": 87.36,
+      "word": " vanish",
+      "probability": 0.97285
+    },
+    {
+      "start": 87.36,
+      "end": 87.86,
+      "word": " here.",
+      "probability": 0.99542
+    },
+    {
+      "start": 88.32,
+      "end": 88.38,
+      "word": " It",
+      "probability": 0.99225
+    },
+    {
+      "start": 88.38,
+      "end": 88.64,
+      "word": " simply",
+      "probability": 0.66403
+    },
+    {
+      "start": 88.64,
+      "end": 89.26,
+      "word": " travels",
+      "probability": 0.99405
+    },
+    {
+      "start": 89.26,
+      "end": 89.58,
+      "word": " to",
+      "probability": 0.99022
+    },
+    {
+      "start": 89.58,
+      "end": 89.68,
+      "word": " the",
+      "probability": 0.98666
+    },
+    {
+      "start": 89.68,
+      "end": 89.88,
+      "word": " other",
+      "probability": 0.99884
+    },
+    {
+      "start": 89.88,
+      "end": 90.28,
+      "word": " side",
+      "probability": 0.9919
+    },
+    {
+      "start": 90.28,
+      "end": 90.84,
+      "word": " and",
+      "probability": 0.9227
+    },
+    {
+      "start": 90.84,
+      "end": 91.16,
+      "word": " escape",
+      "probability": 0.40448
+    },
+    {
+      "start": 91.16,
+      "end": 91.46,
+      "word": " as",
+      "probability": 0.99008
+    },
+    {
+      "start": 91.46,
+      "end": 91.84,
+      "word": " oxygen",
+      "probability": 0.99304
+    },
+    {
+      "start": 91.84,
+      "end": 92.14,
+      "word": " gas.",
+      "probability": 0.97464
+    },
+    {
+      "start": 92.76,
+      "end": 93.02,
+      "word": " The",
+      "probability": 0.96746
+    },
+    {
+      "start": 93.02,
+      "end": 93.36,
+      "word": " result",
+      "probability": 0.97559
+    },
+    {
+      "start": 93.36,
+      "end": 93.82,
+      "word": " is,",
+      "probability": 0.99636
+    },
+    {
+      "start": 94.18,
+      "end": 95.78,
+      "word": " a",
+      "probability": 0.65431
+    },
+    {
+      "start": 95.78,
+      "end": 96.26,
+      "word": " 96",
+      "probability": 0.97246
+    },
+    {
+      "start": 96.26,
+      "end": 96.82,
+      "word": "%",
+      "probability": 0.86918
+    },
+    {
+      "start": 96.82,
+      "end": 97.02,
+      "word": " of",
+      "probability": 0.82679
+    },
+    {
+      "start": 97.02,
+      "end": 97.48,
+      "word": " production",
+      "probability": 0.9805
+    },
+    {
+      "start": 97.48,
+      "end": 97.84,
+      "word": " yield",
+      "probability": 0.84602
+    },
+    {
+      "start": 97.84,
+      "end": 98.38,
+      "word": " with",
+      "probability": 0.89283
+    },
+    {
+      "start": 98.38,
+      "end": 98.68,
+      "word": " no",
+      "probability": 0.9927
+    },
+    {
+      "start": 98.68,
+      "end": 98.98,
+      "word": " carbon",
+      "probability": 0.99748
+    },
+    {
+      "start": 98.98,
+      "end": 99.46,
+      "word": " emissions",
+      "probability": 0.97984
+    },
+    {
+      "start": 99.46,
+      "end": 100.72,
+      "word": " and",
+      "probability": 0.6078
+    },
+    {
+      "start": 100.72,
+      "end": 100.84,
+      "word": " the",
+      "probability": 0.99379
+    },
+    {
+      "start": 100.84,
+      "end": 101.22,
+      "word": " process",
+      "probability": 0.99522
+    },
+    {
+      "start": 101.22,
+      "end": 101.58,
+      "word": " is",
+      "probability": 0.94106
+    },
+    {
+      "start": 101.58,
+      "end": 103.0,
+      "word": " commercially",
+      "probability": 0.9866
+    },
+    {
+      "start": 103.0,
+      "end": 103.6,
+      "word": " profitable",
+      "probability": 0.99489
+    },
+    {
+      "start": 103.6,
+      "end": 104.34,
+      "word": " against",
+      "probability": 0.98496
+    },
+    {
+      "start": 104.34,
+      "end": 104.6,
+      "word": " the",
+      "probability": 0.99164
+    },
+    {
+      "start": 104.6,
+      "end": 104.74,
+      "word": " old",
+      "probability": 0.95583
+    },
+    {
+      "start": 104.74,
+      "end": 105.0,
+      "word": " way.",
+      "probability": 0.83215
+    },
+    {
+      "start": 105.5,
+      "end": 105.92,
+      "word": " Now,",
+      "probability": 0.73921
+    },
+    {
+      "start": 106.52,
+      "end": 106.74,
+      "word": " looking",
+      "probability": 0.98636
+    },
+    {
+      "start": 106.74,
+      "end": 107.12,
+      "word": " forward",
+      "probability": 0.96954
+    },
+    {
+      "start": 107.12,
+      "end": 107.4,
+      "word": " to",
+      "probability": 0.99372
+    },
+    {
+      "start": 107.4,
+      "end": 107.72,
+      "word": " future,",
+      "probability": 0.91865
+    },
+    {
+      "start": 108.66,
+      "end": 108.98,
+      "word": " our",
+      "probability": 0.98481
+    },
+    {
+      "start": 108.98,
+      "end": 109.28,
+      "word": " unique",
+      "probability": 0.97566
+    },
+    {
+      "start": 109.28,
+      "end": 109.76,
+      "word": " process",
+      "probability": 0.94862
+    },
+    {
+      "start": 109.76,
+      "end": 110.12,
+      "word": " can",
+      "probability": 0.99177
+    },
+    {
+      "start": 110.12,
+      "end": 110.36,
+      "word": " work",
+      "probability": 0.99594
+    },
+    {
+      "start": 110.36,
+      "end": 110.54,
+      "word": " in",
+      "probability": 0.99577
+    },
+    {
+      "start": 110.54,
+      "end": 110.96,
+      "word": " places",
+      "probability": 0.95428
+    },
+    {
+      "start": 110.96,
+      "end": 111.58,
+      "word": " that",
+      "probability": 0.98528
+    },
+    {
+      "start": 111.58,
+      "end": 111.82,
+      "word": " coal",
+      "probability": 0.99694
+    },
+    {
+      "start": 111.82,
+      "end": 112.08,
+      "word": " has",
+      "probability": 0.9629
+    },
+    {
+      "start": 112.08,
+      "end": 112.36,
+      "word": " never",
+      "probability": 0.99617
+    },
+    {
+      "start": 112.36,
+      "end": 112.68,
+      "word": " existed",
+      "probability": 0.99458
+    },
+    {
+      "start": 112.68,
+      "end": 113.16,
+      "word": " but",
+      "probability": 0.62654
+    },
+    {
+      "start": 113.16,
+      "end": 113.44,
+      "word": " electricity",
+      "probability": 0.98887
+    },
+    {
+      "start": 113.44,
+      "end": 114.16,
+      "word": " does,",
+      "probability": 0.9886
+    },
+    {
+      "start": 114.54,
+      "end": 114.78,
+      "word": " like",
+      "probability": 0.99697
+    },
+    {
+      "start": 114.78,
+      "end": 115.04,
+      "word": " Mars.",
+      "probability": 0.93743
+    },
+    {
+      "start": 115.04,
+      "end": 115.18,
+      "word": " Mars.",
+      "probability": 0.29627
+    },
+    {
+      "start": 116.26,
+      "end": 116.6,
+      "word": " surface",
+      "probability": 0.98233
+    },
+    {
+      "start": 116.6,
+      "end": 117.46,
+      "word": " is",
+      "probability": 0.97509
+    },
+    {
+      "start": 117.46,
+      "end": 117.68,
+      "word": " to",
+      "probability": 0.71865
+    },
+    {
+      "start": 117.68,
+      "end": 117.84,
+      "word": " any",
+      "probability": 0.93464
+    },
+    {
+      "start": 117.84,
+      "end": 118.18,
+      "word": " person",
+      "probability": 0.70639
+    },
+    {
+      "start": 118.18,
+      "end": 118.42,
+      "word": " iron",
+      "probability": 0.81278
+    },
+    {
+      "start": 118.42,
+      "end": 118.72,
+      "word": " rods",
+      "probability": 0.21658
+    },
+    {
+      "start": 118.72,
+      "end": 119.02,
+      "word": " by",
+      "probability": 0.9885
+    },
+    {
+      "start": 119.02,
+      "end": 119.3,
+      "word": " weight.",
+      "probability": 0.98806
+    },
+    {
+      "start": 119.96,
+      "end": 120.3,
+      "word": " Electricity",
+      "probability": 0.98316
+    },
+    {
+      "start": 120.3,
+      "end": 120.9,
+      "word": " comes",
+      "probability": 0.9882
+    },
+    {
+      "start": 120.9,
+      "end": 121.14,
+      "word": " from",
+      "probability": 0.99621
+    },
+    {
+      "start": 121.14,
+      "end": 121.5,
+      "word": " solar",
+      "probability": 0.99035
+    },
+    {
+      "start": 121.5,
+      "end": 121.88,
+      "word": " panels.",
+      "probability": 0.99957
+    },
+    {
+      "start": 122.72,
+      "end": 122.74,
+      "word": " Our",
+      "probability": 0.9588
+    },
+    {
+      "start": 122.74,
+      "end": 123.2,
+      "word": " process",
+      "probability": 0.94705
+    },
+    {
+      "start": 123.2,
+      "end": 123.58,
+      "word": " produces",
+      "probability": 0.82387
+    },
+    {
+      "start": 123.58,
+      "end": 124.18,
+      "word": " iron",
+      "probability": 0.96183
+    },
+    {
+      "start": 124.18,
+      "end": 124.42,
+      "word": " to",
+      "probability": 0.97962
+    },
+    {
+      "start": 124.42,
+      "end": 124.62,
+      "word": " build",
+      "probability": 0.87066
+    },
+    {
+      "start": 124.62,
+      "end": 125.04,
+      "word": " habitats",
+      "probability": 0.99466
+    },
+    {
+      "start": 125.04,
+      "end": 125.82,
+      "word": " while",
+      "probability": 0.87614
+    },
+    {
+      "start": 125.82,
+      "end": 126.32,
+      "word": " generating",
+      "probability": 0.99474
+    },
+    {
+      "start": 126.32,
+      "end": 126.6,
+      "word": " the",
+      "probability": 0.95538
+    },
+    {
+      "start": 126.6,
+      "end": 126.78,
+      "word": " exact",
+      "probability": 0.99524
+    },
+    {
+      "start": 126.78,
+      "end": 127.32,
+      "word": " oxygen",
+      "probability": 0.9964
+    },
+    {
+      "start": 127.32,
+      "end": 127.64,
+      "word": " gas",
+      "probability": 0.98597
+    },
+    {
+      "start": 127.64,
+      "end": 128.08,
+      "word": " humans",
+      "probability": 0.96626
+    },
+    {
+      "start": 128.08,
+      "end": 128.54,
+      "word": " need",
+      "probability": 0.84156
+    },
+    {
+      "start": 128.54,
+      "end": 128.72,
+      "word": " to",
+      "probability": 0.99234
+    },
+    {
+      "start": 128.72,
+      "end": 128.92,
+      "word": " brace.",
+      "probability": 0.5402
+    },
+    {
+      "start": 129.94,
+      "end": 130.02,
+      "word": " The",
+      "probability": 0.96446
+    },
+    {
+      "start": 130.02,
+      "end": 130.22,
+      "word": " iron",
+      "probability": 0.97142
+    },
+    {
+      "start": 130.22,
+      "end": 130.44,
+      "word": " is",
+      "probability": 0.98916
+    },
+    {
+      "start": 130.44,
+      "end": 130.58,
+      "word": " the",
+      "probability": 0.94374
+    },
+    {
+      "start": 130.58,
+      "end": 130.86,
+      "word": " same,",
+      "probability": 0.998
+    },
+    {
+      "start": 131.38,
+      "end": 131.52,
+      "word": " our",
+      "probability": 0.89406
+    },
+    {
+      "start": 131.52,
+      "end": 131.82,
+      "word": " century",
+      "probability": 0.60179
+    },
+    {
+      "start": 131.82,
+      "end": 132.24,
+      "word": " demands",
+      "probability": 0.93977
+    },
+    {
+      "start": 132.24,
+      "end": 132.72,
+      "word": " something",
+      "probability": 0.98904
+    },
+    {
+      "start": 132.72,
+      "end": 133.02,
+      "word": " more.",
+      "probability": 0.98421
+    },
+    {
+      "start": 133.68,
+      "end": 133.78,
+      "word": " Thank",
+      "probability": 0.98238
+    },
+    {
+      "start": 133.78,
+      "end": 134.06,
+      "word": " you.",
+      "probability": 0.98132
+    }
+  ],
+  "segments": [
+    {
+      "start": 4.18,
+      "end": 13.44,
+      "text": " The final SLR backbone of our modern life, the first of estimates opened during the Industrial"
+    },
+    {
+      "start": 13.44,
+      "end": 14.0,
+      "text": " Revolution."
+    },
+    {
+      "start": 14.86,
+      "end": 20.64,
+      "text": " Flash forward two centuries in the world of AI and space travels, this critical metal"
+    },
+    {
+      "start": 20.64,
+      "end": 23.84,
+      "text": " is still being made by the same traditional way."
+    },
+    {
+      "start": 24.58,
+      "end": 29.06,
+      "text": " But did you know the environmental and economic cost of this process?"
+    },
+    {
+      "start": 30.32,
+      "end": 32.62,
+      "text": " Last furnace is the core of the challenge."
+    },
+    {
+      "start": 32.62,
+      "end": 39.84,
+      "text": " Here, iron ore is baked with carbon in coal, where carbon grabs oxygen away from the ore,"
+    },
+    {
+      "start": 40.26,
+      "end": 42.52,
+      "text": " like a thief, and leaves behind pure iron."
+    },
+    {
+      "start": 43.14,
+      "end": 52.6,
+      "text": " But it takes enormous temperatures and very extreme energy, which inflates manufacturing"
+    },
+    {
+      "start": 53.06,
+      "end": 57.5,
+      "text": " costs, blocks our planet into fossil fuels, and causes air pollution."
+    },
+    {
+      "start": 57.5,
+      "end": 65.0,
+      "text": " Now, my research replaced coal with electricity, we call it electrolytic ion making."
+    },
+    {
+      "start": 65.8,
+      "end": 73.26,
+      "text": " To put it simple, imagine we have a tank of molten salt, with two rods connected to"
+    },
+    {
+      "start": 73.26,
+      "end": 73.9,
+      "text": " a power source."
+    },
+    {
+      "start": 74.4,
+      "end": 76.52,
+      "text": " It works a bit like jumpersarting your car battery."
+    },
+    {
+      "start": 77.46,
+      "end": 79.8,
+      "text": " On one side, we have iron ore."
+    },
+    {
+      "start": 80.5,
+      "end": 85.44,
+      "text": " Electricity pulls oxygen right out of the ore and leaves behind pure iron."
+    },
+    {
+      "start": 85.44,
+      "end": 92.14,
+      "text": " But oxygen doesn't vanish here. It simply travels to the other side and escape as oxygen gas."
+    },
+    {
+      "start": 92.76,
+      "end": 105.0,
+      "text": " The result is, a 96% of production yield with no carbon emissions and the process is commercially profitable against the old way."
+    },
+    {
+      "start": 105.5,
+      "end": 115.04,
+      "text": " Now, looking forward to future, our unique process can work in places that coal has never existed but electricity does, like Mars."
+    },
+    {
+      "start": 115.04,
+      "end": 121.5,
+      "text": " Mars. The Martian surface is to any person iron rods by weight. Electricity comes from solar"
+    },
+    {
+      "start": 121.5,
+      "end": 127.32,
+      "text": " panels. Our process produces iron to build habitats while generating the exact oxygen"
+    },
+    {
+      "start": 127.32,
+      "end": 133.02,
+      "text": " gas humans need to brace. The iron is the same, but our century demands something more."
+    },
+    {
+      "start": 133.68,
+      "end": 134.06,
+      "text": " Thank you."
+    }
+  ],
+  "created_at": "2026-12-07T13:25:55.135990+08:00"
+}

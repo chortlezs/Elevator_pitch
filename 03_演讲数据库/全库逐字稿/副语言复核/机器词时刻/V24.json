@@ -1,0 +1,1767 @@
+{
+  "video_id": "V24",
+  "audio_sha256": "07df85a7d84d764a35a7c47e7caf5d9b1e52f59e6864cfe662ab871f72de42b9",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.3,
+      "end": 0.84,
+      "word": " Many",
+      "probability": 0.84195
+    },
+    {
+      "start": 0.84,
+      "end": 1.14,
+      "word": " small",
+      "probability": 0.98384
+    },
+    {
+      "start": 1.14,
+      "end": 1.42,
+      "word": " brands",
+      "probability": 0.99003
+    },
+    {
+      "start": 1.42,
+      "end": 1.8,
+      "word": " are",
+      "probability": 0.98545
+    },
+    {
+      "start": 1.8,
+      "end": 2.0,
+      "word": " not",
+      "probability": 0.99292
+    },
+    {
+      "start": 2.0,
+      "end": 2.32,
+      "word": " growing,",
+      "probability": 0.91174
+    },
+    {
+      "start": 2.64,
+      "end": 2.8,
+      "word": " nor",
+      "probability": 0.72491
+    },
+    {
+      "start": 2.8,
+      "end": 2.98,
+      "word": " due",
+      "probability": 0.97742
+    },
+    {
+      "start": 2.98,
+      "end": 3.12,
+      "word": " to",
+      "probability": 0.99684
+    },
+    {
+      "start": 3.12,
+      "end": 3.34,
+      "word": " bad",
+      "probability": 0.99014
+    },
+    {
+      "start": 3.34,
+      "end": 3.76,
+      "word": " products.",
+      "probability": 0.99158
+    },
+    {
+      "start": 4.28,
+      "end": 4.48,
+      "word": " They",
+      "probability": 0.98633
+    },
+    {
+      "start": 4.48,
+      "end": 4.72,
+      "word": " rely",
+      "probability": 0.98563
+    },
+    {
+      "start": 4.72,
+      "end": 5.16,
+      "word": " too",
+      "probability": 0.97688
+    },
+    {
+      "start": 5.16,
+      "end": 5.36,
+      "word": " much",
+      "probability": 0.99795
+    },
+    {
+      "start": 5.36,
+      "end": 5.54,
+      "word": " on",
+      "probability": 0.99664
+    },
+    {
+      "start": 5.54,
+      "end": 5.84,
+      "word": " ads",
+      "probability": 0.98833
+    },
+    {
+      "start": 5.84,
+      "end": 6.24,
+      "word": " for",
+      "probability": 0.97976
+    },
+    {
+      "start": 6.24,
+      "end": 6.56,
+      "word": " promotions,",
+      "probability": 0.95588
+    },
+    {
+      "start": 7.26,
+      "end": 7.44,
+      "word": " what",
+      "probability": 0.54835
+    },
+    {
+      "start": 7.44,
+      "end": 7.64,
+      "word": " if",
+      "probability": 0.99562
+    },
+    {
+      "start": 7.64,
+      "end": 7.9,
+      "word": " their",
+      "probability": 0.96082
+    },
+    {
+      "start": 7.9,
+      "end": 8.2,
+      "word": " own",
+      "probability": 0.9727
+    },
+    {
+      "start": 8.2,
+      "end": 8.84,
+      "word": " customers",
+      "probability": 0.98811
+    },
+    {
+      "start": 8.84,
+      "end": 9.14,
+      "word": " could",
+      "probability": 0.99176
+    },
+    {
+      "start": 9.14,
+      "end": 9.46,
+      "word": " drive",
+      "probability": 0.98157
+    },
+    {
+      "start": 9.46,
+      "end": 9.68,
+      "word": " the",
+      "probability": 0.83402
+    },
+    {
+      "start": 9.68,
+      "end": 9.96,
+      "word": " growth.",
+      "probability": 0.9923
+    },
+    {
+      "start": 12.46,
+      "end": 12.66,
+      "word": " Small",
+      "probability": 0.96443
+    },
+    {
+      "start": 12.66,
+      "end": 12.96,
+      "word": " brands",
+      "probability": 0.98364
+    },
+    {
+      "start": 12.96,
+      "end": 13.36,
+      "word": " know,",
+      "probability": 0.92523
+    },
+    {
+      "start": 13.68,
+      "end": 14.0,
+      "word": " refills",
+      "probability": 0.3971
+    },
+    {
+      "start": 14.0,
+      "end": 14.32,
+      "word": " work,",
+      "probability": 0.46697
+    },
+    {
+      "start": 14.82,
+      "end": 15.12,
+      "word": " but",
+      "probability": 0.98994
+    },
+    {
+      "start": 15.12,
+      "end": 15.24,
+      "word": " they",
+      "probability": 0.9853
+    },
+    {
+      "start": 15.24,
+      "end": 15.58,
+      "word": " don't",
+      "probability": 0.96027
+    },
+    {
+      "start": 15.58,
+      "end": 15.8,
+      "word": " know",
+      "probability": 0.99748
+    },
+    {
+      "start": 15.8,
+      "end": 16.14,
+      "word": " how",
+      "probability": 0.96421
+    },
+    {
+      "start": 16.14,
+      "end": 16.3,
+      "word": " to",
+      "probability": 0.99875
+    },
+    {
+      "start": 16.3,
+      "end": 16.58,
+      "word": " leverage",
+      "probability": 0.998
+    },
+    {
+      "start": 16.58,
+      "end": 16.88,
+      "word": " them.",
+      "probability": 0.99632
+    },
+    {
+      "start": 17.34,
+      "end": 17.9,
+      "word": " They",
+      "probability": 0.9914
+    },
+    {
+      "start": 17.9,
+      "end": 18.16,
+      "word": " believe",
+      "probability": 0.99054
+    },
+    {
+      "start": 18.16,
+      "end": 18.4,
+      "word": " in",
+      "probability": 0.9907
+    },
+    {
+      "start": 18.4,
+      "end": 18.5,
+      "word": " the",
+      "probability": 0.9939
+    },
+    {
+      "start": 18.5,
+      "end": 18.68,
+      "word": " power",
+      "probability": 0.99487
+    },
+    {
+      "start": 18.68,
+      "end": 18.94,
+      "word": " of",
+      "probability": 0.97718
+    },
+    {
+      "start": 18.94,
+      "end": 19.1,
+      "word": " word",
+      "probability": 0.53356
+    },
+    {
+      "start": 19.1,
+      "end": 19.26,
+      "word": " of",
+      "probability": 0.94379
+    },
+    {
+      "start": 19.26,
+      "end": 19.48,
+      "word": " mouth,",
+      "probability": 0.98699
+    },
+    {
+      "start": 19.92,
+      "end": 20.24,
+      "word": " but",
+      "probability": 0.99507
+    },
+    {
+      "start": 20.24,
+      "end": 20.38,
+      "word": " they",
+      "probability": 0.98374
+    },
+    {
+      "start": 20.38,
+      "end": 20.46,
+      "word": " are",
+      "probability": 0.90425
+    },
+    {
+      "start": 20.46,
+      "end": 20.66,
+      "word": " not",
+      "probability": 0.99792
+    },
+    {
+      "start": 20.66,
+      "end": 20.9,
+      "word": " making",
+      "probability": 0.99758
+    },
+    {
+      "start": 20.9,
+      "end": 21.14,
+      "word": " the",
+      "probability": 0.98937
+    },
+    {
+      "start": 21.14,
+      "end": 21.36,
+      "word": " most",
+      "probability": 0.9989
+    },
+    {
+      "start": 21.36,
+      "end": 21.62,
+      "word": " of",
+      "probability": 0.99457
+    },
+    {
+      "start": 21.62,
+      "end": 21.76,
+      "word": " it.",
+      "probability": 0.99659
+    },
+    {
+      "start": 22.46,
+      "end": 23.02,
+      "word": " They",
+      "probability": 0.99137
+    },
+    {
+      "start": 23.02,
+      "end": 23.16,
+      "word": " are",
+      "probability": 0.9714
+    },
+    {
+      "start": 23.16,
+      "end": 23.44,
+      "word": " spending",
+      "probability": 0.99677
+    },
+    {
+      "start": 23.44,
+      "end": 23.76,
+      "word": " a",
+      "probability": 0.99271
+    },
+    {
+      "start": 23.76,
+      "end": 23.92,
+      "word": " lot",
+      "probability": 0.99964
+    },
+    {
+      "start": 23.92,
+      "end": 24.08,
+      "word": " on",
+      "probability": 0.99023
+    },
+    {
+      "start": 24.08,
+      "end": 24.4,
+      "word": " promotions,",
+      "probability": 0.99327
+    },
+    {
+      "start": 24.58,
+      "end": 25.26,
+      "word": " but",
+      "probability": 0.99591
+    },
+    {
+      "start": 25.26,
+      "end": 25.46,
+      "word": " fail",
+      "probability": 0.9175
+    },
+    {
+      "start": 25.46,
+      "end": 25.68,
+      "word": " to",
+      "probability": 0.89878
+    },
+    {
+      "start": 25.68,
+      "end": 25.82,
+      "word": " reach",
+      "probability": 0.91866
+    },
+    {
+      "start": 25.82,
+      "end": 26.04,
+      "word": " their",
+      "probability": 0.95305
+    },
+    {
+      "start": 26.04,
+      "end": 26.26,
+      "word": " target",
+      "probability": 0.97934
+    },
+    {
+      "start": 26.26,
+      "end": 26.58,
+      "word": " market.",
+      "probability": 0.99352
+    },
+    {
+      "start": 27.9,
+      "end": 28.46,
+      "word": " That's",
+      "probability": 0.96851
+    },
+    {
+      "start": 28.46,
+      "end": 28.64,
+      "word": " where",
+      "probability": 0.98249
+    },
+    {
+      "start": 28.64,
+      "end": 29.0,
+      "word": " white",
+      "probability": 0.13368
+    },
+    {
+      "start": 29.0,
+      "end": 29.3,
+      "word": " comes",
+      "probability": 0.9965
+    },
+    {
+      "start": 29.3,
+      "end": 29.62,
+      "word": " in.",
+      "probability": 0.99623
+    },
+    {
+      "start": 29.62,
+      "end": 30.6,
+      "word": " Why",
+      "probability": 0.30684
+    },
+    {
+      "start": 30.6,
+      "end": 30.78,
+      "word": " is",
+      "probability": 0.1481
+    },
+    {
+      "start": 30.78,
+      "end": 30.94,
+      "word": " a",
+      "probability": 0.73833
+    },
+    {
+      "start": 30.94,
+      "end": 31.26,
+      "word": " SaaS",
+      "probability": 0.86967
+    },
+    {
+      "start": 31.26,
+      "end": 31.6,
+      "word": " platform",
+      "probability": 0.95224
+    },
+    {
+      "start": 31.6,
+      "end": 32.48,
+      "word": " that",
+      "probability": 0.88962
+    },
+    {
+      "start": 32.48,
+      "end": 32.88,
+      "word": " pays",
+      "probability": 0.99572
+    },
+    {
+      "start": 32.88,
+      "end": 33.22,
+      "word": " shoppers",
+      "probability": 0.94647
+    },
+    {
+      "start": 33.22,
+      "end": 33.94,
+      "word": " to",
+      "probability": 0.98874
+    },
+    {
+      "start": 33.94,
+      "end": 34.18,
+      "word": " promote",
+      "probability": 0.98033
+    },
+    {
+      "start": 34.18,
+      "end": 34.6,
+      "word": " brand",
+      "probability": 0.91017
+    },
+    {
+      "start": 34.6,
+      "end": 35.08,
+      "word": " products",
+      "probability": 0.94698
+    },
+    {
+      "start": 35.08,
+      "end": 35.9,
+      "word": " through",
+      "probability": 0.57652
+    },
+    {
+      "start": 35.9,
+      "end": 36.2,
+      "word": " word",
+      "probability": 0.44599
+    },
+    {
+      "start": 36.2,
+      "end": 36.4,
+      "word": " of",
+      "probability": 0.85016
+    },
+    {
+      "start": 36.4,
+      "end": 36.62,
+      "word": " mouth",
+      "probability": 0.89418
+    },
+    {
+      "start": 37.03,
+      "end": 37.44,
+      "word": " with",
+      "probability": 0.82065
+    },
+    {
+      "start": 37.44,
+      "end": 37.74,
+      "word": " no",
+      "probability": 0.99443
+    },
+    {
+      "start": 37.74,
+      "end": 38.1,
+      "word": " upfront",
+      "probability": 0.93342
+    },
+    {
+      "start": 38.1,
+      "end": 38.62,
+      "word": " cost",
+      "probability": 0.77845
+    },
+    {
+      "start": 38.62,
+      "end": 38.88,
+      "word": " to",
+      "probability": 0.98936
+    },
+    {
+      "start": 38.88,
+      "end": 39.0,
+      "word": " the",
+      "probability": 0.99125
+    },
+    {
+      "start": 39.0,
+      "end": 39.24,
+      "word": " brand?",
+      "probability": 0.98892
+    },
+    {
+      "start": 40.26,
+      "end": 41.08,
+      "word": " Word",
+      "probability": 0.9299
+    },
+    {
+      "start": 41.08,
+      "end": 41.26,
+      "word": " of",
+      "probability": 0.98453
+    },
+    {
+      "start": 41.26,
+      "end": 41.5,
+      "word": " mouth",
+      "probability": 0.90488
+    },
+    {
+      "start": 41.5,
+      "end": 42.06,
+      "word": " is",
+      "probability": 0.99296
+    },
+    {
+      "start": 42.06,
+      "end": 42.36,
+      "word": " more",
+      "probability": 0.9952
+    },
+    {
+      "start": 42.36,
+      "end": 42.78,
+      "word": " trusted",
+      "probability": 0.96836
+    },
+    {
+      "start": 42.78,
+      "end": 43.4,
+      "word": " than",
+      "probability": 0.98435
+    },
+    {
+      "start": 43.4,
+      "end": 43.74,
+      "word": " any",
+      "probability": 0.97948
+    },
+    {
+      "start": 43.74,
+      "end": 43.94,
+      "word": " other",
+      "probability": 0.99218
+    },
+    {
+      "start": 43.94,
+      "end": 44.22,
+      "word": " ads.",
+      "probability": 0.87897
+    },
+    {
+      "start": 45.31,
+      "end": 45.72,
+      "word": " Paying",
+      "probability": 0.93347
+    },
+    {
+      "start": 45.72,
+      "end": 46.02,
+      "word": " shoppers",
+      "probability": 0.95061
+    },
+    {
+      "start": 46.02,
+      "end": 46.6,
+      "word": " for",
+      "probability": 0.99418
+    },
+    {
+      "start": 46.6,
+      "end": 46.94,
+      "word": " sharing",
+      "probability": 0.82443
+    },
+    {
+      "start": 46.94,
+      "end": 47.36,
+      "word": " products,",
+      "probability": 0.99276
+    },
+    {
+      "start": 48.06,
+      "end": 48.54,
+      "word": " we",
+      "probability": 0.94426
+    },
+    {
+      "start": 48.54,
+      "end": 48.96,
+      "word": " increase",
+      "probability": 0.98001
+    },
+    {
+      "start": 48.96,
+      "end": 49.54,
+      "word": " brand",
+      "probability": 0.67275
+    },
+    {
+      "start": 49.54,
+      "end": 49.96,
+      "word": " sales",
+      "probability": 0.98554
+    },
+    {
+      "start": 49.96,
+      "end": 50.46,
+      "word": " with",
+      "probability": 0.99435
+    },
+    {
+      "start": 50.46,
+      "end": 50.74,
+      "word": " less",
+      "probability": 0.99021
+    },
+    {
+      "start": 50.74,
+      "end": 51.04,
+      "word": " promotional",
+      "probability": 0.91996
+    },
+    {
+      "start": 51.04,
+      "end": 51.68,
+      "word": " cost.",
+      "probability": 0.72718
+    },
+    {
+      "start": 52.5,
+      "end": 53.14,
+      "word": " It's",
+      "probability": 0.60247
+    },
+    {
+      "start": 53.14,
+      "end": 53.22,
+      "word": " a",
+      "probability": 0.94673
+    },
+    {
+      "start": 53.22,
+      "end": 53.4,
+      "word": " win",
+      "probability": 0.95685
+    },
+    {
+      "start": 53.4,
+      "end": 53.62,
+      "word": "-win",
+      "probability": 0.86599
+    },
+    {
+      "start": 53.62,
+      "end": 53.96,
+      "word": " for",
+      "probability": 0.93268
+    },
+    {
+      "start": 53.96,
+      "end": 54.2,
+      "word": " both,",
+      "probability": 0.97805
+    },
+    {
+      "start": 54.84,
+      "end": 54.88,
+      "word": " for",
+      "probability": 0.97616
+    },
+    {
+      "start": 54.88,
+      "end": 55.16,
+      "word": " brands",
+      "probability": 0.96259
+    },
+    {
+      "start": 55.16,
+      "end": 55.82,
+      "word": " more",
+      "probability": 0.70893
+    },
+    {
+      "start": 55.82,
+      "end": 56.14,
+      "word": " sale",
+      "probability": 0.34248
+    },
+    {
+      "start": 56.14,
+      "end": 56.58,
+      "word": " low",
+      "probability": 0.464
+    },
+    {
+      "start": 56.58,
+      "end": 56.84,
+      "word": " risk,",
+      "probability": 0.92556
+    },
+    {
+      "start": 57.18,
+      "end": 57.24,
+      "word": " for",
+      "probability": 0.99124
+    },
+    {
+      "start": 57.24,
+      "end": 57.44,
+      "word": " shoppers",
+      "probability": 0.97675
+    },
+    {
+      "start": 57.44,
+      "end": 58.22,
+      "word": " real",
+      "probability": 0.80323
+    },
+    {
+      "start": 58.22,
+      "end": 58.7,
+      "word": " rewards",
+      "probability": 0.96649
+    },
+    {
+      "start": 58.7,
+      "end": 59.1,
+      "word": " for",
+      "probability": 0.84517
+    },
+    {
+      "start": 59.1,
+      "end": 59.36,
+      "word": " real",
+      "probability": 0.97309
+    },
+    {
+      "start": 59.36,
+      "end": 59.68,
+      "word": " influence,",
+      "probability": 0.9171
+    },
+    {
+      "start": 60.68,
+      "end": 61.0,
+      "word": " Y",
+      "probability": 0.20414
+    },
+    {
+      "start": 61.0,
+      "end": 61.3,
+      "word": "-based",
+      "probability": 0.52199
+    },
+    {
+      "start": 61.3,
+      "end": 61.72,
+      "word": " performance",
+      "probability": 0.97008
+    },
+    {
+      "start": 61.72,
+      "end": 62.24,
+      "word": " based",
+      "probability": 0.67661
+    },
+    {
+      "start": 62.24,
+      "end": 62.8,
+      "word": " and",
+      "probability": 0.879
+    },
+    {
+      "start": 62.8,
+      "end": 63.08,
+      "word": " designed",
+      "probability": 0.72243
+    },
+    {
+      "start": 63.08,
+      "end": 63.36,
+      "word": " to",
+      "probability": 0.92898
+    },
+    {
+      "start": 63.36,
+      "end": 63.62,
+      "word": " scale",
+      "probability": 0.98398
+    },
+    {
+      "start": 63.62,
+      "end": 63.86,
+      "word": " model.",
+      "probability": 0.84549
+    },
+    {
+      "start": 65.56,
+      "end": 65.74,
+      "word": " We",
+      "probability": 0.95694
+    },
+    {
+      "start": 65.74,
+      "end": 65.9,
+      "word": " are",
+      "probability": 0.90561
+    },
+    {
+      "start": 65.9,
+      "end": 66.2,
+      "word": " focusing",
+      "probability": 0.98269
+    },
+    {
+      "start": 66.2,
+      "end": 66.66,
+      "word": " on",
+      "probability": 0.98998
+    },
+    {
+      "start": 66.66,
+      "end": 67.56,
+      "word": " Zanzee",
+      "probability": 0.37849
+    },
+    {
+      "start": 67.56,
+      "end": 67.92,
+      "word": " and",
+      "probability": 0.915
+    },
+    {
+      "start": 67.92,
+      "end": 68.1,
+      "word": " Young",
+      "probability": 0.61475
+    },
+    {
+      "start": 68.1,
+      "end": 68.76,
+      "word": " Millennial",
+      "probability": 0.62116
+    },
+    {
+      "start": 68.76,
+      "end": 69.02,
+      "word": " shoppers,",
+      "probability": 0.85378
+    },
+    {
+      "start": 69.64,
+      "end": 69.72,
+      "word": " our",
+      "probability": 0.94739
+    },
+    {
+      "start": 69.72,
+      "end": 70.24,
+      "word": " beachhead",
+      "probability": 0.29267
+    },
+    {
+      "start": 70.24,
+      "end": 70.48,
+      "word": " market",
+      "probability": 0.96813
+    },
+    {
+      "start": 70.48,
+      "end": 70.98,
+      "word": " is",
+      "probability": 0.9487
+    },
+    {
+      "start": 70.98,
+      "end": 71.76,
+      "word": " small",
+      "probability": 0.94616
+    },
+    {
+      "start": 71.76,
+      "end": 72.08,
+      "word": " to",
+      "probability": 0.93227
+    },
+    {
+      "start": 72.08,
+      "end": 72.26,
+      "word": " mid",
+      "probability": 0.47881
+    },
+    {
+      "start": 72.26,
+      "end": 72.48,
+      "word": "-size",
+      "probability": 0.74087
+    },
+    {
+      "start": 72.48,
+      "end": 72.84,
+      "word": " fashion",
+      "probability": 0.94723
+    },
+    {
+      "start": 72.84,
+      "end": 73.16,
+      "word": " brands.",
+      "probability": 0.98088
+    },
+    {
+      "start": 74.1,
+      "end": 74.14,
+      "word": " We",
+      "probability": 0.99045
+    },
+    {
+      "start": 74.14,
+      "end": 74.3,
+      "word": " are",
+      "probability": 0.96029
+    },
+    {
+      "start": 74.3,
+      "end": 74.76,
+      "word": " targeting",
+      "probability": 0.99589
+    },
+    {
+      "start": 74.76,
+      "end": 75.6,
+      "word": " $200",
+      "probability": 0.75978
+    },
+    {
+      "start": 75.6,
+      "end": 76.18,
+      "word": " million",
+      "probability": 0.85519
+    },
+    {
+      "start": 76.18,
+      "end": 76.66,
+      "word": " early",
+      "probability": 0.9106
+    },
+    {
+      "start": 76.66,
+      "end": 76.94,
+      "word": " market",
+      "probability": 0.97249
+    },
+    {
+      "start": 76.94,
+      "end": 77.38,
+      "word": " opportunity.",
+      "probability": 0.94747
+    },
+    {
+      "start": 77.38,
+      "end": 77.72,
+      "word": " opportunity.",
+      "probability": 0.00876
+    },
+    {
+      "start": 78.96,
+      "end": 79.48,
+      "word": " Wipe",
+      "probability": 0.37392
+    },
+    {
+      "start": 79.48,
+      "end": 79.76,
+      "word": " earns",
+      "probability": 0.84726
+    },
+    {
+      "start": 79.76,
+      "end": 80.2,
+      "word": " money",
+      "probability": 0.9833
+    },
+    {
+      "start": 80.2,
+      "end": 80.48,
+      "word": " through",
+      "probability": 0.97795
+    },
+    {
+      "start": 80.48,
+      "end": 80.9,
+      "word": " commission",
+      "probability": 0.64707
+    },
+    {
+      "start": 80.9,
+      "end": 81.24,
+      "word": " per",
+      "probability": 0.86394
+    },
+    {
+      "start": 81.24,
+      "end": 81.58,
+      "word": " sale",
+      "probability": 0.99379
+    },
+    {
+      "start": 81.58,
+      "end": 82.1,
+      "word": " and",
+      "probability": 0.94468
+    },
+    {
+      "start": 82.1,
+      "end": 82.34,
+      "word": " brand",
+      "probability": 0.9814
+    },
+    {
+      "start": 82.34,
+      "end": 82.88,
+      "word": " subscriptions.",
+      "probability": 0.97128
+    },
+    {
+      "start": 84.02,
+      "end": 84.3,
+      "word": " Brands",
+      "probability": 0.82435
+    },
+    {
+      "start": 84.3,
+      "end": 84.76,
+      "word": " only",
+      "probability": 0.99483
+    },
+    {
+      "start": 84.76,
+      "end": 85.18,
+      "word": " pay",
+      "probability": 0.99077
+    },
+    {
+      "start": 85.18,
+      "end": 85.84,
+      "word": " when",
+      "probability": 0.97723
+    },
+    {
+      "start": 85.84,
+      "end": 86.06,
+      "word": " they",
+      "probability": 0.93975
+    },
+    {
+      "start": 86.06,
+      "end": 86.26,
+      "word": " see",
+      "probability": 0.95763
+    },
+    {
+      "start": 86.26,
+      "end": 86.58,
+      "word": " results.",
+      "probability": 0.9614
+    },
+    {
+      "start": 87.54,
+      "end": 87.64,
+      "word": " We",
+      "probability": 0.98646
+    },
+    {
+      "start": 87.64,
+      "end": 87.96,
+      "word": " start",
+      "probability": 0.99091
+    },
+    {
+      "start": 87.96,
+      "end": 88.24,
+      "word": " with",
+      "probability": 0.99613
+    },
+    {
+      "start": 88.24,
+      "end": 88.9,
+      "word": " zero",
+      "probability": 0.59724
+    },
+    {
+      "start": 88.9,
+      "end": 89.16,
+      "word": " fees",
+      "probability": 0.98976
+    },
+    {
+      "start": 89.16,
+      "end": 89.4,
+      "word": " for",
+      "probability": 0.9936
+    },
+    {
+      "start": 89.4,
+      "end": 89.58,
+      "word": " the",
+      "probability": 0.99544
+    },
+    {
+      "start": 89.58,
+      "end": 89.92,
+      "word": " first",
+      "probability": 0.96828
+    },
+    {
+      "start": 89.92,
+      "end": 90.16,
+      "word": " six",
+      "probability": 0.76128
+    },
+    {
+      "start": 90.16,
+      "end": 90.46,
+      "word": " months",
+      "probability": 0.99512
+    },
+    {
+      "start": 90.46,
+      "end": 91.06,
+      "word": " and",
+      "probability": 0.89912
+    },
+    {
+      "start": 91.06,
+      "end": 91.3,
+      "word": " then",
+      "probability": 0.99116
+    },
+    {
+      "start": 91.3,
+      "end": 91.58,
+      "word": " scale",
+      "probability": 0.99336
+    },
+    {
+      "start": 91.58,
+      "end": 92.02,
+      "word": " as",
+      "probability": 0.99014
+    },
+    {
+      "start": 92.02,
+      "end": 92.2,
+      "word": " the",
+      "probability": 0.99446
+    },
+    {
+      "start": 92.2,
+      "end": 92.42,
+      "word": " brand",
+      "probability": 0.99116
+    },
+    {
+      "start": 92.42,
+      "end": 92.76,
+      "word": " grows.",
+      "probability": 0.90366
+    },
+    {
+      "start": 94.28,
+      "end": 94.4,
+      "word": " I",
+      "probability": 0.98136
+    },
+    {
+      "start": 94.4,
+      "end": 94.54,
+      "word": " am",
+      "probability": 0.93389
+    },
+    {
+      "start": 94.54,
+      "end": 95.08,
+      "word": " Gitanjali,",
+      "probability": 0.67032
+    },
+    {
+      "start": 95.34,
+      "end": 95.68,
+      "word": " CEO",
+      "probability": 0.99163
+    },
+    {
+      "start": 95.68,
+      "end": 95.92,
+      "word": " of",
+      "probability": 0.98441
+    },
+    {
+      "start": 95.92,
+      "end": 96.12,
+      "word": " Wipe",
+      "probability": 0.88703
+    },
+    {
+      "start": 96.12,
+      "end": 96.6,
+      "word": " with",
+      "probability": 0.63878
+    },
+    {
+      "start": 96.6,
+      "end": 96.88,
+      "word": " 10",
+      "probability": 0.93545
+    },
+    {
+      "start": 96.88,
+      "end": 97.08,
+      "word": " plus",
+      "probability": 0.67116
+    },
+    {
+      "start": 97.08,
+      "end": 97.3,
+      "word": " year",
+      "probability": 0.93899
+    },
+    {
+      "start": 97.3,
+      "end": 97.44,
+      "word": " of",
+      "probability": 0.97593
+    },
+    {
+      "start": 97.44,
+      "end": 97.74,
+      "word": " experience",
+      "probability": 0.98874
+    },
+    {
+      "start": 97.74,
+      "end": 98.52,
+      "word": " in",
+      "probability": 0.98798
+    },
+    {
+      "start": 98.52,
+      "end": 98.84,
+      "word": " software",
+      "probability": 0.97969
+    },
+    {
+      "start": 98.84,
+      "end": 99.46,
+      "word": " marketing",
+      "probability": 0.5648
+    },
+    {
+      "start": 99.46,
+      "end": 99.88,
+      "word": " and",
+      "probability": 0.95439
+    },
+    {
+      "start": 99.88,
+      "end": 100.04,
+      "word": " e",
+      "probability": 0.95006
+    },
+    {
+      "start": 100.04,
+      "end": 100.28,
+      "word": "-commerce.",
+      "probability": 0.90482
+    },
+    {
+      "start": 101.12,
+      "end": 101.14,
+      "word": " My",
+      "probability": 0.98897
+    },
+    {
+      "start": 101.14,
+      "end": 101.34,
+      "word": " co",
+      "probability": 0.92538
+    },
+    {
+      "start": 101.34,
+      "end": 101.84,
+      "word": "-founder",
+      "probability": 0.96949
+    },
+    {
+      "start": 101.84,
+      "end": 102.34,
+      "word": " Pavan",
+      "probability": 0.4417
+    },
+    {
+      "start": 102.34,
+      "end": 102.7,
+      "word": " is",
+      "probability": 0.96078
+    },
+    {
+      "start": 102.7,
+      "end": 102.92,
+      "word": " our",
+      "probability": 0.9919
+    },
+    {
+      "start": 102.92,
+      "end": 103.42,
+      "word": " CTO,",
+      "probability": 0.98542
+    },
+    {
+      "start": 103.88,
+      "end": 103.96,
+      "word": " an",
+      "probability": 0.90176
+    },
+    {
+      "start": 103.96,
+      "end": 104.38,
+      "word": " expert",
+      "probability": 0.34642
+    },
+    {
+      "start": 104.38,
+      "end": 104.66,
+      "word": " in",
+      "probability": 0.95408
+    },
+    {
+      "start": 104.66,
+      "end": 104.92,
+      "word": " product",
+      "probability": 0.94995
+    },
+    {
+      "start": 104.92,
+      "end": 105.36,
+      "word": " design",
+      "probability": 0.98649
+    },
+    {
+      "start": 105.36,
+      "end": 105.82,
+      "word": " and",
+      "probability": 0.98584
+    },
+    {
+      "start": 105.82,
+      "end": 106.04,
+      "word": " AI.",
+      "probability": 0.32946
+    },
+    {
+      "start": 106.76,
+      "end": 106.84,
+      "word": " I",
+      "probability": 0.96539
+    },
+    {
+      "start": 106.84,
+      "end": 107.08,
+      "word": " hope",
+      "probability": 0.99009
+    },
+    {
+      "start": 107.08,
+      "end": 107.3,
+      "word": " to",
+      "probability": 0.90549
+    },
+    {
+      "start": 107.3,
+      "end": 107.58,
+      "word": " share",
+      "probability": 0.9946
+    },
+    {
+      "start": 107.58,
+      "end": 107.88,
+      "word": " more",
+      "probability": 0.97882
+    },
+    {
+      "start": 107.88,
+      "end": 108.14,
+      "word": " with",
+      "probability": 0.97322
+    },
+    {
+      "start": 108.14,
+      "end": 108.28,
+      "word": " you",
+      "probability": 0.99709
+    },
+    {
+      "start": 108.28,
+      "end": 108.66,
+      "word": " soon.",
+      "probability": 0.97095
+    },
+    {
+      "start": 109.28,
+      "end": 109.34,
+      "word": " With",
+      "probability": 0.71638
+    },
+    {
+      "start": 109.34,
+      "end": 109.7,
+      "word": " Vibe,",
+      "probability": 0.31605
+    },
+    {
+      "start": 110.14,
+      "end": 110.28,
+      "word": " shoppers",
+      "probability": 0.93576
+    },
+    {
+      "start": 110.28,
+      "end": 110.76,
+      "word": " help",
+      "probability": 0.88939
+    },
+    {
+      "start": 110.76,
+      "end": 111.08,
+      "word": " brands",
+      "probability": 0.98845
+    },
+    {
+      "start": 111.08,
+      "end": 111.54,
+      "word": " grow.",
+      "probability": 0.99251
+    },
+    {
+      "start": 112.62,
+      "end": 112.86,
+      "word": " big",
+      "probability": 0.94258
+    },
+    {
+      "start": 112.86,
+      "end": 113.16,
+      "word": " ad",
+      "probability": 0.94484
+    },
+    {
+      "start": 113.16,
+      "end": 113.5,
+      "word": " spend,",
+      "probability": 0.91602
+    },
+    {
+      "start": 113.88,
+      "end": 114.18,
+      "word": " just",
+      "probability": 0.96078
+    },
+    {
+      "start": 114.18,
+      "end": 114.56,
+      "word": " real",
+      "probability": 0.96663
+    },
+    {
+      "start": 114.56,
+      "end": 115.06,
+      "word": " people",
+      "probability": 0.99245
+    },
+    {
+      "start": 115.06,
+      "end": 115.7,
+      "word": " sharing",
+      "probability": 0.89754
+    },
+    {
+      "start": 115.7,
+      "end": 116.42,
+      "word": " what",
+      "probability": 0.86725
+    },
+    {
+      "start": 116.42,
+      "end": 116.68,
+      "word": " they",
+      "probability": 0.97964
+    },
+    {
+      "start": 116.68,
+      "end": 116.9,
+      "word": " love.",
+      "probability": 0.98209
+    },
+    {
+      "start": 117.72,
+      "end": 117.94,
+      "word": " Let's",
+      "probability": 0.92566
+    },
+    {
+      "start": 117.94,
+      "end": 118.14,
+      "word": " make",
+      "probability": 0.9701
+    },
+    {
+      "start": 118.14,
+      "end": 118.4,
+      "word": " growth",
+      "probability": 0.99042
+    },
+    {
+      "start": 118.4,
+      "end": 118.76,
+      "word": " simple.",
+      "probability": 0.98631
+    },
+    {
+      "start": 119.62,
+      "end": 119.94,
+      "word": " Vibe.",
+      "probability": 0.94824
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.3,
+      "end": 3.76,
+      "text": " Many small brands are not growing, nor due to bad products."
+    },
+    {
+      "start": 4.28,
+      "end": 9.96,
+      "text": " They rely too much on ads for promotions, what if their own customers could drive the growth."
+    },
+    {
+      "start": 12.46,
+      "end": 16.88,
+      "text": " Small brands know, refills work, but they don't know how to leverage them."
+    },
+    {
+      "start": 17.34,
+      "end": 21.76,
+      "text": " They believe in the power of word of mouth, but they are not making the most of it."
+    },
+    {
+      "start": 22.46,
+      "end": 26.58,
+      "text": " They are spending a lot on promotions, but fail to reach their target market."
+    },
+    {
+      "start": 27.9,
+      "end": 29.62,
+      "text": " That's where white comes in."
+    },
+    {
+      "start": 29.62,
+      "end": 36.62,
+      "text": " Why is a SaaS platform that pays shoppers to promote brand products through word of mouth"
+    },
+    {
+      "start": 37.03,
+      "end": 39.24,
+      "text": " with no upfront cost to the brand?"
+    },
+    {
+      "start": 40.26,
+      "end": 44.22,
+      "text": " Word of mouth is more trusted than any other ads."
+    },
+    {
+      "start": 45.31,
+      "end": 51.68,
+      "text": " Paying shoppers for sharing products, we increase brand sales with less promotional cost."
+    },
+    {
+      "start": 52.5,
+      "end": 59.1,
+      "text": " It's a win-win for both, for brands more sale low risk, for shoppers real rewards for"
+    },
+    {
+      "start": 59.1,
+      "end": 63.86,
+      "text": " real influence, Y-based performance based and designed to scale model."
+    },
+    {
+      "start": 65.56,
+      "end": 72.08,
+      "text": " We are focusing on Zanzee and Young Millennial shoppers, our beachhead market is small to"
+    },
+    {
+      "start": 72.08,
+      "end": 73.16,
+      "text": " mid-size fashion brands."
+    },
+    {
+      "start": 74.1,
+      "end": 77.38,
+      "text": " We are targeting $200 million early market opportunity."
+    },
+    {
+      "start": 77.38,
+      "end": 84.76,
+      "text": " opportunity. Wipe earns money through commission per sale and brand subscriptions. Brands only"
+    },
+    {
+      "start": 84.76,
+      "end": 91.58,
+      "text": " pay when they see results. We start with zero fees for the first six months and then scale"
+    },
+    {
+      "start": 91.58,
+      "end": 98.84,
+      "text": " as the brand grows. I am Gitanjali, CEO of Wipe with 10 plus year of experience in software"
+    },
+    {
+      "start": 98.84,
+      "end": 105.82,
+      "text": " marketing and e-commerce. My co-founder Pavan is our CTO, an expert in product design and"
+    },
+    {
+      "start": 105.82,
+      "end": 113.16,
+      "text": " AI. I hope to share more with you soon. With Vibe, shoppers help brands grow. No big ad"
+    },
+    {
+      "start": 113.16,
+      "end": 119.94,
+      "text": " spend, just real people sharing what they love. Let's make growth simple. Join Vibe."
+    }
+  ],
+  "created_at": "2026-12-07T13:29:31.473421+08:00"
+}

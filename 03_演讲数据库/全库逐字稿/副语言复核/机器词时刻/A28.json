@@ -1,0 +1,1930 @@
+{
+  "video_id": "A28",
+  "audio_sha256": "0be68028d53626fdc515d6ad09f14a6e1b9916bc00c9ef7a1c321e50517aa130",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 1.65,
+      "end": 2.09,
+      "word": " Did",
+      "probability": 0.72502
+    },
+    {
+      "start": 2.09,
+      "end": 2.27,
+      "word": " you",
+      "probability": 0.99606
+    },
+    {
+      "start": 2.27,
+      "end": 2.49,
+      "word": " know",
+      "probability": 0.99699
+    },
+    {
+      "start": 2.49,
+      "end": 2.73,
+      "word": " that",
+      "probability": 0.95697
+    },
+    {
+      "start": 2.73,
+      "end": 2.89,
+      "word": " in",
+      "probability": 0.9677
+    },
+    {
+      "start": 2.89,
+      "end": 3.61,
+      "word": " 2025,",
+      "probability": 0.98765
+    },
+    {
+      "start": 3.61,
+      "end": 4.13,
+      "word": " over",
+      "probability": 0.98496
+    },
+    {
+      "start": 4.13,
+      "end": 4.51,
+      "word": " 300",
+      "probability": 0.98491
+    },
+    {
+      "start": 4.51,
+      "end": 5.21,
+      "word": ",000",
+      "probability": 0.96241
+    },
+    {
+      "start": 5.21,
+      "end": 5.43,
+      "word": " new",
+      "probability": 0.98543
+    },
+    {
+      "start": 5.43,
+      "end": 5.73,
+      "word": " cases",
+      "probability": 0.99868
+    },
+    {
+      "start": 5.73,
+      "end": 5.99,
+      "word": " of",
+      "probability": 0.96687
+    },
+    {
+      "start": 5.99,
+      "end": 6.15,
+      "word": " breast",
+      "probability": 0.99884
+    },
+    {
+      "start": 6.15,
+      "end": 6.45,
+      "word": " cancer",
+      "probability": 0.99787
+    },
+    {
+      "start": 6.45,
+      "end": 7.01,
+      "word": " having",
+      "probability": 0.35188
+    },
+    {
+      "start": 7.01,
+      "end": 7.37,
+      "word": " diagnosed",
+      "probability": 0.99744
+    },
+    {
+      "start": 7.37,
+      "end": 7.83,
+      "word": " the",
+      "probability": 0.82476
+    },
+    {
+      "start": 7.83,
+      "end": 7.97,
+      "word": " U",
+      "probability": 0.45775
+    },
+    {
+      "start": 7.97,
+      "end": 8.33,
+      "word": ".S.",
+      "probability": 0.99755
+    },
+    {
+      "start": 8.87,
+      "end": 9.03,
+      "word": " Breast",
+      "probability": 0.9592
+    },
+    {
+      "start": 9.03,
+      "end": 9.31,
+      "word": " cancer",
+      "probability": 0.88264
+    },
+    {
+      "start": 9.31,
+      "end": 9.73,
+      "word": " is",
+      "probability": 0.99739
+    },
+    {
+      "start": 9.73,
+      "end": 9.89,
+      "word": " the",
+      "probability": 0.99696
+    },
+    {
+      "start": 9.89,
+      "end": 10.09,
+      "word": " most",
+      "probability": 0.99784
+    },
+    {
+      "start": 10.09,
+      "end": 10.49,
+      "word": " common",
+      "probability": 0.99644
+    },
+    {
+      "start": 10.49,
+      "end": 11.13,
+      "word": " cancer",
+      "probability": 0.99363
+    },
+    {
+      "start": 11.13,
+      "end": 11.39,
+      "word": " in",
+      "probability": 0.99587
+    },
+    {
+      "start": 11.39,
+      "end": 11.69,
+      "word": " women,",
+      "probability": 0.98522
+    },
+    {
+      "start": 11.69,
+      "end": 12.33,
+      "word": " accounting",
+      "probability": 0.97654
+    },
+    {
+      "start": 12.33,
+      "end": 12.71,
+      "word": " for",
+      "probability": 0.99898
+    },
+    {
+      "start": 12.71,
+      "end": 12.95,
+      "word": " nearly",
+      "probability": 0.99706
+    },
+    {
+      "start": 12.95,
+      "end": 13.35,
+      "word": " one",
+      "probability": 0.80896
+    },
+    {
+      "start": 13.35,
+      "end": 13.63,
+      "word": "-thirds",
+      "probability": 0.87272
+    },
+    {
+      "start": 13.63,
+      "end": 13.89,
+      "word": " of",
+      "probability": 0.99467
+    },
+    {
+      "start": 13.89,
+      "end": 14.19,
+      "word": " all",
+      "probability": 0.9862
+    },
+    {
+      "start": 14.19,
+      "end": 14.55,
+      "word": " female",
+      "probability": 0.98299
+    },
+    {
+      "start": 14.55,
+      "end": 14.95,
+      "word": " cancer",
+      "probability": 0.98609
+    },
+    {
+      "start": 14.95,
+      "end": 15.49,
+      "word": " cases",
+      "probability": 0.99872
+    },
+    {
+      "start": 15.49,
+      "end": 15.73,
+      "word": " each",
+      "probability": 0.99173
+    },
+    {
+      "start": 15.73,
+      "end": 16.05,
+      "word": " year.",
+      "probability": 0.99936
+    },
+    {
+      "start": 16.51,
+      "end": 16.59,
+      "word": " There",
+      "probability": 0.87489
+    },
+    {
+      "start": 16.59,
+      "end": 16.71,
+      "word": " are",
+      "probability": 0.99762
+    },
+    {
+      "start": 16.71,
+      "end": 16.93,
+      "word": " four",
+      "probability": 0.96717
+    },
+    {
+      "start": 16.93,
+      "end": 17.49,
+      "word": " subtypes",
+      "probability": 0.98364
+    },
+    {
+      "start": 17.49,
+      "end": 17.85,
+      "word": " of",
+      "probability": 0.99855
+    },
+    {
+      "start": 17.85,
+      "end": 18.01,
+      "word": " breast",
+      "probability": 0.99504
+    },
+    {
+      "start": 18.01,
+      "end": 18.55,
+      "word": " cancer,",
+      "probability": 0.99892
+    },
+    {
+      "start": 18.79,
+      "end": 18.91,
+      "word": " and",
+      "probability": 0.99097
+    },
+    {
+      "start": 18.91,
+      "end": 19.13,
+      "word": " among",
+      "probability": 0.99748
+    },
+    {
+      "start": 19.13,
+      "end": 19.49,
+      "word": " them,",
+      "probability": 0.99853
+    },
+    {
+      "start": 19.51,
+      "end": 19.91,
+      "word": " there's",
+      "probability": 0.90064
+    },
+    {
+      "start": 19.91,
+      "end": 20.15,
+      "word": " one",
+      "probability": 0.99846
+    },
+    {
+      "start": 20.15,
+      "end": 20.31,
+      "word": " that",
+      "probability": 0.99739
+    },
+    {
+      "start": 20.31,
+      "end": 20.43,
+      "word": " is",
+      "probability": 0.98834
+    },
+    {
+      "start": 20.43,
+      "end": 20.85,
+      "word": " particularly",
+      "probability": 0.99553
+    },
+    {
+      "start": 20.85,
+      "end": 21.63,
+      "word": " aggressive,",
+      "probability": 0.99666
+    },
+    {
+      "start": 22.21,
+      "end": 22.45,
+      "word": " triple",
+      "probability": 0.91252
+    },
+    {
+      "start": 22.45,
+      "end": 22.69,
+      "word": " negative",
+      "probability": 0.59725
+    },
+    {
+      "start": 22.69,
+      "end": 23.05,
+      "word": " breast",
+      "probability": 0.99525
+    },
+    {
+      "start": 23.05,
+      "end": 23.55,
+      "word": " cancer,",
+      "probability": 0.99921
+    },
+    {
+      "start": 23.79,
+      "end": 23.91,
+      "word": " or",
+      "probability": 0.99861
+    },
+    {
+      "start": 23.91,
+      "end": 24.53,
+      "word": " TNBC",
+      "probability": 0.55807
+    },
+    {
+      "start": 24.53,
+      "end": 24.97,
+      "word": " for",
+      "probability": 0.80513
+    },
+    {
+      "start": 24.97,
+      "end": 25.21,
+      "word": " short.",
+      "probability": 0.98121
+    },
+    {
+      "start": 25.21,
+      "end": 26.05,
+      "word": " Unlike",
+      "probability": 0.45522
+    },
+    {
+      "start": 26.05,
+      "end": 26.25,
+      "word": " other",
+      "probability": 0.99693
+    },
+    {
+      "start": 26.25,
+      "end": 26.57,
+      "word": " forms",
+      "probability": 0.99363
+    },
+    {
+      "start": 26.57,
+      "end": 26.79,
+      "word": " of",
+      "probability": 0.99723
+    },
+    {
+      "start": 26.79,
+      "end": 26.93,
+      "word": " breast",
+      "probability": 0.99908
+    },
+    {
+      "start": 26.93,
+      "end": 27.41,
+      "word": " cancer,",
+      "probability": 0.9969
+    },
+    {
+      "start": 27.71,
+      "end": 28.21,
+      "word": " TNBC",
+      "probability": 0.37741
+    },
+    {
+      "start": 28.21,
+      "end": 28.69,
+      "word": " grows",
+      "probability": 0.98887
+    },
+    {
+      "start": 28.69,
+      "end": 29.01,
+      "word": " and",
+      "probability": 0.94077
+    },
+    {
+      "start": 29.01,
+      "end": 29.23,
+      "word": " spreads",
+      "probability": 0.97734
+    },
+    {
+      "start": 29.23,
+      "end": 29.85,
+      "word": " faster,",
+      "probability": 0.99851
+    },
+    {
+      "start": 30.29,
+      "end": 30.39,
+      "word": " has",
+      "probability": 0.94724
+    },
+    {
+      "start": 30.39,
+      "end": 30.69,
+      "word": " spirit",
+      "probability": 0.14435
+    },
+    {
+      "start": 30.69,
+      "end": 31.05,
+      "word": " treatment",
+      "probability": 0.93895
+    },
+    {
+      "start": 31.05,
+      "end": 31.51,
+      "word": " options",
+      "probability": 0.99248
+    },
+    {
+      "start": 31.51,
+      "end": 31.97,
+      "word": " and",
+      "probability": 0.62434
+    },
+    {
+      "start": 31.97,
+      "end": 32.31,
+      "word": " often",
+      "probability": 0.99271
+    },
+    {
+      "start": 32.31,
+      "end": 32.61,
+      "word": " comes",
+      "probability": 0.99266
+    },
+    {
+      "start": 32.61,
+      "end": 32.89,
+      "word": " with",
+      "probability": 0.99193
+    },
+    {
+      "start": 32.89,
+      "end": 32.97,
+      "word": " a",
+      "probability": 0.90157
+    },
+    {
+      "start": 32.97,
+      "end": 33.19,
+      "word": " poor",
+      "probability": 0.97567
+    },
+    {
+      "start": 33.19,
+      "end": 33.59,
+      "word": " diagnosis.",
+      "probability": 0.9861
+    },
+    {
+      "start": 34.61,
+      "end": 34.85,
+      "word": " That's",
+      "probability": 0.9629
+    },
+    {
+      "start": 34.85,
+      "end": 34.97,
+      "word": " why",
+      "probability": 0.9533
+    },
+    {
+      "start": 34.97,
+      "end": 35.11,
+      "word": " my",
+      "probability": 0.99639
+    },
+    {
+      "start": 35.11,
+      "end": 35.43,
+      "word": " research",
+      "probability": 0.99296
+    },
+    {
+      "start": 35.43,
+      "end": 35.95,
+      "word": " focuses",
+      "probability": 0.98673
+    },
+    {
+      "start": 35.95,
+      "end": 36.25,
+      "word": " on",
+      "probability": 0.99431
+    },
+    {
+      "start": 36.25,
+      "end": 36.51,
+      "word": " finding",
+      "probability": 0.99488
+    },
+    {
+      "start": 36.51,
+      "end": 36.85,
+      "word": " better",
+      "probability": 0.99439
+    },
+    {
+      "start": 36.85,
+      "end": 37.19,
+      "word": " treatments",
+      "probability": 0.99407
+    },
+    {
+      "start": 37.19,
+      "end": 37.67,
+      "word": " for",
+      "probability": 0.99663
+    },
+    {
+      "start": 37.67,
+      "end": 37.85,
+      "word": " this",
+      "probability": 0.95837
+    },
+    {
+      "start": 37.85,
+      "end": 38.05,
+      "word": " deadly",
+      "probability": 0.97144
+    },
+    {
+      "start": 38.05,
+      "end": 38.53,
+      "word": " disease.",
+      "probability": 0.998
+    },
+    {
+      "start": 39.69,
+      "end": 40.03,
+      "word": " My",
+      "probability": 0.94699
+    },
+    {
+      "start": 40.03,
+      "end": 40.23,
+      "word": " name",
+      "probability": 0.99476
+    },
+    {
+      "start": 40.23,
+      "end": 40.43,
+      "word": " is",
+      "probability": 0.99834
+    },
+    {
+      "start": 40.43,
+      "end": 40.63,
+      "word": " Rika",
+      "probability": 0.66976
+    },
+    {
+      "start": 40.63,
+      "end": 41.09,
+      "word": " Crowe",
+      "probability": 0.45741
+    },
+    {
+      "start": 41.09,
+      "end": 41.33,
+      "word": " and",
+      "probability": 0.51828
+    },
+    {
+      "start": 41.33,
+      "end": 41.55,
+      "word": " this",
+      "probability": 0.97998
+    },
+    {
+      "start": 41.55,
+      "end": 41.73,
+      "word": " past",
+      "probability": 0.97437
+    },
+    {
+      "start": 41.73,
+      "end": 42.09,
+      "word": " summer",
+      "probability": 0.99596
+    },
+    {
+      "start": 42.09,
+      "end": 42.41,
+      "word": " I",
+      "probability": 0.5721
+    },
+    {
+      "start": 42.41,
+      "end": 42.67,
+      "word": " conducted",
+      "probability": 0.95674
+    },
+    {
+      "start": 42.67,
+      "end": 43.25,
+      "word": " research",
+      "probability": 0.94921
+    },
+    {
+      "start": 43.25,
+      "end": 43.67,
+      "word": " at",
+      "probability": 0.99438
+    },
+    {
+      "start": 43.67,
+      "end": 43.83,
+      "word": " the",
+      "probability": 0.95661
+    },
+    {
+      "start": 43.83,
+      "end": 43.97,
+      "word": " Montgomery",
+      "probability": 0.72288
+    },
+    {
+      "start": 43.97,
+      "end": 44.55,
+      "word": " Medical",
+      "probability": 0.9646
+    },
+    {
+      "start": 44.55,
+      "end": 45.03,
+      "word": " School.",
+      "probability": 0.98778
+    },
+    {
+      "start": 45.55,
+      "end": 45.63,
+      "word": " My",
+      "probability": 0.98007
+    },
+    {
+      "start": 45.63,
+      "end": 46.03,
+      "word": " project",
+      "probability": 0.99366
+    },
+    {
+      "start": 46.03,
+      "end": 46.73,
+      "word": " investigates",
+      "probability": 0.99175
+    },
+    {
+      "start": 46.73,
+      "end": 47.13,
+      "word": " the",
+      "probability": 0.99646
+    },
+    {
+      "start": 47.13,
+      "end": 47.51,
+      "word": " effectiveness",
+      "probability": 0.99888
+    },
+    {
+      "start": 47.51,
+      "end": 48.03,
+      "word": " of",
+      "probability": 0.99776
+    },
+    {
+      "start": 48.03,
+      "end": 48.43,
+      "word": " FDA",
+      "probability": 0.98948
+    },
+    {
+      "start": 48.43,
+      "end": 48.79,
+      "word": "-approved",
+      "probability": 0.82288
+    },
+    {
+      "start": 48.79,
+      "end": 49.25,
+      "word": " drugs,",
+      "probability": 0.99884
+    },
+    {
+      "start": 49.61,
+      "end": 49.63,
+      "word": " a",
+      "probability": 0.45423
+    },
+    {
+      "start": 49.63,
+      "end": 50.35,
+      "word": " bemacyclib",
+      "probability": 0.43409
+    },
+    {
+      "start": 50.35,
+      "end": 50.69,
+      "word": " and",
+      "probability": 0.80317
+    },
+    {
+      "start": 50.69,
+      "end": 51.23,
+      "word": " pajanib,",
+      "probability": 0.45481
+    },
+    {
+      "start": 51.45,
+      "end": 51.53,
+      "word": " and",
+      "probability": 0.6093
+    },
+    {
+      "start": 51.53,
+      "end": 51.85,
+      "word": " targeting",
+      "probability": 0.99159
+    },
+    {
+      "start": 51.85,
+      "end": 52.29,
+      "word": " key",
+      "probability": 0.90331
+    },
+    {
+      "start": 52.29,
+      "end": 52.75,
+      "word": " signaling",
+      "probability": 0.9848
+    },
+    {
+      "start": 52.75,
+      "end": 53.17,
+      "word": " pathways",
+      "probability": 0.98183
+    },
+    {
+      "start": 53.17,
+      "end": 53.73,
+      "word": " that",
+      "probability": 0.98515
+    },
+    {
+      "start": 53.73,
+      "end": 53.97,
+      "word": " drive",
+      "probability": 0.9583
+    },
+    {
+      "start": 53.97,
+      "end": 54.53,
+      "word": " uncontrolled",
+      "probability": 0.99193
+    },
+    {
+      "start": 54.53,
+      "end": 54.97,
+      "word": " cell",
+      "probability": 0.8754
+    },
+    {
+      "start": 54.97,
+      "end": 55.31,
+      "word": " growth",
+      "probability": 0.99912
+    },
+    {
+      "start": 55.31,
+      "end": 55.63,
+      "word": " and",
+      "probability": 0.9591
+    },
+    {
+      "start": 55.63,
+      "end": 55.83,
+      "word": " breast",
+      "probability": 0.9967
+    },
+    {
+      "start": 55.83,
+      "end": 56.29,
+      "word": " cancer",
+      "probability": 0.99268
+    },
+    {
+      "start": 56.29,
+      "end": 56.57,
+      "word": " progression.",
+      "probability": 0.99507
+    },
+    {
+      "start": 57.47,
+      "end": 57.75,
+      "word": " So,",
+      "probability": 0.87892
+    },
+    {
+      "start": 58.15,
+      "end": 58.37,
+      "word": " how",
+      "probability": 0.97827
+    },
+    {
+      "start": 58.37,
+      "end": 58.47,
+      "word": " do",
+      "probability": 0.99743
+    },
+    {
+      "start": 58.47,
+      "end": 58.57,
+      "word": " we",
+      "probability": 0.99581
+    },
+    {
+      "start": 58.57,
+      "end": 58.79,
+      "word": " test",
+      "probability": 0.99371
+    },
+    {
+      "start": 58.79,
+      "end": 59.09,
+      "word": " if",
+      "probability": 0.90415
+    },
+    {
+      "start": 59.09,
+      "end": 59.17,
+      "word": " a",
+      "probability": 0.99679
+    },
+    {
+      "start": 59.17,
+      "end": 59.35,
+      "word": " drug",
+      "probability": 0.99756
+    },
+    {
+      "start": 59.35,
+      "end": 59.69,
+      "word": " works",
+      "probability": 0.39474
+    },
+    {
+      "start": 59.69,
+      "end": 60.13,
+      "word": " against",
+      "probability": 0.99823
+    },
+    {
+      "start": 60.13,
+      "end": 60.75,
+      "word": " cancer?",
+      "probability": 0.99888
+    },
+    {
+      "start": 61.87,
+      "end": 62.15,
+      "word": " We",
+      "probability": 0.87092
+    },
+    {
+      "start": 62.15,
+      "end": 62.37,
+      "word": " start",
+      "probability": 0.9947
+    },
+    {
+      "start": 62.37,
+      "end": 62.61,
+      "word": " by",
+      "probability": 0.99871
+    },
+    {
+      "start": 62.61,
+      "end": 62.87,
+      "word": " growing",
+      "probability": 0.99339
+    },
+    {
+      "start": 62.87,
+      "end": 63.17,
+      "word": " breast",
+      "probability": 0.99544
+    },
+    {
+      "start": 63.17,
+      "end": 63.53,
+      "word": " cancer",
+      "probability": 0.98
+    },
+    {
+      "start": 63.53,
+      "end": 63.97,
+      "word": " cells",
+      "probability": 0.99905
+    },
+    {
+      "start": 63.97,
+      "end": 64.17,
+      "word": " in",
+      "probability": 0.99468
+    },
+    {
+      "start": 64.17,
+      "end": 64.29,
+      "word": " the",
+      "probability": 0.98977
+    },
+    {
+      "start": 64.29,
+      "end": 64.55,
+      "word": " lab,",
+      "probability": 0.99553
+    },
+    {
+      "start": 64.77,
+      "end": 64.85,
+      "word": " a",
+      "probability": 0.9972
+    },
+    {
+      "start": 64.85,
+      "end": 65.19,
+      "word": " process",
+      "probability": 0.99323
+    },
+    {
+      "start": 65.19,
+      "end": 65.51,
+      "word": " called",
+      "probability": 0.99911
+    },
+    {
+      "start": 65.51,
+      "end": 65.81,
+      "word": " cell",
+      "probability": 0.98428
+    },
+    {
+      "start": 65.81,
+      "end": 66.21,
+      "word": " culture.",
+      "probability": 0.99622
+    },
+    {
+      "start": 66.95,
+      "end": 67.01,
+      "word": " I",
+      "probability": 0.99484
+    },
+    {
+      "start": 67.01,
+      "end": 67.21,
+      "word": " then",
+      "probability": 0.99401
+    },
+    {
+      "start": 67.21,
+      "end": 67.51,
+      "word": " carefully",
+      "probability": 0.99683
+    },
+    {
+      "start": 67.51,
+      "end": 68.05,
+      "word": " place",
+      "probability": 0.90648
+    },
+    {
+      "start": 68.05,
+      "end": 68.27,
+      "word": " these",
+      "probability": 0.9738
+    },
+    {
+      "start": 68.27,
+      "end": 68.59,
+      "word": " cells",
+      "probability": 0.99877
+    },
+    {
+      "start": 68.59,
+      "end": 68.97,
+      "word": " into",
+      "probability": 0.99582
+    },
+    {
+      "start": 68.97,
+      "end": 69.21,
+      "word": " multiple",
+      "probability": 0.99954
+    },
+    {
+      "start": 69.21,
+      "end": 69.65,
+      "word": " test",
+      "probability": 0.9912
+    },
+    {
+      "start": 69.65,
+      "end": 69.93,
+      "word": " plates.",
+      "probability": 0.98151
+    },
+    {
+      "start": 70.55,
+      "end": 70.77,
+      "word": " One",
+      "probability": 0.99158
+    },
+    {
+      "start": 70.77,
+      "end": 71.09,
+      "word": " plate",
+      "probability": 0.98963
+    },
+    {
+      "start": 71.09,
+      "end": 71.37,
+      "word": " tested",
+      "probability": 0.69392
+    },
+    {
+      "start": 71.37,
+      "end": 71.61,
+      "word": " the",
+      "probability": 0.99094
+    },
+    {
+      "start": 71.61,
+      "end": 71.79,
+      "word": " drug",
+      "probability": 0.48631
+    },
+    {
+      "start": 71.79,
+      "end": 72.25,
+      "word": " separately",
+      "probability": 0.998
+    },
+    {
+      "start": 72.25,
+      "end": 72.81,
+      "word": " while",
+      "probability": 0.46565
+    },
+    {
+      "start": 72.81,
+      "end": 73.07,
+      "word": " another",
+      "probability": 0.94901
+    },
+    {
+      "start": 73.07,
+      "end": 73.45,
+      "word": " tested",
+      "probability": 0.57328
+    },
+    {
+      "start": 73.45,
+      "end": 73.77,
+      "word": " them",
+      "probability": 0.99434
+    },
+    {
+      "start": 73.77,
+      "end": 74.07,
+      "word": " together",
+      "probability": 0.9985
+    },
+    {
+      "start": 74.07,
+      "end": 74.47,
+      "word": " to",
+      "probability": 0.99473
+    },
+    {
+      "start": 74.47,
+      "end": 74.67,
+      "word": " see",
+      "probability": 0.99953
+    },
+    {
+      "start": 74.67,
+      "end": 74.85,
+      "word": " if",
+      "probability": 0.99151
+    },
+    {
+      "start": 74.85,
+      "end": 74.97,
+      "word": " they",
+      "probability": 0.98897
+    },
+    {
+      "start": 74.97,
+      "end": 75.19,
+      "word": " worked",
+      "probability": 0.98793
+    },
+    {
+      "start": 75.19,
+      "end": 75.49,
+      "word": " better",
+      "probability": 0.99622
+    },
+    {
+      "start": 75.49,
+      "end": 75.73,
+      "word": " in",
+      "probability": 0.99635
+    },
+    {
+      "start": 75.73,
+      "end": 76.05,
+      "word": " combination.",
+      "probability": 0.99364
+    },
+    {
+      "start": 77.13,
+      "end": 77.73,
+      "word": " Next,",
+      "probability": 0.99313
+    },
+    {
+      "start": 77.87,
+      "end": 78.03,
+      "word": " I",
+      "probability": 0.99819
+    },
+    {
+      "start": 78.03,
+      "end": 78.25,
+      "word": " treated",
+      "probability": 0.57007
+    },
+    {
+      "start": 78.25,
+      "end": 78.51,
+      "word": " the",
+      "probability": 0.99296
+    },
+    {
+      "start": 78.51,
+      "end": 78.73,
+      "word": " cells",
+      "probability": 0.99897
+    },
+    {
+      "start": 78.73,
+      "end": 79.01,
+      "word": " with",
+      "probability": 0.99426
+    },
+    {
+      "start": 79.01,
+      "end": 79.27,
+      "word": " different",
+      "probability": 0.99179
+    },
+    {
+      "start": 79.27,
+      "end": 79.79,
+      "word": " doses",
+      "probability": 0.98449
+    },
+    {
+      "start": 79.79,
+      "end": 80.17,
+      "word": " of",
+      "probability": 0.48796
+    },
+    {
+      "start": 80.17,
+      "end": 80.25,
+      "word": " a",
+      "probability": 0.84047
+    },
+    {
+      "start": 80.25,
+      "end": 80.51,
+      "word": " Bemma",
+      "probability": 0.33136
+    },
+    {
+      "start": 80.51,
+      "end": 80.71,
+      "word": " side",
+      "probability": 0.07831
+    },
+    {
+      "start": 80.71,
+      "end": 80.95,
+      "word": " clip",
+      "probability": 0.23192
+    },
+    {
+      "start": 80.95,
+      "end": 81.23,
+      "word": " and",
+      "probability": 0.84711
+    },
+    {
+      "start": 81.23,
+      "end": 81.37,
+      "word": " for",
+      "probability": 0.54646
+    },
+    {
+      "start": 81.37,
+      "end": 81.85,
+      "word": " Dratinib",
+      "probability": 0.48209
+    },
+    {
+      "start": 81.85,
+      "end": 82.07,
+      "word": " to",
+      "probability": 0.96372
+    },
+    {
+      "start": 82.07,
+      "end": 82.27,
+      "word": " see",
+      "probability": 0.9974
+    },
+    {
+      "start": 82.27,
+      "end": 82.51,
+      "word": " how",
+      "probability": 0.99665
+    },
+    {
+      "start": 82.51,
+      "end": 82.67,
+      "word": " they",
+      "probability": 0.99099
+    },
+    {
+      "start": 82.67,
+      "end": 83.05,
+      "word": " affected",
+      "probability": 0.75883
+    },
+    {
+      "start": 83.05,
+      "end": 83.23,
+      "word": " the",
+      "probability": 0.98234
+    },
+    {
+      "start": 83.23,
+      "end": 83.45,
+      "word": " cells.",
+      "probability": 0.99798
+    },
+    {
+      "start": 84.25,
+      "end": 84.49,
+      "word": " After",
+      "probability": 0.98358
+    },
+    {
+      "start": 84.49,
+      "end": 84.79,
+      "word": " 48",
+      "probability": 0.95933
+    },
+    {
+      "start": 84.79,
+      "end": 85.29,
+      "word": " hours,",
+      "probability": 0.97633
+    },
+    {
+      "start": 85.29,
+      "end": 85.57,
+      "word": " they",
+      "probability": 0.94628
+    },
+    {
+      "start": 85.57,
+      "end": 85.81,
+      "word": " added",
+      "probability": 0.98631
+    },
+    {
+      "start": 85.81,
+      "end": 86.03,
+      "word": " a",
+      "probability": 0.97492
+    },
+    {
+      "start": 86.03,
+      "end": 86.31,
+      "word": " special",
+      "probability": 0.99478
+    },
+    {
+      "start": 86.31,
+      "end": 86.63,
+      "word": " dye",
+      "probability": 0.89366
+    },
+    {
+      "start": 86.63,
+      "end": 86.91,
+      "word": " which",
+      "probability": 0.76406
+    },
+    {
+      "start": 86.91,
+      "end": 87.21,
+      "word": " changed",
+      "probability": 0.76956
+    },
+    {
+      "start": 87.21,
+      "end": 87.63,
+      "word": " color",
+      "probability": 0.67052
+    },
+    {
+      "start": 87.63,
+      "end": 87.99,
+      "word": " based",
+      "probability": 0.98036
+    },
+    {
+      "start": 87.99,
+      "end": 88.29,
+      "word": " on",
+      "probability": 0.99558
+    },
+    {
+      "start": 88.29,
+      "end": 88.53,
+      "word": " cell",
+      "probability": 0.78742
+    },
+    {
+      "start": 88.53,
+      "end": 88.83,
+      "word": " survival.",
+      "probability": 0.98188
+    },
+    {
+      "start": 89.57,
+      "end": 89.73,
+      "word": " The",
+      "probability": 0.19318
+    },
+    {
+      "start": 89.73,
+      "end": 89.91,
+      "word": " darker",
+      "probability": 0.99749
+    },
+    {
+      "start": 89.91,
+      "end": 90.17,
+      "word": " the",
+      "probability": 0.97657
+    },
+    {
+      "start": 90.17,
+      "end": 90.43,
+      "word": " color,",
+      "probability": 0.99344
+    },
+    {
+      "start": 90.91,
+      "end": 90.97,
+      "word": " the",
+      "probability": 0.987
+    },
+    {
+      "start": 90.97,
+      "end": 91.15,
+      "word": " more",
+      "probability": 0.99413
+    },
+    {
+      "start": 91.15,
+      "end": 91.51,
+      "word": " cells",
+      "probability": 0.8433
+    },
+    {
+      "start": 91.51,
+      "end": 91.89,
+      "word": " survived",
+      "probability": 0.35227
+    },
+    {
+      "start": 91.89,
+      "end": 92.11,
+      "word": " the",
+      "probability": 0.93206
+    },
+    {
+      "start": 92.11,
+      "end": 92.31,
+      "word": " treatment.",
+      "probability": 0.99757
+    },
+    {
+      "start": 93.03,
+      "end": 93.21,
+      "word": " This",
+      "probability": 0.97521
+    },
+    {
+      "start": 93.21,
+      "end": 93.43,
+      "word": " allowed",
+      "probability": 0.86002
+    },
+    {
+      "start": 93.43,
+      "end": 93.65,
+      "word": " me",
+      "probability": 0.99651
+    },
+    {
+      "start": 93.65,
+      "end": 93.81,
+      "word": " to",
+      "probability": 0.99538
+    },
+    {
+      "start": 93.81,
+      "end": 94.03,
+      "word": " measure",
+      "probability": 0.99867
+    },
+    {
+      "start": 94.03,
+      "end": 94.33,
+      "word": " how",
+      "probability": 0.99789
+    },
+    {
+      "start": 94.33,
+      "end": 94.69,
+      "word": " effective",
+      "probability": 0.74271
+    },
+    {
+      "start": 94.69,
+      "end": 95.01,
+      "word": " each",
+      "probability": 0.99254
+    },
+    {
+      "start": 95.01,
+      "end": 95.25,
+      "word": " drug",
+      "probability": 0.73677
+    },
+    {
+      "start": 95.25,
+      "end": 95.53,
+      "word": " was",
+      "probability": 0.99924
+    },
+    {
+      "start": 95.53,
+      "end": 95.75,
+      "word": " of",
+      "probability": 0.88509
+    },
+    {
+      "start": 95.75,
+      "end": 95.97,
+      "word": " killing",
+      "probability": 0.9959
+    },
+    {
+      "start": 95.97,
+      "end": 96.31,
+      "word": " cancer",
+      "probability": 0.99396
+    },
+    {
+      "start": 96.31,
+      "end": 96.73,
+      "word": " cells.",
+      "probability": 0.9914
+    },
+    {
+      "start": 97.43,
+      "end": 97.99,
+      "word": " Cancer",
+      "probability": 0.2382
+    },
+    {
+      "start": 97.99,
+      "end": 98.21,
+      "word": " has",
+      "probability": 0.65338
+    },
+    {
+      "start": 98.21,
+      "end": 98.45,
+      "word": " affected",
+      "probability": 0.98456
+    },
+    {
+      "start": 98.45,
+      "end": 98.83,
+      "word": " my",
+      "probability": 0.99717
+    },
+    {
+      "start": 98.83,
+      "end": 99.11,
+      "word": " family",
+      "probability": 0.99516
+    },
+    {
+      "start": 99.11,
+      "end": 99.49,
+      "word": " personally,",
+      "probability": 0.68746
+    },
+    {
+      "start": 99.99,
+      "end": 100.09,
+      "word": " and",
+      "probability": 0.98776
+    },
+    {
+      "start": 100.09,
+      "end": 100.27,
+      "word": " I",
+      "probability": 0.99511
+    },
+    {
+      "start": 100.27,
+      "end": 100.41,
+      "word": " know",
+      "probability": 0.99767
+    },
+    {
+      "start": 100.41,
+      "end": 100.65,
+      "word": " so",
+      "probability": 0.9962
+    },
+    {
+      "start": 100.65,
+      "end": 100.87,
+      "word": " many",
+      "probability": 0.99946
+    },
+    {
+      "start": 100.87,
+      "end": 101.21,
+      "word": " others",
+      "probability": 0.98567
+    },
+    {
+      "start": 101.21,
+      "end": 101.49,
+      "word": " who",
+      "probability": 0.90741
+    },
+    {
+      "start": 101.49,
+      "end": 101.71,
+      "word": " share",
+      "probability": 0.97272
+    },
+    {
+      "start": 101.71,
+      "end": 102.11,
+      "word": " similar",
+      "probability": 0.9863
+    },
+    {
+      "start": 102.11,
+      "end": 102.75,
+      "word": " stories.",
+      "probability": 0.99788
+    },
+    {
+      "start": 103.49,
+      "end": 103.93,
+      "word": " My",
+      "probability": 0.9935
+    },
+    {
+      "start": 103.93,
+      "end": 104.21,
+      "word": " goal",
+      "probability": 0.99975
+    },
+    {
+      "start": 104.21,
+      "end": 104.59,
+      "word": " is",
+      "probability": 0.99387
+    },
+    {
+      "start": 104.59,
+      "end": 104.75,
+      "word": " to",
+      "probability": 0.99887
+    },
+    {
+      "start": 104.75,
+      "end": 105.13,
+      "word": " continue",
+      "probability": 0.99677
+    },
+    {
+      "start": 105.13,
+      "end": 105.49,
+      "word": " pushing",
+      "probability": 0.9814
+    },
+    {
+      "start": 105.49,
+      "end": 105.75,
+      "word": " the",
+      "probability": 0.99341
+    },
+    {
+      "start": 105.75,
+      "end": 106.09,
+      "word": " boundaries",
+      "probability": 0.99928
+    },
+    {
+      "start": 106.09,
+      "end": 106.45,
+      "word": " of",
+      "probability": 0.99801
+    },
+    {
+      "start": 106.45,
+      "end": 106.85,
+      "word": " cancer",
+      "probability": 0.98501
+    },
+    {
+      "start": 106.85,
+      "end": 107.09,
+      "word": " research",
+      "probability": 0.99616
+    },
+    {
+      "start": 107.09,
+      "end": 107.41,
+      "word": " research",
+      "probability": 0.54554
+    },
+    {
+      "start": 107.41,
+      "end": 107.79,
+      "word": " so",
+      "probability": 0.79494
+    },
+    {
+      "start": 107.79,
+      "end": 107.93,
+      "word": " that",
+      "probability": 0.99328
+    },
+    {
+      "start": 107.93,
+      "end": 108.19,
+      "word": " one",
+      "probability": 0.88948
+    },
+    {
+      "start": 108.19,
+      "end": 108.49,
+      "word": " day",
+      "probability": 0.99932
+    },
+    {
+      "start": 108.49,
+      "end": 109.15,
+      "word": " no",
+      "probability": 0.80886
+    },
+    {
+      "start": 109.15,
+      "end": 109.43,
+      "word": " one",
+      "probability": 0.98015
+    },
+    {
+      "start": 109.43,
+      "end": 109.61,
+      "word": " has",
+      "probability": 0.98603
+    },
+    {
+      "start": 109.61,
+      "end": 109.77,
+      "word": " to",
+      "probability": 0.99735
+    },
+    {
+      "start": 109.77,
+      "end": 109.99,
+      "word": " lose",
+      "probability": 0.99039
+    },
+    {
+      "start": 109.99,
+      "end": 110.17,
+      "word": " a",
+      "probability": 0.97803
+    },
+    {
+      "start": 110.17,
+      "end": 110.35,
+      "word": " loved",
+      "probability": 0.99909
+    },
+    {
+      "start": 110.35,
+      "end": 110.63,
+      "word": " one",
+      "probability": 0.99519
+    },
+    {
+      "start": 110.63,
+      "end": 110.85,
+      "word": " to",
+      "probability": 0.99371
+    },
+    {
+      "start": 110.85,
+      "end": 111.03,
+      "word": " this",
+      "probability": 0.94203
+    },
+    {
+      "start": 111.03,
+      "end": 111.27,
+      "word": " disease.",
+      "probability": 0.99282
+    }
+  ],
+  "segments": [
+    {
+      "start": 1.65,
+      "end": 8.33,
+      "text": " Did you know that in 2025, over 300,000 new cases of breast cancer having diagnosed the U.S."
+    },
+    {
+      "start": 8.87,
+      "end": 16.05,
+      "text": " Breast cancer is the most common cancer in women, accounting for nearly one-thirds of all female cancer cases each year."
+    },
+    {
+      "start": 16.51,
+      "end": 25.21,
+      "text": " There are four subtypes of breast cancer, and among them, there's one that is particularly aggressive, triple negative breast cancer, or TNBC for short."
+    },
+    {
+      "start": 25.21,
+      "end": 30.69,
+      "text": " Unlike other forms of breast cancer, TNBC grows and spreads faster, has spirit"
+    },
+    {
+      "start": 30.69,
+      "end": 35.43,
+      "text": " treatment options and often comes with a poor diagnosis. That's why my research"
+    },
+    {
+      "start": 35.43,
+      "end": 41.09,
+      "text": " focuses on finding better treatments for this deadly disease. My name is Rika Crowe"
+    },
+    {
+      "start": 41.09,
+      "end": 45.63,
+      "text": " and this past summer I conducted research at the Montgomery Medical School. My"
+    },
+    {
+      "start": 45.63,
+      "end": 50.69,
+      "text": " project investigates the effectiveness of FDA-approved drugs, a bemacyclib and"
+    },
+    {
+      "start": 50.69,
+      "end": 55.83,
+      "text": " pajanib, and targeting key signaling pathways that drive uncontrolled cell growth and breast"
+    },
+    {
+      "start": 55.83,
+      "end": 62.87,
+      "text": " cancer progression. So, how do we test if a drug works against cancer? We start by growing"
+    },
+    {
+      "start": 62.87,
+      "end": 68.59,
+      "text": " breast cancer cells in the lab, a process called cell culture. I then carefully place these cells"
+    },
+    {
+      "start": 68.59,
+      "end": 74.07,
+      "text": " into multiple test plates. One plate tested the drug separately while another tested them together"
+    },
+    {
+      "start": 74.07,
+      "end": 79.79,
+      "text": " to see if they worked better in combination. Next, I treated the cells with different doses"
+    },
+    {
+      "start": 79.79,
+      "end": 83.45,
+      "text": " of a Bemma side clip and for Dratinib to see how they affected the cells."
+    },
+    {
+      "start": 84.25,
+      "end": 88.83,
+      "text": " After 48 hours, they added a special dye which changed color based on cell survival."
+    },
+    {
+      "start": 89.57,
+      "end": 92.31,
+      "text": " The darker the color, the more cells survived the treatment."
+    },
+    {
+      "start": 93.03,
+      "end": 96.73,
+      "text": " This allowed me to measure how effective each drug was of killing cancer cells."
+    },
+    {
+      "start": 97.43,
+      "end": 102.75,
+      "text": " Cancer has affected my family personally, and I know so many others who share similar stories."
+    },
+    {
+      "start": 103.49,
+      "end": 107.09,
+      "text": " My goal is to continue pushing the boundaries of cancer research"
+    },
+    {
+      "start": 107.09,
+      "end": 111.27,
+      "text": " research so that one day no one has to lose a loved one to this disease."
+    }
+  ],
+  "created_at": "2026-12-07T13:24:30.900559+08:00"
+}

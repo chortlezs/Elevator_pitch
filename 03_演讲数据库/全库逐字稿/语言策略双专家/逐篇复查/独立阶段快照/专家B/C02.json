@@ -1,0 +1,37 @@
+{
+  "id": "C02",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "I am your next accounting clerk.",
+      "occurrence": 0,
+      "reason": "your面向潜在雇主。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Feel free to connect with my number and Gmail.",
+      "occurrence": 0,
+      "reason": "邀请联系。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you for lending your time watching my video resume.",
+      "occurrence": 0,
+      "reason": "you/your向观看者致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": "个人技能清单非解释性实例，不机械标举例。 缓存简介明确Oral Communication期中作业与重录示例，非已核实真实岗位申请；专业程度不从模拟雇主身份推断。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "重读全文；软件/语言清单非上位概念阐释例证，不机械加标；your/连接邀请保留。"
+  }
+}

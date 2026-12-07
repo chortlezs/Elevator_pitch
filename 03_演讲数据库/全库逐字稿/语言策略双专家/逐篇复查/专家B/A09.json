@@ -1,0 +1,51 @@
+{
+  "id": "A09",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "deliverables like flyers, signs, commercials, and more.",
+      "occurrence": 0,
+      "reason": "以传单、招牌等说明QR载体。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "诉诸共享知识",
+      "quote": "and of course, the shops at Zion here in St. George, Utah.",
+      "occurrence": 0,
+      "reason": "of course诉诸本地受众熟悉的地点。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you for considering my research.",
+      "occurrence": 0,
+      "reason": "you直接致谢听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "By making our deliverables that use QR codes more user centered, our designs will be more effective for users and customers.",
+      "occurrence": 0,
+      "reason": "our可能把技术写作者/营销者听众纳入，但也可能泛指研究职业群体。",
+      "uncertain": true
+    }
+  ],
+  "notes": "our deliverables指作者所属设计/营销群体，未强认定涵盖当前听众。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "增补观众指称：our可能把技术写作者/营销者听众纳入，但也可能泛指研究职业群体。"
+    ],
+    "review_note": "重读全文；本地of course明确诉诸熟悉，专业共同体our的听众指向需核，保留而不硬判。"
+  },
+  "cross_review": {
+    "note": "重读全文；本地of course明确诉诸熟悉，专业共同体our的听众指向需核，保留而不硬判。 交叉查看A本稿全部意见后，本稿未发现需要采纳的额外标签或范围修改。 当前保留举例、观众指称、诉诸共享知识；1处仍待确认。",
+    "changes": []
+  }
+}

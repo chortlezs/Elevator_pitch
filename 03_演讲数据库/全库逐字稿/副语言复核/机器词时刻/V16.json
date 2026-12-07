@@ -1,0 +1,1923 @@
+{
+  "video_id": "V16",
+  "audio_sha256": "165afbddd1ea76e706167930d0cb6251c36617027fbfc859856af2235fe95a26",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.4,
+      "end": 0.86,
+      "word": " Hello,",
+      "probability": 0.65585
+    },
+    {
+      "start": 1.04,
+      "end": 1.18,
+      "word": " my",
+      "probability": 0.97641
+    },
+    {
+      "start": 1.18,
+      "end": 1.3,
+      "word": " name",
+      "probability": 0.99851
+    },
+    {
+      "start": 1.3,
+      "end": 1.5,
+      "word": " is",
+      "probability": 0.99479
+    },
+    {
+      "start": 1.5,
+      "end": 1.84,
+      "word": " Gil",
+      "probability": 0.79229
+    },
+    {
+      "start": 1.84,
+      "end": 2.04,
+      "word": " Harris.",
+      "probability": 0.25891
+    },
+    {
+      "start": 2.2,
+      "end": 2.3,
+      "word": " That",
+      "probability": 0.68187
+    },
+    {
+      "start": 2.3,
+      "end": 2.64,
+      "word": " I",
+      "probability": 0.97501
+    },
+    {
+      "start": 2.64,
+      "end": 2.9,
+      "word": " am",
+      "probability": 0.97249
+    },
+    {
+      "start": 2.9,
+      "end": 3.62,
+      "word": " co",
+      "probability": 0.69057
+    },
+    {
+      "start": 3.62,
+      "end": 3.9,
+      "word": "-founder",
+      "probability": 0.75412
+    },
+    {
+      "start": 3.9,
+      "end": 4.1,
+      "word": " and",
+      "probability": 0.99806
+    },
+    {
+      "start": 4.1,
+      "end": 4.4,
+      "word": " CEO",
+      "probability": 0.99511
+    },
+    {
+      "start": 4.4,
+      "end": 4.88,
+      "word": " of",
+      "probability": 0.9934
+    },
+    {
+      "start": 4.88,
+      "end": 5.3,
+      "word": " CreniView.",
+      "probability": 0.20165
+    },
+    {
+      "start": 6.64,
+      "end": 7.08,
+      "word": " I",
+      "probability": 0.97565
+    },
+    {
+      "start": 7.08,
+      "end": 7.2,
+      "word": " have",
+      "probability": 0.99643
+    },
+    {
+      "start": 7.2,
+      "end": 7.26,
+      "word": " a",
+      "probability": 0.99407
+    },
+    {
+      "start": 7.26,
+      "end": 7.58,
+      "word": " background",
+      "probability": 0.99816
+    },
+    {
+      "start": 7.58,
+      "end": 8.14,
+      "word": " in",
+      "probability": 0.92634
+    },
+    {
+      "start": 10.84,
+      "end": 11.28,
+      "word": " engineering",
+      "probability": 0.77968
+    },
+    {
+      "start": 11.28,
+      "end": 11.72,
+      "word": " and",
+      "probability": 0.9878
+    },
+    {
+      "start": 11.72,
+      "end": 12.88,
+      "word": " medical",
+      "probability": 0.95955
+    },
+    {
+      "start": 12.88,
+      "end": 13.34,
+      "word": " robotics",
+      "probability": 0.98699
+    },
+    {
+      "start": 13.34,
+      "end": 13.82,
+      "word": " for",
+      "probability": 0.9841
+    },
+    {
+      "start": 13.82,
+      "end": 14.18,
+      "word": " neurological",
+      "probability": 0.97371
+    },
+    {
+      "start": 14.18,
+      "end": 14.78,
+      "word": " disorders.",
+      "probability": 0.99621
+    },
+    {
+      "start": 16.24,
+      "end": 16.68,
+      "word": " Hi,",
+      "probability": 0.8311
+    },
+    {
+      "start": 16.76,
+      "end": 16.84,
+      "word": " my",
+      "probability": 0.979
+    },
+    {
+      "start": 16.84,
+      "end": 16.96,
+      "word": " name",
+      "probability": 0.9946
+    },
+    {
+      "start": 16.96,
+      "end": 17.1,
+      "word": " is",
+      "probability": 0.83811
+    },
+    {
+      "start": 17.1,
+      "end": 17.14,
+      "word": " I",
+      "probability": 0.05822
+    },
+    {
+      "start": 17.14,
+      "end": 17.2,
+      "word": " will",
+      "probability": 0.37525
+    },
+    {
+      "start": 17.2,
+      "end": 17.28,
+      "word": " be",
+      "probability": 0.93946
+    },
+    {
+      "start": 17.28,
+      "end": 17.34,
+      "word": " a",
+      "probability": 0.3552
+    },
+    {
+      "start": 17.34,
+      "end": 17.54,
+      "word": " marijuana.",
+      "probability": 0.20922
+    },
+    {
+      "start": 17.76,
+      "end": 17.82,
+      "word": " I'm",
+      "probability": 0.90263
+    },
+    {
+      "start": 17.82,
+      "end": 17.96,
+      "word": " also",
+      "probability": 0.97759
+    },
+    {
+      "start": 17.96,
+      "end": 18.18,
+      "word": " co",
+      "probability": 0.76139
+    },
+    {
+      "start": 18.18,
+      "end": 18.5,
+      "word": "-founder",
+      "probability": 0.98306
+    },
+    {
+      "start": 18.5,
+      "end": 18.66,
+      "word": " of",
+      "probability": 0.98879
+    },
+    {
+      "start": 18.66,
+      "end": 19.08,
+      "word": " CreniView.",
+      "probability": 0.93218
+    },
+    {
+      "start": 19.46,
+      "end": 19.56,
+      "word": " have",
+      "probability": 0.9564
+    },
+    {
+      "start": 19.56,
+      "end": 19.58,
+      "word": " a",
+      "probability": 0.96236
+    },
+    {
+      "start": 19.58,
+      "end": 19.82,
+      "word": " background",
+      "probability": 0.99124
+    },
+    {
+      "start": 19.82,
+      "end": 20.04,
+      "word": " in",
+      "probability": 0.90915
+    },
+    {
+      "start": 20.04,
+      "end": 20.14,
+      "word": " critical",
+      "probability": 0.98804
+    },
+    {
+      "start": 20.14,
+      "end": 20.46,
+      "word": " care",
+      "probability": 0.99139
+    },
+    {
+      "start": 20.46,
+      "end": 20.76,
+      "word": " medicine",
+      "probability": 0.77429
+    },
+    {
+      "start": 20.76,
+      "end": 21.56,
+      "word": " as",
+      "probability": 0.61947
+    },
+    {
+      "start": 21.56,
+      "end": 21.74,
+      "word": " well",
+      "probability": 0.99723
+    },
+    {
+      "start": 21.74,
+      "end": 21.94,
+      "word": " as",
+      "probability": 0.99386
+    },
+    {
+      "start": 21.94,
+      "end": 22.02,
+      "word": " health",
+      "probability": 0.88461
+    },
+    {
+      "start": 22.02,
+      "end": 22.34,
+      "word": " policy",
+      "probability": 0.88266
+    },
+    {
+      "start": 22.34,
+      "end": 22.5,
+      "word": " and",
+      "probability": 0.73286
+    },
+    {
+      "start": 22.5,
+      "end": 22.84,
+      "word": " management.",
+      "probability": 0.99444
+    },
+    {
+      "start": 23.3,
+      "end": 23.52,
+      "word": " And",
+      "probability": 0.85892
+    },
+    {
+      "start": 23.52,
+      "end": 23.6,
+      "word": " we're",
+      "probability": 0.98919
+    },
+    {
+      "start": 23.6,
+      "end": 23.74,
+      "word": " here",
+      "probability": 0.98868
+    },
+    {
+      "start": 23.74,
+      "end": 23.84,
+      "word": " to",
+      "probability": 0.99896
+    },
+    {
+      "start": 23.84,
+      "end": 24.02,
+      "word": " talk",
+      "probability": 0.9986
+    },
+    {
+      "start": 24.02,
+      "end": 24.14,
+      "word": " to",
+      "probability": 0.9914
+    },
+    {
+      "start": 24.14,
+      "end": 24.22,
+      "word": " you",
+      "probability": 0.98915
+    },
+    {
+      "start": 24.22,
+      "end": 24.4,
+      "word": " today",
+      "probability": 0.98817
+    },
+    {
+      "start": 24.4,
+      "end": 24.56,
+      "word": " about",
+      "probability": 0.97803
+    },
+    {
+      "start": 24.56,
+      "end": 24.96,
+      "word": " CreniView,",
+      "probability": 0.96865
+    },
+    {
+      "start": 25.18,
+      "end": 25.2,
+      "word": " which",
+      "probability": 0.9948
+    },
+    {
+      "start": 25.2,
+      "end": 25.32,
+      "word": " is",
+      "probability": 0.98374
+    },
+    {
+      "start": 25.32,
+      "end": 25.58,
+      "word": " addressing",
+      "probability": 0.83572
+    },
+    {
+      "start": 25.58,
+      "end": 25.96,
+      "word": " elevated",
+      "probability": 0.71213
+    },
+    {
+      "start": 25.96,
+      "end": 26.36,
+      "word": " internal",
+      "probability": 0.08997
+    },
+    {
+      "start": 26.36,
+      "end": 26.82,
+      "word": " pressure",
+      "probability": 0.99195
+    },
+    {
+      "start": 26.82,
+      "end": 27.2,
+      "word": " over",
+      "probability": 0.17465
+    },
+    {
+      "start": 27.2,
+      "end": 27.66,
+      "word": " ICP.",
+      "probability": 0.90893
+    },
+    {
+      "start": 28.36,
+      "end": 28.8,
+      "word": " This",
+      "probability": 0.99305
+    },
+    {
+      "start": 28.8,
+      "end": 28.92,
+      "word": " is",
+      "probability": 0.99627
+    },
+    {
+      "start": 28.92,
+      "end": 29.22,
+      "word": " associated",
+      "probability": 0.99223
+    },
+    {
+      "start": 29.22,
+      "end": 29.44,
+      "word": " with",
+      "probability": 0.99739
+    },
+    {
+      "start": 29.44,
+      "end": 29.86,
+      "word": " significant",
+      "probability": 0.1968
+    },
+    {
+      "start": 29.86,
+      "end": 30.3,
+      "word": " morbidity",
+      "probability": 0.97742
+    },
+    {
+      "start": 30.3,
+      "end": 30.38,
+      "word": " and",
+      "probability": 0.78183
+    },
+    {
+      "start": 30.38,
+      "end": 30.58,
+      "word": " mortality",
+      "probability": 0.99881
+    },
+    {
+      "start": 30.58,
+      "end": 31.22,
+      "word": " can",
+      "probability": 0.70971
+    },
+    {
+      "start": 31.22,
+      "end": 31.54,
+      "word": " result",
+      "probability": 0.98922
+    },
+    {
+      "start": 31.54,
+      "end": 31.84,
+      "word": " from",
+      "probability": 0.98321
+    },
+    {
+      "start": 31.84,
+      "end": 32.12,
+      "word": " traumatic",
+      "probability": 0.99185
+    },
+    {
+      "start": 32.12,
+      "end": 32.34,
+      "word": " brain",
+      "probability": 0.96927
+    },
+    {
+      "start": 32.34,
+      "end": 32.66,
+      "word": " injuries,",
+      "probability": 0.90373
+    },
+    {
+      "start": 32.88,
+      "end": 33.12,
+      "word": " stroke,",
+      "probability": 0.99702
+    },
+    {
+      "start": 33.32,
+      "end": 33.34,
+      "word": " and",
+      "probability": 0.99109
+    },
+    {
+      "start": 33.34,
+      "end": 33.62,
+      "word": " cardiac",
+      "probability": 0.99975
+    },
+    {
+      "start": 33.62,
+      "end": 33.92,
+      "word": " arrest.",
+      "probability": 0.98374
+    },
+    {
+      "start": 34.74,
+      "end": 34.96,
+      "word": " There",
+      "probability": 0.9906
+    },
+    {
+      "start": 34.96,
+      "end": 35.12,
+      "word": " are",
+      "probability": 0.98578
+    },
+    {
+      "start": 35.12,
+      "end": 35.28,
+      "word": " an",
+      "probability": 0.95143
+    },
+    {
+      "start": 35.28,
+      "end": 35.58,
+      "word": " estimated",
+      "probability": 0.99804
+    },
+    {
+      "start": 35.58,
+      "end": 35.98,
+      "word": " 3",
+      "probability": 0.95885
+    },
+    {
+      "start": 35.98,
+      "end": 36.32,
+      "word": ".6",
+      "probability": 0.98728
+    },
+    {
+      "start": 36.32,
+      "end": 36.52,
+      "word": " million",
+      "probability": 0.9951
+    },
+    {
+      "start": 36.52,
+      "end": 36.84,
+      "word": " combined",
+      "probability": 0.99271
+    },
+    {
+      "start": 36.84,
+      "end": 37.14,
+      "word": " patients",
+      "probability": 0.9512
+    },
+    {
+      "start": 37.14,
+      "end": 37.42,
+      "word": " in",
+      "probability": 0.99345
+    },
+    {
+      "start": 37.42,
+      "end": 37.52,
+      "word": " the",
+      "probability": 0.98436
+    },
+    {
+      "start": 37.52,
+      "end": 37.6,
+      "word": " U",
+      "probability": 0.29952
+    },
+    {
+      "start": 37.6,
+      "end": 37.74,
+      "word": ".S.",
+      "probability": 0.99473
+    },
+    {
+      "start": 38.1,
+      "end": 38.12,
+      "word": " each",
+      "probability": 0.99812
+    },
+    {
+      "start": 38.12,
+      "end": 38.42,
+      "word": " year.",
+      "probability": 0.99973
+    },
+    {
+      "start": 39.22,
+      "end": 39.3,
+      "word": " The",
+      "probability": 0.98266
+    },
+    {
+      "start": 39.3,
+      "end": 39.44,
+      "word": " current",
+      "probability": 0.85195
+    },
+    {
+      "start": 39.44,
+      "end": 39.72,
+      "word": " standard",
+      "probability": 0.98759
+    },
+    {
+      "start": 39.72,
+      "end": 39.9,
+      "word": " of",
+      "probability": 0.99826
+    },
+    {
+      "start": 39.9,
+      "end": 40.1,
+      "word": " care",
+      "probability": 0.99486
+    },
+    {
+      "start": 40.1,
+      "end": 40.72,
+      "word": " for",
+      "probability": 0.90809
+    },
+    {
+      "start": 40.72,
+      "end": 41.02,
+      "word": " accurately",
+      "probability": 0.98465
+    },
+    {
+      "start": 41.02,
+      "end": 41.54,
+      "word": " diagnosing",
+      "probability": 0.99
+    },
+    {
+      "start": 41.54,
+      "end": 41.68,
+      "word": " and",
+      "probability": 0.83817
+    },
+    {
+      "start": 41.68,
+      "end": 42.54,
+      "word": " monitoring",
+      "probability": 0.95633
+    },
+    {
+      "start": 42.54,
+      "end": 42.82,
+      "word": " elevated",
+      "probability": 0.99084
+    },
+    {
+      "start": 42.82,
+      "end": 43.28,
+      "word": " ICP",
+      "probability": 0.93059
+    },
+    {
+      "start": 43.28,
+      "end": 43.58,
+      "word": " is",
+      "probability": 0.95683
+    },
+    {
+      "start": 43.58,
+      "end": 43.78,
+      "word": " invasive.",
+      "probability": 0.99348
+    },
+    {
+      "start": 44.72,
+      "end": 44.78,
+      "word": " It",
+      "probability": 0.9819
+    },
+    {
+      "start": 44.78,
+      "end": 45.02,
+      "word": " requires",
+      "probability": 0.97592
+    },
+    {
+      "start": 45.02,
+      "end": 45.46,
+      "word": " drilling",
+      "probability": 0.90389
+    },
+    {
+      "start": 45.46,
+      "end": 45.6,
+      "word": " a",
+      "probability": 0.98758
+    },
+    {
+      "start": 45.6,
+      "end": 45.74,
+      "word": " hole",
+      "probability": 0.98697
+    },
+    {
+      "start": 45.74,
+      "end": 45.96,
+      "word": " into",
+      "probability": 0.9893
+    },
+    {
+      "start": 45.96,
+      "end": 46.1,
+      "word": " the",
+      "probability": 0.99851
+    },
+    {
+      "start": 46.1,
+      "end": 46.28,
+      "word": " skull",
+      "probability": 0.99824
+    },
+    {
+      "start": 46.28,
+      "end": 46.66,
+      "word": " and",
+      "probability": 0.82759
+    },
+    {
+      "start": 46.66,
+      "end": 46.84,
+      "word": " can",
+      "probability": 0.98259
+    },
+    {
+      "start": 46.84,
+      "end": 46.96,
+      "word": " be",
+      "probability": 0.99885
+    },
+    {
+      "start": 46.96,
+      "end": 47.3,
+      "word": " complicated",
+      "probability": 0.99605
+    },
+    {
+      "start": 47.3,
+      "end": 47.6,
+      "word": " by",
+      "probability": 0.99865
+    },
+    {
+      "start": 47.6,
+      "end": 48.06,
+      "word": " infections,",
+      "probability": 0.99752
+    },
+    {
+      "start": 48.32,
+      "end": 48.44,
+      "word": " bleeding,",
+      "probability": 0.99194
+    },
+    {
+      "start": 48.66,
+      "end": 48.78,
+      "word": " and",
+      "probability": 0.9959
+    },
+    {
+      "start": 48.78,
+      "end": 48.96,
+      "word": " revisions.",
+      "probability": 0.99581
+    },
+    {
+      "start": 50.22,
+      "end": 50.62,
+      "word": " Cranium",
+      "probability": 0.53564
+    },
+    {
+      "start": 50.62,
+      "end": 50.74,
+      "word": " use",
+      "probability": 0.34526
+    },
+    {
+      "start": 50.74,
+      "end": 51.04,
+      "word": " developing",
+      "probability": 0.94694
+    },
+    {
+      "start": 51.04,
+      "end": 51.42,
+      "word": " a",
+      "probability": 0.96732
+    },
+    {
+      "start": 51.42,
+      "end": 51.68,
+      "word": " lightweight",
+      "probability": 0.69033
+    },
+    {
+      "start": 51.68,
+      "end": 52.24,
+      "word": " wearable",
+      "probability": 0.97038
+    },
+    {
+      "start": 52.24,
+      "end": 52.58,
+      "word": " headset",
+      "probability": 0.99925
+    },
+    {
+      "start": 52.58,
+      "end": 53.16,
+      "word": " with",
+      "probability": 0.967
+    },
+    {
+      "start": 53.16,
+      "end": 53.32,
+      "word": " ultrasound",
+      "probability": 0.96421
+    },
+    {
+      "start": 53.32,
+      "end": 53.98,
+      "word": " technology",
+      "probability": 0.99963
+    },
+    {
+      "start": 53.98,
+      "end": 54.72,
+      "word": " capturing",
+      "probability": 0.6339
+    },
+    {
+      "start": 54.72,
+      "end": 55.0,
+      "word": " video",
+      "probability": 0.98936
+    },
+    {
+      "start": 55.0,
+      "end": 55.36,
+      "word": " data",
+      "probability": 0.99667
+    },
+    {
+      "start": 55.36,
+      "end": 55.56,
+      "word": " of",
+      "probability": 0.81045
+    },
+    {
+      "start": 55.56,
+      "end": 55.64,
+      "word": " the",
+      "probability": 0.98939
+    },
+    {
+      "start": 55.64,
+      "end": 55.82,
+      "word": " ion",
+      "probability": 0.38629
+    },
+    {
+      "start": 55.82,
+      "end": 56.14,
+      "word": " optic",
+      "probability": 0.64003
+    },
+    {
+      "start": 56.14,
+      "end": 56.48,
+      "word": " nerve.",
+      "probability": 0.01171
+    },
+    {
+      "start": 57.08,
+      "end": 57.52,
+      "word": " Ocular",
+      "probability": 0.42526
+    },
+    {
+      "start": 57.52,
+      "end": 57.78,
+      "word": " sounds",
+      "probability": 0.06843
+    },
+    {
+      "start": 57.78,
+      "end": 58.02,
+      "word": " a",
+      "probability": 0.80792
+    },
+    {
+      "start": 58.02,
+      "end": 58.36,
+      "word": " promising",
+      "probability": 0.99693
+    },
+    {
+      "start": 58.36,
+      "end": 58.66,
+      "word": " non",
+      "probability": 0.97137
+    },
+    {
+      "start": 58.66,
+      "end": 58.88,
+      "word": "-invasive",
+      "probability": 0.75987
+    },
+    {
+      "start": 58.88,
+      "end": 59.32,
+      "word": " approach",
+      "probability": 0.99902
+    },
+    {
+      "start": 59.32,
+      "end": 59.96,
+      "word": " to",
+      "probability": 0.9733
+    },
+    {
+      "start": 59.96,
+      "end": 60.26,
+      "word": " assessing",
+      "probability": 0.99159
+    },
+    {
+      "start": 60.26,
+      "end": 60.68,
+      "word": " elevated",
+      "probability": 0.98902
+    },
+    {
+      "start": 60.68,
+      "end": 61.22,
+      "word": " ICP",
+      "probability": 0.89311
+    },
+    {
+      "start": 61.22,
+      "end": 61.62,
+      "word": " by",
+      "probability": 0.91708
+    },
+    {
+      "start": 61.62,
+      "end": 61.92,
+      "word": " measuring",
+      "probability": 0.99598
+    },
+    {
+      "start": 61.92,
+      "end": 62.14,
+      "word": " the",
+      "probability": 0.99154
+    },
+    {
+      "start": 62.14,
+      "end": 62.36,
+      "word": " optic",
+      "probability": 0.76521
+    },
+    {
+      "start": 62.36,
+      "end": 62.6,
+      "word": " nerve",
+      "probability": 0.97171
+    },
+    {
+      "start": 62.6,
+      "end": 62.78,
+      "word": " sheet",
+      "probability": 0.59217
+    },
+    {
+      "start": 62.78,
+      "end": 63.06,
+      "word": " diameter",
+      "probability": 0.99552
+    },
+    {
+      "start": 63.06,
+      "end": 63.68,
+      "word": " or",
+      "probability": 0.82619
+    },
+    {
+      "start": 63.68,
+      "end": 64.18,
+      "word": " ONSD.",
+      "probability": 0.35569
+    },
+    {
+      "start": 64.94,
+      "end": 65.26,
+      "word": " Creamy",
+      "probability": 0.40409
+    },
+    {
+      "start": 65.26,
+      "end": 65.34,
+      "word": " of",
+      "probability": 0.43161
+    },
+    {
+      "start": 65.34,
+      "end": 65.54,
+      "word": " U",
+      "probability": 0.62451
+    },
+    {
+      "start": 65.54,
+      "end": 65.7,
+      "word": " is",
+      "probability": 0.86926
+    },
+    {
+      "start": 65.7,
+      "end": 66.04,
+      "word": " electrically",
+      "probability": 0.48206
+    },
+    {
+      "start": 66.04,
+      "end": 66.2,
+      "word": " this",
+      "probability": 0.57216
+    },
+    {
+      "start": 66.2,
+      "end": 66.5,
+      "word": " approach",
+      "probability": 0.98959
+    },
+    {
+      "start": 66.5,
+      "end": 66.72,
+      "word": " with",
+      "probability": 0.98914
+    },
+    {
+      "start": 66.72,
+      "end": 67.02,
+      "word": " proprietary",
+      "probability": 0.32234
+    },
+    {
+      "start": 67.02,
+      "end": 67.42,
+      "word": " image",
+      "probability": 0.87186
+    },
+    {
+      "start": 67.42,
+      "end": 67.7,
+      "word": " processing",
+      "probability": 0.95329
+    },
+    {
+      "start": 67.7,
+      "end": 67.98,
+      "word": " and",
+      "probability": 0.75138
+    },
+    {
+      "start": 67.98,
+      "end": 68.2,
+      "word": " machine",
+      "probability": 0.96113
+    },
+    {
+      "start": 68.2,
+      "end": 68.4,
+      "word": " learning",
+      "probability": 0.95024
+    },
+    {
+      "start": 68.4,
+      "end": 68.88,
+      "word": " techniques",
+      "probability": 0.99732
+    },
+    {
+      "start": 68.88,
+      "end": 69.44,
+      "word": " for",
+      "probability": 0.97195
+    },
+    {
+      "start": 69.44,
+      "end": 69.7,
+      "word": " automated",
+      "probability": 0.99801
+    },
+    {
+      "start": 69.7,
+      "end": 70.12,
+      "word": " ICP",
+      "probability": 0.99571
+    },
+    {
+      "start": 70.12,
+      "end": 70.42,
+      "word": " measurement",
+      "probability": 0.66304
+    },
+    {
+      "start": 70.42,
+      "end": 71.02,
+      "word": " allowing",
+      "probability": 0.60071
+    },
+    {
+      "start": 71.02,
+      "end": 71.38,
+      "word": " faster",
+      "probability": 0.92544
+    },
+    {
+      "start": 71.38,
+      "end": 71.66,
+      "word": " free",
+      "probability": 0.91461
+    },
+    {
+      "start": 71.66,
+      "end": 71.88,
+      "word": " oxygen",
+      "probability": 0.24562
+    },
+    {
+      "start": 71.88,
+      "end": 72.16,
+      "word": " intervention.",
+      "probability": 0.99579
+    },
+    {
+      "start": 73.64,
+      "end": 74.28,
+      "word": " Virtualization",
+      "probability": 0.54086
+    },
+    {
+      "start": 74.28,
+      "end": 74.66,
+      "word": " of",
+      "probability": 0.997
+    },
+    {
+      "start": 74.66,
+      "end": 75.02,
+      "word": " Creamy",
+      "probability": 0.64058
+    },
+    {
+      "start": 75.02,
+      "end": 75.12,
+      "word": " of",
+      "probability": 0.96716
+    },
+    {
+      "start": 75.12,
+      "end": 75.24,
+      "word": " U",
+      "probability": 0.99412
+    },
+    {
+      "start": 75.24,
+      "end": 75.64,
+      "word": " would",
+      "probability": 0.96156
+    },
+    {
+      "start": 75.64,
+      "end": 76.08,
+      "word": " significantly",
+      "probability": 0.99849
+    },
+    {
+      "start": 76.08,
+      "end": 76.64,
+      "word": " increase",
+      "probability": 0.99542
+    },
+    {
+      "start": 76.64,
+      "end": 76.92,
+      "word": " the",
+      "probability": 0.99902
+    },
+    {
+      "start": 76.92,
+      "end": 77.2,
+      "word": " number",
+      "probability": 0.99712
+    },
+    {
+      "start": 77.2,
+      "end": 77.62,
+      "word": " of",
+      "probability": 0.99943
+    },
+    {
+      "start": 77.62,
+      "end": 78.0,
+      "word": " patients",
+      "probability": 0.99805
+    },
+    {
+      "start": 78.0,
+      "end": 78.3,
+      "word": " who",
+      "probability": 0.99625
+    },
+    {
+      "start": 78.3,
+      "end": 78.42,
+      "word": " could",
+      "probability": 0.99547
+    },
+    {
+      "start": 78.42,
+      "end": 78.72,
+      "word": " receive",
+      "probability": 0.9981
+    },
+    {
+      "start": 78.72,
+      "end": 79.16,
+      "word": " ICP",
+      "probability": 0.99634
+    },
+    {
+      "start": 79.16,
+      "end": 79.58,
+      "word": " monitoring",
+      "probability": 0.96338
+    },
+    {
+      "start": 79.58,
+      "end": 80.34,
+      "word": " towards",
+      "probability": 0.97283
+    },
+    {
+      "start": 80.34,
+      "end": 80.72,
+      "word": " earlier",
+      "probability": 0.91063
+    },
+    {
+      "start": 80.72,
+      "end": 81.5,
+      "word": " identification",
+      "probability": 0.99663
+    },
+    {
+      "start": 81.5,
+      "end": 82.04,
+      "word": " of",
+      "probability": 0.99639
+    },
+    {
+      "start": 82.04,
+      "end": 82.22,
+      "word": " elevated",
+      "probability": 0.99035
+    },
+    {
+      "start": 82.22,
+      "end": 82.9,
+      "word": " ICP",
+      "probability": 0.99872
+    },
+    {
+      "start": 82.9,
+      "end": 83.54,
+      "word": " or",
+      "probability": 0.9543
+    },
+    {
+      "start": 83.54,
+      "end": 83.7,
+      "word": " other",
+      "probability": 0.99887
+    },
+    {
+      "start": 83.7,
+      "end": 84.02,
+      "word": " clinical",
+      "probability": 0.9993
+    },
+    {
+      "start": 84.02,
+      "end": 84.4,
+      "word": " events",
+      "probability": 0.99819
+    },
+    {
+      "start": 84.4,
+      "end": 84.7,
+      "word": " that",
+      "probability": 0.99685
+    },
+    {
+      "start": 84.7,
+      "end": 85.04,
+      "word": " require",
+      "probability": 0.9945
+    },
+    {
+      "start": 85.04,
+      "end": 85.6,
+      "word": " immediate",
+      "probability": 0.00714
+    },
+    {
+      "start": 85.6,
+      "end": 86.16,
+      "word": " intervention.",
+      "probability": 0.98041
+    },
+    {
+      "start": 86.86,
+      "end": 86.98,
+      "word": " This",
+      "probability": 0.97018
+    },
+    {
+      "start": 86.98,
+      "end": 87.1,
+      "word": " is",
+      "probability": 0.99532
+    },
+    {
+      "start": 87.1,
+      "end": 87.44,
+      "word": " expected",
+      "probability": 0.99482
+    },
+    {
+      "start": 87.44,
+      "end": 87.92,
+      "word": " to",
+      "probability": 0.99514
+    },
+    {
+      "start": 87.92,
+      "end": 88.32,
+      "word": " improve",
+      "probability": 0.99066
+    },
+    {
+      "start": 88.32,
+      "end": 88.94,
+      "word": " morbidity",
+      "probability": 0.91068
+    },
+    {
+      "start": 88.94,
+      "end": 89.02,
+      "word": " and",
+      "probability": 0.92889
+    },
+    {
+      "start": 89.02,
+      "end": 89.2,
+      "word": " mortality",
+      "probability": 0.99904
+    },
+    {
+      "start": 89.2,
+      "end": 89.96,
+      "word": " outcomes",
+      "probability": 0.99445
+    },
+    {
+      "start": 89.96,
+      "end": 90.24,
+      "word": " for",
+      "probability": 0.99243
+    },
+    {
+      "start": 90.24,
+      "end": 90.56,
+      "word": " patients",
+      "probability": 0.99807
+    },
+    {
+      "start": 91.48,
+      "end": 92.24,
+      "word": " or",
+      "probability": 0.27733
+    },
+    {
+      "start": 92.24,
+      "end": 92.5,
+      "word": " the",
+      "probability": 0.99354
+    },
+    {
+      "start": 92.5,
+      "end": 92.84,
+      "word": " hospitals",
+      "probability": 0.91826
+    },
+    {
+      "start": 92.84,
+      "end": 93.68,
+      "word": " savings",
+      "probability": 0.68885
+    },
+    {
+      "start": 93.68,
+      "end": 94.12,
+      "word": " arise",
+      "probability": 0.98112
+    },
+    {
+      "start": 94.12,
+      "end": 94.52,
+      "word": " from",
+      "probability": 0.99319
+    },
+    {
+      "start": 94.52,
+      "end": 94.94,
+      "word": " faster",
+      "probability": 0.98039
+    },
+    {
+      "start": 94.94,
+      "end": 95.64,
+      "word": " placements",
+      "probability": 0.98175
+    },
+    {
+      "start": 95.64,
+      "end": 95.98,
+      "word": " of",
+      "probability": 0.98789
+    },
+    {
+      "start": 95.98,
+      "end": 96.26,
+      "word": " ICP",
+      "probability": 0.93902
+    },
+    {
+      "start": 96.26,
+      "end": 96.64,
+      "word": " monitors,",
+      "probability": 0.96415
+    },
+    {
+      "start": 96.72,
+      "end": 97.44,
+      "word": " which",
+      "probability": 0.99709
+    },
+    {
+      "start": 97.44,
+      "end": 97.68,
+      "word": " leads",
+      "probability": 0.99409
+    },
+    {
+      "start": 97.68,
+      "end": 97.98,
+      "word": " to",
+      "probability": 0.99919
+    },
+    {
+      "start": 97.98,
+      "end": 98.44,
+      "word": " decreased",
+      "probability": 0.90252
+    },
+    {
+      "start": 98.44,
+      "end": 98.9,
+      "word": " ventilated",
+      "probability": 0.57481
+    },
+    {
+      "start": 98.9,
+      "end": 99.56,
+      "word": " days,",
+      "probability": 0.93452
+    },
+    {
+      "start": 100.02,
+      "end": 100.52,
+      "word": " ICU",
+      "probability": 0.93618
+    },
+    {
+      "start": 100.52,
+      "end": 100.66,
+      "word": " length",
+      "probability": 0.77057
+    },
+    {
+      "start": 100.66,
+      "end": 100.84,
+      "word": " of",
+      "probability": 0.99032
+    },
+    {
+      "start": 100.84,
+      "end": 101.04,
+      "word": " stay,",
+      "probability": 0.89097
+    },
+    {
+      "start": 101.5,
+      "end": 101.74,
+      "word": " and",
+      "probability": 0.99324
+    },
+    {
+      "start": 101.74,
+      "end": 101.92,
+      "word": " hospital",
+      "probability": 0.98281
+    },
+    {
+      "start": 101.92,
+      "end": 102.3,
+      "word": " length",
+      "probability": 0.98987
+    },
+    {
+      "start": 102.3,
+      "end": 102.44,
+      "word": " of",
+      "probability": 0.99477
+    },
+    {
+      "start": 102.44,
+      "end": 102.64,
+      "word": " stay.",
+      "probability": 0.99066
+    },
+    {
+      "start": 103.02,
+      "end": 103.5,
+      "word": " This",
+      "probability": 0.98936
+    },
+    {
+      "start": 103.5,
+      "end": 103.92,
+      "word": " continuous,",
+      "probability": 0.95402
+    },
+    {
+      "start": 104.26,
+      "end": 104.5,
+      "word": " hands",
+      "probability": 0.97856
+    },
+    {
+      "start": 104.5,
+      "end": 104.78,
+      "word": "-free",
+      "probability": 0.90679
+    },
+    {
+      "start": 104.78,
+      "end": 105.16,
+      "word": " monitoring",
+      "probability": 0.96421
+    },
+    {
+      "start": 105.16,
+      "end": 105.9,
+      "word": " solution",
+      "probability": 0.99296
+    },
+    {
+      "start": 105.9,
+      "end": 106.66,
+      "word": " with",
+      "probability": 0.97955
+    },
+    {
+      "start": 106.66,
+      "end": 107.26,
+      "word": " trended",
+      "probability": 0.69245
+    },
+    {
+      "start": 107.26,
+      "end": 107.62,
+      "word": " data",
+      "probability": 0.99897
+    },
+    {
+      "start": 107.62,
+      "end": 108.18,
+      "word": " provides",
+      "probability": 0.90047
+    },
+    {
+      "start": 108.18,
+      "end": 108.56,
+      "word": " clinicians",
+      "probability": 0.99821
+    },
+    {
+      "start": 108.56,
+      "end": 109.02,
+      "word": " with",
+      "probability": 0.99512
+    },
+    {
+      "start": 109.02,
+      "end": 109.16,
+      "word": " the",
+      "probability": 0.97894
+    },
+    {
+      "start": 109.16,
+      "end": 109.52,
+      "word": " benefits",
+      "probability": 0.98869
+    },
+    {
+      "start": 109.52,
+      "end": 109.9,
+      "word": " of",
+      "probability": 0.99902
+    },
+    {
+      "start": 109.9,
+      "end": 110.44,
+      "word": " invasive",
+      "probability": 0.97872
+    },
+    {
+      "start": 110.44,
+      "end": 110.84,
+      "word": " monitoring",
+      "probability": 0.99603
+    },
+    {
+      "start": 110.84,
+      "end": 111.26,
+      "word": " devices,",
+      "probability": 0.99622
+    },
+    {
+      "start": 111.26,
+      "end": 112.12,
+      "word": " namely",
+      "probability": 0.50039
+    },
+    {
+      "start": 112.12,
+      "end": 112.62,
+      "word": " accurate",
+      "probability": 0.93275
+    },
+    {
+      "start": 112.62,
+      "end": 113.26,
+      "word": " brain",
+      "probability": 0.99455
+    },
+    {
+      "start": 113.26,
+      "end": 113.5,
+      "word": " pressure",
+      "probability": 0.9861
+    },
+    {
+      "start": 113.5,
+      "end": 113.8,
+      "word": " data",
+      "probability": 0.99269
+    },
+    {
+      "start": 113.8,
+      "end": 114.46,
+      "word": " without",
+      "probability": 0.75934
+    },
+    {
+      "start": 114.46,
+      "end": 114.8,
+      "word": " the",
+      "probability": 0.99688
+    },
+    {
+      "start": 114.8,
+      "end": 115.04,
+      "word": " inherent",
+      "probability": 0.99843
+    },
+    {
+      "start": 115.04,
+      "end": 115.44,
+      "word": " risks",
+      "probability": 0.97009
+    },
+    {
+      "start": 115.44,
+      "end": 115.8,
+      "word": " of",
+      "probability": 0.99792
+    },
+    {
+      "start": 115.8,
+      "end": 116.0,
+      "word": " life",
+      "probability": 0.96532
+    },
+    {
+      "start": 116.0,
+      "end": 116.3,
+      "word": "-threatening",
+      "probability": 0.71625
+    },
+    {
+      "start": 116.3,
+      "end": 116.64,
+      "word": " bleeding",
+      "probability": 0.98836
+    },
+    {
+      "start": 116.64,
+      "end": 116.88,
+      "word": " and",
+      "probability": 0.96281
+    },
+    {
+      "start": 116.88,
+      "end": 117.14,
+      "word": " infection.",
+      "probability": 0.99454
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 8.14,
+      "text": " Hello, my name is Gil Harris. That I am co-founder and CEO of CreniView. I have a background in"
+    },
+    {
+      "start": 10.84,
+      "end": 14.78,
+      "text": " engineering and medical robotics for neurological disorders."
+    },
+    {
+      "start": 16.24,
+      "end": 20.04,
+      "text": " Hi, my name is I will be a marijuana. I'm also co-founder of CreniView. I have a background in"
+    },
+    {
+      "start": 20.04,
+      "end": 24.22,
+      "text": " critical care medicine as well as health policy and management. And we're here to talk to you"
+    },
+    {
+      "start": 24.22,
+      "end": 29.44,
+      "text": " today about CreniView, which is addressing elevated internal pressure over ICP. This is associated with"
+    },
+    {
+      "start": 29.44,
+      "end": 33.92,
+      "text": " significant morbidity and mortality can result from traumatic brain injuries, stroke, and cardiac arrest."
+    },
+    {
+      "start": 34.74,
+      "end": 40.1,
+      "text": " There are an estimated 3.6 million combined patients in the U.S. each year. The current standard of care"
+    },
+    {
+      "start": 40.1,
+      "end": 45.96,
+      "text": " for accurately diagnosing and monitoring elevated ICP is invasive. It requires drilling a hole into"
+    },
+    {
+      "start": 45.96,
+      "end": 51.04,
+      "text": " the skull and can be complicated by infections, bleeding, and revisions. Cranium use developing"
+    },
+    {
+      "start": 51.04,
+      "end": 56.14,
+      "text": " a lightweight wearable headset with ultrasound technology capturing video data of the ion optic"
+    },
+    {
+      "start": 56.14,
+      "end": 61.92,
+      "text": " nerve. Ocular sounds a promising non-invasive approach to assessing elevated ICP by measuring"
+    },
+    {
+      "start": 61.92,
+      "end": 66.72,
+      "text": " the optic nerve sheet diameter or ONSD. Creamy of U is electrically this approach with"
+    },
+    {
+      "start": 66.72,
+      "end": 70.12,
+      "text": " proprietary image processing and machine learning techniques for automated ICP"
+    },
+    {
+      "start": 70.12,
+      "end": 72.16,
+      "text": " measurement allowing faster free oxygen intervention."
+    },
+    {
+      "start": 73.64,
+      "end": 78.72,
+      "text": " Virtualization of Creamy of U would significantly increase the number of patients who could receive"
+    },
+    {
+      "start": 78.72,
+      "end": 85.04,
+      "text": " ICP monitoring towards earlier identification of elevated ICP or other clinical events that require"
+    },
+    {
+      "start": 85.04,
+      "end": 90.56,
+      "text": " immediate intervention. This is expected to improve morbidity and mortality outcomes for patients"
+    },
+    {
+      "start": 91.48,
+      "end": 98.44,
+      "text": " or the hospitals savings arise from faster placements of ICP monitors, which leads to decreased"
+    },
+    {
+      "start": 98.44,
+      "end": 105.16,
+      "text": " ventilated days, ICU length of stay, and hospital length of stay. This continuous, hands-free monitoring"
+    },
+    {
+      "start": 105.16,
+      "end": 111.26,
+      "text": " solution with trended data provides clinicians with the benefits of invasive monitoring devices,"
+    },
+    {
+      "start": 111.26,
+      "end": 117.14,
+      "text": " namely accurate brain pressure data without the inherent risks of life-threatening bleeding and infection."
+    }
+  ],
+  "created_at": "2026-12-07T13:28:53.118747+08:00"
+}

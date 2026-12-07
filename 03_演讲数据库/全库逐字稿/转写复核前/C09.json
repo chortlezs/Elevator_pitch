@@ -1,0 +1,118 @@
+{
+  "status": "本地自动转写，待人工逐字校听",
+  "source": "公开可访问音轨 / faster-whisper small 本地转写 · https://www.youtube.com/watch?v=jt-FaHMV3JM",
+  "language": "zh",
+  "segments": [
+    {
+      "start": 1.04,
+      "end": 4.44,
+      "text": "嗨,我是四腿燕萍,来自印度尼西亚"
+    },
+    {
+      "start": 5.14,
+      "end": 8.84,
+      "text": "就对于火力台中科技大学英雄中文系"
+    },
+    {
+      "start": 10.44,
+      "end": 13.64,
+      "text": "我是个泰郎活泼欺信的人"
+    },
+    {
+      "start": 13.94,
+      "end": 17.58,
+      "text": "我善于"
+    },
+    {
+      "start": 18.38,
+      "end": 19.68,
+      "text": "会整自是"
+    },
+    {
+      "start": 20.18,
+      "end": 21.18,
+      "text": "弧尔"
+    },
+    {
+      "start": 21.88,
+      "end": 22.88,
+      "text": "Powerpoint"
+    },
+    {
+      "start": 23.58,
+      "end": 24.98,
+      "text": "影片剪辑"
+    },
+    {
+      "start": 25.18,
+      "end": 29.26,
+      "text": "走空DIY"
+    },
+    {
+      "start": 29.46,
+      "end": 34.85,
+      "text": "另外我也参加很多职工活动"
+    },
+    {
+      "start": 35.15,
+      "end": 35.85,
+      "text": "如"
+    },
+    {
+      "start": 35.95,
+      "end": 36.85,
+      "text": "金山"
+    },
+    {
+      "start": 36.95,
+      "end": 37.85,
+      "text": "金潭"
+    },
+    {
+      "start": 37.95,
+      "end": 38.75,
+      "text": "金河"
+    },
+    {
+      "start": 38.85,
+      "end": 41.85,
+      "text": "關懷教育院,以及讀進班"
+    },
+    {
+      "start": 42.85,
+      "end": 49.7,
+      "text": "參加志工能讓我體會到付出是一種幸福"
+    },
+    {
+      "start": 49.7,
+      "end": 52.7,
+      "text": "接下來做我的講狀及證書"
+    },
+    {
+      "start": 52.7,
+      "end": 66.14,
+      "text": "是我的自我介紹"
+    },
+    {
+      "start": 66.14,
+      "end": 67.14,
+      "text": "謝謝"
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=jt-FaHMV3JM",
+  "caption_type": "本地ASR",
+  "review_status": "未逐字校听；不得当作已校对字幕",
+  "timing": "模型句段时间（非词级；未经强制对齐）",
+  "retrieved_at": "2026-12-07T11:49:43.799234+08:00",
+  "video_metadata": {
+    "title": "影音履歷競賽「履途」- 司徒彥廷",
+    "author": "Valencia Augusta",
+    "duration": 69,
+    "id": "jt-FaHMV3JM"
+  },
+  "transcription_scope": {
+    "start": 0,
+    "end": 69.474125,
+    "description": "完整公开视频音轨"
+  }
+}

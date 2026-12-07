@@ -1,0 +1,62 @@
+{
+  "id": "A56",
+  "expert": "A",
+  "status": "done",
+  "fields": {
+    "purpose": {
+      "value": "解释磁性材料参数的AI预测研究",
+      "status": "supported",
+      "evidence": "逐字稿：“use artificial intelligence to train it to predict the values”",
+      "source": "共同逐字稿 A56；https://www.youtube.com/watch?v=1MOuVllTlc0",
+      "alternatives": []
+    },
+    "audience_type": {
+      "value": null,
+      "status": "uncertain",
+      "evidence": "现有来源及逐字稿不足以确认原听众的专业背景；不以题目难度推定。",
+      "source": "既有来源记录：https://physics.georgetown.edu/reu-videos/；原视频：https://www.youtube.com/watch?v=1MOuVllTlc0",
+      "alternatives": [
+        "普通听众",
+        "有一定专业知识的非专家"
+      ]
+    },
+    "audience_size": {
+      "value": null,
+      "status": "uncertain",
+      "evidence": "未取得原交流人数、场地或听众画面证据；公开上传不代表原听众规模。",
+      "source": "既有来源记录：https://physics.georgetown.edu/reu-videos/；原视频：https://www.youtube.com/watch?v=1MOuVllTlc0",
+      "alternatives": [
+        "单人",
+        "小规模",
+        "大规模"
+      ]
+    },
+    "context": {
+      "value": null,
+      "status": "uncertain",
+      "evidence": "现有来源不足以区分非正式、半正式、正式；未将pitch字样直接等同竞赛。",
+      "source": "既有来源记录：https://physics.georgetown.edu/reu-videos/；原视频：https://www.youtube.com/watch?v=1MOuVllTlc0",
+      "alternatives": [
+        "非正式",
+        "半正式",
+        "正式"
+      ]
+    },
+    "duration": {
+      "value": 108.0,
+      "status": "supported",
+      "evidence": "复用既有视频时长：108秒 · 原视频平台播放器元数据；可能包含片头片尾，净演讲起止未人工划定。",
+      "source": "数据库整片时长秒及其时长依据；https://www.youtube.com/watch?v=1MOuVllTlc0",
+      "alternatives": [],
+      "scope": "video_runtime"
+    },
+    "format": {
+      "value": "预录视频",
+      "status": "supported",
+      "evidence": "标题及既有大学来源明确REU Research Video。",
+      "source": "既有来源记录：https://physics.georgetown.edu/reu-videos/；原视频：https://www.youtube.com/watch?v=1MOuVllTlc0",
+      "alternatives": []
+    }
+  },
+  "notes": "依据现有逐字稿与来源记录判读，本轮未播放视频或重新访问来源；未知项保留。"
+}

@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "reference": "原演讲的交流对象/场合/形式，区分上传平台与原始发生形式。",
+  "fields": [
+    {
+      "id": "purpose",
+      "group": "目的 Purpose",
+      "name": "交流目的",
+      "type": "text",
+      "values": [],
+      "active_annotation": false,
+      "role": "content_summary",
+      "display_name": "内容简介",
+      "retirement_note": "用户2026-12-07纠正：该文本描述演讲内容，移至标题作者下方；交流目的大类复用已有场景标签，不再重复标注。"
+    },
+    {
+      "id": "audience_type",
+      "group": "受众 Audience",
+      "name": "受众类型",
+      "type": "enum",
+      "values": [
+        "普通听众",
+        "有一定专业知识的非专家",
+        "同领域同行",
+        "同细分领域同行"
+      ]
+    },
+    {
+      "id": "audience_size",
+      "group": "受众 Audience",
+      "name": "受众规模",
+      "type": "enum",
+      "values": [
+        "单人",
+        "小规模",
+        "大规模"
+      ]
+    },
+    {
+      "id": "context",
+      "group": "情境 Context",
+      "name": "交流情境",
+      "type": "enum",
+      "values": [
+        "非正式",
+        "半正式",
+        "正式",
+        "竞赛"
+      ]
+    },
+    {
+      "id": "duration",
+      "group": "情境 Context",
+      "name": "演讲时长",
+      "type": "duration",
+      "values": []
+    },
+    {
+      "id": "format",
+      "group": "情境 Context",
+      "name": "交流形式",
+      "type": "enum",
+      "values": [
+        "线下",
+        "线上实时",
+        "预录视频"
+      ]
+    }
+  ],
+  "rules": [
+    "每视频6字段分别给value（无充分依据时null）、status（supported/inferred/uncertain）、evidence（简洁真实依据）、source（现有字段名/原文引句及可追溯URL）、alternatives（仍可选的用户枚举数组），不可只填标签。",
+    "目的为简洁自由文本，如向潜在雇主争取沟通或面向非专业听众解释研究价值；不把融资/求职等只按场景推定，明确请求与推测区分。",
+    "受众类型描述演讲面向对象的专业知识程度，不由讲者身份或题目难度推定，不以科技术语多判断同行；只有来源或逐字稿有证据才给supported，否则inferred或null。多个受众/预期用户与实际受众不同要说明。",
+    "受众规模指原交流对象人数，不能把视频播放量、平台公开上传当作大规模。未定义人数阈值，不自创人数边界。无画面/场地或可靠来源证据时null，可给候选。",
+    "交流情境中明确真实竞赛来源可给竞赛，但示范/作业或标题pitch不自动竞赛；竞赛优先是用户枚举选择，正式程度不同轴的歧义写明，不悄悄自创标签。",
+    "交流形式指原始交流发生形式：现场录制后上传仍是线下；预先制作供观看/提交的成品为预录视频；线上实时需直播/远程会议证据；只有YouTube链接不能判预录。",
+    "演讲时长先准确复用record整片时长秒及依据，value是秒；scope写video_runtime，evidence说明现有为视频时长、可能含片头片尾，非人工划定净演讲时长。不得以字幕尾点代替片长。若缺依据则null。",
+    "网页历史记录“待核”不可装作已观看；不冒充本轮浏览视频/访问来源。保留不能确认，两个AI一致亦非真实场景已核。"
+  ],
+  "purpose_category_source": "数据库场景：学术推介 / 求职与个人推介 / 创业与项目推介"
+}

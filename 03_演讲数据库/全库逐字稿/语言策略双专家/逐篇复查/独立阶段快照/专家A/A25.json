@@ -1,0 +1,135 @@
+{
+  "id": "A25",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "come run an experiment with us",
+      "occurrence": 0,
+      "reason": "邀请听众跟随实验过程。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "pads an invasive species of small livebearing freshwater fish often used in Behavioral Studies",
+      "occurrence": 0,
+      "reason": "解释鱼类类别，名称错识待核。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "gambusa ainus or Western mosquito fish",
+      "occurrence": 0,
+      "reason": "学名与俗名对应，ASR待核。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "larger fish and birds such as herin",
+      "occurrence": 0,
+      "reason": "以鹭举例说明捕食鸟类。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "check out these Guppies",
+      "occurrence": 0,
+      "reason": "引导观看孔雀鱼。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "automated Predators a robotic herin and novel Falcon programmed with Arduino to mimic natural predation threats",
+      "occurrence": 0,
+      "reason": "同位说明自动化捕食者的所指。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "behaviors like freezes jumps startles and Predator inspections",
+      "occurrence": 0,
+      "reason": "以冻结、跳跃等例证行为编码内容。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "let's take a look at what we found",
+      "occurrence": 0,
+      "reason": "邀请听众查看结果。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "let's take a look at what we found",
+      "occurrence": 0,
+      "reason": "let us共同看结果；后半we为研究者。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you can see this was a trial without the Heron present",
+      "occurrence": 0,
+      "reason": "you指向图表观看者。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "based on the graph on the left you can see this was a trial without the Heron present",
+      "occurrence": 0,
+      "reason": "提示听众看左侧图。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you saw an increase in jumps and startles when the Heron was presented",
+      "occurrence": 0,
+      "reason": "you将图表发现指向听众观察。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you can see this was comparing the Heron to the Falcon trials versus a Noir trial",
+      "occurrence": 0,
+      "reason": "you指向听众对右图的观察。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "on this graph on the right you can see this was comparing the Heron to the Falcon trials versus a Noir trial",
+      "occurrence": 0,
+      "reason": "引导听众关注右图比较。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "thanks for watching",
+      "occurrence": 0,
+      "reason": "直接向视频听众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": "多处鱼名、软件名和对照条件错识；保留原字幕，不将团队we算指称。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "补标片尾对观看者的指称。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

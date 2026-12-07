@@ -1,0 +1,64 @@
+{
+  "id": "A56",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we use magnets for nearly all stable computer storage",
+      "occurrence": 0,
+      "reason": "we将技术使用共享给听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "materials have all sorts of values that determine how they behave physically for example density if the density of a material is greater than that of water it will sink",
+      "occurrence": 0,
+      "reason": "密度沉浮作为材料物理属性实例。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "in the same way materials have values that determine how they behave magnetically",
+      "occurrence": 0,
+      "reason": "从熟悉密度属性类推磁学属性。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "as you might guess",
+      "occurrence": 0,
+      "reason": "you邀请听众共同推断。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "诉诸共享知识",
+      "quote": "as you might guess scientists really want to know those magnetic values",
+      "occurrence": 0,
+      "reason": "将科学家想知道参数呈现为听众可预见。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "get a fingerprint of the material",
+      "occurrence": 0,
+      "reason": "用指纹解释材料可辨识响应图像。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "thank you",
+      "occurrence": 0,
+      "reason": "向听众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": "实验操作we多为研究共同体，未全部算听众指称。"
+}

@@ -1,0 +1,113 @@
+{
+  "id": "V09",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "did you know that there are over 12 million votes registered in the United States of America",
+      "occurrence": 0,
+      "reason": "did you know面向听众提问，但votes为boats错识，事实句需校听。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "did you know that there are over 12 million votes registered in the United States of America",
+      "occurrence": 0,
+      "reason": "you直接面向观众。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "that means that over 12 million people have the same problem",
+      "occurrence": 0,
+      "reason": "把船只数量转为船主问题规模，但一船一人推定不严且字幕votes错识。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "how do I protect my vote",
+      "occurrence": 0,
+      "reason": "模拟船主疑问，亦可能角色话语。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "one of our main ones that we do as a country",
+      "occurrence": 0,
+      "reason": "our/we以国家共同体纳入。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "our boats",
+      "occurrence": 0,
+      "reason": "our为船主群体，是否当前听众仍未明。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "so how do we fix",
+      "occurrence": 0,
+      "reason": "设问转入方案。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "there's pull support which is a single pull that goes in the middle of the boat",
+      "occurrence": 0,
+      "reason": "列现有解决方案可为举例，亦可能方案清单，且pull错识。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "pull support which is a single pull that goes in the middle of the boat",
+      "occurrence": 0,
+      "reason": "解释支撑杆方案。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "cheaper than your typical boat cover",
+      "occurrence": 0,
+      "reason": "your面向潜在用户。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "thank you",
+      "occurrence": 0,
+      "reason": "致谢观众。",
+      "uncertain": false
+    }
+  ],
+  "notes": "保留vote/votes及pull等错识，未更改原文。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "修订提问：did you know面向听众提问，但votes为boats错识，事实句需校听。",
+      "修订重述：把船只数量转为船主问题规模，但一船一人推定不严且字幕votes错识。"
+    ],
+    "review_note": "重读全文；票/船错识使问题及数量意义待听，指称our boats可泛指船主听众；柱撑定义和方案例证保留。"
+  },
+  "cross_review": {
+    "note": "重读全文；票/船错识使问题及数量意义待听，指称our boats可泛指船主听众；柱撑定义和方案例证保留。 交叉查看A本稿全部意见后，按原文调整了4项范围/功能/不确定说明。 当前保留举例、定义、提问、观众指称、重述；7处仍待确认。",
+    "changes": [
+      "交叉核对后保留双方任一未消除的不确定：观众指称",
+      "交叉核对后保留双方任一未消除的不确定：定义",
+      "交叉修订举例：列现有解决方案可为举例，亦可能方案清单，且pull错识。",
+      "交叉修订观众指称：our为船主群体，是否当前听众仍未明。"
+    ]
+  }
+}

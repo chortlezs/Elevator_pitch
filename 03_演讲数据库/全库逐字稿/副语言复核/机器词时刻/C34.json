@@ -1,0 +1,968 @@
+{
+  "video_id": "C34",
+  "audio_sha256": "4df9feb6771873805a04c8e3d1d95c24e07aa48aa4191fd94c87fa490e2e7249",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.0,
+      "end": 0.4,
+      "word": " This",
+      "probability": 0.69573
+    },
+    {
+      "start": 0.4,
+      "end": 0.76,
+      "word": " July,",
+      "probability": 0.97294
+    },
+    {
+      "start": 1.16,
+      "end": 1.38,
+      "word": " come",
+      "probability": 0.98285
+    },
+    {
+      "start": 1.38,
+      "end": 1.52,
+      "word": " with",
+      "probability": 0.9977
+    },
+    {
+      "start": 1.52,
+      "end": 1.76,
+      "word": " me",
+      "probability": 0.99811
+    },
+    {
+      "start": 1.76,
+      "end": 2.08,
+      "word": " on",
+      "probability": 0.93626
+    },
+    {
+      "start": 2.08,
+      "end": 2.22,
+      "word": " an",
+      "probability": 0.97577
+    },
+    {
+      "start": 2.22,
+      "end": 2.58,
+      "word": " adventure",
+      "probability": 0.94817
+    },
+    {
+      "start": 2.58,
+      "end": 2.8,
+      "word": " of",
+      "probability": 0.98158
+    },
+    {
+      "start": 2.8,
+      "end": 2.86,
+      "word": " a",
+      "probability": 0.97962
+    },
+    {
+      "start": 2.86,
+      "end": 3.12,
+      "word": " lifetime",
+      "probability": 0.99108
+    },
+    {
+      "start": 3.12,
+      "end": 3.78,
+      "word": " to",
+      "probability": 0.93778
+    },
+    {
+      "start": 3.78,
+      "end": 4.14,
+      "word": " Hamilton",
+      "probability": 0.93769
+    },
+    {
+      "start": 4.14,
+      "end": 4.5,
+      "word": " Island.",
+      "probability": 0.94106
+    },
+    {
+      "start": 9.8,
+      "end": 10.12,
+      "word": " Hi",
+      "probability": 0.46711
+    },
+    {
+      "start": 10.12,
+      "end": 10.76,
+      "word": " there,",
+      "probability": 0.86281
+    },
+    {
+      "start": 10.86,
+      "end": 11.02,
+      "word": " I'm",
+      "probability": 0.98764
+    },
+    {
+      "start": 11.02,
+      "end": 11.16,
+      "word": " Ryan",
+      "probability": 0.99594
+    },
+    {
+      "start": 11.16,
+      "end": 11.38,
+      "word": " Van",
+      "probability": 0.39553
+    },
+    {
+      "start": 11.38,
+      "end": 11.66,
+      "word": " Dozer",
+      "probability": 0.48363
+    },
+    {
+      "start": 11.66,
+      "end": 11.88,
+      "word": " and",
+      "probability": 0.61978
+    },
+    {
+      "start": 11.88,
+      "end": 12.02,
+      "word": " I",
+      "probability": 0.99205
+    },
+    {
+      "start": 12.02,
+      "end": 12.38,
+      "word": " love",
+      "probability": 0.94526
+    },
+    {
+      "start": 12.38,
+      "end": 12.7,
+      "word": " throwing",
+      "probability": 0.97454
+    },
+    {
+      "start": 12.7,
+      "end": 13.08,
+      "word": " myself",
+      "probability": 0.99866
+    },
+    {
+      "start": 13.08,
+      "end": 13.38,
+      "word": " into",
+      "probability": 0.79233
+    },
+    {
+      "start": 13.38,
+      "end": 13.62,
+      "word": " crazy",
+      "probability": 0.92148
+    },
+    {
+      "start": 13.62,
+      "end": 14.28,
+      "word": " situations,",
+      "probability": 0.92099
+    },
+    {
+      "start": 14.68,
+      "end": 14.92,
+      "word": " like",
+      "probability": 0.99477
+    },
+    {
+      "start": 14.92,
+      "end": 15.08,
+      "word": " out",
+      "probability": 0.95715
+    },
+    {
+      "start": 15.08,
+      "end": 15.48,
+      "word": " of",
+      "probability": 0.94117
+    },
+    {
+      "start": 16.74,
+      "end": 17.06,
+      "word": " Up",
+      "probability": 0.25937
+    },
+    {
+      "start": 17.06,
+      "end": 17.16,
+      "word": " a",
+      "probability": 0.77573
+    },
+    {
+      "start": 17.16,
+      "end": 17.42,
+      "word": " cliff,",
+      "probability": 0.81343
+    },
+    {
+      "start": 17.84,
+      "end": 18.76,
+      "word": " and",
+      "probability": 0.57686
+    },
+    {
+      "start": 18.76,
+      "end": 18.9,
+      "word": " into",
+      "probability": 0.9497
+    },
+    {
+      "start": 18.9,
+      "end": 19.2,
+      "word": " freezing",
+      "probability": 0.99657
+    },
+    {
+      "start": 19.2,
+      "end": 19.58,
+      "word": " cold",
+      "probability": 0.99281
+    },
+    {
+      "start": 19.58,
+      "end": 19.86,
+      "word": " water.",
+      "probability": 0.97509
+    },
+    {
+      "start": 21.82,
+      "end": 22.46,
+      "word": " I've",
+      "probability": 0.9243
+    },
+    {
+      "start": 22.46,
+      "end": 22.78,
+      "word": " traveled",
+      "probability": 0.85623
+    },
+    {
+      "start": 22.78,
+      "end": 22.96,
+      "word": " the",
+      "probability": 0.99707
+    },
+    {
+      "start": 22.96,
+      "end": 23.24,
+      "word": " world",
+      "probability": 0.99799
+    },
+    {
+      "start": 23.24,
+      "end": 23.42,
+      "word": " with",
+      "probability": 0.99216
+    },
+    {
+      "start": 23.42,
+      "end": 23.58,
+      "word": " my",
+      "probability": 0.99715
+    },
+    {
+      "start": 23.58,
+      "end": 24.06,
+      "word": " trusty",
+      "probability": 0.99219
+    },
+    {
+      "start": 24.06,
+      "end": 24.38,
+      "word": " video",
+      "probability": 0.98357
+    },
+    {
+      "start": 24.38,
+      "end": 24.66,
+      "word": " camera,",
+      "probability": 0.98024
+    },
+    {
+      "start": 24.7,
+      "end": 25.04,
+      "word": " making",
+      "probability": 0.99874
+    },
+    {
+      "start": 25.04,
+      "end": 25.64,
+      "word": " documentaries",
+      "probability": 0.99605
+    },
+    {
+      "start": 25.64,
+      "end": 25.96,
+      "word": " about",
+      "probability": 0.99679
+    },
+    {
+      "start": 25.96,
+      "end": 26.28,
+      "word": " everything",
+      "probability": 0.9984
+    },
+    {
+      "start": 26.28,
+      "end": 26.6,
+      "word": " from",
+      "probability": 0.95117
+    },
+    {
+      "start": 26.6,
+      "end": 26.96,
+      "word": " Swedish",
+      "probability": 0.84601
+    },
+    {
+      "start": 26.96,
+      "end": 27.3,
+      "word": " chocolate",
+      "probability": 0.9556
+    },
+    {
+      "start": 27.3,
+      "end": 27.66,
+      "word": " balls",
+      "probability": 0.99564
+    },
+    {
+      "start": 27.66,
+      "end": 28.38,
+      "word": " to",
+      "probability": 0.70862
+    },
+    {
+      "start": 28.38,
+      "end": 28.86,
+      "word": " orphanages",
+      "probability": 0.98053
+    },
+    {
+      "start": 28.86,
+      "end": 29.18,
+      "word": " in",
+      "probability": 0.98612
+    },
+    {
+      "start": 29.18,
+      "end": 29.34,
+      "word": " Latin",
+      "probability": 0.99976
+    },
+    {
+      "start": 29.34,
+      "end": 29.78,
+      "word": " America.",
+      "probability": 0.99639
+    },
+    {
+      "start": 30.0,
+      "end": 30.26,
+      "word": " But",
+      "probability": 0.76871
+    },
+    {
+      "start": 30.26,
+      "end": 30.48,
+      "word": " now",
+      "probability": 0.97305
+    },
+    {
+      "start": 30.48,
+      "end": 30.72,
+      "word": " it's",
+      "probability": 0.95328
+    },
+    {
+      "start": 30.72,
+      "end": 30.9,
+      "word": " time",
+      "probability": 0.9995
+    },
+    {
+      "start": 30.9,
+      "end": 31.06,
+      "word": " to",
+      "probability": 0.98822
+    },
+    {
+      "start": 31.06,
+      "end": 31.3,
+      "word": " document",
+      "probability": 0.98131
+    },
+    {
+      "start": 31.3,
+      "end": 31.7,
+      "word": " life",
+      "probability": 0.99187
+    },
+    {
+      "start": 31.7,
+      "end": 31.94,
+      "word": " on",
+      "probability": 0.98061
+    },
+    {
+      "start": 31.94,
+      "end": 32.02,
+      "word": " the",
+      "probability": 0.70685
+    },
+    {
+      "start": 32.02,
+      "end": 32.42,
+      "word": " stunning",
+      "probability": 0.99686
+    },
+    {
+      "start": 32.42,
+      "end": 32.82,
+      "word": " Great",
+      "probability": 0.80299
+    },
+    {
+      "start": 32.82,
+      "end": 33.12,
+      "word": " Barrier",
+      "probability": 0.99579
+    },
+    {
+      "start": 33.12,
+      "end": 33.5,
+      "word": " Reef,",
+      "probability": 0.99432
+    },
+    {
+      "start": 33.66,
+      "end": 33.76,
+      "word": " and",
+      "probability": 0.98209
+    },
+    {
+      "start": 33.76,
+      "end": 33.84,
+      "word": " I",
+      "probability": 0.99364
+    },
+    {
+      "start": 33.84,
+      "end": 34.02,
+      "word": " want",
+      "probability": 0.99889
+    },
+    {
+      "start": 34.02,
+      "end": 34.4,
+      "word": " you",
+      "probability": 0.7783
+    },
+    {
+      "start": 34.4,
+      "end": 34.96,
+      "word": " there",
+      "probability": 0.9162
+    },
+    {
+      "start": 34.96,
+      "end": 35.22,
+      "word": " with",
+      "probability": 0.99334
+    },
+    {
+      "start": 35.22,
+      "end": 35.44,
+      "word": " me.",
+      "probability": 0.99934
+    },
+    {
+      "start": 35.74,
+      "end": 35.8,
+      "word": " So",
+      "probability": 0.96381
+    },
+    {
+      "start": 35.8,
+      "end": 35.94,
+      "word": " let",
+      "probability": 0.84212
+    },
+    {
+      "start": 35.94,
+      "end": 36.16,
+      "word": " me",
+      "probability": 0.99534
+    },
+    {
+      "start": 36.16,
+      "end": 36.44,
+      "word": " be",
+      "probability": 0.99833
+    },
+    {
+      "start": 36.44,
+      "end": 36.58,
+      "word": " your",
+      "probability": 0.99425
+    },
+    {
+      "start": 36.58,
+      "end": 36.96,
+      "word": " virtual",
+      "probability": 0.97217
+    },
+    {
+      "start": 36.96,
+      "end": 37.32,
+      "word": " tour",
+      "probability": 0.99888
+    },
+    {
+      "start": 37.32,
+      "end": 37.6,
+      "word": " guide",
+      "probability": 0.99678
+    },
+    {
+      "start": 37.6,
+      "end": 37.74,
+      "word": " of",
+      "probability": 0.99262
+    },
+    {
+      "start": 37.74,
+      "end": 37.88,
+      "word": " this",
+      "probability": 0.99588
+    },
+    {
+      "start": 37.88,
+      "end": 38.28,
+      "word": " precious",
+      "probability": 0.99516
+    },
+    {
+      "start": 38.28,
+      "end": 38.72,
+      "word": " ecosystem.",
+      "probability": 0.96961
+    },
+    {
+      "start": 39.54,
+      "end": 39.58,
+      "word": " I",
+      "probability": 0.99797
+    },
+    {
+      "start": 39.58,
+      "end": 39.9,
+      "word": " guarantee",
+      "probability": 0.98924
+    },
+    {
+      "start": 39.9,
+      "end": 40.38,
+      "word": " you'll",
+      "probability": 0.96624
+    },
+    {
+      "start": 40.38,
+      "end": 40.54,
+      "word": " have",
+      "probability": 0.99774
+    },
+    {
+      "start": 40.54,
+      "end": 40.74,
+      "word": " tons",
+      "probability": 0.99537
+    },
+    {
+      "start": 40.74,
+      "end": 40.98,
+      "word": " of",
+      "probability": 0.99916
+    },
+    {
+      "start": 40.98,
+      "end": 41.24,
+      "word": " fun",
+      "probability": 0.99925
+    },
+    {
+      "start": 41.24,
+      "end": 41.72,
+      "word": " and",
+      "probability": 0.74708
+    },
+    {
+      "start": 41.72,
+      "end": 41.98,
+      "word": " gain",
+      "probability": 0.97701
+    },
+    {
+      "start": 41.98,
+      "end": 42.12,
+      "word": " a",
+      "probability": 0.99228
+    },
+    {
+      "start": 42.12,
+      "end": 42.3,
+      "word": " better",
+      "probability": 0.99895
+    },
+    {
+      "start": 42.3,
+      "end": 42.78,
+      "word": " appreciation",
+      "probability": 0.99862
+    },
+    {
+      "start": 42.78,
+      "end": 43.08,
+      "word": " of",
+      "probability": 0.99145
+    },
+    {
+      "start": 43.08,
+      "end": 43.26,
+      "word": " this",
+      "probability": 0.99695
+    },
+    {
+      "start": 43.26,
+      "end": 43.54,
+      "word": " amazing",
+      "probability": 0.99895
+    },
+    {
+      "start": 43.54,
+      "end": 44.1,
+      "word": " planet.",
+      "probability": 0.99861
+    },
+    {
+      "start": 44.52,
+      "end": 44.78,
+      "word": " Most",
+      "probability": 0.9955
+    },
+    {
+      "start": 44.78,
+      "end": 45.02,
+      "word": " TV",
+      "probability": 0.9505
+    },
+    {
+      "start": 45.02,
+      "end": 45.4,
+      "word": " shows",
+      "probability": 0.99211
+    },
+    {
+      "start": 45.4,
+      "end": 45.66,
+      "word": " show",
+      "probability": 0.99623
+    },
+    {
+      "start": 45.66,
+      "end": 45.86,
+      "word": " people",
+      "probability": 0.99791
+    },
+    {
+      "start": 45.86,
+      "end": 46.16,
+      "word": " getting",
+      "probability": 0.99787
+    },
+    {
+      "start": 46.16,
+      "end": 46.44,
+      "word": " voted",
+      "probability": 0.99563
+    },
+    {
+      "start": 46.44,
+      "end": 46.9,
+      "word": " off",
+      "probability": 0.97949
+    },
+    {
+      "start": 46.9,
+      "end": 47.14,
+      "word": " the",
+      "probability": 0.98378
+    },
+    {
+      "start": 47.14,
+      "end": 47.38,
+      "word": " island,",
+      "probability": 0.97912
+    },
+    {
+      "start": 47.38,
+      "end": 47.84,
+      "word": " but",
+      "probability": 0.99017
+    },
+    {
+      "start": 47.84,
+      "end": 47.96,
+      "word": " I",
+      "probability": 0.99815
+    },
+    {
+      "start": 47.96,
+      "end": 48.1,
+      "word": " want",
+      "probability": 0.88966
+    },
+    {
+      "start": 48.1,
+      "end": 48.2,
+      "word": " to",
+      "probability": 0.99682
+    },
+    {
+      "start": 48.2,
+      "end": 48.34,
+      "word": " get",
+      "probability": 0.99893
+    },
+    {
+      "start": 48.34,
+      "end": 48.6,
+      "word": " voted",
+      "probability": 0.99781
+    },
+    {
+      "start": 48.6,
+      "end": 49.14,
+      "word": " on.",
+      "probability": 0.93299
+    },
+    {
+      "start": 49.74,
+      "end": 49.78,
+      "word": " So",
+      "probability": 0.993
+    },
+    {
+      "start": 49.78,
+      "end": 50.06,
+      "word": " please",
+      "probability": 0.9483
+    },
+    {
+      "start": 50.06,
+      "end": 50.72,
+      "word": " vote",
+      "probability": 0.63209
+    },
+    {
+      "start": 50.72,
+      "end": 50.98,
+      "word": " for",
+      "probability": 0.99675
+    },
+    {
+      "start": 50.98,
+      "end": 51.22,
+      "word": " me.",
+      "probability": 0.99942
+    },
+    {
+      "start": 51.58,
+      "end": 51.62,
+      "word": " But",
+      "probability": 0.91878
+    },
+    {
+      "start": 51.62,
+      "end": 51.78,
+      "word": " most",
+      "probability": 0.99539
+    },
+    {
+      "start": 51.78,
+      "end": 52.0,
+      "word": " of",
+      "probability": 0.99746
+    },
+    {
+      "start": 52.0,
+      "end": 52.14,
+      "word": " all,",
+      "probability": 0.99911
+    },
+    {
+      "start": 54.11,
+      "end": 54.57,
+      "word": " vote",
+      "probability": 0.98519
+    },
+    {
+      "start": 54.57,
+      "end": 54.89,
+      "word": " for",
+      "probability": 0.998
+    },
+    {
+      "start": 54.89,
+      "end": 55.05,
+      "word": " my",
+      "probability": 0.9991
+    },
+    {
+      "start": 55.05,
+      "end": 55.33,
+      "word": " mom.",
+      "probability": 0.94093
+    },
+    {
+      "start": 55.85,
+      "end": 56.07,
+      "word": " She's",
+      "probability": 0.95082
+    },
+    {
+      "start": 56.07,
+      "end": 56.27,
+      "word": " sick",
+      "probability": 0.99958
+    },
+    {
+      "start": 56.27,
+      "end": 56.41,
+      "word": " of",
+      "probability": 0.99884
+    },
+    {
+      "start": 56.41,
+      "end": 56.53,
+      "word": " me",
+      "probability": 0.99654
+    },
+    {
+      "start": 56.53,
+      "end": 56.73,
+      "word": " living",
+      "probability": 0.98858
+    },
+    {
+      "start": 56.73,
+      "end": 56.95,
+      "word": " in",
+      "probability": 0.99129
+    },
+    {
+      "start": 56.95,
+      "end": 57.03,
+      "word": " her",
+      "probability": 0.99903
+    },
+    {
+      "start": 57.03,
+      "end": 57.29,
+      "word": " basement.",
+      "probability": 0.99826
+    },
+    {
+      "start": 57.87,
+      "end": 58.17,
+      "word": " Yes,",
+      "probability": 0.85007
+    },
+    {
+      "start": 58.43,
+      "end": 58.45,
+      "word": " vote",
+      "probability": 0.97704
+    },
+    {
+      "start": 58.45,
+      "end": 58.67,
+      "word": " for",
+      "probability": 0.98754
+    },
+    {
+      "start": 58.67,
+      "end": 58.81,
+      "word": " mine.",
+      "probability": 0.71037
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.5,
+      "text": " This July, come with me on an adventure of a lifetime to Hamilton Island."
+    },
+    {
+      "start": 9.8,
+      "end": 15.48,
+      "text": " Hi there, I'm Ryan Van Dozer and I love throwing myself into crazy situations, like out of airplanes."
+    },
+    {
+      "start": 16.74,
+      "end": 19.86,
+      "text": " Up a cliff, and into freezing cold water."
+    },
+    {
+      "start": 21.82,
+      "end": 29.78,
+      "text": " I've traveled the world with my trusty video camera, making documentaries about everything from Swedish chocolate balls to orphanages in Latin America."
+    },
+    {
+      "start": 30.0,
+      "end": 35.44,
+      "text": " But now it's time to document life on the stunning Great Barrier Reef, and I want you there with me."
+    },
+    {
+      "start": 35.74,
+      "end": 38.72,
+      "text": " So let me be your virtual tour guide of this precious ecosystem."
+    },
+    {
+      "start": 39.54,
+      "end": 44.1,
+      "text": " I guarantee you'll have tons of fun and gain a better appreciation of this amazing planet."
+    },
+    {
+      "start": 44.52,
+      "end": 49.14,
+      "text": " Most TV shows show people getting voted off the island, but I want to get voted on."
+    },
+    {
+      "start": 49.74,
+      "end": 57.29,
+      "text": " So please vote for me. But most of all, vote for my mom. She's sick of me living in her basement."
+    },
+    {
+      "start": 57.87,
+      "end": 58.81,
+      "text": " Yes, vote for mine."
+    }
+  ],
+  "created_at": "2026-12-07T13:27:53.454958+08:00"
+}

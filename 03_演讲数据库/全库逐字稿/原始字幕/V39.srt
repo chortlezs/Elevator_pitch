@@ -1,0 +1,160 @@
+1
+00:00:00,000 --> 00:00:03,680
+Hello,
+my name is Danish.
+
+2
+00:00:03,680 --> 00:00:07,600
+I'm the founder of
+Sigma Classes and
+
+3
+00:00:07,600 --> 00:00:09,600
+the problem I'm solving
+
+4
+00:00:09,600 --> 00:00:12,520
+is my personal
+learning experience.
+
+5
+00:00:12,520 --> 00:00:14,960
+My professor gave me
+a dissolution test.
+
+6
+00:00:14,960 --> 00:00:17,400
+He only provided me a PDF,
+
+7
+00:00:17,400 --> 00:00:19,920
+so I went to like ChatGPT.
+
+8
+00:00:19,920 --> 00:00:21,440
+He gave me the
+summary for it.
+
+9
+00:00:21,440 --> 00:00:23,040
+I was not happy
+with summary.
+
+10
+00:00:23,040 --> 00:00:24,440
+I wanted something
+more visual
+
+11
+00:00:24,440 --> 00:00:26,440
+out of it. I asked
+him for a video.
+
+12
+00:00:26,440 --> 00:00:28,240
+He provided me a
+YouTube video,
+
+13
+00:00:28,240 --> 00:00:30,320
+but that was
+10-years-old and
+
+14
+00:00:30,320 --> 00:00:31,800
+the professor
+was speaking in
+
+15
+00:00:31,800 --> 00:00:33,760
+some Czech
+Republic language.
+
+16
+00:00:33,760 --> 00:00:35,840
+I was like, this is
+not going to work.
+
+17
+00:00:35,840 --> 00:00:38,495
+I was like, why
+there's no AI for it?
+
+18
+00:00:38,495 --> 00:00:41,350
+So we are building a
+platform where you can
+
+19
+00:00:41,350 --> 00:00:42,590
+click pictures of
+
+20
+00:00:42,590 --> 00:00:44,550
+anything which
+is around you,
+
+21
+00:00:44,550 --> 00:00:46,710
+and, like, it will
+
+22
+00:00:46,710 --> 00:00:48,310
+tell you what
+the thing is,
+
+23
+00:00:48,310 --> 00:00:50,990
+how you can make that
+thing from scratch.
+
+24
+00:00:50,990 --> 00:00:52,310
+And if this thing is not
+
+25
+00:00:52,310 --> 00:00:53,950
+working, how
+you can fix it.
+
+26
+00:00:53,950 --> 00:00:55,630
+And that to visually,
+
+27
+00:00:55,630 --> 00:00:56,990
+and that's what I believe
+
+28
+00:00:56,990 --> 00:00:59,150
+is the future
+of education.
+
+29
+00:00:59,150 --> 00:01:01,190
+And we're entering
+this market
+
+30
+00:01:01,190 --> 00:01:02,990
+through affordable
+tuition so
+
+31
+00:01:02,990 --> 00:01:04,470
+we can build trust and
+
+32
+00:01:04,470 --> 00:01:07,070
+a ground network of
+paying students.
+
+33
+00:01:07,070 --> 00:01:09,390
+And our ask is for
+
+34
+00:01:09,390 --> 00:01:13,510
+25,000 pounds for 10%
+equity in our company.
+

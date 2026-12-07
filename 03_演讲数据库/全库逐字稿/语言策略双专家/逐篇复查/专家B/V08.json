@@ -1,0 +1,16 @@
+{
+  "id": "V08",
+  "expert": "B",
+  "status": "done",
+  "annotations": [],
+  "notes": "平台功能/界面/学生步骤为第三人称说明，we为团队；不将每个操作描述转为对当前听众的指令。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "重读全文；完整流程为产品操作说明，未见明确四类阐释或听众指向；Welcome to品牌不是明确称呼，保留无命中。"
+  },
+  "cross_review": {
+    "note": "重读全文；完整流程为产品操作说明，未见明确四类阐释或听众指向；Welcome to品牌不是明确称呼，保留无命中。 交叉查看A本稿全部意见后，本稿未发现需要采纳的额外标签或范围修改。 当前保留无明确命中；0处仍待确认。",
+    "changes": []
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "id": "A04",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "Have you ever heard of Permafrost?",
+      "occurrence": 0,
+      "reason": "询问听众是否熟悉核心概念。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Have you ever heard of Permafrost?",
+      "occurrence": 0,
+      "reason": "以you直接指向听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "You might have, but living here in Pennsylvania, it probably doesn't feel like something that matters to you.",
+      "occurrence": 0,
+      "reason": "联系当地听众的感受。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "Permafrost is the frozen ground beneath the Arctic?",
+      "occurrence": 0,
+      "reason": "解释永久冻土所指；问号疑为机器标点。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Now, let's think about this for a moment.",
+      "occurrence": 0,
+      "reason": "邀请听众共同思考。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Now, let's think about this for a moment.",
+      "occurrence": 0,
+      "reason": "let us将听众纳入共同思考。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "What if I told you that Permafrost could affect all of us, even right here in central Pennsylvania?",
+      "occurrence": 0,
+      "reason": "以假设提问建立地域相关性。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "What if I told you that Permafrost could affect all of us, even right here in central Pennsylvania?",
+      "occurrence": 0,
+      "reason": "you/us同时指向听众与共同受影响群体。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "You might ask me, how is that possible?",
+      "occurrence": 0,
+      "reason": "代听众发问并准备解释。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "You might ask me, how is that possible?",
+      "occurrence": 0,
+      "reason": "显式呈现听众可能的回应。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "to find the answer, we have to travel to the coldest part of art.",
+      "occurrence": 0,
+      "reason": "以共同旅行引导听众转移注意到北极情境，末词错识待核。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "to find the answer, we have to travel to the coldest part of art.",
+      "occurrence": 0,
+      "reason": "we将听众纳入想象行程，字幕待核。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "Places like Siberia, Alaska and the Arctic",
+      "occurrence": 0,
+      "reason": "列举寒冷地区。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "which you could call the true home of Permafrost.",
+      "occurrence": 0,
+      "reason": "you邀请听众采用形象称谓。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "this is definitely something we should be concerned about",
+      "occurrence": 0,
+      "reason": "包容性we把担忧联系听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "as you can see, it becomes a loop that keeps feeding itself.",
+      "occurrence": 0,
+      "reason": "以you指向观看反馈循环的听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "as you can see, it becomes a loop that keeps feeding itself.",
+      "occurrence": 0,
+      "reason": "提示听众注意循环关系。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "But the big question is how can we predict permafrost thaw.",
+      "occurrence": 0,
+      "reason": "可能是向听众提出的设问，也可能仅陈述研究问题，未回听不确定。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "maybe it can save our entire planet for the future generation.",
+      "occurrence": 0,
+      "reason": "our把地球未来联系全体听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "明确向听众致谢。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "this is definitely something we should be concerned about",
+      "occurrence": 0,
+      "reason": "以should邀请听众采取关注立场，属于认知/态度引导。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "将预测冻土问题的提问功能标为待确认。",
+      "补标面向共同体的关注指令。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

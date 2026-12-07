@@ -1,0 +1,83 @@
+{
+  "id": "A15",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "This is a mathematical knot — a tangled loop that lives in 3-dimensional space.",
+      "occurrence": 0,
+      "reason": "解释数学结的含义。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "invariants, which are properties that stay the same no matter how the knot looks.",
+      "occurrence": 0,
+      "reason": "解释不变量。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "Invariants can be in various forms such as a number, equations and pictures.",
+      "occurrence": 0,
+      "reason": "用数字、方程、图像说明不变量形式。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "Knot floer homology is a machine — it takes as input a Heegaard diagram",
+      "occurrence": 0,
+      "reason": "以输入输出机器解释同调工具。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "a Heegaard diagram —a special picture of the knot",
+      "occurrence": 0,
+      "reason": "解释Heegaard图。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "This is the invariant — a multilayered, algebraic structure.",
+      "occurrence": 0,
+      "reason": "解释此前得到的不变量所指结构。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "类比",
+      "quote": "persistence — a kind of scanner that extracts only essential patterns.",
+      "occurrence": 0,
+      "reason": "用扫描器说明持久性方法的筛取作用。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "My laces may look knotted, but they can still be easily undone. But, if I fuse the ends to form a closed loop, now it can’t be untied without cutting.",
+      "occurrence": 0,
+      "reason": "交叉复核采纳：鞋带闭环演示为后续数学结概念提供具体实例。",
+      "uncertain": true
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "A15：复读本篇与B独立结果后，参考B并复核全文后补举例候选：My laces may look knotted, but they can still be easily undo（不确定）。仍有1处依角色、字幕或分类边界待确认。",
+    "changes": [
+      "参考B并复核全文后补举例候选：My laces may look knotted, but they can still be easily undo（不确定）"
+    ]
+  }
+}

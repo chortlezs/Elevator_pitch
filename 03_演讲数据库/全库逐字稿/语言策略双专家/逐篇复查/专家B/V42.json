@@ -1,0 +1,75 @@
+{
+  "id": "V42",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Your walls are working against you",
+      "occurrence": 0,
+      "reason": "your/you直接对商户观众说话。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "The ones that you spend 67% for.",
+      "occurrence": 0,
+      "reason": "you联系观众获客成本，字幕不清。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "Nandos fill the entire brand identity through original art from emerging artists.",
+      "occurrence": 0,
+      "reason": "以Nandos说明以原创艺术塑造空间品牌的模式。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Scan it, need the artists, buy directly.",
+      "occurrence": 0,
+      "reason": "Scan/buy为面向观众的操作引导，但need artists疑错识，需回听。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Your walls become the most talked about thing in the room.",
+      "occurrence": 0,
+      "reason": "your把空间收益交给听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "zero effort from your side.",
+      "occurrence": 0,
+      "reason": "your指听众投入。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": "前段空间感受ASR多处残缺，未强标所有不完整命令。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "修订指令：Scan/buy为面向观众的操作引导，但need artists疑错识，需回听。"
+    ],
+    "review_note": "重读全文；Nandos实例与扫描祈使保留，字幕大量断裂导致操作指令范围有不确定。"
+  },
+  "cross_review": {
+    "note": "重读全文；Nandos实例与扫描祈使保留，字幕大量断裂导致操作指令范围有不确定。 交叉查看A本稿全部意见后，本稿未发现需要采纳的额外标签或范围修改。 当前保留举例、指令、观众指称；2处仍待确认。",
+    "changes": []
+  }
+}

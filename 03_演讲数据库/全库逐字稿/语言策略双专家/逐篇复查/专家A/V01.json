@@ -1,0 +1,107 @@
+{
+  "id": "V01",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we struggle, like millions of us struggle to apply hair oil to our scalp.",
+      "occurrence": 0,
+      "reason": "we/us指向卷曲发质使用者群体，是否实际包含当前比赛听众不清；保留潜在受众代入候选。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "You remove the cap, pour the oil into the chamber, close the cap",
+      "occurrence": 0,
+      "reason": "you将听众代入使用过程。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "as we comb through our hair.",
+      "occurrence": 0,
+      "reason": "we/us指向卷曲发质使用者群体，是否实际包含当前比赛听众不清；保留潜在受众代入候选。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "it does all the work for us.",
+      "occurrence": 0,
+      "reason": "we/us指向卷曲发质使用者群体，是否实际包含当前比赛听众不清；保留潜在受众代入候选。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "It parts our hair for us",
+      "occurrence": 0,
+      "reason": "we/us指向卷曲发质使用者群体，是否实际包含当前比赛听众不清；保留潜在受众代入候选。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we don't have to wipe the excessive oil from our forehead anymore.",
+      "occurrence": 0,
+      "reason": "we/us指向卷曲发质使用者群体，是否实际包含当前比赛听众不清；保留潜在受众代入候选。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you for your time and support.",
+      "occurrence": 0,
+      "reason": "直接感谢听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "You remove the cap, pour the oil into the chamber, close the cap",
+      "occurrence": 0,
+      "reason": "交叉复核采纳：演示式步骤指导听众使用。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "This uh is a is a detangler massager and a hair oil dispenser.",
+      "occurrence": 0,
+      "reason": "交叉复核采纳：把three in one展开为三种功能，但亦可能新增产品信息，重述边界需复核。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "We're getting 3 days back to do whatever",
+      "occurrence": 0,
+      "reason": "交叉复核采纳：we共同分享省时收益，数值需原声核。",
+      "uncertain": true
+    }
+  ],
+  "notes": "产品操作以陈述演示，未将每步泛指you自动标为指令；后段we为团队。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "保留候选并标不确定：we/us指向卷曲发质使用者群体，是否实际包含当前比赛听众不清；保留潜在受众代入候选。",
+      "保留候选并标不确定：we/us指向卷曲发质使用者群体，是否实际包含当前比赛听众不清；保留潜在受众代入候选。",
+      "保留候选并标不确定：we/us指向卷曲发质使用者群体，是否实际包含当前比赛听众不清；保留潜在受众代入候选。",
+      "保留候选并标不确定：we/us指向卷曲发质使用者群体，是否实际包含当前比赛听众不清；保留潜在受众代入候选。",
+      "保留候选并标不确定：we/us指向卷曲发质使用者群体，是否实际包含当前比赛听众不清；保留潜在受众代入候选。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  },
+  "cross_review": {
+    "note": "V01：复读本篇与B独立结果后，参考B并复核全文后补指令候选：You remove the cap, pour the oil into the chamber, close the（不确定）；参考B并复核全文后补重述候选：This uh is a is a detangler massager and a hair oil dispense（不确定）；参考B并复核全文后补观众指称候选：We're getting 3 days back to do whatever（不确定）。仍有8处依角色、字幕或分类边界待确认。",
+    "changes": [
+      "参考B并复核全文后补指令候选：You remove the cap, pour the oil into the chamber, close the（不确定）",
+      "参考B并复核全文后补重述候选：This uh is a is a detangler massager and a hair oil dispense（不确定）",
+      "参考B并复核全文后补观众指称候选：We're getting 3 days back to do whatever（不确定）"
+    ]
+  }
+}

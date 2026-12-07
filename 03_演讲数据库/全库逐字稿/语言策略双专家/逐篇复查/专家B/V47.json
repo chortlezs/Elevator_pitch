@@ -1,0 +1,36 @@
+{
+  "id": "V47",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "our own artistic advocacy campaigns, such as our award winning World War two epic Soja, which brought financial support to Ghanaian World War two veterans.",
+      "occurrence": 0,
+      "reason": "以Soja说明艺术倡议项目及影响。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "With your investment, we'll formalise our partnership structure",
+      "occurrence": 0,
+      "reason": "your面向投资者。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "重读全文；Soja是倡议作品实例，your investment明确受众指称；未来伙伴名单不一概举例。"
+  },
+  "cross_review": {
+    "note": "重读全文；Soja是倡议作品实例，your investment明确受众指称；未来伙伴名单不一概举例。 交叉查看A本稿全部意见后，按原文调整了2项范围/功能/不确定说明。 当前保留举例、观众指称；0处仍待确认。",
+    "changes": [
+      "同标签完整分句范围统一：举例",
+      "同标签完整分句范围统一：观众指称"
+    ]
+  }
+}

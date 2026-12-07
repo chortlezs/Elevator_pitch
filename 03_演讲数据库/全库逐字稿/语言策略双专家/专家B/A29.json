@@ -1,0 +1,72 @@
+{
+  "id": "A29",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "the food we eat the air we breathe the medicine we use to heal",
+      "occurrence": 0,
+      "reason": "we将生物多样性联系共同生活。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "take salamanders for instance",
+      "occurrence": 0,
+      "reason": "以蝾螈说明生物多样性意义。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "take salamanders for instance",
+      "occurrence": 0,
+      "reason": "邀请听众以蝾螈为例思考。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "our ecosystems",
+      "occurrence": 0,
+      "reason": "our将生态系统表述为共有。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "how have the salamanders deep in the caves of Texas adapted to their dark habitats",
+      "occurrence": 0,
+      "reason": "设问引出适应研究；亦明确研究问题，功能兼有。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "evolutionary hotpots the genes under positive selection by Evolution to drive change",
+      "occurrence": 0,
+      "reason": "以解释同位语阐释进化热点。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "we can better protect endangered species and changing climates",
+      "occurrence": 0,
+      "reason": "we可纳入广泛社会行动者，指向略宽。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "our natural heritage",
+      "occurrence": 0,
+      "reason": "our连接共同自然遗产。",
+      "uncertain": false
+    }
+  ],
+  "notes": "研究团队we与感谢导师不算当前听众指称。"
+}

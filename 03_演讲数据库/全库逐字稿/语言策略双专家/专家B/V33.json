@@ -1,0 +1,64 @@
+{
+  "id": "V33",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "digital activity inside the app, so watching advertisements, completing surveys, and interaction with brand partnerships.",
+      "occurrence": 0,
+      "reason": "具体活动说明如何产生捐赠。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Imagine a world where simply buying grocery, shopping online or completing challenges in your favourite games automatically generates funding for causes you care about.",
+      "occurrence": 0,
+      "reason": "邀请想象日常活动产生公益资助。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "your favourite games",
+      "occurrence": 0,
+      "reason": "your联系听众日常游戏。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "causes you care about.",
+      "occurrence": 0,
+      "reason": "you联系听众关切。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Join us",
+      "occurrence": 0,
+      "reason": "邀请加入。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "together, let's make waves.",
+      "occurrence": 0,
+      "reason": "邀请共同行动。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "together, let's make waves.",
+      "occurrence": 0,
+      "reason": "let us将听众共同纳入。",
+      "uncertain": false
+    }
+  ],
+  "notes": "想象为未来应用清单，缺少清楚类比对应，不自动标类比。"
+}

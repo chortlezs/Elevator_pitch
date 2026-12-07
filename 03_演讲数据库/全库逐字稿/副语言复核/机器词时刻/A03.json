@@ -1,0 +1,2167 @@
+{
+  "video_id": "A03",
+  "audio_sha256": "30ce238d0c90ca700135e20108c010d2204adeb99eac1aca5242bff634feff85",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 4.24,
+      "end": 4.62,
+      "word": " So",
+      "probability": 0.37464
+    },
+    {
+      "start": 4.62,
+      "end": 4.76,
+      "word": " we",
+      "probability": 0.84057
+    },
+    {
+      "start": 4.76,
+      "end": 4.88,
+      "word": " all",
+      "probability": 0.99
+    },
+    {
+      "start": 4.88,
+      "end": 5.08,
+      "word": " love",
+      "probability": 0.98647
+    },
+    {
+      "start": 5.08,
+      "end": 5.24,
+      "word": " cookies,",
+      "probability": 0.98692
+    },
+    {
+      "start": 5.58,
+      "end": 5.72,
+      "word": " right?",
+      "probability": 0.97353
+    },
+    {
+      "start": 6.6,
+      "end": 6.92,
+      "word": " But",
+      "probability": 0.95566
+    },
+    {
+      "start": 6.92,
+      "end": 7.06,
+      "word": " the",
+      "probability": 0.99397
+    },
+    {
+      "start": 7.06,
+      "end": 7.32,
+      "word": " only",
+      "probability": 0.99682
+    },
+    {
+      "start": 7.32,
+      "end": 7.64,
+      "word": " kind",
+      "probability": 0.9934
+    },
+    {
+      "start": 7.64,
+      "end": 7.9,
+      "word": " we",
+      "probability": 0.923
+    },
+    {
+      "start": 7.9,
+      "end": 8.12,
+      "word": " almost",
+      "probability": 0.95381
+    },
+    {
+      "start": 8.12,
+      "end": 8.54,
+      "word": " always",
+      "probability": 0.99166
+    },
+    {
+      "start": 8.54,
+      "end": 9.08,
+      "word": " reject",
+      "probability": 0.98115
+    },
+    {
+      "start": 9.08,
+      "end": 9.5,
+      "word": " are",
+      "probability": 0.97336
+    },
+    {
+      "start": 9.5,
+      "end": 9.66,
+      "word": " the",
+      "probability": 0.99629
+    },
+    {
+      "start": 9.66,
+      "end": 9.92,
+      "word": " digital",
+      "probability": 0.98859
+    },
+    {
+      "start": 9.92,
+      "end": 10.22,
+      "word": " ones.",
+      "probability": 0.99422
+    },
+    {
+      "start": 10.66,
+      "end": 10.96,
+      "word": " Because",
+      "probability": 0.90583
+    },
+    {
+      "start": 10.96,
+      "end": 11.12,
+      "word": " in",
+      "probability": 0.93992
+    },
+    {
+      "start": 11.12,
+      "end": 11.64,
+      "word": " today's",
+      "probability": 0.9959
+    },
+    {
+      "start": 11.64,
+      "end": 11.96,
+      "word": " chronically",
+      "probability": 0.84404
+    },
+    {
+      "start": 11.96,
+      "end": 12.38,
+      "word": " online",
+      "probability": 0.97209
+    },
+    {
+      "start": 12.38,
+      "end": 12.92,
+      "word": " world,",
+      "probability": 0.98476
+    },
+    {
+      "start": 13.12,
+      "end": 13.26,
+      "word": " data",
+      "probability": 0.98595
+    },
+    {
+      "start": 13.26,
+      "end": 13.54,
+      "word": " is",
+      "probability": 0.99296
+    },
+    {
+      "start": 13.54,
+      "end": 13.64,
+      "word": " our",
+      "probability": 0.95879
+    },
+    {
+      "start": 13.64,
+      "end": 13.88,
+      "word": " true",
+      "probability": 0.99689
+    },
+    {
+      "start": 13.88,
+      "end": 14.26,
+      "word": " currency.",
+      "probability": 0.9972
+    },
+    {
+      "start": 15.1,
+      "end": 15.42,
+      "word": " And",
+      "probability": 0.98408
+    },
+    {
+      "start": 15.42,
+      "end": 15.64,
+      "word": " to",
+      "probability": 0.99515
+    },
+    {
+      "start": 15.64,
+      "end": 15.98,
+      "word": " protect",
+      "probability": 0.99804
+    },
+    {
+      "start": 15.98,
+      "end": 16.2,
+      "word": " or",
+      "probability": 0.93605
+    },
+    {
+      "start": 16.2,
+      "end": 16.44,
+      "word": " encrypt",
+      "probability": 0.95485
+    },
+    {
+      "start": 16.44,
+      "end": 16.76,
+      "word": " this",
+      "probability": 0.99345
+    },
+    {
+      "start": 16.76,
+      "end": 17.1,
+      "word": " data,",
+      "probability": 0.99922
+    },
+    {
+      "start": 17.36,
+      "end": 17.66,
+      "word": " we",
+      "probability": 0.99143
+    },
+    {
+      "start": 17.66,
+      "end": 17.8,
+      "word": " use",
+      "probability": 0.89635
+    },
+    {
+      "start": 17.8,
+      "end": 18.06,
+      "word": " something",
+      "probability": 0.99813
+    },
+    {
+      "start": 18.06,
+      "end": 18.42,
+      "word": " called",
+      "probability": 0.99383
+    },
+    {
+      "start": 18.42,
+      "end": 18.7,
+      "word": " a",
+      "probability": 0.96505
+    },
+    {
+      "start": 18.7,
+      "end": 18.96,
+      "word": " true",
+      "probability": 0.97082
+    },
+    {
+      "start": 18.96,
+      "end": 19.32,
+      "word": " random",
+      "probability": 0.93884
+    },
+    {
+      "start": 19.32,
+      "end": 19.66,
+      "word": " number",
+      "probability": 0.96379
+    },
+    {
+      "start": 19.66,
+      "end": 19.82,
+      "word": " generator,",
+      "probability": 0.98979
+    },
+    {
+      "start": 20.24,
+      "end": 20.54,
+      "word": " essentially",
+      "probability": 0.99405
+    },
+    {
+      "start": 20.54,
+      "end": 20.88,
+      "word": " the",
+      "probability": 0.83306
+    },
+    {
+      "start": 20.88,
+      "end": 21.24,
+      "word": " devices",
+      "probability": 0.97633
+    },
+    {
+      "start": 21.24,
+      "end": 21.58,
+      "word": " that",
+      "probability": 0.99807
+    },
+    {
+      "start": 21.58,
+      "end": 21.96,
+      "word": " convert",
+      "probability": 0.97872
+    },
+    {
+      "start": 22.76,
+      "end": 23.1,
+      "word": " natural",
+      "probability": 0.99074
+    },
+    {
+      "start": 23.1,
+      "end": 23.7,
+      "word": " unpredictable",
+      "probability": 0.73908
+    },
+    {
+      "start": 23.7,
+      "end": 24.34,
+      "word": " chaos",
+      "probability": 0.97595
+    },
+    {
+      "start": 24.34,
+      "end": 25.02,
+      "word": " into",
+      "probability": 0.98061
+    },
+    {
+      "start": 25.02,
+      "end": 25.38,
+      "word": " zero,",
+      "probability": 0.4907
+    },
+    {
+      "start": 25.54,
+      "end": 25.76,
+      "word": " random",
+      "probability": 0.95977
+    },
+    {
+      "start": 25.76,
+      "end": 26.24,
+      "word": " zeros",
+      "probability": 0.91939
+    },
+    {
+      "start": 26.24,
+      "end": 26.4,
+      "word": " and",
+      "probability": 0.9113
+    },
+    {
+      "start": 26.4,
+      "end": 26.56,
+      "word": " ones.",
+      "probability": 0.85624
+    },
+    {
+      "start": 27.06,
+      "end": 27.28,
+      "word": " Now",
+      "probability": 0.99029
+    },
+    {
+      "start": 27.28,
+      "end": 27.4,
+      "word": " the",
+      "probability": 0.36275
+    },
+    {
+      "start": 27.4,
+      "end": 27.56,
+      "word": " issue",
+      "probability": 0.99841
+    },
+    {
+      "start": 27.56,
+      "end": 27.86,
+      "word": " is",
+      "probability": 0.99813
+    },
+    {
+      "start": 27.86,
+      "end": 28.26,
+      "word": " that",
+      "probability": 0.96936
+    },
+    {
+      "start": 28.26,
+      "end": 28.38,
+      "word": " the",
+      "probability": 0.9972
+    },
+    {
+      "start": 28.38,
+      "end": 28.6,
+      "word": " current",
+      "probability": 0.99943
+    },
+    {
+      "start": 28.6,
+      "end": 28.98,
+      "word": " technology",
+      "probability": 0.99267
+    },
+    {
+      "start": 28.98,
+      "end": 29.34,
+      "word": " that",
+      "probability": 0.99679
+    },
+    {
+      "start": 29.34,
+      "end": 29.5,
+      "word": " we",
+      "probability": 0.99726
+    },
+    {
+      "start": 29.5,
+      "end": 29.58,
+      "word": " are",
+      "probability": 0.95022
+    },
+    {
+      "start": 29.58,
+      "end": 29.8,
+      "word": " using",
+      "probability": 0.99872
+    },
+    {
+      "start": 29.8,
+      "end": 29.96,
+      "word": " to",
+      "probability": 0.88751
+    },
+    {
+      "start": 29.96,
+      "end": 30.16,
+      "word": " do",
+      "probability": 0.99467
+    },
+    {
+      "start": 30.16,
+      "end": 30.38,
+      "word": " this",
+      "probability": 0.99389
+    },
+    {
+      "start": 30.38,
+      "end": 30.74,
+      "word": " is",
+      "probability": 0.98263
+    },
+    {
+      "start": 30.74,
+      "end": 31.28,
+      "word": " bulky",
+      "probability": 0.99754
+    },
+    {
+      "start": 31.28,
+      "end": 31.72,
+      "word": " and",
+      "probability": 0.99075
+    },
+    {
+      "start": 31.72,
+      "end": 32.12,
+      "word": " complicated,",
+      "probability": 0.99946
+    },
+    {
+      "start": 32.12,
+      "end": 32.92,
+      "word": " like",
+      "probability": 0.25385
+    },
+    {
+      "start": 32.92,
+      "end": 33.22,
+      "word": " using",
+      "probability": 0.96296
+    },
+    {
+      "start": 33.22,
+      "end": 33.78,
+      "word": " flickering",
+      "probability": 0.99206
+    },
+    {
+      "start": 33.78,
+      "end": 34.14,
+      "word": " of",
+      "probability": 0.8721
+    },
+    {
+      "start": 34.14,
+      "end": 34.42,
+      "word": " lava",
+      "probability": 0.98691
+    },
+    {
+      "start": 34.42,
+      "end": 34.8,
+      "word": " lamps",
+      "probability": 0.83273
+    },
+    {
+      "start": 34.8,
+      "end": 35.02,
+      "word": " in",
+      "probability": 0.9419
+    },
+    {
+      "start": 35.02,
+      "end": 35.1,
+      "word": " the",
+      "probability": 0.86936
+    },
+    {
+      "start": 35.1,
+      "end": 35.32,
+      "word": " San",
+      "probability": 0.9484
+    },
+    {
+      "start": 35.32,
+      "end": 35.74,
+      "word": " Francisco",
+      "probability": 0.94325
+    },
+    {
+      "start": 35.74,
+      "end": 36.02,
+      "word": " headquarters",
+      "probability": 0.34246
+    },
+    {
+      "start": 36.02,
+      "end": 37.14,
+      "word": " or",
+      "probability": 0.70906
+    },
+    {
+      "start": 37.14,
+      "end": 37.86,
+      "word": " lithography",
+      "probability": 0.98501
+    },
+    {
+      "start": 37.86,
+      "end": 38.42,
+      "word": " pattern",
+      "probability": 0.73469
+    },
+    {
+      "start": 38.42,
+      "end": 38.96,
+      "word": " complicated",
+      "probability": 0.82466
+    },
+    {
+      "start": 38.96,
+      "end": 39.4,
+      "word": " circuits.",
+      "probability": 0.97412
+    },
+    {
+      "start": 40.26,
+      "end": 40.46,
+      "word": " So",
+      "probability": 0.91191
+    },
+    {
+      "start": 40.46,
+      "end": 40.66,
+      "word": " we",
+      "probability": 0.85112
+    },
+    {
+      "start": 40.66,
+      "end": 40.8,
+      "word": " are",
+      "probability": 0.98219
+    },
+    {
+      "start": 40.8,
+      "end": 41.04,
+      "word": " trying",
+      "probability": 0.9963
+    },
+    {
+      "start": 41.04,
+      "end": 41.24,
+      "word": " to",
+      "probability": 0.99856
+    },
+    {
+      "start": 41.24,
+      "end": 41.56,
+      "word": " bottle",
+      "probability": 0.96745
+    },
+    {
+      "start": 41.56,
+      "end": 41.94,
+      "word": " this",
+      "probability": 0.98063
+    },
+    {
+      "start": 41.94,
+      "end": 42.24,
+      "word": " gin",
+      "probability": 0.61501
+    },
+    {
+      "start": 42.24,
+      "end": 42.6,
+      "word": " of",
+      "probability": 0.9417
+    },
+    {
+      "start": 42.6,
+      "end": 42.94,
+      "word": " random",
+      "probability": 0.97972
+    },
+    {
+      "start": 42.94,
+      "end": 43.4,
+      "word": " number",
+      "probability": 0.95578
+    },
+    {
+      "start": 43.4,
+      "end": 44.02,
+      "word": " using",
+      "probability": 0.96419
+    },
+    {
+      "start": 44.02,
+      "end": 44.5,
+      "word": " iron",
+      "probability": 0.9185
+    },
+    {
+      "start": 44.5,
+      "end": 44.98,
+      "word": " oxide",
+      "probability": 0.98731
+    },
+    {
+      "start": 44.98,
+      "end": 45.8,
+      "word": " nanotubes",
+      "probability": 0.77838
+    },
+    {
+      "start": 45.8,
+      "end": 46.3,
+      "word": " right",
+      "probability": 0.76546
+    },
+    {
+      "start": 46.3,
+      "end": 46.62,
+      "word": " here.",
+      "probability": 0.99036
+    },
+    {
+      "start": 47.0,
+      "end": 47.26,
+      "word": " So",
+      "probability": 0.98299
+    },
+    {
+      "start": 47.26,
+      "end": 47.44,
+      "word": " these",
+      "probability": 0.95605
+    },
+    {
+      "start": 47.44,
+      "end": 47.94,
+      "word": " nanotubes",
+      "probability": 0.95525
+    },
+    {
+      "start": 47.94,
+      "end": 48.12,
+      "word": " are",
+      "probability": 0.99074
+    },
+    {
+      "start": 48.12,
+      "end": 48.84,
+      "word": " nanomagnets",
+      "probability": 0.93249
+    },
+    {
+      "start": 48.84,
+      "end": 49.06,
+      "word": " that",
+      "probability": 0.94969
+    },
+    {
+      "start": 49.06,
+      "end": 49.22,
+      "word": " can",
+      "probability": 0.94971
+    },
+    {
+      "start": 49.22,
+      "end": 49.52,
+      "word": " host",
+      "probability": 0.98504
+    },
+    {
+      "start": 49.52,
+      "end": 49.78,
+      "word": " these",
+      "probability": 0.98449
+    },
+    {
+      "start": 49.78,
+      "end": 50.7,
+      "word": " whirlpools",
+      "probability": 0.8826
+    },
+    {
+      "start": 50.7,
+      "end": 51.06,
+      "word": " of",
+      "probability": 0.9947
+    },
+    {
+      "start": 51.06,
+      "end": 51.46,
+      "word": " magnetic",
+      "probability": 0.99649
+    },
+    {
+      "start": 51.46,
+      "end": 52.04,
+      "word": " dipoles.",
+      "probability": 0.91853
+    },
+    {
+      "start": 52.04,
+      "end": 52.16,
+      "word": " You",
+      "probability": 0.93063
+    },
+    {
+      "start": 52.16,
+      "end": 52.26,
+      "word": " can",
+      "probability": 0.99834
+    },
+    {
+      "start": 52.26,
+      "end": 52.4,
+      "word": " see",
+      "probability": 0.99749
+    },
+    {
+      "start": 52.4,
+      "end": 52.58,
+      "word": " over",
+      "probability": 0.95574
+    },
+    {
+      "start": 52.58,
+      "end": 52.84,
+      "word": " there",
+      "probability": 0.99252
+    },
+    {
+      "start": 52.84,
+      "end": 53.46,
+      "word": " and",
+      "probability": 0.70384
+    },
+    {
+      "start": 53.46,
+      "end": 53.58,
+      "word": " with",
+      "probability": 0.53047
+    },
+    {
+      "start": 53.58,
+      "end": 54.26,
+      "word": " microwaves,",
+      "probability": 0.84218
+    },
+    {
+      "start": 54.26,
+      "end": 54.46,
+      "word": " you",
+      "probability": 0.95095
+    },
+    {
+      "start": 54.46,
+      "end": 54.56,
+      "word": " can",
+      "probability": 0.99835
+    },
+    {
+      "start": 54.56,
+      "end": 55.0,
+      "word": " actually",
+      "probability": 0.99755
+    },
+    {
+      "start": 55.0,
+      "end": 55.42,
+      "word": " push",
+      "probability": 0.99438
+    },
+    {
+      "start": 55.42,
+      "end": 55.74,
+      "word": " these",
+      "probability": 0.94337
+    },
+    {
+      "start": 55.74,
+      "end": 56.44,
+      "word": " whirlpools",
+      "probability": 0.99312
+    },
+    {
+      "start": 56.44,
+      "end": 56.52,
+      "word": " or",
+      "probability": 0.91402
+    },
+    {
+      "start": 56.52,
+      "end": 57.0,
+      "word": " vertices",
+      "probability": 0.91492
+    },
+    {
+      "start": 57.0,
+      "end": 57.66,
+      "word": " into",
+      "probability": 0.99394
+    },
+    {
+      "start": 57.66,
+      "end": 57.76,
+      "word": " a",
+      "probability": 0.98848
+    },
+    {
+      "start": 57.76,
+      "end": 58.06,
+      "word": " magnetic",
+      "probability": 0.99521
+    },
+    {
+      "start": 58.06,
+      "end": 58.5,
+      "word": " storm",
+      "probability": 0.9973
+    },
+    {
+      "start": 58.5,
+      "end": 58.8,
+      "word": " which",
+      "probability": 0.52261
+    },
+    {
+      "start": 58.8,
+      "end": 59.22,
+      "word": " generates",
+      "probability": 0.97737
+    },
+    {
+      "start": 59.22,
+      "end": 59.64,
+      "word": " chaotic",
+      "probability": 0.99559
+    },
+    {
+      "start": 59.64,
+      "end": 60.16,
+      "word": " magnetic",
+      "probability": 0.99633
+    },
+    {
+      "start": 60.16,
+      "end": 60.5,
+      "word": " fields.",
+      "probability": 0.9913
+    },
+    {
+      "start": 60.5,
+      "end": 61.24,
+      "word": " Now,",
+      "probability": 0.10976
+    },
+    {
+      "start": 61.3,
+      "end": 61.4,
+      "word": " the",
+      "probability": 0.93564
+    },
+    {
+      "start": 61.4,
+      "end": 61.64,
+      "word": " issue",
+      "probability": 0.97901
+    },
+    {
+      "start": 61.64,
+      "end": 61.94,
+      "word": " is",
+      "probability": 0.99472
+    },
+    {
+      "start": 61.94,
+      "end": 62.42,
+      "word": " that",
+      "probability": 0.96338
+    },
+    {
+      "start": 62.42,
+      "end": 62.7,
+      "word": " these",
+      "probability": 0.98925
+    },
+    {
+      "start": 62.7,
+      "end": 63.14,
+      "word": " magnetic",
+      "probability": 0.99222
+    },
+    {
+      "start": 63.14,
+      "end": 63.56,
+      "word": " storms",
+      "probability": 0.97939
+    },
+    {
+      "start": 63.56,
+      "end": 64.18,
+      "word": " are",
+      "probability": 0.99261
+    },
+    {
+      "start": 64.18,
+      "end": 64.4,
+      "word": " very",
+      "probability": 0.99354
+    },
+    {
+      "start": 64.4,
+      "end": 64.82,
+      "word": " localized",
+      "probability": 0.96128
+    },
+    {
+      "start": 64.82,
+      "end": 65.2,
+      "word": " in",
+      "probability": 0.91346
+    },
+    {
+      "start": 65.2,
+      "end": 65.3,
+      "word": " a",
+      "probability": 0.69805
+    },
+    {
+      "start": 65.3,
+      "end": 65.4,
+      "word": " few",
+      "probability": 0.99745
+    },
+    {
+      "start": 65.4,
+      "end": 65.68,
+      "word": " hundred",
+      "probability": 0.85559
+    },
+    {
+      "start": 65.68,
+      "end": 66.12,
+      "word": " nanometers",
+      "probability": 0.96064
+    },
+    {
+      "start": 66.12,
+      "end": 66.44,
+      "word": " region",
+      "probability": 0.94231
+    },
+    {
+      "start": 66.44,
+      "end": 67.38,
+      "word": " and",
+      "probability": 0.55549
+    },
+    {
+      "start": 67.38,
+      "end": 67.8,
+      "word": " their",
+      "probability": 0.94273
+    },
+    {
+      "start": 67.8,
+      "end": 68.2,
+      "word": " magnitude",
+      "probability": 0.99616
+    },
+    {
+      "start": 68.2,
+      "end": 68.46,
+      "word": " is",
+      "probability": 0.99462
+    },
+    {
+      "start": 68.46,
+      "end": 68.66,
+      "word": " less",
+      "probability": 0.998
+    },
+    {
+      "start": 68.66,
+      "end": 68.84,
+      "word": " than",
+      "probability": 0.96314
+    },
+    {
+      "start": 68.84,
+      "end": 69.08,
+      "word": " Earth's",
+      "probability": 0.75179
+    },
+    {
+      "start": 69.08,
+      "end": 69.3,
+      "word": " magnetic",
+      "probability": 0.99048
+    },
+    {
+      "start": 69.3,
+      "end": 69.64,
+      "word": " field.",
+      "probability": 0.98184
+    },
+    {
+      "start": 70.08,
+      "end": 70.14,
+      "word": " So",
+      "probability": 0.88157
+    },
+    {
+      "start": 70.14,
+      "end": 70.28,
+      "word": " how",
+      "probability": 0.5031
+    },
+    {
+      "start": 70.28,
+      "end": 70.38,
+      "word": " are",
+      "probability": 0.94204
+    },
+    {
+      "start": 70.38,
+      "end": 70.44,
+      "word": " you",
+      "probability": 0.97559
+    },
+    {
+      "start": 70.44,
+      "end": 70.56,
+      "word": " going",
+      "probability": 0.99451
+    },
+    {
+      "start": 70.56,
+      "end": 70.7,
+      "word": " to",
+      "probability": 0.99871
+    },
+    {
+      "start": 70.7,
+      "end": 70.96,
+      "word": " detect",
+      "probability": 0.99498
+    },
+    {
+      "start": 70.96,
+      "end": 71.3,
+      "word": " them",
+      "probability": 0.99634
+    },
+    {
+      "start": 71.3,
+      "end": 71.68,
+      "word": " and",
+      "probability": 0.91032
+    },
+    {
+      "start": 71.68,
+      "end": 71.78,
+      "word": " then",
+      "probability": 0.98892
+    },
+    {
+      "start": 71.78,
+      "end": 72.02,
+      "word": " convert",
+      "probability": 0.99545
+    },
+    {
+      "start": 72.02,
+      "end": 72.3,
+      "word": " them",
+      "probability": 0.9971
+    },
+    {
+      "start": 72.3,
+      "end": 72.48,
+      "word": " into",
+      "probability": 0.97923
+    },
+    {
+      "start": 72.48,
+      "end": 72.74,
+      "word": " zeros",
+      "probability": 0.89339
+    },
+    {
+      "start": 72.74,
+      "end": 72.9,
+      "word": " and",
+      "probability": 0.88381
+    },
+    {
+      "start": 72.9,
+      "end": 73.06,
+      "word": " ones?",
+      "probability": 0.91304
+    },
+    {
+      "start": 73.74,
+      "end": 74.14,
+      "word": " So",
+      "probability": 0.9337
+    },
+    {
+      "start": 74.14,
+      "end": 74.48,
+      "word": " there",
+      "probability": 0.72112
+    },
+    {
+      "start": 74.48,
+      "end": 74.76,
+      "word": " comes",
+      "probability": 0.98255
+    },
+    {
+      "start": 74.76,
+      "end": 74.96,
+      "word": " our",
+      "probability": 0.97452
+    },
+    {
+      "start": 74.96,
+      "end": 75.2,
+      "word": " quantum",
+      "probability": 0.97057
+    },
+    {
+      "start": 75.2,
+      "end": 75.6,
+      "word": " sensing",
+      "probability": 0.95254
+    },
+    {
+      "start": 75.6,
+      "end": 75.96,
+      "word": " nano",
+      "probability": 0.6113
+    },
+    {
+      "start": 75.96,
+      "end": 76.34,
+      "word": " diamond,",
+      "probability": 0.97873
+    },
+    {
+      "start": 76.64,
+      "end": 76.8,
+      "word": " you're",
+      "probability": 0.58631
+    },
+    {
+      "start": 76.8,
+      "end": 76.92,
+      "word": " did",
+      "probability": 0.21086
+    },
+    {
+      "start": 76.92,
+      "end": 77.14,
+      "word": " right",
+      "probability": 0.84408
+    },
+    {
+      "start": 77.14,
+      "end": 77.7,
+      "word": " diamond,",
+      "probability": 0.8438
+    },
+    {
+      "start": 77.7,
+      "end": 78.1,
+      "word": " but",
+      "probability": 0.99773
+    },
+    {
+      "start": 78.1,
+      "end": 78.34,
+      "word": " very",
+      "probability": 0.99459
+    },
+    {
+      "start": 78.34,
+      "end": 78.68,
+      "word": " tiny.",
+      "probability": 0.9943
+    },
+    {
+      "start": 79.1,
+      "end": 79.3,
+      "word": " You",
+      "probability": 0.87778
+    },
+    {
+      "start": 79.3,
+      "end": 79.48,
+      "word": " shine",
+      "probability": 0.94549
+    },
+    {
+      "start": 79.48,
+      "end": 79.68,
+      "word": " a",
+      "probability": 0.96774
+    },
+    {
+      "start": 79.68,
+      "end": 79.84,
+      "word": " green",
+      "probability": 0.99252
+    },
+    {
+      "start": 79.84,
+      "end": 80.22,
+      "word": " laser",
+      "probability": 0.99487
+    },
+    {
+      "start": 80.22,
+      "end": 80.42,
+      "word": " at",
+      "probability": 0.98204
+    },
+    {
+      "start": 80.42,
+      "end": 80.56,
+      "word": " it",
+      "probability": 0.99496
+    },
+    {
+      "start": 80.56,
+      "end": 80.96,
+      "word": " and",
+      "probability": 0.84259
+    },
+    {
+      "start": 80.96,
+      "end": 81.06,
+      "word": " it",
+      "probability": 0.99347
+    },
+    {
+      "start": 81.06,
+      "end": 81.28,
+      "word": " shines",
+      "probability": 0.99462
+    },
+    {
+      "start": 81.28,
+      "end": 81.62,
+      "word": " back",
+      "probability": 0.99938
+    },
+    {
+      "start": 81.62,
+      "end": 81.84,
+      "word": " at",
+      "probability": 0.99308
+    },
+    {
+      "start": 81.84,
+      "end": 81.96,
+      "word": " you",
+      "probability": 0.99807
+    },
+    {
+      "start": 81.96,
+      "end": 82.08,
+      "word": " with",
+      "probability": 0.98995
+    },
+    {
+      "start": 82.08,
+      "end": 82.2,
+      "word": " a",
+      "probability": 0.67213
+    },
+    {
+      "start": 82.2,
+      "end": 82.34,
+      "word": " red",
+      "probability": 0.99083
+    },
+    {
+      "start": 82.34,
+      "end": 82.62,
+      "word": " light",
+      "probability": 0.99753
+    },
+    {
+      "start": 82.62,
+      "end": 83.16,
+      "word": " and",
+      "probability": 0.54694
+    },
+    {
+      "start": 83.16,
+      "end": 83.38,
+      "word": " this",
+      "probability": 0.99448
+    },
+    {
+      "start": 83.38,
+      "end": 83.62,
+      "word": " red",
+      "probability": 0.98548
+    },
+    {
+      "start": 83.62,
+      "end": 83.92,
+      "word": " light",
+      "probability": 0.99807
+    },
+    {
+      "start": 83.92,
+      "end": 84.28,
+      "word": " is",
+      "probability": 0.99635
+    },
+    {
+      "start": 84.28,
+      "end": 84.76,
+      "word": " extremely",
+      "probability": 0.99636
+    },
+    {
+      "start": 84.76,
+      "end": 85.48,
+      "word": " sensitive",
+      "probability": 0.99733
+    },
+    {
+      "start": 85.48,
+      "end": 86.0,
+      "word": " to",
+      "probability": 0.98672
+    },
+    {
+      "start": 86.0,
+      "end": 86.12,
+      "word": " the",
+      "probability": 0.99729
+    },
+    {
+      "start": 86.12,
+      "end": 86.46,
+      "word": " environmental",
+      "probability": 0.95139
+    },
+    {
+      "start": 86.46,
+      "end": 87.02,
+      "word": " magnetic",
+      "probability": 0.98894
+    },
+    {
+      "start": 87.02,
+      "end": 87.46,
+      "word": " fields.",
+      "probability": 0.96336
+    },
+    {
+      "start": 87.46,
+      "end": 88.1,
+      "word": " So",
+      "probability": 0.36165
+    },
+    {
+      "start": 88.1,
+      "end": 88.62,
+      "word": " we",
+      "probability": 0.85578
+    },
+    {
+      "start": 88.62,
+      "end": 88.74,
+      "word": " did",
+      "probability": 0.92791
+    },
+    {
+      "start": 88.74,
+      "end": 88.94,
+      "word": " something",
+      "probability": 0.99816
+    },
+    {
+      "start": 88.94,
+      "end": 89.24,
+      "word": " very",
+      "probability": 0.992
+    },
+    {
+      "start": 89.24,
+      "end": 89.54,
+      "word": " simple.",
+      "probability": 0.99818
+    },
+    {
+      "start": 89.76,
+      "end": 90.3,
+      "word": " take",
+      "probability": 0.9321
+    },
+    {
+      "start": 90.3,
+      "end": 90.44,
+      "word": " a",
+      "probability": 0.95759
+    },
+    {
+      "start": 90.44,
+      "end": 90.6,
+      "word": " nano",
+      "probability": 0.53918
+    },
+    {
+      "start": 90.6,
+      "end": 90.8,
+      "word": " diamond",
+      "probability": 0.98276
+    },
+    {
+      "start": 90.8,
+      "end": 91.12,
+      "word": " and",
+      "probability": 0.9785
+    },
+    {
+      "start": 91.12,
+      "end": 91.22,
+      "word": " we",
+      "probability": 0.91034
+    },
+    {
+      "start": 91.22,
+      "end": 91.46,
+      "word": " place",
+      "probability": 0.96154
+    },
+    {
+      "start": 91.46,
+      "end": 91.62,
+      "word": " it",
+      "probability": 0.99013
+    },
+    {
+      "start": 91.62,
+      "end": 91.86,
+      "word": " near",
+      "probability": 0.96725
+    },
+    {
+      "start": 91.86,
+      "end": 92.44,
+      "word": " our",
+      "probability": 0.94334
+    },
+    {
+      "start": 92.44,
+      "end": 92.68,
+      "word": " nano",
+      "probability": 0.72968
+    },
+    {
+      "start": 92.68,
+      "end": 92.96,
+      "word": " cubes",
+      "probability": 0.92619
+    },
+    {
+      "start": 92.96,
+      "end": 93.52,
+      "word": " and",
+      "probability": 0.75331
+    },
+    {
+      "start": 93.52,
+      "end": 93.62,
+      "word": " we",
+      "probability": 0.98221
+    },
+    {
+      "start": 93.62,
+      "end": 93.86,
+      "word": " record",
+      "probability": 0.94418
+    },
+    {
+      "start": 93.86,
+      "end": 94.04,
+      "word": " the",
+      "probability": 0.98943
+    },
+    {
+      "start": 94.04,
+      "end": 94.18,
+      "word": " red",
+      "probability": 0.96326
+    },
+    {
+      "start": 94.18,
+      "end": 94.38,
+      "word": " light",
+      "probability": 0.97532
+    },
+    {
+      "start": 94.38,
+      "end": 94.64,
+      "word": " emission.",
+      "probability": 0.9872
+    },
+    {
+      "start": 94.64,
+      "end": 95.0,
+      "word": " And",
+      "probability": 0.9679
+    },
+    {
+      "start": 95.0,
+      "end": 95.16,
+      "word": " as",
+      "probability": 0.99251
+    },
+    {
+      "start": 95.16,
+      "end": 95.26,
+      "word": " you",
+      "probability": 0.99621
+    },
+    {
+      "start": 95.26,
+      "end": 95.38,
+      "word": " can",
+      "probability": 0.99928
+    },
+    {
+      "start": 95.38,
+      "end": 95.64,
+      "word": " see,",
+      "probability": 0.99851
+    },
+    {
+      "start": 95.64,
+      "end": 96.0,
+      "word": " it's",
+      "probability": 0.99256
+    },
+    {
+      "start": 96.0,
+      "end": 96.48,
+      "word": " extremely",
+      "probability": 0.9928
+    },
+    {
+      "start": 96.48,
+      "end": 96.88,
+      "word": " non",
+      "probability": 0.99221
+    },
+    {
+      "start": 96.88,
+      "end": 97.18,
+      "word": "-linear.",
+      "probability": 0.71309
+    },
+    {
+      "start": 97.92,
+      "end": 97.96,
+      "word": " So",
+      "probability": 0.95468
+    },
+    {
+      "start": 97.96,
+      "end": 98.06,
+      "word": " in",
+      "probability": 0.94338
+    },
+    {
+      "start": 98.06,
+      "end": 98.36,
+      "word": " principle,",
+      "probability": 0.99126
+    },
+    {
+      "start": 98.36,
+      "end": 99.04,
+      "word": " one",
+      "probability": 0.99075
+    },
+    {
+      "start": 99.04,
+      "end": 99.22,
+      "word": " can",
+      "probability": 0.99833
+    },
+    {
+      "start": 99.22,
+      "end": 99.5,
+      "word": " take",
+      "probability": 0.99501
+    },
+    {
+      "start": 99.5,
+      "end": 99.8,
+      "word": " these",
+      "probability": 0.98384
+    },
+    {
+      "start": 99.8,
+      "end": 100.1,
+      "word": " nano",
+      "probability": 0.94821
+    },
+    {
+      "start": 100.1,
+      "end": 100.38,
+      "word": " diamonds,",
+      "probability": 0.9877
+    },
+    {
+      "start": 100.76,
+      "end": 100.86,
+      "word": " these",
+      "probability": 0.97831
+    },
+    {
+      "start": 100.86,
+      "end": 101.08,
+      "word": " nano",
+      "probability": 0.94684
+    },
+    {
+      "start": 101.08,
+      "end": 101.36,
+      "word": " cubes,",
+      "probability": 0.98855
+    },
+    {
+      "start": 101.66,
+      "end": 101.82,
+      "word": " put",
+      "probability": 0.99615
+    },
+    {
+      "start": 101.82,
+      "end": 102.0,
+      "word": " them",
+      "probability": 0.99865
+    },
+    {
+      "start": 102.0,
+      "end": 102.14,
+      "word": " in",
+      "probability": 0.99673
+    },
+    {
+      "start": 102.14,
+      "end": 102.18,
+      "word": " a",
+      "probability": 0.99437
+    },
+    {
+      "start": 102.18,
+      "end": 102.42,
+      "word": " while,",
+      "probability": 0.93316
+    },
+    {
+      "start": 103.04,
+      "end": 103.06,
+      "word": " shine",
+      "probability": 0.9032
+    },
+    {
+      "start": 103.06,
+      "end": 103.32,
+      "word": " green",
+      "probability": 0.9776
+    },
+    {
+      "start": 103.32,
+      "end": 103.54,
+      "word": " light",
+      "probability": 0.95918
+    },
+    {
+      "start": 103.54,
+      "end": 103.74,
+      "word": " at",
+      "probability": 0.95284
+    },
+    {
+      "start": 103.74,
+      "end": 103.96,
+      "word": " them,",
+      "probability": 0.99407
+    },
+    {
+      "start": 104.14,
+      "end": 104.38,
+      "word": " excite",
+      "probability": 0.98975
+    },
+    {
+      "start": 104.38,
+      "end": 104.58,
+      "word": " them",
+      "probability": 0.99518
+    },
+    {
+      "start": 104.58,
+      "end": 104.7,
+      "word": " with",
+      "probability": 0.98615
+    },
+    {
+      "start": 104.7,
+      "end": 105.28,
+      "word": " microwaves",
+      "probability": 0.95669
+    },
+    {
+      "start": 105.28,
+      "end": 105.72,
+      "word": " and",
+      "probability": 0.66158
+    },
+    {
+      "start": 105.72,
+      "end": 105.86,
+      "word": " read",
+      "probability": 0.98212
+    },
+    {
+      "start": 105.86,
+      "end": 106.06,
+      "word": " out",
+      "probability": 0.99148
+    },
+    {
+      "start": 106.06,
+      "end": 106.26,
+      "word": " this",
+      "probability": 0.9799
+    },
+    {
+      "start": 106.26,
+      "end": 106.62,
+      "word": " blinking",
+      "probability": 0.97442
+    },
+    {
+      "start": 106.62,
+      "end": 107.08,
+      "word": " red",
+      "probability": 0.97501
+    },
+    {
+      "start": 107.08,
+      "end": 107.4,
+      "word": " light",
+      "probability": 0.9974
+    },
+    {
+      "start": 107.4,
+      "end": 107.92,
+      "word": " and",
+      "probability": 0.54099
+    },
+    {
+      "start": 107.92,
+      "end": 108.24,
+      "word": " voila.",
+      "probability": 0.93962
+    },
+    {
+      "start": 108.78,
+      "end": 108.8,
+      "word": " You",
+      "probability": 0.98572
+    },
+    {
+      "start": 108.8,
+      "end": 108.94,
+      "word": " have",
+      "probability": 0.99309
+    },
+    {
+      "start": 108.94,
+      "end": 109.36,
+      "word": " captured",
+      "probability": 0.99764
+    },
+    {
+      "start": 109.36,
+      "end": 109.72,
+      "word": " the",
+      "probability": 0.99773
+    },
+    {
+      "start": 109.72,
+      "end": 109.96,
+      "word": " random",
+      "probability": 0.98101
+    },
+    {
+      "start": 109.96,
+      "end": 110.32,
+      "word": " number",
+      "probability": 0.93655
+    },
+    {
+      "start": 110.32,
+      "end": 110.58,
+      "word": " generator",
+      "probability": 0.8959
+    },
+    {
+      "start": 110.58,
+      "end": 111.0,
+      "word": " gin",
+      "probability": 0.48664
+    },
+    {
+      "start": 111.0,
+      "end": 111.3,
+      "word": " in",
+      "probability": 0.98415
+    },
+    {
+      "start": 111.3,
+      "end": 111.36,
+      "word": " a",
+      "probability": 0.97282
+    },
+    {
+      "start": 111.36,
+      "end": 111.56,
+      "word": " bottle",
+      "probability": 0.99812
+    },
+    {
+      "start": 111.56,
+      "end": 112.12,
+      "word": " that",
+      "probability": 0.95797
+    },
+    {
+      "start": 112.12,
+      "end": 112.28,
+      "word": " will",
+      "probability": 0.98552
+    },
+    {
+      "start": 112.28,
+      "end": 112.46,
+      "word": " future",
+      "probability": 0.99401
+    },
+    {
+      "start": 112.46,
+      "end": 112.82,
+      "word": " proof",
+      "probability": 0.31328
+    },
+    {
+      "start": 112.82,
+      "end": 113.22,
+      "word": " your",
+      "probability": 0.98579
+    },
+    {
+      "start": 113.22,
+      "end": 113.44,
+      "word": " data.",
+      "probability": 0.99857
+    },
+    {
+      "start": 113.92,
+      "end": 114.02,
+      "word": " Thank",
+      "probability": 0.99631
+    },
+    {
+      "start": 114.02,
+      "end": 114.2,
+      "word": " you.",
+      "probability": 0.99792
+    },
+    {
+      "start": 114.2,
+      "end": 114.24,
+      "word": " Thank",
+      "probability": 0.1754
+    },
+    {
+      "start": 114.24,
+      "end": 114.26,
+      "word": " you.",
+      "probability": 0.99108
+    }
+  ],
+  "segments": [
+    {
+      "start": 4.24,
+      "end": 5.72,
+      "text": " So we all love cookies, right?"
+    },
+    {
+      "start": 6.6,
+      "end": 9.08,
+      "text": " But the only kind we almost always reject"
+    },
+    {
+      "start": 9.08,
+      "end": 10.22,
+      "text": " are the digital ones."
+    },
+    {
+      "start": 10.66,
+      "end": 12.92,
+      "text": " Because in today's chronically online world,"
+    },
+    {
+      "start": 13.12,
+      "end": 14.26,
+      "text": " data is our true currency."
+    },
+    {
+      "start": 15.1,
+      "end": 17.1,
+      "text": " And to protect or encrypt this data,"
+    },
+    {
+      "start": 17.36,
+      "end": 19.82,
+      "text": " we use something called a true random number generator,"
+    },
+    {
+      "start": 20.24,
+      "end": 21.96,
+      "text": " essentially the devices that convert"
+    },
+    {
+      "start": 22.76,
+      "end": 25.38,
+      "text": " natural unpredictable chaos into zero,"
+    },
+    {
+      "start": 25.54,
+      "end": 26.56,
+      "text": " random zeros and ones."
+    },
+    {
+      "start": 27.06,
+      "end": 28.98,
+      "text": " Now the issue is that the current technology"
+    },
+    {
+      "start": 28.98,
+      "end": 32.12,
+      "text": " that we are using to do this is bulky and complicated,"
+    },
+    {
+      "start": 32.12,
+      "end": 35.74,
+      "text": " like using flickering of lava lamps in the San Francisco"
+    },
+    {
+      "start": 35.74,
+      "end": 39.4,
+      "text": " headquarters or lithography pattern complicated circuits."
+    },
+    {
+      "start": 40.26,
+      "end": 43.4,
+      "text": " So we are trying to bottle this gin of random number"
+    },
+    {
+      "start": 43.4,
+      "end": 46.62,
+      "text": " using iron oxide nanotubes right here."
+    },
+    {
+      "start": 47.0,
+      "end": 49.52,
+      "text": " So these nanotubes are nanomagnets that can host"
+    },
+    {
+      "start": 49.52,
+      "end": 52.04,
+      "text": " these whirlpools of magnetic dipoles."
+    },
+    {
+      "start": 52.04,
+      "end": 54.26,
+      "text": " You can see over there and with microwaves,"
+    },
+    {
+      "start": 54.26,
+      "end": 57.0,
+      "text": " you can actually push these whirlpools or vertices"
+    },
+    {
+      "start": 57.0,
+      "end": 58.5,
+      "text": " into a magnetic storm"
+    },
+    {
+      "start": 58.5,
+      "end": 60.5,
+      "text": " which generates chaotic magnetic fields."
+    },
+    {
+      "start": 60.5,
+      "end": 66.12,
+      "text": " Now, the issue is that these magnetic storms are very localized in a few hundred nanometers"
+    },
+    {
+      "start": 66.12,
+      "end": 69.64,
+      "text": " region and their magnitude is less than Earth's magnetic field."
+    },
+    {
+      "start": 70.08,
+      "end": 73.06,
+      "text": " So how are you going to detect them and then convert them into zeros and ones?"
+    },
+    {
+      "start": 73.74,
+      "end": 78.68,
+      "text": " So there comes our quantum sensing nano diamond, you're did right diamond, but very tiny."
+    },
+    {
+      "start": 79.1,
+      "end": 83.92,
+      "text": " You shine a green laser at it and it shines back at you with a red light and this red light"
+    },
+    {
+      "start": 83.92,
+      "end": 87.46,
+      "text": " is extremely sensitive to the environmental magnetic fields."
+    },
+    {
+      "start": 87.46,
+      "end": 89.54,
+      "text": " So we did something very simple."
+    },
+    {
+      "start": 89.76,
+      "end": 92.96,
+      "text": " We take a nano diamond and we place it near our nano cubes"
+    },
+    {
+      "start": 92.96,
+      "end": 94.64,
+      "text": " and we record the red light emission."
+    },
+    {
+      "start": 94.64,
+      "end": 97.18,
+      "text": " And as you can see, it's extremely non-linear."
+    },
+    {
+      "start": 97.92,
+      "end": 100.38,
+      "text": " So in principle, one can take these nano diamonds,"
+    },
+    {
+      "start": 100.76,
+      "end": 102.42,
+      "text": " these nano cubes, put them in a while,"
+    },
+    {
+      "start": 103.04,
+      "end": 103.96,
+      "text": " shine green light at them,"
+    },
+    {
+      "start": 104.14,
+      "end": 105.28,
+      "text": " excite them with microwaves"
+    },
+    {
+      "start": 105.28,
+      "end": 108.24,
+      "text": " and read out this blinking red light and voila."
+    },
+    {
+      "start": 108.78,
+      "end": 111.0,
+      "text": " You have captured the random number generator gin"
+    },
+    {
+      "start": 111.0,
+      "end": 113.44,
+      "text": " in a bottle that will future proof your data."
+    },
+    {
+      "start": 113.92,
+      "end": 114.2,
+      "text": " Thank you."
+    },
+    {
+      "start": 114.2,
+      "end": 114.26,
+      "text": " Thank you."
+    }
+  ],
+  "created_at": "2026-12-07T13:22:14.994291+08:00"
+}

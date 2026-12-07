@@ -1,0 +1,67 @@
+{
+  "checked_at": "2026-12-07",
+  "UC_Davis": {
+    "page": "https://innovate.ucdavis.edu/meet-2026-big-bang-finalists",
+    "direct_http": 403,
+    "search_verified": "搜索结果可核对8个项目名称，但未取得各自独立视频地址；未将获奖混剪或项目简介代作逐字稿。"
+  },
+  "KSU": {
+    "page": "https://www.ncsc-ksu.org/tk-elevator-pitch-competition",
+    "current_embeds": [
+      {
+        "id": "sDG59UWaoz8",
+        "title": "TKE Competition Promo",
+        "duration": 83
+      },
+      {
+        "id": "9v3BeTDM7-c",
+        "title": "KSU Elevator Pitch Finals 2026",
+        "duration": 358
+      }
+    ],
+    "decision": "原候选C17–C19记为2025赛事；当前2026决赛不能擅自对号。"
+  },
+  "V12_V61": {
+    "video_id": "2sE5UXVIkz0",
+    "title": "2013 BPC Elevator Pitch Winner",
+    "author": "University of Dayton",
+    "duration": 51,
+    "decision": "同一来源；V61标注duplicate_of V12。"
+  },
+  "V13_V14": {
+    "video_id": "swyqg5RumNk",
+    "title": "Elevator Pitch | 'This Is a Real Bloodbath!'",
+    "chapters": [
+      {
+        "id": "V13",
+        "start": 83,
+        "end": 320,
+        "title": "SkyShare by Evolux Technologies - aerial transportation company"
+      },
+      {
+        "id": "V14",
+        "start": 320,
+        "end": 543,
+        "title": "Retavo - online marketplace solution"
+      }
+    ],
+    "decision": "为不同节目章节，含问答，保留原视频绝对时间。"
+  },
+  "Bilibili": {
+    "C12": {
+      "title": "应届生面试作业——录制一分钟自我介绍",
+      "duration": 57,
+      "cid": 407941028
+    },
+    "C13": {
+      "title": "个人视频简历:互联网产品经理/交互设计",
+      "duration": 149,
+      "cid": 1307239922
+    },
+    "observed": "普通浏览器可打开，两者播放器均标“试看30秒”，未登录。页面初始数据未列公开字幕。未尝试绕过限制。"
+  },
+  "YouTube_caption_limit": {
+    "observed": "字幕接口后续返回429或IpBlocked；停止该接口批处理。已在常规公开视频页面取得的信息仅用于保存公开可访问音轨做本地转写。",
+    "no_bypass": "未使用代理、账号cookie或破解访问控制。"
+  }
+}

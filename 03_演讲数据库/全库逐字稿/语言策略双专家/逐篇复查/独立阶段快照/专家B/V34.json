@@ -1,0 +1,45 @@
+{
+  "id": "V34",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "one in four of us face mental ill health every day.",
+      "occurrence": 0,
+      "reason": "us将听众共同纳入心理健康风险。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Invest in Ok(ish) and change how we care for each other",
+      "occurrence": 0,
+      "reason": "请求投资并改变互助方式。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "how we care for each other",
+      "occurrence": 0,
+      "reason": "we纳入观众共同关怀。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you.",
+      "occurrence": 0,
+      "reason": "向观众致谢。",
+      "uncertain": false
+    }
+  ],
+  "notes": "you got this为贺卡引用，不当讲者直接指称；个人患病经历为核心动机，不当旁语。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [],
+    "review_note": "重读全文；卡片you got this属于产品引文不标当前指称；投资指令与共同照护we保留。"
+  }
+}

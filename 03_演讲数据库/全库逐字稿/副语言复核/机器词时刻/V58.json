@@ -1,0 +1,1141 @@
+{
+  "video_id": "V58",
+  "audio_sha256": "40b6df54a584cb1b1d1604b26149bb0412ebc13607afdec1a77eeed98435fa50",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 3.12,
+      "end": 3.7,
+      "word": " Why",
+      "probability": 0.76114
+    },
+    {
+      "start": 3.7,
+      "end": 3.84,
+      "word": " are",
+      "probability": 0.98435
+    },
+    {
+      "start": 3.84,
+      "end": 4.06,
+      "word": " Americans",
+      "probability": 0.88953
+    },
+    {
+      "start": 4.06,
+      "end": 5.36,
+      "word": " spending",
+      "probability": 0.98437
+    },
+    {
+      "start": 5.36,
+      "end": 5.62,
+      "word": " over",
+      "probability": 0.96472
+    },
+    {
+      "start": 5.62,
+      "end": 6.04,
+      "word": " $46",
+      "probability": 0.88934
+    },
+    {
+      "start": 6.04,
+      "end": 6.74,
+      "word": " billion",
+      "probability": 0.90705
+    },
+    {
+      "start": 6.74,
+      "end": 7.22,
+      "word": " on",
+      "probability": 0.93236
+    },
+    {
+      "start": 7.22,
+      "end": 7.44,
+      "word": " fitness?",
+      "probability": 0.96301
+    },
+    {
+      "start": 7.98,
+      "end": 8.28,
+      "word": " Let's",
+      "probability": 0.9498
+    },
+    {
+      "start": 8.28,
+      "end": 8.44,
+      "word": " face",
+      "probability": 0.99679
+    },
+    {
+      "start": 8.44,
+      "end": 8.68,
+      "word": " it,",
+      "probability": 0.99239
+    },
+    {
+      "start": 9.06,
+      "end": 9.12,
+      "word": " we",
+      "probability": 0.91688
+    },
+    {
+      "start": 9.12,
+      "end": 9.36,
+      "word": " all",
+      "probability": 0.99477
+    },
+    {
+      "start": 9.36,
+      "end": 9.6,
+      "word": " want",
+      "probability": 0.99168
+    },
+    {
+      "start": 9.6,
+      "end": 9.74,
+      "word": " the",
+      "probability": 0.99404
+    },
+    {
+      "start": 9.74,
+      "end": 10.0,
+      "word": " quickest,",
+      "probability": 0.98226
+    },
+    {
+      "start": 10.0,
+      "end": 10.64,
+      "word": " easiest",
+      "probability": 0.9867
+    },
+    {
+      "start": 10.64,
+      "end": 11.04,
+      "word": " way",
+      "probability": 0.9969
+    },
+    {
+      "start": 11.04,
+      "end": 11.5,
+      "word": " to",
+      "probability": 0.98675
+    },
+    {
+      "start": 11.5,
+      "end": 11.72,
+      "word": " stay",
+      "probability": 0.99565
+    },
+    {
+      "start": 11.72,
+      "end": 12.14,
+      "word": " healthy",
+      "probability": 0.99777
+    },
+    {
+      "start": 12.14,
+      "end": 12.54,
+      "word": " and",
+      "probability": 0.95534
+    },
+    {
+      "start": 12.54,
+      "end": 12.7,
+      "word": " to",
+      "probability": 0.9001
+    },
+    {
+      "start": 12.7,
+      "end": 12.92,
+      "word": " look",
+      "probability": 0.99744
+    },
+    {
+      "start": 12.92,
+      "end": 13.26,
+      "word": " good.",
+      "probability": 0.99704
+    },
+    {
+      "start": 13.72,
+      "end": 14.04,
+      "word": " Currently,",
+      "probability": 0.96019
+    },
+    {
+      "start": 14.18,
+      "end": 14.44,
+      "word": " lifting",
+      "probability": 0.96959
+    },
+    {
+      "start": 14.44,
+      "end": 14.76,
+      "word": " straps",
+      "probability": 0.99354
+    },
+    {
+      "start": 14.76,
+      "end": 15.0,
+      "word": " can",
+      "probability": 0.99102
+    },
+    {
+      "start": 15.0,
+      "end": 15.1,
+      "word": " be",
+      "probability": 0.99642
+    },
+    {
+      "start": 15.1,
+      "end": 15.32,
+      "word": " used",
+      "probability": 0.99865
+    },
+    {
+      "start": 15.32,
+      "end": 15.52,
+      "word": " to",
+      "probability": 0.99504
+    },
+    {
+      "start": 15.52,
+      "end": 15.72,
+      "word": " improve",
+      "probability": 0.99549
+    },
+    {
+      "start": 15.72,
+      "end": 15.86,
+      "word": " your",
+      "probability": 0.55649
+    },
+    {
+      "start": 15.86,
+      "end": 16.18,
+      "word": " user's",
+      "probability": 0.80081
+    },
+    {
+      "start": 16.18,
+      "end": 16.34,
+      "word": " grip",
+      "probability": 0.99957
+    },
+    {
+      "start": 16.34,
+      "end": 16.48,
+      "word": " on",
+      "probability": 0.99413
+    },
+    {
+      "start": 16.48,
+      "end": 16.58,
+      "word": " the",
+      "probability": 0.98806
+    },
+    {
+      "start": 16.58,
+      "end": 16.8,
+      "word": " bar,",
+      "probability": 0.99298
+    },
+    {
+      "start": 17.1,
+      "end": 17.24,
+      "word": " which",
+      "probability": 0.99779
+    },
+    {
+      "start": 17.24,
+      "end": 17.36,
+      "word": " is",
+      "probability": 0.9978
+    },
+    {
+      "start": 17.36,
+      "end": 17.62,
+      "word": " necessary",
+      "probability": 0.99517
+    },
+    {
+      "start": 17.62,
+      "end": 18.08,
+      "word": " for",
+      "probability": 0.99752
+    },
+    {
+      "start": 18.08,
+      "end": 18.3,
+      "word": " certain",
+      "probability": 0.97129
+    },
+    {
+      "start": 18.3,
+      "end": 18.62,
+      "word": " weights",
+      "probability": 0.9886
+    },
+    {
+      "start": 18.62,
+      "end": 19.02,
+      "word": " and",
+      "probability": 0.99407
+    },
+    {
+      "start": 19.02,
+      "end": 19.24,
+      "word": " lifts.",
+      "probability": 0.96303
+    },
+    {
+      "start": 19.74,
+      "end": 19.76,
+      "word": " The",
+      "probability": 0.99132
+    },
+    {
+      "start": 19.76,
+      "end": 20.0,
+      "word": " problem",
+      "probability": 0.99669
+    },
+    {
+      "start": 20.0,
+      "end": 20.26,
+      "word": " is,",
+      "probability": 0.99335
+    },
+    {
+      "start": 20.26,
+      "end": 20.42,
+      "word": " is",
+      "probability": 0.57881
+    },
+    {
+      "start": 20.42,
+      "end": 20.54,
+      "word": " they",
+      "probability": 0.92618
+    },
+    {
+      "start": 20.54,
+      "end": 20.74,
+      "word": " just",
+      "probability": 0.95466
+    },
+    {
+      "start": 20.74,
+      "end": 21.04,
+      "word": " take",
+      "probability": 0.99626
+    },
+    {
+      "start": 21.04,
+      "end": 21.36,
+      "word": " too",
+      "probability": 0.99399
+    },
+    {
+      "start": 21.36,
+      "end": 21.62,
+      "word": " long",
+      "probability": 0.99923
+    },
+    {
+      "start": 21.62,
+      "end": 21.88,
+      "word": " to",
+      "probability": 0.99683
+    },
+    {
+      "start": 21.88,
+      "end": 22.12,
+      "word": " use",
+      "probability": 0.99746
+    },
+    {
+      "start": 22.12,
+      "end": 22.5,
+      "word": " and",
+      "probability": 0.72973
+    },
+    {
+      "start": 22.5,
+      "end": 22.6,
+      "word": " the",
+      "probability": 0.9906
+    },
+    {
+      "start": 22.6,
+      "end": 23.06,
+      "word": " application",
+      "probability": 0.99708
+    },
+    {
+      "start": 23.06,
+      "end": 23.42,
+      "word": " is",
+      "probability": 0.9968
+    },
+    {
+      "start": 23.42,
+      "end": 23.7,
+      "word": " difficult.",
+      "probability": 0.99785
+    },
+    {
+      "start": 24.56,
+      "end": 24.58,
+      "word": " We",
+      "probability": 0.98934
+    },
+    {
+      "start": 24.58,
+      "end": 24.88,
+      "word": " solve",
+      "probability": 0.65349
+    },
+    {
+      "start": 24.88,
+      "end": 25.2,
+      "word": " this",
+      "probability": 0.99681
+    },
+    {
+      "start": 25.2,
+      "end": 26.12,
+      "word": " problem.",
+      "probability": 0.99929
+    },
+    {
+      "start": 26.12,
+      "end": 26.66,
+      "word": " SlapRaps",
+      "probability": 0.61926
+    },
+    {
+      "start": 26.66,
+      "end": 26.88,
+      "word": " is",
+      "probability": 0.99161
+    },
+    {
+      "start": 26.88,
+      "end": 27.02,
+      "word": " an",
+      "probability": 0.98767
+    },
+    {
+      "start": 27.02,
+      "end": 27.46,
+      "word": " innovative,",
+      "probability": 0.99574
+    },
+    {
+      "start": 27.78,
+      "end": 28.14,
+      "word": " patent",
+      "probability": 0.97021
+    },
+    {
+      "start": 28.14,
+      "end": 28.52,
+      "word": "-pending",
+      "probability": 0.82509
+    },
+    {
+      "start": 28.52,
+      "end": 28.86,
+      "word": " product",
+      "probability": 0.9982
+    },
+    {
+      "start": 28.86,
+      "end": 29.32,
+      "word": " that",
+      "probability": 0.98899
+    },
+    {
+      "start": 29.32,
+      "end": 29.64,
+      "word": " enables",
+      "probability": 0.99598
+    },
+    {
+      "start": 29.64,
+      "end": 29.88,
+      "word": " the",
+      "probability": 0.89226
+    },
+    {
+      "start": 29.88,
+      "end": 30.02,
+      "word": " user",
+      "probability": 0.97796
+    },
+    {
+      "start": 30.02,
+      "end": 30.26,
+      "word": " to",
+      "probability": 0.99644
+    },
+    {
+      "start": 30.26,
+      "end": 30.56,
+      "word": " obtain",
+      "probability": 0.99848
+    },
+    {
+      "start": 30.56,
+      "end": 30.76,
+      "word": " their",
+      "probability": 0.98538
+    },
+    {
+      "start": 30.76,
+      "end": 30.96,
+      "word": " grip",
+      "probability": 0.99224
+    },
+    {
+      "start": 30.96,
+      "end": 31.96,
+      "word": " instantaneously",
+      "probability": 0.98944
+    },
+    {
+      "start": 31.96,
+      "end": 32.46,
+      "word": " through",
+      "probability": 0.95531
+    },
+    {
+      "start": 32.46,
+      "end": 32.66,
+      "word": " its",
+      "probability": 0.96373
+    },
+    {
+      "start": 32.66,
+      "end": 32.92,
+      "word": " key",
+      "probability": 0.98876
+    },
+    {
+      "start": 32.92,
+      "end": 33.56,
+      "word": " auto",
+      "probability": 0.90663
+    },
+    {
+      "start": 33.56,
+      "end": 33.96,
+      "word": "-wrapping",
+      "probability": 0.86717
+    },
+    {
+      "start": 33.96,
+      "end": 34.32,
+      "word": " ability.",
+      "probability": 0.99529
+    },
+    {
+      "start": 34.98,
+      "end": 35.0,
+      "word": " This",
+      "probability": 0.98741
+    },
+    {
+      "start": 35.0,
+      "end": 35.22,
+      "word": " proprietary",
+      "probability": 0.9523
+    },
+    {
+      "start": 35.22,
+      "end": 36.0,
+      "word": " feature",
+      "probability": 0.99035
+    },
+    {
+      "start": 36.0,
+      "end": 36.2,
+      "word": " has",
+      "probability": 0.99822
+    },
+    {
+      "start": 36.2,
+      "end": 36.34,
+      "word": " been",
+      "probability": 0.99115
+    },
+    {
+      "start": 36.34,
+      "end": 36.62,
+      "word": " so",
+      "probability": 0.99713
+    },
+    {
+      "start": 36.62,
+      "end": 36.86,
+      "word": " well",
+      "probability": 0.99716
+    },
+    {
+      "start": 36.86,
+      "end": 37.2,
+      "word": " received",
+      "probability": 0.75304
+    },
+    {
+      "start": 37.2,
+      "end": 37.66,
+      "word": " that",
+      "probability": 0.91588
+    },
+    {
+      "start": 37.66,
+      "end": 37.78,
+      "word": " we",
+      "probability": 0.9978
+    },
+    {
+      "start": 37.78,
+      "end": 38.0,
+      "word": " sold",
+      "probability": 0.98578
+    },
+    {
+      "start": 38.0,
+      "end": 38.3,
+      "word": " out",
+      "probability": 0.99229
+    },
+    {
+      "start": 38.3,
+      "end": 38.4,
+      "word": " of",
+      "probability": 0.99084
+    },
+    {
+      "start": 38.4,
+      "end": 38.54,
+      "word": " our",
+      "probability": 0.99318
+    },
+    {
+      "start": 38.54,
+      "end": 38.74,
+      "word": " initial",
+      "probability": 0.99573
+    },
+    {
+      "start": 38.74,
+      "end": 39.1,
+      "word": " stock",
+      "probability": 0.9984
+    },
+    {
+      "start": 39.1,
+      "end": 39.48,
+      "word": " and",
+      "probability": 0.93716
+    },
+    {
+      "start": 39.48,
+      "end": 39.74,
+      "word": " cannot",
+      "probability": 0.89045
+    },
+    {
+      "start": 39.74,
+      "end": 40.04,
+      "word": " keep",
+      "probability": 0.99439
+    },
+    {
+      "start": 40.04,
+      "end": 40.16,
+      "word": " up",
+      "probability": 0.99917
+    },
+    {
+      "start": 40.16,
+      "end": 40.3,
+      "word": " with",
+      "probability": 0.99291
+    },
+    {
+      "start": 40.3,
+      "end": 40.5,
+      "word": " demand.",
+      "probability": 0.99379
+    },
+    {
+      "start": 41.22,
+      "end": 41.74,
+      "word": " SlapRaps",
+      "probability": 0.98575
+    },
+    {
+      "start": 41.74,
+      "end": 41.9,
+      "word": " will",
+      "probability": 0.99555
+    },
+    {
+      "start": 41.9,
+      "end": 42.2,
+      "word": " also",
+      "probability": 0.99013
+    },
+    {
+      "start": 42.2,
+      "end": 42.34,
+      "word": " be",
+      "probability": 0.99798
+    },
+    {
+      "start": 42.34,
+      "end": 42.6,
+      "word": " sold",
+      "probability": 0.99923
+    },
+    {
+      "start": 42.6,
+      "end": 42.8,
+      "word": " to",
+      "probability": 0.61726
+    },
+    {
+      "start": 42.8,
+      "end": 43.04,
+      "word": " retail",
+      "probability": 0.99706
+    },
+    {
+      "start": 43.04,
+      "end": 43.54,
+      "word": " locations",
+      "probability": 0.99418
+    },
+    {
+      "start": 43.54,
+      "end": 43.94,
+      "word": " such",
+      "probability": 0.91885
+    },
+    {
+      "start": 43.94,
+      "end": 44.12,
+      "word": " as",
+      "probability": 0.99649
+    },
+    {
+      "start": 44.12,
+      "end": 44.5,
+      "word": " Dick's",
+      "probability": 0.73141
+    },
+    {
+      "start": 44.5,
+      "end": 44.66,
+      "word": " Sporting",
+      "probability": 0.8952
+    },
+    {
+      "start": 44.66,
+      "end": 44.92,
+      "word": " Goods,",
+      "probability": 0.98121
+    },
+    {
+      "start": 45.38,
+      "end": 45.52,
+      "word": " Internet",
+      "probability": 0.84371
+    },
+    {
+      "start": 45.52,
+      "end": 46.02,
+      "word": " Venues,",
+      "probability": 0.69805
+    },
+    {
+      "start": 46.46,
+      "end": 46.58,
+      "word": " Fitness",
+      "probability": 0.70087
+    },
+    {
+      "start": 46.58,
+      "end": 46.86,
+      "word": " Events,",
+      "probability": 0.86635
+    },
+    {
+      "start": 47.34,
+      "end": 47.4,
+      "word": " and",
+      "probability": 0.99857
+    },
+    {
+      "start": 47.4,
+      "end": 47.52,
+      "word": " its",
+      "probability": 0.97414
+    },
+    {
+      "start": 47.52,
+      "end": 47.74,
+      "word": " own",
+      "probability": 0.99629
+    },
+    {
+      "start": 47.74,
+      "end": 48.0,
+      "word": " website.",
+      "probability": 0.92462
+    },
+    {
+      "start": 48.74,
+      "end": 48.96,
+      "word": " We",
+      "probability": 0.98652
+    },
+    {
+      "start": 48.96,
+      "end": 49.04,
+      "word": " are",
+      "probability": 0.95311
+    },
+    {
+      "start": 49.04,
+      "end": 49.3,
+      "word": " seeking",
+      "probability": 0.99524
+    },
+    {
+      "start": 49.3,
+      "end": 49.74,
+      "word": " $60",
+      "probability": 0.9715
+    },
+    {
+      "start": 49.74,
+      "end": 50.14,
+      "word": ",000",
+      "probability": 0.99518
+    },
+    {
+      "start": 50.14,
+      "end": 50.56,
+      "word": " for",
+      "probability": 0.98958
+    },
+    {
+      "start": 50.56,
+      "end": 50.64,
+      "word": " the",
+      "probability": 0.9971
+    },
+    {
+      "start": 50.64,
+      "end": 50.84,
+      "word": " means",
+      "probability": 0.98328
+    },
+    {
+      "start": 50.84,
+      "end": 51.04,
+      "word": " of",
+      "probability": 0.99228
+    },
+    {
+      "start": 51.04,
+      "end": 51.2,
+      "word": " mass",
+      "probability": 0.98756
+    },
+    {
+      "start": 51.2,
+      "end": 51.46,
+      "word": " production",
+      "probability": 0.97402
+    },
+    {
+      "start": 52.02,
+      "end": 52.54,
+      "word": " and",
+      "probability": 0.37176
+    },
+    {
+      "start": 52.54,
+      "end": 52.8,
+      "word": " the",
+      "probability": 0.96677
+    },
+    {
+      "start": 52.8,
+      "end": 52.96,
+      "word": " investor",
+      "probability": 0.97609
+    },
+    {
+      "start": 52.96,
+      "end": 53.28,
+      "word": " can",
+      "probability": 0.99773
+    },
+    {
+      "start": 53.28,
+      "end": 53.56,
+      "word": " expect",
+      "probability": 0.99832
+    },
+    {
+      "start": 53.56,
+      "end": 53.76,
+      "word": " a",
+      "probability": 0.99151
+    },
+    {
+      "start": 53.76,
+      "end": 54.04,
+      "word": " 20",
+      "probability": 0.98977
+    },
+    {
+      "start": 54.04,
+      "end": 54.38,
+      "word": "%",
+      "probability": 0.85419
+    },
+    {
+      "start": 54.38,
+      "end": 54.7,
+      "word": " stake",
+      "probability": 0.99198
+    },
+    {
+      "start": 54.7,
+      "end": 54.88,
+      "word": " in",
+      "probability": 0.99399
+    },
+    {
+      "start": 54.88,
+      "end": 54.96,
+      "word": " the",
+      "probability": 0.99795
+    },
+    {
+      "start": 54.96,
+      "end": 55.24,
+      "word": " company.",
+      "probability": 0.99906
+    },
+    {
+      "start": 55.24,
+      "end": 56.0,
+      "word": " So",
+      "probability": 0.56138
+    },
+    {
+      "start": 56.0,
+      "end": 56.32,
+      "word": " who's",
+      "probability": 0.82351
+    },
+    {
+      "start": 56.32,
+      "end": 56.46,
+      "word": " ready",
+      "probability": 0.99872
+    },
+    {
+      "start": 56.46,
+      "end": 56.86,
+      "word": " to",
+      "probability": 0.98894
+    },
+    {
+      "start": 56.86,
+      "end": 57.02,
+      "word": " get",
+      "probability": 0.99405
+    },
+    {
+      "start": 57.02,
+      "end": 57.1,
+      "word": " a",
+      "probability": 0.99764
+    },
+    {
+      "start": 57.1,
+      "end": 57.32,
+      "word": " grip",
+      "probability": 0.98336
+    },
+    {
+      "start": 57.32,
+      "end": 57.9,
+      "word": " on",
+      "probability": 0.949
+    },
+    {
+      "start": 57.9,
+      "end": 58.04,
+      "word": " getting",
+      "probability": 0.98522
+    },
+    {
+      "start": 58.04,
+      "end": 58.4,
+      "word": " rich",
+      "probability": 0.93438
+    },
+    {
+      "start": 58.4,
+      "end": 59.1,
+      "word": " slap",
+      "probability": 0.27583
+    },
+    {
+      "start": 59.1,
+      "end": 59.36,
+      "word": " wraps",
+      "probability": 0.45655
+    },
+    {
+      "start": 59.36,
+      "end": 59.86,
+      "word": " an",
+      "probability": 0.34321
+    },
+    {
+      "start": 59.86,
+      "end": 60.22,
+      "word": " instant",
+      "probability": 0.98395
+    },
+    {
+      "start": 60.22,
+      "end": 60.62,
+      "word": " equal",
+      "probability": 0.95645
+    },
+    {
+      "start": 60.62,
+      "end": 61.06,
+      "word": " grip.",
+      "probability": 0.99788
+    },
+    {
+      "start": 61.5,
+      "end": 61.64,
+      "word": " Thank",
+      "probability": 0.9877
+    },
+    {
+      "start": 61.64,
+      "end": 61.8,
+      "word": " you",
+      "probability": 0.96786
+    }
+  ],
+  "segments": [
+    {
+      "start": 3.12,
+      "end": 7.44,
+      "text": " Why are Americans spending over $46 billion on fitness?"
+    },
+    {
+      "start": 7.98,
+      "end": 13.26,
+      "text": " Let's face it, we all want the quickest, easiest way to stay healthy and to look good."
+    },
+    {
+      "start": 13.72,
+      "end": 19.24,
+      "text": " Currently, lifting straps can be used to improve your user's grip on the bar, which is necessary for certain weights and lifts."
+    },
+    {
+      "start": 19.74,
+      "end": 23.7,
+      "text": " The problem is, is they just take too long to use and the application is difficult."
+    },
+    {
+      "start": 24.56,
+      "end": 26.12,
+      "text": " We solve this problem."
+    },
+    {
+      "start": 26.12,
+      "end": 28.86,
+      "text": " SlapRaps is an innovative, patent-pending product"
+    },
+    {
+      "start": 28.86,
+      "end": 31.96,
+      "text": " that enables the user to obtain their grip instantaneously"
+    },
+    {
+      "start": 31.96,
+      "end": 34.32,
+      "text": " through its key auto-wrapping ability."
+    },
+    {
+      "start": 34.98,
+      "end": 37.2,
+      "text": " This proprietary feature has been so well received"
+    },
+    {
+      "start": 37.2,
+      "end": 39.1,
+      "text": " that we sold out of our initial stock"
+    },
+    {
+      "start": 39.1,
+      "end": 40.5,
+      "text": " and cannot keep up with demand."
+    },
+    {
+      "start": 41.22,
+      "end": 43.54,
+      "text": " SlapRaps will also be sold to retail locations"
+    },
+    {
+      "start": 43.54,
+      "end": 46.02,
+      "text": " such as Dick's Sporting Goods, Internet Venues,"
+    },
+    {
+      "start": 46.46,
+      "end": 48.0,
+      "text": " Fitness Events, and its own website."
+    },
+    {
+      "start": 48.74,
+      "end": 51.46,
+      "text": " We are seeking $60,000 for the means of mass production"
+    },
+    {
+      "start": 52.02,
+      "end": 55.24,
+      "text": " and the investor can expect a 20% stake in the company."
+    },
+    {
+      "start": 55.24,
+      "end": 61.8,
+      "text": " So who's ready to get a grip on getting rich slap wraps an instant equal grip. Thank you"
+    }
+  ],
+  "created_at": "2026-12-07T13:30:17.327784+08:00"
+}

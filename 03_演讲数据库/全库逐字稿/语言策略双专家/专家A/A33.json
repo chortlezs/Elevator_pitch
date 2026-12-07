@@ -1,0 +1,40 @@
+{
+  "id": "A33",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you know I just wanted to tell you that changed my life",
+      "occurrence": 0,
+      "reason": "开头直接与听众搭话，字幕首句缺失主语。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "this was exemplified at a coling Guero senior activity center the City of Austin provides funds for their programs and external players like the St Davis Foundation helps fill in the gaps in turn the senior benefit by participating in a uniting activity that beautifies their space and provides them with fresh produce",
+      "occurrence": 0,
+      "reason": "以老人活动中心说明市政支持、外部支持和社区收益。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "external players like the St Davis Foundation",
+      "occurrence": 0,
+      "reason": "以基金会例证外部参与者。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "stay tuned",
+      "occurrence": 0,
+      "reason": "邀请听众继续关注后续研究。",
+      "uncertain": false
+    }
+  ],
+  "notes": "团队实地故事直接支撑研究发现，不算旁语。"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "C21",
+  "expert": "A",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "Fake Records, a record label with a focus on local hip-hop.",
+      "occurrence": 0,
+      "reason": "为机构专名提供同位身份说明；是否按术语/概念定义纳入存在项目边界，待研究者确认。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "定义",
+      "quote": "Studio Brussel, the national radio station with the biggest online community in Belgium.",
+      "occurrence": 0,
+      "reason": "为机构专名提供同位身份说明；是否按术语/概念定义纳入存在项目边界，待研究者确认。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "a great addition to your team.",
+      "occurrence": 0,
+      "reason": "your将个人贡献指向雇主。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Thank you very much for your time.",
+      "occurrence": 0,
+      "reason": "直接感谢听众。",
+      "uncertain": false
+    }
+  ],
+  "notes": "末尾Cut that可能对拍摄人员说，不当对观众的指令；主线技能示范不逐个硬标举例。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "机构身份同位说明改为定义候选待确认，避免把所有专名介绍当定义。"
+    ],
+    "review_note": "复读全文并逐项核对所指、阐释关系及未标文字；现有判断保留，非人工确认。"
+  }
+}

@@ -1,0 +1,1329 @@
+{
+  "video_id": "C22",
+  "audio_sha256": "7c43819185ba5cac8601a6404ef0eb6d33073c1de70e1de6fccc327c253a438f",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.24,
+      "end": 0.6,
+      "word": " Hello",
+      "probability": 0.67344
+    },
+    {
+      "start": 9.14,
+      "end": 10.16,
+      "word": " there,",
+      "probability": 0.87722
+    },
+    {
+      "start": 10.4,
+      "end": 10.56,
+      "word": " welcome",
+      "probability": 0.9436
+    },
+    {
+      "start": 10.56,
+      "end": 10.72,
+      "word": " to",
+      "probability": 0.99478
+    },
+    {
+      "start": 10.72,
+      "end": 10.86,
+      "word": " my",
+      "probability": 0.99035
+    },
+    {
+      "start": 10.86,
+      "end": 11.18,
+      "word": " channel.",
+      "probability": 0.99068
+    },
+    {
+      "start": 11.58,
+      "end": 11.7,
+      "word": " you",
+      "probability": 0.99755
+    },
+    {
+      "start": 11.7,
+      "end": 11.82,
+      "word": " so",
+      "probability": 0.99068
+    },
+    {
+      "start": 11.82,
+      "end": 12.0,
+      "word": " much",
+      "probability": 0.99824
+    },
+    {
+      "start": 12.0,
+      "end": 12.14,
+      "word": " for",
+      "probability": 0.9961
+    },
+    {
+      "start": 12.14,
+      "end": 12.5,
+      "word": " watching",
+      "probability": 0.99865
+    },
+    {
+      "start": 12.5,
+      "end": 12.64,
+      "word": " this",
+      "probability": 0.9891
+    },
+    {
+      "start": 12.64,
+      "end": 13.0,
+      "word": " video.",
+      "probability": 0.99794
+    },
+    {
+      "start": 13.46,
+      "end": 13.5,
+      "word": " My",
+      "probability": 0.98574
+    },
+    {
+      "start": 13.5,
+      "end": 13.64,
+      "word": " name",
+      "probability": 0.99738
+    },
+    {
+      "start": 13.64,
+      "end": 13.86,
+      "word": " is",
+      "probability": 0.9978
+    },
+    {
+      "start": 13.86,
+      "end": 14.04,
+      "word": " Marie",
+      "probability": 0.49108
+    },
+    {
+      "start": 14.04,
+      "end": 14.34,
+      "word": " Tobias.",
+      "probability": 0.37246
+    },
+    {
+      "start": 15.18,
+      "end": 15.32,
+      "word": " I",
+      "probability": 0.99591
+    },
+    {
+      "start": 15.32,
+      "end": 15.42,
+      "word": " am",
+      "probability": 0.91498
+    },
+    {
+      "start": 15.42,
+      "end": 15.52,
+      "word": " a",
+      "probability": 0.98197
+    },
+    {
+      "start": 15.52,
+      "end": 15.68,
+      "word": " social",
+      "probability": 0.79692
+    },
+    {
+      "start": 15.68,
+      "end": 16.04,
+      "word": " media",
+      "probability": 0.99889
+    },
+    {
+      "start": 16.04,
+      "end": 16.54,
+      "word": " manager",
+      "probability": 0.99127
+    },
+    {
+      "start": 16.54,
+      "end": 16.86,
+      "word": " that",
+      "probability": 0.97192
+    },
+    {
+      "start": 16.86,
+      "end": 16.98,
+      "word": " is",
+      "probability": 0.98942
+    },
+    {
+      "start": 16.98,
+      "end": 17.32,
+      "word": " passionate",
+      "probability": 0.99969
+    },
+    {
+      "start": 17.32,
+      "end": 17.66,
+      "word": " about",
+      "probability": 0.99811
+    },
+    {
+      "start": 17.66,
+      "end": 18.06,
+      "word": " helping",
+      "probability": 0.99714
+    },
+    {
+      "start": 18.06,
+      "end": 18.32,
+      "word": " busy",
+      "probability": 0.72778
+    },
+    {
+      "start": 18.32,
+      "end": 18.68,
+      "word": " business",
+      "probability": 0.98125
+    },
+    {
+      "start": 18.68,
+      "end": 19.08,
+      "word": " owners",
+      "probability": 0.9967
+    },
+    {
+      "start": 19.08,
+      "end": 19.78,
+      "word": " create",
+      "probability": 0.52502
+    },
+    {
+      "start": 19.78,
+      "end": 20.12,
+      "word": " and",
+      "probability": 0.77397
+    },
+    {
+      "start": 20.12,
+      "end": 20.5,
+      "word": " maintain",
+      "probability": 0.8387
+    },
+    {
+      "start": 20.5,
+      "end": 20.8,
+      "word": " an",
+      "probability": 0.82418
+    },
+    {
+      "start": 20.8,
+      "end": 20.98,
+      "word": " online",
+      "probability": 0.96211
+    },
+    {
+      "start": 20.98,
+      "end": 21.4,
+      "word": " presence",
+      "probability": 0.99907
+    },
+    {
+      "start": 21.4,
+      "end": 21.74,
+      "word": " through",
+      "probability": 0.95473
+    },
+    {
+      "start": 21.74,
+      "end": 22.08,
+      "word": " social",
+      "probability": 0.98877
+    },
+    {
+      "start": 22.08,
+      "end": 22.5,
+      "word": " media.",
+      "probability": 0.99087
+    },
+    {
+      "start": 23.34,
+      "end": 23.44,
+      "word": " I",
+      "probability": 0.99341
+    },
+    {
+      "start": 23.44,
+      "end": 23.62,
+      "word": " also",
+      "probability": 0.99609
+    },
+    {
+      "start": 23.62,
+      "end": 24.1,
+      "word": " provide",
+      "probability": 0.99307
+    },
+    {
+      "start": 24.1,
+      "end": 24.56,
+      "word": " admin",
+      "probability": 0.668
+    },
+    {
+      "start": 24.56,
+      "end": 24.96,
+      "word": " support",
+      "probability": 0.99683
+    },
+    {
+      "start": 24.96,
+      "end": 25.28,
+      "word": " to",
+      "probability": 0.99097
+    },
+    {
+      "start": 25.28,
+      "end": 25.48,
+      "word": " help",
+      "probability": 0.9878
+    },
+    {
+      "start": 25.48,
+      "end": 25.8,
+      "word": " business",
+      "probability": 0.97455
+    },
+    {
+      "start": 25.8,
+      "end": 26.2,
+      "word": " owners",
+      "probability": 0.99475
+    },
+    {
+      "start": 26.2,
+      "end": 26.7,
+      "word": " manage",
+      "probability": 0.95406
+    },
+    {
+      "start": 26.7,
+      "end": 27.02,
+      "word": " other",
+      "probability": 0.86272
+    },
+    {
+      "start": 27.02,
+      "end": 27.34,
+      "word": " tasks",
+      "probability": 0.87245
+    },
+    {
+      "start": 27.34,
+      "end": 27.88,
+      "word": " that",
+      "probability": 0.97046
+    },
+    {
+      "start": 27.88,
+      "end": 28.02,
+      "word": " they",
+      "probability": 0.99455
+    },
+    {
+      "start": 28.02,
+      "end": 28.18,
+      "word": " no",
+      "probability": 0.98657
+    },
+    {
+      "start": 28.18,
+      "end": 28.42,
+      "word": " longer",
+      "probability": 0.99929
+    },
+    {
+      "start": 28.42,
+      "end": 28.64,
+      "word": " have",
+      "probability": 0.99601
+    },
+    {
+      "start": 28.64,
+      "end": 28.8,
+      "word": " time",
+      "probability": 0.98439
+    },
+    {
+      "start": 28.8,
+      "end": 29.04,
+      "word": " to",
+      "probability": 0.98098
+    },
+    {
+      "start": 29.04,
+      "end": 29.24,
+      "word": " do.",
+      "probability": 0.87323
+    },
+    {
+      "start": 30.6,
+      "end": 31.28,
+      "word": " I",
+      "probability": 0.77752
+    },
+    {
+      "start": 31.28,
+      "end": 31.38,
+      "word": " am",
+      "probability": 0.90515
+    },
+    {
+      "start": 31.38,
+      "end": 31.46,
+      "word": " a",
+      "probability": 0.98187
+    },
+    {
+      "start": 31.46,
+      "end": 31.84,
+      "word": " creative,",
+      "probability": 0.9025
+    },
+    {
+      "start": 32.0,
+      "end": 32.28,
+      "word": " hard",
+      "probability": 0.98046
+    },
+    {
+      "start": 32.28,
+      "end": 32.64,
+      "word": "-working,",
+      "probability": 0.70802
+    },
+    {
+      "start": 32.82,
+      "end": 32.92,
+      "word": " and",
+      "probability": 0.95511
+    },
+    {
+      "start": 32.92,
+      "end": 33.26,
+      "word": " reliable",
+      "probability": 0.99705
+    },
+    {
+      "start": 33.26,
+      "end": 33.98,
+      "word": " professional",
+      "probability": 0.96472
+    },
+    {
+      "start": 33.98,
+      "end": 34.58,
+      "word": " that",
+      "probability": 0.80575
+    },
+    {
+      "start": 34.58,
+      "end": 34.72,
+      "word": " is",
+      "probability": 0.98165
+    },
+    {
+      "start": 34.72,
+      "end": 34.84,
+      "word": " of",
+      "probability": 0.38735
+    },
+    {
+      "start": 34.84,
+      "end": 35.1,
+      "word": " servant",
+      "probability": 0.20339
+    },
+    {
+      "start": 35.1,
+      "end": 35.44,
+      "word": " of",
+      "probability": 0.94048
+    },
+    {
+      "start": 35.44,
+      "end": 35.56,
+      "word": " the",
+      "probability": 0.96231
+    },
+    {
+      "start": 35.56,
+      "end": 35.78,
+      "word": " current",
+      "probability": 0.99802
+    },
+    {
+      "start": 35.78,
+      "end": 36.08,
+      "word": " digital",
+      "probability": 0.94403
+    },
+    {
+      "start": 36.08,
+      "end": 36.56,
+      "word": " marketing",
+      "probability": 0.98806
+    },
+    {
+      "start": 36.56,
+      "end": 36.94,
+      "word": " trends",
+      "probability": 0.96496
+    },
+    {
+      "start": 36.94,
+      "end": 37.6,
+      "word": " to",
+      "probability": 0.90279
+    },
+    {
+      "start": 37.6,
+      "end": 37.84,
+      "word": " provide",
+      "probability": 0.9975
+    },
+    {
+      "start": 37.84,
+      "end": 38.02,
+      "word": " a",
+      "probability": 0.89075
+    },
+    {
+      "start": 38.02,
+      "end": 38.48,
+      "word": " substantive",
+      "probability": 0.95772
+    },
+    {
+      "start": 38.48,
+      "end": 38.76,
+      "word": " and",
+      "probability": 0.9578
+    },
+    {
+      "start": 38.76,
+      "end": 38.96,
+      "word": " cost",
+      "probability": 0.07149
+    },
+    {
+      "start": 38.96,
+      "end": 39.22,
+      "word": "-mated",
+      "probability": 0.56103
+    },
+    {
+      "start": 39.22,
+      "end": 39.64,
+      "word": " approach",
+      "probability": 0.99748
+    },
+    {
+      "start": 39.64,
+      "end": 39.9,
+      "word": " in",
+      "probability": 0.83993
+    },
+    {
+      "start": 39.9,
+      "end": 40.38,
+      "word": " formulating",
+      "probability": 0.84696
+    },
+    {
+      "start": 40.38,
+      "end": 40.6,
+      "word": " a",
+      "probability": 0.71706
+    },
+    {
+      "start": 40.6,
+      "end": 40.84,
+      "word": " marketing",
+      "probability": 0.86782
+    },
+    {
+      "start": 40.84,
+      "end": 41.26,
+      "word": " plan.",
+      "probability": 0.94631
+    },
+    {
+      "start": 41.82,
+      "end": 42.04,
+      "word": " Here",
+      "probability": 0.98394
+    },
+    {
+      "start": 42.04,
+      "end": 42.16,
+      "word": " are",
+      "probability": 0.97739
+    },
+    {
+      "start": 42.16,
+      "end": 42.4,
+      "word": " some",
+      "probability": 0.99614
+    },
+    {
+      "start": 42.4,
+      "end": 42.48,
+      "word": " of",
+      "probability": 0.9938
+    },
+    {
+      "start": 42.48,
+      "end": 42.56,
+      "word": " the",
+      "probability": 0.9978
+    },
+    {
+      "start": 42.56,
+      "end": 42.88,
+      "word": " services",
+      "probability": 0.9858
+    },
+    {
+      "start": 42.88,
+      "end": 43.22,
+      "word": " that",
+      "probability": 0.95709
+    },
+    {
+      "start": 43.22,
+      "end": 43.36,
+      "word": " I",
+      "probability": 0.99185
+    },
+    {
+      "start": 43.36,
+      "end": 43.6,
+      "word": " offer,",
+      "probability": 0.9866
+    },
+    {
+      "start": 44.02,
+      "end": 44.5,
+      "word": " social",
+      "probability": 0.74168
+    },
+    {
+      "start": 44.5,
+      "end": 44.74,
+      "word": " media",
+      "probability": 0.8217
+    },
+    {
+      "start": 44.74,
+      "end": 45.28,
+      "word": " management,",
+      "probability": 0.99871
+    },
+    {
+      "start": 45.68,
+      "end": 45.82,
+      "word": " content",
+      "probability": 0.85749
+    },
+    {
+      "start": 45.82,
+      "end": 46.24,
+      "word": " creation,",
+      "probability": 0.84807
+    },
+    {
+      "start": 46.9,
+      "end": 47.08,
+      "word": " social",
+      "probability": 0.98354
+    },
+    {
+      "start": 47.08,
+      "end": 47.4,
+      "word": " media",
+      "probability": 0.99863
+    },
+    {
+      "start": 47.4,
+      "end": 47.96,
+      "word": " marketing,",
+      "probability": 0.99548
+    },
+    {
+      "start": 48.8,
+      "end": 49.26,
+      "word": " chatbot",
+      "probability": 0.78616
+    },
+    {
+      "start": 49.26,
+      "end": 49.6,
+      "word": " creation,",
+      "probability": 0.99468
+    },
+    {
+      "start": 51.82,
+      "end": 52.44,
+      "word": " management,",
+      "probability": 0.99365
+    },
+    {
+      "start": 53.12,
+      "end": 53.76,
+      "word": " customer",
+      "probability": 0.98362
+    },
+    {
+      "start": 53.76,
+      "end": 54.42,
+      "word": " support,",
+      "probability": 0.99754
+    },
+    {
+      "start": 54.42,
+      "end": 54.58,
+      "word": " or",
+      "probability": 0.0731
+    },
+    {
+      "start": 54.58,
+      "end": 55.92,
+      "word": " degeneration,",
+      "probability": 0.56431
+    },
+    {
+      "start": 56.3,
+      "end": 56.44,
+      "word": " internet",
+      "probability": 0.79053
+    },
+    {
+      "start": 56.44,
+      "end": 56.98,
+      "word": " research,",
+      "probability": 0.99484
+    },
+    {
+      "start": 57.74,
+      "end": 57.9,
+      "word": " and",
+      "probability": 0.99529
+    },
+    {
+      "start": 57.9,
+      "end": 58.14,
+      "word": " so",
+      "probability": 0.983
+    },
+    {
+      "start": 58.14,
+      "end": 58.28,
+      "word": " much",
+      "probability": 0.99825
+    },
+    {
+      "start": 58.28,
+      "end": 58.6,
+      "word": " more.",
+      "probability": 0.99908
+    },
+    {
+      "start": 60.06,
+      "end": 60.5,
+      "word": " Well,",
+      "probability": 0.9399
+    },
+    {
+      "start": 60.68,
+      "end": 60.88,
+      "word": " you",
+      "probability": 0.99593
+    },
+    {
+      "start": 60.88,
+      "end": 61.22,
+      "word": " as",
+      "probability": 0.37916
+    },
+    {
+      "start": 61.22,
+      "end": 61.36,
+      "word": " a",
+      "probability": 0.98495
+    },
+    {
+      "start": 61.36,
+      "end": 61.52,
+      "word": " business",
+      "probability": 0.99111
+    },
+    {
+      "start": 61.52,
+      "end": 61.86,
+      "word": " owner",
+      "probability": 0.99394
+    },
+    {
+      "start": 61.86,
+      "end": 62.32,
+      "word": " should",
+      "probability": 0.83767
+    },
+    {
+      "start": 62.32,
+      "end": 62.66,
+      "word": " focus",
+      "probability": 0.99795
+    },
+    {
+      "start": 62.66,
+      "end": 62.88,
+      "word": " on",
+      "probability": 0.9693
+    },
+    {
+      "start": 62.88,
+      "end": 63.08,
+      "word": " doing",
+      "probability": 0.99142
+    },
+    {
+      "start": 63.08,
+      "end": 63.36,
+      "word": " more",
+      "probability": 0.95207
+    },
+    {
+      "start": 63.36,
+      "end": 63.52,
+      "word": " important",
+      "probability": 0.98612
+    },
+    {
+      "start": 63.52,
+      "end": 64.1,
+      "word": " roles",
+      "probability": 0.95513
+    },
+    {
+      "start": 64.1,
+      "end": 64.4,
+      "word": " in",
+      "probability": 0.98897
+    },
+    {
+      "start": 64.4,
+      "end": 64.52,
+      "word": " your",
+      "probability": 0.99674
+    },
+    {
+      "start": 64.52,
+      "end": 64.84,
+      "word": " business.",
+      "probability": 0.99982
+    },
+    {
+      "start": 65.46,
+      "end": 65.66,
+      "word": " We",
+      "probability": 0.81836
+    },
+    {
+      "start": 65.66,
+      "end": 65.86,
+      "word": " have",
+      "probability": 0.96426
+    },
+    {
+      "start": 65.86,
+      "end": 66.06,
+      "word": " some",
+      "probability": 0.99663
+    },
+    {
+      "start": 66.06,
+      "end": 66.2,
+      "word": " of",
+      "probability": 0.96719
+    },
+    {
+      "start": 66.2,
+      "end": 66.32,
+      "word": " your",
+      "probability": 0.98313
+    },
+    {
+      "start": 66.32,
+      "end": 66.62,
+      "word": " time",
+      "probability": 0.99947
+    },
+    {
+      "start": 66.62,
+      "end": 66.84,
+      "word": " and",
+      "probability": 0.89992
+    },
+    {
+      "start": 66.84,
+      "end": 67.02,
+      "word": " go",
+      "probability": 0.99313
+    },
+    {
+      "start": 67.02,
+      "end": 67.26,
+      "word": " back",
+      "probability": 0.99416
+    },
+    {
+      "start": 67.26,
+      "end": 67.46,
+      "word": " to",
+      "probability": 0.9971
+    },
+    {
+      "start": 67.46,
+      "end": 67.66,
+      "word": " enjoying",
+      "probability": 0.98686
+    },
+    {
+      "start": 67.66,
+      "end": 68.04,
+      "word": " the",
+      "probability": 0.98056
+    },
+    {
+      "start": 68.04,
+      "end": 68.2,
+      "word": " life",
+      "probability": 0.56169
+    },
+    {
+      "start": 68.2,
+      "end": 68.38,
+      "word": " you",
+      "probability": 0.9553
+    },
+    {
+      "start": 68.38,
+      "end": 68.54,
+      "word": " envisioned",
+      "probability": 0.66002
+    },
+    {
+      "start": 68.54,
+      "end": 69.1,
+      "word": " when",
+      "probability": 0.86695
+    },
+    {
+      "start": 69.1,
+      "end": 69.26,
+      "word": " you",
+      "probability": 0.98658
+    },
+    {
+      "start": 69.26,
+      "end": 69.44,
+      "word": " first",
+      "probability": 0.96958
+    },
+    {
+      "start": 69.44,
+      "end": 69.72,
+      "word": " owned",
+      "probability": 0.06097
+    },
+    {
+      "start": 69.72,
+      "end": 69.98,
+      "word": " it.",
+      "probability": 0.95354
+    },
+    {
+      "start": 70.42,
+      "end": 70.66,
+      "word": " Send",
+      "probability": 0.97724
+    },
+    {
+      "start": 70.66,
+      "end": 70.84,
+      "word": " me",
+      "probability": 0.99732
+    },
+    {
+      "start": 70.84,
+      "end": 70.92,
+      "word": " a",
+      "probability": 0.96176
+    },
+    {
+      "start": 70.92,
+      "end": 71.06,
+      "word": " DM",
+      "probability": 0.56812
+    },
+    {
+      "start": 71.06,
+      "end": 71.48,
+      "word": " now",
+      "probability": 0.97734
+    },
+    {
+      "start": 71.48,
+      "end": 71.88,
+      "word": " and",
+      "probability": 0.70867
+    },
+    {
+      "start": 71.88,
+      "end": 72.12,
+      "word": " let",
+      "probability": 0.99284
+    },
+    {
+      "start": 72.12,
+      "end": 72.24,
+      "word": " us",
+      "probability": 0.99508
+    },
+    {
+      "start": 72.24,
+      "end": 72.42,
+      "word": " work",
+      "probability": 0.99721
+    },
+    {
+      "start": 72.42,
+      "end": 72.74,
+      "word": " together",
+      "probability": 0.99834
+    },
+    {
+      "start": 72.74,
+      "end": 73.1,
+      "word": " to",
+      "probability": 0.99745
+    },
+    {
+      "start": 73.1,
+      "end": 73.28,
+      "word": " level",
+      "probability": 0.98625
+    },
+    {
+      "start": 73.28,
+      "end": 73.58,
+      "word": " up",
+      "probability": 0.99425
+    },
+    {
+      "start": 73.58,
+      "end": 73.7,
+      "word": " your",
+      "probability": 0.99453
+    },
+    {
+      "start": 73.7,
+      "end": 73.98,
+      "word": " business.",
+      "probability": 0.99927
+    },
+    {
+      "start": 74.72,
+      "end": 74.78,
+      "word": " You",
+      "probability": 0.73852
+    },
+    {
+      "start": 74.78,
+      "end": 74.84,
+      "word": " can",
+      "probability": 0.81002
+    },
+    {
+      "start": 74.84,
+      "end": 74.96,
+      "word": " also",
+      "probability": 0.99142
+    },
+    {
+      "start": 74.96,
+      "end": 75.24,
+      "word": " check",
+      "probability": 0.99223
+    },
+    {
+      "start": 75.24,
+      "end": 75.38,
+      "word": " out",
+      "probability": 0.9343
+    },
+    {
+      "start": 75.38,
+      "end": 75.56,
+      "word": " my",
+      "probability": 0.99136
+    },
+    {
+      "start": 75.56,
+      "end": 75.94,
+      "word": " contact",
+      "probability": 0.75249
+    },
+    {
+      "start": 75.94,
+      "end": 76.36,
+      "word": " information",
+      "probability": 0.99843
+    },
+    {
+      "start": 76.36,
+      "end": 76.8,
+      "word": " on",
+      "probability": 0.77721
+    },
+    {
+      "start": 76.8,
+      "end": 76.92,
+      "word": " the",
+      "probability": 0.96191
+    },
+    {
+      "start": 76.92,
+      "end": 77.12,
+      "word": " comment",
+      "probability": 0.72736
+    },
+    {
+      "start": 77.12,
+      "end": 77.48,
+      "word": " box",
+      "probability": 0.99076
+    },
+    {
+      "start": 77.48,
+      "end": 77.74,
+      "word": " below.",
+      "probability": 0.81573
+    },
+    {
+      "start": 78.54,
+      "end": 78.78,
+      "word": " Well,",
+      "probability": 0.94207
+    },
+    {
+      "start": 78.94,
+      "end": 78.98,
+      "word": " thank",
+      "probability": 0.98646
+    },
+    {
+      "start": 78.98,
+      "end": 79.12,
+      "word": " you",
+      "probability": 0.99891
+    },
+    {
+      "start": 79.12,
+      "end": 79.26,
+      "word": " so",
+      "probability": 0.99771
+    },
+    {
+      "start": 79.26,
+      "end": 79.4,
+      "word": " much",
+      "probability": 0.9998
+    },
+    {
+      "start": 79.4,
+      "end": 79.56,
+      "word": " for",
+      "probability": 0.99846
+    },
+    {
+      "start": 79.56,
+      "end": 79.9,
+      "word": " watching",
+      "probability": 0.99785
+    },
+    {
+      "start": 79.9,
+      "end": 80.14,
+      "word": " and",
+      "probability": 0.67624
+    },
+    {
+      "start": 80.14,
+      "end": 80.34,
+      "word": " I'm",
+      "probability": 0.97917
+    },
+    {
+      "start": 80.34,
+      "end": 80.48,
+      "word": " looking",
+      "probability": 0.99276
+    },
+    {
+      "start": 80.48,
+      "end": 80.8,
+      "word": " forward",
+      "probability": 0.99983
+    },
+    {
+      "start": 80.8,
+      "end": 81.14,
+      "word": " to",
+      "probability": 0.999
+    },
+    {
+      "start": 81.14,
+      "end": 81.44,
+      "word": " working",
+      "probability": 0.99466
+    },
+    {
+      "start": 81.44,
+      "end": 81.68,
+      "word": " with",
+      "probability": 0.9994
+    },
+    {
+      "start": 81.68,
+      "end": 81.9,
+      "word": " you.",
+      "probability": 0.99943
+    },
+    {
+      "start": 82.28,
+      "end": 82.46,
+      "word": " Have",
+      "probability": 0.9971
+    },
+    {
+      "start": 82.46,
+      "end": 82.56,
+      "word": " a",
+      "probability": 0.99939
+    },
+    {
+      "start": 82.56,
+      "end": 82.7,
+      "word": " great",
+      "probability": 0.99099
+    },
+    {
+      "start": 82.7,
+      "end": 82.98,
+      "word": " day!",
+      "probability": 0.99737
+    },
+    {
+      "start": 82.98,
+      "end": 83.64,
+      "word": " Bye!",
+      "probability": 0.64761
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.24,
+      "end": 14.34,
+      "text": " Hello there, welcome to my channel. Thank you so much for watching this video. My name is Marie Tobias."
+    },
+    {
+      "start": 15.18,
+      "end": 22.5,
+      "text": " I am a social media manager that is passionate about helping busy business owners create and maintain an online presence through social media."
+    },
+    {
+      "start": 23.34,
+      "end": 29.24,
+      "text": " I also provide admin support to help business owners manage other tasks that they no longer have time to do."
+    },
+    {
+      "start": 30.6,
+      "end": 35.78,
+      "text": " I am a creative, hard-working, and reliable professional that is of servant of the current"
+    },
+    {
+      "start": 35.78,
+      "end": 41.26,
+      "text": " digital marketing trends to provide a substantive and cost-mated approach in formulating a marketing plan."
+    },
+    {
+      "start": 41.82,
+      "end": 46.24,
+      "text": " Here are some of the services that I offer, social media management, content creation,"
+    },
+    {
+      "start": 46.9,
+      "end": 54.42,
+      "text": " social media marketing, chatbot creation, branding, community management, customer support,"
+    },
+    {
+      "start": 54.42,
+      "end": 58.6,
+      "text": " or degeneration, internet research, and so much more."
+    },
+    {
+      "start": 60.06,
+      "end": 64.84,
+      "text": " Well, you as a business owner should focus on doing more important roles in your business."
+    },
+    {
+      "start": 65.46,
+      "end": 69.98,
+      "text": " We have some of your time and go back to enjoying the life you envisioned when you first owned it."
+    },
+    {
+      "start": 70.42,
+      "end": 73.98,
+      "text": " Send me a DM now and let us work together to level up your business."
+    },
+    {
+      "start": 74.72,
+      "end": 77.74,
+      "text": " You can also check out my contact information on the comment box below."
+    },
+    {
+      "start": 78.54,
+      "end": 81.9,
+      "text": " Well, thank you so much for watching and I'm looking forward to working with you."
+    },
+    {
+      "start": 82.28,
+      "end": 82.98,
+      "text": " Have a great day!"
+    },
+    {
+      "start": 82.98,
+      "end": 83.64,
+      "text": " Bye!"
+    }
+  ],
+  "created_at": "2026-12-07T13:27:18.852190+08:00"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "A07",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "as you move downstream",
+      "occurrence": 0,
+      "reason": "you为沿河观察者的泛指，可用于听众代入，但缺明确当前听众证据。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "举例",
+      "quote": "landscape variables such as the area of developed land within a set distance around each site",
+      "occurrence": 0,
+      "reason": "以开发土地面积说明景观变量。",
+      "uncertain": false
+    }
+  ],
+  "notes": "",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "修订观众指称：you为沿河观察者的泛指，可用于听众代入，但缺明确当前听众证据。"
+    ],
+    "review_note": "重读全文；保留景观变量举例；泛指移动者you是否指向听众需谨慎。"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "status": "已提取字幕，待人工复核",
+  "source": "YouTube 自动字幕 / youtube-transcript-api · https://www.youtube.com/watch?v=fMeJebKi5Jc",
+  "language": "en",
+  "segments": [
+    {
+      "start": 1.199,
+      "end": 5.319,
+      "text": "hello world my name's cat jet ERS since"
+    },
+    {
+      "start": 3.719,
+      "end": 6.96,
+      "text": "birth cover lots of grounds speak four"
+    },
+    {
+      "start": 5.319,
+      "end": 8.719,
+      "text": "languages have three citizenships and"
+    },
+    {
+      "start": 6.96,
+      "end": 11.2,
+      "text": "worked and lived around the world and"
+    },
+    {
+      "start": 8.719,
+      "end": 13.2,
+      "text": "nope I'm not a spy variety and passion"
+    },
+    {
+      "start": 11.2,
+      "end": 16.0,
+      "text": "are what fuel my way so when opportunity"
+    },
+    {
+      "start": 13.2,
+      "end": 17.52,
+      "text": "and timing line up I'm on my way I play"
+    },
+    {
+      "start": 16.0,
+      "end": 18.96,
+      "text": "many different roles and activities and"
+    },
+    {
+      "start": 17.52,
+      "end": 21.16,
+      "text": "that's how I train and maintain both"
+    },
+    {
+      "start": 18.96,
+      "end": 23.439,
+      "text": "body and"
+    },
+    {
+      "start": 21.16,
+      "end": 24.96,
+      "text": "mind so turns out I have a couple of"
+    },
+    {
+      "start": 23.439,
+      "end": 27.439,
+      "text": "things in common with his mesmerizing"
+    },
+    {
+      "start": 24.96,
+      "end": 29.4,
+      "text": "under the Great Barrier Reef diverse and"
+    },
+    {
+      "start": 27.439,
+      "end": 32.0,
+      "text": "complex except I'm not as old and huge"
+    },
+    {
+      "start": 29.4,
+      "end": 34.04,
+      "text": "and able to be seen from out of space"
+    },
+    {
+      "start": 32.0,
+      "end": 35.559,
+      "text": "unless there's thousands of creatures"
+    },
+    {
+      "start": 34.04,
+      "end": 37.399,
+      "text": "and Hidden Treasures to discover but"
+    },
+    {
+      "start": 35.559,
+      "end": 39.879,
+      "text": "caution is required so please don't"
+    },
+    {
+      "start": 37.399,
+      "end": 41.6,
+      "text": "touch we must respect and protect nature"
+    },
+    {
+      "start": 39.879,
+      "end": 43.2,
+      "text": "from Human disregard and let's not"
+    },
+    {
+      "start": 41.6,
+      "end": 45.16,
+      "text": "forget that living the local culture is"
+    },
+    {
+      "start": 43.2,
+      "end": 47.0,
+      "text": "a must as well I'll be happy to bridge"
+    },
+    {
+      "start": 45.16,
+      "end": 48.36,
+      "text": "the gap between exploring reporter and"
+    },
+    {
+      "start": 47.0,
+      "end": 50.719,
+      "text": "with my training to visualize and"
+    },
+    {
+      "start": 48.36,
+      "end": 52.28,
+      "text": "materialize I'll help you see what I see"
+    },
+    {
+      "start": 50.719,
+      "end": 55.0,
+      "text": "but until then people of the world"
+    },
+    {
+      "start": 52.28,
+      "end": 57.48,
+      "text": "remember wisdom begins in Wonder so make"
+    },
+    {
+      "start": 55.0,
+      "end": 61.92,
+      "text": "time for the world"
+    },
+    {
+      "start": 57.48,
+      "end": 61.92,
+      "text": "today any you"
+    }
+  ],
+  "video_url": "https://www.youtube.com/watch?v=fMeJebKi5Jc",
+  "caption_type": "自动字幕",
+  "review_status": "未逐字校听",
+  "timing": "平台句段时间（非词级）",
+  "retrieved_at": "2026-12-07T11:44:39.287748+08:00",
+  "source_page": "https://www.youtube.com/watch?v=fMeJebKi5Jc",
+  "video_metadata": {
+    "title": "KAT, Greece (119864)",
+    "author": "Best Job in the World 21, Queensland, Australia",
+    "lengthSeconds": "60",
+    "videoId": "fMeJebKi5Jc"
+  }
+}

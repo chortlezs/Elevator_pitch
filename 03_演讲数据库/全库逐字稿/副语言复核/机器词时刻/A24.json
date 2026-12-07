@@ -1,0 +1,1983 @@
+{
+  "video_id": "A24",
+  "audio_sha256": "633d860715acf7cd9d065330ddd694903d37977a55a183405c73e92672128d71",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 0.24,
+      "end": 0.72,
+      "word": " What",
+      "probability": 0.73657
+    },
+    {
+      "start": 0.72,
+      "end": 0.92,
+      "word": " makes",
+      "probability": 0.99343
+    },
+    {
+      "start": 0.92,
+      "end": 1.08,
+      "word": " an",
+      "probability": 0.99417
+    },
+    {
+      "start": 1.08,
+      "end": 1.44,
+      "word": " athlete",
+      "probability": 0.9745
+    },
+    {
+      "start": 1.44,
+      "end": 1.78,
+      "word": " excel",
+      "probability": 0.99035
+    },
+    {
+      "start": 1.78,
+      "end": 2.0,
+      "word": " in",
+      "probability": 0.96319
+    },
+    {
+      "start": 2.0,
+      "end": 2.1,
+      "word": " their",
+      "probability": 0.99164
+    },
+    {
+      "start": 2.1,
+      "end": 2.34,
+      "word": " sport?",
+      "probability": 0.99529
+    },
+    {
+      "start": 3.08,
+      "end": 3.14,
+      "word": " Is",
+      "probability": 0.97786
+    },
+    {
+      "start": 3.14,
+      "end": 3.24,
+      "word": " it",
+      "probability": 0.99092
+    },
+    {
+      "start": 3.24,
+      "end": 3.48,
+      "word": " training,",
+      "probability": 0.97986
+    },
+    {
+      "start": 3.98,
+      "end": 4.28,
+      "word": " determination,",
+      "probability": 0.99238
+    },
+    {
+      "start": 5.3,
+      "end": 5.62,
+      "word": " or",
+      "probability": 0.98091
+    },
+    {
+      "start": 5.62,
+      "end": 6.4,
+      "word": " something",
+      "probability": 0.85824
+    },
+    {
+      "start": 6.4,
+      "end": 6.76,
+      "word": " deeper?",
+      "probability": 0.98706
+    },
+    {
+      "start": 7.6,
+      "end": 7.68,
+      "word": " The",
+      "probability": 0.97817
+    },
+    {
+      "start": 7.68,
+      "end": 7.88,
+      "word": " answer",
+      "probability": 0.99392
+    },
+    {
+      "start": 7.88,
+      "end": 8.16,
+      "word": " might",
+      "probability": 0.98778
+    },
+    {
+      "start": 8.16,
+      "end": 8.36,
+      "word": " just",
+      "probability": 0.98083
+    },
+    {
+      "start": 8.36,
+      "end": 8.62,
+      "word": " lie",
+      "probability": 0.55279
+    },
+    {
+      "start": 8.62,
+      "end": 8.9,
+      "word": " in",
+      "probability": 0.9818
+    },
+    {
+      "start": 8.9,
+      "end": 9.02,
+      "word": " the",
+      "probability": 0.98272
+    },
+    {
+      "start": 9.02,
+      "end": 9.22,
+      "word": " tiny",
+      "probability": 0.98394
+    },
+    {
+      "start": 9.22,
+      "end": 9.68,
+      "word": " architects",
+      "probability": 0.94894
+    },
+    {
+      "start": 9.68,
+      "end": 9.94,
+      "word": " of",
+      "probability": 0.99577
+    },
+    {
+      "start": 9.94,
+      "end": 10.1,
+      "word": " life",
+      "probability": 0.99565
+    },
+    {
+      "start": 10.1,
+      "end": 10.44,
+      "word": " itself.",
+      "probability": 0.99091
+    },
+    {
+      "start": 11.28,
+      "end": 11.66,
+      "word": " Arjanes.",
+      "probability": 0.24696
+    },
+    {
+      "start": 12.5,
+      "end": 12.66,
+      "word": " Hi,",
+      "probability": 0.96783
+    },
+    {
+      "start": 13.18,
+      "end": 13.28,
+      "word": " I'm",
+      "probability": 0.97271
+    },
+    {
+      "start": 13.28,
+      "end": 13.66,
+      "word": " Cecilia",
+      "probability": 0.98294
+    },
+    {
+      "start": 13.66,
+      "end": 13.92,
+      "word": " Datson,",
+      "probability": 0.32447
+    },
+    {
+      "start": 14.46,
+      "end": 14.52,
+      "word": " a",
+      "probability": 0.98406
+    },
+    {
+      "start": 14.52,
+      "end": 14.68,
+      "word": " biology",
+      "probability": 0.95823
+    },
+    {
+      "start": 14.68,
+      "end": 15.22,
+      "word": " major",
+      "probability": 0.99909
+    },
+    {
+      "start": 15.22,
+      "end": 15.42,
+      "word": " at",
+      "probability": 0.99378
+    },
+    {
+      "start": 15.42,
+      "end": 15.52,
+      "word": " the",
+      "probability": 0.98518
+    },
+    {
+      "start": 15.52,
+      "end": 15.72,
+      "word": " University",
+      "probability": 0.98849
+    },
+    {
+      "start": 15.72,
+      "end": 16.34,
+      "word": " Texas",
+      "probability": 0.99383
+    },
+    {
+      "start": 16.34,
+      "end": 16.62,
+      "word": " at",
+      "probability": 0.9829
+    },
+    {
+      "start": 16.62,
+      "end": 16.78,
+      "word": " Austin.",
+      "probability": 0.99534
+    },
+    {
+      "start": 17.4,
+      "end": 17.48,
+      "word": " In",
+      "probability": 0.99247
+    },
+    {
+      "start": 17.48,
+      "end": 17.58,
+      "word": " the",
+      "probability": 0.99268
+    },
+    {
+      "start": 17.58,
+      "end": 17.82,
+      "word": " genetic",
+      "probability": 0.53335
+    },
+    {
+      "start": 17.82,
+      "end": 18.16,
+      "word": " anthropology",
+      "probability": 0.98976
+    },
+    {
+      "start": 18.16,
+      "end": 18.72,
+      "word": " lab,",
+      "probability": 0.99639
+    },
+    {
+      "start": 19.02,
+      "end": 19.08,
+      "word": " I",
+      "probability": 0.99721
+    },
+    {
+      "start": 19.08,
+      "end": 19.32,
+      "word": " study",
+      "probability": 0.9874
+    },
+    {
+      "start": 19.32,
+      "end": 19.58,
+      "word": " how",
+      "probability": 0.99593
+    },
+    {
+      "start": 19.58,
+      "end": 19.76,
+      "word": " genetics",
+      "probability": 0.99485
+    },
+    {
+      "start": 19.76,
+      "end": 20.14,
+      "word": " and",
+      "probability": 0.99534
+    },
+    {
+      "start": 20.14,
+      "end": 20.7,
+      "word": " epigenetics",
+      "probability": 0.99559
+    },
+    {
+      "start": 20.7,
+      "end": 21.04,
+      "word": " shape",
+      "probability": 0.9901
+    },
+    {
+      "start": 21.04,
+      "end": 21.46,
+      "word": " athletic",
+      "probability": 0.9973
+    },
+    {
+      "start": 21.46,
+      "end": 21.86,
+      "word": " performance.",
+      "probability": 0.99534
+    },
+    {
+      "start": 22.52,
+      "end": 22.58,
+      "word": " My",
+      "probability": 0.99504
+    },
+    {
+      "start": 22.58,
+      "end": 22.94,
+      "word": " research",
+      "probability": 0.99968
+    },
+    {
+      "start": 22.94,
+      "end": 23.42,
+      "word": " focuses",
+      "probability": 0.99171
+    },
+    {
+      "start": 23.42,
+      "end": 23.82,
+      "word": " on",
+      "probability": 0.99366
+    },
+    {
+      "start": 23.82,
+      "end": 23.98,
+      "word": " the",
+      "probability": 0.91585
+    },
+    {
+      "start": 23.98,
+      "end": 24.42,
+      "word": " intriguing",
+      "probability": 0.99851
+    },
+    {
+      "start": 24.42,
+      "end": 24.84,
+      "word": " question.",
+      "probability": 0.99294
+    },
+    {
+      "start": 24.84,
+      "end": 25.82,
+      "word": " Two",
+      "probability": 0.30769
+    },
+    {
+      "start": 25.82,
+      "end": 26.3,
+      "word": " athletes",
+      "probability": 0.90879
+    },
+    {
+      "start": 26.3,
+      "end": 26.62,
+      "word": " in",
+      "probability": 0.94945
+    },
+    {
+      "start": 26.62,
+      "end": 26.78,
+      "word": " different",
+      "probability": 0.99456
+    },
+    {
+      "start": 26.78,
+      "end": 27.3,
+      "word": " sports",
+      "probability": 0.97631
+    },
+    {
+      "start": 27.3,
+      "end": 28.2,
+      "word": " show",
+      "probability": 0.96368
+    },
+    {
+      "start": 28.2,
+      "end": 28.7,
+      "word": " genetic",
+      "probability": 0.98721
+    },
+    {
+      "start": 28.7,
+      "end": 28.9,
+      "word": " and",
+      "probability": 0.98924
+    },
+    {
+      "start": 28.9,
+      "end": 29.5,
+      "word": " epigenetic",
+      "probability": 0.99254
+    },
+    {
+      "start": 29.5,
+      "end": 29.96,
+      "word": " differences",
+      "probability": 0.99242
+    },
+    {
+      "start": 29.96,
+      "end": 30.34,
+      "word": " linked",
+      "probability": 0.99313
+    },
+    {
+      "start": 30.34,
+      "end": 30.6,
+      "word": " to",
+      "probability": 0.99283
+    },
+    {
+      "start": 30.6,
+      "end": 30.72,
+      "word": " their",
+      "probability": 0.98025
+    },
+    {
+      "start": 30.72,
+      "end": 30.9,
+      "word": " type",
+      "probability": 0.96053
+    },
+    {
+      "start": 30.9,
+      "end": 31.04,
+      "word": " of",
+      "probability": 0.99786
+    },
+    {
+      "start": 31.04,
+      "end": 31.3,
+      "word": " physical",
+      "probability": 0.99754
+    },
+    {
+      "start": 31.3,
+      "end": 31.82,
+      "word": " activity.",
+      "probability": 0.99687
+    },
+    {
+      "start": 32.64,
+      "end": 32.84,
+      "word": " Our",
+      "probability": 0.53011
+    },
+    {
+      "start": 32.84,
+      "end": 32.98,
+      "word": " main",
+      "probability": 0.99816
+    },
+    {
+      "start": 32.98,
+      "end": 33.34,
+      "word": " focus",
+      "probability": 0.99946
+    },
+    {
+      "start": 33.34,
+      "end": 33.54,
+      "word": " is",
+      "probability": 0.99683
+    },
+    {
+      "start": 33.54,
+      "end": 33.68,
+      "word": " the",
+      "probability": 0.99259
+    },
+    {
+      "start": 33.68,
+      "end": 33.84,
+      "word": " ACE",
+      "probability": 0.84811
+    },
+    {
+      "start": 33.84,
+      "end": 34.14,
+      "word": " gene,",
+      "probability": 0.90462
+    },
+    {
+      "start": 34.52,
+      "end": 34.68,
+      "word": " a",
+      "probability": 0.99133
+    },
+    {
+      "start": 34.68,
+      "end": 34.9,
+      "word": " well",
+      "probability": 0.98215
+    },
+    {
+      "start": 34.9,
+      "end": 35.32,
+      "word": "-studied",
+      "probability": 0.9306
+    },
+    {
+      "start": 35.32,
+      "end": 35.52,
+      "word": " gene",
+      "probability": 0.99934
+    },
+    {
+      "start": 35.52,
+      "end": 35.92,
+      "word": " associated",
+      "probability": 0.99642
+    },
+    {
+      "start": 35.92,
+      "end": 36.44,
+      "word": " with",
+      "probability": 0.99945
+    },
+    {
+      "start": 36.44,
+      "end": 36.68,
+      "word": " physical",
+      "probability": 0.99388
+    },
+    {
+      "start": 36.68,
+      "end": 37.08,
+      "word": " fitness.",
+      "probability": 0.99776
+    },
+    {
+      "start": 37.6,
+      "end": 37.8,
+      "word": " With",
+      "probability": 0.99679
+    },
+    {
+      "start": 37.8,
+      "end": 37.94,
+      "word": " its",
+      "probability": 0.9687
+    },
+    {
+      "start": 37.94,
+      "end": 38.08,
+      "word": " role",
+      "probability": 0.51406
+    },
+    {
+      "start": 38.08,
+      "end": 38.26,
+      "word": " in",
+      "probability": 0.99413
+    },
+    {
+      "start": 38.26,
+      "end": 38.38,
+      "word": " blood",
+      "probability": 0.99759
+    },
+    {
+      "start": 38.38,
+      "end": 38.7,
+      "word": " pressure,",
+      "probability": 0.99582
+    },
+    {
+      "start": 38.92,
+      "end": 39.16,
+      "word": " regulation",
+      "probability": 0.9928
+    },
+    {
+      "start": 39.16,
+      "end": 39.74,
+      "word": " and",
+      "probability": 0.44456
+    },
+    {
+      "start": 39.74,
+      "end": 40.34,
+      "word": " electrolyte",
+      "probability": 0.98465
+    },
+    {
+      "start": 40.34,
+      "end": 40.54,
+      "word": " balance,",
+      "probability": 0.99347
+    },
+    {
+      "start": 41.26,
+      "end": 41.3,
+      "word": " we",
+      "probability": 0.99436
+    },
+    {
+      "start": 41.3,
+      "end": 41.38,
+      "word": " are",
+      "probability": 0.50087
+    },
+    {
+      "start": 41.38,
+      "end": 41.74,
+      "word": " analyzing",
+      "probability": 0.92158
+    },
+    {
+      "start": 41.74,
+      "end": 42.1,
+      "word": " the",
+      "probability": 0.98435
+    },
+    {
+      "start": 42.1,
+      "end": 42.4,
+      "word": " insertion",
+      "probability": 0.98395
+    },
+    {
+      "start": 42.4,
+      "end": 42.74,
+      "word": " deletion",
+      "probability": 0.59233
+    },
+    {
+      "start": 42.74,
+      "end": 43.66,
+      "word": " polymorphism",
+      "probability": 0.99106
+    },
+    {
+      "start": 43.66,
+      "end": 44.04,
+      "word": " to",
+      "probability": 0.99026
+    },
+    {
+      "start": 44.04,
+      "end": 44.32,
+      "word": " explore",
+      "probability": 0.99694
+    },
+    {
+      "start": 44.32,
+      "end": 44.74,
+      "word": " how",
+      "probability": 0.99647
+    },
+    {
+      "start": 44.74,
+      "end": 44.9,
+      "word": " these",
+      "probability": 0.99485
+    },
+    {
+      "start": 44.9,
+      "end": 45.24,
+      "word": " genetic",
+      "probability": 0.99691
+    },
+    {
+      "start": 45.24,
+      "end": 45.68,
+      "word": " variations",
+      "probability": 0.99428
+    },
+    {
+      "start": 45.68,
+      "end": 46.16,
+      "word": " are",
+      "probability": 0.99848
+    },
+    {
+      "start": 46.16,
+      "end": 46.36,
+      "word": " linked",
+      "probability": 0.99778
+    },
+    {
+      "start": 46.36,
+      "end": 46.66,
+      "word": " to",
+      "probability": 0.99753
+    },
+    {
+      "start": 46.66,
+      "end": 46.92,
+      "word": " various",
+      "probability": 0.99868
+    },
+    {
+      "start": 46.92,
+      "end": 47.38,
+      "word": " athletic",
+      "probability": 0.92184
+    },
+    {
+      "start": 47.38,
+      "end": 47.78,
+      "word": " performances.",
+      "probability": 0.99635
+    },
+    {
+      "start": 48.86,
+      "end": 49.2,
+      "word": " We",
+      "probability": 0.99417
+    },
+    {
+      "start": 49.2,
+      "end": 49.3,
+      "word": " are",
+      "probability": 0.87044
+    },
+    {
+      "start": 49.3,
+      "end": 49.58,
+      "word": " analyzing",
+      "probability": 0.99675
+    },
+    {
+      "start": 49.58,
+      "end": 50.08,
+      "word": " samples",
+      "probability": 0.99369
+    },
+    {
+      "start": 50.08,
+      "end": 50.34,
+      "word": " from",
+      "probability": 0.99679
+    },
+    {
+      "start": 50.34,
+      "end": 50.66,
+      "word": " causic",
+      "probability": 0.44933
+    },
+    {
+      "start": 50.66,
+      "end": 50.86,
+      "word": " stunning",
+      "probability": 0.4824
+    },
+    {
+      "start": 50.86,
+      "end": 51.2,
+      "word": " athletes",
+      "probability": 0.99352
+    },
+    {
+      "start": 51.2,
+      "end": 51.64,
+      "word": " across",
+      "probability": 0.99142
+    },
+    {
+      "start": 51.64,
+      "end": 51.98,
+      "word": " boxing,",
+      "probability": 0.97814
+    },
+    {
+      "start": 52.44,
+      "end": 52.64,
+      "word": " wrestling",
+      "probability": 0.99671
+    },
+    {
+      "start": 52.64,
+      "end": 53.3,
+      "word": " and",
+      "probability": 0.6638
+    },
+    {
+      "start": 53.3,
+      "end": 53.46,
+      "word": " martial",
+      "probability": 0.99866
+    },
+    {
+      "start": 54.1,
+      "end": 54.62,
+      "word": " Why",
+      "probability": 0.20205
+    },
+    {
+      "start": 54.62,
+      "end": 54.82,
+      "word": " this",
+      "probability": 0.90944
+    },
+    {
+      "start": 54.82,
+      "end": 55.06,
+      "word": " population?",
+      "probability": 0.99174
+    },
+    {
+      "start": 55.88,
+      "end": 56.18,
+      "word": " Well,",
+      "probability": 0.91497
+    },
+    {
+      "start": 56.66,
+      "end": 56.82,
+      "word": " much",
+      "probability": 0.98077
+    },
+    {
+      "start": 56.82,
+      "end": 56.96,
+      "word": " of",
+      "probability": 0.99021
+    },
+    {
+      "start": 56.96,
+      "end": 57.1,
+      "word": " what",
+      "probability": 0.99616
+    },
+    {
+      "start": 57.1,
+      "end": 57.22,
+      "word": " we",
+      "probability": 0.99457
+    },
+    {
+      "start": 57.22,
+      "end": 57.38,
+      "word": " know",
+      "probability": 0.99379
+    },
+    {
+      "start": 57.38,
+      "end": 57.6,
+      "word": " about",
+      "probability": 0.9925
+    },
+    {
+      "start": 57.6,
+      "end": 57.76,
+      "word": " this",
+      "probability": 0.98771
+    },
+    {
+      "start": 57.76,
+      "end": 58.02,
+      "word": " topic",
+      "probability": 0.9982
+    },
+    {
+      "start": 58.02,
+      "end": 58.22,
+      "word": " is",
+      "probability": 0.99466
+    },
+    {
+      "start": 58.22,
+      "end": 58.38,
+      "word": " based",
+      "probability": 0.99783
+    },
+    {
+      "start": 58.38,
+      "end": 58.62,
+      "word": " on",
+      "probability": 0.99288
+    },
+    {
+      "start": 58.62,
+      "end": 58.88,
+      "word": " the",
+      "probability": 0.95696
+    },
+    {
+      "start": 58.88,
+      "end": 59.26,
+      "word": " studies",
+      "probability": 0.98764
+    },
+    {
+      "start": 59.26,
+      "end": 59.44,
+      "word": " of",
+      "probability": 0.9949
+    },
+    {
+      "start": 59.44,
+      "end": 59.52,
+      "word": " a",
+      "probability": 0.99401
+    },
+    {
+      "start": 59.52,
+      "end": 59.68,
+      "word": " few",
+      "probability": 0.99737
+    },
+    {
+      "start": 59.68,
+      "end": 60.16,
+      "word": " populations.",
+      "probability": 0.98227
+    },
+    {
+      "start": 60.88,
+      "end": 61.02,
+      "word": " By",
+      "probability": 0.9885
+    },
+    {
+      "start": 61.02,
+      "end": 61.28,
+      "word": " including",
+      "probability": 0.99413
+    },
+    {
+      "start": 61.28,
+      "end": 61.66,
+      "word": " athletes",
+      "probability": 0.96167
+    },
+    {
+      "start": 61.66,
+      "end": 61.94,
+      "word": " from",
+      "probability": 0.98054
+    },
+    {
+      "start": 61.94,
+      "end": 62.12,
+      "word": " Kazakhstan,",
+      "probability": 0.933
+    },
+    {
+      "start": 62.96,
+      "end": 63.16,
+      "word": " we",
+      "probability": 0.99201
+    },
+    {
+      "start": 63.16,
+      "end": 63.42,
+      "word": " aim",
+      "probability": 0.99676
+    },
+    {
+      "start": 63.42,
+      "end": 63.62,
+      "word": " to",
+      "probability": 0.99912
+    },
+    {
+      "start": 63.62,
+      "end": 63.92,
+      "word": " expand",
+      "probability": 0.99779
+    },
+    {
+      "start": 63.92,
+      "end": 64.2,
+      "word": " that",
+      "probability": 0.99278
+    },
+    {
+      "start": 64.2,
+      "end": 64.56,
+      "word": " knowledge,",
+      "probability": 0.99814
+    },
+    {
+      "start": 64.82,
+      "end": 64.96,
+      "word": " making",
+      "probability": 0.9877
+    },
+    {
+      "start": 64.96,
+      "end": 65.16,
+      "word": " it",
+      "probability": 0.99854
+    },
+    {
+      "start": 65.16,
+      "end": 65.34,
+      "word": " more",
+      "probability": 0.98712
+    },
+    {
+      "start": 65.34,
+      "end": 65.64,
+      "word": " representative",
+      "probability": 0.98862
+    },
+    {
+      "start": 65.64,
+      "end": 66.16,
+      "word": " of",
+      "probability": 0.99749
+    },
+    {
+      "start": 66.16,
+      "end": 66.26,
+      "word": " the",
+      "probability": 0.98916
+    },
+    {
+      "start": 66.26,
+      "end": 66.44,
+      "word": " human",
+      "probability": 0.98523
+    },
+    {
+      "start": 66.44,
+      "end": 66.82,
+      "word": " population",
+      "probability": 0.99801
+    },
+    {
+      "start": 66.82,
+      "end": 67.28,
+      "word": " as",
+      "probability": 0.99169
+    },
+    {
+      "start": 67.28,
+      "end": 67.38,
+      "word": " a",
+      "probability": 0.99236
+    },
+    {
+      "start": 67.38,
+      "end": 67.58,
+      "word": " whole.",
+      "probability": 0.99824
+    },
+    {
+      "start": 68.06,
+      "end": 68.24,
+      "word": " Plus,",
+      "probability": 0.98537
+    },
+    {
+      "start": 68.52,
+      "end": 68.78,
+      "word": " it's",
+      "probability": 0.94999
+    },
+    {
+      "start": 68.78,
+      "end": 68.84,
+      "word": " an",
+      "probability": 0.9969
+    },
+    {
+      "start": 68.84,
+      "end": 69.26,
+      "word": " incredible",
+      "probability": 0.99448
+    },
+    {
+      "start": 69.26,
+      "end": 70.04,
+      "word": " opportunity",
+      "probability": 0.9985
+    },
+    {
+      "start": 70.04,
+      "end": 70.4,
+      "word": " to",
+      "probability": 0.99758
+    },
+    {
+      "start": 70.4,
+      "end": 70.62,
+      "word": " increase",
+      "probability": 0.99615
+    },
+    {
+      "start": 70.62,
+      "end": 71.06,
+      "word": " research",
+      "probability": 0.99454
+    },
+    {
+      "start": 71.06,
+      "end": 71.32,
+      "word": " on",
+      "probability": 0.99322
+    },
+    {
+      "start": 71.32,
+      "end": 71.42,
+      "word": " an",
+      "probability": 0.98483
+    },
+    {
+      "start": 71.42,
+      "end": 72.04,
+      "word": " underrepresented",
+      "probability": 0.88749
+    },
+    {
+      "start": 72.04,
+      "end": 72.5,
+      "word": " group",
+      "probability": 0.99272
+    },
+    {
+      "start": 72.5,
+      "end": 72.88,
+      "word": " in",
+      "probability": 0.99027
+    },
+    {
+      "start": 72.88,
+      "end": 73.04,
+      "word": " this",
+      "probability": 0.99133
+    },
+    {
+      "start": 73.04,
+      "end": 73.3,
+      "word": " field.",
+      "probability": 0.99858
+    },
+    {
+      "start": 74.04,
+      "end": 74.36,
+      "word": " To",
+      "probability": 0.9564
+    },
+    {
+      "start": 74.36,
+      "end": 74.58,
+      "word": " analyze",
+      "probability": 0.97869
+    },
+    {
+      "start": 74.58,
+      "end": 74.92,
+      "word": " the",
+      "probability": 0.9932
+    },
+    {
+      "start": 74.92,
+      "end": 75.08,
+      "word": " ACE",
+      "probability": 0.51011
+    },
+    {
+      "start": 75.08,
+      "end": 75.4,
+      "word": " genes",
+      "probability": 0.87952
+    },
+    {
+      "start": 75.4,
+      "end": 75.54,
+      "word": " in",
+      "probability": 0.67815
+    },
+    {
+      "start": 75.54,
+      "end": 75.74,
+      "word": " search",
+      "probability": 0.09925
+    },
+    {
+      "start": 75.74,
+      "end": 75.88,
+      "word": " and",
+      "probability": 0.85032
+    },
+    {
+      "start": 75.88,
+      "end": 76.1,
+      "word": " deletion",
+      "probability": 0.98035
+    },
+    {
+      "start": 76.1,
+      "end": 76.98,
+      "word": " polymorphism,",
+      "probability": 0.99067
+    },
+    {
+      "start": 77.3,
+      "end": 77.48,
+      "word": " we",
+      "probability": 0.99527
+    },
+    {
+      "start": 77.48,
+      "end": 77.64,
+      "word": " use",
+      "probability": 0.90355
+    },
+    {
+      "start": 77.64,
+      "end": 78.06,
+      "word": " PCR",
+      "probability": 0.99664
+    },
+    {
+      "start": 78.06,
+      "end": 78.4,
+      "word": " and",
+      "probability": 0.95975
+    },
+    {
+      "start": 78.4,
+      "end": 78.64,
+      "word": " gel",
+      "probability": 0.39155
+    },
+    {
+      "start": 78.64,
+      "end": 79.48,
+      "word": " electrophoresis",
+      "probability": 0.96326
+    },
+    {
+      "start": 79.48,
+      "end": 79.62,
+      "word": " to",
+      "probability": 0.99548
+    },
+    {
+      "start": 79.62,
+      "end": 79.86,
+      "word": " visualize",
+      "probability": 0.95315
+    },
+    {
+      "start": 79.86,
+      "end": 80.28,
+      "word": " these",
+      "probability": 0.96409
+    },
+    {
+      "start": 80.28,
+      "end": 80.54,
+      "word": " genetic",
+      "probability": 0.99918
+    },
+    {
+      "start": 80.54,
+      "end": 80.96,
+      "word": " variations.",
+      "probability": 0.99107
+    },
+    {
+      "start": 80.96,
+      "end": 81.78,
+      "word": " For",
+      "probability": 0.23085
+    },
+    {
+      "start": 81.78,
+      "end": 81.92,
+      "word": " the",
+      "probability": 0.96538
+    },
+    {
+      "start": 81.92,
+      "end": 82.4,
+      "word": " epigenetic",
+      "probability": 0.98402
+    },
+    {
+      "start": 82.4,
+      "end": 82.78,
+      "word": " analysis,",
+      "probability": 0.95176
+    },
+    {
+      "start": 83.3,
+      "end": 83.46,
+      "word": " we'll",
+      "probability": 0.96565
+    },
+    {
+      "start": 83.46,
+      "end": 83.64,
+      "word": " measure",
+      "probability": 0.99787
+    },
+    {
+      "start": 83.64,
+      "end": 83.9,
+      "word": " DNA",
+      "probability": 0.99355
+    },
+    {
+      "start": 83.9,
+      "end": 84.58,
+      "word": " methylation",
+      "probability": 0.98141
+    },
+    {
+      "start": 84.58,
+      "end": 84.92,
+      "word": " levels",
+      "probability": 0.99646
+    },
+    {
+      "start": 84.92,
+      "end": 85.18,
+      "word": " using",
+      "probability": 0.87885
+    },
+    {
+      "start": 85.18,
+      "end": 85.58,
+      "word": " by",
+      "probability": 0.21627
+    },
+    {
+      "start": 85.58,
+      "end": 85.92,
+      "word": " sulfide",
+      "probability": 0.76408
+    },
+    {
+      "start": 85.92,
+      "end": 86.08,
+      "word": " conversion",
+      "probability": 0.99695
+    },
+    {
+      "start": 86.08,
+      "end": 86.56,
+      "word": " and",
+      "probability": 0.99097
+    },
+    {
+      "start": 86.56,
+      "end": 87.3,
+      "word": " pyrosequencing,",
+      "probability": 0.7381
+    },
+    {
+      "start": 87.64,
+      "end": 87.88,
+      "word": " an",
+      "probability": 0.70273
+    },
+    {
+      "start": 87.88,
+      "end": 88.12,
+      "word": " exciting",
+      "probability": 0.99587
+    },
+    {
+      "start": 88.12,
+      "end": 88.64,
+      "word": " step",
+      "probability": 0.99826
+    },
+    {
+      "start": 88.64,
+      "end": 88.84,
+      "word": " we're",
+      "probability": 0.92685
+    },
+    {
+      "start": 88.84,
+      "end": 89.06,
+      "word": " starting",
+      "probability": 0.98989
+    },
+    {
+      "start": 89.06,
+      "end": 89.56,
+      "word": " soon.",
+      "probability": 0.99858
+    },
+    {
+      "start": 90.32,
+      "end": 90.52,
+      "word": " But",
+      "probability": 0.98048
+    },
+    {
+      "start": 90.52,
+      "end": 90.66,
+      "word": " this",
+      "probability": 0.96988
+    },
+    {
+      "start": 90.66,
+      "end": 90.98,
+      "word": " research",
+      "probability": 0.99732
+    },
+    {
+      "start": 90.98,
+      "end": 91.18,
+      "word": " is",
+      "probability": 0.99713
+    },
+    {
+      "start": 91.18,
+      "end": 91.4,
+      "word": " about",
+      "probability": 0.98201
+    },
+    {
+      "start": 91.4,
+      "end": 91.64,
+      "word": " more",
+      "probability": 0.99408
+    },
+    {
+      "start": 91.64,
+      "end": 91.82,
+      "word": " than",
+      "probability": 0.9973
+    },
+    {
+      "start": 91.82,
+      "end": 91.98,
+      "word": " just",
+      "probability": 0.99874
+    },
+    {
+      "start": 91.98,
+      "end": 92.28,
+      "word": " sports.",
+      "probability": 0.98818
+    },
+    {
+      "start": 92.88,
+      "end": 93.06,
+      "word": " It's",
+      "probability": 0.99239
+    },
+    {
+      "start": 93.06,
+      "end": 93.2,
+      "word": " about",
+      "probability": 0.9979
+    },
+    {
+      "start": 93.2,
+      "end": 93.68,
+      "word": " understanding",
+      "probability": 0.99794
+    },
+    {
+      "start": 93.68,
+      "end": 94.06,
+      "word": " how",
+      "probability": 0.98793
+    },
+    {
+      "start": 94.06,
+      "end": 94.18,
+      "word": " our",
+      "probability": 0.83515
+    },
+    {
+      "start": 94.18,
+      "end": 94.44,
+      "word": " genetic",
+      "probability": 0.98742
+    },
+    {
+      "start": 94.44,
+      "end": 94.9,
+      "word": " influence",
+      "probability": 0.91751
+    },
+    {
+      "start": 94.9,
+      "end": 95.52,
+      "word": " not",
+      "probability": 0.96056
+    },
+    {
+      "start": 95.52,
+      "end": 95.94,
+      "word": " only",
+      "probability": 0.99975
+    },
+    {
+      "start": 95.94,
+      "end": 96.22,
+      "word": " are",
+      "probability": 0.70352
+    },
+    {
+      "start": 96.22,
+      "end": 96.62,
+      "word": " inherited",
+      "probability": 0.99489
+    },
+    {
+      "start": 96.62,
+      "end": 96.94,
+      "word": " traits,",
+      "probability": 0.97944
+    },
+    {
+      "start": 97.16,
+      "end": 97.28,
+      "word": " but",
+      "probability": 0.9982
+    },
+    {
+      "start": 97.28,
+      "end": 97.5,
+      "word": " also",
+      "probability": 0.99678
+    },
+    {
+      "start": 97.5,
+      "end": 97.76,
+      "word": " how",
+      "probability": 0.99668
+    },
+    {
+      "start": 97.76,
+      "end": 97.92,
+      "word": " they",
+      "probability": 0.99512
+    },
+    {
+      "start": 97.92,
+      "end": 98.42,
+      "word": " adapt",
+      "probability": 0.71044
+    },
+    {
+      "start": 98.42,
+      "end": 98.78,
+      "word": " and",
+      "probability": 0.99529
+    },
+    {
+      "start": 98.78,
+      "end": 99.16,
+      "word": " change",
+      "probability": 0.99679
+    },
+    {
+      "start": 99.16,
+      "end": 99.56,
+      "word": " throughout",
+      "probability": 0.62575
+    },
+    {
+      "start": 99.56,
+      "end": 99.76,
+      "word": " our",
+      "probability": 0.99554
+    },
+    {
+      "start": 99.76,
+      "end": 100.08,
+      "word": " lives.",
+      "probability": 0.96864
+    },
+    {
+      "start": 100.4,
+      "end": 100.94,
+      "word": " Insights",
+      "probability": 0.9412
+    },
+    {
+      "start": 100.94,
+      "end": 101.2,
+      "word": " like",
+      "probability": 0.99281
+    },
+    {
+      "start": 101.2,
+      "end": 101.44,
+      "word": " these",
+      "probability": 0.99511
+    },
+    {
+      "start": 101.44,
+      "end": 101.88,
+      "word": " could",
+      "probability": 0.9773
+    },
+    {
+      "start": 101.88,
+      "end": 102.36,
+      "word": " transform",
+      "probability": 0.99758
+    },
+    {
+      "start": 102.36,
+      "end": 102.98,
+      "word": " medicine,",
+      "probability": 0.99092
+    },
+    {
+      "start": 103.44,
+      "end": 103.84,
+      "word": " lifestyle",
+      "probability": 0.99658
+    },
+    {
+      "start": 103.84,
+      "end": 104.44,
+      "word": " recommendations,",
+      "probability": 0.99126
+    },
+    {
+      "start": 105.14,
+      "end": 105.28,
+      "word": " and",
+      "probability": 0.99884
+    },
+    {
+      "start": 105.28,
+      "end": 105.68,
+      "word": " even",
+      "probability": 0.99843
+    },
+    {
+      "start": 105.68,
+      "end": 106.06,
+      "word": " athletic",
+      "probability": 0.99671
+    },
+    {
+      "start": 106.06,
+      "end": 106.52,
+      "word": " training.",
+      "probability": 0.99959
+    },
+    {
+      "start": 106.52,
+      "end": 107.64,
+      "word": " By",
+      "probability": 0.64869
+    },
+    {
+      "start": 107.64,
+      "end": 108.0,
+      "word": " bridging",
+      "probability": 0.96708
+    },
+    {
+      "start": 108.0,
+      "end": 108.18,
+      "word": " gaps",
+      "probability": 0.90073
+    },
+    {
+      "start": 108.18,
+      "end": 108.38,
+      "word": " in",
+      "probability": 0.9883
+    },
+    {
+      "start": 108.38,
+      "end": 108.46,
+      "word": " our",
+      "probability": 0.90903
+    },
+    {
+      "start": 108.46,
+      "end": 109.0,
+      "word": " understanding",
+      "probability": 0.99367
+    },
+    {
+      "start": 109.0,
+      "end": 109.3,
+      "word": " of",
+      "probability": 0.99624
+    },
+    {
+      "start": 109.3,
+      "end": 109.68,
+      "word": " genetics,",
+      "probability": 0.979
+    },
+    {
+      "start": 110.1,
+      "end": 110.6,
+      "word": " epigenetics,",
+      "probability": 0.9925
+    },
+    {
+      "start": 111.0,
+      "end": 111.04,
+      "word": " and",
+      "probability": 0.99571
+    },
+    {
+      "start": 111.04,
+      "end": 111.32,
+      "word": " athletic",
+      "probability": 0.99606
+    },
+    {
+      "start": 111.32,
+      "end": 111.7,
+      "word": " performance,",
+      "probability": 0.98758
+    },
+    {
+      "start": 112.16,
+      "end": 112.2,
+      "word": " this",
+      "probability": 0.98593
+    },
+    {
+      "start": 112.2,
+      "end": 112.64,
+      "word": " project",
+      "probability": 0.99581
+    },
+    {
+      "start": 112.64,
+      "end": 113.08,
+      "word": " highlights",
+      "probability": 0.99819
+    },
+    {
+      "start": 113.08,
+      "end": 113.4,
+      "word": " the",
+      "probability": 0.99417
+    },
+    {
+      "start": 113.4,
+      "end": 113.68,
+      "word": " incredible",
+      "probability": 0.99666
+    },
+    {
+      "start": 113.68,
+      "end": 114.44,
+      "word": " interplay",
+      "probability": 0.98919
+    },
+    {
+      "start": 114.44,
+      "end": 114.68,
+      "word": " of",
+      "probability": 0.99677
+    },
+    {
+      "start": 114.68,
+      "end": 115.08,
+      "word": " biology",
+      "probability": 0.98922
+    },
+    {
+      "start": 115.08,
+      "end": 115.62,
+      "word": " and",
+      "probability": 0.97527
+    },
+    {
+      "start": 115.62,
+      "end": 115.92,
+      "word": " human",
+      "probability": 0.9993
+    },
+    {
+      "start": 115.92,
+      "end": 116.26,
+      "word": " potential.",
+      "probability": 0.99863
+    },
+    {
+      "start": 117.1,
+      "end": 117.16,
+      "word": " Thank",
+      "probability": 0.9861
+    },
+    {
+      "start": 117.16,
+      "end": 117.36,
+      "word": " you",
+      "probability": 0.99265
+    },
+    {
+      "start": 117.36,
+      "end": 117.54,
+      "word": " for",
+      "probability": 0.99565
+    },
+    {
+      "start": 117.54,
+      "end": 117.98,
+      "word": " watching.",
+      "probability": 0.99917
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.24,
+      "end": 6.76,
+      "text": " What makes an athlete excel in their sport? Is it training, determination, or something deeper?"
+    },
+    {
+      "start": 7.6,
+      "end": 10.44,
+      "text": " The answer might just lie in the tiny architects of life itself."
+    },
+    {
+      "start": 11.28,
+      "end": 11.66,
+      "text": " Arjanes."
+    },
+    {
+      "start": 12.5,
+      "end": 16.78,
+      "text": " Hi, I'm Cecilia Datson, a biology major at the University of Texas at Austin."
+    },
+    {
+      "start": 17.4,
+      "end": 21.86,
+      "text": " In the genetic anthropology lab, I study how genetics and epigenetics shape athletic performance."
+    },
+    {
+      "start": 22.52,
+      "end": 24.84,
+      "text": " My research focuses on the intriguing question."
+    },
+    {
+      "start": 24.84,
+      "end": 30.72,
+      "text": " Two athletes in different sports show genetic and epigenetic differences linked to their"
+    },
+    {
+      "start": 30.72,
+      "end": 31.82,
+      "text": " type of physical activity."
+    },
+    {
+      "start": 32.64,
+      "end": 37.08,
+      "text": " Our main focus is the ACE gene, a well-studied gene associated with physical fitness."
+    },
+    {
+      "start": 37.6,
+      "end": 41.74,
+      "text": " With its role in blood pressure, regulation and electrolyte balance, we are analyzing"
+    },
+    {
+      "start": 41.74,
+      "end": 46.66,
+      "text": " the insertion deletion polymorphism to explore how these genetic variations are linked to"
+    },
+    {
+      "start": 46.66,
+      "end": 47.78,
+      "text": " various athletic performances."
+    },
+    {
+      "start": 48.86,
+      "end": 53.46,
+      "text": " We are analyzing samples from causic stunning athletes across boxing, wrestling and martial"
+    },
+    {
+      "start": 54.1,
+      "end": 60.16,
+      "text": " Why this population? Well, much of what we know about this topic is based on the studies of a few populations."
+    },
+    {
+      "start": 60.88,
+      "end": 67.58,
+      "text": " By including athletes from Kazakhstan, we aim to expand that knowledge, making it more representative of the human population as a whole."
+    },
+    {
+      "start": 68.06,
+      "end": 73.3,
+      "text": " Plus, it's an incredible opportunity to increase research on an underrepresented group in this field."
+    },
+    {
+      "start": 74.04,
+      "end": 80.96,
+      "text": " To analyze the ACE genes in search and deletion polymorphism, we use PCR and gel electrophoresis to visualize these genetic variations."
+    },
+    {
+      "start": 80.96,
+      "end": 86.08,
+      "text": " For the epigenetic analysis, we'll measure DNA methylation levels using by sulfide conversion"
+    },
+    {
+      "start": 86.08,
+      "end": 89.56,
+      "text": " and pyrosequencing, an exciting step we're starting soon."
+    },
+    {
+      "start": 90.32,
+      "end": 92.28,
+      "text": " But this research is about more than just sports."
+    },
+    {
+      "start": 92.88,
+      "end": 97.28,
+      "text": " It's about understanding how our genetic influence not only are inherited traits, but"
+    },
+    {
+      "start": 97.28,
+      "end": 100.08,
+      "text": " also how they adapt and change throughout our lives."
+    },
+    {
+      "start": 100.4,
+      "end": 106.06,
+      "text": " Insights like these could transform medicine, lifestyle recommendations, and even athletic"
+    },
+    {
+      "start": 106.06,
+      "end": 106.52,
+      "text": " training."
+    },
+    {
+      "start": 106.52,
+      "end": 111.7,
+      "text": " By bridging gaps in our understanding of genetics, epigenetics, and athletic performance,"
+    },
+    {
+      "start": 112.16,
+      "end": 116.26,
+      "text": " this project highlights the incredible interplay of biology and human potential."
+    },
+    {
+      "start": 117.1,
+      "end": 117.98,
+      "text": " Thank you for watching."
+    }
+  ],
+  "created_at": "2026-12-07T13:24:00.894971+08:00"
+}

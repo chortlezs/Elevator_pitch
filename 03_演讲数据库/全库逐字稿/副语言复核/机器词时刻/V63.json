@@ -1,0 +1,1103 @@
+{
+  "video_id": "V63",
+  "audio_sha256": "3f7824483027737d1a9992872352b8195a04dbd448fc85832ffa20ae53bad392",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 3.98,
+      "end": 4.56,
+      "word": " Let's",
+      "probability": 0.80087
+    },
+    {
+      "start": 4.56,
+      "end": 4.68,
+      "word": " face",
+      "probability": 0.99516
+    },
+    {
+      "start": 4.68,
+      "end": 4.88,
+      "word": " it,",
+      "probability": 0.98618
+    },
+    {
+      "start": 5.06,
+      "end": 5.42,
+      "word": " sometimes",
+      "probability": 0.98365
+    },
+    {
+      "start": 5.42,
+      "end": 5.78,
+      "word": " men",
+      "probability": 0.96379
+    },
+    {
+      "start": 5.78,
+      "end": 6.14,
+      "word": " just",
+      "probability": 0.96706
+    },
+    {
+      "start": 6.14,
+      "end": 6.5,
+      "word": " don't",
+      "probability": 0.99759
+    },
+    {
+      "start": 6.5,
+      "end": 6.84,
+      "word": " understand",
+      "probability": 0.99778
+    },
+    {
+      "start": 6.84,
+      "end": 7.14,
+      "word": " women,",
+      "probability": 0.99653
+    },
+    {
+      "start": 7.4,
+      "end": 7.5,
+      "word": " and",
+      "probability": 0.99162
+    },
+    {
+      "start": 7.5,
+      "end": 7.78,
+      "word": " that's",
+      "probability": 0.99635
+    },
+    {
+      "start": 7.78,
+      "end": 7.98,
+      "word": " okay",
+      "probability": 0.84547
+    },
+    {
+      "start": 7.98,
+      "end": 8.34,
+      "word": " We",
+      "probability": 0.4395
+    },
+    {
+      "start": 8.34,
+      "end": 8.62,
+      "word": " don't",
+      "probability": 0.99684
+    },
+    {
+      "start": 8.62,
+      "end": 8.88,
+      "word": " expect",
+      "probability": 0.99885
+    },
+    {
+      "start": 8.88,
+      "end": 9.06,
+      "word": " you",
+      "probability": 0.98801
+    },
+    {
+      "start": 9.06,
+      "end": 9.18,
+      "word": " to",
+      "probability": 0.97514
+    },
+    {
+      "start": 9.18,
+      "end": 9.4,
+      "word": " all",
+      "probability": 0.94923
+    },
+    {
+      "start": 9.4,
+      "end": 9.54,
+      "word": " the",
+      "probability": 0.99689
+    },
+    {
+      "start": 9.54,
+      "end": 9.76,
+      "word": " time,",
+      "probability": 0.99882
+    },
+    {
+      "start": 10.06,
+      "end": 10.28,
+      "word": " but",
+      "probability": 0.99583
+    },
+    {
+      "start": 10.28,
+      "end": 10.38,
+      "word": " it",
+      "probability": 0.9993
+    },
+    {
+      "start": 10.38,
+      "end": 10.5,
+      "word": " would",
+      "probability": 0.99907
+    },
+    {
+      "start": 10.5,
+      "end": 10.68,
+      "word": " be",
+      "probability": 0.99876
+    },
+    {
+      "start": 10.68,
+      "end": 10.88,
+      "word": " nice",
+      "probability": 0.99871
+    },
+    {
+      "start": 10.88,
+      "end": 11.12,
+      "word": " if",
+      "probability": 0.82896
+    },
+    {
+      "start": 11.12,
+      "end": 11.18,
+      "word": " a",
+      "probability": 0.9925
+    },
+    {
+      "start": 11.18,
+      "end": 11.44,
+      "word": " male",
+      "probability": 0.99379
+    },
+    {
+      "start": 11.44,
+      "end": 11.72,
+      "word": " who",
+      "probability": 0.95941
+    },
+    {
+      "start": 11.72,
+      "end": 11.9,
+      "word": " is",
+      "probability": 0.97808
+    },
+    {
+      "start": 11.9,
+      "end": 12.52,
+      "word": " developing",
+      "probability": 0.99375
+    },
+    {
+      "start": 12.52,
+      "end": 12.7,
+      "word": " an",
+      "probability": 0.98592
+    },
+    {
+      "start": 12.7,
+      "end": 12.94,
+      "word": " iPhone",
+      "probability": 0.8461
+    },
+    {
+      "start": 12.94,
+      "end": 13.48,
+      "word": " for",
+      "probability": 0.97943
+    },
+    {
+      "start": 13.48,
+      "end": 13.68,
+      "word": " us",
+      "probability": 0.99742
+    },
+    {
+      "start": 13.68,
+      "end": 14.16,
+      "word": " understood",
+      "probability": 0.65656
+    },
+    {
+      "start": 14.16,
+      "end": 14.74,
+      "word": " us",
+      "probability": 0.93849
+    },
+    {
+      "start": 14.74,
+      "end": 15.08,
+      "word": " better.",
+      "probability": 0.99811
+    },
+    {
+      "start": 15.52,
+      "end": 15.92,
+      "word": " 10",
+      "probability": 0.519
+    },
+    {
+      "start": 15.92,
+      "end": 16.18,
+      "word": " million",
+      "probability": 0.94743
+    },
+    {
+      "start": 16.18,
+      "end": 16.54,
+      "word": " female",
+      "probability": 0.97876
+    },
+    {
+      "start": 16.54,
+      "end": 17.2,
+      "word": " iPhone",
+      "probability": 0.9463
+    },
+    {
+      "start": 17.2,
+      "end": 17.98,
+      "word": " users",
+      "probability": 0.97047
+    },
+    {
+      "start": 17.98,
+      "end": 18.34,
+      "word": " have",
+      "probability": 0.98408
+    },
+    {
+      "start": 18.34,
+      "end": 18.68,
+      "word": " repeatedly",
+      "probability": 0.97776
+    },
+    {
+      "start": 18.68,
+      "end": 19.18,
+      "word": " shown",
+      "probability": 0.99097
+    },
+    {
+      "start": 19.18,
+      "end": 19.5,
+      "word": " interest",
+      "probability": 0.916
+    },
+    {
+      "start": 19.5,
+      "end": 19.76,
+      "word": " in",
+      "probability": 0.99727
+    },
+    {
+      "start": 19.76,
+      "end": 19.88,
+      "word": " the",
+      "probability": 0.99781
+    },
+    {
+      "start": 19.88,
+      "end": 20.08,
+      "word": " app",
+      "probability": 0.9356
+    },
+    {
+      "start": 20.08,
+      "end": 20.46,
+      "word": " market,",
+      "probability": 0.99127
+    },
+    {
+      "start": 20.46,
+      "end": 20.96,
+      "word": " but",
+      "probability": 0.97198
+    },
+    {
+      "start": 20.96,
+      "end": 21.08,
+      "word": " there",
+      "probability": 0.98041
+    },
+    {
+      "start": 21.08,
+      "end": 21.14,
+      "word": " are",
+      "probability": 0.98023
+    },
+    {
+      "start": 21.14,
+      "end": 21.28,
+      "word": " two",
+      "probability": 0.96768
+    },
+    {
+      "start": 21.28,
+      "end": 21.62,
+      "word": " problems",
+      "probability": 0.99296
+    },
+    {
+      "start": 21.62,
+      "end": 21.9,
+      "word": " here.",
+      "probability": 0.97668
+    },
+    {
+      "start": 22.5,
+      "end": 22.56,
+      "word": " One,",
+      "probability": 0.75507
+    },
+    {
+      "start": 22.84,
+      "end": 23.28,
+      "word": " not",
+      "probability": 0.97516
+    },
+    {
+      "start": 23.28,
+      "end": 23.42,
+      "word": " a",
+      "probability": 0.99696
+    },
+    {
+      "start": 23.42,
+      "end": 23.58,
+      "word": " lot",
+      "probability": 0.99963
+    },
+    {
+      "start": 23.58,
+      "end": 23.7,
+      "word": " of",
+      "probability": 0.99913
+    },
+    {
+      "start": 23.7,
+      "end": 23.9,
+      "word": " apps",
+      "probability": 0.99808
+    },
+    {
+      "start": 23.9,
+      "end": 24.18,
+      "word": " exist",
+      "probability": 0.92313
+    },
+    {
+      "start": 24.18,
+      "end": 24.54,
+      "word": " for",
+      "probability": 0.99693
+    },
+    {
+      "start": 24.54,
+      "end": 24.78,
+      "word": " women,",
+      "probability": 0.99302
+    },
+    {
+      "start": 25.08,
+      "end": 25.34,
+      "word": " and",
+      "probability": 0.98096
+    },
+    {
+      "start": 25.34,
+      "end": 25.54,
+      "word": " two,",
+      "probability": 0.90268
+    },
+    {
+      "start": 25.72,
+      "end": 25.8,
+      "word": " the",
+      "probability": 0.99308
+    },
+    {
+      "start": 25.8,
+      "end": 25.98,
+      "word": " apps",
+      "probability": 0.99673
+    },
+    {
+      "start": 25.98,
+      "end": 26.16,
+      "word": " that",
+      "probability": 0.99745
+    },
+    {
+      "start": 26.16,
+      "end": 26.32,
+      "word": " do",
+      "probability": 0.98847
+    },
+    {
+      "start": 26.32,
+      "end": 26.62,
+      "word": " exist",
+      "probability": 0.99395
+    },
+    {
+      "start": 26.62,
+      "end": 27.12,
+      "word": " kind",
+      "probability": 0.81011
+    },
+    {
+      "start": 27.12,
+      "end": 27.32,
+      "word": " of",
+      "probability": 0.99762
+    },
+    {
+      "start": 27.32,
+      "end": 27.5,
+      "word": " fall",
+      "probability": 0.96333
+    },
+    {
+      "start": 27.5,
+      "end": 27.76,
+      "word": " short",
+      "probability": 0.99896
+    },
+    {
+      "start": 27.76,
+      "end": 27.92,
+      "word": " of",
+      "probability": 0.99729
+    },
+    {
+      "start": 27.92,
+      "end": 28.0,
+      "word": " the",
+      "probability": 0.99571
+    },
+    {
+      "start": 28.0,
+      "end": 28.14,
+      "word": " mark,",
+      "probability": 0.9723
+    },
+    {
+      "start": 28.14,
+      "end": 28.52,
+      "word": " and",
+      "probability": 0.98375
+    },
+    {
+      "start": 28.52,
+      "end": 29.04,
+      "word": " that's",
+      "probability": 0.98945
+    },
+    {
+      "start": 29.04,
+      "end": 29.18,
+      "word": " mainly",
+      "probability": 0.99415
+    },
+    {
+      "start": 29.18,
+      "end": 29.52,
+      "word": " because",
+      "probability": 0.99455
+    },
+    {
+      "start": 29.52,
+      "end": 29.74,
+      "word": " men",
+      "probability": 0.99412
+    },
+    {
+      "start": 29.74,
+      "end": 29.98,
+      "word": " aren't",
+      "probability": 0.78634
+    },
+    {
+      "start": 29.98,
+      "end": 30.22,
+      "word": " developing",
+      "probability": 0.99857
+    },
+    {
+      "start": 30.22,
+      "end": 30.6,
+      "word": " them.",
+      "probability": 0.99367
+    },
+    {
+      "start": 30.6,
+      "end": 31.72,
+      "word": " So",
+      "probability": 0.18845
+    },
+    {
+      "start": 31.72,
+      "end": 31.96,
+      "word": " our",
+      "probability": 0.84634
+    },
+    {
+      "start": 31.96,
+      "end": 32.24,
+      "word": " team,",
+      "probability": 0.99722
+    },
+    {
+      "start": 32.24,
+      "end": 32.6,
+      "word": " we",
+      "probability": 0.9969
+    },
+    {
+      "start": 32.6,
+      "end": 33.0,
+      "word": " believe",
+      "probability": 0.98724
+    },
+    {
+      "start": 33.0,
+      "end": 33.3,
+      "word": " that",
+      "probability": 0.89683
+    },
+    {
+      "start": 33.3,
+      "end": 33.46,
+      "word": " we",
+      "probability": 0.99592
+    },
+    {
+      "start": 33.46,
+      "end": 33.62,
+      "word": " can",
+      "probability": 0.99385
+    },
+    {
+      "start": 33.62,
+      "end": 34.0,
+      "word": " connect",
+      "probability": 0.99821
+    },
+    {
+      "start": 34.0,
+      "end": 34.2,
+      "word": " with",
+      "probability": 0.97416
+    },
+    {
+      "start": 34.2,
+      "end": 34.44,
+      "word": " this",
+      "probability": 0.98356
+    },
+    {
+      "start": 34.44,
+      "end": 36.46,
+      "word": " dissatisfied",
+      "probability": 0.94256
+    },
+    {
+      "start": 36.46,
+      "end": 37.06,
+      "word": " and",
+      "probability": 0.96464
+    },
+    {
+      "start": 37.06,
+      "end": 37.26,
+      "word": " under",
+      "probability": 0.90603
+    },
+    {
+      "start": 37.26,
+      "end": 37.82,
+      "word": "-targeted",
+      "probability": 0.8514
+    },
+    {
+      "start": 37.82,
+      "end": 38.2,
+      "word": " market",
+      "probability": 0.98121
+    },
+    {
+      "start": 38.58,
+      "end": 38.88,
+      "word": " to",
+      "probability": 0.93976
+    },
+    {
+      "start": 38.88,
+      "end": 39.22,
+      "word": " bring",
+      "probability": 0.99604
+    },
+    {
+      "start": 39.22,
+      "end": 39.92,
+      "word": " very",
+      "probability": 0.94431
+    },
+    {
+      "start": 39.92,
+      "end": 40.44,
+      "word": " tailored",
+      "probability": 0.99611
+    },
+    {
+      "start": 40.44,
+      "end": 40.76,
+      "word": " apps",
+      "probability": 0.98919
+    },
+    {
+      "start": 40.76,
+      "end": 41.46,
+      "word": " specifically",
+      "probability": 0.71273
+    },
+    {
+      "start": 41.46,
+      "end": 42.08,
+      "word": " for",
+      "probability": 0.99144
+    },
+    {
+      "start": 42.08,
+      "end": 42.8,
+      "word": " women.",
+      "probability": 0.9972
+    },
+    {
+      "start": 43.26,
+      "end": 43.48,
+      "word": " We're",
+      "probability": 0.95917
+    },
+    {
+      "start": 43.48,
+      "end": 43.72,
+      "word": " seeking",
+      "probability": 0.99523
+    },
+    {
+      "start": 43.72,
+      "end": 43.94,
+      "word": " a",
+      "probability": 0.97103
+    },
+    {
+      "start": 43.94,
+      "end": 44.22,
+      "word": " $100",
+      "probability": 0.95621
+    },
+    {
+      "start": 44.22,
+      "end": 44.76,
+      "word": ",000",
+      "probability": 0.99158
+    },
+    {
+      "start": 44.76,
+      "end": 45.66,
+      "word": " investment",
+      "probability": 0.98918
+    },
+    {
+      "start": 45.66,
+      "end": 45.9,
+      "word": " in",
+      "probability": 0.9803
+    },
+    {
+      "start": 45.9,
+      "end": 46.12,
+      "word": " exchange",
+      "probability": 0.99754
+    },
+    {
+      "start": 46.12,
+      "end": 46.52,
+      "word": " for",
+      "probability": 0.9943
+    },
+    {
+      "start": 46.52,
+      "end": 46.6,
+      "word": " a",
+      "probability": 0.62367
+    },
+    {
+      "start": 46.6,
+      "end": 46.88,
+      "word": " 25",
+      "probability": 0.99165
+    },
+    {
+      "start": 46.88,
+      "end": 47.44,
+      "word": "%",
+      "probability": 0.825
+    },
+    {
+      "start": 47.44,
+      "end": 47.78,
+      "word": " stake",
+      "probability": 0.96472
+    },
+    {
+      "start": 47.78,
+      "end": 47.92,
+      "word": " in",
+      "probability": 0.91033
+    },
+    {
+      "start": 47.92,
+      "end": 48.16,
+      "word": " equity",
+      "probability": 0.99665
+    },
+    {
+      "start": 48.16,
+      "end": 48.74,
+      "word": " and",
+      "probability": 0.7967
+    },
+    {
+      "start": 48.74,
+      "end": 48.82,
+      "word": " a",
+      "probability": 0.89972
+    },
+    {
+      "start": 48.82,
+      "end": 49.16,
+      "word": " 10x",
+      "probability": 0.79977
+    },
+    {
+      "start": 49.16,
+      "end": 49.54,
+      "word": " return.",
+      "probability": 0.99708
+    },
+    {
+      "start": 50.18,
+      "end": 50.3,
+      "word": " We'll",
+      "probability": 0.9778
+    },
+    {
+      "start": 50.3,
+      "end": 50.44,
+      "word": " roll",
+      "probability": 0.99054
+    },
+    {
+      "start": 50.44,
+      "end": 50.66,
+      "word": " out",
+      "probability": 0.99681
+    },
+    {
+      "start": 50.66,
+      "end": 50.86,
+      "word": " one",
+      "probability": 0.97172
+    },
+    {
+      "start": 50.86,
+      "end": 51.14,
+      "word": " app",
+      "probability": 0.99285
+    },
+    {
+      "start": 51.14,
+      "end": 51.52,
+      "word": " quarterly",
+      "probability": 0.97018
+    },
+    {
+      "start": 51.52,
+      "end": 52.1,
+      "word": " starting",
+      "probability": 0.6521
+    },
+    {
+      "start": 52.1,
+      "end": 52.4,
+      "word": " from",
+      "probability": 0.99637
+    },
+    {
+      "start": 52.4,
+      "end": 52.64,
+      "word": " six",
+      "probability": 0.93165
+    },
+    {
+      "start": 52.64,
+      "end": 52.9,
+      "word": " months",
+      "probability": 0.99863
+    },
+    {
+      "start": 52.9,
+      "end": 53.16,
+      "word": " from",
+      "probability": 0.9932
+    },
+    {
+      "start": 53.16,
+      "end": 53.32,
+      "word": " the",
+      "probability": 0.98506
+    },
+    {
+      "start": 53.32,
+      "end": 53.7,
+      "word": " initial",
+      "probability": 0.9984
+    },
+    {
+      "start": 53.7,
+      "end": 54.1,
+      "word": " investment.",
+      "probability": 0.99877
+    },
+    {
+      "start": 55.1,
+      "end": 55.16,
+      "word": " We",
+      "probability": 0.99598
+    },
+    {
+      "start": 55.16,
+      "end": 55.4,
+      "word": " expect",
+      "probability": 0.99935
+    },
+    {
+      "start": 55.4,
+      "end": 55.68,
+      "word": " break",
+      "probability": 0.63061
+    },
+    {
+      "start": 55.68,
+      "end": 56.0,
+      "word": " even",
+      "probability": 0.79744
+    },
+    {
+      "start": 56.0,
+      "end": 56.2,
+      "word": " to",
+      "probability": 0.99622
+    },
+    {
+      "start": 56.2,
+      "end": 56.44,
+      "word": " occur",
+      "probability": 0.99891
+    },
+    {
+      "start": 56.44,
+      "end": 57.08,
+      "word": " by",
+      "probability": 0.99242
+    },
+    {
+      "start": 57.08,
+      "end": 57.22,
+      "word": " the",
+      "probability": 0.99802
+    },
+    {
+      "start": 57.22,
+      "end": 57.44,
+      "word": " end",
+      "probability": 0.9992
+    },
+    {
+      "start": 57.44,
+      "end": 57.66,
+      "word": " of",
+      "probability": 0.99671
+    },
+    {
+      "start": 57.66,
+      "end": 57.82,
+      "word": " year",
+      "probability": 0.85316
+    },
+    {
+      "start": 57.82,
+      "end": 58.22,
+      "word": " one.",
+      "probability": 0.96545
+    },
+    {
+      "start": 58.22,
+      "end": 58.98,
+      "word": " We're",
+      "probability": 0.89398
+    },
+    {
+      "start": 58.98,
+      "end": 59.44,
+      "word": " mishap,",
+      "probability": 0.65138
+    },
+    {
+      "start": 59.72,
+      "end": 60.04,
+      "word": " we're",
+      "probability": 0.98501
+    },
+    {
+      "start": 60.04,
+      "end": 60.26,
+      "word": " designing",
+      "probability": 0.81586
+    },
+    {
+      "start": 60.26,
+      "end": 60.58,
+      "word": " for",
+      "probability": 0.97544
+    },
+    {
+      "start": 60.58,
+      "end": 60.86,
+      "word": " women,",
+      "probability": 0.99663
+    },
+    {
+      "start": 61.4,
+      "end": 61.82,
+      "word": " and",
+      "probability": 0.99077
+    },
+    {
+      "start": 61.82,
+      "end": 62.32,
+      "word": " it's",
+      "probability": 0.98945
+    },
+    {
+      "start": 62.32,
+      "end": 62.58,
+      "word": " because,",
+      "probability": 0.99605
+    },
+    {
+      "start": 62.8,
+      "end": 62.96,
+      "word": " well,",
+      "probability": 0.98087
+    },
+    {
+      "start": 63.2,
+      "end": 63.48,
+      "word": " women",
+      "probability": 0.99149
+    },
+    {
+      "start": 63.48,
+      "end": 63.68,
+      "word": " like",
+      "probability": 0.98742
+    },
+    {
+      "start": 63.68,
+      "end": 64.04,
+      "word": " technology",
+      "probability": 0.99571
+    },
+    {
+      "start": 64.04,
+      "end": 64.54,
+      "word": " too.",
+      "probability": 0.53698
+    }
+  ],
+  "segments": [
+    {
+      "start": 3.98,
+      "end": 7.98,
+      "text": " Let's face it, sometimes men just don't understand women, and that's okay"
+    },
+    {
+      "start": 7.98,
+      "end": 13.68,
+      "text": " We don't expect you to all the time, but it would be nice if a male who is developing an iPhone app for us"
+    },
+    {
+      "start": 13.68,
+      "end": 15.08,
+      "text": " understood us better."
+    },
+    {
+      "start": 15.52,
+      "end": 21.9,
+      "text": " 10 million female iPhone users have repeatedly shown interest in the app market, but there are two problems here."
+    },
+    {
+      "start": 22.5,
+      "end": 28.14,
+      "text": " One, not a lot of apps exist for women, and two, the apps that do exist kind of fall short of the mark,"
+    },
+    {
+      "start": 28.14,
+      "end": 30.6,
+      "text": " and that's mainly because men aren't developing them."
+    },
+    {
+      "start": 30.6,
+      "end": 38.2,
+      "text": " So our team, we believe that we can connect with this dissatisfied and under-targeted market"
+    },
+    {
+      "start": 38.58,
+      "end": 42.8,
+      "text": " to bring very tailored apps specifically for women."
+    },
+    {
+      "start": 43.26,
+      "end": 49.54,
+      "text": " We're seeking a $100,000 investment in exchange for a 25% stake in equity and a 10x return."
+    },
+    {
+      "start": 50.18,
+      "end": 54.1,
+      "text": " We'll roll out one app quarterly starting from six months from the initial investment."
+    },
+    {
+      "start": 55.1,
+      "end": 58.22,
+      "text": " We expect break even to occur by the end of year one."
+    },
+    {
+      "start": 58.22,
+      "end": 64.04,
+      "text": " We're a mishap, we're designing for women, and it's because, well, women like technology"
+    },
+    {
+      "start": 64.04,
+      "end": 64.54,
+      "text": " too."
+    }
+  ],
+  "created_at": "2026-12-07T13:30:29.379585+08:00"
+}

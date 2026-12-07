@@ -1,0 +1,2707 @@
+{
+  "video_id": "V11",
+  "audio_sha256": "76d88ef806caf3cf1be1730c027952b0e0cdc3e6f21c2e951648b0c8f3112798",
+  "model": "base.en",
+  "language": "en",
+  "status": "机器估计词时刻，未经人工听辨或强制对齐，仅供候选定位",
+  "words": [
+    {
+      "start": 2.35,
+      "end": 2.81,
+      "word": " My",
+      "probability": 0.70963
+    },
+    {
+      "start": 2.81,
+      "end": 2.95,
+      "word": " name",
+      "probability": 0.98261
+    },
+    {
+      "start": 2.95,
+      "end": 3.09,
+      "word": " is",
+      "probability": 0.97528
+    },
+    {
+      "start": 3.09,
+      "end": 3.25,
+      "word": " Josh",
+      "probability": 0.99059
+    },
+    {
+      "start": 3.25,
+      "end": 3.51,
+      "word": " Light",
+      "probability": 0.58588
+    },
+    {
+      "start": 3.51,
+      "end": 3.73,
+      "word": " and",
+      "probability": 0.71523
+    },
+    {
+      "start": 3.73,
+      "end": 3.83,
+      "word": " I'm",
+      "probability": 0.92117
+    },
+    {
+      "start": 3.83,
+      "end": 3.89,
+      "word": " the",
+      "probability": 0.98026
+    },
+    {
+      "start": 3.89,
+      "end": 4.19,
+      "word": " CEO",
+      "probability": 0.98323
+    },
+    {
+      "start": 4.19,
+      "end": 4.33,
+      "word": " of",
+      "probability": 0.99153
+    },
+    {
+      "start": 4.33,
+      "end": 4.69,
+      "word": " Cupad",
+      "probability": 0.49596
+    },
+    {
+      "start": 4.69,
+      "end": 5.01,
+      "word": " and",
+      "probability": 0.49645
+    },
+    {
+      "start": 5.01,
+      "end": 5.15,
+      "word": " we",
+      "probability": 0.99248
+    },
+    {
+      "start": 5.15,
+      "end": 5.41,
+      "word": " believe",
+      "probability": 0.99618
+    },
+    {
+      "start": 5.41,
+      "end": 5.61,
+      "word": " that",
+      "probability": 0.96612
+    },
+    {
+      "start": 5.61,
+      "end": 5.69,
+      "word": " we",
+      "probability": 0.99442
+    },
+    {
+      "start": 5.69,
+      "end": 5.87,
+      "word": " have",
+      "probability": 0.99736
+    },
+    {
+      "start": 5.87,
+      "end": 5.97,
+      "word": " the",
+      "probability": 0.99707
+    },
+    {
+      "start": 5.97,
+      "end": 6.13,
+      "word": " most",
+      "probability": 0.99482
+    },
+    {
+      "start": 6.13,
+      "end": 6.67,
+      "word": " effective",
+      "probability": 0.99229
+    },
+    {
+      "start": 6.67,
+      "end": 7.25,
+      "word": " form",
+      "probability": 0.96561
+    },
+    {
+      "start": 7.25,
+      "end": 7.59,
+      "word": " of",
+      "probability": 0.99364
+    },
+    {
+      "start": 7.59,
+      "end": 8.03,
+      "word": " advertising",
+      "probability": 0.98023
+    },
+    {
+      "start": 8.03,
+      "end": 8.53,
+      "word": " available",
+      "probability": 0.9461
+    },
+    {
+      "start": 8.53,
+      "end": 8.93,
+      "word": " in",
+      "probability": 0.83793
+    },
+    {
+      "start": 8.93,
+      "end": 8.99,
+      "word": " the",
+      "probability": 0.99642
+    },
+    {
+      "start": 8.99,
+      "end": 9.23,
+      "word": " market",
+      "probability": 0.99616
+    },
+    {
+      "start": 9.23,
+      "end": 9.49,
+      "word": " today.",
+      "probability": 0.98361
+    },
+    {
+      "start": 10.01,
+      "end": 10.11,
+      "word": " Our",
+      "probability": 0.98981
+    },
+    {
+      "start": 10.11,
+      "end": 10.55,
+      "word": " advertisements",
+      "probability": 0.98318
+    },
+    {
+      "start": 10.55,
+      "end": 10.83,
+      "word": " are",
+      "probability": 0.99663
+    },
+    {
+      "start": 10.83,
+      "end": 11.05,
+      "word": " exposed",
+      "probability": 0.98842
+    },
+    {
+      "start": 11.05,
+      "end": 11.25,
+      "word": " to",
+      "probability": 0.99745
+    },
+    {
+      "start": 11.25,
+      "end": 11.47,
+      "word": " customers",
+      "probability": 0.99182
+    },
+    {
+      "start": 11.47,
+      "end": 11.79,
+      "word": " for",
+      "probability": 0.99518
+    },
+    {
+      "start": 11.79,
+      "end": 12.01,
+      "word": " 2",
+      "probability": 0.69866
+    },
+    {
+      "start": 12.01,
+      "end": 13.09,
+      "word": ",220",
+      "probability": 0.93202
+    },
+    {
+      "start": 13.09,
+      "end": 13.99,
+      "word": " seconds",
+      "probability": 0.54518
+    },
+    {
+      "start": 13.99,
+      "end": 14.17,
+      "word": " on",
+      "probability": 0.96837
+    },
+    {
+      "start": 14.17,
+      "end": 14.41,
+      "word": " average.",
+      "probability": 0.99909
+    },
+    {
+      "start": 14.91,
+      "end": 15.01,
+      "word": " Now",
+      "probability": 0.75138
+    },
+    {
+      "start": 15.01,
+      "end": 15.13,
+      "word": " what",
+      "probability": 0.67591
+    },
+    {
+      "start": 15.13,
+      "end": 15.27,
+      "word": " kind",
+      "probability": 0.97073
+    },
+    {
+      "start": 15.27,
+      "end": 15.39,
+      "word": " of",
+      "probability": 0.9921
+    },
+    {
+      "start": 15.39,
+      "end": 15.75,
+      "word": " advertising",
+      "probability": 0.99731
+    },
+    {
+      "start": 15.75,
+      "end": 15.93,
+      "word": " has",
+      "probability": 0.97029
+    },
+    {
+      "start": 15.93,
+      "end": 16.07,
+      "word": " that",
+      "probability": 0.93452
+    },
+    {
+      "start": 16.07,
+      "end": 16.19,
+      "word": " kind",
+      "probability": 0.98493
+    },
+    {
+      "start": 16.19,
+      "end": 16.33,
+      "word": " of",
+      "probability": 0.99929
+    },
+    {
+      "start": 16.33,
+      "end": 16.55,
+      "word": " exposure",
+      "probability": 0.99776
+    },
+    {
+      "start": 16.55,
+      "end": 16.87,
+      "word": " time?",
+      "probability": 0.98785
+    },
+    {
+      "start": 17.27,
+      "end": 17.47,
+      "word": " Ladies",
+      "probability": 0.98685
+    },
+    {
+      "start": 17.47,
+      "end": 17.63,
+      "word": " and",
+      "probability": 0.99486
+    },
+    {
+      "start": 17.63,
+      "end": 17.85,
+      "word": " gentlemen,",
+      "probability": 0.90982
+    },
+    {
+      "start": 18.27,
+      "end": 18.29,
+      "word": " we",
+      "probability": 0.99178
+    },
+    {
+      "start": 18.29,
+      "end": 18.43,
+      "word": " advertise",
+      "probability": 0.96125
+    },
+    {
+      "start": 18.43,
+      "end": 18.81,
+      "word": " on",
+      "probability": 0.99518
+    },
+    {
+      "start": 18.81,
+      "end": 19.01,
+      "word": " coffee",
+      "probability": 0.73427
+    },
+    {
+      "start": 19.01,
+      "end": 19.31,
+      "word": " cups.",
+      "probability": 0.97595
+    },
+    {
+      "start": 19.71,
+      "end": 19.95,
+      "word": " That's",
+      "probability": 0.98828
+    },
+    {
+      "start": 19.95,
+      "end": 20.07,
+      "word": " right,",
+      "probability": 0.99829
+    },
+    {
+      "start": 20.35,
+      "end": 20.45,
+      "word": " we",
+      "probability": 0.98353
+    },
+    {
+      "start": 20.45,
+      "end": 20.61,
+      "word": " put",
+      "probability": 0.99613
+    },
+    {
+      "start": 20.61,
+      "end": 20.77,
+      "word": " your",
+      "probability": 0.99377
+    },
+    {
+      "start": 20.77,
+      "end": 21.07,
+      "word": " brand",
+      "probability": 0.9964
+    },
+    {
+      "start": 21.07,
+      "end": 21.55,
+      "word": " in",
+      "probability": 0.96318
+    },
+    {
+      "start": 21.55,
+      "end": 21.77,
+      "word": " their",
+      "probability": 0.98348
+    },
+    {
+      "start": 21.77,
+      "end": 22.13,
+      "word": " hand.",
+      "probability": 0.99564
+    },
+    {
+      "start": 22.65,
+      "end": 22.89,
+      "word": " So",
+      "probability": 0.93925
+    },
+    {
+      "start": 22.89,
+      "end": 23.03,
+      "word": " how",
+      "probability": 0.95333
+    },
+    {
+      "start": 23.03,
+      "end": 23.15,
+      "word": " does",
+      "probability": 0.99146
+    },
+    {
+      "start": 23.15,
+      "end": 23.29,
+      "word": " coffee",
+      "probability": 0.89314
+    },
+    {
+      "start": 23.29,
+      "end": 23.53,
+      "word": " cup",
+      "probability": 0.97697
+    },
+    {
+      "start": 23.53,
+      "end": 23.99,
+      "word": " advertising",
+      "probability": 0.99542
+    },
+    {
+      "start": 23.99,
+      "end": 24.27,
+      "word": " work?",
+      "probability": 0.99835
+    },
+    {
+      "start": 24.89,
+      "end": 24.97,
+      "word": " Well,",
+      "probability": 0.95763
+    },
+    {
+      "start": 25.07,
+      "end": 25.15,
+      "word": " we",
+      "probability": 0.97704
+    },
+    {
+      "start": 25.15,
+      "end": 25.27,
+      "word": " got",
+      "probability": 0.81806
+    },
+    {
+      "start": 25.27,
+      "end": 25.39,
+      "word": " an",
+      "probability": 0.99747
+    },
+    {
+      "start": 25.39,
+      "end": 25.99,
+      "word": " advertiser.",
+      "probability": 0.98082
+    },
+    {
+      "start": 26.27,
+      "end": 26.29,
+      "word": " They",
+      "probability": 0.99515
+    },
+    {
+      "start": 26.29,
+      "end": 26.41,
+      "word": " pay",
+      "probability": 0.98888
+    },
+    {
+      "start": 26.41,
+      "end": 26.59,
+      "word": " us",
+      "probability": 0.99803
+    },
+    {
+      "start": 26.59,
+      "end": 26.79,
+      "word": " money.",
+      "probability": 0.99888
+    },
+    {
+      "start": 27.15,
+      "end": 27.41,
+      "word": " produce",
+      "probability": 0.97408
+    },
+    {
+      "start": 27.41,
+      "end": 27.65,
+      "word": " paper",
+      "probability": 0.9645
+    },
+    {
+      "start": 27.65,
+      "end": 27.97,
+      "word": " coffee",
+      "probability": 0.93518
+    },
+    {
+      "start": 27.97,
+      "end": 28.25,
+      "word": " cups",
+      "probability": 0.99476
+    },
+    {
+      "start": 28.25,
+      "end": 28.39,
+      "word": " with",
+      "probability": 0.99478
+    },
+    {
+      "start": 28.39,
+      "end": 28.51,
+      "word": " their",
+      "probability": 0.72695
+    },
+    {
+      "start": 28.51,
+      "end": 28.89,
+      "word": " advertisement",
+      "probability": 0.91765
+    },
+    {
+      "start": 28.89,
+      "end": 29.19,
+      "word": " or",
+      "probability": 0.94921
+    },
+    {
+      "start": 29.19,
+      "end": 29.37,
+      "word": " brand",
+      "probability": 0.98814
+    },
+    {
+      "start": 29.37,
+      "end": 29.59,
+      "word": " on",
+      "probability": 0.99836
+    },
+    {
+      "start": 29.59,
+      "end": 29.71,
+      "word": " it.",
+      "probability": 0.99783
+    },
+    {
+      "start": 29.71,
+      "end": 30.03,
+      "word": " Then",
+      "probability": 0.42893
+    },
+    {
+      "start": 30.03,
+      "end": 30.15,
+      "word": " we",
+      "probability": 0.89125
+    },
+    {
+      "start": 30.15,
+      "end": 30.29,
+      "word": " give",
+      "probability": 0.97329
+    },
+    {
+      "start": 30.29,
+      "end": 30.49,
+      "word": " these",
+      "probability": 0.96957
+    },
+    {
+      "start": 30.49,
+      "end": 30.67,
+      "word": " coffee",
+      "probability": 0.98487
+    },
+    {
+      "start": 30.67,
+      "end": 30.95,
+      "word": " cups",
+      "probability": 0.98424
+    },
+    {
+      "start": 30.95,
+      "end": 31.37,
+      "word": " to",
+      "probability": 0.94329
+    },
+    {
+      "start": 31.37,
+      "end": 31.53,
+      "word": " coffee",
+      "probability": 0.96741
+    },
+    {
+      "start": 31.53,
+      "end": 31.81,
+      "word": " stands",
+      "probability": 0.91644
+    },
+    {
+      "start": 31.81,
+      "end": 32.31,
+      "word": " for",
+      "probability": 0.98963
+    },
+    {
+      "start": 32.31,
+      "end": 32.61,
+      "word": " free.",
+      "probability": 0.89527
+    },
+    {
+      "start": 33.25,
+      "end": 33.47,
+      "word": " Now",
+      "probability": 0.86704
+    },
+    {
+      "start": 33.47,
+      "end": 33.59,
+      "word": " why",
+      "probability": 0.60172
+    },
+    {
+      "start": 33.59,
+      "end": 33.67,
+      "word": " does",
+      "probability": 0.94444
+    },
+    {
+      "start": 33.67,
+      "end": 33.83,
+      "word": " someone",
+      "probability": 0.97973
+    },
+    {
+      "start": 33.83,
+      "end": 34.01,
+      "word": " want",
+      "probability": 0.86946
+    },
+    {
+      "start": 34.01,
+      "end": 34.07,
+      "word": " to",
+      "probability": 0.99565
+    },
+    {
+      "start": 34.07,
+      "end": 34.35,
+      "word": " advertise",
+      "probability": 0.99827
+    },
+    {
+      "start": 34.35,
+      "end": 34.55,
+      "word": " on",
+      "probability": 0.98329
+    },
+    {
+      "start": 34.55,
+      "end": 34.61,
+      "word": " a",
+      "probability": 0.99353
+    },
+    {
+      "start": 34.61,
+      "end": 34.75,
+      "word": " coffee",
+      "probability": 0.98375
+    },
+    {
+      "start": 34.75,
+      "end": 35.03,
+      "word": " cup?",
+      "probability": 0.99703
+    },
+    {
+      "start": 35.39,
+      "end": 35.61,
+      "word": " Because",
+      "probability": 0.95216
+    },
+    {
+      "start": 35.61,
+      "end": 35.73,
+      "word": " it",
+      "probability": 0.98028
+    },
+    {
+      "start": 35.73,
+      "end": 35.87,
+      "word": " takes",
+      "probability": 0.9931
+    },
+    {
+      "start": 35.87,
+      "end": 35.97,
+      "word": " an",
+      "probability": 0.9901
+    },
+    {
+      "start": 35.97,
+      "end": 36.29,
+      "word": " individual",
+      "probability": 0.99752
+    },
+    {
+      "start": 36.29,
+      "end": 36.93,
+      "word": " 37",
+      "probability": 0.78013
+    },
+    {
+      "start": 36.93,
+      "end": 37.45,
+      "word": " minutes",
+      "probability": 0.98657
+    },
+    {
+      "start": 37.45,
+      "end": 37.57,
+      "word": " to",
+      "probability": 0.98659
+    },
+    {
+      "start": 37.57,
+      "end": 37.75,
+      "word": " drink",
+      "probability": 0.99846
+    },
+    {
+      "start": 37.75,
+      "end": 37.87,
+      "word": " a",
+      "probability": 0.99304
+    },
+    {
+      "start": 37.87,
+      "end": 38.01,
+      "word": " cup",
+      "probability": 0.9979
+    },
+    {
+      "start": 38.01,
+      "end": 38.07,
+      "word": " of",
+      "probability": 0.99287
+    },
+    {
+      "start": 38.07,
+      "end": 38.37,
+      "word": " coffee",
+      "probability": 0.99898
+    },
+    {
+      "start": 38.37,
+      "end": 38.49,
+      "word": " on",
+      "probability": 0.94037
+    },
+    {
+      "start": 38.49,
+      "end": 38.69,
+      "word": " average.",
+      "probability": 0.99802
+    },
+    {
+      "start": 39.07,
+      "end": 39.19,
+      "word": " That",
+      "probability": 0.98437
+    },
+    {
+      "start": 39.19,
+      "end": 39.39,
+      "word": " person",
+      "probability": 0.99624
+    },
+    {
+      "start": 39.39,
+      "end": 39.49,
+      "word": " is",
+      "probability": 0.38981
+    },
+    {
+      "start": 39.49,
+      "end": 39.61,
+      "word": " going",
+      "probability": 0.82066
+    },
+    {
+      "start": 39.61,
+      "end": 39.69,
+      "word": " to",
+      "probability": 0.99465
+    },
+    {
+      "start": 39.69,
+      "end": 39.75,
+      "word": " have",
+      "probability": 0.96807
+    },
+    {
+      "start": 39.75,
+      "end": 39.81,
+      "word": " to",
+      "probability": 0.99423
+    },
+    {
+      "start": 39.81,
+      "end": 39.93,
+      "word": " look",
+      "probability": 0.99322
+    },
+    {
+      "start": 39.93,
+      "end": 40.01,
+      "word": " at",
+      "probability": 0.9919
+    },
+    {
+      "start": 40.01,
+      "end": 40.07,
+      "word": " the",
+      "probability": 0.99259
+    },
+    {
+      "start": 40.07,
+      "end": 40.23,
+      "word": " cup,",
+      "probability": 0.99869
+    },
+    {
+      "start": 40.47,
+      "end": 40.57,
+      "word": " drink,",
+      "probability": 0.99687
+    },
+    {
+      "start": 40.89,
+      "end": 41.03,
+      "word": " look",
+      "probability": 0.96454
+    },
+    {
+      "start": 41.03,
+      "end": 41.15,
+      "word": " at",
+      "probability": 0.95989
+    },
+    {
+      "start": 41.15,
+      "end": 41.19,
+      "word": " the",
+      "probability": 0.99792
+    },
+    {
+      "start": 41.19,
+      "end": 41.37,
+      "word": " cup,",
+      "probability": 0.99897
+    },
+    {
+      "start": 41.45,
+      "end": 41.67,
+      "word": " drink",
+      "probability": 0.99664
+    },
+    {
+      "start": 41.67,
+      "end": 42.25,
+      "word": " 20",
+      "probability": 0.82223
+    },
+    {
+      "start": 42.25,
+      "end": 42.53,
+      "word": " times",
+      "probability": 0.98362
+    },
+    {
+      "start": 42.53,
+      "end": 42.69,
+      "word": " before",
+      "probability": 0.9944
+    },
+    {
+      "start": 42.69,
+      "end": 42.91,
+      "word": " it's",
+      "probability": 0.87489
+    },
+    {
+      "start": 42.91,
+      "end": 43.07,
+      "word": " fully",
+      "probability": 0.99789
+    },
+    {
+      "start": 43.07,
+      "end": 43.29,
+      "word": " consumed.",
+      "probability": 0.99284
+    },
+    {
+      "start": 43.87,
+      "end": 44.05,
+      "word": " And",
+      "probability": 0.97478
+    },
+    {
+      "start": 44.05,
+      "end": 44.19,
+      "word": " that",
+      "probability": 0.97706
+    },
+    {
+      "start": 44.19,
+      "end": 44.39,
+      "word": " person",
+      "probability": 0.99714
+    },
+    {
+      "start": 44.39,
+      "end": 44.47,
+      "word": " is",
+      "probability": 0.75244
+    },
+    {
+      "start": 44.47,
+      "end": 44.59,
+      "word": " going",
+      "probability": 0.97582
+    },
+    {
+      "start": 44.59,
+      "end": 44.67,
+      "word": " to",
+      "probability": 0.99771
+    },
+    {
+      "start": 44.67,
+      "end": 44.83,
+      "word": " move",
+      "probability": 0.99791
+    },
+    {
+      "start": 44.83,
+      "end": 45.07,
+      "word": " around",
+      "probability": 0.99785
+    },
+    {
+      "start": 45.07,
+      "end": 45.25,
+      "word": " like",
+      "probability": 0.96228
+    },
+    {
+      "start": 45.25,
+      "end": 45.37,
+      "word": " a",
+      "probability": 0.99562
+    },
+    {
+      "start": 45.37,
+      "end": 45.53,
+      "word": " mobile",
+      "probability": 0.98609
+    },
+    {
+      "start": 45.53,
+      "end": 46.01,
+      "word": " billboard",
+      "probability": 0.99111
+    },
+    {
+      "start": 46.01,
+      "end": 46.39,
+      "word": " exposing",
+      "probability": 0.84898
+    },
+    {
+      "start": 46.39,
+      "end": 46.67,
+      "word": " that",
+      "probability": 0.94472
+    },
+    {
+      "start": 46.67,
+      "end": 46.87,
+      "word": " brand",
+      "probability": 0.99378
+    },
+    {
+      "start": 46.87,
+      "end": 47.07,
+      "word": " to",
+      "probability": 0.99087
+    },
+    {
+      "start": 47.07,
+      "end": 47.17,
+      "word": " at",
+      "probability": 0.99448
+    },
+    {
+      "start": 47.17,
+      "end": 47.29,
+      "word": " least",
+      "probability": 0.99647
+    },
+    {
+      "start": 47.29,
+      "end": 47.79,
+      "word": " six",
+      "probability": 0.71135
+    },
+    {
+      "start": 47.79,
+      "end": 48.09,
+      "word": " different",
+      "probability": 0.99881
+    },
+    {
+      "start": 48.09,
+      "end": 48.57,
+      "word": " individuals",
+      "probability": 0.99389
+    },
+    {
+      "start": 48.57,
+      "end": 48.81,
+      "word": " before",
+      "probability": 0.99576
+    },
+    {
+      "start": 48.81,
+      "end": 49.05,
+      "word": " that",
+      "probability": 0.98953
+    },
+    {
+      "start": 49.05,
+      "end": 49.21,
+      "word": " cup",
+      "probability": 0.99341
+    },
+    {
+      "start": 49.21,
+      "end": 49.35,
+      "word": " is",
+      "probability": 0.98246
+    },
+    {
+      "start": 49.35,
+      "end": 49.53,
+      "word": " drink.",
+      "probability": 0.53447
+    },
+    {
+      "start": 50.13,
+      "end": 50.25,
+      "word": " Why",
+      "probability": 0.90056
+    },
+    {
+      "start": 50.25,
+      "end": 50.35,
+      "word": " does",
+      "probability": 0.98242
+    },
+    {
+      "start": 50.35,
+      "end": 50.49,
+      "word": " cup,",
+      "probability": 0.70318
+    },
+    {
+      "start": 50.61,
+      "end": 50.79,
+      "word": " what's",
+      "probability": 0.98426
+    },
+    {
+      "start": 50.79,
+      "end": 50.85,
+      "word": " in",
+      "probability": 0.98908
+    },
+    {
+      "start": 50.85,
+      "end": 50.93,
+      "word": " it",
+      "probability": 0.98376
+    },
+    {
+      "start": 50.93,
+      "end": 51.03,
+      "word": " for",
+      "probability": 0.99369
+    },
+    {
+      "start": 51.03,
+      "end": 51.17,
+      "word": " cup",
+      "probability": 0.85121
+    },
+    {
+      "start": 51.17,
+      "end": 51.33,
+      "word": " at?",
+      "probability": 0.44558
+    },
+    {
+      "start": 51.65,
+      "end": 51.71,
+      "word": " We",
+      "probability": 0.99147
+    },
+    {
+      "start": 51.71,
+      "end": 51.81,
+      "word": " make",
+      "probability": 0.99515
+    },
+    {
+      "start": 51.81,
+      "end": 52.07,
+      "word": " 13",
+      "probability": 0.85183
+    },
+    {
+      "start": 52.07,
+      "end": 52.49,
+      "word": " cents",
+      "probability": 0.93433
+    },
+    {
+      "start": 52.49,
+      "end": 52.65,
+      "word": " of",
+      "probability": 0.98324
+    },
+    {
+      "start": 52.65,
+      "end": 53.07,
+      "word": " profit",
+      "probability": 0.99442
+    },
+    {
+      "start": 53.07,
+      "end": 53.43,
+      "word": " on",
+      "probability": 0.99232
+    },
+    {
+      "start": 53.43,
+      "end": 53.57,
+      "word": " every",
+      "probability": 0.99882
+    },
+    {
+      "start": 53.57,
+      "end": 53.77,
+      "word": " single",
+      "probability": 0.96193
+    },
+    {
+      "start": 53.77,
+      "end": 54.03,
+      "word": " cup",
+      "probability": 0.99888
+    },
+    {
+      "start": 54.03,
+      "end": 54.15,
+      "word": " that",
+      "probability": 0.98863
+    },
+    {
+      "start": 54.15,
+      "end": 54.27,
+      "word": " we",
+      "probability": 0.99937
+    },
+    {
+      "start": 54.27,
+      "end": 54.49,
+      "word": " distribute.",
+      "probability": 0.99937
+    },
+    {
+      "start": 55.09,
+      "end": 55.11,
+      "word": " And",
+      "probability": 0.65286
+    },
+    {
+      "start": 55.11,
+      "end": 55.31,
+      "word": " what's",
+      "probability": 0.99272
+    },
+    {
+      "start": 55.31,
+      "end": 55.37,
+      "word": " in",
+      "probability": 0.99598
+    },
+    {
+      "start": 55.37,
+      "end": 55.45,
+      "word": " it",
+      "probability": 0.98119
+    },
+    {
+      "start": 55.45,
+      "end": 55.53,
+      "word": " for",
+      "probability": 0.99667
+    },
+    {
+      "start": 55.53,
+      "end": 55.63,
+      "word": " the",
+      "probability": 0.99422
+    },
+    {
+      "start": 55.63,
+      "end": 55.81,
+      "word": " coffee",
+      "probability": 0.98279
+    },
+    {
+      "start": 55.81,
+      "end": 56.05,
+      "word": " stands?",
+      "probability": 0.97861
+    },
+    {
+      "start": 56.05,
+      "end": 56.71,
+      "word": " Well,",
+      "probability": 0.25998
+    },
+    {
+      "start": 57.47,
+      "end": 57.71,
+      "word": " when",
+      "probability": 0.3048
+    },
+    {
+      "start": 57.71,
+      "end": 58.03,
+      "word": " most",
+      "probability": 0.99307
+    },
+    {
+      "start": 58.03,
+      "end": 58.21,
+      "word": " people",
+      "probability": 0.99204
+    },
+    {
+      "start": 58.21,
+      "end": 58.39,
+      "word": " think",
+      "probability": 0.99216
+    },
+    {
+      "start": 58.39,
+      "end": 58.57,
+      "word": " about",
+      "probability": 0.9871
+    },
+    {
+      "start": 58.57,
+      "end": 58.75,
+      "word": " coffee",
+      "probability": 0.97436
+    },
+    {
+      "start": 58.75,
+      "end": 58.99,
+      "word": " stands,",
+      "probability": 0.94123
+    },
+    {
+      "start": 59.17,
+      "end": 59.19,
+      "word": " they",
+      "probability": 0.98733
+    },
+    {
+      "start": 59.19,
+      "end": 59.29,
+      "word": " think",
+      "probability": 0.99006
+    },
+    {
+      "start": 59.29,
+      "end": 59.45,
+      "word": " about",
+      "probability": 0.99595
+    },
+    {
+      "start": 59.45,
+      "end": 59.67,
+      "word": " Starbucks.",
+      "probability": 0.98984
+    },
+    {
+      "start": 60.27,
+      "end": 60.37,
+      "word": " But",
+      "probability": 0.82086
+    },
+    {
+      "start": 60.37,
+      "end": 60.45,
+      "word": " what",
+      "probability": 0.9565
+    },
+    {
+      "start": 60.45,
+      "end": 60.61,
+      "word": " about",
+      "probability": 0.99769
+    },
+    {
+      "start": 60.61,
+      "end": 60.73,
+      "word": " the",
+      "probability": 0.98389
+    },
+    {
+      "start": 60.73,
+      "end": 61.01,
+      "word": " 25",
+      "probability": 0.9177
+    },
+    {
+      "start": 61.01,
+      "end": 61.53,
+      "word": ",000",
+      "probability": 0.98594
+    },
+    {
+      "start": 61.53,
+      "end": 61.73,
+      "word": " coffee",
+      "probability": 0.97075
+    },
+    {
+      "start": 61.73,
+      "end": 62.03,
+      "word": " stands",
+      "probability": 0.98362
+    },
+    {
+      "start": 62.03,
+      "end": 62.17,
+      "word": " in",
+      "probability": 0.91301
+    },
+    {
+      "start": 62.17,
+      "end": 62.27,
+      "word": " this",
+      "probability": 0.99214
+    },
+    {
+      "start": 62.27,
+      "end": 62.55,
+      "word": " nation",
+      "probability": 0.98801
+    },
+    {
+      "start": 62.55,
+      "end": 62.65,
+      "word": " that",
+      "probability": 0.93811
+    },
+    {
+      "start": 62.65,
+      "end": 62.75,
+      "word": " have",
+      "probability": 0.98509
+    },
+    {
+      "start": 62.75,
+      "end": 62.89,
+      "word": " plain",
+      "probability": 0.99313
+    },
+    {
+      "start": 62.89,
+      "end": 63.11,
+      "word": " white",
+      "probability": 0.97622
+    },
+    {
+      "start": 63.11,
+      "end": 63.31,
+      "word": " cups",
+      "probability": 0.98897
+    },
+    {
+      "start": 63.31,
+      "end": 63.53,
+      "word": " like",
+      "probability": 0.98412
+    },
+    {
+      "start": 63.53,
+      "end": 63.73,
+      "word": " this?",
+      "probability": 0.99782
+    },
+    {
+      "start": 64.31,
+      "end": 64.49,
+      "word": " They",
+      "probability": 0.99405
+    },
+    {
+      "start": 64.49,
+      "end": 64.65,
+      "word": " don't",
+      "probability": 0.99381
+    },
+    {
+      "start": 64.65,
+      "end": 64.97,
+      "word": " have",
+      "probability": 0.93767
+    },
+    {
+      "start": 64.97,
+      "end": 65.05,
+      "word": " the",
+      "probability": 0.95848
+    },
+    {
+      "start": 65.05,
+      "end": 65.31,
+      "word": " economies",
+      "probability": 0.74426
+    },
+    {
+      "start": 65.31,
+      "end": 65.53,
+      "word": " to",
+      "probability": 0.44118
+    },
+    {
+      "start": 65.53,
+      "end": 65.73,
+      "word": " scale",
+      "probability": 0.98053
+    },
+    {
+      "start": 65.73,
+      "end": 66.15,
+      "word": " to",
+      "probability": 0.9413
+    },
+    {
+      "start": 66.15,
+      "end": 66.29,
+      "word": " put",
+      "probability": 0.99649
+    },
+    {
+      "start": 66.29,
+      "end": 66.41,
+      "word": " their",
+      "probability": 0.99152
+    },
+    {
+      "start": 66.41,
+      "end": 66.53,
+      "word": " own",
+      "probability": 0.98975
+    },
+    {
+      "start": 66.53,
+      "end": 66.67,
+      "word": " brand",
+      "probability": 0.99073
+    },
+    {
+      "start": 66.67,
+      "end": 66.83,
+      "word": " on",
+      "probability": 0.5333
+    },
+    {
+      "start": 66.83,
+      "end": 66.91,
+      "word": " the",
+      "probability": 0.99623
+    },
+    {
+      "start": 66.91,
+      "end": 67.07,
+      "word": " cup.",
+      "probability": 0.95234
+    },
+    {
+      "start": 67.35,
+      "end": 67.51,
+      "word": " So",
+      "probability": 0.98379
+    },
+    {
+      "start": 67.51,
+      "end": 67.59,
+      "word": " we",
+      "probability": 0.8763
+    },
+    {
+      "start": 67.59,
+      "end": 67.71,
+      "word": " give",
+      "probability": 0.97851
+    },
+    {
+      "start": 67.71,
+      "end": 67.87,
+      "word": " them",
+      "probability": 0.99572
+    },
+    {
+      "start": 67.87,
+      "end": 68.05,
+      "word": " free",
+      "probability": 0.98709
+    },
+    {
+      "start": 68.05,
+      "end": 68.33,
+      "word": " cups.",
+      "probability": 0.99135
+    },
+    {
+      "start": 68.61,
+      "end": 68.77,
+      "word": " They",
+      "probability": 0.996
+    },
+    {
+      "start": 68.77,
+      "end": 68.97,
+      "word": " save",
+      "probability": 0.72496
+    },
+    {
+      "start": 68.97,
+      "end": 69.31,
+      "word": " $15",
+      "probability": 0.87254
+    },
+    {
+      "start": 69.31,
+      "end": 69.75,
+      "word": ",000",
+      "probability": 0.99651
+    },
+    {
+      "start": 69.75,
+      "end": 70.13,
+      "word": " a",
+      "probability": 0.96557
+    },
+    {
+      "start": 70.13,
+      "end": 70.33,
+      "word": " year",
+      "probability": 0.99923
+    },
+    {
+      "start": 70.33,
+      "end": 70.69,
+      "word": " by",
+      "probability": 0.93253
+    },
+    {
+      "start": 70.69,
+      "end": 70.83,
+      "word": " not",
+      "probability": 0.99744
+    },
+    {
+      "start": 70.83,
+      "end": 71.07,
+      "word": " buying",
+      "probability": 0.99937
+    },
+    {
+      "start": 71.07,
+      "end": 71.31,
+      "word": " cups.",
+      "probability": 0.99716
+    },
+    {
+      "start": 72.05,
+      "end": 72.27,
+      "word": " They",
+      "probability": 0.99667
+    },
+    {
+      "start": 72.27,
+      "end": 72.41,
+      "word": " like",
+      "probability": 0.95767
+    },
+    {
+      "start": 72.41,
+      "end": 72.55,
+      "word": " these",
+      "probability": 0.6491
+    },
+    {
+      "start": 72.55,
+      "end": 72.79,
+      "word": " savings",
+      "probability": 0.83568
+    },
+    {
+      "start": 72.79,
+      "end": 73.03,
+      "word": " so",
+      "probability": 0.94907
+    },
+    {
+      "start": 73.03,
+      "end": 73.19,
+      "word": " much,",
+      "probability": 0.99756
+    },
+    {
+      "start": 73.19,
+      "end": 73.43,
+      "word": " ladies",
+      "probability": 0.99379
+    },
+    {
+      "start": 73.43,
+      "end": 73.55,
+      "word": " and",
+      "probability": 0.99719
+    },
+    {
+      "start": 73.55,
+      "end": 73.75,
+      "word": " gentlemen,",
+      "probability": 0.98376
+    },
+    {
+      "start": 74.13,
+      "end": 74.21,
+      "word": " that",
+      "probability": 0.99166
+    },
+    {
+      "start": 74.21,
+      "end": 74.41,
+      "word": " approximately",
+      "probability": 0.99732
+    },
+    {
+      "start": 74.41,
+      "end": 74.91,
+      "word": " 80",
+      "probability": 0.99043
+    },
+    {
+      "start": 74.91,
+      "end": 75.21,
+      "word": "%",
+      "probability": 0.89797
+    },
+    {
+      "start": 75.21,
+      "end": 75.33,
+      "word": " of",
+      "probability": 0.99424
+    },
+    {
+      "start": 75.33,
+      "end": 75.41,
+      "word": " the",
+      "probability": 0.99759
+    },
+    {
+      "start": 75.41,
+      "end": 75.59,
+      "word": " stands",
+      "probability": 0.9493
+    },
+    {
+      "start": 75.59,
+      "end": 75.75,
+      "word": " that",
+      "probability": 0.97504
+    },
+    {
+      "start": 75.75,
+      "end": 75.91,
+      "word": " we've",
+      "probability": 0.87683
+    },
+    {
+      "start": 75.91,
+      "end": 76.11,
+      "word": " contacted",
+      "probability": 0.94961
+    },
+    {
+      "start": 76.79,
+      "end": 77.19,
+      "word": " have",
+      "probability": 0.96895
+    },
+    {
+      "start": 77.19,
+      "end": 77.43,
+      "word": " signed",
+      "probability": 0.99531
+    },
+    {
+      "start": 77.43,
+      "end": 77.93,
+      "word": " exclusivity",
+      "probability": 0.8574
+    },
+    {
+      "start": 77.93,
+      "end": 78.19,
+      "word": " agreements",
+      "probability": 0.99725
+    },
+    {
+      "start": 78.19,
+      "end": 78.41,
+      "word": " to",
+      "probability": 0.99203
+    },
+    {
+      "start": 78.41,
+      "end": 78.67,
+      "word": " distribute",
+      "probability": 0.99692
+    },
+    {
+      "start": 78.67,
+      "end": 78.89,
+      "word": " our",
+      "probability": 0.98665
+    },
+    {
+      "start": 78.89,
+      "end": 79.09,
+      "word": " cups.",
+      "probability": 0.98492
+    },
+    {
+      "start": 79.57,
+      "end": 79.75,
+      "word": " What",
+      "probability": 0.69661
+    },
+    {
+      "start": 79.75,
+      "end": 79.89,
+      "word": " kind",
+      "probability": 0.98797
+    },
+    {
+      "start": 79.89,
+      "end": 79.97,
+      "word": " of",
+      "probability": 0.99899
+    },
+    {
+      "start": 79.97,
+      "end": 80.19,
+      "word": " momentum",
+      "probability": 0.95403
+    },
+    {
+      "start": 80.19,
+      "end": 80.43,
+      "word": " have",
+      "probability": 0.88947
+    },
+    {
+      "start": 80.43,
+      "end": 80.51,
+      "word": " you",
+      "probability": 0.87081
+    },
+    {
+      "start": 80.51,
+      "end": 80.69,
+      "word": " started",
+      "probability": 0.98863
+    },
+    {
+      "start": 80.69,
+      "end": 80.89,
+      "word": " for",
+      "probability": 0.99147
+    },
+    {
+      "start": 80.89,
+      "end": 81.01,
+      "word": " this",
+      "probability": 0.99831
+    },
+    {
+      "start": 81.01,
+      "end": 81.27,
+      "word": " company?",
+      "probability": 0.99926
+    },
+    {
+      "start": 81.67,
+      "end": 81.75,
+      "word": " The",
+      "probability": 0.80197
+    },
+    {
+      "start": 81.75,
+      "end": 81.87,
+      "word": " last",
+      "probability": 0.99761
+    },
+    {
+      "start": 81.87,
+      "end": 82.09,
+      "word": " month",
+      "probability": 0.99898
+    },
+    {
+      "start": 82.09,
+      "end": 82.31,
+      "word": " alone,",
+      "probability": 0.98919
+    },
+    {
+      "start": 82.59,
+      "end": 82.75,
+      "word": " we",
+      "probability": 0.99698
+    },
+    {
+      "start": 82.75,
+      "end": 82.83,
+      "word": " got",
+      "probability": 0.8942
+    },
+    {
+      "start": 82.83,
+      "end": 83.19,
+      "word": " 58",
+      "probability": 0.97387
+    },
+    {
+      "start": 83.19,
+      "end": 83.51,
+      "word": " coffee",
+      "probability": 0.92616
+    },
+    {
+      "start": 83.51,
+      "end": 83.79,
+      "word": " stands",
+      "probability": 0.99351
+    },
+    {
+      "start": 83.79,
+      "end": 84.03,
+      "word": " in",
+      "probability": 0.99456
+    },
+    {
+      "start": 84.03,
+      "end": 84.33,
+      "word": " California",
+      "probability": 0.9984
+    },
+    {
+      "start": 84.33,
+      "end": 84.59,
+      "word": " to",
+      "probability": 0.90885
+    },
+    {
+      "start": 84.59,
+      "end": 84.75,
+      "word": " sign",
+      "probability": 0.98751
+    },
+    {
+      "start": 84.75,
+      "end": 85.19,
+      "word": " exclusivity",
+      "probability": 0.99208
+    },
+    {
+      "start": 85.19,
+      "end": 85.57,
+      "word": " agreements",
+      "probability": 0.99634
+    },
+    {
+      "start": 85.57,
+      "end": 85.87,
+      "word": " with",
+      "probability": 0.99681
+    },
+    {
+      "start": 85.87,
+      "end": 86.03,
+      "word": " us.",
+      "probability": 0.99176
+    },
+    {
+      "start": 86.03,
+      "end": 86.53,
+      "word": " distribute",
+      "probability": 0.30979
+    },
+    {
+      "start": 86.53,
+      "end": 86.71,
+      "word": " our",
+      "probability": 0.96622
+    },
+    {
+      "start": 86.71,
+      "end": 86.89,
+      "word": " cups.",
+      "probability": 0.91727
+    },
+    {
+      "start": 87.37,
+      "end": 87.41,
+      "word": " If",
+      "probability": 0.98801
+    },
+    {
+      "start": 87.41,
+      "end": 87.53,
+      "word": " we",
+      "probability": 0.99799
+    },
+    {
+      "start": 87.53,
+      "end": 87.79,
+      "word": " continue",
+      "probability": 0.99055
+    },
+    {
+      "start": 87.79,
+      "end": 88.03,
+      "word": " to",
+      "probability": 0.99779
+    },
+    {
+      "start": 88.03,
+      "end": 88.15,
+      "word": " get",
+      "probability": 0.99877
+    },
+    {
+      "start": 88.15,
+      "end": 88.55,
+      "word": " 58",
+      "probability": 0.94736
+    },
+    {
+      "start": 88.55,
+      "end": 88.93,
+      "word": " coffee",
+      "probability": 0.9487
+    },
+    {
+      "start": 88.93,
+      "end": 89.25,
+      "word": " stands",
+      "probability": 0.94921
+    },
+    {
+      "start": 89.25,
+      "end": 89.71,
+      "word": " every",
+      "probability": 0.75164
+    },
+    {
+      "start": 89.71,
+      "end": 90.05,
+      "word": " single",
+      "probability": 0.99765
+    },
+    {
+      "start": 90.05,
+      "end": 90.29,
+      "word": " month,",
+      "probability": 0.97636
+    },
+    {
+      "start": 90.43,
+      "end": 90.79,
+      "word": " for",
+      "probability": 0.99106
+    },
+    {
+      "start": 90.79,
+      "end": 90.89,
+      "word": " the",
+      "probability": 0.99862
+    },
+    {
+      "start": 90.89,
+      "end": 91.01,
+      "word": " next",
+      "probability": 0.99957
+    },
+    {
+      "start": 91.01,
+      "end": 91.25,
+      "word": " 12",
+      "probability": 0.94286
+    },
+    {
+      "start": 91.25,
+      "end": 91.45,
+      "word": " months,",
+      "probability": 0.99499
+    },
+    {
+      "start": 91.75,
+      "end": 91.87,
+      "word": " we",
+      "probability": 0.99399
+    },
+    {
+      "start": 91.87,
+      "end": 91.99,
+      "word": " will",
+      "probability": 0.96917
+    },
+    {
+      "start": 91.99,
+      "end": 92.09,
+      "word": " have",
+      "probability": 0.99753
+    },
+    {
+      "start": 92.09,
+      "end": 92.41,
+      "word": " 700",
+      "probability": 0.9905
+    },
+    {
+      "start": 92.41,
+      "end": 92.81,
+      "word": " coffee",
+      "probability": 0.98456
+    },
+    {
+      "start": 92.81,
+      "end": 93.13,
+      "word": " stands",
+      "probability": 0.9696
+    },
+    {
+      "start": 93.13,
+      "end": 93.55,
+      "word": " at",
+      "probability": 0.98753
+    },
+    {
+      "start": 93.55,
+      "end": 93.65,
+      "word": " the",
+      "probability": 0.99808
+    },
+    {
+      "start": 93.65,
+      "end": 93.75,
+      "word": " end",
+      "probability": 0.99924
+    },
+    {
+      "start": 93.75,
+      "end": 93.85,
+      "word": " of",
+      "probability": 0.99725
+    },
+    {
+      "start": 93.85,
+      "end": 93.93,
+      "word": " the",
+      "probability": 0.99866
+    },
+    {
+      "start": 93.93,
+      "end": 94.11,
+      "word": " year.",
+      "probability": 0.9991
+    },
+    {
+      "start": 94.61,
+      "end": 94.71,
+      "word": " With",
+      "probability": 0.99396
+    },
+    {
+      "start": 94.71,
+      "end": 94.93,
+      "word": " 700",
+      "probability": 0.98256
+    },
+    {
+      "start": 94.93,
+      "end": 95.31,
+      "word": " coffee",
+      "probability": 0.99512
+    },
+    {
+      "start": 95.31,
+      "end": 95.61,
+      "word": " stands,",
+      "probability": 0.96128
+    },
+    {
+      "start": 95.83,
+      "end": 96.01,
+      "word": " we",
+      "probability": 0.99801
+    },
+    {
+      "start": 96.01,
+      "end": 96.09,
+      "word": " can",
+      "probability": 0.99483
+    },
+    {
+      "start": 96.09,
+      "end": 96.25,
+      "word": " move",
+      "probability": 0.99388
+    },
+    {
+      "start": 96.25,
+      "end": 96.63,
+      "word": " 8",
+      "probability": 0.87253
+    },
+    {
+      "start": 96.63,
+      "end": 96.83,
+      "word": " million",
+      "probability": 0.96717
+    },
+    {
+      "start": 96.83,
+      "end": 97.27,
+      "word": " cups",
+      "probability": 0.99592
+    },
+    {
+      "start": 97.27,
+      "end": 97.49,
+      "word": " a",
+      "probability": 0.99513
+    },
+    {
+      "start": 97.49,
+      "end": 97.67,
+      "word": " month",
+      "probability": 0.99977
+    },
+    {
+      "start": 97.67,
+      "end": 98.13,
+      "word": " and",
+      "probability": 0.40384
+    },
+    {
+      "start": 98.13,
+      "end": 98.23,
+      "word": " at",
+      "probability": 0.95783
+    },
+    {
+      "start": 98.23,
+      "end": 98.47,
+      "word": " 13",
+      "probability": 0.9605
+    },
+    {
+      "start": 98.47,
+      "end": 98.85,
+      "word": " cent",
+      "probability": 0.784
+    },
+    {
+      "start": 98.85,
+      "end": 99.23,
+      "word": " profit,",
+      "probability": 0.99249
+    },
+    {
+      "start": 99.55,
+      "end": 99.71,
+      "word": " 8",
+      "probability": 0.95947
+    },
+    {
+      "start": 99.71,
+      "end": 99.91,
+      "word": " million",
+      "probability": 0.99624
+    },
+    {
+      "start": 99.91,
+      "end": 100.25,
+      "word": " cups",
+      "probability": 0.99572
+    },
+    {
+      "start": 100.25,
+      "end": 100.39,
+      "word": " a",
+      "probability": 0.99481
+    },
+    {
+      "start": 100.39,
+      "end": 100.57,
+      "word": " month,",
+      "probability": 0.99977
+    },
+    {
+      "start": 100.81,
+      "end": 100.93,
+      "word": " we're",
+      "probability": 0.965
+    },
+    {
+      "start": 100.93,
+      "end": 101.09,
+      "word": " making",
+      "probability": 0.98451
+    },
+    {
+      "start": 101.09,
+      "end": 101.31,
+      "word": " over",
+      "probability": 0.99853
+    },
+    {
+      "start": 101.31,
+      "end": 101.45,
+      "word": " a",
+      "probability": 0.89533
+    },
+    {
+      "start": 101.45,
+      "end": 101.61,
+      "word": " million",
+      "probability": 0.99673
+    },
+    {
+      "start": 101.61,
+      "end": 102.01,
+      "word": " dollars",
+      "probability": 0.99428
+    },
+    {
+      "start": 102.01,
+      "end": 102.13,
+      "word": " of",
+      "probability": 0.74307
+    },
+    {
+      "start": 102.13,
+      "end": 102.49,
+      "word": " profit",
+      "probability": 0.99223
+    },
+    {
+      "start": 102.49,
+      "end": 102.95,
+      "word": " every",
+      "probability": 0.93479
+    },
+    {
+      "start": 102.95,
+      "end": 103.29,
+      "word": " single",
+      "probability": 0.99849
+    },
+    {
+      "start": 103.29,
+      "end": 103.59,
+      "word": " month.",
+      "probability": 0.99963
+    },
+    {
+      "start": 103.93,
+      "end": 103.99,
+      "word": " And",
+      "probability": 0.67952
+    },
+    {
+      "start": 103.99,
+      "end": 104.11,
+      "word": " we've",
+      "probability": 0.98018
+    },
+    {
+      "start": 104.11,
+      "end": 104.23,
+      "word": " already",
+      "probability": 0.99825
+    },
+    {
+      "start": 104.23,
+      "end": 104.43,
+      "word": " started",
+      "probability": 0.99006
+    },
+    {
+      "start": 104.43,
+      "end": 104.71,
+      "word": " this,",
+      "probability": 0.99571
+    },
+    {
+      "start": 104.79,
+      "end": 104.93,
+      "word": " ladies",
+      "probability": 0.99035
+    },
+    {
+      "start": 104.93,
+      "end": 105.05,
+      "word": " and",
+      "probability": 0.99601
+    },
+    {
+      "start": 105.05,
+      "end": 105.23,
+      "word": " gentlemen.",
+      "probability": 0.98272
+    },
+    {
+      "start": 105.67,
+      "end": 105.69,
+      "word": " In",
+      "probability": 0.99485
+    },
+    {
+      "start": 105.69,
+      "end": 105.85,
+      "word": " fact,",
+      "probability": 0.99946
+    },
+    {
+      "start": 105.89,
+      "end": 106.05,
+      "word": " our",
+      "probability": 0.99614
+    },
+    {
+      "start": 106.05,
+      "end": 106.25,
+      "word": " first",
+      "probability": 0.99265
+    },
+    {
+      "start": 106.25,
+      "end": 106.51,
+      "word": " customer",
+      "probability": 0.98757
+    },
+    {
+      "start": 106.51,
+      "end": 107.31,
+      "word": " overstock",
+      "probability": 0.68822
+    },
+    {
+      "start": 107.31,
+      "end": 107.83,
+      "word": ".com.",
+      "probability": 0.98753
+    },
+    {
+      "start": 108.11,
+      "end": 108.21,
+      "word": " We'll",
+      "probability": 0.99121
+    },
+    {
+      "start": 108.21,
+      "end": 108.31,
+      "word": " see",
+      "probability": 0.99836
+    },
+    {
+      "start": 108.31,
+      "end": 108.45,
+      "word": " their",
+      "probability": 0.94083
+    },
+    {
+      "start": 108.45,
+      "end": 108.63,
+      "word": " cups",
+      "probability": 0.95185
+    },
+    {
+      "start": 108.63,
+      "end": 108.85,
+      "word": " hit",
+      "probability": 0.80345
+    },
+    {
+      "start": 108.85,
+      "end": 108.95,
+      "word": " the",
+      "probability": 0.99103
+    },
+    {
+      "start": 108.95,
+      "end": 109.47,
+      "word": " California",
+      "probability": 0.98644
+    },
+    {
+      "start": 109.47,
+      "end": 109.85,
+      "word": " market",
+      "probability": 0.96111
+    },
+    {
+      "start": 109.85,
+      "end": 110.01,
+      "word": " in",
+      "probability": 0.99404
+    },
+    {
+      "start": 110.01,
+      "end": 110.25,
+      "word": " 21",
+      "probability": 0.98736
+    },
+    {
+      "start": 110.25,
+      "end": 110.63,
+      "word": " days.",
+      "probability": 0.99417
+    },
+    {
+      "start": 110.99,
+      "end": 111.11,
+      "word": " Thank",
+      "probability": 0.99691
+    },
+    {
+      "start": 111.11,
+      "end": 111.23,
+      "word": " you",
+      "probability": 0.99867
+    },
+    {
+      "start": 111.23,
+      "end": 111.31,
+      "word": " very",
+      "probability": 0.99405
+    },
+    {
+      "start": 111.31,
+      "end": 111.55,
+      "word": " much.",
+      "probability": 0.9996
+    }
+  ],
+  "segments": [
+    {
+      "start": 2.35,
+      "end": 6.67,
+      "text": " My name is Josh Light and I'm the CEO of Cupad and we believe that we have the most effective"
+    },
+    {
+      "start": 6.67,
+      "end": 9.49,
+      "text": " form of advertising available in the market today."
+    },
+    {
+      "start": 10.01,
+      "end": 14.41,
+      "text": " Our advertisements are exposed to customers for 2,220 seconds on average."
+    },
+    {
+      "start": 14.91,
+      "end": 16.87,
+      "text": " Now what kind of advertising has that kind of exposure time?"
+    },
+    {
+      "start": 17.27,
+      "end": 19.31,
+      "text": " Ladies and gentlemen, we advertise on coffee cups."
+    },
+    {
+      "start": 19.71,
+      "end": 22.13,
+      "text": " That's right, we put your brand in their hand."
+    },
+    {
+      "start": 22.65,
+      "end": 24.27,
+      "text": " So how does coffee cup advertising work?"
+    },
+    {
+      "start": 24.89,
+      "end": 25.99,
+      "text": " Well, we got an advertiser."
+    },
+    {
+      "start": 26.27,
+      "end": 26.79,
+      "text": " They pay us money."
+    },
+    {
+      "start": 27.15,
+      "end": 29.71,
+      "text": " We produce paper coffee cups with their advertisement or brand on it."
+    },
+    {
+      "start": 29.71,
+      "end": 32.61,
+      "text": " Then we give these coffee cups to coffee stands for free."
+    },
+    {
+      "start": 33.25,
+      "end": 35.03,
+      "text": " Now why does someone want to advertise on a coffee cup?"
+    },
+    {
+      "start": 35.39,
+      "end": 38.69,
+      "text": " Because it takes an individual 37 minutes to drink a cup of coffee on average."
+    },
+    {
+      "start": 39.07,
+      "end": 42.53,
+      "text": " That person is going to have to look at the cup, drink, look at the cup, drink 20 times"
+    },
+    {
+      "start": 42.53,
+      "end": 43.29,
+      "text": " before it's fully consumed."
+    },
+    {
+      "start": 43.87,
+      "end": 47.07,
+      "text": " And that person is going to move around like a mobile billboard exposing that brand to"
+    },
+    {
+      "start": 47.07,
+      "end": 49.53,
+      "text": " at least six different individuals before that cup is drink."
+    },
+    {
+      "start": 50.13,
+      "end": 51.33,
+      "text": " Why does cup, what's in it for cup at?"
+    },
+    {
+      "start": 51.65,
+      "end": 54.49,
+      "text": " We make 13 cents of profit on every single cup that we distribute."
+    },
+    {
+      "start": 55.09,
+      "end": 56.05,
+      "text": " And what's in it for the coffee stands?"
+    },
+    {
+      "start": 56.05,
+      "end": 59.67,
+      "text": " Well, when most people think about coffee stands, they think about Starbucks."
+    },
+    {
+      "start": 60.27,
+      "end": 63.73,
+      "text": " But what about the 25,000 coffee stands in this nation that have plain white cups like this?"
+    },
+    {
+      "start": 64.31,
+      "end": 67.07,
+      "text": " They don't have the economies to scale to put their own brand on the cup."
+    },
+    {
+      "start": 67.35,
+      "end": 71.31,
+      "text": " So we give them free cups. They save $15,000 a year by not buying cups."
+    },
+    {
+      "start": 72.05,
+      "end": 76.11,
+      "text": " They like these savings so much, ladies and gentlemen, that approximately 80% of the stands that we've contacted"
+    },
+    {
+      "start": 76.79,
+      "end": 79.09,
+      "text": " have signed exclusivity agreements to distribute our cups."
+    },
+    {
+      "start": 79.57,
+      "end": 81.27,
+      "text": " What kind of momentum have you started for this company?"
+    },
+    {
+      "start": 81.67,
+      "end": 86.03,
+      "text": " The last month alone, we got 58 coffee stands in California to sign exclusivity agreements with us."
+    },
+    {
+      "start": 86.03,
+      "end": 90.79,
+      "text": " distribute our cups. If we continue to get 58 coffee stands every single month, for"
+    },
+    {
+      "start": 90.79,
+      "end": 94.71,
+      "text": " the next 12 months, we will have 700 coffee stands at the end of the year. With"
+    },
+    {
+      "start": 94.71,
+      "end": 99.71,
+      "text": " 700 coffee stands, we can move 8 million cups a month and at 13 cent profit, 8"
+    },
+    {
+      "start": 99.71,
+      "end": 103.29,
+      "text": " million cups a month, we're making over a million dollars of profit every single"
+    },
+    {
+      "start": 103.29,
+      "end": 106.25,
+      "text": " month. And we've already started this, ladies and gentlemen. In fact, our first"
+    },
+    {
+      "start": 106.25,
+      "end": 110.25,
+      "text": " customer overstock.com. We'll see their cups hit the California market in 21"
+    },
+    {
+      "start": 110.25,
+      "end": 111.55,
+      "text": " days. Thank you very much."
+    }
+  ],
+  "created_at": "2026-12-07T13:28:46.280941+08:00"
+}

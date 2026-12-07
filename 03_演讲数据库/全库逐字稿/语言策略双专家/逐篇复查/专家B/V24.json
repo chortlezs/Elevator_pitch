@@ -1,0 +1,61 @@
+{
+  "id": "V24",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "提问",
+      "quote": "What if their own customers could drive the growth?",
+      "occurrence": 0,
+      "reason": "假设问句引出转介绍模式。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LCOMP",
+      "label": "重述",
+      "quote": "It's a win-win for both. For brands, more sale, lower risk for shoppers, real rewards for real influence.",
+      "occurrence": 0,
+      "reason": "把双赢重述为双方具体收益。",
+      "uncertain": true
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "I hope to share more with you soon.",
+      "occurrence": 0,
+      "reason": "you面向当前听众。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "指令",
+      "quote": "Let's make growth simple.",
+      "occurrence": 0,
+      "reason": "邀请一起简化增长。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "Let's make growth simple.",
+      "occurrence": 0,
+      "reason": "let us纳入观众。",
+      "uncertain": false
+    }
+  ],
+  "notes": "SAS及项目名不同错识保留；公司定义句为产品基本介绍，未自动纳入定义。",
+  "self_review": {
+    "full_text_checked": true,
+    "changes": [
+      "删除诉诸共享知识：没有明确双方已知/公认的修辞提示，不能因常识性营销断言就算共享知识。"
+    ],
+    "review_note": "重读全文；word of mouth is trusted是论断而非明确共同知识诉诸，撤下；win win展开收益的重述保留。"
+  },
+  "cross_review": {
+    "note": "重读全文；word of mouth is trusted是论断而非明确共同知识诉诸，撤下；win win展开收益的重述保留。 交叉查看A本稿全部意见后，按原文调整了1项范围/功能/不确定说明。 当前保留指令、提问、观众指称、重述；1处仍待确认。",
+    "changes": [
+      "交叉核对后保留双方任一未消除的不确定：重述"
+    ]
+  }
+}

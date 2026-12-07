@@ -1,0 +1,32 @@
+{
+  "id": "V39",
+  "expert": "B",
+  "status": "done",
+  "annotations": [
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "you can click pictures of anything which is around you",
+      "occurrence": 0,
+      "reason": "you让观众代入拍照学习者。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "it will tell you what the thing is, how you can make that thing from scratch.",
+      "occurrence": 0,
+      "reason": "you描述观众可得指导。",
+      "uncertain": false
+    },
+    {
+      "dimension": "LENG",
+      "label": "观众指称",
+      "quote": "how you can fix it.",
+      "occurrence": 0,
+      "reason": "you描述观众可修复物品。",
+      "uncertain": false
+    }
+  ],
+  "notes": "why theres no AI是过去故事内自问，不直接指向当前听众，保守不标参与提问；公司/模型名称错识保留。"
+}
