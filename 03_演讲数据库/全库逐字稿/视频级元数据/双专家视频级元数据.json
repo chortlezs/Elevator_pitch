@@ -341,18 +341,24 @@
               "预录视频"
             ]
           },
-          "value": null,
-          "status": "待确认",
-          "evidence_status": "uncertain",
+          "value": "线下",
+          "status": "依据支持",
+          "evidence_status": "supported",
           "agreed": true,
-          "pending": true,
+          "pending": false,
           "alternatives": [
             "线下",
             "线上实时",
             "预录视频"
           ],
-          "discussion": "双方都缺原始交流形式的直接证据，缓存的拍摄剪辑记录不等于线下，也不等于预录投稿。；B撤回仅凭称呼/掌声/获奖录像推断现场的倾向；原交流形式缺直接证据，双方约定保持未知。",
-          "signature": "557e9e0e8b8e46204db78f321abf6160d508e1d2bba214b5cb1eb1fd648bf424"
+          "discussion": "双方都缺原始交流形式的直接证据，缓存的拍摄剪辑记录不等于线下，也不等于预录投稿。；B撤回仅凭称呼/掌声/获奖录像推断现场的倾向；原交流形式缺直接证据，双方约定保持未知。；补标依据：研究者确认 A01 所属 2026 PPG Millennium Café 同系列比赛的原交流形式为现场。 https://www.mri.psu.edu/news/videos/series/2026-ppg-millennium-cafe-elevator-pitch-winners-playlist",
+          "signature": "557e9e0e8b8e46204db78f321abf6160d508e1d2bba214b5cb1eb1fd648bf424",
+          "supplement": {
+            "value": "线下",
+            "evidence": "研究者确认 A01 所属 2026 PPG Millennium Café 同系列比赛的原交流形式为现场。",
+            "source": "https://www.mri.psu.edu/news/videos/series/2026-ppg-millennium-cafe-elevator-pitch-winners-playlist",
+            "researcher_confirmed": true
+          }
         }
       },
       "notes_a": "依据现有逐字稿与来源记录判读，本轮未播放视频或重新访问来源；未知项保留。",
@@ -627,18 +633,24 @@
               "预录视频"
             ]
           },
-          "value": null,
-          "status": "待确认",
-          "evidence_status": "uncertain",
+          "value": "线下",
+          "status": "依据支持",
+          "evidence_status": "supported",
           "agreed": true,
-          "pending": true,
+          "pending": false,
           "alternatives": [
             "线下",
             "线上实时",
             "预录视频"
           ],
-          "discussion": "双方都缺原始交流形式的直接证据，缓存的拍摄剪辑记录不等于线下，也不等于预录投稿。；B撤回仅凭称呼/掌声/获奖录像推断现场的倾向；原交流形式缺直接证据，双方约定保持未知。",
-          "signature": "6e27bada55df590abed2741eabf1813aaccd217c0e4fef7444200e7a15316436"
+          "discussion": "双方都缺原始交流形式的直接证据，缓存的拍摄剪辑记录不等于线下，也不等于预录投稿。；B撤回仅凭称呼/掌声/获奖录像推断现场的倾向；原交流形式缺直接证据，双方约定保持未知。；补标依据：研究者确认 A01 所属 2026 PPG Millennium Café 同系列比赛的原交流形式为现场。 https://www.mri.psu.edu/news/videos/series/2026-ppg-millennium-cafe-elevator-pitch-winners-playlist",
+          "signature": "6e27bada55df590abed2741eabf1813aaccd217c0e4fef7444200e7a15316436",
+          "supplement": {
+            "value": "线下",
+            "evidence": "研究者确认 A01 所属 2026 PPG Millennium Café 同系列比赛的原交流形式为现场。",
+            "source": "https://www.mri.psu.edu/news/videos/series/2026-ppg-millennium-cafe-elevator-pitch-winners-playlist",
+            "researcher_confirmed": true
+          }
         }
       },
       "notes_a": "依据现有逐字稿与来源记录判读，本轮未播放视频或重新访问来源；未知项保留。",
@@ -913,18 +925,24 @@
               "预录视频"
             ]
           },
-          "value": null,
-          "status": "待确认",
-          "evidence_status": "uncertain",
+          "value": "线下",
+          "status": "依据支持",
+          "evidence_status": "supported",
           "agreed": true,
-          "pending": true,
+          "pending": false,
           "alternatives": [
             "线下",
             "线上实时",
             "预录视频"
           ],
-          "discussion": "双方都缺原始交流形式的直接证据，缓存的拍摄剪辑记录不等于线下，也不等于预录投稿。；B撤回仅凭称呼/掌声/获奖录像推断现场的倾向；原交流形式缺直接证据，双方约定保持未知。",
-          "signature": "5dbc8d173e43b586561b1088009314cc3fe68ea2ebcf4762c1e2ef26b447163d"
+          "discussion": "双方都缺原始交流形式的直接证据，缓存的拍摄剪辑记录不等于线下，也不等于预录投稿。；B撤回仅凭称呼/掌声/获奖录像推断现场的倾向；原交流形式缺直接证据，双方约定保持未知。；补标依据：研究者确认 A01 所属 2026 PPG Millennium Café 同系列比赛的原交流形式为现场。 https://www.mri.psu.edu/news/videos/series/2026-ppg-millennium-cafe-elevator-pitch-winners-playlist",
+          "signature": "5dbc8d173e43b586561b1088009314cc3fe68ea2ebcf4762c1e2ef26b447163d",
+          "supplement": {
+            "value": "线下",
+            "evidence": "研究者确认 A01 所属 2026 PPG Millennium Café 同系列比赛的原交流形式为现场。",
+            "source": "https://www.mri.psu.edu/news/videos/series/2026-ppg-millennium-cafe-elevator-pitch-winners-playlist",
+            "researcher_confirmed": true
+          }
         }
       },
       "notes_a": "依据现有逐字稿与来源记录判读，本轮未播放视频或重新访问来源；未知项保留。",
@@ -1199,18 +1217,24 @@
               "预录视频"
             ]
           },
-          "value": null,
-          "status": "待确认",
-          "evidence_status": "uncertain",
+          "value": "线下",
+          "status": "依据支持",
+          "evidence_status": "supported",
           "agreed": true,
-          "pending": true,
+          "pending": false,
           "alternatives": [
             "线下",
             "线上实时",
             "预录视频"
           ],
-          "discussion": "双方都缺原始交流形式的直接证据，缓存的拍摄剪辑记录不等于线下，也不等于预录投稿。；B撤回仅凭称呼/掌声/获奖录像推断现场的倾向；原交流形式缺直接证据，双方约定保持未知。",
-          "signature": "56d72d07fa30a79dd59eb494e86b57c1b6cb36d98135fd472710e9a7096d5492"
+          "discussion": "双方都缺原始交流形式的直接证据，缓存的拍摄剪辑记录不等于线下，也不等于预录投稿。；B撤回仅凭称呼/掌声/获奖录像推断现场的倾向；原交流形式缺直接证据，双方约定保持未知。；补标依据：研究者确认 A01 所属 2026 PPG Millennium Café 同系列比赛的原交流形式为现场。 https://www.mri.psu.edu/news/videos/series/2026-ppg-millennium-cafe-elevator-pitch-winners-playlist",
+          "signature": "56d72d07fa30a79dd59eb494e86b57c1b6cb36d98135fd472710e9a7096d5492",
+          "supplement": {
+            "value": "线下",
+            "evidence": "研究者确认 A01 所属 2026 PPG Millennium Café 同系列比赛的原交流形式为现场。",
+            "source": "https://www.mri.psu.edu/news/videos/series/2026-ppg-millennium-cafe-elevator-pitch-winners-playlist",
+            "researcher_confirmed": true
+          }
         }
       },
       "notes_a": "依据现有逐字稿与来源记录判读，本轮未播放视频或重新访问来源；未知项保留。",
@@ -9154,18 +9178,24 @@
               "预录视频"
             ]
           },
-          "value": null,
-          "status": "待确认",
-          "evidence_status": "uncertain",
+          "value": "线下",
+          "status": "依据支持",
+          "evidence_status": "supported",
           "agreed": true,
-          "pending": true,
+          "pending": false,
           "alternatives": [
             "线下",
             "线上实时",
             "预录视频"
           ],
-          "discussion": "双方都缺原始交流形式的直接证据，缓存的拍摄剪辑记录不等于线下，也不等于预录投稿。；B撤回仅凭称呼/掌声/获奖录像推断现场的倾向；原交流形式缺直接证据，双方约定保持未知。",
-          "signature": "f3faecda737a4d544c9d5560a4c3af9c694183e9c759bdd55c1a8817fae33d7d"
+          "discussion": "双方都缺原始交流形式的直接证据，缓存的拍摄剪辑记录不等于线下，也不等于预录投稿。；B撤回仅凭称呼/掌声/获奖录像推断现场的倾向；原交流形式缺直接证据，双方约定保持未知。；补标依据：研究者确认 A01 所属 2026 PPG Millennium Café 同系列比赛的原交流形式为现场。 https://www.mri.psu.edu/news/videos/series/2026-ppg-millennium-cafe-elevator-pitch-winners-playlist",
+          "signature": "f3faecda737a4d544c9d5560a4c3af9c694183e9c759bdd55c1a8817fae33d7d",
+          "supplement": {
+            "value": "线下",
+            "evidence": "研究者确认 A01 所属 2026 PPG Millennium Café 同系列比赛的原交流形式为现场。",
+            "source": "https://www.mri.psu.edu/news/videos/series/2026-ppg-millennium-cafe-elevator-pitch-winners-playlist",
+            "researcher_confirmed": true
+          }
         }
       },
       "notes_a": "依据现有逐字稿与来源记录判读，本轮未播放视频或重新访问来源；未知项保留。",
@@ -9440,18 +9470,24 @@
               "预录视频"
             ]
           },
-          "value": null,
-          "status": "待确认",
-          "evidence_status": "uncertain",
+          "value": "线下",
+          "status": "依据支持",
+          "evidence_status": "supported",
           "agreed": true,
-          "pending": true,
+          "pending": false,
           "alternatives": [
             "线下",
             "线上实时",
             "预录视频"
           ],
-          "discussion": "双方都缺原始交流形式的直接证据，缓存的拍摄剪辑记录不等于线下，也不等于预录投稿。；B撤回仅凭称呼/掌声/获奖录像推断现场的倾向；原交流形式缺直接证据，双方约定保持未知。",
-          "signature": "510794e3974007ad8f7a63cd5855cbaef47c4c038ad7bbca4039011fc87df4b1"
+          "discussion": "双方都缺原始交流形式的直接证据，缓存的拍摄剪辑记录不等于线下，也不等于预录投稿。；B撤回仅凭称呼/掌声/获奖录像推断现场的倾向；原交流形式缺直接证据，双方约定保持未知。；补标依据：研究者确认 A01 所属 2026 PPG Millennium Café 同系列比赛的原交流形式为现场。 https://www.mri.psu.edu/news/videos/series/2026-ppg-millennium-cafe-elevator-pitch-winners-playlist",
+          "signature": "510794e3974007ad8f7a63cd5855cbaef47c4c038ad7bbca4039011fc87df4b1",
+          "supplement": {
+            "value": "线下",
+            "evidence": "研究者确认 A01 所属 2026 PPG Millennium Café 同系列比赛的原交流形式为现场。",
+            "source": "https://www.mri.psu.edu/news/videos/series/2026-ppg-millennium-cafe-elevator-pitch-winners-playlist",
+            "researcher_confirmed": true
+          }
         }
       },
       "notes_a": "依据现有逐字稿与来源记录判读，本轮未播放视频或重新访问来源；未知项保留。",
@@ -9726,18 +9762,24 @@
               "预录视频"
             ]
           },
-          "value": null,
-          "status": "待确认",
-          "evidence_status": "uncertain",
+          "value": "线下",
+          "status": "依据支持",
+          "evidence_status": "supported",
           "agreed": true,
-          "pending": true,
+          "pending": false,
           "alternatives": [
             "线下",
             "线上实时",
             "预录视频"
           ],
-          "discussion": "双方都缺原始交流形式的直接证据，缓存的拍摄剪辑记录不等于线下，也不等于预录投稿。；B撤回仅凭称呼/掌声/获奖录像推断现场的倾向；原交流形式缺直接证据，双方约定保持未知。",
-          "signature": "791c0c43d9c5a218191b95cc9e295fa3226f0c5df2b188edbaaa32b228423f0d"
+          "discussion": "双方都缺原始交流形式的直接证据，缓存的拍摄剪辑记录不等于线下，也不等于预录投稿。；B撤回仅凭称呼/掌声/获奖录像推断现场的倾向；原交流形式缺直接证据，双方约定保持未知。；补标依据：研究者确认 A01 所属 2026 PPG Millennium Café 同系列比赛的原交流形式为现场。 https://www.mri.psu.edu/news/videos/series/2026-ppg-millennium-cafe-elevator-pitch-winners-playlist",
+          "signature": "791c0c43d9c5a218191b95cc9e295fa3226f0c5df2b188edbaaa32b228423f0d",
+          "supplement": {
+            "value": "线下",
+            "evidence": "研究者确认 A01 所属 2026 PPG Millennium Café 同系列比赛的原交流形式为现场。",
+            "source": "https://www.mri.psu.edu/news/videos/series/2026-ppg-millennium-cafe-elevator-pitch-winners-playlist",
+            "researcher_confirmed": true
+          }
         }
       },
       "notes_a": "依据现有逐字稿与来源记录判读，本轮未播放视频或重新访问来源；未知项保留。",
@@ -11705,17 +11747,22 @@
               "普通听众"
             ]
           },
-          "value": null,
-          "status": "待确认",
-          "evidence_status": "uncertain",
+          "value": "普通听众",
+          "status": "依据支持",
+          "evidence_status": "supported",
           "agreed": true,
-          "pending": true,
+          "pending": false,
           "alternatives": [
             "有一定专业知识的非专家",
             "普通听众"
           ],
-          "discussion": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。；B核对双方知识构成依据后无法排除候选，保留未知；不把目标客户身份或通俗表达当实际受众专业程度。",
-          "signature": "07067903857d2bbcd513a5278725aef537c962b27043d012a435f3fdd6d2812e"
+          "discussion": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。；B核对双方知识构成依据后无法排除候选，保留未知；不把目标客户身份或通俗表达当实际受众专业程度。；补标依据：ASCB 的 2023 年赛事说明明确要求避免术语，让视频面向广泛受众，并将目标听众描述为非专业人士。标签指面向对象。 https://www.ascb.org/society-news/elevator-speech-video-contest-what-amazon-com-can-teach-us-about-cell-protein-delivery-systems-2/",
+          "signature": "07067903857d2bbcd513a5278725aef537c962b27043d012a435f3fdd6d2812e",
+          "supplement": {
+            "value": "普通听众",
+            "evidence": "ASCB 的 2023 年赛事说明明确要求避免术语，让视频面向广泛受众，并将目标听众描述为非专业人士。标签指面向对象。",
+            "source": "https://www.ascb.org/society-news/elevator-speech-video-contest-what-amazon-com-can-teach-us-about-cell-protein-delivery-systems-2/"
+          }
         },
         "audience_size": {
           "a": {
@@ -11976,17 +12023,22 @@
               "普通听众"
             ]
           },
-          "value": null,
-          "status": "待确认",
-          "evidence_status": "uncertain",
+          "value": "普通听众",
+          "status": "依据支持",
+          "evidence_status": "supported",
           "agreed": true,
-          "pending": true,
+          "pending": false,
           "alternatives": [
             "有一定专业知识的非专家",
             "普通听众"
           ],
-          "discussion": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。；B核对双方知识构成依据后无法排除候选，保留未知；不把目标客户身份或通俗表达当实际受众专业程度。",
-          "signature": "8e90dd81acae50330efdb9a16b92e689202ad01d9a54819e4c8fc4b60fbd9b27"
+          "discussion": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。；B核对双方知识构成依据后无法排除候选，保留未知；不把目标客户身份或通俗表达当实际受众专业程度。；补标依据：ASCB 的 2023 年赛事说明明确要求避免术语，让视频面向广泛受众，并将目标听众描述为非专业人士。标签指面向对象。 https://www.ascb.org/society-news/elevator-speech-video-contest-what-amazon-com-can-teach-us-about-cell-protein-delivery-systems-2/",
+          "signature": "8e90dd81acae50330efdb9a16b92e689202ad01d9a54819e4c8fc4b60fbd9b27",
+          "supplement": {
+            "value": "普通听众",
+            "evidence": "ASCB 的 2023 年赛事说明明确要求避免术语，让视频面向广泛受众，并将目标听众描述为非专业人士。标签指面向对象。",
+            "source": "https://www.ascb.org/society-news/elevator-speech-video-contest-what-amazon-com-can-teach-us-about-cell-protein-delivery-systems-2/"
+          }
         },
         "audience_size": {
           "a": {
@@ -12263,17 +12315,22 @@
               "普通听众"
             ]
           },
-          "value": null,
-          "status": "待确认",
-          "evidence_status": "uncertain",
+          "value": "普通听众",
+          "status": "依据支持",
+          "evidence_status": "supported",
           "agreed": true,
-          "pending": true,
+          "pending": false,
           "alternatives": [
             "普通听众",
             "有一定专业知识的非专家"
           ],
-          "discussion": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。；B核对双方知识构成依据后无法排除候选，保留未知；不把目标客户身份或通俗表达当实际受众专业程度。",
-          "signature": "f6c9ac2cc84815528550bb167590f5ed21e562fca8625789399e28a6c5b76529"
+          "discussion": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。；B核对双方知识构成依据后无法排除候选，保留未知；不把目标客户身份或通俗表达当实际受众专业程度。；补标依据：Georgetown 的官方赛事说明及 2021 年视频区明确要求面向 general audience。 https://physics.georgetown.edu/reu-videos/",
+          "signature": "f6c9ac2cc84815528550bb167590f5ed21e562fca8625789399e28a6c5b76529",
+          "supplement": {
+            "value": "普通听众",
+            "evidence": "Georgetown 的官方赛事说明及 2021 年视频区明确要求面向 general audience。",
+            "source": "https://physics.georgetown.edu/reu-videos/"
+          }
         },
         "audience_size": {
           "a": {
@@ -12371,19 +12428,24 @@
               "竞赛"
             ]
           },
-          "value": null,
-          "status": "待确认",
-          "evidence_status": "uncertain",
+          "value": "竞赛",
+          "status": "依据支持",
+          "evidence_status": "supported",
           "agreed": true,
-          "pending": true,
+          "pending": false,
           "alternatives": [
             "非正式",
             "半正式",
             "正式",
             "竞赛"
           ],
-          "discussion": "官网REU Videos能支持研究传播，但无明确竞赛证据；正式程度也未见直接场景。；B检查REU研究视频目录没有明确竞赛证据，撤回先前单推正式；正式与竞赛待来源补证。",
-          "signature": "400b948d21dc3185a0880516e33d7d8b599cf92811392660c9cdafed4a0763a6"
+          "discussion": "官网REU Videos能支持研究传播，但无明确竞赛证据；正式程度也未见直接场景。；B检查REU研究视频目录没有明确竞赛证据，撤回先前单推正式；正式与竞赛待来源补证。；补标依据：Georgetown 物理系官方赛事页说明 Two Minute REU competition 并列出 2021 年作品。 https://physics.georgetown.edu/reu-videos/",
+          "signature": "400b948d21dc3185a0880516e33d7d8b599cf92811392660c9cdafed4a0763a6",
+          "supplement": {
+            "value": "竞赛",
+            "evidence": "Georgetown 物理系官方赛事页说明 Two Minute REU competition 并列出 2021 年作品。",
+            "source": "https://physics.georgetown.edu/reu-videos/"
+          }
         },
         "duration": {
           "a": {
@@ -14374,18 +14436,23 @@
               "预录视频"
             ]
           },
-          "value": null,
-          "status": "待确认",
-          "evidence_status": "uncertain",
+          "value": "线下",
+          "status": "依据支持",
+          "evidence_status": "supported",
           "agreed": true,
-          "pending": true,
+          "pending": false,
           "alternatives": [
             "线下",
             "线上实时",
             "预录视频"
           ],
-          "discussion": "双方复核后认为现有赛事/称呼/掌声/成品录像记录不足以唯一确定原交流形式；不以上传或not_live推断。；B撤回仅凭称呼/掌声/获奖录像推断现场的倾向；原交流形式缺直接证据，双方约定保持未知。",
-          "signature": "4fd992340c292661431ef6ae8cce137ecc63455d401095480533d7a5d5cfb86d"
+          "discussion": "双方复核后认为现有赛事/称呼/掌声/成品录像记录不足以唯一确定原交流形式；不以上传或not_live推断。；B撤回仅凭称呼/掌声/获奖录像推断现场的倾向；原交流形式缺直接证据，双方约定保持未知。；补标依据：主办方竞赛规则说明 2025-03-21 参赛者在评委面前演讲，校方活动页将当日活动地点列为实体校内教学中心。 https://uthscsa.edu/biomedical-sciences/student-life/biomed-careerfest/elevator-pitch-contest；https://events.uthscsa.edu/event/2025-biomed-career-fest",
+          "signature": "4fd992340c292661431ef6ae8cce137ecc63455d401095480533d7a5d5cfb86d",
+          "supplement": {
+            "value": "线下",
+            "evidence": "主办方竞赛规则说明 2025-03-21 参赛者在评委面前演讲，校方活动页将当日活动地点列为实体校内教学中心。",
+            "source": "https://uthscsa.edu/biomedical-sciences/student-life/biomed-careerfest/elevator-pitch-contest；https://events.uthscsa.edu/event/2025-biomed-career-fest"
+          }
         }
       },
       "notes_a": "依据现有逐字稿与来源记录判读，本轮未播放视频或重新访问来源；未知项保留。",
@@ -23496,19 +23563,24 @@
               "有一定专业知识的非专家"
             ]
           },
-          "value": null,
-          "status": "待确认",
-          "evidence_status": "uncertain",
+          "value": "普通听众",
+          "status": "依据支持",
+          "evidence_status": "supported",
           "agreed": true,
-          "pending": true,
+          "pending": false,
           "alternatives": [
             "有一定专业知识的非专家",
             "普通听众",
             "同领域同行",
             "同细分领域同行"
           ],
-          "discussion": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。；B核对双方知识构成依据后无法排除候选，保留未知；不把目标客户身份或通俗表达当实际受众专业程度。",
-          "signature": "8f22cf06727a392a2cf4332be2b0a9b208cdfef9d03f867cd4319dfabab4e55f"
+          "discussion": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。；B核对双方知识构成依据后无法排除候选，保留未知；不把目标客户身份或通俗表达当实际受众专业程度。；补标依据：Middlesex University 官方 15 条 WYBI 视频展映向公众开放，邀请公众看这些原视频并为人民选择奖投票。仅指视频展映公众受众，评委受众与受众总规模另待核实。 https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "signature": "8f22cf06727a392a2cf4332be2b0a9b208cdfef9d03f867cd4319dfabab4e55f",
+          "supplement": {
+            "value": "普通听众",
+            "evidence": "Middlesex University 官方 15 条 WYBI 视频展映向公众开放，邀请公众看这些原视频并为人民选择奖投票。仅指视频展映公众受众，评委受众与受众总规模另待核实。",
+            "source": "https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722"
+          }
         },
         "audience_size": {
           "a": {
@@ -23769,19 +23841,24 @@
               "有一定专业知识的非专家"
             ]
           },
-          "value": null,
-          "status": "待确认",
-          "evidence_status": "uncertain",
+          "value": "普通听众",
+          "status": "依据支持",
+          "evidence_status": "supported",
           "agreed": true,
-          "pending": true,
+          "pending": false,
           "alternatives": [
             "有一定专业知识的非专家",
             "普通听众",
             "同领域同行",
             "同细分领域同行"
           ],
-          "discussion": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。；B核对双方知识构成依据后无法排除候选，保留未知；不把目标客户身份或通俗表达当实际受众专业程度。",
-          "signature": "1b1946ff097bc7cf84b7339a72771003b28eb0079c02de39a0f4e456a6d5b1ab"
+          "discussion": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。；B核对双方知识构成依据后无法排除候选，保留未知；不把目标客户身份或通俗表达当实际受众专业程度。；补标依据：Middlesex University 官方 15 条 WYBI 视频展映向公众开放，邀请公众看这些原视频并为人民选择奖投票。仅指视频展映公众受众，评委受众与受众总规模另待核实。 https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "signature": "1b1946ff097bc7cf84b7339a72771003b28eb0079c02de39a0f4e456a6d5b1ab",
+          "supplement": {
+            "value": "普通听众",
+            "evidence": "Middlesex University 官方 15 条 WYBI 视频展映向公众开放，邀请公众看这些原视频并为人民选择奖投票。仅指视频展映公众受众，评委受众与受众总规模另待核实。",
+            "source": "https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722"
+          }
         },
         "audience_size": {
           "a": {
@@ -24043,19 +24120,24 @@
               "有一定专业知识的非专家"
             ]
           },
-          "value": null,
-          "status": "待确认",
-          "evidence_status": "uncertain",
+          "value": "普通听众",
+          "status": "依据支持",
+          "evidence_status": "supported",
           "agreed": true,
-          "pending": true,
+          "pending": false,
           "alternatives": [
             "有一定专业知识的非专家",
             "普通听众",
             "同领域同行",
             "同细分领域同行"
           ],
-          "discussion": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。；B核对双方知识构成依据后无法排除候选，保留未知；不把目标客户身份或通俗表达当实际受众专业程度。",
-          "signature": "2238a1c29dd1e8b7f7d7d68b9ece84233dee233973e66df1e032d1c56fbf32bf"
+          "discussion": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。；B核对双方知识构成依据后无法排除候选，保留未知；不把目标客户身份或通俗表达当实际受众专业程度。；补标依据：Middlesex University 官方 15 条 WYBI 视频展映向公众开放，邀请公众看这些原视频并为人民选择奖投票。仅指视频展映公众受众，评委受众与受众总规模另待核实。 https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "signature": "2238a1c29dd1e8b7f7d7d68b9ece84233dee233973e66df1e032d1c56fbf32bf",
+          "supplement": {
+            "value": "普通听众",
+            "evidence": "Middlesex University 官方 15 条 WYBI 视频展映向公众开放，邀请公众看这些原视频并为人民选择奖投票。仅指视频展映公众受众，评委受众与受众总规模另待核实。",
+            "source": "https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722"
+          }
         },
         "audience_size": {
           "a": {
@@ -24317,19 +24399,24 @@
               "有一定专业知识的非专家"
             ]
           },
-          "value": null,
-          "status": "待确认",
-          "evidence_status": "uncertain",
+          "value": "普通听众",
+          "status": "依据支持",
+          "evidence_status": "supported",
           "agreed": true,
-          "pending": true,
+          "pending": false,
           "alternatives": [
             "有一定专业知识的非专家",
             "普通听众",
             "同领域同行",
             "同细分领域同行"
           ],
-          "discussion": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。；B核对双方知识构成依据后无法排除候选，保留未知；不把目标客户身份或通俗表达当实际受众专业程度。",
-          "signature": "fdb13bc35b9253dc92ee9c6fb30c9b959989a8e98ac8eb3dd6024508ba8d4bb6"
+          "discussion": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。；B核对双方知识构成依据后无法排除候选，保留未知；不把目标客户身份或通俗表达当实际受众专业程度。；补标依据：Middlesex University 官方 15 条 WYBI 视频展映向公众开放，邀请公众看这些原视频并为人民选择奖投票。仅指视频展映公众受众，评委受众与受众总规模另待核实。 https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "signature": "fdb13bc35b9253dc92ee9c6fb30c9b959989a8e98ac8eb3dd6024508ba8d4bb6",
+          "supplement": {
+            "value": "普通听众",
+            "evidence": "Middlesex University 官方 15 条 WYBI 视频展映向公众开放，邀请公众看这些原视频并为人民选择奖投票。仅指视频展映公众受众，评委受众与受众总规模另待核实。",
+            "source": "https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722"
+          }
         },
         "audience_size": {
           "a": {
@@ -24591,19 +24678,24 @@
               "有一定专业知识的非专家"
             ]
           },
-          "value": null,
-          "status": "待确认",
-          "evidence_status": "uncertain",
+          "value": "普通听众",
+          "status": "依据支持",
+          "evidence_status": "supported",
           "agreed": true,
-          "pending": true,
+          "pending": false,
           "alternatives": [
             "有一定专业知识的非专家",
             "普通听众",
             "同领域同行",
             "同细分领域同行"
           ],
-          "discussion": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。；B核对双方知识构成依据后无法排除候选，保留未知；不把目标客户身份或通俗表达当实际受众专业程度。",
-          "signature": "f7a0f6dfa58bd4b3eca8f4e39bbeb650887e6e090c88fadfb34ebffbb097a793"
+          "discussion": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。；B核对双方知识构成依据后无法排除候选，保留未知；不把目标客户身份或通俗表达当实际受众专业程度。；补标依据：Middlesex University 官方 15 条 WYBI 视频展映向公众开放，邀请公众看这些原视频并为人民选择奖投票。仅指视频展映公众受众，评委受众与受众总规模另待核实。 https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "signature": "f7a0f6dfa58bd4b3eca8f4e39bbeb650887e6e090c88fadfb34ebffbb097a793",
+          "supplement": {
+            "value": "普通听众",
+            "evidence": "Middlesex University 官方 15 条 WYBI 视频展映向公众开放，邀请公众看这些原视频并为人民选择奖投票。仅指视频展映公众受众，评委受众与受众总规模另待核实。",
+            "source": "https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722"
+          }
         },
         "audience_size": {
           "a": {
@@ -24865,19 +24957,24 @@
               "有一定专业知识的非专家"
             ]
           },
-          "value": null,
-          "status": "待确认",
-          "evidence_status": "uncertain",
+          "value": "普通听众",
+          "status": "依据支持",
+          "evidence_status": "supported",
           "agreed": true,
-          "pending": true,
+          "pending": false,
           "alternatives": [
             "有一定专业知识的非专家",
             "普通听众",
             "同领域同行",
             "同细分领域同行"
           ],
-          "discussion": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。；B核对双方知识构成依据后无法排除候选，保留未知；不把目标客户身份或通俗表达当实际受众专业程度。",
-          "signature": "1528f0b9669ff8bcd090acd15cdd294463ef210d93a0b42777395f8ba391fdd2"
+          "discussion": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。；B核对双方知识构成依据后无法排除候选，保留未知；不把目标客户身份或通俗表达当实际受众专业程度。；补标依据：Middlesex University 官方 15 条 WYBI 视频展映向公众开放，邀请公众看这些原视频并为人民选择奖投票。仅指视频展映公众受众，评委受众与受众总规模另待核实。 https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "signature": "1528f0b9669ff8bcd090acd15cdd294463ef210d93a0b42777395f8ba391fdd2",
+          "supplement": {
+            "value": "普通听众",
+            "evidence": "Middlesex University 官方 15 条 WYBI 视频展映向公众开放，邀请公众看这些原视频并为人民选择奖投票。仅指视频展映公众受众，评委受众与受众总规模另待核实。",
+            "source": "https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722"
+          }
         },
         "audience_size": {
           "a": {
@@ -25139,19 +25236,24 @@
               "有一定专业知识的非专家"
             ]
           },
-          "value": null,
-          "status": "待确认",
-          "evidence_status": "uncertain",
+          "value": "普通听众",
+          "status": "依据支持",
+          "evidence_status": "supported",
           "agreed": true,
-          "pending": true,
+          "pending": false,
           "alternatives": [
             "有一定专业知识的非专家",
             "普通听众",
             "同领域同行",
             "同细分领域同行"
           ],
-          "discussion": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。；B核对双方知识构成依据后无法排除候选，保留未知；不把目标客户身份或通俗表达当实际受众专业程度。",
-          "signature": "daae053a3bf2978a36e966298221657257dc9c0c2a50507c8719d4f8ad66dcb8"
+          "discussion": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。；B核对双方知识构成依据后无法排除候选，保留未知；不把目标客户身份或通俗表达当实际受众专业程度。；补标依据：Middlesex University 官方 15 条 WYBI 视频展映向公众开放，邀请公众看这些原视频并为人民选择奖投票。仅指视频展映公众受众，评委受众与受众总规模另待核实。 https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "signature": "daae053a3bf2978a36e966298221657257dc9c0c2a50507c8719d4f8ad66dcb8",
+          "supplement": {
+            "value": "普通听众",
+            "evidence": "Middlesex University 官方 15 条 WYBI 视频展映向公众开放，邀请公众看这些原视频并为人民选择奖投票。仅指视频展映公众受众，评委受众与受众总规模另待核实。",
+            "source": "https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722"
+          }
         },
         "audience_size": {
           "a": {
@@ -25413,19 +25515,24 @@
               "有一定专业知识的非专家"
             ]
           },
-          "value": null,
-          "status": "待确认",
-          "evidence_status": "uncertain",
+          "value": "普通听众",
+          "status": "依据支持",
+          "evidence_status": "supported",
           "agreed": true,
-          "pending": true,
+          "pending": false,
           "alternatives": [
             "有一定专业知识的非专家",
             "普通听众",
             "同领域同行",
             "同细分领域同行"
           ],
-          "discussion": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。；B核对双方知识构成依据后无法排除候选，保留未知；不把目标客户身份或通俗表达当实际受众专业程度。",
-          "signature": "fb5028e8a31e132f0e951a7531272d226d44797a411565665db3734e8be3d5b0"
+          "discussion": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。；B核对双方知识构成依据后无法排除候选，保留未知；不把目标客户身份或通俗表达当实际受众专业程度。；补标依据：Middlesex University 官方 15 条 WYBI 视频展映向公众开放，邀请公众看这些原视频并为人民选择奖投票。仅指视频展映公众受众，评委受众与受众总规模另待核实。 https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "signature": "fb5028e8a31e132f0e951a7531272d226d44797a411565665db3734e8be3d5b0",
+          "supplement": {
+            "value": "普通听众",
+            "evidence": "Middlesex University 官方 15 条 WYBI 视频展映向公众开放，邀请公众看这些原视频并为人民选择奖投票。仅指视频展映公众受众，评委受众与受众总规模另待核实。",
+            "source": "https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722"
+          }
         },
         "audience_size": {
           "a": {
@@ -25687,19 +25794,24 @@
               "有一定专业知识的非专家"
             ]
           },
-          "value": null,
-          "status": "待确认",
-          "evidence_status": "uncertain",
+          "value": "普通听众",
+          "status": "依据支持",
+          "evidence_status": "supported",
           "agreed": true,
-          "pending": true,
+          "pending": false,
           "alternatives": [
             "有一定专业知识的非专家",
             "普通听众",
             "同领域同行",
             "同细分领域同行"
           ],
-          "discussion": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。；B核对双方知识构成依据后无法排除候选，保留未知；不把目标客户身份或通俗表达当实际受众专业程度。",
-          "signature": "630785663ecb2bd08bca90dd145ecc6c932404d34e1b93648d751a238916ca86"
+          "discussion": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。；B核对双方知识构成依据后无法排除候选，保留未知；不把目标客户身份或通俗表达当实际受众专业程度。；补标依据：Middlesex University 官方 15 条 WYBI 视频展映向公众开放，邀请公众看这些原视频并为人民选择奖投票。仅指视频展映公众受众，评委受众与受众总规模另待核实。 https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "signature": "630785663ecb2bd08bca90dd145ecc6c932404d34e1b93648d751a238916ca86",
+          "supplement": {
+            "value": "普通听众",
+            "evidence": "Middlesex University 官方 15 条 WYBI 视频展映向公众开放，邀请公众看这些原视频并为人民选择奖投票。仅指视频展映公众受众，评委受众与受众总规模另待核实。",
+            "source": "https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722"
+          }
         },
         "audience_size": {
           "a": {
@@ -25961,19 +26073,24 @@
               "有一定专业知识的非专家"
             ]
           },
-          "value": null,
-          "status": "待确认",
-          "evidence_status": "uncertain",
+          "value": "普通听众",
+          "status": "依据支持",
+          "evidence_status": "supported",
           "agreed": true,
-          "pending": true,
+          "pending": false,
           "alternatives": [
             "有一定专业知识的非专家",
             "普通听众",
             "同领域同行",
             "同细分领域同行"
           ],
-          "discussion": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。；B核对双方知识构成依据后无法排除候选，保留未知；不把目标客户身份或通俗表达当实际受众专业程度。",
-          "signature": "4203c25698c9d5d19362bf7bc2f37d393e8d1581d22e2d6cecbc0bc85d6233ca"
+          "discussion": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。；B核对双方知识构成依据后无法排除候选，保留未知；不把目标客户身份或通俗表达当实际受众专业程度。；补标依据：Middlesex University 官方 15 条 WYBI 视频展映向公众开放，邀请公众看这些原视频并为人民选择奖投票。仅指视频展映公众受众，评委受众与受众总规模另待核实。 https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "signature": "4203c25698c9d5d19362bf7bc2f37d393e8d1581d22e2d6cecbc0bc85d6233ca",
+          "supplement": {
+            "value": "普通听众",
+            "evidence": "Middlesex University 官方 15 条 WYBI 视频展映向公众开放，邀请公众看这些原视频并为人民选择奖投票。仅指视频展映公众受众，评委受众与受众总规模另待核实。",
+            "source": "https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722"
+          }
         },
         "audience_size": {
           "a": {
@@ -26235,19 +26352,24 @@
               "有一定专业知识的非专家"
             ]
           },
-          "value": null,
-          "status": "待确认",
-          "evidence_status": "uncertain",
+          "value": "普通听众",
+          "status": "依据支持",
+          "evidence_status": "supported",
           "agreed": true,
-          "pending": true,
+          "pending": false,
           "alternatives": [
             "有一定专业知识的非专家",
             "普通听众",
             "同领域同行",
             "同细分领域同行"
           ],
-          "discussion": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。；B核对双方知识构成依据后无法排除候选，保留未知；不把目标客户身份或通俗表达当实际受众专业程度。",
-          "signature": "34ab75f236450de275473bb813d3a8883f7d5809009fd7a7dd56935c1aec8727"
+          "discussion": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。；B核对双方知识构成依据后无法排除候选，保留未知；不把目标客户身份或通俗表达当实际受众专业程度。；补标依据：Middlesex University 官方 15 条 WYBI 视频展映向公众开放，邀请公众看这些原视频并为人民选择奖投票。仅指视频展映公众受众，评委受众与受众总规模另待核实。 https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "signature": "34ab75f236450de275473bb813d3a8883f7d5809009fd7a7dd56935c1aec8727",
+          "supplement": {
+            "value": "普通听众",
+            "evidence": "Middlesex University 官方 15 条 WYBI 视频展映向公众开放，邀请公众看这些原视频并为人民选择奖投票。仅指视频展映公众受众，评委受众与受众总规模另待核实。",
+            "source": "https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722"
+          }
         },
         "audience_size": {
           "a": {
@@ -26509,19 +26631,24 @@
               "有一定专业知识的非专家"
             ]
           },
-          "value": null,
-          "status": "待确认",
-          "evidence_status": "uncertain",
+          "value": "普通听众",
+          "status": "依据支持",
+          "evidence_status": "supported",
           "agreed": true,
-          "pending": true,
+          "pending": false,
           "alternatives": [
             "有一定专业知识的非专家",
             "普通听众",
             "同领域同行",
             "同细分领域同行"
           ],
-          "discussion": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。；B核对双方知识构成依据后无法排除候选，保留未知；不把目标客户身份或通俗表达当实际受众专业程度。",
-          "signature": "91ec8ca45e4f601e9c30b85e5d54b06ca5b140fa3942da6ca903cd14f75088c2"
+          "discussion": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。；B核对双方知识构成依据后无法排除候选，保留未知；不把目标客户身份或通俗表达当实际受众专业程度。；补标依据：Middlesex University 官方 15 条 WYBI 视频展映向公众开放，邀请公众看这些原视频并为人民选择奖投票。仅指视频展映公众受众，评委受众与受众总规模另待核实。 https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "signature": "91ec8ca45e4f601e9c30b85e5d54b06ca5b140fa3942da6ca903cd14f75088c2",
+          "supplement": {
+            "value": "普通听众",
+            "evidence": "Middlesex University 官方 15 条 WYBI 视频展映向公众开放，邀请公众看这些原视频并为人民选择奖投票。仅指视频展映公众受众，评委受众与受众总规模另待核实。",
+            "source": "https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722"
+          }
         },
         "audience_size": {
           "a": {
@@ -26783,19 +26910,24 @@
               "有一定专业知识的非专家"
             ]
           },
-          "value": null,
-          "status": "待确认",
-          "evidence_status": "uncertain",
+          "value": "普通听众",
+          "status": "依据支持",
+          "evidence_status": "supported",
           "agreed": true,
-          "pending": true,
+          "pending": false,
           "alternatives": [
             "有一定专业知识的非专家",
             "普通听众",
             "同领域同行",
             "同细分领域同行"
           ],
-          "discussion": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。；B核对双方知识构成依据后无法排除候选，保留未知；不把目标客户身份或通俗表达当实际受众专业程度。",
-          "signature": "86bad15ebe9a95cbc50f4b3499a4aa06367f7e69e1bfd524131cc7648eed5db7"
+          "discussion": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。；B核对双方知识构成依据后无法排除候选，保留未知；不把目标客户身份或通俗表达当实际受众专业程度。；补标依据：Middlesex University 官方 15 条 WYBI 视频展映向公众开放，邀请公众看这些原视频并为人民选择奖投票。仅指视频展映公众受众，评委受众与受众总规模另待核实。 https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "signature": "86bad15ebe9a95cbc50f4b3499a4aa06367f7e69e1bfd524131cc7648eed5db7",
+          "supplement": {
+            "value": "普通听众",
+            "evidence": "Middlesex University 官方 15 条 WYBI 视频展映向公众开放，邀请公众看这些原视频并为人民选择奖投票。仅指视频展映公众受众，评委受众与受众总规模另待核实。",
+            "source": "https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722"
+          }
         },
         "audience_size": {
           "a": {
@@ -27057,19 +27189,24 @@
               "有一定专业知识的非专家"
             ]
           },
-          "value": null,
-          "status": "待确认",
-          "evidence_status": "uncertain",
+          "value": "普通听众",
+          "status": "依据支持",
+          "evidence_status": "supported",
           "agreed": true,
-          "pending": true,
+          "pending": false,
           "alternatives": [
             "有一定专业知识的非专家",
             "普通听众",
             "同领域同行",
             "同细分领域同行"
           ],
-          "discussion": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。；B核对双方知识构成依据后无法排除候选，保留未知；不把目标客户身份或通俗表达当实际受众专业程度。",
-          "signature": "aa913aa5cdbbb23a8ce23e5d0d5f0cbcb6e5a36935ca1fc8931b32a6eaa42d9c"
+          "discussion": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。；B核对双方知识构成依据后无法排除候选，保留未知；不把目标客户身份或通俗表达当实际受众专业程度。；补标依据：Middlesex University 官方 15 条 WYBI 视频展映向公众开放，邀请公众看这些原视频并为人民选择奖投票。仅指视频展映公众受众，评委受众与受众总规模另待核实。 https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "signature": "aa913aa5cdbbb23a8ce23e5d0d5f0cbcb6e5a36935ca1fc8931b32a6eaa42d9c",
+          "supplement": {
+            "value": "普通听众",
+            "evidence": "Middlesex University 官方 15 条 WYBI 视频展映向公众开放，邀请公众看这些原视频并为人民选择奖投票。仅指视频展映公众受众，评委受众与受众总规模另待核实。",
+            "source": "https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722"
+          }
         },
         "audience_size": {
           "a": {
@@ -27331,19 +27468,24 @@
               "有一定专业知识的非专家"
             ]
           },
-          "value": null,
-          "status": "待确认",
-          "evidence_status": "uncertain",
+          "value": "普通听众",
+          "status": "依据支持",
+          "evidence_status": "supported",
           "agreed": true,
-          "pending": true,
+          "pending": false,
           "alternatives": [
             "有一定专业知识的非专家",
             "普通听众",
             "同领域同行",
             "同细分领域同行"
           ],
-          "discussion": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。；B核对双方知识构成依据后无法排除候选，保留未知；不把目标客户身份或通俗表达当实际受众专业程度。",
-          "signature": "e698dcd51c1b3e64a90ef15a2b98ae998aace52787616ccc419e6b236d6a94b1"
+          "discussion": "双方讨论后认为实际/目标听众知识构成缺直接证据，不能从通俗表达或商业竞赛角色直接决定；保留独立候选。；B核对双方知识构成依据后无法排除候选，保留未知；不把目标客户身份或通俗表达当实际受众专业程度。；补标依据：Middlesex University 官方 15 条 WYBI 视频展映向公众开放，邀请公众看这些原视频并为人民选择奖投票。仅指视频展映公众受众，评委受众与受众总规模另待核实。 https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722",
+          "signature": "e698dcd51c1b3e64a90ef15a2b98ae998aace52787616ccc419e6b236d6a94b1",
+          "supplement": {
+            "value": "普通听众",
+            "evidence": "Middlesex University 官方 15 条 WYBI 视频展映向公众开放，邀请公众看这些原视频并为人民选择奖投票。仅指视频展映公众受众，评委受众与受众总规模另待核实。",
+            "source": "https://www.play.mdx.ac.uk/channel/WYBI%2B60-Second%2BBusiness%2BPitch%2BShowcase/411068722"
+          }
         },
         "audience_size": {
           "a": {
@@ -29972,18 +30114,23 @@
               "预录视频"
             ]
           },
-          "value": null,
-          "status": "待确认",
-          "evidence_status": "uncertain",
+          "value": "线下",
+          "status": "依据支持",
+          "evidence_status": "supported",
           "agreed": true,
-          "pending": true,
+          "pending": false,
           "alternatives": [
             "线下",
             "线上实时",
             "预录视频"
           ],
-          "discussion": "双方复核后认为现有赛事/称呼/掌声/成品录像记录不足以唯一确定原交流形式；不以上传或not_live推断。；B撤回仅凭称呼/掌声/获奖录像推断现场的倾向；原交流形式缺直接证据，双方约定保持未知。",
-          "signature": "4a714accffed3837b3a7a8a1408d0337d8de53c56e1dda19da244b513ba9fb63"
+          "discussion": "双方复核后认为现有赛事/称呼/掌声/成品录像记录不足以唯一确定原交流形式；不以上传或not_live推断。；B撤回仅凭称呼/掌声/获奖录像推断现场的倾向；原交流形式缺直接证据，双方约定保持未知。；补标依据：2018大学官方赛事视频，库内13.73–16.96秒画面显示单人站于现场讲台前对着会场讲话。 https://www.youtube.com/watch?v=SA5eYjdijvI",
+          "signature": "4a714accffed3837b3a7a8a1408d0337d8de53c56e1dda19da244b513ba9fb63",
+          "supplement": {
+            "value": "线下",
+            "evidence": "2018大学官方赛事视频，库内13.73–16.96秒画面显示单人站于现场讲台前对着会场讲话。",
+            "source": "https://www.youtube.com/watch?v=SA5eYjdijvI"
+          }
         }
       },
       "notes_a": "依据现有逐字稿与来源记录判读，本轮未播放视频或重新访问来源；未知项保留。",
@@ -31668,18 +31815,23 @@
               "预录视频"
             ]
           },
-          "value": null,
-          "status": "待确认",
-          "evidence_status": "uncertain",
+          "value": "线下",
+          "status": "依据支持",
+          "evidence_status": "supported",
           "agreed": true,
-          "pending": true,
+          "pending": false,
           "alternatives": [
             "线下",
             "线上实时",
             "预录视频"
           ],
-          "discussion": "双方复核后认为现有赛事/称呼/掌声/成品录像记录不足以唯一确定原交流形式；不以上传或not_live推断。；B撤回仅凭称呼/掌声/获奖录像推断现场的倾向；原交流形式缺直接证据，双方约定保持未知。",
-          "signature": "718db7cff6489e1c00ba47e127df02c15ea3aecd78a999990edf91abf4be2d57"
+          "discussion": "双方复核后认为现有赛事/称呼/掌声/成品录像记录不足以唯一确定原交流形式；不以上传或not_live推断。；B撤回仅凭称呼/掌声/获奖录像推断现场的倾向；原交流形式缺直接证据，双方约定保持未知。；补标依据：赛事原视频，库内13.74–17.00秒画面显示讲者置身会场红幕前，站于固定讲台、麦克风前，视线转换。 https://www.youtube.com/watch?v=r_Dgsf4iiZg",
+          "signature": "718db7cff6489e1c00ba47e127df02c15ea3aecd78a999990edf91abf4be2d57",
+          "supplement": {
+            "value": "线下",
+            "evidence": "赛事原视频，库内13.74–17.00秒画面显示讲者置身会场红幕前，站于固定讲台、麦克风前，视线转换。",
+            "source": "https://www.youtube.com/watch?v=r_Dgsf4iiZg"
+          }
         }
       },
       "notes_a": "依据现有逐字稿与来源记录判读，本轮未播放视频或重新访问来源；未知项保留。",
@@ -31975,16 +32127,16 @@
     "videos": 117,
     "fields": 585,
     "statuses": {
-      "待确认": 227,
-      "依据支持": 268,
+      "待确认": 198,
+      "依据支持": 297,
       "一致推断": 90
     },
     "pending_videos": 117,
     "by_field": {
       "audience_type": {
-        "supported": 0,
+        "supported": 18,
         "inferred": 30,
-        "uncertain": 87
+        "uncertain": 69
       },
       "audience_size": {
         "supported": 0,
@@ -31992,9 +32144,9 @@
         "uncertain": 117
       },
       "context": {
-        "supported": 108,
+        "supported": 109,
         "inferred": 6,
-        "uncertain": 3
+        "uncertain": 2
       },
       "duration": {
         "supported": 117,
@@ -32002,9 +32154,9 @@
         "uncertain": 0
       },
       "format": {
-        "supported": 43,
+        "supported": 53,
         "inferred": 54,
-        "uncertain": 20
+        "uncertain": 10
       }
     }
   }

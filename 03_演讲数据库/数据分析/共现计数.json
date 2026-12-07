@@ -1,0 +1,688 @@
+[
+  {
+    "language": "观众指称",
+    "dimension": "P02",
+    "paraverbal": "停顿",
+    "count": 215,
+    "denominator": 294
+  },
+  {
+    "language": "观众指称",
+    "dimension": "P03",
+    "paraverbal": "重音",
+    "count": 111,
+    "denominator": 294
+  },
+  {
+    "language": "观众指称",
+    "dimension": "P05",
+    "paraverbal": "音量小",
+    "count": 34,
+    "denominator": 294
+  },
+  {
+    "language": "观众指称",
+    "dimension": "P05",
+    "paraverbal": "正常音量",
+    "count": 278,
+    "denominator": 294
+  },
+  {
+    "language": "观众指称",
+    "dimension": "P01",
+    "paraverbal": "快慢变化",
+    "count": 65,
+    "denominator": 294
+  },
+  {
+    "language": "观众指称",
+    "dimension": "P01",
+    "paraverbal": "正常",
+    "count": 224,
+    "denominator": 294
+  },
+  {
+    "language": "提问",
+    "dimension": "P02",
+    "paraverbal": "停顿",
+    "count": 55,
+    "denominator": 63
+  },
+  {
+    "language": "提问",
+    "dimension": "P01",
+    "paraverbal": "正常",
+    "count": 54,
+    "denominator": 63
+  },
+  {
+    "language": "提问",
+    "dimension": "P03",
+    "paraverbal": "重音",
+    "count": 34,
+    "denominator": 63
+  },
+  {
+    "language": "提问",
+    "dimension": "P05",
+    "paraverbal": "正常音量",
+    "count": 63,
+    "denominator": 63
+  },
+  {
+    "language": "提问",
+    "dimension": "P04",
+    "paraverbal": "语调下降",
+    "count": 29,
+    "denominator": 63
+  },
+  {
+    "language": "提问",
+    "dimension": "P01",
+    "paraverbal": "偏快",
+    "count": 19,
+    "denominator": 63
+  },
+  {
+    "language": "观众指称",
+    "dimension": "P04",
+    "paraverbal": "语调下降",
+    "count": 99,
+    "denominator": 294
+  },
+  {
+    "language": "观众指称",
+    "dimension": "P01",
+    "paraverbal": "偏快",
+    "count": 48,
+    "denominator": 294
+  },
+  {
+    "language": "举例",
+    "dimension": "P02",
+    "paraverbal": "停顿",
+    "count": 59,
+    "denominator": 80
+  },
+  {
+    "language": "举例",
+    "dimension": "P01",
+    "paraverbal": "正常",
+    "count": 75,
+    "denominator": 80
+  },
+  {
+    "language": "举例",
+    "dimension": "P03",
+    "paraverbal": "重音",
+    "count": 44,
+    "denominator": 80
+  },
+  {
+    "language": "举例",
+    "dimension": "P05",
+    "paraverbal": "正常音量",
+    "count": 79,
+    "denominator": 80
+  },
+  {
+    "language": "指令",
+    "dimension": "P05",
+    "paraverbal": "正常音量",
+    "count": 78,
+    "denominator": 79
+  },
+  {
+    "language": "指令",
+    "dimension": "P01",
+    "paraverbal": "正常",
+    "count": 65,
+    "denominator": 79
+  },
+  {
+    "language": "指令",
+    "dimension": "P02",
+    "paraverbal": "停顿",
+    "count": 51,
+    "denominator": 79
+  },
+  {
+    "language": "诉诸共享知识",
+    "dimension": "P03",
+    "paraverbal": "重音",
+    "count": 8,
+    "denominator": 18
+  },
+  {
+    "language": "诉诸共享知识",
+    "dimension": "P01",
+    "paraverbal": "快慢变化",
+    "count": 6,
+    "denominator": 18
+  },
+  {
+    "language": "诉诸共享知识",
+    "dimension": "P01",
+    "paraverbal": "正常",
+    "count": 18,
+    "denominator": 18
+  },
+  {
+    "language": "诉诸共享知识",
+    "dimension": "P02",
+    "paraverbal": "停顿",
+    "count": 15,
+    "denominator": 18
+  },
+  {
+    "language": "诉诸共享知识",
+    "dimension": "P05",
+    "paraverbal": "正常音量",
+    "count": 18,
+    "denominator": 18
+  },
+  {
+    "language": "观众指称",
+    "dimension": "P05",
+    "paraverbal": "音量大",
+    "count": 25,
+    "denominator": 294
+  },
+  {
+    "language": "观众指称",
+    "dimension": "P04",
+    "paraverbal": "语调上扬",
+    "count": 60,
+    "denominator": 294
+  },
+  {
+    "language": "定义",
+    "dimension": "P05",
+    "paraverbal": "正常音量",
+    "count": 60,
+    "denominator": 60
+  },
+  {
+    "language": "定义",
+    "dimension": "P01",
+    "paraverbal": "正常",
+    "count": 56,
+    "denominator": 60
+  },
+  {
+    "language": "定义",
+    "dimension": "P03",
+    "paraverbal": "重音",
+    "count": 24,
+    "denominator": 60
+  },
+  {
+    "language": "定义",
+    "dimension": "P02",
+    "paraverbal": "停顿",
+    "count": 50,
+    "denominator": 60
+  },
+  {
+    "language": "举例",
+    "dimension": "P01",
+    "paraverbal": "快慢变化",
+    "count": 25,
+    "denominator": 80
+  },
+  {
+    "language": "举例",
+    "dimension": "P04",
+    "paraverbal": "语调下降",
+    "count": 41,
+    "denominator": 80
+  },
+  {
+    "language": "举例",
+    "dimension": "P04",
+    "paraverbal": "语调上扬",
+    "count": 28,
+    "denominator": 80
+  },
+  {
+    "language": "类比",
+    "dimension": "P03",
+    "paraverbal": "重音",
+    "count": 22,
+    "denominator": 33
+  },
+  {
+    "language": "类比",
+    "dimension": "P04",
+    "paraverbal": "语调下降",
+    "count": 15,
+    "denominator": 33
+  },
+  {
+    "language": "类比",
+    "dimension": "P05",
+    "paraverbal": "音量大",
+    "count": 7,
+    "denominator": 33
+  },
+  {
+    "language": "类比",
+    "dimension": "P01",
+    "paraverbal": "偏快",
+    "count": 6,
+    "denominator": 33
+  },
+  {
+    "language": "类比",
+    "dimension": "P02",
+    "paraverbal": "停顿",
+    "count": 28,
+    "denominator": 33
+  },
+  {
+    "language": "类比",
+    "dimension": "P05",
+    "paraverbal": "正常音量",
+    "count": 33,
+    "denominator": 33
+  },
+  {
+    "language": "类比",
+    "dimension": "P01",
+    "paraverbal": "正常",
+    "count": 29,
+    "denominator": 33
+  },
+  {
+    "language": "提问",
+    "dimension": "P04",
+    "paraverbal": "语调上扬",
+    "count": 21,
+    "denominator": 63
+  },
+  {
+    "language": "诉诸共享知识",
+    "dimension": "P04",
+    "paraverbal": "语调上扬",
+    "count": 8,
+    "denominator": 18
+  },
+  {
+    "language": "诉诸共享知识",
+    "dimension": "P04",
+    "paraverbal": "语调下降",
+    "count": 10,
+    "denominator": 18
+  },
+  {
+    "language": "定义",
+    "dimension": "P04",
+    "paraverbal": "语调上扬",
+    "count": 27,
+    "denominator": 60
+  },
+  {
+    "language": "定义",
+    "dimension": "P04",
+    "paraverbal": "语调下降",
+    "count": 30,
+    "denominator": 60
+  },
+  {
+    "language": "定义",
+    "dimension": "P01",
+    "paraverbal": "偏慢",
+    "count": 7,
+    "denominator": 60
+  },
+  {
+    "language": "观众指称",
+    "dimension": "P01",
+    "paraverbal": "偏慢",
+    "count": 31,
+    "denominator": 294
+  },
+  {
+    "language": "定义",
+    "dimension": "P01",
+    "paraverbal": "偏快",
+    "count": 5,
+    "denominator": 60
+  },
+  {
+    "language": "指令",
+    "dimension": "P03",
+    "paraverbal": "重音",
+    "count": 33,
+    "denominator": 79
+  },
+  {
+    "language": "指令",
+    "dimension": "P04",
+    "paraverbal": "语调上扬",
+    "count": 14,
+    "denominator": 79
+  },
+  {
+    "language": "指令",
+    "dimension": "P04",
+    "paraverbal": "语调下降",
+    "count": 29,
+    "denominator": 79
+  },
+  {
+    "language": "指令",
+    "dimension": "P01",
+    "paraverbal": "偏快",
+    "count": 17,
+    "denominator": 79
+  },
+  {
+    "language": "重述",
+    "dimension": "P02",
+    "paraverbal": "停顿",
+    "count": 17,
+    "denominator": 22
+  },
+  {
+    "language": "重述",
+    "dimension": "P01",
+    "paraverbal": "正常",
+    "count": 20,
+    "denominator": 22
+  },
+  {
+    "language": "重述",
+    "dimension": "P01",
+    "paraverbal": "偏快",
+    "count": 4,
+    "denominator": 22
+  },
+  {
+    "language": "重述",
+    "dimension": "P05",
+    "paraverbal": "正常音量",
+    "count": 22,
+    "denominator": 22
+  },
+  {
+    "language": "附带评论",
+    "dimension": "P02",
+    "paraverbal": "停顿",
+    "count": 11,
+    "denominator": 15
+  },
+  {
+    "language": "附带评论",
+    "dimension": "P01",
+    "paraverbal": "正常",
+    "count": 13,
+    "denominator": 15
+  },
+  {
+    "language": "附带评论",
+    "dimension": "P01",
+    "paraverbal": "偏快",
+    "count": 5,
+    "denominator": 15
+  },
+  {
+    "language": "附带评论",
+    "dimension": "P05",
+    "paraverbal": "正常音量",
+    "count": 15,
+    "denominator": 15
+  },
+  {
+    "language": "类比",
+    "dimension": "P04",
+    "paraverbal": "语调上扬",
+    "count": 13,
+    "denominator": 33
+  },
+  {
+    "language": "提问",
+    "dimension": "P05",
+    "paraverbal": "音量小",
+    "count": 6,
+    "denominator": 63
+  },
+  {
+    "language": "举例",
+    "dimension": "P05",
+    "paraverbal": "音量大",
+    "count": 10,
+    "denominator": 80
+  },
+  {
+    "language": "重述",
+    "dimension": "P03",
+    "paraverbal": "重音",
+    "count": 9,
+    "denominator": 22
+  },
+  {
+    "language": "重述",
+    "dimension": "P04",
+    "paraverbal": "语调上扬",
+    "count": 10,
+    "denominator": 22
+  },
+  {
+    "language": "重述",
+    "dimension": "P01",
+    "paraverbal": "快慢变化",
+    "count": 8,
+    "denominator": 22
+  },
+  {
+    "language": "重述",
+    "dimension": "P04",
+    "paraverbal": "语调下降",
+    "count": 10,
+    "denominator": 22
+  },
+  {
+    "language": "定义",
+    "dimension": "P01",
+    "paraverbal": "快慢变化",
+    "count": 19,
+    "denominator": 60
+  },
+  {
+    "language": "定义",
+    "dimension": "P05",
+    "paraverbal": "音量大",
+    "count": 7,
+    "denominator": 60
+  },
+  {
+    "language": "定义",
+    "dimension": "P05",
+    "paraverbal": "音量小",
+    "count": 9,
+    "denominator": 60
+  },
+  {
+    "language": "类比",
+    "dimension": "P01",
+    "paraverbal": "快慢变化",
+    "count": 7,
+    "denominator": 33
+  },
+  {
+    "language": "指令",
+    "dimension": "P01",
+    "paraverbal": "快慢变化",
+    "count": 16,
+    "denominator": 79
+  },
+  {
+    "language": "类比",
+    "dimension": "P05",
+    "paraverbal": "音量小",
+    "count": 5,
+    "denominator": 33
+  },
+  {
+    "language": "提问",
+    "dimension": "P01",
+    "paraverbal": "偏慢",
+    "count": 14,
+    "denominator": 63
+  },
+  {
+    "language": "指令",
+    "dimension": "P05",
+    "paraverbal": "音量小",
+    "count": 6,
+    "denominator": 79
+  },
+  {
+    "language": "举例",
+    "dimension": "P05",
+    "paraverbal": "音量小",
+    "count": 13,
+    "denominator": 80
+  },
+  {
+    "language": "重述",
+    "dimension": "P05",
+    "paraverbal": "音量大",
+    "count": 2,
+    "denominator": 22
+  },
+  {
+    "language": "提问",
+    "dimension": "P05",
+    "paraverbal": "音量大",
+    "count": 10,
+    "denominator": 63
+  },
+  {
+    "language": "提问",
+    "dimension": "P01",
+    "paraverbal": "快慢变化",
+    "count": 16,
+    "denominator": 63
+  },
+  {
+    "language": "诉诸共享知识",
+    "dimension": "P05",
+    "paraverbal": "音量小",
+    "count": 4,
+    "denominator": 18
+  },
+  {
+    "language": "举例",
+    "dimension": "P01",
+    "paraverbal": "偏慢",
+    "count": 5,
+    "denominator": 80
+  },
+  {
+    "language": "附带评论",
+    "dimension": "P03",
+    "paraverbal": "重音",
+    "count": 6,
+    "denominator": 15
+  },
+  {
+    "language": "附带评论",
+    "dimension": "P01",
+    "paraverbal": "偏慢",
+    "count": 3,
+    "denominator": 15
+  },
+  {
+    "language": "附带评论",
+    "dimension": "P04",
+    "paraverbal": "语调上扬",
+    "count": 4,
+    "denominator": 15
+  },
+  {
+    "language": "附带评论",
+    "dimension": "P05",
+    "paraverbal": "音量小",
+    "count": 1,
+    "denominator": 15
+  },
+  {
+    "language": "指令",
+    "dimension": "P01",
+    "paraverbal": "偏慢",
+    "count": 3,
+    "denominator": 79
+  },
+  {
+    "language": "附带评论",
+    "dimension": "P01",
+    "paraverbal": "快慢变化",
+    "count": 3,
+    "denominator": 15
+  },
+  {
+    "language": "附带评论",
+    "dimension": "P04",
+    "paraverbal": "语调下降",
+    "count": 3,
+    "denominator": 15
+  },
+  {
+    "language": "重述",
+    "dimension": "P01",
+    "paraverbal": "偏慢",
+    "count": 3,
+    "denominator": 22
+  },
+  {
+    "language": "指令",
+    "dimension": "P05",
+    "paraverbal": "音量大",
+    "count": 8,
+    "denominator": 79
+  },
+  {
+    "language": "类比",
+    "dimension": "P01",
+    "paraverbal": "偏慢",
+    "count": 2,
+    "denominator": 33
+  },
+  {
+    "language": "举例",
+    "dimension": "P01",
+    "paraverbal": "偏快",
+    "count": 3,
+    "denominator": 80
+  },
+  {
+    "language": "举例",
+    "dimension": "P04",
+    "paraverbal": "语调平直",
+    "count": 1,
+    "denominator": 80
+  },
+  {
+    "language": "观众指称",
+    "dimension": "P04",
+    "paraverbal": "语调平直",
+    "count": 1,
+    "denominator": 294
+  },
+  {
+    "language": "诉诸共享知识",
+    "dimension": "P05",
+    "paraverbal": "音量大",
+    "count": 3,
+    "denominator": 18
+  },
+  {
+    "language": "重述",
+    "dimension": "P05",
+    "paraverbal": "音量小",
+    "count": 2,
+    "denominator": 22
+  }
+]
